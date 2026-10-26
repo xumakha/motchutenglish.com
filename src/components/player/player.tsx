@@ -549,7 +549,7 @@ function ExerciseCard({
         </p>
       ) : null}
       {!disabled ? (
-        <>
+        <div className="button-row">
           <button
             type="button"
             className="button secondary"
@@ -571,7 +571,7 @@ function ExerciseCard({
           >
             Bỏ qua câu
           </button>
-        </>
+        </div>
       ) : (
         <p>
           {item.state === "unavailable"
@@ -607,34 +607,36 @@ function ExerciseCard({
           g.gradingMode !== "unavailable" &&
           !SELF.includes(e.type) ? (
             <>
-              <button
-                type="button"
-                className="button secondary"
-                onClick={() => {
-                  setRetrying(true);
-                  setStatus("Bạn đang luyện lại. Điểm lần đầu và lịch sử không thay đổi.");
-                }}
-              >
-                Luyện lại câu này (giữ điểm lần đầu)
-              </button>
-              <button
-                type="button"
-                className="button secondary"
-                onClick={async () => {
-                  try {
-                    const r = await api<{
-                      feedback: { isCorrect: boolean | null; feedback: string };
-                    }>(`attempts/${state.id}/retry`, { exerciseId: e.id, response: retryValue });
-                    setTrial(
-                      `${r.feedback.isCorrect ? "✓ Chính xác. " : "Cần ôn thêm. "}${r.feedback.feedback} Điểm lần đầu được giữ nguyên.`,
-                    );
-                  } catch (error) {
-                    setTrial((error as Error).message);
-                  }
-                }}
-              >
-                Kiểm tra lần luyện lại
-              </button>
+              <div className="button-row">
+                <button
+                  type="button"
+                  className="button secondary"
+                  onClick={() => {
+                    setRetrying(true);
+                    setStatus("Bạn đang luyện lại. Điểm lần đầu và lịch sử không thay đổi.");
+                  }}
+                >
+                  Luyện lại câu này (giữ điểm lần đầu)
+                </button>
+                <button
+                  type="button"
+                  className="button secondary"
+                  onClick={async () => {
+                    try {
+                      const r = await api<{
+                        feedback: { isCorrect: boolean | null; feedback: string };
+                      }>(`attempts/${state.id}/retry`, { exerciseId: e.id, response: retryValue });
+                      setTrial(
+                        `${r.feedback.isCorrect ? "✓ Chính xác. " : "Cần ôn thêm. "}${r.feedback.feedback} Điểm lần đầu được giữ nguyên.`,
+                      );
+                    } catch (error) {
+                      setTrial((error as Error).message);
+                    }
+                  }}
+                >
+                  Kiểm tra lần luyện lại
+                </button>
+              </div>
               <p>{trial}</p>
             </>
           ) : null}
@@ -707,7 +709,7 @@ function Flashcard({
             </label>
           </fieldset>
           {!disabled ? (
-            <>
+            <div className="button-row">
               <button
                 type="button"
                 className="button secondary"
@@ -732,7 +734,7 @@ function Flashcard({
               >
                 Bỏ qua thẻ
               </button>
-            </>
+            </div>
           ) : (
             <p>{item.state === "skipped" ? "Đã bỏ qua thẻ." : "Đã nộp — giữ ghi nhớ lần đầu."}</p>
           )}

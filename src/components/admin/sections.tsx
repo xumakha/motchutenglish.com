@@ -325,42 +325,44 @@ export async function LessonSection({ ctx, data }: { ctx: AdminContext; data: Ro
             <p>
               Phiên bản {id} - Bài {cell(v.lesson_id)}
             </p>
-            <Link className="button secondary" href={`/admin/lesson-preview/${id}`}>
-              Xem trước
-            </Link>
-            <Link className="button secondary" href={here(ctx, { edit: id })}>
-              {v.status === "draft" ? "Sửa nháp" : "Tạo nháp mới"}
-            </Link>
-            {v.status === "draft" ? (
-              <RouteForm
-                action={lessonWorkflowAction}
-                label="Gửi duyệt"
-                fields={{ versionId: id, action: "review" }}
-              />
-            ) : null}
-            {isAdmin(ctx) && v.status === "in_review" ? (
-              <>
+            <div className="button-row">
+              <Link className="button secondary" href={`/admin/lesson-preview/${id}`}>
+                Xem trước
+              </Link>
+              <Link className="button secondary" href={here(ctx, { edit: id })}>
+                {v.status === "draft" ? "Sửa nháp" : "Tạo nháp mới"}
+              </Link>
+              {v.status === "draft" ? (
                 <RouteForm
                   action={lessonWorkflowAction}
-                  label="Xuất bản"
-                  fields={{ versionId: id, action: "publish" }}
+                  label="Gửi duyệt"
+                  fields={{ versionId: id, action: "review" }}
                 />
+              ) : null}
+              {isAdmin(ctx) && v.status === "in_review" ? (
+                <>
+                  <RouteForm
+                    action={lessonWorkflowAction}
+                    label="Xuất bản"
+                    fields={{ versionId: id, action: "publish" }}
+                  />
+                  <RouteForm
+                    action={lessonWorkflowAction}
+                    label="Trả lại nháp"
+                    fields={{ versionId: id, action: "return" }}
+                    buttonClass="button secondary"
+                  />
+                </>
+              ) : null}
+              {isAdmin(ctx) && v.status === "published" ? (
                 <RouteForm
                   action={lessonWorkflowAction}
-                  label="Trả lại nháp"
-                  fields={{ versionId: id, action: "return" }}
+                  label="Lưu trữ bài"
+                  fields={{ versionId: id, action: "archive" }}
                   buttonClass="button secondary"
                 />
-              </>
-            ) : null}
-            {isAdmin(ctx) && v.status === "published" ? (
-              <RouteForm
-                action={lessonWorkflowAction}
-                label="Lưu trữ bài"
-                fields={{ versionId: id, action: "archive" }}
-                buttonClass="button secondary"
-              />
-            ) : null}
+              ) : null}
+            </div>
           </article>
         );
       })}

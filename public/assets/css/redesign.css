@@ -40,3 +40,7 @@ html:has(body.redesign){scroll-padding-top:calc(var(--header-offset,90px) + 16px
 .redesign .save-status{position:static}
 .redesign .nav.open{max-height:calc(100dvh - var(--header-offset,90px));overflow-y:auto}
 .redesign #main-content:focus{outline:none}
+/* Rows of action buttons: JSX drops the whitespace that separated inline buttons in the PHP views. */
+.redesign .button-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px 0}
+.redesign .button-row .button,.redesign .button-row .inline-form{margin:0}
+.redesign .player-controls{margin:16px 0}
