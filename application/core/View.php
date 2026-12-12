@@ -2,6 +2,10 @@
 declare(strict_types=1);
 function render_page(array $result, string $page): void
 {
+    if (!empty($result['standalone'])) {
+        require APP_PATH.'/views/'.$result['view'].'.php';
+        return;
+    }
     $data = Course_model::catalog();
     $courses = $data['courses'];
     $listening = $data['listening'];

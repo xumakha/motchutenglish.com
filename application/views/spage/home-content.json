@@ -1,0 +1,783 @@
+{
+  "navigation": [
+    {
+      "path": "/",
+      "label": "Trang chủ"
+    },
+    {
+      "path": "/bai-viet",
+      "label": "Bài viết mỗi ngày"
+    },
+    {
+      "path": "/tinh-nang",
+      "label": "Tính năng"
+    },
+    {
+      "path": "/lo-trinh-hoc-tieng-anh-tu-con-so-0",
+      "label": "Lộ trình từ số 0"
+    },
+    {
+      "path": "/tu-vung",
+      "label": "Từ vựng theo chủ đề"
+    },
+    {
+      "path": "/tu-dien",
+      "label": "Từ điển A-Z"
+    },
+    {
+      "path": "/1000-tu-vung-tieng-anh-thong-dung",
+      "label": "1000 từ thông dụng"
+    },
+    {
+      "path": "/tu-vung-tieng-anh-theo-lop",
+      "label": "Từ vựng theo lớp"
+    },
+    {
+      "path": "/ngu-phap-tieng-anh",
+      "label": "Ngữ pháp"
+    },
+    {
+      "path": "/cong-thuc-tieng-anh",
+      "label": "Bảng công thức"
+    },
+    {
+      "path": "/bai-tap-tieng-anh",
+      "label": "Bài tập có đáp án"
+    },
+    {
+      "path": "/dong-tu-bat-quy-tac",
+      "label": "Động từ bất quy tắc"
+    },
+    {
+      "path": "/mau-cau-tieng-anh",
+      "label": "Mẫu câu giao tiếp"
+    },
+    {
+      "path": "/ngu-phap-tieng-anh/phat-am",
+      "label": "Phát âm"
+    },
+    {
+      "path": "/tieng-anh-theo-mon-hoc",
+      "label": "Toán bằng tiếng Anh"
+    },
+    {
+      "path": "/tro-choi-hoc-tieng-anh",
+      "label": "Ôn tập vui"
+    },
+    {
+      "path": "/luyen-go-phim-10-ngon",
+      "label": "Luyện gõ 10 ngón"
+    },
+    {
+      "path": "/gioi-thieu",
+      "label": "Giới thiệu"
+    },
+    {
+      "path": "/tin-tuc",
+      "label": "Tin tức"
+    }
+  ],
+  "footer": [
+    {
+      "path": "/",
+      "label": "© Một Chút English"
+    },
+    {
+      "path": "/gioi-thieu",
+      "label": "Giới thiệu"
+    },
+    {
+      "path": "/lien-he",
+      "label": "Liên hệ"
+    },
+    {
+      "path": "/tin-tuc",
+      "label": "Tin tức"
+    },
+    {
+      "path": "/privacy",
+      "label": "Chính sách quyền riêng tư"
+    },
+    {
+      "path": "/terms",
+      "label": "Điều khoản sử dụng"
+    },
+    {
+      "path": "/canh-bao-lua-dao",
+      "label": "Cảnh báo lừa đảo"
+    },
+    {
+      "path": "/tu-vung",
+      "label": "Từ vựng theo chủ đề"
+    },
+    {
+      "path": "/tu-dien",
+      "label": "Từ điển Anh - Việt"
+    },
+    {
+      "path": "/ngu-phap-tieng-anh",
+      "label": "Ngữ pháp tiếng Anh"
+    },
+    {
+      "path": "/bai-tap-tieng-anh",
+      "label": "Bài tập có đáp án"
+    },
+    {
+      "path": "/tieng-anh-theo-mon-hoc",
+      "label": "Tiếng Anh theo môn học"
+    },
+    {
+      "path": "/mau-cau-tieng-anh",
+      "label": "Mẫu câu giao tiếp"
+    },
+    {
+      "path": "/ngay-le",
+      "label": "Tiếng Anh ngày lễ"
+    },
+    {
+      "path": "/loi-chuc-tieng-anh",
+      "label": "Lời chúc tiếng Anh"
+    },
+    {
+      "path": "/viet-doan-van-tieng-anh",
+      "label": "Đoạn văn mẫu"
+    },
+    {
+      "path": "/phan-biet-tu-tieng-anh",
+      "label": "Phân biệt từ dễ nhầm"
+    },
+    {
+      "path": "/phrasal-verb",
+      "label": "Phrasal verb"
+    },
+    {
+      "path": "/cach-doc-so-tieng-anh",
+      "label": "Cách đọc số tiếng Anh"
+    },
+    {
+      "path": "/ten-tieng-anh",
+      "label": "Tên tiếng Anh của bạn"
+    },
+    {
+      "path": "/tro-choi-hoc-tieng-anh",
+      "label": "Trò chơi học tiếng Anh"
+    },
+    {
+      "path": "/danh-gia",
+      "label": "Đánh giá từ người học"
+    },
+    {
+      "path": "/y-kien",
+      "label": "Ý kiến người học"
+    },
+    {
+      "path": "/tinh-nang",
+      "label": "Tính năng"
+    },
+    {
+      "path": "https://www.facebook.com/groups/spage.vn",
+      "label": "Group Facebook"
+    },
+    {
+      "path": "/rss.xml",
+      "label": "RSS"
+    },
+    {
+      "path": "https://www.facebook.com/giahuy.spage",
+      "label": "Ric Ly"
+    }
+  ],
+  "sections": [
+    {
+      "id": "more",
+      "title": "Mọi thứ để giỏi tiếng Anh, hoàn toàn miễn phí",
+      "intro": "Tất cả trong một ứng dụng",
+      "cards": [
+        {
+          "title": "Từ vựng có hình",
+          "text": "7.564 từ trong 123 chủ đề, có cả quốc gia, thủ đô thế giới. Mỗi từ một thẻ có hình, phiên âm, câu ví dụ và giọng đọc.",
+          "icon": "1f524.svg"
+        },
+        {
+          "title": "Sơ đồ từ vựng",
+          "text": "Mỗi chủ đề là một sơ đồ tư duy: nhánh là nhóm từ, lá là từ có hình. Chạm để nghe, xem nghĩa và lưu vào sổ từ.",
+          "icon": "1f333.svg"
+        },
+        {
+          "title": "Luyện nghe karaoke",
+          "text": "Nghe câu, đoạn văn, hội thoại hay từ vựng kèm hình. Chữ sáng theo giọng đọc, có đọc chậm và nói theo.",
+          "icon": "1f3a7.svg"
+        },
+        {
+          "title": "Ôn tập ngắt quãng",
+          "text": "Web nhớ từng từ bạn đã học và đưa lại đúng lúc sắp quên, thưa dần khi bạn đã thuộc.",
+          "icon": "1f9e0.svg"
+        },
+        {
+          "title": "Sổ từ của tôi",
+          "text": "Đánh sao từ khó để luyện riêng. Từ nào sai hai lần tự vào sổ.",
+          "icon": "2b50.svg"
+        },
+        {
+          "title": "Đọc thử",
+          "text": "Đọc to một từ vào micro, trình duyệt cho biết nó nghe ra đúng từ đó hay chưa.",
+          "icon": "1f3a4.svg"
+        },
+        {
+          "title": "Nhiệm vụ mỗi ngày",
+          "text": "Ba việc nhỏ mỗi ngày. Xong thì cho heo đất ăn xu, đổi lấy avatar con vật biết chuyển động.",
+          "icon": "1f437.svg"
+        },
+        {
+          "title": "Chuỗi ngày và nhắc nhở",
+          "text": "Giữ chuỗi ngày học liền nhau. Tối chưa học thì điện thoại nhắc một lần.",
+          "icon": "1f514.svg"
+        },
+        {
+          "title": "Danh hiệu và kinh nghiệm",
+          "text": "Mọi việc học đều cho điểm kinh nghiệm. Leo 12 danh hiệu, từ Mầm non tới Huyền thoại Một Chút English.",
+          "icon": "1f3c5.svg"
+        },
+        {
+          "title": "Bạn bè",
+          "text": "Kết bạn bằng mã, xem ai chăm nhất tuần, rủ nhau vào học và thách nhau từng ván.",
+          "icon": "1fac2.svg"
+        },
+        {
+          "title": "Mời bạn nhận xu",
+          "text": "Gửi liên kết mời: bạn mới được tặng xu, bạn bắt đầu học thì bạn cũng được xu.",
+          "icon": "1f381.svg"
+        },
+        {
+          "title": "Kiểm tra trình độ",
+          "text": "Hai phút để biết nên bắt đầu ở cấp độ nào, từ A1 đến C1.",
+          "icon": "1f3af.svg"
+        }
+      ],
+      "links": [
+        {
+          "path": "/gioi-thieu",
+          "label": "Xem tất cả tính năng"
+        },
+        {
+          "path": "/tu-vung",
+          "label": "Xem từ vựng tiếng Anh theo chủ đề"
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "title": "Học tiếng Anh bằng cách viết và được sửa ngay",
+      "intro": "Tính năng",
+      "cards": [
+        {
+          "title": "Chấm và sửa ngay",
+          "text": "Biết ngay đúng hay sai, sai ở đâu và vì sao, kèm câu đã sửa.",
+          "icon": "2705.svg"
+        },
+        {
+          "title": "Gợi ý ba mức",
+          "text": "Từ vựng, cấu trúc câu, rồi chữ cái đầu. Bí đến đâu mở đến đó.",
+          "icon": "1f4a1.svg"
+        },
+        {
+          "title": "Nghe đọc mẫu",
+          "text": "Nghe câu tiếng Việt và câu tiếng Anh, có chế độ đọc chậm.",
+          "icon": "1f50a.svg"
+        },
+        {
+          "title": "Dịch câu Việt → Anh",
+          "text": "Câu đúng cấp độ và chủ đề bạn chọn. Làm bao nhiêu câu tùy thích.",
+          "icon": "270d.svg"
+        },
+        {
+          "title": "Lưu bài để làm lại",
+          "text": "Lưu lại bài vừa học, đặt tên và làm lại bất cứ lúc nào để ôn cho chắc.",
+          "icon": "1f516.svg"
+        },
+        {
+          "title": "Theo dõi tiến bộ",
+          "text": "Thống kê số câu đã làm, tỉ lệ đúng và lịch sử từng bài trong trang Hồ sơ.",
+          "icon": "1f4c8.svg"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "how",
+      "title": "Cách học trên Một Chút English",
+      "intro": "Ba bước",
+      "cards": [
+        {
+          "title": "Chọn cấp độ và chủ đề",
+          "text": "Năm cấp độ A1, A2, B1, B2, C1 và 24 chủ đề: đời sống, công việc, câu giao tiếp thông dụng, thành ngữ, bóng đá và các chủ đề cho thiếu nhi.",
+          "icon": ""
+        },
+        {
+          "title": "Làm bài từng câu",
+          "text": "Dịch câu, chọn đáp án, điền từ, xếp câu hoặc nghe rồi chép lại. Mỗi bài từ 5 đến 50 câu.",
+          "icon": ""
+        },
+        {
+          "title": "Xem kết quả và ôn lại",
+          "text": "Mỗi câu có lời giải thích, từ vựng và ngữ pháp. Câu sai được đưa lại để ôn cho đến khi nhớ.",
+          "icon": ""
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "exercises",
+      "title": "Sáu kiểu bài tập tiếng Anh",
+      "intro": "Kiểu bài",
+      "cards": [
+        {
+          "title": "Dịch câu",
+          "text": "Đọc câu tiếng Việt, viết lại bằng tiếng Anh.",
+          "icon": ""
+        },
+        {
+          "title": "Chọn đáp án",
+          "text": "Chọn câu tiếng Anh đúng trong bốn câu.",
+          "icon": ""
+        },
+        {
+          "title": "Điền từ",
+          "text": "Điền từ còn thiếu vào chỗ trống.",
+          "icon": ""
+        },
+        {
+          "title": "Xếp câu",
+          "text": "Xếp các từ bị xáo trộn thành câu đúng.",
+          "icon": ""
+        },
+        {
+          "title": "Nghe rồi xếp câu",
+          "text": "Nghe câu tiếng Anh rồi xếp lại các từ.",
+          "icon": ""
+        },
+        {
+          "title": "Nghe và chép lại",
+          "text": "Nghe và gõ lại đúng câu vừa nghe.",
+          "icon": ""
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "levels",
+      "title": "Năm cấp độ từ A1 đến C1",
+      "intro": "Lộ trình",
+      "cards": [
+        {
+          "title": "Mới bắt đầu",
+          "text": "Câu rất ngắn, từ vựng cơ bản, thì hiện tại đơn.",
+          "icon": ""
+        },
+        {
+          "title": "Sơ cấp",
+          "text": "Câu ngắn, quá khứ đơn, tương lai, so sánh.",
+          "icon": ""
+        },
+        {
+          "title": "Trung cấp",
+          "text": "Câu ghép, hiện tại hoàn thành, câu điều kiện loại 1.",
+          "icon": ""
+        },
+        {
+          "title": "Trung cấp cao",
+          "text": "Câu phức, bị động, câu điều kiện loại 2-3, tường thuật.",
+          "icon": ""
+        },
+        {
+          "title": "Nâng cao",
+          "text": "Câu dài, thành ngữ, đảo ngữ, sắc thái tinh tế.",
+          "icon": ""
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "titles",
+      "title": "12 danh hiệu, càng học càng lên",
+      "intro": "Mọi việc học đều cho điểm kinh nghiệm: làm câu, học thẻ từ, chơi trò chơi, luyện nghe và học đều mỗi ngày. Danh hiệu cao cần cả kinh nghiệm lẫn trình độ thật, nên muốn lên chỉ có cách học thật.",
+      "cards": [
+        {
+          "title": "Mầm non Cho mọi người",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Gà con lon ton Cho mọi người",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Học trò chăm chỉ Cho mọi người",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Mọt sách nhí Cho mọi người",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Nhà thám hiểm Cần trình độ A2",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Thợ săn từ vựng Cần trình độ A2",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Chiến binh ngôn ngữ Cần trình độ B1",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Hiệp sĩ chữ nghĩa Cần trình độ B1",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Học giả Cần trình độ B2",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Bậc thầy tiếng Anh Cần trình độ B2",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Đại sứ tiếng Anh Cần trình độ C1",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Huyền thoại Một Chút English Cần trình độ C1",
+          "text": "",
+          "icon": ""
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "games",
+      "title": "14 trò chơi ôn từ vựng tiếng Anh",
+      "intro": "Vừa chơi vừa nhớ từ",
+      "cards": [
+        {
+          "title": "Nghe và chạm hình",
+          "text": "Nghe một từ tiếng Anh, chạm vào đúng hình. Không cần biết đọc, hợp cho bé.",
+          "icon": ""
+        },
+        {
+          "title": "Bảng chữ cái ABC",
+          "text": "Chạm từng chữ cái để nghe đọc, rồi chơi tìm chữ cái theo tiếng đọc.",
+          "icon": ""
+        },
+        {
+          "title": "Đua tính nhẩm",
+          "text": "Tính nhẩm bằng tiếng Anh: đọc \"seven plus five\", chọn kết quả thật nhanh. Bé thì đếm hình và chạm số.",
+          "icon": ""
+        },
+        {
+          "title": "Phố Tiếng Anh",
+          "text": "Chạy xe máy qua 34 tỉnh thành 3D, ghé Hồ Gươm, Ngọ Môn, Cầu Rồng, Mũi Cà Mau…, làm nhiệm vụ mỗi tỉnh bằng tiếng Anh; dạo thị trấn Sài Gòn mua sắm, đi học, chào hỏi bạn bè cùng chơi.",
+          "icon": ""
+        },
+        {
+          "title": "Vòng quanh thế giới",
+          "text": "Xoay quả địa cầu 3D, bay tới từng nước: học tên nước, lá cờ, thủ đô, thành phố, địa danh, món ăn, bóng đá… bằng tiếng Anh.",
+          "icon": ""
+        },
+        {
+          "title": "Lái Xe Tiếng Anh",
+          "text": "Lái xe trong thị trấn 3D theo chỉ đường tiếng Anh: rẽ trái, rẽ phải, đi thẳng, đèn đỏ, biển báo, vòng xuyến… rồi tìm đúng nơi cần đến.",
+          "icon": ""
+        },
+        {
+          "title": "Khủng long chạy",
+          "text": "Lái chú khủng long ăn đúng từ tiếng Anh, tránh từ sai. Mỗi 5 từ đúng là lên cấp, chạy nhanh hơn.",
+          "icon": ""
+        },
+        {
+          "title": "Bắn từ vũ trụ",
+          "text": "Gõ đúng từ tiếng Anh để bắn hạ thiên thạch trước khi chúng rơi xuống. Luyện gõ phím và chính tả.",
+          "icon": ""
+        },
+        {
+          "title": "Leo thang 15 câu",
+          "text": "15 câu hỏi từ vựng, càng lên cao càng khó. Có 3 quyền trợ giúp.",
+          "icon": ""
+        },
+        {
+          "title": "Ghép cặp",
+          "text": "Lật thẻ, tìm từ tiếng Anh và nghĩa tiếng Việt của nó. Càng ít lượt càng giỏi.",
+          "icon": ""
+        },
+        {
+          "title": "Bóng bay từ vựng",
+          "text": "Bóng mang từ tiếng Anh bay lên. Chạm đúng quả có nghĩa cho sẵn trước khi nó bay mất.",
+          "icon": ""
+        },
+        {
+          "title": "Nghe nhanh đoán từ",
+          "text": "Máy đọc tiếng Anh, bạn chọn đáp án. Nghe ra càng nhanh, điểm càng cao.",
+          "icon": ""
+        },
+        {
+          "title": "Đoán từ bí ẩn",
+          "text": "Tìm ra từ tiếng Anh sau tối đa 6 lượt đoán nhờ màu của từng ô chữ.",
+          "icon": ""
+        },
+        {
+          "title": "Đua 60 giây",
+          "text": "Một phút, trả lời càng nhiều càng tốt. Đúng liên tiếp được nhân điểm.",
+          "icon": ""
+        },
+        {
+          "title": "Cứu chú vẹt",
+          "text": "Đoán từng chữ cái của từ bí ẩn trước khi bóng bay của chú vẹt nổ hết.",
+          "icon": ""
+        },
+        {
+          "title": "Ô chữ mini",
+          "text": "Ô chữ 7 từ xếp tự động. Điền từ tiếng Anh theo nghĩa tiếng Việt.",
+          "icon": ""
+        },
+        {
+          "title": "Giải mã ô chữ",
+          "text": "Giải từng hàng theo gợi ý để lộ dần cột tím, rồi đoán từ khóa nằm trong cột đó.",
+          "icon": ""
+        },
+        {
+          "title": "Xếp chữ",
+          "text": "Các chữ cái bị xáo trộn. Xếp lại thành từ đúng theo nghĩa cho sẵn.",
+          "icon": ""
+        },
+        {
+          "title": "Từ của ngày",
+          "text": "Mỗi ngày một từ, giống nhau cho tất cả mọi người. Sáu lượt đoán, giữ chuỗi ngày liền nhau.",
+          "icon": "1f4c5.svg"
+        },
+        {
+          "title": "Bảng xếp hạng theo tuần",
+          "text": "Mỗi trò một bảng, xếp theo điểm cao nhất của từng người. Tuần mới, cơ hội mới.",
+          "icon": "1f3c6.svg"
+        }
+      ],
+      "links": [
+        {
+          "path": "/tro-choi-hoc-tieng-anh",
+          "label": "Xem chi tiết các trò chơi học tiếng Anh"
+        }
+      ]
+    },
+    {
+      "id": "ages",
+      "title": "App học tiếng Anh cho mọi lứa tuổi",
+      "intro": "Ai cũng học được",
+      "cards": [
+        {
+          "title": "Bé 3–6 tuổi",
+          "text": "Chế độ cho bé: nút to, trò chơi không cần biết đọc, video từ vựng đọc chậm, bố mẹ đặt giờ học.",
+          "icon": "1f9f8.svg"
+        },
+        {
+          "title": "Học sinh lớp 1 đến lớp 12",
+          "text": "Từ vựng theo chương trình từng lớp, bài tập có giải thích, trò chơi ôn bài.",
+          "icon": "1f392.svg"
+        },
+        {
+          "title": "Người mất gốc",
+          "text": "Bắt đầu từ A1: câu rất ngắn, đọc chậm, gợi ý ba mức, mỗi ngày vài phút.",
+          "icon": "1f331.svg"
+        },
+        {
+          "title": "Người đi làm, người lớn",
+          "text": "Câu giao tiếp, chủ đề công việc và du lịch tới C1; cài lên điện thoại, học lúc rảnh.",
+          "icon": "1f4bc.svg"
+        }
+      ],
+      "links": [
+        {
+          "path": "/che-do-cho-be",
+          "label": "Chế độ cho bé 3–6 tuổi"
+        },
+        {
+          "path": "/tu-vung-tieng-anh-theo-lop",
+          "label": "Từ vựng theo lớp"
+        },
+        {
+          "path": "/hoc-tieng-anh-cho-nguoi-mat-goc",
+          "label": "Học lại từ đầu"
+        },
+        {
+          "path": "/luyen-dich-cau-tieng-anh",
+          "label": "Luyện dịch câu"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Chế độ cho bé: vừa chơi vừa học, an toàn",
+      "intro": "Cho thiếu nhi",
+      "cards": [
+        {
+          "title": "Nghe và chạm hình",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Bảng chữ cái ABC",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Video từ vựng",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Sổ sticker",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Bố mẹ đặt giờ học",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Đọc chậm cho bé",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Khủng long",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Tiệc sinh nhật",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Đi biển",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Tiếng kêu con vật",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Sân chơi",
+          "text": "",
+          "icon": ""
+        },
+        {
+          "title": "Lời nói lịch sự",
+          "text": "",
+          "icon": ""
+        }
+      ],
+      "links": [
+        {
+          "path": "/che-do-cho-be",
+          "label": "Xem chế độ cho bé 3–6 tuổi"
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Câu hỏi thường gặp",
+      "intro": "Hỏi đáp",
+      "cards": [
+        {
+          "title": "Một Chút English có những gì?",
+          "text": "Bạn có thể tra từ, học ngữ pháp, đọc bài mẫu, làm bài tập có đáp án và thử dịch câu."
+        },
+        {
+          "title": "Có cần tài khoản để dùng thư viện không?",
+          "text": "Bạn có thể đọc tài liệu, tra từ và làm bài dịch mẫu ngay trên trang."
+        },
+        {
+          "title": "Lứa tuổi nào học được?",
+          "text": "Mọi lứa tuổi. Bé 3–6 tuổi chưa biết đọc dùng Chế độ cho bé; học sinh lớp 1 đến lớp 12 có từ vựng theo từng lớp, bài tập và trò chơi ôn bài; người mất gốc bắt đầu từ A1 với câu rất ngắn và đọc chậm; người đi làm, người lớn luyện câu giao tiếp, chủ đề công việc, du lịch tới C1, mỗi ngày vài phút trên điện thoại."
+        },
+        {
+          "title": "Ứng dụng phù hợp với trình độ nào?",
+          "text": "Có 5 cấp độ theo khung CEFR: A1, A2, B1, B2, C1. A1 dành cho người mới bắt đầu với câu rất ngắn và thì hiện tại đơn; C1 có câu dài, thành ngữ và đảo ngữ. Bạn đổi cấp độ bất cứ lúc nào."
+        },
+        {
+          "title": "Có những chủ đề và kiểu bài nào?",
+          "text": "Có 24 chủ đề, gồm đời sống, du lịch, ẩm thực, công việc, học tập, sức khỏe, công nghệ, bóng đá, câu giao tiếp thông dụng, thành ngữ và 9 chủ đề cho thiếu nhi như con vật, màu sắc, trái cây. Có 6 kiểu bài: dịch câu, chọn đáp án, điền từ, xếp câu, nghe rồi xếp câu, nghe và chép lại. Kho bài có hơn 28.000 câu."
+        },
+        {
+          "title": "Bài làm được chấm như thế nào?",
+          "text": "Mỗi câu được chấm ngay sau khi bạn trả lời. Ứng dụng cho biết đúng hay sai, sai ở đâu, vì sao, kèm câu đã sửa, từ vựng, cấu trúc ngữ pháp và các cách diễn đạt khác cũng đúng. Khi bí, bạn mở gợi ý theo ba mức: từ vựng, cấu trúc câu, rồi chữ cái đầu."
+        },
+        {
+          "title": "Có luyện nghe và phát âm mẫu không?",
+          "text": "Có. Trang Luyện nghe đọc liền từng câu theo chủ đề, từ vựng kèm hình, đoạn văn hay hội thoại, chữ sáng lên theo giọng đọc như karaoke, có đọc chậm, đọc hai lần và nói theo (shadowing). Mỗi câu trong bài đều có nút nghe đọc mẫu; hai kiểu bài nghe rồi xếp câu, nghe rồi chép lại; trò chơi Nghe nhanh đoán từ luyện phản xạ nghe."
+        },
+        {
+          "title": "Danh hiệu và điểm kinh nghiệm là gì?",
+          "text": "Mọi việc học trong ứng dụng đều cho điểm kinh nghiệm (XP): câu trả lời đúng, thẻ từ vựng, trò chơi, luyện nghe, ngày có học và nhiệm vụ mỗi ngày. Điểm đưa bạn lên 12 danh hiệu, mỗi danh hiệu ba bậc, từ Mầm non tới Huyền thoại Một Chút English; các danh hiệu cao cần thêm trình độ đã chứng minh (A2 tới C1). Bảng xếp hạng tuần, tháng xếp theo điểm kinh nghiệm. Mỗi câu chỉ tính một lần mỗi ngày và mỗi loại có mức tối đa trong ngày, nên điểm luôn công bằng."
+        },
+        {
+          "title": "Có những trò chơi nào?",
+          "text": "Có 14 trò chơi ôn từ vựng: Leo thang 15 câu, Ghép cặp, Xếp chữ, Bóng bay từ vựng, Nghe nhanh đoán từ, Đoán từ bí ẩn, Đua 60 giây, Cứu chú vẹt, Ô chữ mini, Giải mã ô chữ, và hai trò cho bé chưa biết đọc: Nghe và chạm hình, Bảng chữ cái ABC. Mỗi ngày có thêm “Từ của ngày” giống nhau cho mọi người, và bảng xếp hạng theo tuần."
+        },
+        {
+          "title": "Trẻ em có dùng được không?",
+          "text": "Được. Bé mầm non 3–6 tuổi, chưa biết đọc, dùng Chế độ cho bé, bật trong Hồ sơ: bé có trang riêng nút to, trò Nghe và chạm hình, Bảng chữ cái ABC, video từ vựng đọc chậm, sổ sticker phần thưởng, và chỉ còn các chủ đề hợp với bé. Bạn bè, bảng xếp hạng được ẩn; bố mẹ đặt giờ học mỗi ngày, muốn tắt phải trả lời một phép nhân. Bé tiểu học (từ lớp 1) học ở chế độ bình thường, cấp độ A1–A2, có 9 chủ đề câu Dành cho bé. Trẻ dưới 13 tuổi nên dùng dưới sự đồng ý và giám sát của cha mẹ."
+        },
+        {
+          "title": "Dùng trên điện thoại được không? Có cần cài đặt không?",
+          "text": "Không cần cài đặt. Ứng dụng chạy trên trình duyệt của điện thoại, máy tính bảng và máy tính; kết quả học đi theo tài khoản nên bạn học tiếp trên thiết bị nào cũng được."
+        }
+      ],
+      "links": []
+    }
+  ],
+  "heroIntro": "Miễn phí · Mọi lứa tuổi · Không cần cài đặt",
+  "highlights": [
+    "Luyện dịch câu mẫu",
+    "7.564 mục từ Anh–Việt",
+    "123 chủ đề từ vựng",
+    "Bài tập có đáp án",
+    "Ngữ pháp A1–C1"
+  ],
+  "stats": [
+    {
+      "label": "cấp độ A1 → C1",
+      "value": "5"
+    },
+    {
+      "label": "chủ đề từ vựng",
+      "value": "123"
+    },
+    {
+      "label": "mục từ Anh–Việt",
+      "value": "7.564"
+    },
+    {
+      "label": "trang nội dung",
+      "value": "1.242"
+    },
+    {
+      "label": "hướng dẫn trò chơi",
+      "value": "18"
+    }
+  ],
+  "heroDescription": "Một Chút English giúp bạn học tiếng Anh mọi lúc, mọi nơi, hoàn toàn miễn phí, từ A1 đến C1: đọc một câu tiếng Việt, viết lại bằng tiếng Anh, nhận kết quả và lời giải thích ngay lập tức."
+}

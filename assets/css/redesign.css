@@ -40,3 +40,35 @@ html:has(body.redesign){scroll-padding-top:calc(var(--header-offset,90px) + 16px
 .redesign .save-status{position:static}
 .redesign .nav.open{max-height:calc(100dvh - var(--header-offset,90px));overflow-y:auto}
 .redesign #main-content:focus{outline:none}
+
+/* Shared spacing for the catalog and account/learning layouts. */
+.redesign {
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 12px;
+    --space-lg: 16px;
+    --space-xl: 24px;
+    --page-gutter: clamp(16px, 2.6vw, 32px);
+    --page-space: clamp(20px, 3vw, 40px);
+    --section-space: clamp(28px, 4.5vw, 52px);
+    --panel-space: clamp(16px, 2.1vw, 24px);
+}
+
+.redesign:not(.catalog-shell) .page { padding-bottom: var(--page-space); }
+.redesign:not(.catalog-shell) .page-heading {
+    padding-block: var(--page-space);
+    margin-bottom: var(--page-space);
+}
+.redesign:not(.catalog-shell) .page .panel {
+    padding: var(--panel-space);
+    margin-bottom: var(--space-xl);
+}
+.redesign:not(.catalog-shell) .site-footer { margin-top: 0; }
+.redesign:not(.catalog-shell) .site-footer > .footer-inner {
+    gap: var(--page-space);
+    padding-block: var(--page-space);
+}
+.redesign .auth-form { gap: var(--space-sm); }
+.redesign .auth-form label { margin-top: var(--space-sm); }
+.redesign .auth-form label:first-of-type { margin-top: 0; }
+.redesign .auth-form .button { margin-top: var(--space-sm); }

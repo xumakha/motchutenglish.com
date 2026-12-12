@@ -343,8 +343,13 @@ final class Product {
         }
         if($type==='health'){try{db()->query('SELECT 1');http_response_code(200);echo 'ok';}catch(Throwable $e){http_response_code(503);echo 'unavailable';}exit;}
         if($type==='robots.txt'){header('Content-Type: text/plain');echo "User-agent: *\nDisallow: /admin\nDisallow: /api/\nSitemap: ".Identity::base()."/sitemap.xml\n";exit;}
-        header('Content-Type: application/xml; charset=utf-8');$urls=['/','/lo-trinh','/tu-vung','/kien-thuc','/gioi-thieu'];foreach(Content::paths() as $p)$urls[]='/lo-trinh/'.$p['slug'];foreach(Content::lessons() as $l)$urls[]='/bai-hoc/'.$l['slug'];foreach(mce_all("SELECT slug FROM mce_articles WHERE status='published'") as $a)$urls[]='/kien-thuc/'.$a['slug'];
-        foreach(mce_all("SELECT slug,topic FROM mce_vocabulary WHERE status='published'") as $word){$urls[]='/tu-vung/'.$word['slug'];}foreach(mce_all("SELECT DISTINCT s.slug FROM mce_vocabulary_sets s JOIN mce_vocabulary_set_items i ON i.set_id=s.id JOIN mce_vocabulary v ON v.id=i.sense_id WHERE s.status='published' AND v.status='published'") as $set)$urls[]='/tu-vung/chu-de/'.$set['slug'];$urls=array_values(array_unique($urls));
+        header('Content-Type: application/xml; charset=utf-8');
+        $urls = array_merge(
+            ['/', '/dieu-khoan', '/bao-mat'],
+            array_keys(Home::spagePages()),
+            array_map(static fn(string $letter): string => '/tu-dien/chu/'.$letter, range('a', 'z')),
+            array_map(static fn(string $slug): string => '/tu-dien/'.$slug, array_keys(Home::dictionaryWords()))
+        );
         echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';foreach($urls as $u)echo '<url><loc>'.h(Identity::base().$u).'</loc></url>';echo '</urlset>';exit;
     }
 }

@@ -1,3 +1,117 @@
+# Theo dõi triển khai SPEC V1.0 mới
+
+Cập nhật: 22/10/2026 (Asia/Ho_Chi_Minh).
+
+Đây là file theo dõi tiến độ duy nhất. Git đang theo dõi tên `docs/progress.md`; giữ tên này để không phá link hiện có hoặc tạo hai file chỉ khác chữ hoa/thường. Trên filesystem macOS hiện tại, `docs/PROGRESS.md` truy cập cùng file. Dùng tên lowercase trong link để tương thích Linux.
+
+Kế hoạch, phụ thuộc và tiêu chí: [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md).
+
+## Trạng thái task
+
+- [x] T01 - Thiết lập kế hoạch và sổ tiến độ.
+- [x] T02 - Ma trận SPEC mới → code/test hiện có (khảo sát tĩnh).
+- [x] T03 - Kiểm tra backup/staging/rollback (chỉ đọc).
+- [x] T04 - Mapping URL theo routes và kế hoạch 301/canonical.
+- [x] T05 - Thiết kế dữ liệu mở rộng và tương thích phiên bản.
+- [x] T06 - Migration lesson–unit và kiểm thử DB fixture riêng.
+- Đang thực hiện: không có.
+- Chưa triển khai: T07–T42; các nhóm lớn phải được tách task con trước khi xin duyệt.
+- Task tiếp theo đề xuất: T07.1 - Đồng bộ writer primary membership; phân tích phạm vi trước duyệt.
+- Chờ người dùng duyệt task tiếp theo; không tự chuyển task.
+
+## Nhật ký T06
+
+- Trạng thái: Hoàn thành migration và kiểm thử trên database test riêng; chưa áp dụng DB ứng dụng/production.
+- Thêm mce_lesson_units: PK(unit_id,lesson_id), hai index đọc theo lesson/thứ tự, FK RESTRICT. Backfill sort_order/required từ lesson; kiểm orphan trước DDL; chạy lặp không ghi đè membership đã chỉnh.
+- Files thay đổi: `database/migrations/20261022_lesson_units.php`, `tests/lesson_units_migration.php`, `docs/IMPLEMENTATION_PLAN.md`, `docs/progress.md`. Bốn file cần thiết gồm migration, regression test và hai tài liệu tiến độ bắt buộc.
+- Kiểm tra: PHP lint cả hai file PASS; MariaDB local integration PASS cho backfill, repeat, shared membership, nguồn nguyên trạng, FK và orphan rejection. Fixture mới `mce_membership_test_1020cc79f487` được giữ lại; không ghi credentials vào file.
+- Điều kiện T03: runner chỉ cho local host, tự tạo DB test tên ngẫu nhiên, không USE DB cấu hình ứng dụng. Không cần backup DB ứng dụng vì không chạm DB đó; chưa chứng minh restore/staging/production.
+- Giới hạn: runner kiểm migration trực tiếp trên schema thật và fixture nhỏ; chưa kiểm tải lớn/concurrent migration. Bảng chưa được runtime đọc/ghi, writer cũ vẫn hoạt động; không áp dụng migration trên DB ứng dụng tự động.
+- Quyết định: deployment migration cần một runner tại một thời điểm; không chạy đồng thời backfill và thay primary placement. Không DROP hoặc sửa dữ liệu nguồn.
+- Task đề xuất: T07.1 - khảo sát/chốt writer primary membership trước triển khai; T07.2 reader/fallback và T07.3 regression sau đó, duyệt riêng.
+
+## Nhật ký T05
+
+- Trạng thái: Hoàn thành thiết kế; chưa tạo/chạy migration.
+- Báo cáo: [DATA_EXTENSION_DESIGN.md](DATA_EXTENSION_DESIGN.md).
+- Đã thiết kế membership nhiều–nhiều, question/exercise versions, Grammar/vocabulary, identity/upsert và rollback additive.
+- Quyết định quan trọng: giữ version JSON và attempt cũ; mce_items.exercise_id là ID câu cũ, không FK sang bộ exercise mới. Published exercise pin question version; primary unit cũ giữ tương thích trong thời gian chuyển đổi.
+- Files thay đổi: `docs/DATA_EXTENSION_DESIGN.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/progress.md`.
+- Kiểm tra tài liệu/link/diff; không sửa code, DB hoặc chạy test ứng dụng.
+- Còn mở: DDL chi tiết và standalone exercise adapter phải chốt khi task tương ứng được duyệt; T07/T16 cần chia nhỏ trước triển khai.
+- Task tiếp theo: T06 trên DB test riêng sau kiểm điều kiện T03; dừng chờ duyệt.
+
+## Nhật ký T04
+
+- Trạng thái: Hoàn thành thiết kế theo source; chưa áp dụng URL/redirect.
+- Báo cáo: [URL_MIGRATION_PLAN.md](URL_MIGRATION_PLAN.md), mapping routes, legacy giữ lại, canonical/301, query/method policy và checklist inventory.
+- Quyết định: chỉ redirect khi nội dung tương đương; không gộp courses/articles legacy vào learning-paths/Grammar tự động. Router hiện redirect không phân biệt method nên phải xử lý POST tương thích trước cutover.
+- Files thay đổi: `docs/URL_MIGRATION_PLAN.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/progress.md`.
+- Kiểm tra: link nội bộ, diff và lịch sử tiến độ; không chạy HTTP test, DB hoặc crawl production.
+- Còn thiếu: inventory slug/URL index thực tế, xác nhận collision và kiểm chuyển đổi trên staging.
+- Task kế tiếp: T05; dừng chờ duyệt.
+
+## Nhật ký T03
+
+- Trạng thái: Hoàn thành khảo sát chỉ đọc; chưa nghiệm thu backup/staging/rollback thực tế.
+- Báo cáo: [BACKUP_STAGING_ROLLBACK_AUDIT.md](BACKUP_STAGING_ROLLBACK_AUDIT.md).
+- Đã đối chiếu SQL/media backup, restore/drill tests, migration runner, retention, Docker/Compose, CI và private-path protection; lập checklist trước migration và staging/production, cùng runbook rollback đề xuất.
+- Kết quả chính: có restore vào đích mới, nhưng SQL/media chưa có snapshot/manifest chung; migration có thể áp dụng một phần và không có down runner; cron/worker, HTTPS và off-host backup cần hạ tầng riêng. Docker không có trong PATH; có binary client XAMPP nhưng chưa kiểm quyền/phiên bản server.
+- Files thay đổi: `docs/BACKUP_STAGING_ROLLBACK_AUDIT.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/progress.md`.
+- Kiểm tra: links/tham chiếu, diff và bảo toàn lịch sử. Chỉ đọc phiên bản PHP/Python và kiểm binary có mặt; không truy vấn DB, chạy backup/restore/test tích hợp, migration, server hoặc deploy.
+- Rủi ro còn lại: cổng an toàn migration có dữ liệu chưa được chứng minh; cần drill riêng trên DB test. Không suy diễn CI/config có sẵn thành staging đã hoạt động.
+- Quyết định: giữ rollback additive/code tương thích hoặc restore sang đích mới; không tự DROP/down migration. T03.1–T03.5 là đề xuất chưa duyệt.
+- Task tiếp theo: T04 (tài liệu mapping URL); dừng chờ duyệt.
+
+## Nhật ký T02
+
+- Trạng thái: Hoàn thành khảo sát tĩnh; chưa nghiệm thu chức năng mới.
+- Báo cáo: [SPEC_V1_GAP_ANALYSIS.md](SPEC_V1_GAP_ANALYSIS.md), bao phủ các nhóm yêu cầu trong 18 mục SPEC; có code/test tham chiếu và giới hạn bằng chứng.
+- Khác biệt chính: schema import/upsert, question bank/version độc lập, lesson nhiều unit, URL tiếng Anh, guest học bị giới hạn preview, rich blocks/Grammar, XP cấu hình và các module chưa có.
+- Đã đề xuất task con CMS/SEO/nghiệm thu; chưa duyệt và chưa triển khai. Các nhóm còn lớn phải chia tiếp khi đến lượt.
+- Files thay đổi: `docs/SPEC_V1_GAP_ANALYSIS.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/progress.md`.
+- Kiểm tra: diff tài liệu, link nội bộ và ID/phụ thuộc tham chiếu; không chạy test ứng dụng/build, không truy vấn DB hoặc migration trong T02.
+- Rủi ro: kết luận dựa trên source đã khảo sát; nội dung thực, staging, SEO index và kết quả runtime chưa xác minh. Không dùng artifacts cũ như kiểm thử mới.
+- Task đề xuất tiếp theo: T03; dừng chờ duyệt.
+
+## Nhật ký T01
+
+- Trạng thái: Hoàn thành.
+- Đã tạo backlog có phạm vi, phụ thuộc, tiêu chí và cách kiểm tra.
+- Files thay đổi: `docs/IMPLEMENTATION_PLAN.md`, `docs/progress.md`.
+- Kiểm tra: link tài liệu nội bộ, đủ ID T01–T42, lịch sử bên dưới được giữ nguyên và diff chỉ gồm hai file tài liệu.
+- Không chạy test ứng dụng/build/migration trong T01 vì chỉ thay đổi tài liệu.
+
+## Baseline và quyết định kỹ thuật
+
+- Nguồn yêu cầu cho backlog mới là SPEC V1.0 đính kèm trong hội thoại ngày 22/10/2026. `docs/specification.md` là bản khác; chưa sửa hoặc dùng nó thay SPEC mới.
+- Giữ PHP MVC/PDO/MariaDB và HTML SSR; Next.js trong `legacy/nextjs` không phải runtime chính.
+- Tái sử dụng Content/Assessment/Study/Review/Motivation, auth, CMS, queue, SEO và test hiện có.
+- Giữ ID/version/attempt cũ; mở rộng schema bằng migration additive sau khi được duyệt. Không đổi production trong task local.
+- URL mới dùng tiếng Anh; phải có mapping/301 trước khi chuyển URL cũ.
+- Nhập JSON phải giữ tương thích định dạng cũ, mặc định draft, không tự publish.
+- Không đánh dấu đạt SPEC mới chỉ vì module tương tự đã tồn tại.
+
+## Công việc local đã thực hiện trước T01
+
+Theo yêu cầu riêng trong hội thoại, đã tạo DB local `motchutenglish` bằng script `database/setup-local.php`, sau khi xác nhận DB không có bảng. `database/check.php` đã PASS kiểm kết nối/schema bằng thông tin kết nối local được truyền qua biến môi trường của lệnh. Không sửa file cấu hình, không seed nội dung hoặc tạo admin trong bước này. Đây không phải migration T06 hoặc nghiệm thu production.
+
+## Rủi ro và phần chưa xác minh
+
+- Import hiện tại khác envelope mới và chưa có upsert nội dung theo SPEC.
+- Lesson hiện gắn một unit; question bank độc lập và quan hệ nhiều–nhiều cần thiết kế trước khi mở rộng.
+- URL chính còn tiếng Việt; chưa kiểm URL được index hoặc production.
+- Bằng chứng test/audit bên dưới thuộc lịch sử và SPEC trước; chưa chạy lại trong T01. Số lượng nội dung cũ không mô tả DB local vừa tạo.
+- Staging, SMTP, quyền audio, backup ngoài máy, hiệu năng mục tiêu và nghiệm thu accessibility còn cần xác minh theo từng task.
+
+## Quy tắc cập nhật sau mỗi task được duyệt
+
+Ghi ID/tên, trạng thái, việc đã làm, files đã sửa, kiểm tra và kết quả thực tế, rủi ro còn lại, quyết định kỹ thuật và task kế tiếp. Task chưa kiểm chứng không ghi hoàn thành. Sau báo cáo phải dừng chờ duyệt.
+
+---
+
+## Lịch sử trước backlog SPEC mới (giữ nguyên)
+
 # Tiến độ — 22/10/2026
 
 Đã cập nhật đến A14, A02 local và renderer flashcard trong lesson. Chưa hoàn tất toàn bộ spec hoặc nghiệm thu ra mắt. Đối chiếu chi tiết tại [traceability](spec-traceability.md) và [audit cùng các phần cập nhật](spec-audit-2026-10-21.md).

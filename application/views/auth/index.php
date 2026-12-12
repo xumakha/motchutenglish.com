@@ -17,9 +17,12 @@ if ($page === 'account' && current_user()): $user = current_user();
         <?php if ($register): ?><label for="password_confirm">Nhập lại mật khẩu</label><input id="password_confirm" name="password_confirm" type="password" autocomplete="new-password" minlength="8" required><?php endif ?>
         <button class="button" type="submit"><?=$register?'Đăng ký':'Đăng nhập'?></button>
     </form>
-    <p class="auth-switch"><?=$register?'Đã có tài khoản?':'Chưa có tài khoản?'?> <?php linkTo($register?'login':'register', $register?'Đăng nhập':'Đăng ký', 'text-link'); ?></p>
+    <p class="auth-switch"><?=$register?'Đã có tài khoản?':'Chưa có tài khoản?'?> <?php linkTo($register?'login':'register', $register?'Đăng nhập':'Đăng ký', 'button secondary'); ?></p>
     <?php endif ?>
     </section>
 <?php endif ?>
 
-<p><a href="/quen-mat-khau">Quên mật khẩu?</a> - <a href="/tai-khoan">Cài đặt và quyền riêng tư</a></p>
+<nav class="section-links" aria-label="Hỗ trợ tài khoản">
+    <a class="button secondary" href="/quen-mat-khau">Quên mật khẩu?</a>
+    <a class="button secondary" href="/tai-khoan">Cài đặt và quyền riêng tư</a>
+</nav>

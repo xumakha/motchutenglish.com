@@ -1,9 +1,151 @@
 <?php
 declare(strict_types=1);
+
 final class Home
 {
-public function index(): array {
-    try {$paths=Content::paths();$lessons=Content::lessons();}catch(Throwable $e){$paths=[];$lessons=[];}
-    return ['view'=>'home/product','title'=>'Học một chút, tiến bộ mỗi ngày','publicPaths'=>$paths,'sampleLessons'=>array_slice(array_values(array_filter($lessons,fn($l)=>!empty(mce_decode($l['document'])['preview']))),0,2)];
-}
+    public function index(): array
+    {
+        return [
+            'view' => 'spage/home',
+            'standalone' => true,
+            'trialUrl' => '/luyen-dich-cau-tieng-anh#hoc-thu',
+        ];
+    }
+
+    public static function spagePages(): array
+    {
+        static $pages;
+        return $pages ??= json_decode(
+            file_get_contents(APP_PATH.'/views/spage/library/index.json'),
+            true,
+            flags: JSON_THROW_ON_ERROR
+        );
+    }
+
+    public static function spageLink(string $path): string
+    {
+        return match ($path) {
+            '/', '/tu-vung', '/gioi-thieu', '/lien-he', '/login' => $path,
+            '/privacy' => '/bao-mat',
+            '/terms' => '/dieu-khoan',
+            default => isset(self::spagePages()[$path]) || !str_starts_with($path, '/')
+                ? $path
+                : 'https://spage.vn'.$path,
+        };
+    }
+
+    public function library(string $path): array
+    {
+        $page = self::spagePages()['/'.$path] ?? null;
+        if ($path === 'tu-dien' || str_starts_with($path, 'tu-dien/')) {
+            return $this->dictionary($path);
+        }
+        if ($page === null) {
+            if (str_starts_with($path, 'tu-vung/')) {
+                $wordSlug = substr($path, strlen('tu-vung/'));
+                if (isset(self::dictionaryWords()[$wordSlug])) {
+                    header('Location: /tu-dien/'.$wordSlug, true, 301);
+                    exit;
+                }
+            }
+            return not_found();
+        }
+
+        $pageNumber = filter_var($_GET['trang'] ?? 1, FILTER_VALIDATE_INT);
+        if ($pageNumber > 1 && ($path === 'bai-viet' || str_starts_with($path, 'bai-viet/chu-de/'))) {
+            $catalog = json_decode(
+                file_get_contents(APP_PATH.'/views/spage/library/articles.json'),
+                true,
+                flags: JSON_THROW_ON_ERROR
+            );
+            $articles = $catalog['/'.$path] ?? [];
+            $pageCount = (int) ceil(count($articles) / 24);
+            if ($pageNumber > $pageCount) {
+                return not_found();
+            }
+
+            return [
+                'view' => 'spage/articles', 'standalone' => true, 'path' => '/'.$path, 'page' => $page,
+                'articles' => array_slice($articles, ($pageNumber - 1) * 24, 24),
+                'pageNumber' => $pageNumber, 'pageCount' => $pageCount,
+            ];
+        }
+
+        return ['view' => 'spage/library', 'standalone' => true, 'path' => '/'.$path, 'page' => $page];
+    }
+
+    public static function dictionaryWords(): array
+    {
+        static $words;
+        return $words ??= json_decode(
+            file_get_contents(APP_PATH.'/views/spage/library/dictionary.json'),
+            true,
+            flags: JSON_THROW_ON_ERROR
+        );
+    }
+
+    private function dictionary(string $path): array
+    {
+        $words = self::dictionaryWords();
+        $query = $_GET['q'] ?? '';
+        $query = is_string($query) ? trim(mb_substr($query, 0, 80)) : '';
+        $letter = '';
+        $word = null;
+
+        if (preg_match('#^tu-dien/chu/([a-z])$#', $path, $parts)) {
+            $letter = $parts[1];
+        } elseif ($path !== 'tu-dien') {
+            $word = $words[substr($path, strlen('tu-dien/'))] ?? null;
+            if ($word === null) {
+                return not_found();
+            }
+        }
+
+        if ($word === null) {
+            $words = array_filter(
+                $words,
+                static fn(array $entry): bool => ($letter === '' || strtolower($entry[0][0]) === $letter)
+                    && ($query === '' || mb_stripos($entry[0].' '.$entry[1], $query) !== false)
+            );
+        }
+
+        $perPage = 100;
+        $pageCount = max(1, (int) ceil(count($words) / $perPage));
+        $page = filter_var($_GET['trang'] ?? 1, FILTER_VALIDATE_INT);
+        $page = max(1, min($pageCount, $page ?: 1));
+
+        return [
+            'view' => 'spage/dictionary',
+            'standalone' => true,
+            'path' => '/'.$path,
+            'words' => $word === null ? array_slice($words, ($page - 1) * $perPage, $perPage, true) : [],
+            'pageNumber' => $page,
+            'pageCount' => $pageCount,
+            'word' => $word,
+            'letter' => $letter,
+            'query' => $query,
+        ];
+    }
+
+    public function redirectOldPublicPage(string $section, string $slug = ''): never
+    {
+        $destination = match ($section) {
+            'lo-trinh', 'courses' => '/lo-trinh-hoc-tieng-anh-tu-con-so-0',
+            'kien-thuc' => isset(self::spagePages()['/bai-viet/'.$slug]) ? '/bai-viet/'.$slug : '/bai-viet',
+            'listening' => '/luyen-nghe-tieng-anh',
+            'placement', 'kiem-tra-dau-vao' => '/kiem-tra-trinh-do-tieng-anh',
+            'toeic' => '/bai-tap-tieng-anh',
+            'chu-de' => isset(self::spagePages()['/tu-vung/'.$slug]) ? '/tu-vung/'.$slug : '/tu-vung',
+            'privacy' => '/bao-mat',
+            'terms' => '/dieu-khoan',
+        };
+        header('Location: '.$destination, true, 301);
+        exit;
+    }
+
+    public function redirectPreview(): never
+    {
+        header('Location: /', true, 301);
+        exit;
+    }
 }

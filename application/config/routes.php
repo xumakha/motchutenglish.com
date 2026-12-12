@@ -1,5 +1,14 @@
 <?php
 // Only these route patterns can select controllers. User input is never a filename.
+$librarySections = array_unique(array_map(
+    static fn(string $path): string => explode('/', ltrim($path, '/'))[0],
+    array_keys(Home::spagePages())
+));
+$libraryPattern = '#^((?:'.implode('|', array_map(
+    static fn(string $section): string => preg_quote($section, '#'),
+    $librarySections
+)).')(?:/[a-z0-9-]+)*)$#';
+
 return [
     '#^api/v1/(.+)$#' => [Product::class, 'api'],
     '#^(sitemap\.xml|robots\.txt|theme\.css|health)$#' => [Product::class, 'sitemap'],
@@ -8,19 +17,17 @@ return [
     '#^du-lieu/export-file/([a-f0-9]{32})$#' => [Product::class, 'exportFile'],
     '#^(admin/lesson-preview/[0-9]+)$#' => [Product::class, 'page'],
     '#^(admin/(?:paths|units|lessons|questions|vocabulary|vocabulary-sets|articles|media|imports|reports|users|settings|audit|operations))$#' => [Product::class, 'page'],
-    '#^(hoc/luot/[a-f0-9]{32}|hoc|lo-trinh(?:/[a-z0-9-]+)?|bai-hoc/[a-z0-9-]+|tu-vung(?:/(?:chu-de/)?[a-z0-9-]+)?|kien-thuc(?:/[a-z0-9-]+)?|chien-dich/[a-z0-9-]+|tim-kiem|bat-dau|kiem-tra-dau-vao|on-tap|so-tu-vung|tien-do|tai-khoan|reward-shop|quen-mat-khau|dat-lai-mat-khau|xac-minh-email|huy-nhac-hoc|gioi-thieu|lien-he|dieu-khoan|bao-mat)$#' => [Product::class, 'page'],
+    '#^(lo-trinh|courses|kien-thuc|listening|placement|kiem-tra-dau-vao|toeic)(?:/([a-z0-9-]+)(?:/[a-z0-9-]+)*)?$#' => [Home::class, 'redirectOldPublicPage'],
+    '#^(privacy|terms)$#' => [Home::class, 'redirectOldPublicPage'],
+    '#^tu-vung/(chu-de)/([a-z0-9-]+)$#' => [Home::class, 'redirectOldPublicPage'],
+    $libraryPattern => [Home::class, 'library'],
+    '#^(hoc/luot/[a-f0-9]{32}|hoc|bai-hoc/[a-z0-9-]+|chien-dich/[a-z0-9-]+|tim-kiem|bat-dau|on-tap|so-tu-vung|tien-do|tai-khoan|reward-shop|quen-mat-khau|dat-lai-mat-khau|xac-minh-email|huy-nhac-hoc|dieu-khoan|bao-mat)$#' => [Product::class, 'page'],
     '#^admin/preview/([0-9]+)$#' => [Learning::class, 'preview'],
     '#^(hoc|admin)$#' => [Learning::class, 'index'],
     '#^hoc/bai/([0-9]+)$#' => [Learning::class, 'start'],
     '#^ket-qua/([a-f0-9]{32})$#' => [Learning::class, 'attempt'],
+    '#^spage-preview$#' => [Home::class, 'redirectPreview'],
     '#^$#' => [Home::class, 'index'],
-    '#^courses$#' => [Courses::class, 'index'],
-    '#^courses/([a-z0-9-]+)$#' => [Courses::class, 'show'],
-    '#^courses/([a-z0-9-]+)/([a-z0-9-]+)$#' => [Courses::class, 'lesson'],
-    '#^listening$#' => [Listening::class, 'index'],
-    '#^listening/([a-z0-9-]+)$#' => [Listening::class, 'show'],
-    '#^toeic$#' => [Pages::class, 'toeic'],
-    '#^placement$#' => [Pages::class, 'placement'],
     '#^dashboard$#' => [Pages::class, 'dashboard'],
     '#^(login|register|account|logout)$#' => [Auth::class, 'index'],
 ];
