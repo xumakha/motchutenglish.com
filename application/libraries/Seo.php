@@ -26,6 +26,8 @@ final class Seo {
     public static function metadata(string $page,string $title,?string $description): array {
         $path='/'.trim($page,'/');$fallback=['title'=>$title,'description'=>$description??'Học tiếng Anh từng bước nhỏ, có giải thích và lịch ôn rõ ràng.'];
         if(http_response_code()>=400||!self::publicPath($path))return $fallback;
+        $config=app_config();
+        if(empty($config['db_name'])||empty($config['db_user']))return $fallback;
         $row=null;
         foreach(['lo-trinh'=>'paths','tu-vung/chu-de'=>'vocabulary_sets','tu-vung'=>'vocabulary','kien-thuc'=>'articles'] as $prefix=>$kind){
             if(preg_match('#^/'.preg_quote($prefix,'#').'/([a-z0-9-]+)$#D',$path,$m)){$row=mce_one("SELECT seo_title AS title,seo_description AS description".($kind==='vocabulary'?',lemma AS fallback_title':'')." FROM mce_".$kind." WHERE slug=? AND status='published'",[$m[1]]);if(!empty($row['fallback_title']))$fallback['title']=$row['fallback_title'];break;}

@@ -28,6 +28,113 @@
 .library-content .align-center { align-items: center; }
 .library-content .grid:is(ul, ol) { list-style: none; padding: 0; }
 .library-content .grid > li { margin: 0; }
+.library-content :is(li, div, section, article, p).rounded:is(.white, .yellow, .blue, .purple):not(.panel, .overflow, :has(> details:only-child)) {
+    padding: var(--space-md);
+}
+.library-content :is(div, li, section).rounded + :is(div, li, section, p):not(.grid > li, .wrap > li),
+.library-content :is(h2, h3, p, .overflow) + :is(.rounded, .overflow, div, table, p),
+.library-content div + p.rounded {
+    margin-block-start: var(--space-md);
+}
+.library-content .grid > li > a > .bold:not(.small),
+.library-content span > span.bold:has(+ .subtle) {
+    display: block;
+    line-height: 1.45;
+}
+.library-content span > .bold + span.subtle,
+.library-content .grid .bold + span.subtle,
+.library-content .grid span.subtle + .small {
+    display: block;
+    margin: 6px 0 0;
+}
+.library-content span.subtle:not(.bold) { font-weight: 400; }
+.library-content a.grid.panel > span { margin-inline: 0; }
+.library-content a.grid.panel > span > .bold:not(.small) { font-size: 1.25rem; }
+.library-content .grid .align-center.small.bold:has(> span),
+.library-content div.center:has(> span.bold + span.bold),
+.library-content figcaption.align-center { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.library-content article > a.rounded:has(+ a.rounded),
+.library-content article > a.rounded + a.rounded,
+.library-content section.center > a.bold + a.bold {
+    display: block;
+    margin-top: var(--space-sm);
+    padding: var(--space-sm);
+}
+.library-content :is(li, td, span) > .bold + .small:not(.bold),
+.library-content span.small + .small.subtle {
+    display: block;
+    margin-block-start: var(--space-xs);
+}
+.library-content h3.wrap > span { font: 500 1rem/1.6 "Be Vietnam Pro", sans-serif; color: var(--muted); }
+.library-content h3.wrap { align-items: baseline; }
+
+/* Keep bilingual examples together, with a separate line for the translation. */
+.library-content p:is(.subtle, .small) > span[lang="en"] {
+    display: block;
+    margin-block: var(--space-xs);
+    color: var(--ink);
+    font-weight: 500;
+}
+.library-content p:not(.subtle, .small) > span:not([lang]) + span[lang="en"],
+.library-content li > span:is(.small, .align-center.bold) + span,
+.library-content div > .small.bold.subtle + .small.bold,
+.library-content span > .small.bold.subtle + .bold {
+    margin-inline-start: .4em;
+}
+.library-content ol:has(> li > p:first-child > span:first-child + span[lang="en"]),
+.library-content #recap-heading + ul {
+    list-style: none;
+    padding-inline-start: 0;
+}
+.library-content nav.align-center,
+.library-content nav.overflow:has(> a) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+.library-content nav.align-center { justify-content: center; }
+
+/* Rows in the keyboard illustration */
+.library-content .overflow div:has(> span.panel + span.panel) {
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    padding-block: 2px;
+}
+.catalog-shell .library-content .overflow div > span.panel.small {
+    display: grid;
+    place-items: center;
+    width: min(9%, 44px);
+    aspect-ratio: 1;
+    padding: 0;
+    margin: 0;
+    border-width: 1px;
+    border-radius: 6px;
+    box-shadow: none;
+}
+.catalog-shell .library-content .overflow div > span.panel.small.yellow { background: #fff4d9; }
+.catalog-shell .library-content .overflow div > span.panel.small.blue { background: var(--soft-blue); }
+.catalog-shell .library-content .overflow div > span.panel.small.purple { background: #f0eaff; }
+.catalog-shell .library-content .overflow div > span.panel.small:only-child {
+    width: min(70%, 300px);
+    aspect-ratio: auto;
+    margin: var(--space-xs) auto;
+    padding: var(--space-xs);
+}
+.library-content .overflow:has(span.panel.small) > ul.grid {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    padding: var(--space-md);
+    gap: var(--space-xs);
+}
+.library-content .grid > li > .align-center.bold:has(+ .small.subtle) {
+    display: flex;
+    gap: var(--space-xs);
+}
+.library-content :is(li, a):has(> span:first-child > img:only-child):has(> span:nth-child(2) > .bold) {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+}
 .library-content .grid > li > a, .library-content li > a.panel { display: block; height: 100%; }
 .library-content img { height: auto; object-fit: contain; }
 .library-content img[src$=".svg"] { display: inline-block; width: 1.35em; max-height: 1.35em; vertical-align: -.25em; }
@@ -36,16 +143,16 @@
 .library-content summary { cursor: pointer; font-weight: 900; }
 .library-content details[open] > summary { margin-bottom: var(--space-md); }
 .library-content table { border-collapse: collapse; width: 100%; background: white; }
-.library-content th, .library-content td { padding: 8px 10px; border: 1px solid var(--line); text-align: start; }
+.library-content th, .library-content td { padding: 8px 10px; border: 1px solid var(--line); text-align: start; overflow-wrap: normal; }
 .library-content th { background: var(--soft-blue); }
 .library-content .overflow, .library-content pre { max-width: 100%; overflow-x: auto; }
 .library-content .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .library-interaction { margin-bottom: var(--space-xl); }
 .library-interaction label { display: block; margin-bottom: var(--space-sm); font-weight: 850; }
 .library-interaction input { font: inherit; border: 1px solid #a8bad5; border-radius: 10px; padding: 10px 12px; max-width: 100%; }
-.library-interaction form { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); }
-.library-interaction form label { flex-basis: 100%; margin-bottom: 0; }
-.library-interaction form input { flex: 1 1 220px; min-width: 0; }
+:is(form.library-interaction, .library-interaction form) { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md); }
+:is(form.library-interaction, .library-interaction form) label { flex-basis: 100%; margin-bottom: 0; }
+:is(form.library-interaction, .library-interaction form) input { flex: 1 1 220px; min-width: 0; }
 .library-interaction output { margin-inline-start: var(--space-sm); }
 .library-interaction p:last-child { margin-bottom: 0; }
 .typing-word { color: var(--deep-blue); font-size: 1.75rem; font-weight: 900; }
@@ -89,6 +196,16 @@
     justify-content: start;
     text-align: start;
 }
+.catalog-shell .library-content details > ol > li > a.align-center.rounded.small {
+    display: flex;
+    padding: var(--space-sm) 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    overflow-wrap: break-word;
+}
+.library-content details > ol > li > a.align-center.rounded.small:hover { text-decoration: underline; }
+.library-content details > ol > li > a.align-center.rounded.small > .small { margin-left: auto; }
 .library-content li > a.align-center.small > :is(.bold, .small) { flex-shrink: 0; white-space: nowrap; }
 .library-content li > a.align-center.small > span:not(.bold, .small) { min-width: 0; }
 .library-content :is(.cards, .dictionary-entries) > li + li { margin-top: 0; }
