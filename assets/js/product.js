@@ -81,7 +81,7 @@
       status.textContent='Đã lưu lịch ôn mới.';card.hidden=true;
       const next=card.nextElementSibling;
       if(next?.classList.contains('review-card')) { next.hidden=false;next.querySelector('summary')?.focus(); }
-      else {status.textContent='Bạn đã hoàn thành lượt ôn này. Lịch mới đã được lưu.';const a=el('a','Về hôm nay','button');a.href='/hoc';status.append(a);}
+      else {status.textContent='Bạn đã hoàn thành lượt ôn này. Lịch mới đã được lưu.';const a=el('a','Về hôm nay','button');a.href='/tai-khoan/hom-nay';status.append(a);}
     } catch(error) {status.textContent=navigator.onLine?error.message:'Đang mất mạng. Lịch ôn chưa được lưu, hãy kết nối rồi thử lại.';group.querySelectorAll('button').forEach(b=>b.disabled=false);}
   }));
   const host=document.querySelector('#study-player');if(!host)return;
@@ -218,7 +218,7 @@
       if(host.dataset.account==='guest'){const a=el('a','Đăng ký để lưu bài học','button');a.href='/register';result.append(a,el('p','Sau đăng ký, vào Hôm nay và xác nhận chuyển bài học thử.'));}
       else result.append(el('p',state.mode==='preview'?'Kết quả xem trước không lưu tiến độ hoặc cấp thưởng.':'Tiến độ đã được ghi trên máy chủ. XP không đại diện trình độ tiếng Anh.'));
       if(state.suggestion){const suggestion=el('a','Xem lộ trình được gợi ý','button secondary');suggestion.href='/lo-trinh/'+encodeURIComponent(state.suggestion);result.append(el('p','Gợi ý từ bộ câu mẫu chưa hiệu chuẩn, không phải xếp hạng CEFR. Câu bỏ qua: '+state.skipped),suggestion);}
-      const back=el('a','Bài tiếp theo và ôn tập','button');back.href='/hoc';result.append(back);host.append(result);
+      const back=el('a','Bài tiếp theo và ôn tập','button');back.href='/tai-khoan/hom-nay';result.append(back);host.append(result);
     }
     const contents=el('details');contents.append(el('summary','Nội dung bài học'));state.blocks.forEach(b=>contents.append(renderBlock(b)));contents.open=state.status!=='finished';host.append(contents);
     if(state.items.length) {

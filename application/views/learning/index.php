@@ -1,6 +1,6 @@
 <?php heading($title,'Học một chút mỗi ngày, lưu tiến bộ cùng tài khoản của bạn.'); ?>
 <?php if ($error): ?><p role="alert"><?=h($error)?></p><?php else: ?>
-<nav class="audio-player"><a class="button" href="/hoc">Học hôm nay</a><?php if (in_array($role,['admin','editor'],true)): ?><a class="button" href="/admin">Quản trị nội dung</a><?php endif ?></nav>
+<nav class="audio-player"><a class="button" href="/tai-khoan/hom-nay">Học hôm nay</a><?php if (in_array($role,['admin','editor'],true)): ?><a class="button" href="/admin">Quản trị nội dung</a><?php endif ?></nav>
 <?php if ($section==='admin'): ?>
 <section class="panel green"><h2>Quản trị nội dung đầy đủ</h2><p>Mở CMS lộ trình, phiên bản bài học, từ vựng, báo lỗi và nhập/xuất. Biểu mẫu bên dưới được giữ để tương thích bài cũ.</p><a class="button" href="/admin/lessons">Mở CMS mới</a></section>
 <section class="panel"><h2><?=isset($draft)?'Sửa bài học nháp':'Tạo bài học nháp'?></h2><p>Bản đầu hỗ trợ nội dung văn bản và một câu trắc nghiệm. Bài đã xuất bản được giữ nguyên; tạo bài mới khi cần thay nội dung.</p>

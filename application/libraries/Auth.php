@@ -50,9 +50,9 @@ function auth_redirect(string $path): void
 function auth_next_path(): string
 {
     $next = (string) ($_POST['next'] ?? $_GET['next'] ?? '');
-    if ($next === '' || $next[0] !== '/' || str_starts_with($next, '//') || str_contains($next, '\\') || preg_match('/[\x00-\x1f\x7f]/', $next)) return '/hoc';
+    if ($next === '' || $next[0] !== '/' || str_starts_with($next, '//') || str_contains($next, '\\') || preg_match('/[\x00-\x1f\x7f]/', $next)) return '/tai-khoan/hom-nay';
     $path = (string) parse_url($next, PHP_URL_PATH);
-    if (preg_match('#^/(login|register|logout|dat-lai-mat-khau|quen-mat-khau)(/|$)#', $path)) return '/hoc';
+    if (preg_match('#^/(login|register|logout|dat-lai-mat-khau|quen-mat-khau)(/|$)#', $path)) return '/tai-khoan/hom-nay';
     return $next;
 }
 function sign_in(array $user): void

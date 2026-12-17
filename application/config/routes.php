@@ -21,7 +21,10 @@ return [
     '#^(privacy|terms)$#' => [Home::class, 'redirectOldPublicPage'],
     '#^tu-vung/(chu-de)/([a-z0-9-]+)$#' => [Home::class, 'redirectOldPublicPage'],
     $libraryPattern => [Home::class, 'library'],
-    '#^(hoc/luot/[a-f0-9]{32}|hoc|bai-hoc/[a-z0-9-]+|chien-dich/[a-z0-9-]+|tim-kiem|bat-dau|on-tap|so-tu-vung|tien-do|tai-khoan|reward-shop|quen-mat-khau|dat-lai-mat-khau|xac-minh-email|huy-nhac-hoc|dieu-khoan|bao-mat)$#' => [Product::class, 'page'],
+    // Khu vực tài khoản: mọi trang cá nhân nằm dưới /tai-khoan. URL cũ chuyển hướng 301.
+    '#^tai-khoan(?:/(hom-nay|on-tap|so-tu-vung|tien-do|goc-trang-tri|muc-tieu|cai-dat|bao-mat|bai-hoc))?$#' => [Product::class, 'account'],
+    '#^(hoc|bat-dau|on-tap|so-tu-vung|tien-do|reward-shop|account)$#' => [Product::class, 'legacyAccount'],
+    '#^(hoc/luot/[a-f0-9]{32}|bai-hoc/[a-z0-9-]+|chien-dich/[a-z0-9-]+|tim-kiem|quen-mat-khau|dat-lai-mat-khau|xac-minh-email|huy-nhac-hoc|dieu-khoan|bao-mat)$#' => [Product::class, 'page'],
     '#^admin/preview/([0-9]+)$#' => [Learning::class, 'preview'],
     '#^(hoc|admin)$#' => [Learning::class, 'index'],
     '#^hoc/bai/([0-9]+)$#' => [Learning::class, 'start'],

@@ -1,8 +1,8 @@
 <section class="panel"><h2>Tuần học của bạn</h2>
 <p><?=h($weekStart)?> – <?=h($weekEnd)?> · <?=h($profile['timezone'])?></p>
 <nav class="product-nav" aria-label="Chọn tuần thống kê">
-<?php if($weekOffset<520): ?><a href="/tien-do?week=<?=$weekOffset+1?>">Tuần trước</a><?php endif ?>
-<?php if($weekOffset>0): ?><a href="/tien-do?week=<?=$weekOffset-1?>">Tuần sau</a><a href="/tien-do">Tuần này</a><?php endif ?></nav>
+<?php if($weekOffset<520): ?><a href="/tai-khoan/tien-do?week=<?=$weekOffset+1?>">Tuần trước</a><?php endif ?>
+<?php if($weekOffset>0): ?><a href="/tai-khoan/tien-do?week=<?=$weekOffset-1?>">Tuần sau</a><a href="/tai-khoan/tien-do">Tuần này</a><?php endif ?></nav>
 <div class="stats-grid">
 <p><strong><?=h($weekTotals['lessons'])?></strong> lượt hoàn thành bài</p>
 <p><strong><?=h($weekTotals['activeDays'])?> / 7</strong> ngày hoạt động</p>
@@ -18,5 +18,5 @@
 <p><?=h((new DateTimeImmutable($attempt['finished_at'],new DateTimeZone('UTC')))->setTimezone(new DateTimeZone($profile['timezone']))->format('d/m/Y H:i'))?> · Phiên bản #<?=h($attempt['version_id'])?><?=!empty($attempt['archived'])?' · Bài đã lưu trữ':''?><?=$attempt['subtype']==='placement'?' · Kiểm tra gợi ý':''?></p>
 <p><?=!empty($attempt['max_score'])?h($attempt['score']).' / '.h($attempt['max_score']).' ('.h(round(100*$attempt['score']/$attempt['max_score'],1)).'%)':'Tự đánh giá / chưa có điểm khách quan'?></p></article><?php endforeach ?>
 <nav class="product-nav" aria-label="Phân trang lịch sử"><span>Trang <?=h($historyPaging['page'])?> / <?=h($historyPaging['pages'])?> · <?=h($historyPaging['total'])?> lượt</span>
-<?php if($historyPaging['page']>1): ?><a rel="prev" href="/tien-do?week=<?=$weekOffset?>&amp;page=<?=$historyPaging['page']-1?>">Trang trước</a><?php endif ?>
-<?php if($historyPaging['page']<$historyPaging['pages']): ?><a rel="next" href="/tien-do?week=<?=$weekOffset?>&amp;page=<?=$historyPaging['page']+1?>">Trang sau</a><?php endif ?></nav></section>
+<?php if($historyPaging['page']>1): ?><a rel="prev" href="/tai-khoan/tien-do?week=<?=$weekOffset?>&amp;page=<?=$historyPaging['page']-1?>">Trang trước</a><?php endif ?>
+<?php if($historyPaging['page']<$historyPaging['pages']): ?><a rel="next" href="/tai-khoan/tien-do?week=<?=$weekOffset?>&amp;page=<?=$historyPaging['page']+1?>">Trang sau</a><?php endif ?></nav></section>

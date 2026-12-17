@@ -184,6 +184,24 @@ final class Product {
         }
         throw new ProductError(404,'Không tìm thấy chức năng.');
     }
+    /** Các trang con của tài khoản: URL công khai /tai-khoan/<mục> → màn hình nội bộ. */
+    public const ACCOUNT_PAGES=[''=>'tai-khoan','hom-nay'=>'hoc','on-tap'=>'on-tap','so-tu-vung'=>'so-tu-vung','tien-do'=>'tien-do','goc-trang-tri'=>'reward-shop','muc-tieu'=>'bat-dau','cai-dat'=>'cai-dat','bao-mat'=>'bao-mat-tai-khoan','bai-hoc'=>'bai-hoc-cham-diem'];
+    /** URL cũ → URL mới (chuyển hướng 301). */
+    public const LEGACY_ACCOUNT=['hoc'=>'/tai-khoan/hom-nay','on-tap'=>'/tai-khoan/on-tap','so-tu-vung'=>'/tai-khoan/so-tu-vung','tien-do'=>'/tai-khoan/tien-do','reward-shop'=>'/tai-khoan/goc-trang-tri','bat-dau'=>'/tai-khoan/muc-tieu','account'=>'/tai-khoan'];
+    public static function accountUrl(string $screen): string {
+        [$root,$query]=array_pad(explode('?',$screen,2),2,null);$root=trim($root,'/');
+        $sub=array_search($root,self::ACCOUNT_PAGES,true);
+        $path=$sub===false?'/'.$root:'/tai-khoan'.($sub===''?'':'/'.$sub);
+        return $path.($query!==null&&$query!==''?'?'.$query:'');
+    }
+    public function account(string $sub=''): array {
+        if(!isset(self::ACCOUNT_PAGES[$sub]))return not_found();
+        $result=$this->page(self::ACCOUNT_PAGES[$sub]);$result['accountSection']=$sub;return $result;
+    }
+    public function legacyAccount(string $old): never {
+        $query=$_SERVER['QUERY_STRING']??'';
+        header('Location: '.self::LEGACY_ACCOUNT[$old].($query!==''?'?'.$query:''),true,($_SERVER['REQUEST_METHOD']??'GET')==='GET'?301:308);exit;
+    }
     public function page(string $path): array {
         $result=['view'=>'product/page','title'=>'Một Chút English','screen'=>$path,'error'=>'','message'=>'','payload'=>[]];
         try {
@@ -200,7 +218,7 @@ final class Product {
                         $query=array_filter($query,'is_scalar');if($query)$returnPath.='?'.http_build_query($query);
                     }
                     if($path==='admin/imports'&&isset($_GET['pageNo'])&&is_scalar($_GET['pageNo']))$returnPath.='?pageNo='.max(1,(int)$_GET['pageNo']);
-                    auth_redirect($returnPath);}
+                    auth_redirect(self::accountUrl($returnPath));}
                 }catch(Throwable $e) {
                     http_response_code($e instanceof ProductError?$e->status:503);
                     $result['error']=$e instanceof ProductError?$e->getMessage():'Chưa thể lưu thay đổi. Vui lòng thử lại.';
@@ -210,7 +228,7 @@ final class Product {
             }
             $result['message']=$_SESSION['product_flash']??'';unset($_SESSION['product_flash']);
             $segments=explode('/',$path);$root=$segments[0];$slug=$segments[1]??'';
-            if(in_array($root,['hoc','bat-dau','on-tap','so-tu-vung','tien-do','tai-khoan','reward-shop'],true)) {
+            if(in_array($root,['hoc','bat-dau','on-tap','so-tu-vung','tien-do','tai-khoan','cai-dat','bao-mat-tai-khoan','bai-hoc-cham-diem','reward-shop'],true)) {
                 if($root==='hoc'&&$slug==='luot') { $a=Study::read($segments[2]??'');$result['player']=Study::publicAttempt($a);$result['title']=$a['title'];return $result; }
                 $uid=mce_uid();$p=mce_profile($uid);$result['profile']=$p;
                 if($root==='hoc') {
@@ -239,7 +257,18 @@ final class Product {
                     $result['accuracy']=mce_one("SELECT SUM(score) AS score,SUM(max_score) AS max_score FROM mce_attempts WHERE user_id=? AND status='finished' AND mode<>'preview'",[$uid]);
                     $result['accuracy']['seconds']=(int)mce_query('SELECT COALESCE(SUM(seconds),0) FROM mce_active_time WHERE user_id=?',[$uid])->fetchColumn();
                 } elseif($root==='reward-shop'){$result['title']='Góc trang trí';$result['shop']=mce_all('SELECT s.*,i.item_id AS owned FROM mce_shop s LEFT JOIN mce_inventory i ON i.item_id=s.id AND i.user_id=? WHERE s.active=1 OR i.item_id IS NOT NULL',[$uid]);$result['coins']=(int)mce_query("SELECT COALESCE(SUM(amount),0) FROM reward_ledger WHERE user_id=? AND currency='coin'",[$uid])->fetchColumn();}
-                elseif($root==='tai-khoan'){$result['title']='Tài khoản và quyền riêng tư';$result['reminder']=mce_one('SELECT enabled,hour FROM mce_reminders WHERE user_id=?',[$uid]);$result['exports']=mce_all('SELECT id,kind,status,created_at,expires_at FROM mce_exports WHERE user_id=? ORDER BY created_at DESC LIMIT 10',[$uid]);}
+                elseif($root==='tai-khoan'){
+                    $p=mce_transaction(function()use($uid){$p=Motivation::lock($uid);Motivation::streak($uid,$p);return $p;});$result['profile']=$p;$result['title']='Tài khoản của bạn';
+                    $result['due']=(int)mce_query('SELECT COUNT(*) FROM mce_review_cards WHERE user_id=? AND hidden=0 AND due_at<=?',[$uid,mce_sqltime()])->fetchColumn();
+                    $result['todaySeconds']=(int)mce_query('SELECT COALESCE(SUM(seconds),0) FROM mce_active_time WHERE user_id=? AND local_date=?',[$uid,Motivation::day($p)])->fetchColumn();
+                    $result['streak']=mce_one('SELECT * FROM mce_streak_state WHERE user_id=?',[$uid]);$result['savedCount']=LibrarySync::savedCount($uid);
+                    $result['coins']=(int)mce_query("SELECT COALESCE(SUM(amount),0) FROM reward_ledger WHERE user_id=? AND currency='coin'",[$uid])->fetchColumn();
+                    $result['lessonCount']=count(Content::lessons());$result['doneCount']=(int)mce_query('SELECT COUNT(*) FROM mce_progress WHERE user_id=?',[$uid])->fetchColumn();
+                    $result['isStaff']=in_array(mce_role(),['editor','admin'],true);
+                } elseif($root==='bai-hoc-cham-diem'){$result['title']='Bài học có chấm điểm';$result['allLessons']=Content::lessons();$result['progress']=mce_all('SELECT * FROM mce_progress WHERE user_id=?',[$uid]);
+                    $result['active']=mce_all("SELECT a.id,v.title FROM mce_attempts a JOIN mce_versions v ON v.id=a.version_id WHERE a.user_id=? AND a.status='active' ORDER BY a.started_at DESC LIMIT 5",[$uid]);}
+                elseif($root==='bao-mat-tai-khoan')$result['title']='Bảo mật tài khoản';
+                elseif($root==='cai-dat'){$result['title']='Cài đặt và quyền riêng tư';$result['reminder']=mce_one('SELECT enabled,hour FROM mce_reminders WHERE user_id=?',[$uid]);$result['exports']=mce_all('SELECT id,kind,status,created_at,expires_at FROM mce_exports WHERE user_id=? ORDER BY created_at DESC LIMIT 10',[$uid]);}
                 else $result['title']='Chọn nhịp học của bạn';
             } elseif($root==='lo-trinh') {
                 $result['paths']=Content::paths();$result['title']='Lộ trình học';
@@ -279,7 +308,7 @@ final class Product {
             } elseif(in_array($root,['gioi-thieu','lien-he','dieu-khoan','bao-mat'],true))$result['title']=match($root){'gioi-thieu'=>'Về Một Chút English','lien-he'=>'Liên hệ','dieu-khoan'=>'Điều khoản sử dụng','bao-mat'=>'Quyền riêng tư'};
             else throw new ProductError(404,'Không tìm thấy trang.');
         } catch(Throwable $e) {
-            if($e instanceof ProductError&&$e->status===401&&($_SERVER['REQUEST_METHOD']??'GET')==='GET')auth_redirect('login?next='.rawurlencode('/'.trim($path,'/')));
+            if($e instanceof ProductError&&$e->status===401&&($_SERVER['REQUEST_METHOD']??'GET')==='GET')auth_redirect('login?next='.rawurlencode(self::accountUrl($path)));
             http_response_code($e instanceof ProductError?$e->status:503);$result['error']=$e instanceof ProductError?$e->getMessage():'Dữ liệu tạm thời chưa khả dụng. Vui lòng thử lại.';
             if(!($e instanceof ProductError))error_log('Product page ['.($_SERVER['MCE_REQUEST_ID']??'cli').'] '.get_class($e));
         }return $result;

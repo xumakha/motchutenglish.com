@@ -84,13 +84,11 @@
 
 .catalog-shell .catalog-login { max-width: 640px; padding-block: var(--page-space); }
 .catalog-shell .catalog-login .page-heading {
-    margin: 0 0 var(--space-xl);
-    padding: var(--panel-space);
-    border: 2.5px solid var(--ink);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
+    max-width: 460px; margin: 24px auto 16px; padding: 24px 28px; text-align: center;
+    border: 0; border-radius: 24px; box-shadow: none;
+    background: linear-gradient(120deg, #fff4cf 0%, #fdf6e6 45%, #e6f0ff 100%);
 }
-.catalog-shell .catalog-login .page-heading h1 { margin-block: var(--space-md) var(--space-sm); font-size: clamp(2rem, 4.3vw, 3rem); }
+.catalog-shell .catalog-login .page-heading h1 { margin: 8px 0 4px; font-size: clamp(26px, 4vw, 32px); }
 .catalog-shell .catalog-login .page-heading p { margin: 0; }
 .catalog-shell .catalog-login .page-heading .eyebrow { margin: 0; }
 .catalog-shell .catalog-login .auth-panel { padding: var(--panel-space); margin-block: 0; }
@@ -635,3 +633,225 @@ h1 > .save-word { width: 42px; height: 42px; font-size: 24px; margin-inline-star
 .account-toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
 @media (min-width: 640px) { .account-toast { bottom: 28px; } }
 @media (prefers-reduced-motion: reduce) { .today-card, .save-word, .account-toast { transition: none; } }
+
+/* =====================================================================
+   Khu vực tài khoản (/tai-khoan/...) — giao diện mềm, đồng bộ với thư viện
+   ===================================================================== */
+.app-shell { --acc-line: #e4e8f1; --acc-soft: #f5f8ff; --acc-shadow: 0 6px 20px rgba(20, 41, 87, .06); --acc-radius: 20px; }
+.app-shell .container.page { max-width: 1040px; padding-top: 8px; }
+.app-shell .account-crumb { margin: 16px 0 -6px; font-size: 14px; font-weight: 800; }
+.app-shell .account-crumb a { display: inline-flex; align-items: center; gap: 4px; padding: 6px 12px; border-radius: 99px; color: var(--deep-blue, #104eae); background: var(--acc-soft); text-decoration: none; }
+.app-shell .account-crumb a:hover { background: #e3edff; }
+
+/* Tiêu đề trang: gọn, nền chuyển màu nhẹ, không viền đen */
+.app-shell .page-heading {
+    margin: 16px 0 24px; padding: 26px clamp(20px, 3.5vw, 36px);
+    border: 0; border-radius: 24px; background: linear-gradient(120deg, #fff4cf 0%, #fdf6e6 45%, #e6f0ff 100%);
+    box-shadow: none; background-image: linear-gradient(120deg, #fff4cf 0%, #fdf6e6 45%, #e6f0ff 100%);
+}
+.app-shell .page-heading::before, .app-shell .page-heading::after { display: none; }
+.app-shell .page-heading .eyebrow { border: 0; background: #ffffffcc; color: #5a4300; padding: 5px 12px; font-size: 11px; font-weight: 900; letter-spacing: .06em; }
+.app-shell .page-heading h1 { margin: 10px 0 6px; font-size: clamp(26px, 3.6vw, 38px); }
+.app-shell .page-heading p { margin: 0; color: #4a5878; font-size: 15px; }
+
+/* Thẻ nội dung */
+.app-shell h2 { font-size: clamp(20px, 2.4vw, 26px); }
+.app-shell h3 { font-size: 18px; }
+.app-shell .panel {
+    margin-bottom: 18px; padding: 22px 24px; border: 1.5px solid var(--acc-line); border-radius: var(--acc-radius);
+    background: #fff; box-shadow: var(--acc-shadow);
+}
+.app-shell .panel > h2:first-child { margin-top: 0; }
+.app-shell .panel.green { background: #effaf4; border-color: #cdebd9; }
+.app-shell .panel.narrow { max-width: 720px; margin-inline: auto; }
+.app-shell .courses-grid, .app-shell .stats-grid { gap: 16px; }
+.app-shell .courses-grid > .panel { margin: 0; }
+.app-shell .badge { border: 0; background: #fff1c2; color: #5a4300; font-size: 12px; padding: 4px 10px; }
+.app-shell .badge a { color: inherit; text-decoration: none; }
+.app-shell .feedback { border: 0; box-shadow: none; border-radius: 14px; }
+
+/* Nút: cỡ vừa, viền mảnh */
+.app-shell .button { min-height: 42px; padding: 9px 20px; font-size: 16px; border-width: 2px; box-shadow: 0 3px 0 var(--ink, #152448); }
+.app-shell .button:hover { transform: translateY(-1px); }
+.app-shell .button.secondary { background: #fff; }
+.app-shell .inline-form { display: inline-block; margin: 6px 8px 6px 0; }
+
+/* Form */
+.app-shell .auth-form { gap: 10px; }
+.app-shell .auth-form label, .app-shell .search-form label { font-size: 14px; font-weight: 800; color: #33415f; }
+.app-shell :is(.auth-form, .search-form, .panel) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), select, textarea) {
+    width: 100%; min-height: 44px; padding: 10px 14px; border: 1.5px solid #d6dcea; border-radius: 12px; background: #fff; font: inherit; color: var(--ink);
+}
+.app-shell :is(input, select, textarea):focus { outline: none; border-color: var(--blue, #1473ec); box-shadow: 0 0 0 3px #1473ec26; }
+.app-shell .search-form { gap: 12px; margin-bottom: 20px; }
+.app-shell .panel textarea { min-height: 72px; }
+.app-shell details > summary { cursor: pointer; font-weight: 800; }
+
+/* Ô số liệu & gợi ý (trang Hôm nay) — bỏ viền đen dày */
+.app-shell .today-stat, .app-shell .today-card { border: 0; box-shadow: var(--acc-shadow); }
+.app-shell a.today-stat:hover, .app-shell .today-card:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(20, 41, 87, .1); }
+.app-shell .today-meter { border: 0; background: #ffffffc0; }
+.app-shell .today-next-wrap .today-next { margin: 0 0 8px; }
+.app-shell .today-path { border-color: var(--acc-line); }
+
+/* Ôn tập: thẻ lật ở giữa */
+.app-shell .review-card { max-width: 620px; margin-inline: auto; text-align: center; padding: 32px 28px; }
+.app-shell .review-card h2 { font-size: clamp(28px, 4vw, 40px); margin: 8px 0 18px; }
+.app-shell .review-ratings { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 16px; }
+.app-shell .word-heading { justify-content: space-between; }
+.app-shell .word-heading h2 { margin: 0; }
+.app-shell .word-example { padding: 12px 14px; border-radius: 14px; background: #fff8e1; }
+.app-shell .word-example p { margin: 0 0 4px; }
+
+/* Trang trung tâm /tai-khoan: chỉ là menu */
+.account-profile { display: flex; align-items: center; gap: 16px; margin: 0 0 24px; padding: 18px 20px; border-radius: 22px; background: #fff; border: 1.5px solid var(--acc-line, #e4e8f1); box-shadow: var(--acc-shadow); }
+.account-profile h2 { margin: 0; font-size: 22px; }
+.account-profile p { margin: 2px 0 0; color: #5a6785; font-size: 14px; overflow-wrap: anywhere; }
+.account-avatar { display: grid; place-items: center; flex: none; width: 60px; height: 60px; margin: 0; border-radius: 50%; background: var(--blue, #1473ec); color: #fff; font-size: 26px; font-weight: 900; }
+.account-group { margin: 0 0 22px; }
+.account-group > h2 { margin: 0 0 10px 6px; font-size: 13px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: #6a7590; font-family: inherit; }
+.account-menu { overflow: hidden; border: 1.5px solid var(--acc-line, #e4e8f1); border-radius: 20px; background: #fff; box-shadow: var(--acc-shadow); }
+.account-menu form { margin: 0; }
+.account-menu > a, .account-menu button {
+    display: grid; grid-template-columns: 44px 1fr auto auto; align-items: center; gap: 14px; width: 100%;
+    padding: 14px 18px; border: 0; border-top: 1px solid #eef1f6; background: none; color: var(--ink); font: inherit; text-align: left; text-decoration: none; cursor: pointer;
+}
+.account-menu > :first-child, .account-menu > form:first-child button { border-top: 0; }
+.account-menu > a:hover, .account-menu button:hover { background: var(--acc-soft, #f5f8ff); }
+.account-menu-icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: var(--acc-soft, #f5f8ff); font-size: 22px; }
+.account-menu-text { display: grid; gap: 2px; min-width: 0; }
+.account-menu-text strong { font-size: 16px; }
+.account-menu-text small { color: #66728d; font-size: 13px; }
+.account-menu-meta { padding: 4px 10px; border-radius: 99px; background: #fff1c2; color: #5a4300; font-size: 12px; font-weight: 800; white-space: nowrap; }
+.account-menu-arrow { color: #9aa4ba; font-size: 24px; line-height: 1; }
+.account-menu button .account-menu-text strong { color: #b4321f; }
+@media (max-width: 520px) {
+    .account-menu > a, .account-menu button { grid-template-columns: 40px 1fr auto; padding: 12px 14px; gap: 12px; }
+    .account-menu-meta { grid-column: 2; justify-self: start; }
+    .account-menu-arrow { grid-row: 1; grid-column: 3; }
+    .account-menu-icon { width: 40px; height: 40px; font-size: 20px; }
+}
+/* Form trong thẻ (nhắc học, phân tích, xóa tài khoản): mỗi trường một dòng */
+.app-shell .panel form:not(.inline-form):not(.auth-form) { display: grid; gap: 10px; justify-items: start; margin: 8px 0; }
+.app-shell .panel form:not(.inline-form):not(.auth-form) > label { display: grid; gap: 6px; width: 100%; font-size: 14px; font-weight: 800; color: #33415f; }
+.app-shell .panel label:has(> input[type="checkbox"]) { display: flex !important; align-items: center; gap: 10px; font-weight: 700; }
+.app-shell .panel input[type="checkbox"] { width: 20px; height: 20px; flex: none; accent-color: var(--blue, #1473ec); }
+.app-shell .panel > p { color: #4a5878; }
+
+/* ===== Đăng nhập / Đăng ký: một cột gọn, nút chính rộng hết khung ===== */
+:is(.catalog-login, .app-shell) .page-heading:has(+ .auth-panel) {
+    max-width: 460px; margin: 24px auto 16px; padding: 24px 28px; text-align: center;
+    border-radius: 24px;
+}
+.catalog-login .page-heading::before, .catalog-login .page-heading::after { display: none; }
+:is(.catalog-login, .app-shell) .page-heading:has(+ .auth-panel) h1 { margin: 8px 0 4px; font-size: clamp(26px, 4vw, 32px); }
+:is(.catalog-login, .app-shell) .page-heading:has(+ .auth-panel) .eyebrow { border: 0; background: #ffffffcc; color: #5a4300; }
+:is(.catalog-login, .app-shell) .page-heading:has(+ .auth-panel) p { margin: 0; color: var(--ink); font-weight: 600; }
+.redesign .auth-panel.panel {
+    max-width: 460px; margin: 0 auto 40px; padding: 26px 28px 22px;
+    border: 1.5px solid #e4e8f1; border-radius: 22px; background: #fff; box-shadow: 0 8px 26px rgba(20, 41, 87, .07);
+}
+.auth-panel .auth-form { display: grid; gap: 8px; }
+.auth-panel .auth-form label { margin-top: 6px; font-size: 14px; font-weight: 800; color: #33415f; }
+.auth-panel .auth-form input { width: 100%; min-height: 48px; padding: 10px 14px; border: 1.5px solid #d6dcea; border-radius: 12px; background: #fff; font: inherit; }
+.auth-panel .auth-form input:focus { outline: none; border-color: var(--blue, #1473ec); box-shadow: 0 0 0 3px #1473ec26; }
+.auth-label-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: 6px; }
+.auth-label-row label { margin-top: 0 !important; }
+.auth-forgot { font-size: 13px; font-weight: 800; color: var(--deep-blue, #104eae); text-decoration: none; }
+.auth-forgot:hover { text-decoration: underline; }
+.auth-panel #password-hint { font-size: 12px; color: #6a7590; }
+.redesign .auth-panel .auth-submit { justify-self: stretch; width: 100%; min-height: 50px; margin-top: 12px; font-size: 18px; }
+.auth-divider { display: flex; align-items: center; gap: 12px; margin: 18px 0 10px; color: #8a94ab; font-size: 13px; font-weight: 700; }
+.auth-divider::before, .auth-divider::after { content: ""; flex: 1; height: 1px; background: #e4e8f1; }
+.redesign .auth-panel .auth-switch { display: block; margin: 0; text-align: center; color: #4a5878; font-size: 15px; }
+.auth-panel .auth-switch a { font-weight: 900; color: var(--deep-blue, #104eae); text-decoration: none; }
+.auth-panel .auth-switch a:hover { text-decoration: underline; }
+.auth-panel .auth-switch a { white-space: nowrap; }
+
+/* =====================================================================
+   PHONG CÁCH MỘT CHÚT ENGLISH cho Đăng nhập + khu vực Tài khoản
+   (vàng chấm bi, viền navy, bóng lệch, nút viên thuốc — giống trang chủ & trò chơi)
+   ===================================================================== */
+.app-shell, .catalog-login { --mce-dots: radial-gradient(#14295722 1.3px, transparent 1.3px) 0 0 / 22px 22px; }
+
+/* Tiêu đề trang: dải vàng chấm bi như hero trang chủ */
+.app-shell .page-heading,
+.catalog-shell .catalog-login .page-heading,
+:is(.catalog-login, .app-shell) .page-heading {
+    background: var(--sun) var(--mce-dots);
+    border: 2.5px solid var(--ink); border-radius: 24px; box-shadow: var(--shadow);
+}
+.app-shell .page-heading .eyebrow,
+:is(.catalog-login, .app-shell) .page-heading:has(+ .auth-panel) .eyebrow {
+    border: 2px solid var(--ink); background: #fff; color: var(--ink); box-shadow: 2px 2px 0 var(--ink);
+}
+.app-shell .page-heading p { color: var(--ink); font-weight: 600; }
+.app-shell .account-crumb a { border: 2px solid var(--ink); background: #fff; color: var(--ink); box-shadow: 2px 2px 0 var(--ink); }
+.app-shell .account-crumb a:hover { background: var(--sun-soft); }
+
+/* Thẻ nội dung: trắng, viền navy, bóng lệch */
+.app-shell .panel, .redesign .auth-panel.panel, .account-profile, .account-menu {
+    border: 2.5px solid var(--ink); border-radius: 20px; background: #fff; box-shadow: var(--shadow);
+}
+.app-shell .panel.green { background: #e3f7ec; border-color: var(--ink); }
+.app-shell .badge { border: 2px solid var(--ink); background: var(--sun-soft); color: var(--ink); }
+.app-shell .word-example { border: 2px solid var(--ink); background: var(--sun-soft); }
+.app-shell .feedback { border: 2px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); }
+
+/* Nút: viên thuốc, viền navy, bóng lệch, chữ Baloo */
+.app-shell .button, .catalog-login .button {
+    min-height: 46px; padding: 10px 22px; border: 2.5px solid var(--ink); border-radius: 999px;
+    font: 800 17px/1.1 "Baloo 2", system-ui, sans-serif; letter-spacing: .01em; box-shadow: var(--shadow);
+}
+.app-shell .button:hover, .catalog-login .button:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+.app-shell .button:active, .catalog-login .button:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.app-shell .button.secondary { background: #fff; color: var(--ink); }
+
+/* Ô nhập */
+.app-shell :is(.auth-form, .search-form, .panel) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), select, textarea),
+.auth-panel .auth-form input {
+    border: 2px solid #a6aec2; border-radius: 14px; background: #fff;
+}
+.app-shell :is(input, select, textarea):focus, .auth-panel .auth-form input:focus {
+    outline: none; border-color: var(--ink); box-shadow: 3px 3px 0 var(--sun);
+}
+
+/* Trang Hôm nay: ô số liệu & gợi ý dạng thẻ pastel như trang trò chơi */
+.app-shell .today-stat, .app-shell .today-card { border: 2.5px solid var(--ink); box-shadow: var(--shadow); }
+.app-shell a.today-stat:hover, .app-shell .today-card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+.app-shell .today-meter { border: 2px solid var(--ink); background: #fff; }
+.app-shell .today-meter > span { background: var(--accent, #f5823b); }
+.app-shell .today-quests li { border: 2px solid var(--ink); background: #fff; }
+.app-shell .today-quests li.is-done { background: #e3f7ec; }
+.app-shell .today-records a, .app-shell .today-path { border: 2px solid var(--ink); background: #fff; }
+.app-shell .today-next { border: 2px solid var(--ink); background: #e3f7ec; }
+.app-shell .search-results a { border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+.app-shell .search-results a:hover { background: var(--sun-soft); border-color: var(--ink); }
+
+/* /tai-khoan: thẻ hồ sơ vàng + menu dạng danh sách có ô biểu tượng pastel */
+.account-profile { background: var(--sun) var(--mce-dots); }
+.account-profile p { color: var(--ink); font-weight: 600; }
+.account-avatar { border: 2.5px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+.account-group > h2 { color: var(--ink); }
+.account-menu > a, .account-menu button { border-top: 2px solid #e7e9f1; }
+.account-menu > a:hover, .account-menu button:hover { background: var(--sun-soft); }
+.account-menu-icon { border: 2px solid var(--ink); background: var(--sky-soft); }
+.account-group:nth-of-type(3) .account-menu-icon { background: #e3f7ec; }
+.account-group:nth-of-type(4) .account-menu-icon { background: #ffe3ec; }
+.account-group:nth-of-type(5) .account-menu-icon { background: var(--sun-soft); }
+.account-menu-meta { border: 2px solid var(--ink); background: var(--sun); color: var(--ink); }
+.account-menu-arrow { color: var(--ink); }
+
+/* Đăng nhập / Đăng ký: nền vàng chấm bi, linh vật trên tiêu đề */
+main.catalog-login:has(.auth-panel), .app-shell .shell > main:has(.auth-panel) {
+    max-width: none; padding-block: 8px 56px; background: var(--sun-soft) var(--mce-dots);
+}
+.app-shell .shell > main:has(.auth-panel) .container.page { padding-bottom: 0; }
+.catalog-shell .catalog-login .page-heading:has(+ .auth-panel)::before,
+.app-shell .page-heading:has(+ .auth-panel)::before {
+    content: ""; display: block !important; position: static; width: 76px; height: 76px; margin: 0 auto 8px;
+    background: url(/assets/images/logo.png) center / contain no-repeat; border: 0;
+}
+.redesign .auth-panel .auth-submit { min-height: 52px; font-size: 19px; text-transform: uppercase; letter-spacing: .04em; }
+.auth-divider::before, .auth-divider::after { background: #d9dce6; height: 2px; }
+.auth-forgot, .auth-panel .auth-switch a { color: var(--primary); }

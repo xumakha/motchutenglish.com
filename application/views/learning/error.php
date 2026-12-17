@@ -1,1 +1,1 @@
-<p role="alert"><?=h($error)?></p><a class="button" href="/hoc">Về trang học</a>
+<p role="alert"><?=h($error)?></p><a class="button" href="/tai-khoan/hom-nay">Về trang học</a>
