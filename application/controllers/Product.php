@@ -342,7 +342,7 @@ final class Product {
             echo ':root{--primary:'.$p.';--accent:'.$a.';--brand-primary:'.$p.';--brand-accent:'.$a.';}';exit;
         }
         if($type==='health'){try{db()->query('SELECT 1');http_response_code(200);echo 'ok';}catch(Throwable $e){http_response_code(503);echo 'unavailable';}exit;}
-        if($type==='robots.txt'){header('Content-Type: text/plain');echo "User-agent: *\nDisallow: /admin\nDisallow: /api/\nSitemap: ".Identity::base()."/sitemap.xml\n";exit;}
+        if($type==='robots.txt'){header('Content-Type: text/plain');echo "User-agent: *\nDisallow: /admin\nDisallow: /api/\nSitemap: ".Identity::publicBase()."/sitemap.xml\n";exit;}
         header('Content-Type: application/xml; charset=utf-8');
         $urls = array_merge(
             ['/', '/dieu-khoan', '/bao-mat'],
@@ -350,6 +350,6 @@ final class Product {
             array_map(static fn(string $letter): string => '/tu-dien/chu/'.$letter, range('a', 'z')),
             array_map(static fn(string $slug): string => '/tu-dien/'.$slug, array_keys(Home::dictionaryWords()))
         );
-        echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';foreach($urls as $u)echo '<url><loc>'.h(Identity::base().$u).'</loc></url>';echo '</urlset>';exit;
+        echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';foreach($urls as $u)echo '<url><loc>'.h(Identity::publicBase().$u).'</loc></url>';echo '</urlset>';exit;
     }
 }

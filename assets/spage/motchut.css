@@ -57,7 +57,7 @@
 .catalog-shell .catalog-footer {
     width: 100%;
     margin-top: 0;
-    padding-block: var(--page-space) calc(var(--page-space) + 56px + env(safe-area-inset-bottom));
+    padding-block: var(--page-space) calc(var(--page-space) + 72px + env(safe-area-inset-bottom));
 }
 
 .catalog-shell .catalog-footer a { color: white; text-decoration: none; }
@@ -65,7 +65,6 @@
 .catalog-shell .library-content h1 { font-size: clamp(2rem, 4.4vw, 3.25rem); text-wrap: balance; }
 .catalog-shell .library-content .panel { border-width: 2px; }
 .catalog-shell .dictionary-entries li { border: 1px solid var(--ink); }
-.catalog-shell .mobile-nav { border-width: 2px; }
 .catalog-shell .library-menu nav a[aria-current] { background: var(--sun-soft); color: var(--ink); }
 
 @media (max-width: 639px) {
@@ -205,7 +204,6 @@
 }
 .catalog-shell .library-content li > details.small { margin-top: var(--space-sm); background: var(--sky-soft); }
 
-.catalog-shell .mobile-nav a { padding: 4px; border-radius: 10px; background: var(--sky-soft); }
 .catalog-shell .catalog-login > .section-links { justify-content: center; }
 
 
@@ -216,3 +214,297 @@
 @media (min-width: 1024px) {
     .catalog-shell .hero-actions { justify-content: start; }
 }
+
+/* Thẻ trò chơi (icon + tiêu đề + mô tả + nút), ví dụ trang Trò chơi học tiếng Anh. */
+.catalog-shell .library-content .grid > li.panel:has(> span.align-center:first-child > img) {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: var(--space-md);
+    align-items: start;
+    height: 100%;
+    margin: 0;
+    padding: 20px;
+    border: 2px solid var(--ink);
+    border-radius: 20px;
+    box-shadow: 4px 4px 0 var(--ink);
+    transition: transform .15s, box-shadow .15s;
+}
+.catalog-shell .library-content .grid > li.panel.yellow:has(> span.align-center:first-child > img) { background: var(--sun-soft); }
+.catalog-shell .library-content .grid > li.panel.blue:has(> span.align-center:first-child > img) { background: var(--sky-soft); }
+.catalog-shell .library-content .grid > li.panel.purple:has(> span.align-center:first-child > img) { background: #f0eaff; }
+.catalog-shell .library-content .grid > li.panel:has(> span.align-center:first-child > img):hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+.catalog-shell .library-content .grid > li.panel > span.align-center:first-child:has(> img) {
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border: 2px solid var(--ink);
+    border-radius: 16px;
+    background: white;
+}
+.catalog-shell .library-content .grid > li.panel > span.align-center:first-child > img { width: 32px; max-height: 32px; margin: 0; vertical-align: middle; }
+.catalog-shell .library-content .grid > li.panel:has(> span.align-center:first-child > img) > div { display: flex; flex-direction: column; height: 100%; min-width: 0; }
+.catalog-shell .library-content .grid > li.panel:has(> span.align-center:first-child > img) h3 { margin: 0 0 6px; font-size: 1.2rem; line-height: 1.3; }
+.catalog-shell .library-content .grid > li.panel:has(> span.align-center:first-child > img) h3 > a {
+    display: inline;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--ink);
+    font-size: inherit;
+    font-weight: 900;
+    text-align: start;
+    text-decoration: none;
+}
+.catalog-shell .library-content .grid > li.panel:has(> span.align-center:first-child > img) h3 > a:hover { background: none; text-decoration: underline; }
+.catalog-shell .library-content .grid > li.panel:has(> span.align-center:first-child > img) > div > p { margin: 0 0 var(--space-sm); }
+.catalog-shell .library-content .grid > li.panel:has(> span.align-center:first-child > img) > div > p.small.subtle { margin-top: auto; padding-top: var(--space-xs); }
+.catalog-shell .library-content .grid > li.panel:has(> span.align-center:first-child > img) > div > a { align-self: flex-start; margin: 0; }
+@media (max-width: 480px) {
+    .catalog-shell .library-content .grid > li.panel:has(> span.align-center:first-child > img) { grid-template-columns: 44px minmax(0, 1fr); gap: var(--space-sm); padding: 16px; }
+    .catalog-shell .library-content .grid > li.panel > span.align-center:first-child:has(> img) { width: 44px; height: 44px; border-radius: 12px; }
+    .catalog-shell .library-content .grid > li.panel > span.align-center:first-child > img { width: 26px; max-height: 26px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .catalog-shell .library-content .grid > li.panel:has(> span.align-center:first-child > img) { transition: none; }
+}
+
+/* Nested, non-link panels inside an article section are plain content boxes,
+   not cards or buttons: drop the heavy ink border and offset shadow. */
+.catalog-shell .library-content .panel :is(div, li, p, figure, section, article).panel {
+    border: 1.5px solid #dfe3ec;
+    box-shadow: none;
+}
+/* Inline "panel" chips (e.g. one part of a sentence formula) read as a highlight. */
+.catalog-shell .library-content span.panel {
+    display: inline-block;
+    margin: 0;
+    padding: 2px 10px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--sun-soft);
+    box-shadow: none;
+}
+
+/* Step lists whose items already carry their own "1. ..." label. */
+.catalog-shell .library-content ol:has(> li.panel > p:first-child > span.align-center.small:first-child) {
+    display: grid;
+    gap: var(--space-sm);
+    padding-left: 0;
+    list-style: none;
+}
+.catalog-shell .library-content ol:has(> li.panel > p:first-child > span.align-center.small:first-child) > li:empty { display: none; }
+.catalog-shell .library-content ol:has(> li.panel > p:first-child > span.align-center.small:first-child) > li.panel { margin: 0; padding: 12px 16px; }
+.catalog-shell .library-content ol > li.panel > p:first-child > span.align-center.small:first-child { display: none; }
+
+/* Pagination: light pills instead of chunky cards. */
+.catalog-shell :is(nav[aria-label^="Phân trang"], .library-content nav:has(> a[href*="trang="])) { gap: var(--space-sm); }
+.catalog-shell :is(nav[aria-label^="Phân trang"], .library-content nav:has(> a[href*="trang="])) > a {
+    min-height: 36px;
+    margin: 0;
+    padding: 6px 16px;
+    border: 1px solid #cfd5e2;
+    border-radius: 999px;
+    background: white;
+    box-shadow: none;
+    font-size: .875rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+.catalog-shell :is(nav[aria-label^="Phân trang"], .library-content nav:has(> a[href*="trang="])) > a:hover {
+    border-color: var(--ink);
+    background: var(--sun-soft);
+    box-shadow: none;
+}
+
+/* Breathing room: block siblings inside an article never touch.
+   The base rule (library.css) skips div, so "div + nav" and "div + ul" ended up at 0px. */
+.catalog-shell .library-content article > * + :is(div, nav, section, aside, details, figure, table, form) { margin-top: var(--space-xl); }
+.catalog-shell .library-content :is(section, div):not(.grid, .wrap, .align-center, .overflow) > :is(div, ul, ol, table, figure, p) + :is(div, ul, ol, figure, nav) {
+    margin-top: var(--space-md);
+}
+.catalog-shell .library-content :is(.grid, .wrap) + :is(a, p) { display: inline-block; margin-top: var(--space-md); }
+/* "Bài trước / Bài tiếp theo": small label on its own line above the lesson title. */
+.catalog-shell .library-content nav > a.panel > span > span.small.bold:first-child {
+    display: block;
+    margin-bottom: 2px;
+    color: var(--muted, #6b7489);
+    font-weight: 700;
+}
+
+/* "Cùng chủ đề": level pill · title · minutes on one row. */
+.catalog-shell .library-content section.rounded.white:has(> ul.grid > li > a.align-center.rounded.small) { padding: var(--panel-space); }
+.catalog-shell .library-content ul.grid > li > a.align-center.rounded.small {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm) var(--space-md);
+    padding: 14px 16px;
+    border-width: 1.5px;
+    box-shadow: none;
+    color: var(--ink);
+    font-size: .95rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+.catalog-shell .library-content ul.grid > li > a.align-center.rounded.small:hover { background: var(--sun-soft); box-shadow: 2px 2px 0 var(--ink); }
+.catalog-shell .library-content ul.grid > li > a.align-center.rounded.small > span.bold:first-child {
+    flex: none;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: .75rem;
+}
+.catalog-shell .library-content ul.grid > li > a.align-center.rounded.small > span:nth-child(2) { flex: 1; margin: 0; }
+.catalog-shell .library-content ul.grid > li > a.align-center.rounded.small > span.small:last-child { flex: none; color: #6b7489; font-weight: 600; }
+.catalog-shell .library-content nav > a.panel { text-decoration: none; }
+.catalog-shell .library-content nav > a.panel > span > span.small.bold:first-child + * , .catalog-shell .library-content nav > a.panel:hover { text-decoration: underline; }
+
+/* Hero shortcuts: tappable feature tiles that open a learning page right away. */
+.catalog-shell .hero-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: var(--space-sm);
+    width: 100%;
+    margin: var(--space-xs) 0 0;
+    padding: 0;
+    list-style: none;
+}
+.catalog-shell .hero-features li { margin: 0; min-width: 0; }
+.catalog-shell .hero-features a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 100%;
+    padding: 10px 12px;
+    border: 2px solid var(--ink);
+    border-radius: 14px;
+    background: white;
+    box-shadow: 2px 2px 0 var(--ink);
+    color: var(--ink);
+    text-align: left;
+    text-decoration: none;
+    transition: transform .15s, box-shadow .15s, background .15s;
+}
+.catalog-shell .hero-features a:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink); background: #fffdf3; }
+.catalog-shell .hero-features a:focus-visible { outline: 3px solid var(--deep-blue); outline-offset: 2px; }
+.catalog-shell .hero-features img { flex: none; width: 28px; height: 28px; }
+.catalog-shell .hero-features span { display: flex; flex-direction: column; min-width: 0; }
+.catalog-shell .hero-features strong { font-size: 14px; line-height: 1.3; }
+.catalog-shell .hero-features small { color: #5b6479; font-size: 12px; font-weight: 600; line-height: 1.35; }
+@media (max-width: 639px) {
+    .catalog-shell .hero-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .catalog-shell .hero-features a { padding: 9px 10px; gap: 8px; }
+    .catalog-shell .hero-features img { width: 24px; height: 24px; }
+    .catalog-shell .hero-features strong { font-size: 13px; }
+    .catalog-shell .hero-features small { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .catalog-shell .hero-features a { transition: none; } }
+
+/* ===== Games hub (/tro-choi-hoc-tieng-anh): arcade look, few words ===== */
+.catalog-shell .library-content .arcade-hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(24px, 4vw, 40px);
+    border: 2.5px solid var(--ink);
+    border-radius: 24px;
+    background:
+        radial-gradient(circle at 88% 20%, #ffffff55 0 60px, transparent 61px),
+        radial-gradient(circle at 75% 85%, #ffffff33 0 90px, transparent 91px),
+        linear-gradient(135deg, #5b4bff 0%, #2f6bff 55%, #19b4ff 100%);
+    box-shadow: var(--shadow);
+    color: white;
+}
+.catalog-shell .library-content .arcade-hero h1 { margin: 6px 0 8px; color: white; font-size: clamp(1.9rem, 4.6vw, 3rem); line-height: 1.1; }
+.catalog-shell .library-content .arcade-kicker { display: inline-block; margin: 0; padding: 4px 12px; border-radius: 999px; background: #ffffff26; font-size: .85rem; font-weight: 800; }
+.catalog-shell .library-content .arcade-lead { margin: 0; color: #eef3ff; font-size: clamp(1rem, 2vw, 1.15rem); font-weight: 600; }
+.catalog-shell .library-content .arcade-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+.catalog-shell .library-content .arcade-chips li { margin: 0; padding: 6px 12px; border-radius: 999px; background: white; color: var(--ink); font-size: .85rem; font-weight: 800; }
+
+.catalog-shell .library-content .arcade-heading { margin: 0 0 var(--space-md); font-size: clamp(1.3rem, 2.6vw, 1.7rem); }
+.catalog-shell .library-content .arcade-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.catalog-shell .library-content .arcade-featured { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.catalog-shell .library-content .arcade-grid > li { margin: 0; min-width: 0; }
+.catalog-shell .library-content .arcade-tile > a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    height: 100%;
+    padding: 18px 12px 14px;
+    border: 2px solid var(--ink);
+    border-radius: 20px;
+    background: var(--tile, white);
+    box-shadow: 3px 3px 0 var(--ink);
+    color: var(--ink);
+    text-align: center;
+    text-decoration: none;
+    transition: transform .15s, box-shadow .15s;
+}
+.catalog-shell .library-content .arcade-tile > a:hover { transform: translate(-2px, -3px) rotate(-.6deg); box-shadow: 5px 6px 0 var(--ink); }
+.catalog-shell .library-content .arcade-tile > a:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 var(--ink); }
+.catalog-shell .library-content .arcade-tile > a:focus-visible { outline: 3px solid var(--deep-blue); outline-offset: 3px; }
+.catalog-shell .library-content .tone-yellow { --tile: #fff1bf; }
+.catalog-shell .library-content .tone-blue { --tile: #dcebff; }
+.catalog-shell .library-content .tone-pink { --tile: #ffe0ec; }
+.catalog-shell .library-content .tone-green { --tile: #d9f7e4; }
+.catalog-shell .library-content .tone-purple { --tile: #ebe4ff; }
+.catalog-shell .library-content .arcade-icon {
+    display: grid;
+    place-items: center;
+    width: 72px;
+    height: 72px;
+    margin-bottom: 4px;
+    border: 2px solid var(--ink);
+    border-radius: 22px;
+    background: white;
+}
+.catalog-shell .library-content .arcade-icon img { width: 44px; height: 44px; margin: 0; transition: transform .2s; }
+.catalog-shell .library-content .arcade-tile > a:hover .arcade-icon img { transform: scale(1.12) rotate(-6deg); }
+.catalog-shell .library-content .arcade-name { font-size: 1.02rem; font-weight: 800; line-height: 1.25; }
+.catalog-shell .library-content .arcade-meta { color: #4c5670; font-size: .78rem; font-weight: 700; line-height: 1.3; }
+.catalog-shell .library-content .arcade-play,
+.catalog-shell .library-content .arcade-more {
+    margin-top: auto;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: .82rem;
+    font-weight: 800;
+}
+.catalog-shell .library-content .arcade-play { border: 2px solid var(--ink); background: #ffd43b; box-shadow: 0 2px 0 var(--ink); }
+.catalog-shell .library-content .arcade-more { color: var(--deep-blue); }
+.catalog-shell .library-content .arcade-tile > a:hover .arcade-play { background: #ffc800; }
+.catalog-shell .library-content .arcade-featured .arcade-icon { width: 84px; height: 84px; border-radius: 26px; }
+.catalog-shell .library-content .arcade-featured .arcade-icon img { width: 52px; height: 52px; }
+.catalog-shell .library-content .arcade-featured .arcade-tile > a { padding-top: 22px; gap: 8px; }
+.catalog-shell .library-content .arcade-featured .arcade-play,
+.catalog-shell .library-content .arcade-featured .arcade-meta { margin-top: 0; }
+.catalog-shell .library-content .arcade-featured .arcade-tile > a > :last-child { margin-top: auto; }
+
+.catalog-shell .library-content details.arcade-why { box-shadow: none; border-width: 1.5px; border-color: #dfe3ec; }
+.catalog-shell .library-content details.arcade-why summary { font-weight: 800; }
+.catalog-shell .library-content details.arcade-why p { margin-top: var(--space-sm); color: #4c5670; }
+
+@media (max-width: 480px) {
+    .catalog-shell .library-content .arcade-grid,
+    .catalog-shell .library-content .arcade-featured { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .catalog-shell .library-content .arcade-icon,
+    .catalog-shell .library-content .arcade-featured .arcade-icon { width: 60px; height: 60px; border-radius: 18px; }
+    .catalog-shell .library-content .arcade-icon img,
+    .catalog-shell .library-content .arcade-featured .arcade-icon img { width: 38px; height: 38px; }
+    .catalog-shell .library-content .arcade-name { font-size: .95rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .catalog-shell .library-content .arcade-tile > a,
+    .catalog-shell .library-content .arcade-icon img { transition: none; }
+    .catalog-shell .library-content .arcade-tile > a:hover { transform: none; }
+}
+.catalog-shell .library-content .arcade-icon img { max-height: none; vertical-align: middle; }
+.catalog-shell .library-content .arcade-tile > a > span { margin-inline: 0; }
+.catalog-shell .library-content :is(.arcade-play, .arcade-more) { white-space: nowrap; }

@@ -218,3 +218,22 @@
 
 .library-reading .library-content > article { display: grid; gap: var(--space-lg); }
 .library-reading .library-content > article > * { min-width: 0; margin-block: 0; }
+
+
+/* Khu chơi game: thuộc tính hidden luôn thắng display của component. */
+.library-interaction [hidden] { display: none !important; }
+
+/* Nút loa cạnh từ vựng */
+.library-content .speak-word { display: inline-grid; place-items: center; flex: none; width: 34px; height: 34px; padding: 0; border: 1.5px solid var(--ink, #152448); border-radius: 50%; background: white; color: var(--deep-blue); cursor: pointer; vertical-align: middle; transition: background-color .15s, transform .15s; }
+.library-content .speak-word svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.library-content .speak-word svg path:first-child { fill: currentColor; }
+.library-content .speak-word:hover { background: var(--soft-blue); transform: scale(1.06); }
+.library-content .speak-word:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.library-content .speak-word.is-speaking { background: var(--deep-blue); color: white; }
+.library-content h3.wrap:has(> .speak-word) { align-items: center; }
+@media (prefers-reduced-motion: reduce) { .library-content .speak-word { transition: none; } .library-content .speak-word:hover { transform: none; } }
+
+/* Danh sách bước đã có số riêng (ô số tròn): bỏ số tự động của <ol> để không bị đánh số hai lần. */
+.library-content ol:has(> li > span.align-center.rounded.muted:first-child) { list-style: none; padding-inline-start: 0; display: grid; gap: var(--space-sm); }
+.library-content ol:has(> li > span.align-center.rounded.muted:first-child) > li { display: flex; align-items: center; gap: var(--space-sm); margin: 0; padding: 10px 14px; }
+.library-content ol > li > span.align-center.rounded.muted:first-child { display: inline-grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 50%; }

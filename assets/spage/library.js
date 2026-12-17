@@ -75,14 +75,9 @@ if (typing) {
 }
 
 const pronounce = document.querySelector('[data-pronounce]');
-if (pronounce && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance === 'function') {
+if (pronounce && window.mceSpeech?.supported) {
     pronounce.hidden = false;
-    pronounce.addEventListener('click', () => {
-        const speech = new SpeechSynthesisUtterance(pronounce.dataset.pronounce);
-        speech.lang = 'en-US';
-        window.speechSynthesis.cancel();
-        window.speechSynthesis.speak(speech);
-    });
+    pronounce.addEventListener('click', () => window.mceSpeech.speak(pronounce.dataset.pronounce));
 }
 
 const translation = document.querySelector('[data-translation]');
@@ -122,4 +117,40 @@ if (translation) {
 
     showQuestion();
     translation.hidden = false;
+}
+
+// Nút loa cạnh mỗi từ vựng (trang /tu-vung/*): bấm để nghe phát âm.
+if (window.mceSpeech?.supported) {
+    const svgNs = 'http://www.w3.org/2000/svg';
+    const speakerIcon = () => {
+        const svg = document.createElementNS(svgNs, 'svg');
+        svg.setAttribute('viewBox', '0 0 24 24');
+        svg.setAttribute('aria-hidden', 'true');
+        svg.setAttribute('focusable', 'false');
+        for (const d of ['M11 5 6 9H3v6h3l5 4V5Z', 'M15.5 8.5a5 5 0 0 1 0 7', 'M18.5 5.5a9 9 0 0 1 0 13']) {
+            const path = document.createElementNS(svgNs, 'path');
+            path.setAttribute('d', d);
+            svg.append(path);
+        }
+        return svg;
+    };
+    document.querySelectorAll('.library-content h3 > a[lang="en"]').forEach((link) => {
+        const word = link.textContent.trim();
+        if (!word) return;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'speak-word';
+        button.setAttribute('aria-label', `Nghe phát âm ${word}`);
+        button.title = 'Nghe phát âm';
+        button.append(speakerIcon());
+        button.addEventListener('pointerdown', () => window.mceSpeech.prepare?.(word), { passive: true });
+        button.addEventListener('click', () => {
+            window.mceSpeech.speak(word, {
+                onend: () => button.classList.remove('is-speaking'),
+            });
+            document.querySelectorAll('.speak-word.is-speaking').forEach((other) => other.classList.remove('is-speaking'));
+            button.classList.add('is-speaking');
+        });
+        link.after(button);
+    });
 }

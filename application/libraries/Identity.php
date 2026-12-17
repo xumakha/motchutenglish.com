@@ -15,6 +15,14 @@ final class Identity {
         $base=rtrim(getenv('APP_URL')?:'http://localhost:8080','/');
         if(!filter_var($base,FILTER_VALIDATE_URL)||!in_array(parse_url($base,PHP_URL_SCHEME),['http','https'],true)) throw new ProductError(503,'Địa chỉ website chưa được cấu hình.');return $base;
     }
+    public const PUBLIC_URL='https://motchutenglish.com';
+    /** Địa chỉ công khai cho sitemap, robots, canonical, Open Graph, JSON-LD: không bao giờ là localhost/HTTP. */
+    public static function publicBase(): string {
+        $url=getenv('APP_URL');
+        if(is_string($url)&&filter_var($url,FILTER_VALIDATE_URL)&&parse_url($url,PHP_URL_SCHEME)==='https'
+            &&!in_array(strtolower((string)parse_url($url,PHP_URL_HOST)),['localhost','127.0.0.1'],true))return rtrim($url,'/');
+        return self::PUBLIC_URL;
+    }
     public static function requestReset(string $email): void {
         if(!filter_var($email,FILTER_VALIDATE_EMAIL)||strlen($email)>254)throw new ProductError(422,'Vui lòng nhập email hợp lệ.',['email'=>'Vui lòng nhập email hợp lệ.']);
         mce_limit('reset',5);if(!self::mailConfigured()) throw new ProductError(503,'Email chưa được cấu hình. Hiện chưa thể đặt lại mật khẩu.');

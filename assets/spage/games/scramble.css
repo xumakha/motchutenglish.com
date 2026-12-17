@@ -1,0 +1,37 @@
+/* Xếp chữ */
+.scramble { text-align: center; scroll-margin-top: 80px; }
+.scramble h2 { margin-top: 0; }
+.scramble-rules { max-width: 620px; margin: 0 auto var(--space-md); padding-inline-start: 1.2em; text-align: start; }
+.scramble-best, .scramble-new-best { color: var(--deep-blue); font-weight: 850; }
+.scramble-bar { display: flex; justify-content: center; gap: var(--space-md); flex-wrap: wrap; margin: 0 0 var(--space-md); font-weight: 900; font-variant-numeric: tabular-nums; }
+.scramble-clue { margin: 0 auto var(--space-md); padding: 12px 16px; max-width: 460px; border-radius: 18px; background: var(--soft-blue); }
+.scramble-clue p { margin: 0; }
+.scramble-label { color: var(--muted); font-size: .75rem; font-weight: 850; text-transform: uppercase; letter-spacing: .06em; }
+.scramble-meaning { color: var(--ink); font-size: clamp(1.35rem, 4vw, 1.9rem); font-weight: 950; line-height: 1.25; }
+.scramble-count { color: var(--muted); font-size: .9rem; font-weight: 700; }
+.scramble-answer, .scramble-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 auto var(--space-md); max-width: 640px; }
+.scramble-tile { display: grid; place-items: center; width: clamp(40px, 9vw, 52px); aspect-ratio: 1; border: 2px solid #bcd0ee; border-bottom-width: 5px; border-radius: 12px; background: white; color: var(--ink); font: inherit; font-size: clamp(1.1rem, 3.5vw, 1.5rem); font-weight: 950; cursor: pointer; transition: transform .12s, background-color .12s; }
+.scramble-tile:not(:disabled):hover { transform: translateY(-2px); background: var(--soft-blue); }
+.scramble-tile:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.scramble-tile:disabled { cursor: default; }
+.scramble-tile.used { border-style: dashed; border-bottom-width: 2px; background: transparent; }
+.scramble-tile.slot { border-color: var(--blue); }
+.scramble-tile.slot.empty { border-style: dashed; border-color: #bcd0ee; border-bottom-width: 2px; background: #f7faff; }
+.scramble-tile.fixed { border-color: #e1a400; background: #fff6d6; }
+.scramble-tile.right { border-color: #1f9d55; background: #e3f8ec; color: #126b39; }
+.scramble-tile.wrong { border-color: #d64545; background: #fdeaea; color: #a32626; animation: scramble-shake .35s; }
+.scramble-actions, .scramble-result { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-sm); }
+.scramble-result { flex-direction: column; gap: 4px; }
+.scramble-result p { margin: 0; }
+.scramble-result-title { color: #126b39; font-size: 1.15rem; font-weight: 950; }
+.scramble-result-title.gave-up { color: var(--deep-blue); }
+.scramble-result-word { display: flex; align-items: center; gap: var(--space-sm); font-size: 1.6rem; font-weight: 950; }
+.scramble-result-word .button { min-height: 40px; padding: 6px 12px; }
+.scramble-emoji { margin: 0; font-size: 3rem; }
+.scramble-headline { margin: 0; font-size: 1.5rem; font-weight: 950; color: var(--deep-blue); }
+.scramble-stats { display: flex; justify-content: center; gap: var(--space-md); flex-wrap: wrap; margin: var(--space-md) 0; }
+.scramble-stats div { min-width: 96px; padding: 10px 14px; border-radius: 14px; background: var(--soft-blue); }
+.scramble-stats dt { color: var(--muted); font-size: .8rem; font-weight: 800; }
+.scramble-stats dd { margin: 0; font-size: 1.25rem; font-weight: 950; color: var(--deep-blue); }
+@keyframes scramble-shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@media (prefers-reduced-motion: reduce) { .scramble-tile { transition: none; } .scramble-tile.wrong { animation: none; } }

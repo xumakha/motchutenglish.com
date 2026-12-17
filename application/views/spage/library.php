@@ -5,6 +5,18 @@ $currentPath = $result['path'];
 $page = $result['page'];
 $title = $page['title'].' | Một Chút English';
 $description = $page['description'];
+$breadcrumbs = [['Trang chủ', '/'], [$page['title'], $currentPath]];
+if (preg_match('~^/bai-viet/[^/]+$~', $currentPath)) {
+    $breadcrumbs = [['Trang chủ', '/'], ['Bài viết', '/bai-viet'], [$page['title'], $currentPath]];
+    $ogType = 'article';
+    $jsonLd = [[
+        '@context' => 'https://schema.org', '@type' => 'Article',
+        'headline' => mb_substr($page['title'], 0, 110), 'description' => $description, 'inLanguage' => 'vi',
+        'mainEntityOfPage' => Identity::publicBase().$currentPath,
+        'author' => ['@id' => Identity::publicBase().'/#organization'],
+        'publisher' => ['@id' => Identity::publicBase().'/#organization'],
+    ]];
+}
 require __DIR__.'/header.php';
 ?>
 <main class="page-width library<?= preg_match('~^/bai-viet/[^/]+$~', $currentPath) ? ' library-reading' : '' ?>">
@@ -46,7 +58,17 @@ require __DIR__.'/header.php';
         </section>
     <?php endif; ?>
     <article class="library-content">
-        <?php readfile(__DIR__.'/library/'.$page['file']); ?>
+        <?php if (isset(Home::GAMES[$currentPath])): ?>
+            <?php
+            $articleHtml = file_get_contents(__DIR__.'/library/'.$page['file']);
+            $introEnd = strpos($articleHtml, '</section>') + strlen('</section>');
+            echo substr($articleHtml, 0, $introEnd);
+            require __DIR__.'/games/'.Home::GAMES[$currentPath].'.php';
+            echo substr($articleHtml, $introEnd);
+            ?>
+        <?php else: ?>
+            <?php readfile(__DIR__.'/library/'.$page['file']); ?>
+        <?php endif; ?>
     </article>
 </main>
 <?php require __DIR__.'/footer.php'; ?>

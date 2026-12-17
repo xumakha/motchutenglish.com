@@ -2,8 +2,16 @@
 declare(strict_types=1);
 $currentPath = '/';
 $title = 'App học tiếng Anh online miễn phí cho mọi lứa tuổi | Một Chút English';
-$description = '';
-$highlightIcons = ['270d', '1f3a7', '1f524', '1f3ae', '1f3c5'];
+$homeContent = json_decode(file_get_contents(__DIR__.'/home-content.json'), true, flags: JSON_THROW_ON_ERROR);
+$description = 'Học tiếng Anh online miễn phí từ A1 đến C1: tra từ điển Anh - Việt, học ngữ pháp, từ vựng theo chủ đề, luyện dịch câu và làm bài tập có đáp án.';
+$faqCards = array_values(array_filter($homeContent['sections'], static fn(array $s): bool => $s['id'] === 'faq'))[0]['cards'] ?? [];
+$jsonLd = $faqCards ? [[
+    '@context' => 'https://schema.org', '@type' => 'FAQPage',
+    'mainEntity' => array_map(static fn(array $card): array => [
+        '@type' => 'Question', 'name' => $card['title'],
+        'acceptedAnswer' => ['@type' => 'Answer', 'text' => $card['text']],
+    ], $faqCards),
+]] : [];
 require __DIR__.'/header.php';
 ?>
     <main>
@@ -19,14 +27,25 @@ require __DIR__.'/header.php';
                         <a class="button secondary" href="/login">Đăng nhập</a>
                     </div>
                     <p class="action-note">Đăng nhập để tiếp tục học và lưu tiến độ.</p>
-                    <ul class="highlights">
-                        <?php foreach ($data['highlights'] as $i => $label): ?>
-                            <li class="pill"><img src="/assets/spage/<?= h($highlightIcons[$i]) ?>.svg" width="16" height="16" alt=""> <?= h($label) ?></li>
+                    <?php
+                    // Featured shortcuts in the hero: each one opens a learning page directly.
+                    $heroFeatures = [
+                        ['270d', $data['highlights'][0] ?? 'Luyện dịch câu mẫu', 'Dịch thử ngay, có chấm điểm', $result['trialUrl']],
+                        ['1f3a7', $data['highlights'][1] ?? 'Từ điển Anh–Việt', 'Tra nghĩa, nghe phát âm', '/tu-dien'],
+                        ['1f524', $data['highlights'][2] ?? 'Từ vựng theo chủ đề', 'Học theo hình và ví dụ', '/tu-vung'],
+                        ['1f3c5', $data['highlights'][4] ?? 'Ngữ pháp A1–C1', 'Giải thích dễ hiểu', '/ngu-phap-tieng-anh'],
+                        ['2705', $data['highlights'][3] ?? 'Bài tập có đáp án', 'Làm bài, xem lời giải', '/bai-tap-tieng-anh'],
+                        ['1f3ae', 'Ôn tập vui', 'Xếp chữ, đoán từ, cứu vẹt…', '/tro-choi-hoc-tieng-anh'],
+                    ];
+                    ?>
+                    <ul class="hero-features" aria-label="Học ngay">
+                        <?php foreach ($heroFeatures as [$icon, $label, $sub, $href]): ?>
+                            <li><a href="<?= h($href) ?>"><img src="/assets/spage/<?= h($icon) ?>.svg" width="28" height="28" alt=""><span><strong><?= h($label) ?></strong><small><?= h($sub) ?></small></span></a></li>
                         <?php endforeach; ?>
                     </ul>
                 </div>
                 <div class="hero-illustration">
-                    <img class="home-mascot" src="/assets/images/logo.png" alt="" width="196" height="196">
+                    <img class="home-mascot" src="/assets/images/logo.png" alt="Linh vật Một Chút English" width="196" height="196">
                     <article class="demo" aria-label="Ví dụ dịch câu">
                     <span class="demo-streak">🔥 7 ngày liền</span><span class="demo-xp">⚡ +10 XP</span>
                     <div class="demo-progress"><progress value="6" max="10" aria-label="Tiến độ câu mẫu"></progress> <b>6/10</b></div>

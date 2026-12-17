@@ -3,6 +3,28 @@ declare(strict_types=1);
 
 final class Home
 {
+    /** Trang trò chơi có khu chơi được: đường dẫn => tên game (views/spage/games/<tên>.php, assets/spage/games/<tên>.js|css). */
+    public const GAMES = [
+        '/tro-choi-hoc-tieng-anh/game-xep-chu-tieng-anh' => 'scramble',
+        '/tro-choi-hoc-tieng-anh/bang-chu-cai-abc' => 'abc',
+        '/tro-choi-hoc-tieng-anh/game-lat-the-ghep-cap' => 'match',
+        '/tro-choi-hoc-tieng-anh/doan-tu-tieng-anh-wordle' => 'wordle',
+        '/tro-choi-hoc-tieng-anh/game-treo-co-tieng-anh' => 'parrot',
+    ];
+
+    /** Từ trong từ điển có 4–10 chữ cái thường, nghĩa ngắn: dùng làm dữ liệu cho game. */
+    public static function gameWords(int $count, int $minLength = 4, int $maxLength = 10): array
+    {
+        $words = array_values(array_filter(
+            self::dictionaryWords(),
+            static fn(array $entry): bool => preg_match('/^[a-z]{'.$minLength.','.$maxLength.'}$/D', $entry[0]) === 1 && mb_strlen($entry[1]) <= 60
+        ));
+        if ($words === []) {
+            return [];
+        }
+        return array_map(static fn(int $key): array => $words[$key], (array) array_rand($words, min($count, count($words))));
+    }
+
     public function index(): array
     {
         return [
@@ -91,13 +113,23 @@ final class Home
         $query = is_string($query) ? trim(mb_substr($query, 0, 80)) : '';
         $letter = '';
         $word = null;
+        $related = [];
 
         if (preg_match('#^tu-dien/chu/([a-z])$#', $path, $parts)) {
             $letter = $parts[1];
         } elseif ($path !== 'tu-dien') {
-            $word = $words[substr($path, strlen('tu-dien/'))] ?? null;
+            $slug = substr($path, strlen('tu-dien/'));
+            $word = $words[$slug] ?? null;
             if ($word === null) {
                 return not_found();
+            }
+            $slugs = array_keys($words);
+            $position = (int) array_search($slug, $slugs, true);
+            $start = max(0, min($position - 6, count($slugs) - 13));
+            foreach (array_slice($slugs, $start, 13) as $neighbour) {
+                if ($neighbour !== $slug) {
+                    $related[$neighbour] = $words[$neighbour];
+                }
             }
         }
 
@@ -122,6 +154,7 @@ final class Home
             'pageNumber' => $page,
             'pageCount' => $pageCount,
             'word' => $word,
+            'related' => $related,
             'letter' => $letter,
             'query' => $query,
         ];

@@ -12,6 +12,42 @@ $shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-cho
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= h($title) ?></title>
     <?php if ($description !== ''): ?><meta name="description" content="<?= h($description) ?>"><?php endif; ?>
+    <?php
+    $siteUrl = Identity::publicBase();
+    $canonicalUrl = $siteUrl.($canonicalPath ?? $currentPath);
+    $socialTitle = preg_replace('/\s*\|\s*Một Chút English$/u', '', $title) ?: $title;
+    $jsonLd = [
+        ['@context' => 'https://schema.org', '@type' => 'Organization', '@id' => $siteUrl.'/#organization', 'name' => 'Một Chút English',
+            'url' => $siteUrl.'/', 'logo' => $siteUrl.'/android-chrome-512x512.png'],
+        ['@context' => 'https://schema.org', '@type' => 'WebSite', '@id' => $siteUrl.'/#website', 'name' => 'Một Chút English',
+            'url' => $siteUrl.'/', 'inLanguage' => 'vi', 'publisher' => ['@id' => $siteUrl.'/#organization']],
+        ...($jsonLd ?? []),
+    ];
+    if (!empty($breadcrumbs)) {
+        $jsonLd[] = ['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => array_map(
+            static fn(int $i, array $crumb): array => ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $crumb[0], 'item' => $siteUrl.$crumb[1]],
+            array_keys($breadcrumbs), $breadcrumbs
+        )];
+    }
+    ?>
+    <link rel="canonical" href="<?= h($canonicalUrl) ?>">
+    <meta property="og:site_name" content="Một Chút English">
+    <meta property="og:locale" content="vi_VN">
+    <meta property="og:type" content="<?= h($ogType ?? 'website') ?>">
+    <meta property="og:title" content="<?= h($socialTitle) ?>">
+    <?php if ($description !== ''): ?><meta property="og:description" content="<?= h($description) ?>"><?php endif; ?>
+    <meta property="og:url" content="<?= h($canonicalUrl) ?>">
+    <meta property="og:image" content="<?= h($siteUrl) ?>/android-chrome-512x512.png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="Một Chút English">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="<?= h($socialTitle) ?>">
+    <?php if ($description !== ''): ?><meta name="twitter:description" content="<?= h($description) ?>"><?php endif; ?>
+    <meta name="twitter:image" content="<?= h($siteUrl) ?>/android-chrome-512x512.png">
+    <?php if ($currentPath !== '/login'): ?>
+    <script type="application/ld+json"><?= json_encode($jsonLd, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) ?></script>
+    <?php endif; ?>
     <link rel="icon" href="/favicon.ico">
     <link rel="stylesheet" href="/assets/fonts/design-fonts.css">
     <?php if ($currentPath === '/login'): ?>
@@ -21,16 +57,28 @@ $shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-cho
         <link rel="stylesheet" href="/assets/css/product.css">
         <script src="/assets/js/product.js" defer></script>
     <?php endif; ?>
-    <link rel="stylesheet" href="/assets/spage/home.css">
-    <script src="/assets/spage/menu.js" defer></script>
+    <?php
+    // Đường dẫn kèm phiên bản (thời điểm sửa file): sửa file là trình duyệt tải bản mới, không dùng bản cũ trong cache.
+    $asset ??= static function (string $path): string {
+        $time = @filemtime(dirname(__DIR__, 3).$path);
+        return $path.($time ? '?v='.$time : '');
+    };
+    ?>
+    <link rel="stylesheet" href="<?= h($asset('/assets/spage/home.css')) ?>">
+    <script src="<?= h($asset('/assets/spage/menu.js')) ?>" defer></script>
+    <script src="<?= h($asset('/assets/spage/speech.js')) ?>" defer></script>
     <?php if ($currentPath === '/'): ?>
-        <script src="/assets/spage/home.js" defer></script>
+        <script src="<?= h($asset('/assets/spage/home.js')) ?>" defer></script>
     <?php elseif ($currentPath !== '/login'): ?>
-        <link rel="stylesheet" href="/assets/spage/library.css">
-        <script src="/assets/spage/library.js" defer></script>
+        <link rel="stylesheet" href="<?= h($asset('/assets/spage/library.css')) ?>">
+        <script src="<?= h($asset('/assets/spage/library.js')) ?>" defer></script>
+        <?php if (isset(Home::GAMES[$currentPath])): ?>
+            <link rel="stylesheet" href="<?= h($asset('/assets/spage/games/'.Home::GAMES[$currentPath].'.css')) ?>">
+            <script src="<?= h($asset('/assets/spage/games/'.Home::GAMES[$currentPath].'.js')) ?>" defer></script>
+        <?php endif; ?>
     <?php endif; ?>
-    <link rel="stylesheet" href="/assets/css/redesign.css">
-    <link rel="stylesheet" href="/assets/spage/motchut.css">
+    <link rel="stylesheet" href="<?= h($asset('/assets/css/redesign.css')) ?>">
+    <link rel="stylesheet" href="<?= h($asset('/assets/spage/motchut.css')) ?>">
 </head>
 <body class="redesign catalog-shell">
 <aside class="sidebar">

@@ -3,9 +3,11 @@ declare(strict_types=1);
 
 $currentPath = $result['path'];
 $page = $result['page'];
-$title = $page['title'].' | Một Chút English';
+$title = $page['title'].' – Trang '.$result['pageNumber'].' | Một Chút English';
 $description = $page['description'];
 $previous = $result['pageNumber'] - 1;
+$canonicalPath = $currentPath.'?trang='.$result['pageNumber'];
+$breadcrumbs = [['Trang chủ', '/'], ['Bài viết', '/bai-viet'], [$page['title'], $currentPath]];
 require __DIR__.'/header.php';
 ?>
 <main class="page-width library">
