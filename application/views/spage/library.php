@@ -5,9 +5,8 @@ $currentPath = $result['path'];
 $page = $result['page'];
 $title = $page['title'].' | Một Chút English';
 $description = $page['description'];
-$breadcrumbs = [['Trang chủ', '/'], [$page['title'], $currentPath]];
+$breadcrumbs = Home::libraryBreadcrumbs($currentPath);
 if (preg_match('~^/bai-viet/[^/]+$~', $currentPath)) {
-    $breadcrumbs = [['Trang chủ', '/'], ['Bài viết', '/bai-viet'], [$page['title'], $currentPath]];
     $ogType = 'article';
     $jsonLd = [[
         '@context' => 'https://schema.org', '@type' => 'Article',
@@ -20,9 +19,7 @@ if (preg_match('~^/bai-viet/[^/]+$~', $currentPath)) {
 require __DIR__.'/header.php';
 ?>
 <main class="page-width library<?= preg_match('~^/bai-viet/[^/]+$~', $currentPath) ? ' library-reading' : '' ?>">
-    <nav class="library-breadcrumb" aria-label="Đường dẫn">
-        <a href="/">Trang chủ</a> <span aria-hidden="true">›</span> <span class="breadcrumb-current"><?= h($page['title']) ?></span>
-    </nav>
+    <?php require __DIR__.'/breadcrumbs.php'; ?>
     <?php if (in_array($currentPath, ['/luyen-go-phim-10-ngon'], true)): ?>
         <section class="library-interaction" data-typing hidden>
             <h2>Luyện gõ từ tiếng Anh</h2>

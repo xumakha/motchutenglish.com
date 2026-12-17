@@ -3,7 +3,7 @@
 // - Không gọi speak() ngay sau cancel(): Chrome hay nuốt mất phần đầu.
 // - Giữ tham chiếu utterance để trình duyệt không thu hồi giữa chừng (bị cắt phần cuối).
 // - Dùng một giọng nữ tiếng Anh cố định cho toàn website (xem FEMALE_VOICES).
-// - Từ nào có file MP3 thu sẵn (assets/audio/words) thì phát file thay cho giọng trình duyệt.
+// - Từ nào có file MP3 thu sẵn (audio.motchutenglish.com) thì phát file thay cho giọng trình duyệt.
 (() => {
     const supported = 'speechSynthesis' in window && typeof SpeechSynthesisUtterance === 'function';
     let current = null;
@@ -86,7 +86,7 @@
         }, afterMs);
     };
 
-    // Giọng thu sẵn: assets/audio/words/<slug>.mp3, danh sách trong index.json.
+    // Giọng thu sẵn: audio.motchutenglish.com/words/<slug>.mp3, danh sách trong index.json.
     // Có file thì phát file (giọng giống nhau mọi trình duyệt), không có thì dùng giọng trình duyệt.
     const slugOf = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
     // index.json: {"v": phiên bản, "words": [...]} — phiên bản được gắn vào đường dẫn MP3 để khi
@@ -104,25 +104,20 @@
             .catch(() => new Set());
         return recorded;
     };
-    const fileUrl = (slug) => `/assets/audio/words/${slug}.mp3${recordedVersion}`;
+    const fileUrl = (slug) => `https://audio.motchutenglish.com/words/${slug}.mp3${recordedVersion}`;
     const canPlayFiles = typeof Audio === 'function';
     let player = null;
-    // File MP3 được phát qua chính AudioContext đang giữ loa thức (không mở luồng phát mới,
-    // vốn hay bị nuốt mất phần đầu). Nếu loa vừa mới được đánh thức thì chờ đủ WARM_MS.
-    // Khi loa vừa được đánh thức (lần đầu mở trang, hoặc sau một lúc không đọc gì) thì chờ đủ
-    // khoảng này rồi mới phát. Nếu loa đang thức sẵn thì phát ngay.
     const WARM_MS = 1000;
-    const buffers = new Map();
-    const loadBuffer = (src) => {
-        if (!buffers.has(src)) {
-            const request = fetch(src)
-                .then((response) => { if (!response.ok) throw new Error(String(response.status)); return response.arrayBuffer(); })
-                .then((data) => new Promise((resolve, reject) => audioContext.decodeAudioData(data, resolve, reject)));
-            request.catch(() => buffers.delete(src));
-            buffers.set(src, request);
+    // Phát trực tiếp từ R2 bằng HTMLAudioElement, không cần quyền CORS để đọc dữ liệu MP3.
+    // Dùng lại file đã tải trước khi người dùng nhấn xuống.
+    let prepared = null;
+    function prepareFile(src) {
+        if (prepared?.src !== src || prepared.error) {
+            prepared = new Audio(src);
+            prepared.preload = 'auto';
         }
-        return buffers.get(src);
-    };
+        return prepared;
+    }
     const waitWarm = () => new Promise((resolve) => {
         const target = WARM_MS;
         const started = performance.now();
@@ -137,27 +132,10 @@
         if (!audioContext) setTimeout(resolve, LEAD_MS);
         else check();
     });
-    function playBuffer(buffer, onend) {
-        const source = audioContext.createBufferSource();
-        source.buffer = buffer;
-        source.connect(audioContext.destination);
-        player = source;
-        source.onended = () => {
-            if (player !== source) return;
-            player = null;
-            releaseAudio();
-            onend?.();
-        };
-        source.start(audioContext.currentTime + 0.03);
-    }
-
     function stopPlayer() {
         if (!player) return;
         player.onended = player.onerror = null;
-        try {
-            if (typeof player.pause === 'function') player.pause();
-            else player.stop();
-        } catch { /* đã dừng */ }
+        player.pause();
         player = null;
     }
 
@@ -184,8 +162,8 @@
         setTimeout(() => { if (current === utterance) releaseAudio(); }, 15000);
     }
 
-    function speakFile(src, fallback, onend, ticket) {
-        const audio = new Audio(src);
+    function speakFile(audio, fallback, onend, ticket) {
+        if (prepared === audio) prepared = null;
         player = audio;
         const finish = () => {
             if (player !== audio) return;
@@ -207,20 +185,14 @@
         const ticket = ++pending;
         const slug = slugOf(text);
         const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-        recordedReady().then((list) => {
-            const hasFile = canPlayFiles && slug && list.has(slug);
-            if (!hasFile) {
-                // Luôn chờ cùng một khoảng trước khi đọc, dù loa đang thức hay vừa bị ngắt câu trước.
-                return Promise.all([voicesReady, wait(LEAD_MS), waitWarm()]).then(() => ({ hasFile: false, buffer: null }));
-            }
-            const src = fileUrl(slug);
-            const buffer = audioContext ? loadBuffer(src).catch(() => null) : Promise.resolve(null);
-            return Promise.all([buffer, waitWarm()]).then(([decoded]) => ({ hasFile: true, buffer: decoded, src }));
-        }).then(({ hasFile, buffer, src }) => {
-            if (ticket !== pending) { onend?.(); return; } // bị câu mới thay thế trước khi kịp đọc
+        recordedReady().then(async (list) => {
+            if (ticket !== pending) { onend?.(); return; }
+            const audio = canPlayFiles && slug && list.has(slug) ? prepareFile(fileUrl(slug)) : null;
+            if (audio) await waitWarm();
+            else await Promise.all([voicesReady, wait(LEAD_MS), waitWarm()]);
+            if (ticket !== pending) { onend?.(); return; }
             const synth = () => speakSynth(text, rate, onend, ticket);
-            if (buffer) playBuffer(buffer, onend);
-            else if (hasFile) speakFile(src, synth, onend, ticket);
+            if (audio && !audio.error) speakFile(audio, synth, onend, ticket);
             else synth();
         });
         return true;
@@ -241,7 +213,7 @@
         if (!current && !player) releaseAudio();
         const slug = slugOf(String(text ?? ''));
         recordedReady().then((list) => {
-            if (slug && list.has(slug) && audioContext) loadBuffer(fileUrl(slug)).catch(() => {});
+            if (canPlayFiles && slug && list.has(slug)) prepareFile(fileUrl(slug));
         });
     }
     // Rời tab thì nhả thiết bị âm thanh ngay để không tốn pin.

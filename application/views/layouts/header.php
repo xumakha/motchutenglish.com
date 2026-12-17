@@ -3,9 +3,13 @@
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?=h($seoMeta['title'])?> | Một chút English</title><meta name="description" content="<?=h($seoMeta['description'])?>"><link rel="icon" href="<?=h(mce_setting('favicon_media_id')?'/media/'.(int)mce_setting('favicon_media_id'):'/favicon.ico')?>" sizes="any">
 <?php if (http_response_code()>=400 || in_array($parts[0], ['hoc','admin','ket-qua','account','dashboard','bat-dau','tai-khoan','tien-do','on-tap','so-tu-vung','tim-kiem','reward-shop','login','register','quen-mat-khau','dat-lai-mat-khau','xac-minh-email','huy-nhac-hoc','kiem-tra-dau-vao'], true)): ?><meta name="robots" content="noindex, nofollow"><?php endif ?>
 <meta name="csrf-token" content="<?=h($_SESSION['csrf'])?>">
-<link rel="canonical" href="<?=h(Identity::publicBase().'/'.trim($page,'/'))?>"><meta property="og:title" content="<?=h($seoMeta['title'])?> | Một Chút English"><meta property="og:type" content="website"><meta property="og:url" content="<?=h(Identity::publicBase().'/'.trim($page,'/'))?>">
+<?php
+$canonicalUrl = Identity::publicBase().'/'.trim($page, '/');
+$socialTitle = $seoMeta['title'].' | Một Chút English';
+$socialDescription = $seoMeta['description'];
+require __DIR__.'/social-meta.php';
+?>
 <script src="/assets/js/product.js" defer></script>
-<meta property="og:description" content="<?=h($seoMeta['description'])?>"><meta property="og:image" content="<?=h(Identity::publicBase().(mce_setting('logo_media_id')?'/media/'.(int)mce_setting('logo_media_id'):'/android-chrome-512x512.png'))?>">
 <?php if($page!==''&&http_response_code()<400&&in_array($parts[0],['lo-trinh','bai-hoc','tu-vung','kien-thuc','gioi-thieu'],true)): ?>
 <script type="application/ld+json"><?=json_encode(['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemListElement'=>[['@type'=>'ListItem','position'=>1,'name'=>'Trang chủ','item'=>Identity::publicBase().'/'],['@type'=>'ListItem','position'=>2,'name'=>$title,'item'=>Identity::publicBase().'/'.trim($page,'/')]]],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_UNICODE)?></script>
 <?php endif ?>

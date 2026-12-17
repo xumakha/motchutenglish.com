@@ -45,6 +45,27 @@ final class Home
         );
     }
 
+    public static function libraryBreadcrumbs(string $path): array
+    {
+        $pages = self::spagePages();
+        $labels = [
+            '/tu-vung' => 'Từ vựng',
+            '/bai-viet' => 'Bài viết',
+            '/ngu-phap-tieng-anh' => 'Ngữ pháp',
+            '/dong-tu-co-quy-tac' => 'Động từ có quy tắc',
+            '/dong-tu-bat-quy-tac' => 'Động từ bất quy tắc',
+        ];
+        $crumbs = [['Trang chủ', '/']];
+        $prefix = '';
+        foreach (explode('/', trim($path, '/')) as $segment) {
+            $prefix .= '/'.$segment;
+            if (isset($pages[$prefix])) {
+                $crumbs[] = [$labels[$prefix] ?? $pages[$prefix]['title'], $prefix];
+            }
+        }
+        return $crumbs;
+    }
+
     public static function spageLink(string $path): string
     {
         return match ($path) {

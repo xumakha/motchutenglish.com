@@ -30,21 +30,13 @@ $shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-cho
         )];
     }
     ?>
-    <link rel="canonical" href="<?= h($canonicalUrl) ?>">
-    <meta property="og:site_name" content="Một Chút English">
-    <meta property="og:locale" content="vi_VN">
-    <meta property="og:type" content="<?= h($ogType ?? 'website') ?>">
-    <meta property="og:title" content="<?= h($socialTitle) ?>">
-    <?php if ($description !== ''): ?><meta property="og:description" content="<?= h($description) ?>"><?php endif; ?>
-    <meta property="og:url" content="<?= h($canonicalUrl) ?>">
-    <meta property="og:image" content="<?= h($siteUrl) ?>/android-chrome-512x512.png">
-    <meta property="og:image:width" content="512">
-    <meta property="og:image:height" content="512">
-    <meta property="og:image:alt" content="Một Chút English">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="<?= h($socialTitle) ?>">
-    <?php if ($description !== ''): ?><meta name="twitter:description" content="<?= h($description) ?>"><?php endif; ?>
-    <meta name="twitter:image" content="<?= h($siteUrl) ?>/android-chrome-512x512.png">
+    <?php
+    if ($currentPath === '/') {
+        $socialTitle = 'Một Chút English – Học tiếng Anh miễn phí mỗi ngày';
+    }
+    $socialDescription = $description;
+    require __DIR__.'/../layouts/social-meta.php';
+    ?>
     <?php if ($currentPath !== '/login'): ?>
     <script type="application/ld+json"><?= json_encode($jsonLd, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) ?></script>
     <?php endif; ?>

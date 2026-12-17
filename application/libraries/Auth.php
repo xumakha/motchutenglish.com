@@ -15,7 +15,7 @@ function start_auth_session(): void
     $_SERVER['MCE_REQUEST_ID']=bin2hex(random_bytes(8));
     header('X-Request-ID: '.$_SERVER['MCE_REQUEST_ID']);
     header('Referrer-Policy: strict-origin-when-cross-origin');
-    header("Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'");
+    header("Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' https://audio.motchutenglish.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'");
     if ($secure) header('Strict-Transport-Security: max-age=31536000');
     if (!isset($_SESSION['csrf'])) $_SESSION['csrf'] = bin2hex(random_bytes(32));
 }

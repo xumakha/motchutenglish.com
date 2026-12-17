@@ -7,14 +7,12 @@ $title = $page['title'].' – Trang '.$result['pageNumber'].' | Một Chút Engl
 $description = $page['description'];
 $previous = $result['pageNumber'] - 1;
 $canonicalPath = $currentPath.'?trang='.$result['pageNumber'];
-$breadcrumbs = [['Trang chủ', '/'], ['Bài viết', '/bai-viet'], [$page['title'], $currentPath]];
+$breadcrumbs = Home::libraryBreadcrumbs($currentPath);
+$breadcrumbs[] = ['Trang '.$result['pageNumber'], $canonicalPath];
 require __DIR__.'/header.php';
 ?>
 <main class="page-width library">
-    <nav class="library-breadcrumb" aria-label="Đường dẫn">
-        <a href="/">Trang chủ</a> <span aria-hidden="true">›</span>
-        <a href="/bai-viet">Bài viết</a>
-    </nav>
+    <?php require __DIR__.'/breadcrumbs.php'; ?>
     <article class="library-content">
         <h1><?= h($page['title']) ?></h1>
         <ul class="cards">
