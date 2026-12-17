@@ -1,0 +1,56 @@
+/* Bắn từ vũ trụ */
+.library-content .library-interaction.typing-game, .library-interaction.typing-game { padding: 0; overflow: hidden; border: 2.5px solid var(--ink, #1e2a44); border-radius: 22px; background: #08162e; scroll-margin-top: 80px; }
+.typing-stage { position: relative; width: 100%; overflow: hidden; background: #08162e; color: #fff; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+.typing-stage:fullscreen { height: 100vh; border-radius: 0; }
+.typing-canvas { display: block; width: 100%; }
+
+.typing-hud { position: absolute; z-index: 2; inset: 10px 10px auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 8px; pointer-events: none; }
+.typing-stats { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0; }
+.typing-hearts { padding: 4px 10px; border-radius: 999px; background: rgba(8, 22, 46, .72); font-size: 15px; letter-spacing: 1px; }
+.typing-chip { padding: 5px 11px; border-radius: 999px; background: rgba(8, 22, 46, .72); color: #e3f2ff; font-size: 14px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.typing-chip b { color: #fff; }
+.typing-combo.is-hot { background: #ff7043; }
+.typing-score b { color: #ffd54f; }
+.typing-tools { display: flex; gap: 6px; pointer-events: auto; }
+.typing-tool { display: grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 2px solid rgba(255, 255, 255, .35); border-radius: 12px; background: rgba(8, 22, 46, .72); color: #fff; font-size: 17px; line-height: 1; cursor: pointer; }
+.typing-tool:hover, .typing-tool:focus-visible { border-color: #ffd54f; outline: none; }
+
+.typing-typed { position: absolute; z-index: 2; left: 50%; bottom: 112px; margin: 0; padding: 2px 12px; transform: translateX(-50%); border-radius: 10px; background: rgba(8, 22, 46, .6); color: #ffd54f; font-size: 22px; font-weight: 900; letter-spacing: .12em; pointer-events: none; }
+.typing-hint { position: absolute; z-index: 2; left: 0; right: 0; bottom: 6px; margin: 0; color: rgba(214, 236, 255, .75); font-size: 12px; font-weight: 700; text-align: center; pointer-events: none; }
+.typing-input { position: absolute; left: 0; bottom: 0; width: 1px; height: 1px; padding: 0; border: 0; opacity: 0; font-size: 16px; }
+
+.typing-overlay { position: absolute; z-index: 3; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 24px 16px; background: rgba(6, 16, 34, .66); backdrop-filter: blur(2px); text-align: center; overflow-y: auto; }
+.typing-overlay[hidden] { display: none !important; }
+.typing-badge { margin: 0; padding: 5px 14px; border-radius: 999px; background: #ffd54f; color: #1e2a44; font-size: 14px; font-weight: 900; }
+.typing-title { margin: 0; color: #fff; font-size: clamp(1.35rem, 3.4vw, 2rem); font-weight: 900; line-height: 1.2; }
+.typing-rules { display: grid; gap: 6px; margin: 4px 0; padding: 0; list-style: none; color: #d6ecff; font-size: 15px; font-weight: 700; text-align: left; }
+.typing-rules li { margin: 0; }
+.typing-best, .typing-new-best { margin: 0; color: #ffd54f; font-weight: 900; }
+.typing-note { max-width: 420px; margin: 0; color: rgba(214, 236, 255, .7); font-size: 12px; }
+.typing-play { min-width: 180px; padding: 12px 24px; border: 2.5px solid #1e2a44; border-radius: 16px; background: #ffd54f; box-shadow: 0 4px 0 #1e2a44; color: #1e2a44; font: inherit; font-size: 18px; font-weight: 900; cursor: pointer; }
+.typing-play:hover { background: #ffca28; }
+.typing-play:active { transform: translateY(3px); box-shadow: 0 1px 0 #1e2a44; }
+.typing-play:focus-visible, .typing-ghost:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.typing-ghost { padding: 8px 16px; border: 2px solid rgba(255, 255, 255, .5); border-radius: 12px; background: transparent; color: #fff; font: inherit; font-weight: 800; cursor: pointer; }
+
+.typing-overlay { justify-content: safe center; }
+.typing-over { gap: 8px; }
+.typing-emoji { margin: 0; font-size: 40px; line-height: 1; }
+.typing-result { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; width: min(100%, 520px); margin: 4px 0; }
+.typing-result div { padding: 8px 4px; border-radius: 14px; background: rgba(255, 255, 255, .1); }
+.typing-result dt { color: #b3d4f5; font-size: 12px; font-weight: 700; }
+.typing-result dd { margin: 2px 0 0; color: #fff; font-size: 18px; font-weight: 900; }
+.typing-missed { width: min(100%, 520px); padding: 10px 14px; border-radius: 14px; background: rgba(255, 255, 255, .08); text-align: left; }
+.typing-missed-title { margin: 0 0 4px; color: #ffcc80; font-weight: 900; }
+.typing-missed ul, .library-content .typing-missed ul { display: grid; padding-inline-start: 0; gap: 4px; margin: 0; padding: 0; list-style: none; color: #e3f2ff; font-size: 14px; }
+.typing-missed li { margin: 0; }
+.typing-say { padding: 0 4px; border: 0; background: none; color: inherit; cursor: pointer; }
+
+@media (max-width: 520px) {
+    .typing-result { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .typing-chip { padding: 4px 8px; font-size: 12px; }
+    .typing-hearts { font-size: 12px; }
+    .typing-tool { width: 34px; height: 34px; font-size: 15px; }
+    .typing-typed { bottom: 104px; font-size: 18px; }
+    .typing-hint { display: none; }
+}

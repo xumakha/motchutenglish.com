@@ -195,6 +195,8 @@
         const previous = readBest();
         const newBest = score > 0 && (previous === null || score > previous);
         if (newBest) writeBest(score);
+        // Báo kết quả cho tài khoản (nếu đã đăng nhập): ghi kỷ lục, chuỗi ngày, nhiệm vụ.
+        window.dispatchEvent(new CustomEvent('mce:game-result', { detail: { game: 'parrot', score } }));
         const best = newBest ? score : previous;
         $('[data-over-emoji]').textContent = savedCount === ROUNDS ? '🏆' : savedCount >= 3 ? '🦜' : '💦';
         $('[data-over-headline]').textContent = savedCount === ROUNDS

@@ -10,6 +10,7 @@ final class Home
         '/tro-choi-hoc-tieng-anh/game-lat-the-ghep-cap' => 'match',
         '/tro-choi-hoc-tieng-anh/doan-tu-tieng-anh-wordle' => 'wordle',
         '/tro-choi-hoc-tieng-anh/game-treo-co-tieng-anh' => 'parrot',
+        '/tro-choi-hoc-tieng-anh/game-go-phim-ban-tu-vung' => 'typing',
     ];
 
     /** Từ trong từ điển có 4–10 chữ cái thường, nghĩa ngắn: dùng làm dữ liệu cho game. */

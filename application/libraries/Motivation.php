@@ -27,16 +27,19 @@ final class Motivation {
     public static function day(array $profile,?DateTimeImmutable $now=null): string { return ($now??mce_now())->setTimezone(new DateTimeZone($profile['quest_timezone']))->format('Y-m-d'); }
     public static function quests(int $uid,array $p,?DateTimeImmutable $now=null): void {
         $now??=mce_now();$date=self::day($p,$now);
-        if (mce_one('SELECT user_id FROM mce_quests WHERE user_id=? AND local_date=? LIMIT 1',[$uid,$date])) return;
+        // Bộ nhiệm vụ của ngày được chốt ở lần tạo đầu tiên. Nhiệm vụ "Chơi 1 trò ôn tập" (thư viện mới) luôn có,
+        // kể cả ngày đã chốt trước khi có nhiệm vụ này.
+        $addGame=fn()=>mce_query('INSERT IGNORE INTO mce_quests(user_id,local_date,template,timezone,target) VALUES (?,?,?,?,1)',[$uid,$date,'game',$p['quest_timezone']]);
+        if (mce_one('SELECT user_id FROM mce_quests WHERE user_id=? AND local_date=? LIMIT 1',[$uid,$date])) { $addGame(); return; }
         $available=Content::lessons();$count=count($available);
         $due=(int)mce_query('SELECT COUNT(*) FROM mce_review_cards WHERE user_id=? AND hidden=0 AND due_at<=?',[$uid,mce_sqltime($now)])->fetchColumn();
-        if(!$count&&!$due)return;
         $objective=0;
         foreach($available as $v)foreach(mce_decode($v['document'])['exercises'] as $e)if(!in_array($e['type'],['self','flashcard'],true))$objective++;
         $tasks=$count?['lesson'=>1]:[];
         if ($due>0) $tasks['review']=min(5,$due); elseif($count) $tasks['practice']=1;
         if ($objective) $tasks['correct']=min(5,$objective);
         foreach($tasks as $type=>$target) mce_query('INSERT IGNORE INTO mce_quests(user_id,local_date,template,timezone,target) VALUES (?,?,?,?,?)',[$uid,$date,$type,$p['quest_timezone'],$target]);
+        $addGame();
     }
     public static function questEvent(int $uid,array $p,string $type,string $source): void {
         $date=self::day($p);$q=mce_one('SELECT * FROM mce_quests WHERE user_id=? AND local_date=? AND template=? FOR UPDATE',[$uid,$date,$type]);if(!$q) return;

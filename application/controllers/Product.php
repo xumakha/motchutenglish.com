@@ -20,6 +20,7 @@ final class Product {
                 if(preg_match('#^attempts/([a-f0-9]{32})$#D',$route,$m))$result=Study::publicAttempt(Study::read($m[1]));
                 elseif(preg_match('#^admin/import-status/([a-f0-9]{32})$#D',$route,$m))$result=ImportStatus::read($m[1]);
                 elseif($route==='review/queue')$result=Review::queue(mce_uid(),isset($_GET['more']))['cards'];
+                elseif($route==='library/saved')$result=['slugs'=>LibrarySync::savedSlugs(mce_uid())];
                 elseif($route==='catalog')$result=Content::paths();
                 elseif($route==='progress'){$uid=mce_uid();$result=mce_all('SELECT * FROM mce_progress WHERE user_id=?',[$uid]);}
                 elseif(in_array($route,['me/rewards','me/quests','me/streak'],true)){
@@ -69,6 +70,10 @@ final class Product {
             $uid=mce_uid();$id=(int)($d['pathId']??0);if(!Content::lessons($id))throw new ProductError(404,'Lộ trình chưa khả dụng.');
             mce_profile($uid);mce_transaction(function()use($uid,$id){mce_query('INSERT IGNORE INTO mce_enrollments(user_id,path_id) VALUES (?,?)',[$uid,$id]);mce_query('UPDATE mce_profiles SET path_id=? WHERE user_id=?',[$id,$uid]);});return ['saved'=>true];
         }
+        if($route==='library/save-word')return LibrarySync::saveWord(mce_uid(),$d);
+        if($route==='library/remove-word')return LibrarySync::removeWord(mce_uid(),$d);
+        if($route==='activity/pulse')return LibrarySync::pulse(mce_uid());
+        if($route==='activity/game')return LibrarySync::gameResult(mce_uid(),$d);
         if($route==='vocabulary/save') {
             $uid=mce_uid();$id=(int)($d['senseId']??0);$v=mce_one("SELECT * FROM mce_vocabulary WHERE id=? AND status='published'",[$id]);if(!$v)throw new ProductError(404,'Không tìm thấy nghĩa từ.');$notes=mce_field('notes',fn()=>mce_text($d['notes']??'',2000,false));
             mce_transaction(function()use($uid,$id,$v,$notes,$d){
@@ -219,6 +224,7 @@ final class Product {
                     $result['due']=(int)mce_query('SELECT COUNT(*) FROM mce_review_cards WHERE user_id=? AND hidden=0 AND due_at<=?',[$uid,mce_sqltime()])->fetchColumn();
                     $result['todaySeconds']=(int)mce_query('SELECT COALESCE(SUM(seconds),0) FROM mce_active_time WHERE user_id=? AND local_date=?',[$uid,Motivation::day($p)])->fetchColumn();
                     $result['balances']=mce_all('SELECT currency,SUM(amount) AS amount FROM reward_ledger WHERE user_id=? GROUP BY currency',[$uid]);
+                    $result['suggestions']=LibrarySync::suggestions($uid,Motivation::day($p));$result['gameRecords']=LibrarySync::gameRecords($uid);$result['savedCount']=LibrarySync::savedCount($uid);$result['allLessons']=Content::lessons();
                     $result['guestImports']=mce_all('SELECT a.id,v.title FROM mce_attempts a JOIN mce_versions v ON v.id=a.version_id WHERE a.user_id IS NULL AND a.guest_key=? ORDER BY a.started_at DESC LIMIT 5',[Study::guestKey()]);
                 } elseif($root==='on-tap') {
                     $queue=Review::queue($uid,isset($_GET['more']),isset($_GET['manage']),null,$_GET['page']??1);$result['profile']=$queue['profile'];$result['title']='Ôn lại một chút';$result['reviewUsed']=$queue['used'];$result['cards']=$queue['cards'];$result['paging']=$queue['paging'];
@@ -259,7 +265,7 @@ final class Product {
                     $needle=mb_strtolower($q);foreach(Content::lessons() as $l)if(str_contains(mb_strtolower($l['title'].' '.$l['document']),$needle))$result['matches'][]=['title'=>$l['title'],'url'=>'/bai-hoc/'.$l['slug'],'type'=>'Bài học'];
                     foreach(mce_all("SELECT lemma,slug FROM mce_vocabulary WHERE status='published' AND (lemma LIKE ? OR meaning LIKE ?) LIMIT 30",['%'.$q.'%','%'.$q.'%']) as $v)$result['matches'][]=['title'=>$v['lemma'],'url'=>'/tu-vung/'.$v['slug'],'type'=>'Từ vựng'];
                     foreach(mce_all("SELECT title,slug FROM mce_articles WHERE status='published' AND (title LIKE ? OR body LIKE ?) LIMIT 30",['%'.$q.'%','%'.$q.'%']) as $v)$result['matches'][]=['title'=>$v['title'],'url'=>'/kien-thuc/'.$v['slug'],'type'=>'Kiến thức'];
-                    $result['matches']=array_slice($result['matches'],0,60);
+                    $result['matches']=array_slice(array_merge(LibrarySync::search($q,60),$result['matches']),0,60);
                 }
             } elseif($root==='admin'&&$slug) {
                 mce_staff(in_array($slug,['users','settings','audit','operations'],true));$result['adminSection']=$slug;$result['title']='Quản trị - '.$slug;
@@ -273,7 +279,7 @@ final class Product {
             } elseif(in_array($root,['gioi-thieu','lien-he','dieu-khoan','bao-mat'],true))$result['title']=match($root){'gioi-thieu'=>'Về Một Chút English','lien-he'=>'Liên hệ','dieu-khoan'=>'Điều khoản sử dụng','bao-mat'=>'Quyền riêng tư'};
             else throw new ProductError(404,'Không tìm thấy trang.');
         } catch(Throwable $e) {
-            if($e instanceof ProductError&&$e->status===401&&($_SERVER['REQUEST_METHOD']??'GET')==='GET')auth_redirect('login');
+            if($e instanceof ProductError&&$e->status===401&&($_SERVER['REQUEST_METHOD']??'GET')==='GET')auth_redirect('login?next='.rawurlencode('/'.trim($path,'/')));
             http_response_code($e instanceof ProductError?$e->status:503);$result['error']=$e instanceof ProductError?$e->getMessage():'Dữ liệu tạm thời chưa khả dụng. Vui lòng thử lại.';
             if(!($e instanceof ProductError))error_log('Product page ['.($_SERVER['MCE_REQUEST_ID']??'cli').'] '.get_class($e));
         }return $result;

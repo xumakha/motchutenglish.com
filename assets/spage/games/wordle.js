@@ -295,6 +295,8 @@
         const previous = readBest();
         const newBest = points > 0 && (previous === null || points > previous);
         if (newBest) writeBest(points);
+        // Báo kết quả cho tài khoản (nếu đã đăng nhập): ghi kỷ lục, chuỗi ngày, nhiệm vụ.
+        window.dispatchEvent(new CustomEvent('mce:game-result', { detail: { game: 'wordle', score: points } }));
         $('[data-over-emoji]').textContent = found.length === ROUNDS ? '🏆' : found.length >= 3 ? '🎉' : '🔎';
         $('[data-over-headline]').textContent = found.length === ROUNDS ? 'Thám tử từ vựng!' : found.length >= 3 ? 'Làm tốt lắm!' : 'Lần sau sẽ khá hơn!';
         $('[data-over-detail]').textContent = `Bạn tìm ra ${found.length}/${ROUNDS} từ (${MODES[mode].name}).`;

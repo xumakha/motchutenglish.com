@@ -46,6 +46,15 @@ function auth_redirect(string $path): void
     header('Location: /'.ltrim($path, '/'), true, 303);
     exit;
 }
+/** Trang quay lại sau khi đăng nhập: chỉ nhận đường dẫn nội bộ, mặc định là trang học. */
+function auth_next_path(): string
+{
+    $next = (string) ($_POST['next'] ?? $_GET['next'] ?? '');
+    if ($next === '' || $next[0] !== '/' || str_starts_with($next, '//') || str_contains($next, '\\') || preg_match('/[\x00-\x1f\x7f]/', $next)) return '/hoc';
+    $path = (string) parse_url($next, PHP_URL_PATH);
+    if (preg_match('#^/(login|register|logout|dat-lai-mat-khau|quen-mat-khau)(/|$)#', $path)) return '/hoc';
+    return $next;
+}
 function sign_in(array $user): void
 {
     session_regenerate_id(true);
@@ -68,7 +77,7 @@ function handle_auth(string $page): array
     if ($page === 'account' && !current_user()) auth_redirect('login');
     if ($method !== 'POST') {
         if ($page === 'logout') { http_response_code(405); header('Allow: POST'); $errors[] = 'Vui lòng dùng nút Đăng xuất.'; }
-        elseif (in_array($page, ['login','register'], true) && current_user()) auth_redirect('account');
+        elseif (in_array($page, ['login','register'], true) && current_user()) auth_redirect(auth_next_path());
         return $errors;
     }
     if (!csrf_valid()) { http_response_code(403); return ['Phiên làm việc đã hết hạn. Vui lòng tải lại trang và thử lại.']; }
@@ -80,7 +89,7 @@ function handle_auth(string $page): array
         auth_redirect('login');
     }
     if ($page === 'account') { http_response_code(405); header('Allow: GET'); return ['Thao tác không được hỗ trợ.']; }
-    if (current_user()) auth_redirect('account');
+    if (current_user()) auth_redirect(auth_next_path());
     $email = strtolower(trim(post_value('email')));
     $password = post_value('password');
     $name = trim(post_value('name'));
@@ -116,7 +125,7 @@ function handle_auth(string $page): array
             }
             sign_in($user);
         }
-        auth_redirect('account');
+        auth_redirect(auth_next_path());
     } catch (Throwable $e) {
         error_log('Authentication database error ['.($_SERVER['MCE_REQUEST_ID']??'cli').']: '.get_class($e));
         http_response_code(503);

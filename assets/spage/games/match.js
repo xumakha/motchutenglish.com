@@ -228,6 +228,8 @@
         const previous = readBest(level);
         const newBest = previous === null || moves < previous;
         if (newBest) writeBest(level, moves);
+        // Báo kết quả cho tài khoản (nếu đã đăng nhập): ghi kỷ lục, chuỗi ngày, nhiệm vụ.
+        window.dispatchEvent(new CustomEvent('mce:game-result', { detail: { game: 'match', score: moves, variant: String(level), lowerIsBetter: true } }));
         const best = newBest ? moves : previous;
         const stars = moves <= pairs + 4 ? 3 : moves <= pairs * 2 ? 2 : 1;
         $('[data-over-stars]').textContent = '⭐'.repeat(stars);

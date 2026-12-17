@@ -256,6 +256,8 @@
         const previous = readBest();
         const newBest = score > 0 && (previous === null || score > previous);
         if (newBest) writeBest(score);
+        // Báo kết quả cho tài khoản (nếu đã đăng nhập): ghi kỷ lục, chuỗi ngày, nhiệm vụ.
+        window.dispatchEvent(new CustomEvent('mce:game-result', { detail: { game: 'abc', score } }));
         const best = newBest ? score : previous;
         $('[data-over-emoji]').textContent = firstTry >= 8 ? '🌟' : '👏';
         $('[data-over-headline]').textContent = firstTry === rounds.length ? 'Tuyệt vời! Bé đúng hết!' : 'Giỏi lắm!';

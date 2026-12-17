@@ -255,6 +255,8 @@
         const previous = readBest();
         const newBest = previous === null || score > previous;
         if (newBest) writeBest(score);
+        // Báo kết quả cho tài khoản (nếu đã đăng nhập): ghi kỷ lục, chuỗi ngày, nhiệm vụ.
+        window.dispatchEvent(new CustomEvent('mce:game-result', { detail: { game: 'scramble', score } }));
         const best = newBest ? score : previous;
         $('[data-over-emoji]').textContent = solved >= 9 ? '🏆' : solved >= 6 ? '🎉' : '💪';
         $('[data-over-headline]').textContent = solved >= 9 ? 'Cao thủ xếp chữ!' : solved >= 6 ? 'Làm tốt lắm!' : 'Cố gắng thêm nhé!';

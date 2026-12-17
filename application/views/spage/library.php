@@ -23,7 +23,7 @@ require __DIR__.'/header.php';
     <nav class="library-breadcrumb" aria-label="Đường dẫn">
         <a href="/">Trang chủ</a> <span aria-hidden="true">›</span> <span class="breadcrumb-current"><?= h($page['title']) ?></span>
     </nav>
-    <?php if (in_array($currentPath, ['/luyen-go-phim-10-ngon', '/tro-choi-hoc-tieng-anh/game-go-phim-ban-tu-vung'], true)): ?>
+    <?php if (in_array($currentPath, ['/luyen-go-phim-10-ngon'], true)): ?>
         <section class="library-interaction" data-typing hidden>
             <h2>Luyện gõ từ tiếng Anh</h2>
             <p>Gõ từ đang hiện rồi nhấn Enter. Hoàn thành 10 từ để xem tốc độ.</p>

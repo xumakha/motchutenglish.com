@@ -79,36 +79,10 @@ $shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-cho
     <?php endif; ?>
     <link rel="stylesheet" href="<?= h($asset('/assets/css/redesign.css')) ?>">
     <link rel="stylesheet" href="<?= h($asset('/assets/spage/motchut.css')) ?>">
+    <?php if (current_user()): ?>
+        <?php if ($currentPath !== '/login'): ?><meta name="csrf-token" content="<?= h($_SESSION['csrf']) ?>"><?php endif; ?>
+        <script src="<?= h($asset('/assets/spage/account.js')) ?>" defer></script>
+    <?php endif; ?>
 </head>
 <body class="redesign catalog-shell">
-<aside class="sidebar">
-    <a href="/" class="logo"><img src="/assets/images/logo.png" alt="" width="40" height="40"> Một Chút English</a>
-    <?php require __DIR__.'/navigation.php'; ?>
-</aside>
-<div class="shell">
-    <header class="topbar">
-        <a href="/" class="logo compact"><img src="/assets/images/logo.png" alt="" width="40" height="40"> Một Chút English</a>
-        <nav class="shortcuts" aria-label="Trang chủ">
-            <?php foreach ($shortcuts as $path => $label): ?>
-                <a href="<?= h($path) ?>"><?= h($label) ?></a>
-            <?php endforeach; ?>
-        </nav>
-        <div class="top-actions">
-            <a class="button login" href="/login"<?= $currentPath === '/login' ? ' aria-current="page"' : '' ?>>⇥ Đăng nhập</a>
-            <button class="menu-toggle" type="button" aria-label="Mở menu" aria-haspopup="dialog" aria-controls="library-menu">
-                <span aria-hidden="true">☰</span>
-            </button>
-        </div>
-    </header>
-    <dialog id="library-menu" class="library-menu" aria-labelledby="library-menu-title">
-        <div class="menu-heading">
-            <h2 id="library-menu-title">Menu</h2>
-            <form method="dialog">
-                <button class="menu-toggle" type="submit" aria-label="Đóng menu" autofocus>×</button>
-            </form>
-        </div>
-        <div class="menu-account">
-            <a class="button login" href="/login"<?= $currentPath === '/login' ? ' aria-current="page"' : '' ?>>⇥ Đăng nhập</a>
-        </div>
-        <?php require __DIR__.'/navigation.php'; ?>
-    </dialog>
+<?php require __DIR__.'/chrome.php'; ?>

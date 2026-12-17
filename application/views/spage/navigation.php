@@ -1,5 +1,5 @@
 <nav aria-label="Thư viện Một Chút English">
-    <?php foreach ($data['navigation'] as $index => $item): ?>
+    <?php foreach ($shellData['navigation'] as $index => $item): ?>
         <?php if (isset($groups[$index])): ?>
             <p><?= h($groups[$index]) ?></p>
         <?php endif; ?>

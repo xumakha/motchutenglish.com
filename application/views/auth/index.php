@@ -10,6 +10,7 @@ if ($page === 'account' && current_user()): $user = current_user();
     <?php if ($page !== 'logout'): ?>
     <form method="post" action="<?=h(url($page))?>" class="auth-form">
         <input type="hidden" name="csrf" value="<?=h($_SESSION['csrf'])?>">
+        <?php if (($authNext = auth_next_path()) !== '/hoc'): ?><input type="hidden" name="next" value="<?=h($authNext)?>"><?php endif ?>
         <?php if ($register): ?><label for="name">Tên của bạn</label><input id="name" name="name" autocomplete="name" maxlength="100" required value="<?=h(post_value('name'))?>"><?php endif ?>
         <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required value="<?=h(post_value('email'))?>">
         <label for="password">Mật khẩu</label><input id="password" name="password" type="password" autocomplete="<?=$register?'new-password':'current-password'?>" <?=$register?'minlength="8"':''?> required aria-describedby="password-hint">
@@ -17,7 +18,7 @@ if ($page === 'account' && current_user()): $user = current_user();
         <?php if ($register): ?><label for="password_confirm">Nhập lại mật khẩu</label><input id="password_confirm" name="password_confirm" type="password" autocomplete="new-password" minlength="8" required><?php endif ?>
         <button class="button" type="submit"><?=$register?'Đăng ký':'Đăng nhập'?></button>
     </form>
-    <p class="auth-switch"><?=$register?'Đã có tài khoản?':'Chưa có tài khoản?'?> <?php linkTo($register?'login':'register', $register?'Đăng nhập':'Đăng ký', 'button secondary'); ?></p>
+    <p class="auth-switch"><?=$register?'Đã có tài khoản?':'Chưa có tài khoản?'?> <a class="button secondary" href="<?=h(url($register?'login':'register').(auth_next_path() !== '/hoc' ? '?next='.rawurlencode(auth_next_path()) : ''))?>"><?=$register?'Đăng nhập':'Đăng ký'?></a></p>
     <?php endif ?>
     </section>
 <?php endif ?>
