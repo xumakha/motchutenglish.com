@@ -18,7 +18,8 @@
 .catalog-shell .logo img { flex: none; object-fit: contain; }
 .catalog-shell .sidebar nav a { font-size: 13px; }
 .catalog-shell .sidebar nav a[aria-current] { box-shadow: var(--shadow); }
-.catalog-shell .topbar { background: var(--surface); border-color: var(--ink); }
+.catalog-shell .topbar { z-index: 30; background: var(--surface); border-color: var(--ink); }
+.library-interaction { isolation: isolate; }
 .catalog-shell .topbar .login { font-size: 17px; }
 
 .catalog-shell .hero {

@@ -1,6 +1,6 @@
 /* Bắn từ vũ trụ */
 .library-content .library-interaction.typing-game, .library-interaction.typing-game { padding: 0; overflow: hidden; border: 2.5px solid var(--ink, #1e2a44); border-radius: 22px; background: #08162e; scroll-margin-top: 80px; }
-.typing-stage { position: relative; width: 100%; overflow: hidden; background: #08162e; color: #fff; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+.typing-stage { position: relative; isolation: isolate; width: 100%; overflow: hidden; background: #08162e; color: #fff; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
 .typing-stage:fullscreen { height: 100vh; border-radius: 0; }
 .typing-canvas { display: block; width: 100%; }
 
