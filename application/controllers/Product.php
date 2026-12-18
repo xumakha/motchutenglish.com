@@ -433,7 +433,17 @@ final class Product {
             echo ':root{--primary:'.$p.';--accent:'.$a.';--brand-primary:'.$p.';--brand-accent:'.$a.';}';exit;
         }
         if($type==='health'){try{db()->query('SELECT 1');http_response_code(200);echo 'ok';}catch(Throwable $e){http_response_code(503);echo 'unavailable';}exit;}
-        if($type==='robots.txt'){header('Content-Type: text/plain');echo "User-agent: *\nDisallow: /admin\nDisallow: /api/\nSitemap: ".Identity::publicBase()."/sitemap.xml\n";exit;}
+        if($type==='robots.txt'){
+            // Chặn khu vực riêng tư/ứng dụng (không có giá trị tìm kiếm, tốn crawl budget).
+            // KHÔNG chặn /tu-dien/ (noindex,follow: Google cần crawl để thấy noindex và đi theo link),
+            // KHÔNG chặn /assets/ (Google cần CSS/JS để render). Dùng $ để không chặn nhầm trang cùng tiền tố.
+            $rules=['/admin','/api/','/du-lieu/','/spage-preview','/hoc$','/hoc/','/ket-qua/','/bat-dau$','/dashboard$','/account$',
+                '/tai-khoan$','/tai-khoan/','/tien-do$','/on-tap$','/so-tu-vung$','/reward-shop$','/tim-kiem','/*?q=','/*&q=',
+                '/dat-lai-mat-khau','/xac-minh-email','/huy-nhac-hoc','/logout$'];
+            header('Content-Type: text/plain; charset=utf-8');
+            echo "User-agent: *\nAllow: /\n";
+            foreach($rules as $r) echo "Disallow: $r\n";
+            echo "\nSitemap: ".Identity::publicBase()."/sitemap.xml\n";exit;}
         header('Content-Type: application/xml; charset=utf-8');
         $base = Identity::publicBase();
         $groups = Home::sitemapGroups();
