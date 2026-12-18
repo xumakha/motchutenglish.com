@@ -11,7 +11,8 @@ function render_page(array $result, string $page): void
     $listening = $data['listening'];
     $parts = explode('/', $page);
     extract($result, EXTR_SKIP);
-    require APP_PATH.'/views/layouts/header.php';
+    $layout = $parts[0] === 'admin' ? 'admin' : 'layouts';
+    require APP_PATH.'/views/'.$layout.'/header.php';
     require APP_PATH.'/views/'.$result['view'].'.php';
-    require APP_PATH.'/views/layouts/footer.php';
+    require APP_PATH.'/views/'.$layout.'/footer.php';
 }

@@ -42,6 +42,7 @@ $shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-cho
     <?php endif; ?>
     <link rel="icon" href="/favicon.ico">
     <link rel="stylesheet" href="/assets/fonts/design-fonts.css">
+    <?php if (!empty($noindex)): ?><meta name="robots" content="<?= is_string($noindex) ? h($noindex) : 'noindex,nofollow' ?>"><?php endif; ?>
     <?php if ($currentPath === '/login'): ?>
         <meta name="robots" content="noindex,follow">
         <meta name="csrf-token" content="<?= h($_SESSION['csrf']) ?>">
@@ -58,12 +59,15 @@ $shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-cho
     ?>
     <link rel="stylesheet" href="<?= h($asset('/assets/spage/home.css')) ?>">
     <script src="<?= h($asset('/assets/spage/menu.js')) ?>" defer></script>
+    <script src="<?= h($asset('/assets/spage/roadmap-timer.js')) ?>" defer></script>
     <script src="<?= h($asset('/assets/spage/speech.js')) ?>" defer></script>
     <?php if ($currentPath === '/'): ?>
         <script src="<?= h($asset('/assets/spage/home.js')) ?>" defer></script>
     <?php elseif ($currentPath !== '/login'): ?>
         <link rel="stylesheet" href="<?= h($asset('/assets/spage/library.css')) ?>">
         <script src="<?= h($asset('/assets/spage/library.js')) ?>" defer></script>
+        <link rel="stylesheet" href="<?= h($asset('/assets/spage/toc.css')) ?>">
+        <script src="<?= h($asset('/assets/spage/toc.js')) ?>" defer></script>
         <?php if (isset(Home::GAMES[$currentPath])): ?>
             <link rel="stylesheet" href="<?= h($asset('/assets/spage/games/'.Home::GAMES[$currentPath].'.css')) ?>">
             <script src="<?= h($asset('/assets/spage/games/'.Home::GAMES[$currentPath].'.js')) ?>" defer></script>
@@ -71,10 +75,21 @@ $shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-cho
     <?php endif; ?>
     <link rel="stylesheet" href="<?= h($asset('/assets/css/redesign.css')) ?>">
     <link rel="stylesheet" href="<?= h($asset('/assets/spage/motchut.css')) ?>">
+    <?php if ($currentPath === '/che-do-cho-be'): ?>
+        <link rel="stylesheet" href="<?= h($asset('/assets/spage/kids.css')) ?>">
+    <?php endif; ?>
+    <?php if ($currentPath === '/kiem-tra-trinh-do-tieng-anh'): ?>
+        <link rel="stylesheet" href="<?= h($asset('/assets/spage/level-test.css')) ?>">
+    <?php endif; ?>
+    <?php if ($currentPath === '/lo-trinh-hoc-tieng-anh-tu-con-so-0'): ?>
+        <link rel="stylesheet" href="<?= h($asset('/assets/spage/roadmap.css')) ?>">
+        <script src="<?= h($asset('/assets/spage/roadmap.js')) ?>" defer></script>
+    <?php endif; ?>
+    <?= Home::seasonAssets($asset) ?>
     <?php if (current_user()): ?>
         <?php if ($currentPath !== '/login'): ?><meta name="csrf-token" content="<?= h($_SESSION['csrf']) ?>"><?php endif; ?>
         <script src="<?= h($asset('/assets/spage/account.js')) ?>" defer></script>
     <?php endif; ?>
 </head>
-<body class="redesign catalog-shell">
+<body class="redesign catalog-shell<?= Home::season() !== '' ? ' theme-'.Home::season() : '' ?>">
 <?php require __DIR__.'/chrome.php'; ?>

@@ -1,0 +1,137 @@
+﻿/* Page-specific styles for the placement test overview. */
+.catalog-shell .library-content {
+    container-type: inline-size;
+    gap: clamp(24px, 3vw, 40px);
+    line-height: 1.6;
+    --level-line: #d7dfea;
+}
+
+.library-content .level-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 28%;
+    gap: 22px;
+    align-items: center;
+    padding: clamp(20px, 4cqi, 42px);
+    background: linear-gradient(115deg, #fff8de, #ffedaa);
+    border: 2px solid var(--ink);
+    border-radius: 24px;
+    box-shadow: 4px 4px var(--ink);
+}
+.catalog-shell .level-copy h1 {
+    font-size: clamp(1.85rem, 5.3cqi, 3.25rem);
+    line-height: 1.1;
+    text-wrap: balance;
+}
+.level-copy h1 span { color: var(--deep-blue); white-space: nowrap; }
+.level-copy h1 + p { margin-top: 14px; max-width: 56ch; }
+.level-copy .level-trial { font-size: .9rem; font-weight: 700; margin: 20px 0 8px; }
+.catalog-shell .level-copy a.level-login {
+    padding: 12px 18px;
+    font-size: .98rem;
+    background: var(--primary);
+    color: white;
+    box-shadow: 2px 3px var(--ink);
+    border-width: 2px;
+    text-wrap: balance;
+}
+.catalog-shell .level-copy a.level-login:hover { background: var(--deep-blue); }
+.level-hero .level-terms {
+    grid-column: 1 / -1;
+    text-wrap: balance;
+    font-size: .83rem;
+    color: #49516a;
+    border-top: 1px solid #dccd94;
+    padding-top: 16px;
+}
+.level-art {
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #fff9e2;
+    outline: 2px dashed #e2bb47;
+    outline-offset: 6px;
+}
+.library-content .level-art img {
+    width: 92%;
+    max-height: none;
+    filter: drop-shadow(0 8px 0 #c28c2224);
+}
+.level-art::before, .level-art::after {
+    content: "✦";
+    position: absolute;
+    font-size: 2.4rem;
+    line-height: 1;
+    color: var(--primary);
+    top: 4%;
+    left: 8%;
+}
+.level-art::after { inset: auto 0 7% auto; font-size: 1.8rem; color: #e77920; }
+
+.level-features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.library-content .level-features > section {
+    margin: 0;
+    background: white;
+    border-radius: 16px;
+    padding: clamp(16px, 2.3cqi, 24px);
+    border: 1px solid var(--level-line);
+}
+.library-content .level-features img { display: block; width: 32px; max-height: 32px; }
+.library-content .level-features h2 { margin-top: 14px; font-size: 1.3rem; line-height: 1.2; }
+.library-content .level-features h2 + p { margin-top: 8px; font-size: .93rem; }
+.library-content > section > h2 { font-size: clamp(1.4rem, 3.5cqi, 2rem); line-height: 1.25; }
+.level-scale h2 + p { margin-top: 6px; }
+.level-scale ul.grid { grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 18px; }
+.level-scale li {
+    --tone: #d6f5e8;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px;
+    border-radius: 14px;
+    background: var(--tone);
+    font-size: .9rem;
+    line-height: 1.5;
+}
+.level-scale li:nth-child(2) { --tone: #d9efff; }
+.level-scale li:nth-child(3) { --tone: #eae4ff; }
+.level-scale li:nth-child(4) { --tone: #ffe4d6; }
+.level-scale li:nth-child(5) { --tone: #ffefb6; }
+.level-scale strong { font: 800 1.65rem/1.1 "Baloo 2", sans-serif; }
+#faq-heading + div details + details { margin-top: 10px; }
+#related-heading + ul.grid { gap: 12px; margin-bottom: 16px; }
+#related-heading + ul li a {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 16px;
+    border: 1px solid var(--level-line);
+    text-decoration: none;
+}
+#related-heading + ul li a:hover { border-color: var(--primary); background: #edf5ff; }
+.library-content section.panel.bordered {
+    padding: 20px;
+    box-shadow: none;
+    border: 1px solid var(--level-line);
+    margin: 0;
+}
+#page-feedback-heading { font-size: 1.2rem; }
+#page-feedback-heading + p { margin-top: 6px; }
+
+@container (max-width: 740px) {
+    .level-scale ul.grid { grid-template-columns: 1fr; gap: 8px; }
+    .level-scale li { flex-direction: row; align-items: center; padding: 12px 16px; }
+    .level-scale strong { min-width: 42px; font-size: 1.4rem; }
+    .level-features { grid-template-columns: 1fr; gap: 12px; }
+    .level-features > section { display: grid; grid-template-columns: 32px 1fr; gap: 6px 14px; }
+    .library-content .level-features h2 { margin: 0; align-self: center; }
+    .library-content .level-features h2 + p { grid-column: 2; margin: 0; }
+    #related-heading + ul.grid { grid-template-columns: 1fr; }
+}
+@container (max-width: 580px) {
+    .library-content .level-hero { grid-template-columns: 1fr; gap: 18px; }
+    .level-art { display: none; }
+    .level-copy a.level-login { width: 100%; }
+    .level-copy .level-trial { font-size: .85rem; text-wrap: balance; }
+}

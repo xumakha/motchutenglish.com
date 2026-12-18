@@ -24,7 +24,7 @@ $pageCopy=match($root){
  'tim-kiem'=>['Tìm kiếm','Tìm từ vựng, ngữ pháp, bài viết và trò chơi.','TÌM KIẾM'],
  default=>[$title,'Mỗi bước nhỏ đều được ghi nhận.','MỘT CHÚT MỖI NGÀY']};
 if(!empty($accountSection))echo '<nav class="account-crumb" aria-label="Đường dẫn"><a href="/tai-khoan">← Tài khoản</a></nav>';
-if($root!=='bai-hoc')heading($pageCopy[0],$pageCopy[1],$pageCopy[2]);
+if(!in_array($root,['bai-hoc','admin'],true))heading($pageCopy[0],$pageCopy[1],$pageCopy[2]);
 ?>
 
 <?php if($error): ?><div class="feedback retry" role="alert" id="form-error" tabindex="-1"><?=h($error)?></div><?php require __DIR__.'/form-error-state.php'; ?><p><a href="<?=h('/'.$screen)?>">Tải lại trang</a></p><?php if(!isset($profile)&&!isset($adminSection)&&!isset($paths)&&!isset($words)&&!in_array($root,['quen-mat-khau','dat-lai-mat-khau'],true))return;endif ?>
@@ -96,7 +96,7 @@ $menu=[
   ['/tai-khoan/cai-dat','⚙️','Nhắc học và quyền riêng tư','Email nhắc học, dữ liệu cá nhân, xóa tài khoản',''],
  ],
 ];
-if(!empty($isStaff))$menu['Quản trị']=[['/admin/lessons','🛡️','Trang quản trị','Bài học, từ vựng, người dùng, cấu hình','']]; ?>
+if(!empty($isStaff))$menu['Quản trị']=[['/admin/tong-quan','🛡️','Trang quản trị','Bảng điều khiển, bài viết, bài học, người dùng','']]; ?>
 <section class="account-profile"><div class="account-avatar avatar-preview <?=h($profile['avatar_style']??'')?>" aria-hidden="true"><?=h(mb_strtoupper(mb_substr($u['name'],0,1)))?></div><div><h2><?=h($u['name'])?></h2><p><?=h($u['email'])?></p></div></section>
 <?php foreach($menu as $group=>$items): ?><section class="account-group"><h2><?=h($group)?></h2><div class="account-menu"><?php foreach($items as [$href,$icon,$label,$desc,$meta]): ?><a href="<?=h($href)?>"><span class="account-menu-icon" aria-hidden="true"><?=$icon?></span><span class="account-menu-text"><strong><?=h($label)?></strong><small><?=h($desc)?></small></span><?php if($meta!==''): ?><span class="account-menu-meta"><?=h($meta)?></span><?php endif ?><span class="account-menu-arrow" aria-hidden="true">›</span></a><?php endforeach ?></div></section><?php endforeach ?>
 <section class="account-group"><div class="account-menu"><form method="post" action="/logout"><input type="hidden" name="csrf" value="<?=h($_SESSION['csrf'])?>"><button type="submit"><span class="account-menu-icon" aria-hidden="true">🚪</span><span class="account-menu-text"><strong>Đăng xuất</strong></span><span class="account-menu-arrow" aria-hidden="true">›</span></button></form></div></section>

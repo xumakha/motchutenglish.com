@@ -240,7 +240,8 @@ def main() -> int:
     catalog = {}
     for path, items in [('/bai-viet', articles)] + [
             (f'/bai-viet/chu-de/{k}', [a for a in articles if a['category'] == k]) for k in CATS]:
-        catalog[path] = [{'path': a['path'], 'title': a['title'], 'description': a['description'], 'published': a['published']} for a in items]
+        catalog[path] = [{'path': a['path'], 'title': a['title'], 'description': a['description'], 'published': a['published'],
+                          'category': a['category'], 'level': a['level'], 'minutes': a['minutes']} for a in items]
         (LIB / site.index[path]['file']).write_text(listing(path, items), encoding='utf-8', newline='\n')
     for name, data in (('articles.json', catalog), ('index.json', site.index)):
         eol = '\r\n' if b'\r\n' in (LIB / name).read_bytes()[:400] else '\n'

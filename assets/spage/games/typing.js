@@ -9,6 +9,7 @@
     if (pool.length < 20) return;
 
     const LIVES = 5;
+    const HEAL_EVERY = 5; // bắn hạ đủ 5 thiên thạch thì hồi 1 mạng (nếu đang thiếu)
     const KILLS_PER_LEVEL = 8;
     const BEST_KEY = 'mce.typing.best';
     const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
@@ -102,6 +103,7 @@
                 miss: ['triangle', 190, 120, 0.12, 0.09],
                 hit: ['sawtooth', 160, 50, 0.4, 0.12],
                 up: ['triangle', 520, 1040, 0.25, 0.08],
+                heal: ['sine', 660, 1320, 0.3, 0.09],
             }[kind];
             if (!tone) return;
             const [type, from, to, length, volume] = tone;
@@ -411,7 +413,14 @@
             target = options[0];
             announce(`Mục tiêu: ${target.word}`);
         } else if (target.word[target.typed] !== ch) {
+            // Gõ sai giữa chừng: xoá hết, phải gõ lại từ chữ đầu.
+            const m = target;
+            if (m.typed > 0) floatText(m.x, m.y - m.r - 12, 'Gõ lại từ đầu!', '#ff8a80');
             typo();
+            m.typed = 0;
+            m.wobble = 0.3;
+            target = null;
+            updateTyped();
             return;
         }
         target.typed += 1;
@@ -446,6 +455,12 @@
         missiles.push({ x: nose.x, y: nose.y, m, trail: [] });
         speak(m.word);
         announce(`Bắn hạ ${m.word}: ${m.meaning}`);
+        if (kills % HEAL_EVERY === 0 && lives < LIVES) {
+            lives += 1;
+            floatText(m.x, m.y + m.r + 18, '+1 ❤️', '#ff8fa3');
+            announce(`Hồi một mạng, còn ${lives}`);
+            sfx('heal');
+        }
         if (kills % KILLS_PER_LEVEL === 0) {
             level += 1;
             banner = { text: `Cấp ${level}!`, life: 1.6 };

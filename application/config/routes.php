@@ -16,7 +16,7 @@ return [
     '#^du-lieu/(export|content-export|template-lesson|template-import|template-exercises|template-csv|template-paths|template-units|template-articles|template-vocabulary_sets)$#' => [Product::class, 'download'],
     '#^du-lieu/export-file/([a-f0-9]{32})$#' => [Product::class, 'exportFile'],
     '#^(admin/lesson-preview/[0-9]+)$#' => [Product::class, 'page'],
-    '#^(admin/(?:paths|units|lessons|questions|vocabulary|vocabulary-sets|articles|media|imports|reports|users|settings|audit|operations))$#' => [Product::class, 'page'],
+    '#^(admin/(?:tong-quan|bai-viet|paths|units|lessons|questions|vocabulary|vocabulary-sets|articles|media|imports|reports|users|settings|audit|operations))$#' => [Product::class, 'page'],
     '#^(lo-trinh|courses|kien-thuc|listening|placement|kiem-tra-dau-vao|toeic)(?:/([a-z0-9-]+)(?:/[a-z0-9-]+)*)?$#' => [Home::class, 'redirectOldPublicPage'],
     '#^(privacy|terms)$#' => [Home::class, 'redirectOldPublicPage'],
     '#^tu-vung/(chu-de)/([a-z0-9-]+)$#' => [Home::class, 'redirectOldPublicPage'],

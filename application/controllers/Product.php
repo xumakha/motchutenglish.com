@@ -5,9 +5,9 @@ final class Product {
         if(str_contains($_SERVER['CONTENT_TYPE']??'','application/json')) {
             $raw=file_get_contents('php://input',false,null,0,1100000);if(strlen($raw)>1050000)throw new ProductError(413,'Yêu cầu quá lớn.');
             try{$data=mce_decode($raw);}catch(Throwable $e){throw new ProductError(422,'JSON không hợp lệ.');}if(!is_array($data)||($data&&array_is_list($data)))throw new ProductError(422,'Yêu cầu phải là JSON object.');
-            foreach($data as $key=>$value)if(is_array($value)&&!in_array($key,['document','response','ids'],true))throw new ProductError(422,'Trường '.$key.' không được là mảng.',[$key=>'Cần giá trị đơn.']);return $data;
+            foreach($data as $key=>$value)if(is_array($value)&&!in_array($key,['document','response','ids','roadmap'],true))throw new ProductError(422,'Trường '.$key.' không được là mảng.',[$key=>'Cần giá trị đơn.']);return $data;
         }
-        foreach($_POST as $key=>$value)if(is_array($value)&&!in_array($key,['document','response','ids'],true))throw new ProductError(422,'Trường '.$key.' cần giá trị đơn.',[$key=>'Giá trị không hợp lệ.']);return $_POST;
+        foreach($_POST as $key=>$value)if(is_array($value)&&!in_array($key,['document','response','ids','roadmap'],true))throw new ProductError(422,'Trường '.$key.' cần giá trị đơn.',[$key=>'Giá trị không hợp lệ.']);return $_POST;
     }
     public static function csrf(array $data): void {
         $token=$_SERVER['HTTP_X_CSRF_TOKEN']??($data['csrf']??'');
@@ -21,6 +21,8 @@ final class Product {
                 elseif(preg_match('#^admin/import-status/([a-f0-9]{32})$#D',$route,$m))$result=ImportStatus::read($m[1]);
                 elseif($route==='review/queue')$result=Review::queue(mce_uid(),isset($_GET['more']))['cards'];
                 elseif($route==='library/saved')$result=['slugs'=>LibrarySync::savedSlugs(mce_uid())];
+                elseif($route==='library/roadmap')$result=LibrarySync::roadmap(mce_uid());
+                elseif($route==='admin/media-images'){mce_uid();mce_staff();$result=array_map(static fn(array $m):array=>['id'=>(int)$m['id'],'alt'=>$m['alt_text'],'name'=>$m['filename']],mce_all("SELECT id,alt_text,filename FROM mce_media WHERE mime LIKE 'image/%' ORDER BY id DESC LIMIT 60"));}
                 elseif($route==='catalog')$result=Content::paths();
                 elseif($route==='progress'){$uid=mce_uid();$result=mce_all('SELECT * FROM mce_progress WHERE user_id=?',[$uid]);}
                 elseif(in_array($route,['me/rewards','me/quests','me/streak'],true)){
@@ -70,6 +72,7 @@ final class Product {
             $uid=mce_uid();$id=(int)($d['pathId']??0);if(!Content::lessons($id))throw new ProductError(404,'Lộ trình chưa khả dụng.');
             mce_profile($uid);mce_transaction(function()use($uid,$id){mce_query('INSERT IGNORE INTO mce_enrollments(user_id,path_id) VALUES (?,?)',[$uid,$id]);mce_query('UPDATE mce_profiles SET path_id=? WHERE user_id=?',[$id,$uid]);});return ['saved'=>true];
         }
+        if($route==='library/roadmap')return LibrarySync::saveRoadmap(mce_uid(),is_array($d['roadmap']??null)?$d['roadmap']:[]);
         if($route==='library/save-word')return LibrarySync::saveWord(mce_uid(),$d);
         if($route==='library/remove-word')return LibrarySync::removeWord(mce_uid(),$d);
         if($route==='activity/pulse')return LibrarySync::pulse(mce_uid());
@@ -131,6 +134,29 @@ final class Product {
             return ['saved'=>true];
         }
         if($route==='streak/preferences'){mce_query('UPDATE mce_streak_state SET auto_protect=? WHERE user_id=?',[!empty($d['autoProtect'])?1:0,mce_uid()]);return ['saved'=>true];}
+        if($route==='admin/season-theme') {
+            mce_staff(true);$value=(string)($d['value']??'');if($value!==''&&!isset(Home::THEMES[$value]))throw new ProductError(422,'Giao diện không hợp lệ.');
+            mce_transaction(function()use($value){mce_query('INSERT INTO mce_settings(name,value) VALUES (?,?) ON DUPLICATE KEY UPDATE value=VALUES(value)',['seasonal_theme',$value]);mce_audit('setting_changed','seasonal_theme',['value'=>$value]);});
+            $_SESSION['product_flash']=$value===''?'Đã tắt giao diện theo mùa. Trang web về giao diện thường.':'Đã bật giao diện '.Home::THEMES[$value]['name'].'. Các giao diện khác tự tắt.';return ['redirect'=>'admin/settings#giao-dien-theo-mua'];
+        }
+        if($route==='admin/post-save') {
+            $slug=Posts::save($d);$_SESSION['product_flash']=match((string)($d['status']??'draft')){'published'=>'Đã đăng bài.','hidden'=>'Đã lưu và ẩn bài.',default=>'Đã lưu bản nháp.'};
+            return ['redirect'=>'admin/bai-viet?sua='.rawurlencode($slug)];
+        }
+        if($route==='admin/post-delete') {
+            $slug=(string)($d['slug']??'');Posts::remove($slug);$_SESSION['product_flash']='Đã xoá bản soạn trong quản trị.';return ['redirect'=>'admin/bai-viet'];
+        }
+        if($route==='admin/post-preview'){mce_uid();mce_staff();return ['html'=>Posts::toHtml((string)($d['body']??''))];}
+        if($route==='admin/media-upload') {
+            mce_uid();$alt=trim(mce_text($d['alt']??'',200,false));
+            $id=Content::upload($_FILES['file']??[],['alt'=>$alt?:'Ảnh minh họa bài viết','source'=>'Tải lên từ trình soạn bài viết','license'=>'Ảnh dùng cho bài viết của Một Chút English']);
+            return ['id'=>$id,'alt'=>$alt?:'Ảnh minh họa'];
+        }
+        if($route==='admin/post-image') {
+            $alt=trim(mce_text($d['alt']??'',200,false));$id=Content::upload($_FILES['file']??[],['alt'=>$alt?:'Ảnh minh họa bài viết','source'=>'Tải lên từ trình soạn bài viết','license'=>'Ảnh dùng cho bài viết của Một Chút English']);
+            $_SESSION['product_flash']='Đã tải ảnh lên. Dán dòng này vào nội dung bài: ![' .($alt?:'Mô tả ảnh').'](/media/'.$id.')';
+            $back=(string)($d['slug']??'');return ['redirect'=>'admin/bai-viet?'.($back!==''?'sua='.rawurlencode($back):'moi=1')];
+        }
         if($route==='admin/version')return ['versionId'=>Content::saveVersion($d)];
         if($route==='admin/unit-state') {
             mce_staff(true);$id=(int)($d['unitId']??0);if(!mce_one('SELECT id FROM mce_units WHERE id=?',[$id]))throw new ProductError(404,'Không tìm thấy chương.');
@@ -297,7 +323,7 @@ final class Product {
                     $result['matches']=array_slice(array_merge(LibrarySync::search($q,60),$result['matches']),0,60);
                 }
             } elseif($root==='admin'&&$slug) {
-                mce_staff(in_array($slug,['users','settings','audit','operations'],true));$result['adminSection']=$slug;$result['title']='Quản trị - '.$slug;
+                mce_uid();mce_staff(in_array($slug,['users','settings','audit','operations'],true));$result['adminSection']=$slug;$result['title']='Quản trị - '.$slug;
                 if($slug==='lesson-preview') {
                     $id=Study::preview((int)($segments[2]??0));$result['player']=Study::publicAttempt(Study::read($id));$result['title']='Xem trước - không lưu thành tích';
                 } else $result['adminData']=$this->adminData($slug);
@@ -322,6 +348,28 @@ final class Product {
             foreach(['type'=>'$.exercises[*].type','level'=>'$.exercises[*].level','tag'=>'$.exercises[*].skillTags[*]'] as $filter=>$jsonPath)if(is_string($_GET[$filter]??null)&&$_GET[$filter]!==''){$where[]="JSON_SEARCH(v.document,'one',?,NULL,'".$jsonPath."') IS NOT NULL";$params[]=mb_substr($_GET[$filter],0,80);}
             if(is_string($_GET['status']??null)&&$_GET['status']!==''){$where[]='v.status=?';$params[]=$_GET['status'];}
             return mce_all('SELECT v.*,l.slug,l.unit_id,l.archived FROM mce_versions v JOIN mce_lessons l ON l.id=v.lesson_id'.($where?' WHERE '.implode(' AND ',$where):'').' ORDER BY v.id DESC LIMIT 30 OFFSET '.$offset,$params);
+        }
+        if($section==='bai-viet')return Posts::catalog(true);
+        if($section==='tong-quan') {
+            $count=static function(string $sql):int{try{return (int)(mce_one($sql)['n']??0);}catch(Throwable){return 0;}};
+            $posts=Posts::catalog(true);
+            try{$daily=mce_all('SELECT local_date AS d,ROUND(SUM(seconds)/60) AS minutes,COUNT(DISTINCT user_id) AS learners FROM mce_active_time WHERE local_date>=CURDATE()-INTERVAL 13 DAY GROUP BY local_date ORDER BY local_date');}catch(Throwable){$daily=[];}
+            try{$signups=mce_all('SELECT DATE(created_at) AS d,COUNT(*) AS n FROM users WHERE created_at>=CURDATE()-INTERVAL 13 DAY GROUP BY DATE(created_at)');}catch(Throwable){$signups=[];}
+            return [
+                'users'=>$count('SELECT COUNT(*) AS n FROM users'),
+                'newUsers'=>$count('SELECT COUNT(*) AS n FROM users WHERE created_at>=NOW()-INTERVAL 7 DAY'),
+                'learners'=>$count('SELECT COUNT(DISTINCT user_id) AS n FROM mce_active_time WHERE local_date>=CURDATE()-INTERVAL 6 DAY'),
+                'minutes'=>$count('SELECT ROUND(COALESCE(SUM(seconds),0)/60) AS n FROM mce_active_time WHERE local_date>=CURDATE()-INTERVAL 6 DAY'),
+                'finished'=>$count("SELECT COUNT(*) AS n FROM mce_attempts WHERE status='finished' AND finished_at>=NOW()-INTERVAL 7 DAY"),
+                'reports'=>$count("SELECT COUNT(*) AS n FROM mce_reports WHERE status IN ('open','in_progress')"),
+                'saved'=>$count("SELECT COUNT(*) AS n FROM mce_user_vocabulary"),
+                'published'=>count(array_filter($posts,static fn(array $p):bool=>$p['status']==='published')),
+                'drafts'=>count(array_filter($posts,static fn(array $p):bool=>$p['status']!=='published')),
+                'recentPosts'=>array_slice(array_values(array_filter($posts,static fn(array $p):bool=>$p['edited'])),0,5),
+                'latestPosts'=>array_slice(array_values(array_filter($posts,static fn(array $p):bool=>$p['status']==='published')),0,5),
+                'daily'=>$daily,'signups'=>array_column($signups,'n','d'),
+                'newestUsers'=>mce_role()==='admin'?(function(){try{return mce_all('SELECT id,name,created_at FROM users ORDER BY id DESC LIMIT 5');}catch(Throwable){return [];}})():[],
+            ];
         }
         if($section==='media')return mce_all('SELECT * FROM mce_media ORDER BY id DESC LIMIT 30 OFFSET '.$offset);
         if($section==='reports')return mce_all('SELECT id,version_id,position,category,description,status,resolution FROM mce_reports ORDER BY id DESC LIMIT 30 OFFSET '.$offset);
@@ -355,6 +403,7 @@ final class Product {
         if(mce_one("SELECT id FROM mce_vocabulary WHERE audio_id=? AND status='published' LIMIT 1",[(int)$id]))$public=true;
         if(current_user()&&mce_one('SELECT id FROM mce_review_cards WHERE user_id=? AND JSON_EXTRACT(snapshot,\'$.audioId\')=? LIMIT 1',[mce_uid(),(int)$id]))$public=true;
         if(mce_one("SELECT id FROM mce_paths WHERE image_id=? AND status='published' LIMIT 1",[(int)$id]))$public=true;
+        if(!$public)try{foreach(mce_all("SELECT body FROM mce_posts WHERE status='published' AND body LIKE ?",['%/media/'.(int)$id.'%']) as $post)if(preg_match('~/media/'.(int)$id.'(?![0-9])~',$post['body']))$public=true;}catch(Throwable){}
         $versions=Content::lessons();
         if(current_user())$versions=[...$versions,...mce_all('SELECT DISTINCT v.document FROM mce_attempts a JOIN mce_versions v ON v.id=a.version_id WHERE a.user_id=?',[mce_uid()])];
         foreach($versions as $v){$d=mce_decode($v['document']);foreach([...$d['blocks'],...array_map(fn($e)=>$e['payload'],$d['exercises'])] as $b)if((int)($b['audioId']??0)===(int)$id)$public=true;}
@@ -382,8 +431,7 @@ final class Product {
         $urls = array_merge(
             ['/', '/dieu-khoan', '/bao-mat'],
             array_keys(Home::spagePages()),
-            array_map(static fn(string $letter): string => '/tu-dien/chu/'.$letter, range('a', 'z')),
-            array_map(static fn(string $slug): string => '/tu-dien/'.$slug, array_keys(Home::dictionaryWords()))
+            array_map(static fn(string $letter): string => '/tu-dien/chu/'.$letter, range('a', 'z'))
         );
         echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';foreach($urls as $u)echo '<url><loc>'.h(Identity::publicBase().$u).'</loc></url>';echo '</urlset>';exit;
     }

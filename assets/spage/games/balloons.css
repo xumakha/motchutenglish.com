@@ -1,0 +1,130 @@
+/* Bóng bay từ vựng */
+.library-content .library-interaction.balloons, .library-interaction.balloons {
+    --b-ink: #142957; --b-primary: #2864dc; --b-accent: #f5823b; --b-sun: #f9d64b;
+    padding: clamp(14px, 3vw, 24px); border: 2px solid var(--b-ink); border-radius: 16px; background: #fff;
+    box-shadow: 5px 5px 0 var(--b-ink); color: var(--b-ink); text-align: center; scroll-margin-top: 80px;
+}
+.balloons h2 { margin: 0 0 12px; font-family: "Baloo 2", system-ui, sans-serif; color: var(--b-ink); }
+.balloons p { margin: 0; }
+
+/* Màn giới thiệu */
+.balloons-intro-art { display: flex; justify-content: center; gap: 10px; height: 86px; margin-bottom: 8px; }
+.balloons-mini { position: relative; width: 44px; height: 54px; border: 2px solid var(--b-ink); border-radius: 50% 50% 46% 46% / 56% 56% 44% 44%;
+    background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, .7) 0 12%, transparent 13%), var(--b); animation: balloons-bob 2.6s ease-in-out infinite; }
+.balloons-mini:nth-child(2) { animation-delay: -.6s; margin-top: 12px; }
+.balloons-mini:nth-child(3) { animation-delay: -1.2s; margin-top: 4px; }
+.balloons-mini:nth-child(4) { animation-delay: -1.8s; margin-top: 16px; }
+.balloons-mini::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: 26px; background: var(--b-ink); transform: translateX(-50%); }
+.balloons-rules { display: grid; gap: 8px; max-width: 600px; margin: 0 auto 14px; padding: 0; list-style: none; text-align: start; }
+.library-content .balloons-rules { padding: 0; }
+.balloons-rules li { margin: 0; padding: 8px 12px; border-radius: 12px; background: #eef4ff; font-weight: 600; }
+.balloons-best, .balloons-new-best { margin-bottom: 12px !important; color: #194caa; font-weight: 850; }
+
+.balloons-btn { min-width: 180px; min-height: 48px; padding: 10px 24px; border: 2px solid var(--b-ink); border-radius: 14px; background: var(--b-sun);
+    box-shadow: 4px 4px 0 var(--b-ink); color: var(--b-ink); font: inherit; font-family: "Baloo 2", system-ui, sans-serif; font-size: 1.15rem; font-weight: 800; cursor: pointer; transition: transform .1s, box-shadow .1s; }
+.balloons-btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--b-ink); }
+.balloons-btn:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--b-ink); }
+.balloons-btn:focus-visible, .balloons-ghost:focus-visible, .balloons-tool:focus-visible, .balloons-say:focus-visible { outline: 3px solid var(--b-primary); outline-offset: 3px; }
+.balloons-ghost { min-height: 44px; padding: 8px 18px; border: 2px solid #fff; border-radius: 12px; background: transparent; color: #fff; font: inherit; font-weight: 800; cursor: pointer; }
+
+/* Thanh trạng thái + thẻ gợi ý */
+.balloons-hud { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+.balloons-stats { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.balloons-hearts { font-size: 18px; letter-spacing: 2px; }
+.balloons-chip { padding: 4px 12px; border: 2px solid var(--b-ink); border-radius: 999px; background: #fff; font-weight: 850; font-variant-numeric: tabular-nums; }
+.balloons-score { background: var(--b-sun); }
+.balloons-tool { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 2px solid var(--b-ink); border-radius: 12px; background: #fff; box-shadow: 2px 2px 0 var(--b-ink); font-size: 18px; cursor: pointer; }
+.balloons-clue { margin: 0 auto 10px; padding: 8px 14px; border: 2px solid var(--b-ink); border-radius: 14px; background: #fff6d6; }
+.balloons-label { color: #5b6684; font-size: .75rem; font-weight: 850; text-transform: uppercase; letter-spacing: .06em; }
+.balloons-meaning { font-family: "Baloo 2", system-ui, sans-serif; font-size: clamp(1.3rem, 4vw, 1.8rem); font-weight: 800; line-height: 1.2; }
+.balloons-meaning.flash { animation: balloons-flash .45s ease-out; }
+
+/* Bầu trời */
+.balloons-stage { --size: 100px; position: relative; isolation: isolate; height: 460px; overflow: hidden; border: 2px solid var(--b-ink); border-radius: 16px;
+    background: linear-gradient(#8fcaff 0%, #c4e4ff 55%, #eef8ff 100%); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.balloons-stage.hurt { animation: balloons-hurt .45s; }
+.balloons-cloud { position: absolute; z-index: 0; width: 120px; height: 34px; border-radius: 999px; background: rgba(255, 255, 255, .85); }
+.balloons-cloud::before, .balloons-cloud::after { content: ""; position: absolute; bottom: 10px; border-radius: 50%; background: inherit; }
+.balloons-cloud::before { left: 18px; width: 46px; height: 46px; }
+.balloons-cloud::after { left: 52px; width: 56px; height: 56px; }
+.balloons-cloud.c1 { top: 60px; left: 6%; }
+.balloons-cloud.c2 { top: 170px; right: 8%; transform: scale(.8); }
+.balloons-cloud.c3 { top: 300px; left: 42%; transform: scale(.6); opacity: .7; }
+.balloons-grass { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; height: 22px; border-top: 2px solid var(--b-ink); background: #6fd08c;
+    background-image: radial-gradient(circle at 12px 0, #4fb86f 0 8px, transparent 9px); background-size: 24px 22px; pointer-events: none; }
+.balloons-field { position: absolute; z-index: 1; inset: 0; }
+
+/* Quả bóng */
+.balloon { position: absolute; top: 0; left: 0; width: var(--size); padding: 0; border: 0; background: none; cursor: pointer; will-change: transform; -webkit-tap-highlight-color: transparent; }
+.balloon-body { position: relative; display: grid; place-items: center; width: var(--size); height: calc(var(--size) * 1.2); border: 2px solid var(--b-ink);
+    border-radius: 50% 50% 46% 46% / 56% 56% 44% 44%; box-shadow: inset -8px -10px 0 rgba(0, 0, 0, .12);
+    background: radial-gradient(ellipse 14% 18% at 30% 26%, rgba(255, 255, 255, .75) 0 60%, transparent 64%), var(--b); transition: transform .12s; }
+.balloon-body::after { content: ""; position: absolute; left: 50%; bottom: -9px; width: 14px; height: 10px; border: 2px solid var(--b-ink); border-top: 0;
+    background: var(--b); clip-path: polygon(50% 0, 100% 100%, 0 100%); transform: translateX(-50%); }
+.balloon-word { max-width: 92%; color: var(--t); font-family: "Baloo 2", system-ui, sans-serif; font-size: 21px; font-weight: 800; line-height: 1;
+    overflow-wrap: anywhere; text-shadow: 0 1px 0 rgba(0, 0, 0, .12); }
+.balloon-word.mid { font-size: 18px; }
+.balloon-word.long { font-size: 15.5px; }
+.balloon-string { display: block; width: 14px; height: 52px; margin: 6px auto 0; border-left: 2px solid rgba(20, 41, 87, .7);
+    border-radius: 0 0 0 40px / 0 0 0 26px; transform-origin: top center; animation: balloons-string 1.8s ease-in-out infinite alternate; }
+.balloon:hover .balloon-body { transform: scale(1.05); }
+.balloon:focus-visible { outline: none; }
+.balloon:focus-visible .balloon-body { outline: 3px solid #fff; outline-offset: 3px; }
+.balloon.leaving { pointer-events: none; opacity: .55; transition: opacity .3s; }
+.balloon.popped, .balloon.wrong { pointer-events: none; }
+.balloon.popped .balloon-body { animation: balloons-pop .35s ease-out forwards; }
+.balloon.popped .balloon-string { animation: balloons-fall .6s ease-in forwards; }
+.balloon.wrong .balloon-body { animation: balloons-wrong .55s ease-out forwards; }
+.balloon.wrong .balloon-string { animation: balloons-fall .6s ease-in forwards; }
+.balloon-points { position: absolute; left: 50%; top: 30%; padding: 2px 10px; border: 2px solid var(--b-ink); border-radius: 999px; background: var(--b-sun);
+    color: var(--b-ink); font-weight: 900; font-size: 18px; transform: translateX(-50%); animation: balloons-rise .65s ease-out forwards; }
+.balloon-points.bad { background: #ff6b6b; color: #fff; }
+
+.balloons-toast { position: absolute; z-index: 3; left: 50%; bottom: 34px; max-width: calc(100% - 24px); padding: 6px 14px; border: 2px solid var(--b-ink); border-radius: 12px;
+    background: #fff; box-shadow: 3px 3px 0 var(--b-ink); font-weight: 800; transform: translateX(-50%); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; }
+.balloons-toast.bad { background: #ffe1e1; }
+.balloons-overlay { position: absolute; z-index: 4; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: rgba(20, 41, 87, .7); }
+.balloons-overlay[hidden] { display: none; }
+.balloons-overlay-title { color: #fff; font-family: "Baloo 2", system-ui, sans-serif; font-size: 1.8rem; font-weight: 800; }
+
+/* Kết thúc */
+.balloons-emoji { font-size: 3rem; line-height: 1.1; }
+.balloons-headline { margin-bottom: 6px !important; font-family: "Baloo 2", system-ui, sans-serif; font-size: 1.6rem; font-weight: 800; color: #194caa; }
+.balloons-result { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 480px; margin: 12px auto; }
+.balloons-result div { padding: 10px 6px; border: 2px solid var(--b-ink); border-radius: 14px; background: #eef4ff; }
+.balloons-result dt { color: #5b6684; font-size: .8rem; font-weight: 800; }
+.balloons-result dd { margin: 0; font-size: 1.35rem; font-weight: 900; color: var(--b-ink); }
+.balloons-missed { max-width: 520px; margin: 0 auto 16px; padding: 10px 14px; border: 2px dashed #f5a06b; border-radius: 14px; background: #fff7ef; text-align: start; }
+.balloons-missed-title { margin-bottom: 6px !important; color: #c2571a; font-weight: 900; }
+.balloons-missed ul, .library-content .balloons-missed ul { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.balloons-missed li { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: 0; }
+.balloons-say { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; margin: -6px 0; padding: 0; border: 0; border-radius: 10px; background: none; font-size: 18px; cursor: pointer; }
+.balloons-say:hover { background: #ffe9d6; }
+
+@keyframes balloons-bob { 50% { transform: translateY(-8px); } }
+@keyframes balloons-string { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
+@keyframes balloons-pop { 40% { transform: scale(1.25); opacity: 1; } 100% { transform: scale(1.6); opacity: 0; } }
+@keyframes balloons-wrong { 30% { transform: scale(.9) rotate(-8deg); } 100% { transform: scale(.3) rotate(20deg) translateY(80px); opacity: 0; filter: grayscale(1); } }
+@keyframes balloons-fall { to { transform: translateY(60px) rotate(25deg); opacity: 0; } }
+@keyframes balloons-rise { to { transform: translate(-50%, -50px); opacity: 0; } }
+@keyframes balloons-hurt { 25% { box-shadow: inset 0 0 0 6px #ff6b6b; transform: translateX(-5px); } 75% { box-shadow: inset 0 0 0 6px #ff6b6b; transform: translateX(5px); } }
+@keyframes balloons-flash { from { transform: scale(1.12); color: var(--b-accent); } }
+
+@media (max-width: 520px) {
+    .balloons-stage { --size: 84px; height: 420px; }
+    .balloon-word { font-size: 18px; }
+    .balloon-word.mid { font-size: 15.5px; }
+    .balloon-word.long { font-size: 13px; }
+    .balloon-string { height: 40px; }
+    .balloons-hearts { font-size: 15px; letter-spacing: 0; }
+    .balloons-chip { padding: 3px 9px; font-size: .9rem; }
+    .balloons-cloud.c1 { left: -20px; }
+    .balloons-result { gap: 6px; }
+    .balloons-result dd { font-size: 1.15rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .balloons-mini, .balloon-string, .balloons-stage.hurt, .balloons-meaning.flash { animation: none; }
+    .balloon.popped .balloon-body, .balloon.wrong .balloon-body { animation: none; opacity: 0; transition: opacity .2s; }
+    .balloon.popped .balloon-string, .balloon.wrong .balloon-string { animation: none; opacity: 0; }
+    .balloon-points { animation: none; }
+}

@@ -13,6 +13,18 @@ final class LibrarySync {
         'parrot' => ['Cứu chú vẹt', '/tro-choi-hoc-tieng-anh/game-treo-co-tieng-anh', '🦜'],
         'match' => ['Ghép cặp', '/tro-choi-hoc-tieng-anh/game-lat-the-ghep-cap', '🃏'],
         'abc' => ['Bé học ABC', '/tro-choi-hoc-tieng-anh/bang-chu-cai-abc', '🔤'],
+        'ladder' => ['Leo thang 15 câu', '/tro-choi-hoc-tieng-anh/ai-la-trieu-phu-tieng-anh', '🪜'],
+        'balloons' => ['Bóng bay từ vựng', '/tro-choi-hoc-tieng-anh/bong-bay-tu-vung', '🎈'],
+        'listen' => ['Nghe nhanh đoán từ', '/tro-choi-hoc-tieng-anh/game-nghe-tieng-anh', '🎧'],
+        'sprint' => ['Đua 60 giây', '/tro-choi-hoc-tieng-anh/dua-60-giay', '⏱️'],
+        'crossword' => ['Ô chữ mini', '/tro-choi-hoc-tieng-anh/o-chu-tieng-anh', '🧩'],
+        'keyword' => ['Giải mã ô chữ', '/tro-choi-hoc-tieng-anh/giai-ma-o-chu', '🔑'],
+        'picture' => ['Nghe và chạm hình', '/tro-choi-hoc-tieng-anh/nghe-va-cham-hinh', '🖼️'],
+        'math' => ['Đua tính nhẩm', '/tro-choi-hoc-tieng-anh/game-tinh-nham-tieng-anh', '🧮'],
+        'runner' => ['Khủng long chạy', '/tro-choi-hoc-tieng-anh/khung-long-chay', '🦖'],
+        'town' => ['Phố Tiếng Anh', '/tro-choi-hoc-tieng-anh/thi-tran-tieng-anh-3d', '🗺️'],
+        'world' => ['Vòng quanh thế giới', '/tro-choi-hoc-tieng-anh/vong-quanh-the-gioi-3d', '🌏'],
+        'drive' => ['Lái Xe Tiếng Anh', '/tro-choi-hoc-tieng-anh/lai-xe-theo-chi-duong', '🚗'],
     ];
     private const PREFIX = 'lib-';
 
@@ -219,5 +231,54 @@ final class LibrarySync {
         }
         usort($matches, static fn(array $a, array $b): int => $a['rank'] <=> $b['rank']);
         return array_slice($matches, 0, $limit);
+    }
+
+    /** Lộ trình từ con số 0: các chặng và khoá mục dạng "chang-a1:3". */
+    public const ROADMAP_LEVELS = ['chang-so-0', 'chang-a1', 'chang-a2', 'chang-b1', 'chang-b2', 'chang-c1'];
+
+    public static function roadmap(int $uid): array {
+        $row = mce_one('SELECT level,done,time_log,quiz,updated_at FROM mce_roadmap_progress WHERE user_id=?', [$uid]);
+        if (!$row) return ['level' => '', 'done' => (object) [], 'time' => ['days' => (object) [], 'levels' => (object) []], 'quiz' => (object) []];
+        $json = static fn(?string $v): array => is_array($x = json_decode((string) $v, true)) ? $x : [];
+        $time = $json($row['time_log']);
+        return [
+            'level' => (string) $row['level'],
+            'done' => $json($row['done']) ?: (object) [],
+            'time' => ['days' => ($time['days'] ?? []) ?: (object) [], 'levels' => ($time['levels'] ?? []) ?: (object) []],
+            'quiz' => $json($row['quiz']) ?: (object) [],
+            'updatedAt' => $row['updated_at'],
+        ];
+    }
+
+    /** Nhận trình độ, mục đã xong (khoá → ngày), thời gian học (giây) và điểm thi vượt chặng. */
+    public static function saveRoadmap(int $uid, array $d): array {
+        $level = (string) ($d['level'] ?? '');
+        if ($level !== '' && !in_array($level, self::ROADMAP_LEVELS, true)) throw new ProductError(422, 'Trình độ không hợp lệ.');
+        $isDay = static fn(mixed $v): bool => is_string($v) && (bool) preg_match('/^\d{4}-\d{2}-\d{2}$/D', $v);
+        $done = [];
+        foreach ((is_array($d['done'] ?? null) ? $d['done'] : []) as $key => $day) {
+            if (count($done) >= 300) break;
+            if (!is_string($key) || !preg_match('/^chang-(?:so-0|a1|a2|b1|b2|c1):\d{1,2}$/D', $key)) continue;
+            $done[$key] = $isDay($day) ? $day : gmdate('Y-m-d');
+        }
+        $time = ['days' => [], 'levels' => []];
+        $t = is_array($d['time'] ?? null) ? $d['time'] : [];
+        foreach ((is_array($t['days'] ?? null) ? $t['days'] : []) as $day => $sec) {
+            if ($isDay($day) && is_numeric($sec)) $time['days'][$day] = max(0, min(86400, (int) $sec));
+        }
+        ksort($time['days']);
+        $time['days'] = array_slice($time['days'], -120, null, true);
+        foreach ((is_array($t['levels'] ?? null) ? $t['levels'] : []) as $key => $sec) {
+            if (in_array($key, self::ROADMAP_LEVELS, true) && is_numeric($sec)) $time['levels'][$key] = max(0, min(50000000, (int) $sec));
+        }
+        $quiz = [];
+        foreach ((is_array($d['quiz'] ?? null) ? $d['quiz'] : []) as $key => $q) {
+            if (!in_array($key, self::ROADMAP_LEVELS, true) || !is_array($q)) continue;
+            $quiz[$key] = ['best' => max(0, min(10, (int) ($q['best'] ?? 0))), 'date' => $isDay($q['date'] ?? null) ? $q['date'] : gmdate('Y-m-d')];
+        }
+        $enc = static fn(array $v): string => json_encode($v, JSON_UNESCAPED_SLASHES);
+        mce_query('INSERT INTO mce_roadmap_progress(user_id,level,done,time_log,quiz,updated_at) VALUES (?,?,?,?,?,UTC_TIMESTAMP()) ON DUPLICATE KEY UPDATE level=VALUES(level),done=VALUES(done),time_log=VALUES(time_log),quiz=VALUES(quiz),updated_at=VALUES(updated_at)',
+            [$uid, $level, $enc($done), $enc($time), $enc($quiz)]);
+        return ['saved' => true, 'count' => count($done)];
     }
 }

@@ -552,6 +552,7 @@ p {
 }
 .breadcrumb {
   display: block;
+  text-align: center;
   color: var(--muted);
   font-size: 11px;
   margin-bottom: 25px;

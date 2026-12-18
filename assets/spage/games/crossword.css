@@ -1,0 +1,122 @@
+/* Ô chữ mini */
+.crossword { --cw-ink: #142957; --cw-blue: #2864dc; --cw-accent: #f5823b; --cw-sun: #f9d64b; text-align: center; scroll-margin-top: 80px; }
+.crossword h2 { margin-top: 0; font-family: "Baloo 2", system-ui, sans-serif; }
+.crossword :is(h3, .cw-headline, .cw-current, .cw-letter, .cw-stats dd) { font-family: "Baloo 2", system-ui, sans-serif; }
+
+/* Màn giới thiệu */
+.cw-intro-art { display: inline-grid; grid-template-columns: repeat(3, 34px); gap: 4px; margin: 0 auto var(--space-md, 16px); transform: rotate(-4deg); }
+.cw-mini { display: grid; place-items: center; aspect-ratio: 1; border: 2px solid var(--cw-ink); border-radius: 8px; background: white; color: var(--cw-ink); font: 800 1.1rem/1 "Baloo 2", system-ui, sans-serif; box-shadow: 2px 2px 0 var(--cw-ink); }
+.cw-mini.on { background: var(--cw-sun); }
+.cw-mini.blank { visibility: hidden; }
+.library-content .crossword ul.cw-rules { max-width: 640px; margin: 0 auto var(--space-md, 16px); padding-inline-start: 1.2em; text-align: start; }
+.cw-best, .cw-new-best { color: #194caa; font-weight: 850; }
+
+/* Thanh trạng thái */
+.cw-bar { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 0 0 var(--space-md, 16px); }
+.cw-chip { padding: 4px 14px; border: 2px solid var(--cw-ink); border-radius: 999px; background: white; color: var(--cw-ink); font-weight: 800; font-variant-numeric: tabular-nums; box-shadow: 2px 2px 0 var(--cw-ink); }
+.cw-chip b { font-weight: 900; }
+
+.cw-layout { display: grid; gap: var(--space-md, 16px); align-items: start; }
+@media (min-width: 900px) {
+    .cw-layout { grid-template-columns: minmax(0, 1fr) minmax(280px, 340px); }
+}
+.cw-main { min-width: 0; }
+
+/* Gợi ý đang chọn */
+.cw-current { display: flex; align-items: center; gap: 8px; margin: 0 auto 12px; max-width: 620px; padding: 8px; border: 2px solid var(--cw-ink); border-radius: 16px; background: var(--cw-blue); color: white; box-shadow: 3px 3px 0 var(--cw-ink); }
+.cw-current p { flex: 1; min-width: 0; margin: 0; display: flex; flex-direction: column; line-height: 1.25; }
+.cw-current-tag { font-size: .8rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; opacity: .85; }
+.cw-current-text { font-size: clamp(1.05rem, 3.4vw, 1.35rem); font-weight: 800; overflow-wrap: anywhere; }
+.cw-nav { flex: none; width: 40px; height: 40px; border: 2px solid var(--cw-ink); border-radius: 12px; background: white; color: var(--cw-ink); font: 800 1.5rem/1 "Baloo 2", system-ui, sans-serif; cursor: pointer; box-shadow: 0 2px 0 var(--cw-ink); }
+.cw-nav:active { transform: translateY(2px); box-shadow: none; }
+.cw-nav:focus-visible { outline: 3px solid var(--cw-sun); outline-offset: 2px; }
+
+/* Lưới ô chữ: ô tự co theo chiều rộng khung */
+.cw-board-wrap { position: relative; container-type: inline-size; }
+.cw-board, .cw-over-board > div {
+    --cols: 10; --rows: 10; --gap: 3px;
+    --cell: min(48px, calc((100cqi - 16px - (var(--cols) - 1) * var(--gap)) / var(--cols)));
+    display: inline-grid; grid-template-columns: repeat(var(--cols), var(--cell)); grid-auto-rows: var(--cell); gap: var(--gap);
+    margin: 0 auto; padding: 6px; border: 2px solid var(--cw-ink); border-radius: 14px;
+    background: #eaf1fd radial-gradient(#14295718 1.2px, transparent 1.2px) 0 0 / 14px 14px; box-shadow: 4px 4px 0 var(--cw-ink);
+}
+.library-content .crossword .cw-board > :is(.cw-cell, .cw-void) { margin: 0; }
+.cw-void { pointer-events: none; }
+.cw-cell { position: relative; display: grid; place-items: center; border: 2px solid var(--cw-ink); border-radius: calc(var(--cell) * .16); background: white; color: var(--cw-ink); cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; transition: background-color .12s; }
+.cw-num { position: absolute; top: 1px; left: 3px; font-size: clamp(8px, calc(var(--cell) * .26), 12px); font-weight: 800; line-height: 1; color: #46557a; }
+.cw-letter { font-size: calc(var(--cell) * .58); font-weight: 800; line-height: 1; text-transform: uppercase; padding-top: calc(var(--cell) * .08); }
+.cw-cell.active { background: #d6e4ff; }
+.cw-cell.hinted { background: #fff1c9; border-color: #c06a1e; color: #8a4a0f; }
+.cw-cell.wrong { background: #fde2e2; border-color: #c43a3a; color: #b42323; }
+.cw-cell.right { background: #d7f5e3; border-color: #1f8a4c; color: #126b39; }
+.cw-cell.cursor { background: var(--cw-sun); box-shadow: inset 0 0 0 2px var(--cw-ink); }
+.cw-cell.right.just { animation: cw-pop .45s ease-out both; }
+.cw-cell.revealed { color: var(--cw-accent); }
+.crossword.typing .cw-cell.cursor { animation: cw-blink 1.2s steps(2, jump-none) infinite; }
+
+/* Ô nhập ẩn: nhận bàn phím (kể cả bàn phím điện thoại) mà không hiện ra */
+.library-content .crossword input.cw-input:not([type="radio"]):not([type="checkbox"]):not([type="hidden"]) { min-width: 0; max-width: none; border-radius: 0; position: absolute; top: 0; left: 0; width: 40px; height: 40px; margin: 0; padding: 0; border: 0; opacity: 0; background: transparent; color: transparent; caret-color: transparent; font-size: 17.8px; pointer-events: none; transition: none; }
+
+.cw-message { min-height: 1.5em; margin: 12px 0 8px; color: #596987; font-weight: 750; }
+.cw-message[data-tone="good"] { color: #126b39; }
+.cw-message[data-tone="bad"] { color: #b42323; }
+.cw-message[data-tone="hint"] { color: #8a4a0f; }
+
+.cw-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.crossword .cw-actions .button { min-height: 42px; padding: 8px 14px; font-size: .95rem; }
+.cw-actions small { margin-inline-start: 2px; color: #b4561a; font-weight: 800; }
+
+/* Danh sách gợi ý */
+.cw-clues { display: grid; gap: 12px; text-align: start; }
+@media (min-width: 560px) and (max-width: 899px) { .cw-clues { grid-template-columns: 1fr 1fr; } }
+.cw-clues section { padding: 10px; border: 2px solid var(--cw-ink); border-radius: 16px; background: #fffdf3; box-shadow: 3px 3px 0 var(--cw-ink); }
+.library-content .crossword .cw-clues h3 { margin: 0 0 8px; font-size: 1.05rem; font-weight: 800; color: var(--cw-ink); }
+.library-content .crossword .cw-clues ol { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.library-content .crossword .cw-clues li { margin: 0; }
+.cw-clue { display: flex; align-items: baseline; gap: 8px; width: 100%; padding: 7px 10px; border: 2px solid transparent; border-radius: 12px; background: white; color: var(--cw-ink); font: inherit; font-size: .95rem; line-height: 1.35; text-align: start; cursor: pointer; }
+.cw-clue:hover { border-color: #bcd0ee; }
+.cw-clue:focus-visible { outline: 3px solid var(--cw-blue); outline-offset: 1px; }
+.cw-clue b { flex: none; display: inline-grid; place-items: center; min-width: 24px; height: 24px; border-radius: 8px; background: var(--cw-ink); color: white; font-size: .8rem; }
+.cw-clue span { flex: 1; min-width: 0; font-weight: 650; overflow-wrap: anywhere; }
+.cw-clue small { flex: none; color: #6b7591; font-size: .75rem; font-weight: 700; white-space: nowrap; }
+.cw-clue.active { border-color: var(--cw-ink); background: #d6e4ff; box-shadow: 2px 2px 0 var(--cw-ink); }
+.cw-clue.solved { background: #e7f8ee; }
+.cw-clue.solved b { background: #1f8a4c; }
+.cw-clue.solved span { color: #126b39; text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: #1f8a4c80; }
+.cw-clue.solved small::before { content: "✓ "; color: #1f8a4c; }
+
+/* Màn kết thúc */
+.cw-emoji { margin: 0; font-size: 3rem; }
+.cw-headline { margin: 0; font-size: 1.6rem; font-weight: 800; color: var(--cw-ink); }
+.cw-stats { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: var(--space-md, 16px) 0; }
+.cw-stats div { min-width: 96px; padding: 8px 14px; border: 2px solid var(--cw-ink); border-radius: 14px; background: #eaf1fd; box-shadow: 3px 3px 0 var(--cw-ink); }
+.cw-stats div:first-child { background: var(--cw-sun); }
+.cw-stats dt { color: #46557a; font-size: .8rem; font-weight: 800; }
+.cw-stats dd { margin: 0; font-size: 1.4rem; font-weight: 800; color: var(--cw-ink); }
+.cw-over-board { container-type: inline-size; max-width: 420px; margin: var(--space-md, 16px) auto 0; }
+.cw-over-board > div { --cell: min(32px, calc((100cqi - 16px - (var(--cols) - 1) * var(--gap)) / var(--cols))); --gap: 2px; box-shadow: 3px 3px 0 var(--cw-ink); }
+.cw-over-board .cw-cell { border-width: 1.5px; cursor: default; }
+.cw-over-board .cw-num { display: none; }
+.cw-over-board .cw-cell:not(.right) { background: #fff6e6; }
+.library-content .crossword h3.cw-list-title { margin: var(--space-md, 16px) 0 var(--space-sm, 8px); font-size: .85rem; font-weight: 800; color: #6b7591; text-transform: uppercase; letter-spacing: .06em; }
+.library-content .crossword ul.cw-list { display: grid; gap: 8px; max-width: 600px; margin: 0 auto var(--space-md, 16px); padding: 0; list-style: none; text-align: start; }
+.cw-list li { display: flex; align-items: center; gap: 10px; margin: 0; padding: 8px 12px; border: 2px solid var(--cw-ink); border-radius: 12px; background: white; }
+.library-content .crossword .cw-list li + li { margin-top: 0; }
+.cw-list li .button { flex: none; min-height: 36px; padding: 4px 10px; }
+.cw-list p { flex: 1; min-width: 0; margin: 0; overflow-wrap: anywhere; }
+.cw-list p small { display: inline-block; margin-inline-end: 6px; padding: 0 6px; border-radius: 6px; background: #eaf1fd; color: #46557a; font-size: .72rem; font-weight: 800; }
+.cw-list span { flex: none; font-size: .9rem; font-weight: 800; }
+.cw-list .found { color: #126b39; }
+.cw-list .missed { color: #b4561a; }
+
+@keyframes cw-pop { 0% { transform: scale(1); } 45% { transform: scale(1.14); } 100% { transform: scale(1); } }
+@keyframes cw-blink { 50% { box-shadow: inset 0 0 0 2px var(--cw-ink), 0 0 0 2px var(--cw-accent); } }
+@media (max-width: 480px) {
+    .cw-board { --gap: 2px; padding: 4px; }
+    .cw-cell { border-width: 1.5px; }
+    .cw-actions { display: grid; grid-template-columns: 1fr 1fr; }
+    .crossword .cw-actions .button { padding-inline: 6px; font-size: .88rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .cw-cell.right.just, .crossword.typing .cw-cell.cursor { animation: none; }
+}

@@ -6,6 +6,11 @@ $page = $result['page'];
 $title = $page['title'].' | Một Chút English';
 $description = $page['description'];
 $breadcrumbs = Home::libraryBreadcrumbs($currentPath);
+if (end($breadcrumbs)[1] !== $currentPath && preg_match('~^/bai-viet/[^/]+$~', $currentPath)) {
+    $breadcrumbs[] = [$page['title'], $currentPath];
+}
+$canonicalPath = $result['canonicalPath'] ?? null;
+$noindex = !empty($result['noindex']);
 if (preg_match('~^/bai-viet/[^/]+$~', $currentPath)) {
     $ogType = 'article';
     $jsonLd = [[
@@ -63,6 +68,8 @@ require __DIR__.'/header.php';
             require __DIR__.'/games/'.Home::GAMES[$currentPath].'.php';
             echo substr($articleHtml, $introEnd);
             ?>
+        <?php elseif (isset($result['html'])): ?>
+            <?= $result['html'] ?>
         <?php else: ?>
             <?php readfile(__DIR__.'/library/'.$page['file']); ?>
         <?php endif; ?>

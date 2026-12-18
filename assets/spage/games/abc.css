@@ -45,6 +45,7 @@
 .abc-hint { margin: var(--space-md) 0 0; color: var(--muted); }
 
 .abc-progress { display: block; width: min(100%, 420px); height: 12px; margin: 0 auto var(--space-sm); border: 0; border-radius: 999px; background: #e6eef9; overflow: hidden; appearance: none; -webkit-appearance: none; }
+.redesign progress.abc-progress { height: 12px; margin: 0 auto var(--space-sm); border-radius: 999px; }
 .abc-progress::-webkit-progress-bar { background: #e6eef9; border-radius: 999px; }
 .abc-progress::-webkit-progress-value { background: #1f9d55; border-radius: 999px; transition: width .3s; }
 .abc-progress::-moz-progress-bar { background: #1f9d55; border-radius: 999px; }

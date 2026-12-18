@@ -1,0 +1,67 @@
+/* In-page table of contents — see toc.js */
+.catalog-shell .library-content .toc-layout [id] { scroll-margin-top: calc(var(--toc-top, 64px) + 64px); }
+.catalog-shell .library-content aside.toc > div > div > p:first-child {
+    margin: 0 0 8px; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: #5b6b8c;
+}
+.catalog-shell .library-content aside.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.catalog-shell .library-content aside.toc ol li { margin: 0; padding: 0; }
+.catalog-shell .library-content aside.toc ol a {
+    display: flex; align-items: flex-start; gap: 8px; padding: 6px 10px; border-radius: 10px;
+    color: #33476b; font-size: .84rem; line-height: 1.35; text-decoration: none; border: 0; background: none;
+    font-weight: 500; text-align: left; justify-content: flex-start; min-height: 0;
+}
+.catalog-shell .library-content aside.toc ol a > span:first-child { flex: none; width: 1.2em; text-align: center; }
+.catalog-shell .library-content aside.toc ol a:hover { background: #f1f5fd; color: var(--ink); }
+.catalog-shell .library-content aside.toc ol a.is-active {
+    background: #e8f0ff; color: var(--primary, #2864dc); font-weight: 700; box-shadow: inset 3px 0 0 var(--primary, #2864dc);
+}
+
+.toc-toggle, .toc-backdrop { display: none; }
+
+/* Wide screens: two columns, the TOC box follows the reader. */
+@media (min-width: 1100px) {
+    .catalog-shell .library-content .grid.toc-layout {
+        display: grid; grid-template-columns: minmax(0, 1fr) 248px; gap: 28px; align-items: start;
+    }
+    .catalog-shell .library-content .grid.toc-layout > article { grid-column: 1; grid-row: 1; min-width: 0; }
+    .catalog-shell .library-content .grid.toc-layout > aside.toc {
+        grid-column: 2; grid-row: 1; margin: 0; position: sticky; top: calc(var(--toc-top, 64px) + 16px);
+        max-height: calc(100vh - var(--toc-top, 64px) - 40px); overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain;
+        padding: 14px 10px 14px 12px; background: #fff; border: 1.5px solid #dbe3f0; border-radius: 16px;
+        scrollbar-width: thin;
+    }
+}
+
+/* Phones and tablets: sticky button, panel drops down on demand. */
+@media (max-width: 1099.98px) {
+    .catalog-shell .library-content .grid.toc-layout { display: block; }
+    .catalog-shell .library-content .grid.toc-layout > aside.toc { display: none; }
+    .toc-toggle {
+        position: sticky; top: calc(var(--toc-top, 64px) + 8px); z-index: 40;
+        display: flex; align-items: center; gap: 8px; width: 100%; margin: 12px 0 16px; padding: 9px 14px;
+        background: #fff; color: var(--ink); border: 2px solid var(--ink); border-radius: 14px;
+        box-shadow: 2px 3px 0 var(--ink); font: inherit; font-size: .9rem; text-align: left; cursor: pointer;
+    }
+    .toc-toggle .toc-ico { color: var(--primary, #2864dc); font-weight: 700; }
+    .toc-toggle .toc-label { font-weight: 800; flex: none; }
+    .toc-toggle .toc-cur { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: #5b6b8c; font-size: .84rem; }
+    .toc-toggle .toc-cur:not(:empty)::before { content: "· "; }
+    .toc-toggle .toc-count { flex: none; font-size: .75rem; font-weight: 700; color: var(--primary, #2864dc); background: #e8f0ff; border-radius: 999px; padding: 2px 8px; }
+    .toc-toggle .toc-caret { flex: none; transition: transform .2s; }
+    .toc-open .toc-toggle .toc-caret { transform: rotate(180deg); }
+    .toc-open .toc-toggle { box-shadow: 0 0 0 3px #e8f0ff, 2px 3px 0 var(--ink); }
+
+    .catalog-shell .library-content .grid.toc-layout.toc-open > aside.toc {
+        display: block; position: fixed; z-index: 60; left: 12px; right: 12px; margin: 0;
+        top: var(--toc-panel-top, calc(var(--toc-top, 64px) + 64px)); max-height: min(62vh, calc(100vh - var(--toc-panel-top, 130px) - 80px)); overflow-y: auto; overscroll-behavior: contain;
+        padding: 14px 10px; background: #fff; border: 2px solid var(--ink); border-radius: 16px;
+        box-shadow: 0 18px 40px rgba(20, 41, 87, .25); animation: toc-drop .18s ease-out;
+    }
+    .toc-open > .toc-backdrop { display: block; position: fixed; inset: 0; z-index: 39; background: rgba(20, 41, 87, .18); }
+}
+@media (min-width: 700px) and (max-width: 1099.98px) {
+    .catalog-shell .library-content .grid.toc-layout.toc-open > aside.toc { left: auto; right: 24px; width: 380px; }
+}
+@keyframes toc-drop { from { opacity: 0; transform: translateY(-6px); } }
+
+.catalog-shell .library-content article > section.toc-extra { margin-top: var(--space-xl, 32px); }

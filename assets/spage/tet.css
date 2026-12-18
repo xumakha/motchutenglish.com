@@ -1,0 +1,67 @@
+/* Theme Tết Nguyên đán. Chỉ tải khi chọn trong Quản trị → Cấu hình → Giao diện theo mùa. */
+.theme-tet { --tet-red: #d92b26; --tet-gold: #f9c440; }
+
+/* Đèn lồng treo cạnh logo */
+.theme-tet a.logo { position: relative; }
+.theme-tet a.logo::before {
+    content: ""; position: absolute; z-index: 2; left: -4px; top: -6px; width: 16px; height: 26px;
+    background: url(/assets/spage/tet-lantern.svg) center / contain no-repeat; pointer-events: none;
+    transform-origin: 50% 0; animation: tet-swing 3s ease-in-out infinite;
+}
+@keyframes tet-swing { 50% { transform: rotate(8deg); } }
+
+/* Dải đỏ vàng dưới thanh trên cùng */
+.theme-tet .topbar { position: sticky; }
+.theme-tet .topbar::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -7px; height: 8px; pointer-events: none;
+    background:
+        radial-gradient(circle at 10px 4px, var(--tet-gold) 0 3px, transparent 3.5px) 0 0 / 40px 8px repeat-x,
+        linear-gradient(var(--tet-red), var(--tet-red)) 0 2px / 100% 4px no-repeat;
+}
+
+/* Hoa mai sau tiêu đề trang */
+.theme-tet .page-heading h1::after {
+    content: ""; display: inline-block; width: .9em; height: .9em; margin-left: .25em; vertical-align: .02em;
+    background: url(/assets/spage/tet-mai.svg) center / contain no-repeat;
+}
+
+/* Lời chúc trên hero trang chủ */
+.theme-tet .hero-copy::before {
+    content: "🧧 Chúc mừng năm mới!"; display: inline-block; margin: 0 0 10px; padding: 4px 14px;
+    border: 2px solid #142957; border-radius: 999px; background: var(--tet-red); color: #fff3c4;
+    font: 800 14px/1.4 "Baloo 2", sans-serif; letter-spacing: .02em; box-shadow: 2px 2px 0 #142957; transform: rotate(-2deg);
+}
+.theme-tet .hero-tag { position: relative; }
+.theme-tet .hero-tag::after {
+    content: ""; position: absolute; right: -30px; top: 50%; width: 26px; height: 26px; margin-top: -13px;
+    background: url(/assets/spage/tet-mai.svg) center / contain no-repeat; pointer-events: none;
+}
+@media (max-width: 760px) {
+    .theme-tet .hero-copy::before { display: table; margin: 0 auto 10px; }
+    .theme-tet .hero-tag::after { display: none; }
+}
+
+/* Nút trò chơi giữa thanh dưới (mobile) treo đèn lồng */
+.theme-tet .mobile-nav-play-button { position: relative; overflow: visible; }
+.theme-tet .mobile-nav-play-button::before {
+    content: ""; position: absolute; z-index: 3; top: -20px; right: -6px; width: 15px; height: 24px;
+    background: url(/assets/spage/tet-lantern.svg) center / contain no-repeat; pointer-events: none;
+    transform-origin: 50% 0; animation: tet-swing 3s ease-in-out infinite;
+}
+
+/* Chân trang viền đỏ vàng */
+.theme-tet .catalog-footer { position: relative; border-top: 4px solid var(--tet-red); }
+.theme-tet .catalog-footer::before {
+    content: ""; position: absolute; left: 0; right: 0; top: -4px; height: 4px; pointer-events: none;
+    background: radial-gradient(circle at 10px 2px, var(--tet-gold) 0 2px, transparent 2.5px) 0 0 / 40px 4px repeat-x;
+}
+
+/* Lớp hoa mai rơi */
+.tet-petal-canvas { position: fixed; inset: 0; z-index: 40; pointer-events: none; }
+.tet-petal-toggle {
+    position: fixed; z-index: 41; right: 14px; bottom: 14px; width: 40px; height: 40px; display: grid; place-items: center;
+    border: 2px solid #142957; border-radius: 50%; background: #fff; box-shadow: 2px 2px 0 #142957; font-size: 18px; cursor: pointer;
+}
+.tet-petal-toggle[aria-pressed="false"] { opacity: .55; }
+@media (max-width: 760px) { .tet-petal-toggle { bottom: 84px; right: 10px; width: 36px; height: 36px; font-size: 16px; } }
+@media (prefers-reduced-motion: reduce) { .theme-tet a.logo::before, .theme-tet .mobile-nav-play-button::before { animation: none; } }

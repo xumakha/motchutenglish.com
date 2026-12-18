@@ -1,5 +1,10 @@
 <nav aria-label="Thư viện Một Chút English">
-    <?php foreach ($shellData['navigation'] as $index => $item): ?>
+    <?php
+    // Đưa nhóm "Chơi & luyện" (mục 15–16) lên ngay sau các mục chính; icon vẫn theo chỉ số gốc.
+    $navOrder = [0, 1, 2, 3, 15, 16, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14];
+    $navOrder = array_merge($navOrder, array_diff(array_keys($shellData['navigation']), $navOrder));
+    ?>
+    <?php foreach ($navOrder as $index): $item = $shellData['navigation'][$index] ?? null; if ($item === null) continue; ?>
         <?php if (isset($groups[$index])): ?>
             <p><?= h($groups[$index]) ?></p>
         <?php endif; ?>
