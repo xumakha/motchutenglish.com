@@ -1,0 +1,50 @@
+{
+  "slug": "phan-biet-borrow-va-lend",
+  "category": "ngu-phap",
+  "level": "A2",
+  "title": "Borrow và lend: ai đưa, ai nhận khi “mượn” và “cho mượn”",
+  "description": "Phân biệt borrow và lend bằng hướng của món đồ, nắm cấu trúc với from và to, cách hỏi mượn lịch sự, các từ dễ lẫn như use, rent và bài tập có đáp án.",
+  "intro": "<p>Sắp vào giờ kiểm tra thì bạn phát hiện mình quên bút. Quay sang bạn bên cạnh, bạn có hai cách nói: “Cho mình mượn cái bút” hoặc “Mình mượn cái bút nhé”. Tiếng Việt chỉ thêm chữ “cho” là xong. Tiếng Anh thì dùng hẳn hai động từ khác nhau: <strong>lend</strong> và <strong>borrow</strong>.</p>\n<p>Chỉ cần biết món đồ đang đi <em>về phía ai</em>, bạn sẽ không bao giờ chọn nhầm nữa.</p>",
+  "sections": [
+    {
+      "title": "Một cây bút, hai cách nói",
+      "html": "<ul>\n<li><em>Can I <strong>borrow</strong> your pen?</em> Mình mượn bút của bạn được không?</li>\n<li><em>Can you <strong>lend</strong> me your pen?</em> Bạn cho mình mượn bút được không?</li>\n</ul>\n<p>Hai câu xin cùng một cây bút. Khác nhau ở chỗ ai làm chủ ngữ:</p>\n<ul>\n<li>Câu với <strong>borrow</strong>: chủ ngữ là <strong>người nhận</strong> bút (I).</li>\n<li>Câu với <strong>lend</strong>: chủ ngữ là <strong>người đưa</strong> bút (you).</li>\n</ul>"
+    },
+    {
+      "title": "Hai động từ, hai chiều mũi tên",
+      "html": "<h3><a href=\"/tu-dien/borrow\" lang=\"en\">borrow</a></h3>\n<p>/ˈbɑːroʊ/ mượn, đồ đi <strong>về phía mình</strong>. Quá khứ: borrowed, borrowed.</p>\n<h3><a href=\"/tu-dien/lend\" lang=\"en\">lend</a></h3>\n<p>/lend/ cho mượn, đồ đi <strong>ra khỏi tay mình</strong>. Quá khứ: <strong>lent</strong>, <strong>lent</strong> (bất quy tắc).</p>\n<table><thead><tr><th></th><th>borrow</th><th>lend</th></tr></thead><tbody>\n<tr><td>Nghĩa</td><td>mượn (nhận vào)</td><td>cho mượn (đưa ra)</td></tr>\n<tr><td>Chủ ngữ là</td><td>người nhận</td><td>người đưa</td></tr>\n<tr><td>Đi với</td><td><strong>from</strong> + người đưa</td><td><strong>to</strong> + người nhận</td></tr>\n<tr><td>Cấu trúc</td><td>borrow sth (from sb)</td><td>lend sb sth / lend sth to sb</td></tr>\n</tbody></table>\n<blockquote>Mẹo nhớ: <strong>b</strong>orrow, <strong>b</strong>ring về phía mình. <strong>L</strong>end, <strong>l</strong>eave khỏi tay mình. Hoặc nhớ cặp giới từ: borrow <strong>from</strong> (lấy từ ai), lend <strong>to</strong> (đưa tới ai).</blockquote>"
+    },
+    {
+      "title": "Borrow trong câu",
+      "html": "<p><strong>Cấu trúc:</strong> S + borrow + đồ vật + (from + người/nơi)</p>\n<ul>\n<li><em>I <strong>borrowed</strong> some money <strong>from</strong> my brother.</em> Mình mượn anh trai ít tiền.</li>\n<li><em>You can <strong>borrow</strong> up to five books <strong>from</strong> the library.</em> Bạn có thể mượn tối đa năm cuốn sách ở thư viện.</li>\n<li><em>Can I <strong>borrow</strong> your charger for a minute?</em> Cho mình mượn sạc một lát nhé?</li>\n</ul>\n<p>Phần “from + người” có thể bỏ khi đã rõ: trong câu thứ ba, ai cũng hiểu mượn từ người đang nghe.</p>"
+    },
+    {
+      "title": "Lend trong câu",
+      "html": "<p><strong>Hai cấu trúc tương đương:</strong></p>\n<blockquote>S + lend + người + đồ vật<br/>S + lend + đồ vật + to + người</blockquote>\n<ul>\n<li><em>My neighbour <strong>lent</strong> me her ladder.</em> Cô hàng xóm cho mình mượn cái thang.</li>\n<li><em>My neighbour <strong>lent</strong> her ladder <strong>to</strong> me.</em> (cùng nghĩa)</li>\n<li><em>I never <strong>lend</strong> my car <strong>to</strong> anyone.</em> Mình không bao giờ cho ai mượn xe.</li>\n<li><em>The bank <strong>lent</strong> them 500 million dong.</em> Ngân hàng cho họ vay 500 triệu đồng.</li>\n</ul>\n<p>Để ý câu cuối: với tiền, <strong>borrow</strong> và <strong>lend</strong> cũng là “vay” và “cho vay”.</p>"
+    },
+    {
+      "title": "Hỏi mượn và trả lời cho lịch sự",
+      "html": "<table><thead><tr><th>Mức độ</th><th>Hỏi mượn</th></tr></thead><tbody>\n<tr><td>Thân mật</td><td><em>Can I borrow your umbrella?</em></td></tr>\n<tr><td>Lịch sự hơn</td><td><em>Could you lend me your umbrella?</em></td></tr>\n<tr><td>Rất lịch sự</td><td><em>Would you mind lending me your umbrella?</em> / <em>Do you mind if I borrow your umbrella?</em></td></tr>\n</tbody></table>\n<p>Đồng ý: <em>Sure, here you are.</em> Được chứ, đây này. <em>Of course. Just bring it back tomorrow.</em> Tất nhiên, mai trả mình là được.</p>\n<p>Từ chối nhẹ nhàng: <em>Sorry, I'm using it right now.</em> Xin lỗi, mình đang dùng.</p>\n<p>Chú ý: với <em>Would you mind…</em>, nếu đồng ý thì trả lời <em>No, not at all</em> (không phiền gì), vì câu hỏi có nghĩa “bạn có phiền không”.</p>"
+    },
+    {
+      "title": "Những từ dễ lẫn với borrow và lend",
+      "html": "<ul>\n<li><strong>use</strong>: khi “mượn” thứ không mang đi được, như nhà vệ sinh hay điện thoại bàn, người bản xứ nói <em>Can I use your bathroom?</em> chứ không nói <em><s>borrow your bathroom</s></em>.</li>\n<li><strong>rent</strong>: thuê, có trả tiền. <em>We rented a motorbike in Ha Giang.</em> Chúng mình thuê xe máy ở Hà Giang. Mượn thì không mất tiền, thuê thì có.</li>\n<li><strong>loan</strong>: danh từ “khoản vay”. <em>She took out a loan to buy a house.</em> Cô ấy vay tiền để mua nhà. Trong tiếng Anh Mỹ, loan còn được dùng như động từ thay cho lend.</li>\n<li><strong>borrower</strong> / <strong>lender</strong>: người đi vay / người cho vay.</li>\n</ul>\n<h3>Nghe ba từ trong một đoạn hội thoại</h3>\n<blockquote><strong>Hà:</strong> <em>Hey Quang, could you lend me your stapler? Mine is broken.</em><br/><strong>Quang:</strong> <em>Sorry, I lent it to Thu this morning. You can borrow it from her.</em><br/><strong>Hà:</strong> <em>OK, thanks. Oh, and can I use your phone? I need to call the delivery guy.</em><br/><strong>Quang:</strong> <em>Sure, go ahead.</em></blockquote>\n<p>Hà: Quang ơi, cho mình mượn cái dập ghim được không? Cái của mình hỏng rồi. Quang: Xin lỗi, sáng nay mình cho Thu mượn rồi. Bạn mượn Thu nhé. Hà: Ừ, cảm ơn. À, cho mình dùng điện thoại của bạn được không? Mình cần gọi anh giao hàng. Quang: Được chứ, cứ dùng đi.</p>\n<p>Trong đoạn này có đủ ba từ: <strong>lend</strong> (Quang là người đưa), <strong>borrow from</strong> (Hà là người nhận) và <strong>use</strong> (dùng tại chỗ rồi trả ngay).</p>"
+    },
+    {
+      "title": "Lỗi người Việt hay mắc",
+      "html": "<ul>\n<li><em><s>Can you borrow me your book?</s></em> Người đưa là “you” nên phải dùng lend: <em>Can you lend me your book?</em></li>\n<li><em><s>I borrowed him my bike.</s></em> Borrow không có cấu trúc borrow + người + đồ. Sửa: <em>I lent him my bike.</em> hoặc <em>He borrowed my bike.</em></li>\n<li><em><s>She lended me 100k.</s></em> Lend là động từ bất quy tắc: <em>She lent me 100k.</em></li>\n<li><em><s>I borrowed this book to Mai.</s></em> Borrow đi với from: <em>I borrowed this book from Mai.</em></li>\n</ul>"
+    },
+    {
+      "title": "Bài tập có đáp án",
+      "html": "<p><strong>Phần 1.</strong> Điền borrow hoặc lend ở dạng đúng.</p>\n<ol>\n<li>Could you ___ me 50,000 dong? I left my wallet at home.</li>\n<li>He ___ his dad's car last night without asking.</li>\n<li>The library ___ books to students for two weeks.</li>\n<li>Can I ___ your notes from yesterday's class?</li>\n<li>I've already ___ my calculator to Tuan.</li>\n</ol>\n<p><strong>Phần 2.</strong> Dịch sang tiếng Anh theo hai cách (một câu với borrow, một câu với lend).</p>\n<ol>\n<li>Linh cho mình mượn chiếc váy của cô ấy.</li>\n</ol>\n<details><summary>Xem đáp án</summary><p><strong>Phần 1:</strong> 1. lend · 2. borrowed · 3. lends · 4. borrow · 5. lent</p><p><strong>Phần 2:</strong> <em>Linh lent me her dress.</em> / <em>I borrowed Linh's dress.</em> (hoặc <em>I borrowed a dress from Linh.</em>)</p></details>"
+    },
+    {
+      "title": "Ghi nhớ trong ba dòng",
+      "html": "<ul>\n<li><strong>borrow</strong> = mượn, chủ ngữ là người nhận, đi với <strong>from</strong>.</li>\n<li><strong>lend</strong> = cho mượn, chủ ngữ là người đưa, đi với <strong>to</strong>. Quá khứ là <strong>lent</strong>.</li>\n<li>Thứ không mang đi được thì dùng <strong>use</strong>, có trả tiền thì dùng <strong>rent</strong>.</li>\n</ul>"
+    }
+  ],
+  "cta": {
+    "href": "/luyen-dich-cau-tieng-anh",
+    "label": "Luyện dịch câu tiếng Anh miễn phí"
+  }
+}

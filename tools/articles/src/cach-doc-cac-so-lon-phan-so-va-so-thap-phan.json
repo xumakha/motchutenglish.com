@@ -1,0 +1,43 @@
+{
+  "slug": "cach-doc-cac-so-lon-phan-so-va-so-thap-phan",
+  "category": "tu-vung",
+  "level": "A2",
+  "title": "Đọc số lớn, phân số và số thập phân tiếng Anh không bị líu lưỡi",
+  "description": "Đọc trôi chảy giá tiền, dân số, phân số trong công thức nấu ăn và số thập phân như 37.5: quy tắc gọn trong một bảng, bẫy dấu chấm phẩy và bài luyện có đáp án.",
+  "intro": "<p>Bạn đang dẫn khách nước ngoài đi chợ. Khách hỏi giá một chiếc áo dài, bạn nhìn bảng: 1.250.000 đồng. Trong đầu thì rõ ràng là “một triệu hai trăm năm mươi nghìn”, nhưng mở miệng ra tiếng Anh thì… ngập ngừng.</p>\n<p>Chuyện đọc số hay làm người học bối rối vì ta biết từng con số nhưng chưa quen ghép chúng lại. Bài này bắt đầu bằng vài con số đời thường, rồi mới rút ra quy tắc. Cuối bài có phần luyện để bạn đọc to thành tiếng.</p>",
+  "sections": [
+    {
+      "title": "Ba con số trong một ngày",
+      "html": "<ul>\n<li>Giá áo: <strong>1,250,000</strong> → <em>one million, two hundred and fifty thousand</em> (đồng).</li>\n<li>Công thức bánh: <strong>3/4</strong> cốc đường → <em>three quarters of a cup of sugar</em>.</li>\n<li>Nhiệt độ của bé: <strong>37.5</strong> độ → <em>thirty-seven point five degrees</em>.</li>\n</ul>\n<p>Để ý con số đầu tiên: tiếng Anh viết <strong>dấu phẩy</strong> để chia nhóm nghìn, còn con số cuối dùng <strong>dấu chấm</strong> cho phần thập phân. Ngược hẳn với cách viết của người Việt. Đây là bẫy số một, nên chúng mình nói ngay từ đầu.</p>"
+    },
+    {
+      "title": "Toàn bộ quy tắc gói trong một bảng",
+      "html": "<table><thead><tr><th>Loại số</th><th>Cách đọc</th><th>Ví dụ</th></tr></thead><tbody>\n<tr><td>Số lớn</td><td>tách nhóm 3 chữ số từ phải sang, đọc từng nhóm rồi thêm thousand / million / billion</td><td>45,300 → forty-five thousand, three hundred</td></tr>\n<tr><td>Phân số</td><td>tử số đọc số đếm, mẫu số đọc số thứ tự</td><td>2/5 → two fifths</td></tr>\n<tr><td>Số thập phân</td><td>phần trước dấu chấm đọc bình thường, đọc “point”, rồi đọc từng chữ số</td><td>4.25 → four point two five</td></tr>\n<tr><td>Phần trăm</td><td>số + percent</td><td>60% → sixty percent</td></tr>\n</tbody></table>\n<blockquote>Mẹo nhớ: <strong>phẩy chia nghìn, chấm chia lẻ</strong>. Thấy dấu phẩy là sắp có thousand hoặc million; thấy dấu chấm là đọc “point”.</blockquote>"
+    },
+    {
+      "title": "Số lớn: tách nhóm rồi ghép tên",
+      "html": "<p>Mỗi nhóm ba chữ số được đọc như một số từ 1 đến 999, sau đó gắn “tên nhóm”:</p>\n<table><thead><tr><th>Số</th><th>Tiếng Anh</th><th>Tiếng Việt</th></tr></thead><tbody>\n<tr><td>1,000</td><td><a href=\"/tu-dien/thousand\" lang=\"en\">thousand</a></td><td>nghìn</td></tr>\n<tr><td>1,000,000</td><td><a href=\"/tu-dien/million\" lang=\"en\">million</a></td><td>triệu</td></tr>\n<tr><td>1,000,000,000</td><td><a href=\"/tu-dien/billion\" lang=\"en\">billion</a></td><td>tỷ</td></tr>\n<tr><td>1,000,000,000,000</td><td>trillion</td><td>nghìn tỷ</td></tr>\n</tbody></table>\n<h3>Ví dụ đọc từng bước</h3>\n<p><strong>7,086,450</strong> → tách thành 7 | 086 | 450 → <em>seven million, eighty-six thousand, four hundred and fifty</em>.</p>\n<p>Nhóm 086 có số 0 đứng đầu: ta chỉ đọc <em>eighty-six</em>, không đọc “zero”.</p>\n<h3>Chữ “and” có cần không?</h3>\n<p>Người Anh thường thêm <em>and</em> sau hundred: <em>two hundred <strong>and</strong> five</em>. Người Mỹ hay bỏ: <em>two hundred five</em>. Cả hai đều đúng, chỉ cần dùng nhất quán.</p>\n<h3>Hundred, thousand không thêm -s sau con số</h3>\n<p>Nói <em>three hundred people</em>, không nói <s>three hundreds people</s>. Chỉ khi không có số cụ thể mới thêm -s và of: <em>hundreds of people</em> (hàng trăm người), <em>millions of stars</em> (hàng triệu ngôi sao).</p>"
+    },
+    {
+      "title": "Phân số: số đếm ở trên, số thứ tự ở dưới",
+      "html": "<p>Tử số đọc như số đếm (one, two, three…), mẫu số đọc như số thứ tự (third, fourth, fifth…). Khi tử số lớn hơn 1, mẫu số thêm <strong>-s</strong>.</p>\n<ul>\n<li>1/3 → <em>one third</em> hoặc <em>a third</em></li>\n<li>2/3 → <em>two thirds</em></li>\n<li>5/8 → <em>five eighths</em></li>\n<li>7/10 → <em>seven tenths</em></li>\n</ul>\n<h3>Hai trường hợp đặc biệt</h3>\n<p>1/2 là <em>a half</em> hoặc <em>one half</em>, không nói “one second”. 1/4 là <em>a quarter</em> (hay <em>one fourth</em> trong tiếng Mỹ), 3/4 là <em>three quarters</em>.</p>\n<h3>Hỗn số và phân số “khó”</h3>\n<p>Hỗn số nối bằng <strong>and</strong>: 2 1/2 → <em>two and a half</em>; 1 3/4 → <em>one and three quarters</em>. Với phân số có số lớn, người ta thường đọc bằng <strong>over</strong>: 17/25 → <em>seventeen over twenty-five</em>.</p>\n<p>Đi kèm danh từ thì thêm <strong>of</strong>: <em>a third <strong>of</strong> the class</em> (một phần ba lớp), <em>half <strong>of</strong> the cake</em> (nửa cái bánh).</p>"
+    },
+    {
+      "title": "Số thập phân: nhớ chữ “point”",
+      "html": "<p>Dấu chấm đọc là <strong>point</strong>. Phần sau dấu chấm đọc <strong>từng chữ số một</strong>.</p>\n<ul>\n<li>3.14 → <em>three point one four</em> (không đọc “point fourteen”)</li>\n<li>2.05 → <em>two point zero five</em></li>\n<li>0.7 → <em>zero point seven</em>, nói nhanh là <em>point seven</em>; người Anh còn nói <em>nought point seven</em></li>\n<li>98.6 → <em>ninety-eight point six</em></li>\n</ul>\n<h3>Riêng tiền thì khác</h3>\n<p>Với giá tiền, người bản xứ không đọc “point”. <strong>$4.99</strong> → <em>four dollars ninety-nine</em> hoặc gọn hơn <em>four ninety-nine</em>. <strong>£12.50</strong> → <em>twelve pounds fifty</em>.</p>"
+    },
+    {
+      "title": "Bốn cái bẫy người Việt hay rơi vào",
+      "html": "<ul>\n<li><strong>Đổi dấu theo thói quen.</strong> Viết “2.500 USD” trong email tiếng Anh, người đọc sẽ hiểu là hai phẩy năm đô. Phải viết <em>$2,500</em>.</li>\n<li><strong>Dịch “tỷ” thành “thousand million”.</strong> Cách này đã cũ, hiện nay dùng <em>billion</em>.</li>\n<li><strong>Nói “one point five millions”.</strong> Đúng là <em>one point five million</em> hoặc <em>one and a half million</em>, không có -s.</li>\n<li><strong>Đọc phân số bằng số đếm.</strong> 1/5 là <em>one fifth</em>, không phải “one five”.</li>\n</ul>"
+    },
+    {
+      "title": "Luyện đọc to: 8 con số",
+      "html": "<p>Đọc thành tiếng từng số dưới đây, rồi mở đáp án để so.</p>\n<ol>\n<li>12,600</li>\n<li>3,405,000</li>\n<li>2/7</li>\n<li>4 1/2</li>\n<li>0.25</li>\n<li>6.08</li>\n<li>75%</li>\n<li>$19.95</li>\n</ol>\n<details><summary>Xem đáp án</summary><ol>\n<li>twelve thousand, six hundred</li>\n<li>three million, four hundred and five thousand</li>\n<li>two sevenths</li>\n<li>four and a half</li>\n<li>zero point two five (point two five)</li>\n<li>six point zero eight</li>\n<li>seventy-five percent</li>\n<li>nineteen dollars ninety-five / nineteen ninety-five</li>\n</ol></details>\n<p>Dịch sang tiếng Anh: “Hai phần ba học sinh trong lớp mình thích bóng đá.”</p>\n<details><summary>Xem đáp án</summary><p><em>Two thirds of the students in my class like football.</em></p></details>"
+    },
+    {
+      "title": "Ghi nhớ nhanh",
+      "html": "<ul>\n<li>Tiếng Anh: <strong>phẩy</strong> chia nghìn, <strong>chấm</strong> chia phần lẻ.</li>\n<li>Số lớn: tách nhóm ba, ghép thousand / million / billion, không thêm -s.</li>\n<li>Phân số: số đếm trên, số thứ tự dưới; 1/2 là half, 1/4 là quarter.</li>\n<li>Thập phân: đọc point rồi từng chữ số; giá tiền thì đọc theo đơn vị tiền.</li>\n</ul>\n<p>Muốn ôn lại số đếm cơ bản từ 1 đến 100, xem <a href=\"/cach-doc-so-tieng-anh\">trang cách đọc số tiếng Anh</a>. Còn ngày tháng thì có bài riêng: <a href=\"/bai-viet/cach-doc-ngay-thang-nam-va-so-dem-trong-tieng-anh\">cách đọc ngày tháng năm</a>.</p>"
+    }
+  ],
+  "cta": {"href": "/tro-choi-hoc-tieng-anh/game-tinh-nham-tieng-anh", "label": "Luyện nghe và tính nhẩm số bằng tiếng Anh"}
+}

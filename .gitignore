@@ -14,3 +14,4 @@ out/
 
 /application/config/database.php
 /writable/
+/assets/audio/words/*.mp3

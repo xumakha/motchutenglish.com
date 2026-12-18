@@ -1,0 +1,50 @@
+{
+  "slug": "tu-vung-tieng-anh-ve-cac-mon-hoc-o-truong",
+  "category": "tu-vung",
+  "level": "A1",
+  "title": "Các môn học bằng tiếng Anh: đọc thời khóa biểu cho bạn nước ngoài nghe",
+  "description": "Gọi tên Toán, Ngữ văn, Vật lý, Thể dục, Tin học bằng tiếng Anh qua một thời khóa biểu thật, kèm câu nói về môn yêu thích, hội thoại mẫu và trò chơi đoán môn.",
+  "intro": "<p>Minh có một người bạn qua thư ở Úc. Bạn ấy gửi ảnh thời khóa biểu của mình và hỏi lại: <em>“What subjects do you have?”</em>. Minh mở thời khóa biểu lớp 7 ra: Toán, Văn, Anh, Khoa học tự nhiên, Giáo dục công dân… rồi bắt đầu băn khoăn mỗi môn gọi là gì.</p>\n<p>Chúng mình cùng Minh “dịch” thời khóa biểu đó. Các môn được chia theo kiểu ngày học: môn cần tính toán, môn cần đọc và nhớ, rồi đến những tiết được chạy nhảy và sáng tạo.</p>",
+  "sections": [
+    {
+      "title": "Thời khóa biểu của Minh, bản tiếng Anh",
+      "html": "<table><thead><tr><th></th><th>Monday</th><th>Tuesday</th><th>Wednesday</th></tr></thead><tbody>\n<tr><td>1</td><td>Maths</td><td>English</td><td>Literature</td></tr>\n<tr><td>2</td><td>Literature</td><td>Science</td><td>PE</td></tr>\n<tr><td>3</td><td>English</td><td>History</td><td>Maths</td></tr>\n<tr><td>4</td><td>IT</td><td>Music</td><td>Civics</td></tr>\n</tbody></table>\n<p>Nhìn qua đã thấy vài tên quen. Giờ mình đi từng nhóm để hiểu hết.</p>\n<p>Từ chung đầu tiên cần biết: môn học là <a href=\"/tu-dien/subject\" lang=\"en\">subject</a>, thời khóa biểu là <a href=\"/tu-dien/timetable\" lang=\"en\">timetable</a> (tiếng Mỹ hay gọi là <em>class schedule</em>).</p>"
+    },
+    {
+      "title": "Những môn cần tính toán và thí nghiệm",
+      "html": "<h3><a href=\"/tu-dien/maths\" lang=\"en\">maths</a></h3>\n<p>Môn Toán. Người Anh nói <em>maths</em>, người Mỹ nói <em>math</em>. <em>We have maths every day.</em> Ngày nào chúng mình cũng có tiết Toán.</p>\n<h3><a href=\"/tu-dien/science\" lang=\"en\">science</a></h3>\n<p>/ˈsaɪəns/ Khoa học. Môn Khoa học tự nhiên ở cấp 2 có thể gọi là <em>natural science</em>.</p>\n<h3><a href=\"/tu-dien/physics\" lang=\"en\">physics</a></h3>\n<p>/ˈfɪzɪks/ Vật lý. Tuy có đuôi -s nhưng là danh từ số ít: <em>Physics <strong>is</strong> hard.</em></p>\n<h3><a href=\"/tu-dien/chemistry\" lang=\"en\">chemistry</a></h3>\n<p>/ˈkemɪstri/ Hóa học. Chữ <em>ch</em> ở đây đọc là /k/.</p>\n<h3><a href=\"/tu-dien/biology\" lang=\"en\">biology</a></h3>\n<p>/baɪˈɑːlədʒi/ Sinh học. <em>In biology, we learn about plants and animals.</em> Trong giờ Sinh, chúng mình học về cây cối và động vật.</p>"
+    },
+    {
+      "title": "Những môn cần đọc, viết và ghi nhớ",
+      "html": "<h3><a href=\"/tu-dien/literature\" lang=\"en\">literature</a></h3>\n<p>/ˈlɪtərətʃər/ Văn học. Môn Ngữ văn của mình thường dịch là <em>Literature</em> hoặc rõ hơn là <em>Vietnamese Literature</em>.</p>\n<h3><a href=\"/tu-dien/english\" lang=\"en\">English</a></h3>\n<p>Tiếng Anh. Tên ngôn ngữ luôn viết hoa. <em>English is my favorite subject.</em> Tiếng Anh là môn mình thích nhất.</p>\n<h3><a href=\"/tu-dien/history\" lang=\"en\">history</a></h3>\n<p>/ˈhɪstəri/ Lịch sử. <em>We have history on Tuesday.</em> Thứ Ba chúng mình có tiết Sử.</p>\n<h3><a href=\"/tu-dien/geography\" lang=\"en\">geography</a></h3>\n<p>/dʒiˈɑːɡrəfi/ Địa lý. Trọng âm rơi vào âm thứ hai: ge-<strong>O</strong>-gra-phy.</p>\n<table><thead><tr><th>Tiếng Anh</th><th>Môn học</th></tr></thead><tbody>\n<tr><td><a href=\"/tu-dien/civics\" lang=\"en\">civics</a></td><td>Giáo dục công dân (còn gọi là <em>Civic Education</em>)</td></tr>\n<tr><td><a href=\"/tu-dien/foreign-language\" lang=\"en\">foreign language</a></td><td>ngoại ngữ</td></tr>\n<tr><td><a href=\"/tu-dien/vietnamese\" lang=\"en\">Vietnamese</a></td><td>tiếng Việt (môn Tiếng Việt ở tiểu học)</td></tr>\n<tr><td><a href=\"/tu-dien/economics\" lang=\"en\">economics</a></td><td>kinh tế học (thường gặp ở trường quốc tế, đại học)</td></tr>\n</tbody></table>"
+    },
+    {
+      "title": "Những tiết được vận động và sáng tạo",
+      "html": "<h3><a href=\"/tu-dien/physical-education\" lang=\"en\">physical education</a></h3>\n<p>Thể dục. Trong lớp ai cũng gọi tắt là <strong>PE</strong> (đọc /ˌpiː ˈiː/). <em>We play football in PE.</em> Giờ thể dục chúng mình đá bóng.</p>\n<h3><a href=\"/tu-dien/music\" lang=\"en\">music</a></h3>\n<p>/ˈmjuːzɪk/ Âm nhạc. <em>I sing in music class.</em> Mình hát trong giờ Nhạc.</p>\n<h3><a href=\"/tu-dien/art\" lang=\"en\">art</a></h3>\n<p>Mỹ thuật. <em>We draw and paint in art.</em> Giờ Mỹ thuật chúng mình vẽ và tô màu.</p>\n<table><thead><tr><th>Tiếng Anh</th><th>Môn học</th></tr></thead><tbody>\n<tr><td><a href=\"/tu-dien/information-technology\" lang=\"en\">information technology</a> (IT)</td><td>Tin học</td></tr>\n<tr><td><a href=\"/tu-dien/technology\" lang=\"en\">technology</a></td><td>Công nghệ</td></tr>\n</tbody></table>"
+    },
+    {
+      "title": "Động từ và cụm từ hay đi với môn học",
+      "html": "<ul>\n<li><strong>have</strong> + môn: có tiết… <em>We have maths at 7 o'clock.</em></li>\n<li><strong>study / learn</strong> + môn: học… <em>I study English at a language center.</em></li>\n<li><strong>be good at</strong> + môn: giỏi môn… <em>She is good at chemistry.</em></li>\n<li><strong>be bad at</strong> + môn: kém môn… <em>I'm bad at geography.</em></li>\n<li><strong>favorite subject</strong>: môn yêu thích (tiếng Anh viết <em>favourite</em>)</li>\n<li><strong>do homework</strong>: làm bài tập về nhà. <em>I do my maths homework after dinner.</em></li>\n</ul>\n<blockquote>Mẹo nhớ: đứng trước tên môn học <strong>không cần a hay the</strong>. Nói <em>I like history</em>, không nói <s>I like the history</s>.</blockquote>"
+    },
+    {
+      "title": "Minh trả lời bạn ở Úc",
+      "html": "<p><strong>Jack:</strong> <em>What subjects do you have at school?</em> Ở trường cậu học những môn gì?</p>\n<p><strong>Minh:</strong> <em>I have maths, literature, English, science, history and PE.</em> Mình học Toán, Văn, Anh, Khoa học, Sử và Thể dục.</p>\n<p><strong>Jack:</strong> <em>What's your favorite subject?</em> Môn cậu thích nhất là gì?</p>\n<p><strong>Minh:</strong> <em>PE! I love playing football. What about you?</em> Thể dục! Mình mê đá bóng. Còn cậu?</p>\n<p><strong>Jack:</strong> <em>I like art. But I'm not good at maths.</em> Mình thích Mỹ thuật. Nhưng mình không giỏi Toán.</p>\n<p><strong>Minh:</strong> <em>Me neither. Maths is really difficult!</em> Mình cũng thế. Toán khó thật!</p>"
+    },
+    {
+      "title": "Hỏi nhau về thời khóa biểu",
+      "html": "<p>Ngoài câu hỏi môn yêu thích, đây là những câu bạn bè hay hỏi nhau về việc học:</p>\n<ul>\n<li><em>When do you have English?</em> Khi nào bạn có tiết tiếng Anh? → <em>On Monday and Thursday.</em> Vào thứ Hai và thứ Năm.</li>\n<li><em>How many lessons do you have today?</em> Hôm nay bạn có mấy tiết? → <em>I have five lessons.</em> Mình có năm tiết.</li>\n<li><em>What do you have after lunch?</em> Sau bữa trưa bạn học gì? → <em>We have art.</em> Chúng mình có tiết Mỹ thuật.</li>\n<li><em>Which subject is the most difficult for you?</em> Môn nào khó nhất với bạn? → <em>Chemistry, I think.</em> Chắc là Hóa.</li>\n<li><em>Who teaches you maths?</em> Ai dạy bạn môn Toán? → <em>Mr. Nam does.</em> Thầy Nam ạ.</li>\n</ul>\n<p>Chú ý giới từ: <strong>on</strong> + thứ (on Monday), <strong>at</strong> + giờ (at 8 o'clock), <strong>in</strong> + buổi (in the morning).</p>"
+    },
+    {
+      "title": "Ba lỗi nhỏ nhưng hay gặp",
+      "html": "<ul>\n<li><strong>Coi maths, physics là số nhiều.</strong> Đúng là <em>Maths <strong>is</strong> fun</em>, <em>Physics <strong>is</strong> difficult</em>.</li>\n<li><strong>Dịch “giờ thể dục” thành “sport hour”.</strong> Dùng <em>PE</em> hoặc <em>PE class</em>.</li>\n<li><strong>Nói “I very like English”.</strong> Đúng là <em>I like English very much</em> hoặc <em>I really like English</em>.</li>\n</ul>"
+    },
+    {
+      "title": "Trò chơi: đoán môn qua đồ dùng",
+      "html": "<p>Mỗi gợi ý là một món đồ hoặc hoạt động. Bạn đoán đó là tiết học nào.</p>\n<ol>\n<li>a map, a globe</li>\n<li>a ball, running shoes</li>\n<li>a test tube, a lab coat</li>\n<li>a guitar, a song</li>\n<li>a computer, a mouse</li>\n<li>a poem, a short story</li>\n</ol>\n<details><summary>Xem đáp án</summary><p>1. geography · 2. PE · 3. chemistry (hoặc science) · 4. music · 5. IT · 6. literature</p></details>\n<p>Dịch sang tiếng Anh: “Mình có tiết Lịch sử vào thứ Ba, và mình giỏi môn Sinh.”</p>\n<details><summary>Xem đáp án</summary><p><em>I have history on Tuesday, and I'm good at biology.</em></p></details>\n<p>Xem thêm tên các môn khác trong <a href=\"/tu-vung/mon-hoc\">bộ từ vựng môn học</a>.</p>"
+    }
+  ],
+  "cta": {
+    "href": "/tieng-anh-theo-mon-hoc",
+    "label": "Học tiếng Anh qua từng môn học"
+  }
+}

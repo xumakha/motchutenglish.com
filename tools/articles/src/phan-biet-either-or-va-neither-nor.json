@@ -1,0 +1,43 @@
+{
+  "slug": "phan-biet-either-or-va-neither-nor",
+  "category": "ngu-phap",
+  "level": "B1",
+  "title": "Either… or và neither… nor: chọn một hay không chọn cái nào",
+  "description": "Dùng either… or và neither… nor cho đúng: chia động từ theo chủ ngữ gần nhất, giữ hai vế cân nhau, trả lời ngắn với neither và either, kèm quiz.",
+  "intro": "<p>Tối thứ Bảy, nhóm bạn nhắn: “Đi lẩu hay đi nướng?”. Bạn trả lời: “Cái nào cũng được”. Đến lúc chốt, một bạn lại bảo: “Thôi, tớ không ăn lẩu mà cũng chẳng ăn nướng, tớ đang ăn kiêng”.</p>\n<p>“Hoặc cái này hoặc cái kia” và “không cái này cũng không cái kia” chính là hai cặp từ <strong>either… or</strong> và <strong>neither… nor</strong>. Nghĩa thì dễ, nhưng chia động từ và đặt từ sao cho cân thì nhiều người vẫn lúng túng.</p>",
+  "sections": [
+    {
+      "title": "Ví dụ đặt cạnh nhau",
+      "html": "<ul>\n<li><em>We can <strong>either</strong> have hotpot <strong>or</strong> go for barbecue.</em> Chúng mình có thể ăn lẩu hoặc đi ăn nướng.</li>\n<li><em>I want <strong>neither</strong> hotpot <strong>nor</strong> barbecue tonight.</em> Tối nay mình không muốn ăn lẩu mà cũng không muốn ăn nướng.</li>\n<li><em><strong>Either</strong> Nam <strong>or</strong> Linh will book the table.</em> Nam hoặc Linh sẽ đặt bàn.</li>\n<li><em><strong>Neither</strong> Nam <strong>nor</strong> Linh has a car.</em> Cả Nam và Linh đều không có ô tô.</li>\n</ul>\n<p>Thấy gì không? <strong>either</strong> luôn đi cặp với <strong>or</strong>, <strong>neither</strong> luôn đi cặp với <strong>nor</strong>. Chữ “n” ở đầu neither và nor là dấu hiệu của phủ định, giống chữ “n” trong no và not.</p>"
+    },
+    {
+      "title": "Quy tắc gói trong bảng",
+      "html": "<table><thead><tr><th>Cặp từ</th><th>Nghĩa</th><th>Câu mang nghĩa</th><th>Ví dụ</th></tr></thead><tbody>\n<tr><td><strong>either A or B</strong></td><td>hoặc A hoặc B</td><td>khẳng định, chọn một</td><td>either Monday or Tuesday</td></tr>\n<tr><td><strong>neither A nor B</strong></td><td>không A cũng không B</td><td>phủ định cả hai</td><td>neither cold nor hot</td></tr>\n<tr><td><strong>both A and B</strong></td><td>cả A lẫn B</td><td>khẳng định cả hai</td><td>both Monday and Tuesday</td></tr>\n</tbody></table>\n<blockquote>Mẹo nhớ: <strong>N</strong>either đi với <strong>N</strong>or và mang nghĩa <strong>N</strong>o. Hai chữ N, một lần phủ định, nên không cần thêm not.</blockquote>"
+    },
+    {
+      "title": "Chia động từ: nhìn vào chủ ngữ đứng gần",
+      "html": "<p>Khi either… or hay neither… nor nối hai chủ ngữ, động từ chia theo <strong>chủ ngữ đứng gần động từ nhất</strong>, tức là chủ ngữ thứ hai.</p>\n<ul>\n<li><em>Either my sister or my parents <strong>are</strong> picking me up.</em> (gần “parents” số nhiều)</li>\n<li><em>Either my parents or my sister <strong>is</strong> picking me up.</em> (gần “sister” số ít)</li>\n<li><em>Neither the teacher nor the students <strong>know</strong> the answer.</em></li>\n<li><em>Neither you nor I <strong>am</strong> right.</em> (gần “I”)</li>\n</ul>\n<p>Câu cuối nghe hơi gượng, nên người bản ngữ thường nói lại cho êm: <em>We are both wrong.</em> Chúng mình đều sai cả.</p>\n<p>So sánh với <strong>both… and</strong>: động từ <strong>luôn số nhiều</strong>. <em>Both Nam and Linh <strong>have</strong> motorbikes.</em></p>\n<blockquote>Gặp câu ghép chủ ngữ, bạn chỉ cần che chữ đầu tiên đi và đọc phần gần động từ. Phần đó số ít hay số nhiều thì chia theo.</blockquote>"
+    },
+    {
+      "title": "Giữ hai vế cân nhau",
+      "html": "<p>Sau either và sau or (hoặc neither và nor) nên là hai thứ <strong>cùng loại</strong>: hai danh từ, hai tính từ, hai động từ, hai cụm giới từ.</p>\n<ul>\n<li>Lệch: <em><s>She either wants tea or coffee.</s></em></li>\n<li>Cân: <em>She wants <strong>either tea or coffee</strong>.</em> (hai danh từ)</li>\n<li>Cân: <em>She will <strong>either call or text</strong> you.</em> (hai động từ)</li>\n<li>Cân: <em>The shop is <strong>neither cheap nor convenient</strong>.</em> (hai tính từ)</li>\n</ul>\n<p>Lỗi “lệch vế” trong văn nói người ta bỏ qua, nhưng trong bài viết và bài thi thì đây là điểm hay bị trừ.</p>"
+    },
+    {
+      "title": "Either và neither khi đứng một mình",
+      "html": "<h3>Either / neither + danh từ số ít</h3>\n<ul>\n<li><em>You can sit in <strong>either chair</strong>.</em> Bạn ngồi ghế nào trong hai ghế cũng được.</li>\n<li><em><strong>Neither answer</strong> is correct.</em> Cả hai đáp án đều sai.</li>\n</ul>\n<h3>Either of / neither of + the/my/these + danh từ số nhiều</h3>\n<p><em><strong>Neither of my brothers</strong> lives in Hanoi.</em> Không anh nào trong hai anh trai mình sống ở Hà Nội. Văn viết chuẩn chia số ít, văn nói thường gặp cả số nhiều (<em>live</em>).</p>\n<h3>Trả lời ngắn để đồng ý với câu phủ định</h3>\n<p>Bạn của bạn nói: <em>I don't like durian.</em> Bạn cũng không thích, bạn có ba cách đáp:</p>\n<ul>\n<li><em>Me neither.</em> (thân mật)</li>\n<li><em>Neither do I.</em> (đảo trợ động từ lên trước chủ ngữ)</li>\n<li><em>I don't either.</em> (either đứng cuối câu phủ định)</li>\n</ul>\n<p>Nếu câu kia là khẳng định, ví dụ <em>I love durian</em>, thì đáp <em>So do I</em> hoặc <em>Me too</em>.</p>"
+    },
+    {
+      "title": "Ba lỗi hay gặp",
+      "html": "<ul>\n<li><strong>Phủ định hai lần.</strong> <em><s>I don't like neither tea nor coffee.</s></em> Chọn một trong hai cách: <em>I like <strong>neither</strong> tea <strong>nor</strong> coffee</em> hoặc <em>I <strong>don't</strong> like tea <strong>or</strong> coffee.</em></li>\n<li><strong>Ghép nhầm cặp.</strong> <em><s>neither… or</s></em>, <em><s>either… nor</s></em> đều sai. Hãy nhớ hai chữ N đi với nhau.</li>\n<li><strong>Dùng too trong câu phủ định.</strong> <em><s>I can't swim too.</s></em> Câu đúng: <em>I can't swim <strong>either</strong>.</em></li>\n</ul>\n<p>Muốn ôn lại các từ nối khác như and, but, so, ghé <a href=\"/ngu-phap-tieng-anh/tu-loai/lien-tu\">bài liên từ</a>.</p>"
+    },
+    {
+      "title": "Thử sức với sáu câu",
+      "html": "<p>Chọn đáp án đúng.</p>\n<ol>\n<li>Neither the bus ___ the train goes to that village. (or / nor)</li>\n<li>Either Hoa or her friends ___ going to cook. (is / are)</li>\n<li>Neither of the hotels ___ a pool. (has / have, theo văn viết chuẩn)</li>\n<li>“I didn't see the match.” “___ did I.” (So / Neither)</li>\n<li>We can meet ___ today or tomorrow. (either / neither)</li>\n<li>He doesn't eat meat, and his wife doesn't ___. (too / either)</li>\n</ol>\n<details><summary>Xem đáp án</summary><p>1. nor · 2. are (gần “friends”) · 3. has · 4. Neither · 5. either · 6. either</p></details>\n<p>Dịch sang tiếng Anh: “Cả anh tôi lẫn tôi đều không biết nấu ăn.”</p>\n<details><summary>Xem đáp án</summary><p><em>Neither my brother nor I can cook.</em> (Động từ khuyết thiếu can không đổi dạng nên không lo chia.)</p></details>"
+    },
+    {
+      "title": "Ghi nhớ",
+      "html": "<ul>\n<li><strong>either… or</strong>: hoặc cái này hoặc cái kia. <strong>neither… nor</strong>: không cái nào cả.</li>\n<li>Động từ chia theo chủ ngữ đứng gần nó nhất.</li>\n<li>Hai vế sau either/or và neither/nor phải cùng loại từ.</li>\n<li>Neither đã là phủ định, không thêm not. Đồng ý với câu phủ định dùng <em>Neither do I</em> hoặc <em>I don't either</em>.</li>\n</ul>"
+    }
+  ],
+  "cta": {"href": "/ngu-phap-tieng-anh", "label": "Xem thêm các chủ điểm ngữ pháp"}
+}

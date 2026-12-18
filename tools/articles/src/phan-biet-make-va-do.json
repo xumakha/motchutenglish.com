@@ -1,0 +1,43 @@
+{
+  "slug": "phan-biet-make-va-do",
+  "category": "ngu-phap",
+  "level": "A2",
+  "title": "Make hay do: khi nào “làm ra”, khi nào “làm việc”",
+  "description": "Phân biệt make và do theo một nguyên tắc dễ nhớ: tạo ra cái mới hay thực hiện một việc. Kèm cụm từ theo tình huống, cặp dễ nhầm, lỗi hay gặp và bài dịch.",
+  "intro": "<p>Chủ nhật, cả nhà dọn dẹp. Mẹ hỏi: “Ai làm bữa sáng? Ai rửa bát? Đứa nào làm bài tập chưa?” Tiếng Việt dùng chữ “làm” cho gần như mọi thứ. Tiếng Anh thì chia ra: <em><strong>make</strong> breakfast</em>, <em><strong>do</strong> the dishes</em>, <em><strong>do</strong> your homework</em>.</p>\n<p>Nhiều cụm make, do phải học thuộc, nhưng phần lớn vẫn theo một nguyên tắc chung. Mình bắt đầu từ nguyên tắc đó, rồi đi qua các cụm theo từng khung cảnh trong ngày.</p>",
+  "sections": [
+    {
+      "title": "Nguyên tắc: có tạo ra thứ gì mới không?",
+      "html": "<ul>\n<li><strong>make</strong>: làm ra, tạo ra một thứ <em>trước đó chưa có</em>. <em>make a cake</em> (làm bánh), <em>make a plan</em> (lập kế hoạch).</li>\n<li><strong>do</strong>: thực hiện một việc, một nhiệm vụ, một hoạt động. Làm xong cũng không có “sản phẩm” mới. <em>do the ironing</em> (là quần áo), <em>do exercise</em> (tập thể dục).</li>\n</ul>\n<p>Thử hỏi: sau khi làm xong, có thứ gì <em>mới xuất hiện</em> không? Làm bánh xong có cái bánh, vậy là <strong>make</strong>. Rửa bát xong thì bát vẫn là bát, chỉ sạch hơn, vậy là <strong>do</strong>.</p>\n<blockquote>Mẹo nhớ: <strong>make</strong> giống người thợ làm ra đồ vật, <strong>do</strong> giống người làm việc theo danh sách việc cần làm.</blockquote>"
+    },
+    {
+      "title": "Buổi sáng ở nhà",
+      "html": "<h3><a href=\"/tu-dien/breakfast\" lang=\"en\">breakfast</a></h3>\n<p><em>Mom <strong>makes</strong> breakfast at 6.</em> Mẹ làm bữa sáng lúc 6 giờ. Nấu một bữa ăn là tạo ra món mới, nên dùng make. Tương tự: <em>make coffee, make tea, make lunch</em>.</p>\n<h3><a href=\"/tu-dien/bed\" lang=\"en\">bed</a></h3>\n<p><em>Don't forget to <strong>make</strong> your bed.</em> Nhớ dọn giường nhé. Đây là cụm cố định, nghĩa là gấp chăn, xếp gối cho gọn.</p>\n<h3><a href=\"/tu-dien/housework\" lang=\"en\">housework</a></h3>\n<p><em>We <strong>do</strong> the housework together on Sundays.</em> Chủ nhật cả nhà cùng làm việc nhà. Các việc nhà khác cũng dùng do: <em>do the dishes, do the laundry, do the cleaning, do the shopping</em>.</p>"
+    },
+    {
+      "title": "Ở trường và nơi làm việc",
+      "html": "<h3><a href=\"/tu-dien/homework\" lang=\"en\">homework</a></h3>\n<p><em>I <strong>do</strong> my homework after dinner.</em> Mình làm bài tập sau bữa tối. Tương tự: <em>do a test, do an exercise, do research</em>.</p>\n<h3><a href=\"/tu-dien/mistake\" lang=\"en\">mistake</a></h3>\n<p><em>Everyone <strong>makes</strong> mistakes.</em> Ai cũng mắc lỗi. Một lỗi sai là thứ “được tạo ra”, nên dùng make.</p>\n<h3><a href=\"/tu-dien/plan\" lang=\"en\">plan</a></h3>\n<p><em>Let's <strong>make</strong> a plan for the project.</em> Cùng lập kế hoạch cho dự án nhé. Nhóm này còn có <em>make a decision</em> (quyết định), <em>make a list</em> (lập danh sách), <em>make an appointment</em> (đặt lịch hẹn), <em>make a phone call</em> (gọi điện).</p>\n<h3><a href=\"/tu-dien/money\" lang=\"en\">money</a></h3>\n<p><em>He <strong>makes</strong> a lot of money from his online shop.</em> Anh ấy kiếm được nhiều tiền từ cửa hàng online. Còn “làm ăn, kinh doanh” thì dùng do: <em>do business with a company</em>.</p>"
+    },
+    {
+      "title": "Với bạn bè và các mối quan hệ",
+      "html": "<table><thead><tr><th>Cụm từ</th><th>Nghĩa</th><th>Ví dụ</th></tr></thead><tbody>\n<tr><td>make friends</td><td>kết bạn</td><td>She makes friends easily.</td></tr>\n<tr><td>make a promise</td><td>hứa</td><td>Don't make a promise you can't keep.</td></tr>\n<tr><td>make a joke</td><td>pha trò</td><td>He always makes jokes in class.</td></tr>\n<tr><td>make noise</td><td>làm ồn</td><td>Please don't make so much noise.</td></tr>\n<tr><td>make an excuse</td><td>viện cớ</td><td>Stop making excuses!</td></tr>\n<tr><td>do sb a favor</td><td>giúp ai một việc</td><td>Can you do me a favor?</td></tr>\n<tr><td>do your best</td><td>cố hết sức</td><td>Just do your best.</td></tr>\n<tr><td>do harm / do damage</td><td>gây hại, gây thiệt hại</td><td>The storm did a lot of damage.</td></tr>\n</tbody></table>"
+    },
+    {
+      "title": "Do cho những việc chung chung",
+      "html": "<p>Khi không nói rõ là việc gì, tiếng Anh dùng <strong>do</strong>:</p>\n<ul>\n<li><em>What are you <strong>doing</strong>?</em> Bạn đang làm gì đấy?</li>\n<li><em>I have nothing to <strong>do</strong> today.</em> Hôm nay mình chẳng có việc gì làm.</li>\n<li><em>Let's <strong>do</strong> something fun this weekend.</em> Cuối tuần làm gì vui vui đi.</li>\n<li><em>What do you <strong>do</strong>?</em> Bạn làm nghề gì?</li>\n</ul>\n<p>Ngoài ra, các môn thể thao kết thúc bằng -ing thường đi với <em>go</em> (go swimming), còn môn võ hoặc bài tập thì hay đi với <em>do</em>: <em>do yoga, do karate, do exercise</em>.</p>"
+    },
+    {
+      "title": "Những cặp dễ nhầm nhất",
+      "html": "<ul>\n<li><strong>make an effort</strong> (nỗ lực) và <strong>do your best</strong> (cố hết sức): nghĩa gần nhau nhưng động từ khác nhau, phải học như cụm cố định.</li>\n<li><strong>make a mess</strong> (bày bừa) và <strong>do the cleaning</strong> (dọn dẹp): bày bừa tạo ra một mớ hỗn độn, dọn dẹp chỉ là làm một việc.</li>\n<li><strong>make dinner</strong> (nấu một bữa tối) và <strong>do the cooking</strong> (lo việc nấu nướng nói chung): <em>My dad does the cooking, so he made dinner tonight.</em></li>\n<li><strong>make progress</strong> (tiến bộ) chứ không phải <em><s>do progress</s></em>.</li>\n</ul>\n<h3>Make somebody do something</h3>\n<p>Make còn có nghĩa “bắt, khiến ai làm gì”, sau đó là động từ nguyên mẫu không to: <em>The film <strong>made me cry</strong>.</em> Bộ phim làm mình khóc. Xem thêm ở bài <a href=\"/ngu-phap-tieng-anh/dang-cua-dong-tu/dong-tu-nguyen-mau-khong-to\">động từ nguyên mẫu không to</a>.</p>"
+    },
+    {
+      "title": "Lỗi người Việt hay gặp",
+      "html": "<ul>\n<li><em><s>do a mistake</s></em> → <em>make a mistake</em></li>\n<li><em><s>make homework</s></em> → <em>do homework</em></li>\n<li><em><s>do a decision</s></em> → <em>make a decision</em></li>\n<li><em><s>make exercise</s></em> → <em>do exercise</em></li>\n<li><em><s>do friends</s></em> → <em>make friends</em></li>\n<li><em><s>make the shopping</s></em> → <em>do the shopping</em></li>\n</ul>"
+    },
+    {
+      "title": "Bài tập dịch có đáp án",
+      "html": "<ol>\n<li>Bạn có thể giúp mình một việc không?</li>\n<li>Em trai mình chưa làm bài tập về nhà.</li>\n<li>Mình cần đưa ra quyết định trước thứ Sáu.</li>\n<li>Ai dọn giường sáng nay vậy?</li>\n<li>Cô ấy kết bạn ở câu lạc bộ tiếng Anh.</li>\n<li>Mình đi chợ mỗi sáng thứ Bảy.</li>\n<li>Đừng làm ồn, em bé đang ngủ.</li>\n</ol>\n<details><summary>Xem đáp án</summary><ol>\n<li>Can you do me a favor?</li>\n<li>My younger brother hasn't done his homework.</li>\n<li>I need to make a decision before Friday.</li>\n<li>Who made the bed this morning?</li>\n<li>She made friends at the English club.</li>\n<li>I do the shopping every Saturday morning.</li>\n<li>Don't make any noise. The baby is sleeping.</li>\n</ol></details>\n<blockquote>Gặp cụm lạ mà không chắc, hãy hỏi lại câu quen thuộc: “Làm xong có thứ gì mới ra đời không?” Có thì nghiêng về make, không thì nghiêng về do. Sau đó tra lại để chắc chắn, vì vẫn có ngoại lệ.</blockquote>"
+    }
+  ],
+  "cta": {"href": "/luyen-dich-cau-tieng-anh", "label": "Luyện dịch câu với make và do"}
+}

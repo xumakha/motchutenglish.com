@@ -1,0 +1,46 @@
+{
+  "slug": "tu-vung-tieng-anh-ve-mon-an-viet-nam",
+  "category": "tu-vung",
+  "level": "A1",
+  "title": "Kể về món Việt bằng tiếng Anh: gọi tên, tả vị và mời bạn ăn thử",
+  "description": "Cách gọi tên món ăn Việt bằng tiếng Anh, tả nguyên liệu và hương vị, giới thiệu món cho bạn nước ngoài bằng mẫu câu đơn giản, kèm lỗi hay gặp và bài dịch.",
+  "intro": "<p>Một người bạn nước ngoài ngồi cùng bạn ở quán vỉa hè, nhìn bát bún chả và hỏi: <em>“What is this? How do I eat it?”</em>. Bạn biết món này ngon thế nào, nhưng tả lại bằng tiếng Anh thì lúng túng.</p>\n<p>Thật ra bạn không cần dịch tên món. Nhiều món Việt đã được gọi thẳng bằng tên tiếng Việt trên thực đơn quốc tế. Việc của bạn là biết <strong>giải thích</strong> món đó: làm từ gì, ăn kèm gì, vị ra sao.</p>",
+  "sections": [
+    {
+      "title": "Giữ tên Việt, thêm một câu giải thích",
+      "html": "<p>Với các món nổi tiếng, cứ nói tên tiếng Việt (bỏ dấu), rồi giải thích thêm một câu ngắn:</p>\n<h3><a href=\"/tu-dien/pho\" lang=\"en\">pho</a></h3>\n<p><em>Pho is a noodle soup with beef or chicken.</em> Phở là món bánh phở chan nước dùng, ăn với bò hoặc gà.</p>\n<h3><a href=\"/tu-dien/banh-mi\" lang=\"en\">banh mi</a></h3>\n<p><em>It's a Vietnamese baguette sandwich.</em> Bánh mì kẹp kiểu Việt Nam.</p>\n<h3><a href=\"/tu-dien/bun-cha\" lang=\"en\">bun cha</a></h3>\n<p><em>Grilled pork with rice noodles and herbs.</em> Thịt nướng ăn với bún và rau sống.</p>\n<h3><a href=\"/tu-dien/banh-xeo\" lang=\"en\">banh xeo</a></h3>\n<p><em>A crispy pancake filled with shrimp, pork and bean sprouts.</em> Bánh giòn nhân tôm, thịt và giá.</p>\n<h3><a href=\"/tu-dien/bun-bo-hue\" lang=\"en\">bun bo Hue</a></h3>\n<p><em>A spicy beef noodle soup from Hue.</em> Bún bò cay đặc trưng của Huế.</p>\n<h3><a href=\"/tu-dien/banh-chung\" lang=\"en\">banh chung</a></h3>\n<p><em>A square sticky rice cake we eat at Tet.</em> Bánh nếp hình vuông ăn dịp Tết.</p>"
+    },
+    {
+      "title": "Những món dùng tên tiếng Anh quen thuộc",
+      "html": "<p>Một số món có sẵn tên tiếng Anh, bạn dùng thì người nghe hiểu ngay:</p>\n<table><thead><tr><th>Món</th><th>Tiếng Anh</th></tr></thead><tbody>\n<tr><td>nem rán, chả giò</td><td>fried spring rolls</td></tr>\n<tr><td>gỏi cuốn</td><td>fresh spring rolls, summer rolls</td></tr>\n<tr><td>cơm tấm</td><td>broken rice (with grilled pork)</td></tr>\n<tr><td>xôi</td><td>sticky rice</td></tr>\n<tr><td>chè</td><td>sweet soup, Vietnamese sweet dessert</td></tr>\n<tr><td>cà phê sữa đá</td><td>iced milk coffee</td></tr>\n<tr><td>cơm rang</td><td>fried rice</td></tr>\n<tr><td>đậu phụ rán</td><td>fried tofu</td></tr>\n</tbody></table>"
+    },
+    {
+      "title": "Nguyên liệu và gia vị làm nên vị Việt",
+      "html": "<h3><a href=\"/tu-dien/fish-sauce\" lang=\"en\">fish sauce</a></h3>\n<p>Nước mắm. <em>Fish sauce makes Vietnamese food special.</em> Nước mắm làm món Việt có vị riêng.</p>\n<h3><a href=\"/tu-dien/herb\" lang=\"en\">herb</a></h3>\n<p>Rau thơm. Món Việt nào cũng có một đĩa <em>fresh herbs</em>.</p>\n<h3><a href=\"/tu-dien/lemongrass\" lang=\"en\">lemongrass</a></h3>\n<p>Sả.</p>\n<h3><a href=\"/tu-dien/lime\" lang=\"en\">lime</a></h3>\n<p>Chanh ta, chanh xanh. Còn <em>lemon</em> là chanh vàng.</p>\n<h3><a href=\"/tu-dien/rice-paper\" lang=\"en\">rice paper</a></h3>\n<p>Bánh tráng, dùng để cuốn gỏi cuốn.</p>\n<table><thead><tr><th>Tiếng Anh</th><th>Nghĩa</th></tr></thead><tbody>\n<tr><td>rice noodles</td><td>bún, bánh phở (nói chung)</td></tr>\n<tr><td>broth</td><td>nước dùng</td></tr>\n<tr><td>chili</td><td>ớt</td></tr>\n<tr><td>garlic / ginger</td><td>tỏi / gừng</td></tr>\n<tr><td>shallot</td><td>hành tím</td></tr>\n<tr><td>bean sprouts</td><td>giá đỗ</td></tr>\n<tr><td>chopsticks</td><td>đũa</td></tr>\n</tbody></table>"
+    },
+    {
+      "title": "Tả vị: hơn cả chữ “delicious”",
+      "html": "<table><thead><tr><th>Tiếng Anh</th><th>Nghĩa</th><th>Ví dụ món</th></tr></thead><tbody>\n<tr><td>sweet</td><td>ngọt</td><td>chè</td></tr>\n<tr><td>sour</td><td>chua</td><td>canh chua</td></tr>\n<tr><td>salty</td><td>mặn</td><td>cá kho</td></tr>\n<tr><td>spicy</td><td>cay</td><td>bún bò Huế</td></tr>\n<tr><td>bitter</td><td>đắng</td><td>mướp đắng, cà phê đen</td></tr>\n<tr><td>crispy</td><td>giòn</td><td>bánh xèo, nem rán</td></tr>\n<tr><td>chewy</td><td>dai</td><td>bánh đa, mực</td></tr>\n<tr><td>fragrant</td><td>thơm</td><td>nước dùng phở</td></tr>\n</tbody></table>\n<blockquote>Mẹo: thay vì chỉ nói <em>It's delicious</em>, hãy ghép hai vị lại: <em>It's sweet and sour</em>, <em>It's crispy outside and soft inside.</em> Người nghe sẽ hình dung được món ăn.</blockquote>"
+    },
+    {
+      "title": "Ba bước giới thiệu một món",
+      "html": "<ol>\n<li><strong>Nói đó là gì:</strong> <em>This is bun cha. It's a famous dish from Hanoi.</em></li>\n<li><strong>Nói làm từ gì:</strong> <em>It's made with grilled pork, rice noodles and fresh herbs.</em></li>\n<li><strong>Chỉ cách ăn:</strong> <em>You dip the noodles in the sauce, like this.</em> Bạn nhúng bún vào nước chấm, như thế này.</li>\n</ol>\n<p>Đoạn hội thoại ngắn:</p>\n<p><strong>Alex:</strong> <em>This smells amazing. Is it spicy?</em> Thơm quá. Có cay không?<br/>\n<strong>Lan:</strong> <em>Not really. You can add chili if you like.</em> Không cay lắm. Bạn thích thì thêm ớt.<br/>\n<strong>Alex:</strong> <em>What are these green leaves?</em> Mấy lá xanh này là gì vậy?<br/>\n<strong>Lan:</strong> <em>They're herbs, like mint and basil. Put some in your bowl.</em> Rau thơm đấy, như bạc hà và húng quế. Cho vào bát một ít đi.<br/>\n<strong>Alex:</strong> <em>Wow, it's really fresh and tasty!</em> Ôi, tươi và ngon thật!</p>"
+    },
+    {
+      "title": "Nói về sở thích ăn uống của bạn",
+      "html": "<p>Khi trò chuyện, người ta hay hỏi bạn thích món gì. Đây là vài mẫu câu để trả lời tự nhiên:</p>\n<ul>\n<li><em>What's your favorite Vietnamese dish?</em> Món Việt bạn thích nhất là gì? <em>I love banh xeo. It's crispy and full of flavor.</em></li>\n<li><em>I'm not a big fan of spicy food.</em> Mình không mê đồ cay lắm.</li>\n<li><em>I'm vegetarian. Is there any meat in this?</em> Mình ăn chay. Món này có thịt không?</li>\n<li><em>I can't eat peanuts. I'm allergic.</em> Mình không ăn được lạc, mình bị dị ứng.</li>\n<li><em>You should try it with a little fish sauce.</em> Bạn nên ăn thử với chút nước mắm.</li>\n<li><em>This is the best place for pho in town.</em> Đây là quán phở ngon nhất phố.</li>\n</ul>\n<p>Khi mời bạn nước ngoài ăn món lạ, đừng quên hỏi trước: <em>Do you eat pork?</em> hay <em>Is there anything you don't eat?</em> Một câu hỏi nhỏ giúp bữa ăn thoải mái hơn nhiều.</p>"
+    },
+    {
+      "title": "Những lỗi hay gặp khi nói về món Việt",
+      "html": "<ul>\n<li><strong>Dịch mọi loại “bánh” thành “cake”.</strong> Bánh mì là sandwich, bánh xèo là pancake, bánh cuốn là steamed rice rolls. Cake trong tiếng Anh thường là bánh ngọt nướng.</li>\n<li><strong>Đếm rice và noodles sai.</strong> <em>rice</em> không đếm được: <em>a bowl of rice</em>, không nói <em><s>a rice</s></em>. <em>noodles</em> thường dùng số nhiều.</li>\n<li><strong>Gọi phở là “soup” trống trơn.</strong> Soup với người phương Tây là món canh, súp. Nói <em>noodle soup</em> sẽ đúng hơn.</li>\n<li><strong>Dịch “ăn cơm” thành “eat rice” khi mời ăn.</strong> Muốn nói “mời bạn ăn cơm” thì dùng <em>Let's have dinner</em> hoặc <em>Come and eat</em>.</li>\n</ul>"
+    },
+    {
+      "title": "Dịch thử 6 câu",
+      "html": "<ol>\n<li>Phở là món ăn sáng yêu thích của mình.</li>\n<li>Món này làm từ thịt lợn nướng và bún.</li>\n<li>Bạn có ăn được cay không?</li>\n<li>Gỏi cuốn rất tươi và tốt cho sức khỏe.</li>\n<li>Cho tôi một cốc cà phê sữa đá.</li>\n<li>Bánh xèo giòn bên ngoài và mềm bên trong.</li>\n</ol>\n<details><summary>Xem đáp án</summary><ol>\n<li><em>Pho is my favorite breakfast.</em></li>\n<li><em>This dish is made with grilled pork and rice noodles.</em></li>\n<li><em>Can you eat spicy food?</em></li>\n<li><em>Summer rolls are very fresh and healthy.</em> (có thể thay summer rolls bằng fresh spring rolls)</li>\n<li><em>Can I have an iced milk coffee, please?</em></li>\n<li><em>Banh xeo is crispy outside and soft inside.</em></li>\n</ol></details>\n<p>Có thêm thẻ hình các món ở trang <a href=\"/tu-vung/mon-an-viet-nam\">từ vựng món ăn Việt Nam</a> và <a href=\"/tu-vung/gia-vi-hai-san\">gia vị, hải sản</a>.</p>"
+    }
+  ],
+  "cta": {
+    "href": "/tu-vung/mon-an-viet-nam",
+    "label": "Học tên món Việt bằng thẻ có hình"
+  }
+}

@@ -856,3 +856,16 @@ main.catalog-login:has(.auth-panel), .app-shell .shell > main:has(.auth-panel) {
 .redesign .auth-panel .auth-submit { min-height: 52px; font-size: 19px; text-transform: uppercase; letter-spacing: .04em; }
 .auth-divider::before, .auth-divider::after { background: #d9dce6; height: 2px; }
 .auth-forgot, .auth-panel .auth-switch a { color: var(--primary); }
+
+/* Bài viết: thẻ "Mới nhất" trên trang danh sách */
+.redesign a.article-feature {
+    display: block; padding: 22px 26px; color: var(--ink); text-decoration: none;
+    background: var(--sun) radial-gradient(#14295722 1.3px, transparent 1.3px) 0 0 / 22px 22px;
+    border: 2.5px solid var(--ink); border-radius: 22px; box-shadow: var(--shadow);
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+.redesign a.article-feature:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+.redesign a.article-feature > span { display: grid; gap: 8px; }
+.redesign a.article-feature .wrap > span { padding: 2px 10px; border: 2px solid var(--ink); border-radius: 999px; background: #fff; }
+.redesign a.article-feature .bold:not(.small) { font-family: "Baloo 2", sans-serif; font-size: clamp(22px, 3vw, 28px); line-height: 1.2; }
+.redesign a.article-feature .subtle { color: var(--ink); opacity: .85; }

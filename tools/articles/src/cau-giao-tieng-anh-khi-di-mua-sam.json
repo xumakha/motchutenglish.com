@@ -1,0 +1,43 @@
+{
+  "slug": "cau-giao-tieng-anh-khi-di-mua-sam",
+  "category": "giao-tiep",
+  "level": "A2",
+  "title": "Đi mua sắm bằng tiếng Anh: từ lúc bước vào đến khi đổi trả hàng",
+  "description": "Câu tiếng Anh khi đi mua sắm theo từng bước: xem hàng, thử đồ, hỏi giá, trả tiền và đổi trả. Có câu cho cả khách lẫn người bán, hội thoại mẫu và bài nhập vai.",
+  "intro": "<p>Bạn đi du lịch Singapore, ghé một cửa hàng quần áo. Vừa bước vào, nhân viên đã tươi cười: <em>“Hi there! Can I help you with anything?”</em>. Bạn chỉ muốn xem thôi, nhưng lại không biết nói sao cho lịch sự, đành gật đầu rồi bị dẫn đi khắp cửa hàng.</p>\n<p>Một lần mua sắm thường đi qua các bước giống nhau: bước vào, tìm hàng, thử, hỏi giá, trả tiền, và đôi khi quay lại đổi. Chúng mình đi lần lượt theo đúng thứ tự đó, có câu cho cả hai vai, để bạn dùng được dù là khách hay người bán.</p>",
+  "sections": [
+    {
+      "title": "Vài từ bạn sẽ gặp ở mọi cửa hàng",
+      "html": "<h3><a href=\"/tu-dien/price-tag\" lang=\"en\">price tag</a></h3>\n<p>Mác giá gắn trên sản phẩm.</p>\n<h3><a href=\"/tu-dien/fitting-room\" lang=\"en\">fitting room</a></h3>\n<p>Phòng thử đồ.</p>\n<h3><a href=\"/tu-dien/size\" lang=\"en\">size</a></h3>\n<p>Cỡ, size quần áo hoặc giày.</p>\n<h3><a href=\"/tu-dien/discount\" lang=\"en\">discount</a></h3>\n<p>Giảm giá. <em>Is there a discount on this?</em> Món này có giảm giá không?</p>\n<h3><a href=\"/tu-dien/cashier\" lang=\"en\">cashier</a></h3>\n<p>Nhân viên thu ngân, cũng dùng để chỉ quầy thu ngân.</p>\n<h3><a href=\"/tu-dien/receipt\" lang=\"en\">receipt</a></h3>\n<p>Hóa đơn, biên lai. Chữ p không đọc.</p>\n<h3><a href=\"/tu-dien/refund\" lang=\"en\">refund</a></h3>\n<p>Hoàn tiền.</p>\n<table><thead><tr><th>Từ</th><th>Nghĩa</th></tr></thead><tbody>\n<tr><td><em>on sale</em></td><td>đang giảm giá</td></tr>\n<tr><td><em>sold out</em></td><td>hết hàng</td></tr>\n<tr><td><em>in stock</em></td><td>còn hàng</td></tr>\n<tr><td><em>try on</em></td><td>mặc thử</td></tr>\n<tr><td><em>exchange</em></td><td>đổi hàng</td></tr>\n</tbody></table>"
+    },
+    {
+      "title": "Bước vào cửa hàng: chào và nói mình cần gì",
+      "html": "<table><thead><tr><th>Người bán</th><th>Khách</th></tr></thead><tbody>\n<tr><td><em>Hi! Can I help you?</em><br/>Chào bạn, mình giúp gì được không?</td><td><em>I'm just looking, thanks.</em><br/>Mình chỉ xem thôi, cảm ơn.</td></tr>\n<tr><td><em>Let me know if you need anything.</em><br/>Cần gì cứ gọi mình nhé.</td><td><em>Yes, I'm looking for a jacket.</em><br/>Vâng, mình đang tìm một chiếc áo khoác.</td></tr>\n<tr><td><em>What are you looking for today?</em><br/>Hôm nay bạn tìm gì?</td><td><em>Do you sell phone cases?</em><br/>Ở đây có bán ốp điện thoại không?</td></tr>\n</tbody></table>\n<blockquote>Mẹo nhớ: <em>I'm just looking, thanks</em> là câu “thần chú” của người thích xem đồ. Nói kèm nụ cười là đủ lịch sự.</blockquote>"
+    },
+    {
+      "title": "Tìm và thử đồ",
+      "html": "<h3>Khách hỏi</h3>\n<ul>\n<li><em>Do you have this in a medium?</em> Mẫu này có size M không?</li>\n<li><em>Do you have it in black?</em> Có màu đen không?</li>\n<li><em>Can I try this on?</em> Mình mặc thử được không?</li>\n<li><em>Where's the fitting room?</em> Phòng thử đồ ở đâu?</li>\n<li><em>It's a bit tight. Do you have a bigger size?</em> Hơi chật, có size lớn hơn không?</li>\n</ul>\n<h3>Người bán trả lời</h3>\n<ul>\n<li><em>Let me check for you.</em> Để mình kiểm tra cho bạn.</li>\n<li><em>Sorry, we're out of that size.</em> Xin lỗi, size đó hết rồi.</li>\n<li><em>The fitting rooms are at the back.</em> Phòng thử ở phía sau.</li>\n<li><em>How does it fit?</em> Mặc vừa không?</li>\n<li><em>It looks great on you.</em> Bạn mặc đẹp lắm.</li>\n</ul>\n<p>Lưu ý: <em>fit</em> nói về vừa người, <em>suit</em> nói về hợp dáng, hợp màu da. <em>It fits well</em> là vừa vặn, <em>It suits you</em> là hợp với bạn.</p>"
+    },
+    {
+      "title": "Hỏi giá và trả giá",
+      "html": "<ul>\n<li><em>How much is this?</em> Cái này bao nhiêu?</li>\n<li><em>How much are these shoes?</em> Đôi giày này bao nhiêu? (số nhiều dùng <em>are</em>)</li>\n<li><em>Is this on sale?</em> Món này đang giảm giá à?</li>\n<li><em>That's a bit expensive.</em> Hơi đắt.</li>\n</ul>\n<p>Ở cửa hàng có giá niêm yết, khách thường không trả giá. Còn ở chợ hoặc sạp hàng, bạn có thể thử:</p>\n<ul>\n<li><em>Can you give me a better price?</em> Bớt cho mình chút được không?</li>\n<li><em>If I buy two, can I get a discount?</em> Mua hai cái có bớt không?</li>\n<li><em>How about 200,000?</em> 200 nghìn được không?</li>\n</ul>\n<p>Người bán có thể đáp: <em>Sorry, that's the lowest price.</em> Xin lỗi, giá thấp nhất rồi. Hoặc: <em>OK, deal.</em> Được, chốt nhé.</p>\n<p>Ôn lại cách nói giá tiền ở bài <a href=\"/cach-doc-so-tieng-anh\">cách đọc số tiếng Anh</a>.</p>"
+    },
+    {
+      "title": "Ở quầy thu ngân",
+      "html": "<table><thead><tr><th>Người bán</th><th>Khách</th></tr></thead><tbody>\n<tr><td><em>Cash or card?</em><br/>Tiền mặt hay thẻ?</td><td><em>Card, please.</em><br/>Thẻ nhé.</td></tr>\n<tr><td><em>Would you like a bag?</em><br/>Bạn có cần túi không?</td><td><em>No, thanks. I have one.</em><br/>Không, mình có túi rồi.</td></tr>\n<tr><td><em>Do you need the receipt?</em><br/>Bạn có lấy hóa đơn không?</td><td><em>Yes, please.</em><br/>Có, cảm ơn.</td></tr>\n<tr><td><em>Please tap your card here.</em><br/>Bạn chạm thẻ vào đây.</td><td><em>Can I pay by QR code?</em><br/>Mình trả bằng mã QR được không?</td></tr>\n</tbody></table>"
+    },
+    {
+      "title": "Sau khi mua: đổi hoặc trả hàng",
+      "html": "<ul>\n<li><em>I bought this yesterday, but it's too small.</em> Mình mua hôm qua nhưng nó nhỏ quá.</li>\n<li><em>Can I exchange it for a larger size?</em> Mình đổi sang size lớn hơn được không?</li>\n<li><em>I'd like a refund, please.</em> Mình muốn được hoàn tiền.</li>\n<li><em>There's a hole here.</em> Chỗ này bị thủng.</li>\n</ul>\n<p>Người bán thường hỏi: <em>Do you have the receipt?</em> Bạn còn hóa đơn không? Hoặc giải thích: <em>You can exchange it within seven days.</em> Bạn có thể đổi trong vòng bảy ngày.</p>"
+    },
+    {
+      "title": "Hội thoại mẫu",
+      "html": "<blockquote><em>Staff: Hi! Can I help you?</em><br/><em>Linh: Yes, do you have this shirt in white?</em><br/><em>Staff: Let me check. What size are you?</em><br/><em>Linh: Small, I think.</em><br/><em>Staff: Here you are. The fitting room is over there.</em><br/><em>Linh: Thanks. … It fits well. How much is it?</em><br/><em>Staff: It's 350,000. It's twenty percent off today.</em><br/><em>Linh: Great, I'll take it.</em><br/><em>Staff: Cash or card?</em><br/><em>Linh: Card, please.</em></blockquote>\n<p>Câu <em>I'll take it</em> nghĩa là “mình lấy cái này”, dùng khi đã quyết định mua. Xem thêm nhiều câu khác ở trang <a href=\"/mau-cau-tieng-anh/mua-sam\">tiếng Anh giao tiếp khi đi mua sắm</a>. Nếu bạn là nhân viên bán hàng, trang <a href=\"/mau-cau-tieng-anh/ban-hang\">tiếng Anh bán hàng</a> có thêm câu cho người bán.</p>"
+    },
+    {
+      "title": "Câu cứu nguy và bài nhập vai",
+      "html": "<h3>Khi không nghe kịp</h3>\n<ul>\n<li><em>Sorry, how much did you say?</em> Xin lỗi, bạn nói bao nhiêu nhỉ?</li>\n<li><em>Could you write the price down, please?</em> Bạn viết giá ra giúp mình được không?</li>\n<li><em>One moment, please.</em> Chờ mình một chút.</li>\n</ul>\n<h3>Bài nhập vai</h3>\n<p>Tự đóng cả hai vai, nói thành tiếng:</p>\n<ol>\n<li>Bạn muốn mua một đôi giày thể thao size 39, màu trắng. Cửa hàng chỉ còn màu xám.</li>\n<li>Bạn mua một chiếc áo hôm qua, về nhà thấy bị bẩn. Bạn muốn đổi cái khác.</li>\n</ol>\n<details><summary>Xem gợi ý</summary>\n<p>1. <em>Do you have these sneakers in white, size 39?</em> · <em>Sorry, we only have grey in that size.</em> · <em>Can I try the grey ones on?</em></p>\n<p>2. <em>I bought this shirt yesterday, but there's a stain on it.</em> · <em>Do you have the receipt?</em> · <em>Yes, here it is. Can I exchange it?</em></p>\n</details>"
+    }
+  ],
+  "cta": {"href": "/mau-cau-tieng-anh/mua-sam", "label": "Xem thêm mẫu câu mua sắm"}
+}

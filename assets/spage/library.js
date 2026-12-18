@@ -134,7 +134,7 @@ if (window.mceSpeech?.supported) {
         }
         return svg;
     };
-    document.querySelectorAll('.library-content h3 > a[lang="en"]').forEach((link) => {
+    document.querySelectorAll('.library-content h3 > a[lang="en"], .library-content h3 > span[lang="en"]').forEach((link) => {
         const word = link.textContent.trim();
         if (!word) return;
         const button = document.createElement('button');
