@@ -1,0 +1,5025 @@
+{
+ "congratulations": {
+  "ipa": {
+   "uk": "/kənˌɡrætʃʊˈleɪʃnz/",
+   "us": "/kənˌɡrætʃəˈleɪʃnz/"
+  },
+  "syllables": "con·grat·u·la·tions",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở “-LA-”: con-grat-u-LA-tions.",
+   "Chữ “t” ở giữa đọc thành /tʃ/ (giống “ch”), và đuôi “-tions” đọc /ʃnz/ có âm /z/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "chúc mừng",
+    "definition": "Lời chúc mừng khi ai đó đạt được điều gì hoặc có tin vui.",
+    "pattern": "congratulations on + N/V-ing",
+    "examples": [
+     {
+      "en": "Congratulations on your new baby!",
+      "vi": "Chúc mừng gia đình có em bé!"
+     },
+     {
+      "en": "Congratulations! You passed the exam.",
+      "vi": "Chúc mừng! Bạn thi đỗ rồi."
+     },
+     {
+      "en": "Congratulations on your wedding.",
+      "vi": "Chúc mừng đám cưới của hai bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "congratulate",
+    "ipa": "/kənˈɡrætʃuleɪt/"
+   },
+   {
+    "label": "Rút gọn (thân mật)",
+    "form": "congrats"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "congratulations on",
+    "vi": "chúc mừng về",
+    "example": "Congratulations on winning the prize."
+   },
+   {
+    "en": "send congratulations",
+    "vi": "gửi lời chúc mừng",
+    "example": "Please send my congratulations to your sister."
+   },
+   {
+    "en": "warm congratulations",
+    "vi": "lời chúc mừng nồng nhiệt",
+    "example": "Warm congratulations to all the winners."
+   }
+  ],
+  "usage_notes": [
+   "Luôn có “s” ở cuối khi dùng làm lời chúc: “Congratulations!”, không nói “Congratulation!”.",
+   "Đi với giới từ “on”: “Congratulations on your success”, không dùng “for” hay “about”."
+  ],
+  "synonyms": [
+   "congrats",
+   "well done"
+  ],
+  "related": [
+   "celebrate",
+   "congratulate"
+  ]
+ },
+ "child": {
+  "ipa": {
+   "uk": "/tʃaɪld/",
+   "us": "/tʃaɪld/"
+  },
+  "syllables": "child",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /tʃ/ đầu như “ch” bật hơi; cụm cuối /ld/ cần đọc đủ, không đọc thành “chai”.",
+   "Số nhiều “children” đọc /ˈtʃɪldrən/ với âm /ɪ/ ngắn, khác hẳn “child”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đứa trẻ, trẻ em",
+    "definition": "Người còn nhỏ, chưa trưởng thành.",
+    "examples": [
+     {
+      "en": "The park is full of children.",
+      "vi": "Công viên đầy trẻ em."
+     },
+     {
+      "en": "As a child, I lived in Can Tho.",
+      "vi": "Hồi nhỏ, tôi sống ở Cần Thơ."
+     },
+     {
+      "en": "This film is not for children.",
+      "vi": "Phim này không dành cho trẻ em."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "con (của bố mẹ)",
+    "definition": "Con trai hoặc con gái của ai, ở bất kỳ tuổi nào.",
+    "examples": [
+     {
+      "en": "They have three children.",
+      "vi": "Họ có ba người con."
+     },
+     {
+      "en": "She is an only child.",
+      "vi": "Cô ấy là con một."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "children",
+    "ipa": "/ˈtʃɪldrən/"
+   },
+   {
+    "label": "Danh từ",
+    "form": "childhood (tuổi thơ)"
+   },
+   {
+    "label": "Tính từ",
+    "form": "childish / childlike"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "only child",
+    "vi": "con một",
+    "example": "I'm an only child."
+   },
+   {
+    "en": "as a child",
+    "vi": "khi còn nhỏ",
+    "example": "As a child, I loved kites."
+   },
+   {
+    "en": "child care",
+    "vi": "việc trông trẻ",
+    "example": "Child care is expensive in big cities."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều bất quy tắc: “children”, không phải “childs” hay “childrens”.",
+   "“Child” trang trọng hơn “kid”; trong văn viết nên dùng “child”."
+  ],
+  "synonyms": [
+   "kid"
+  ],
+  "antonyms": [
+   "adult"
+  ],
+  "related": [
+   "baby",
+   "son",
+   "daughter",
+   "childhood"
+  ]
+ },
+ "cousin": {
+  "ipa": {
+   "uk": "/ˈkʌzn/",
+   "us": "/ˈkʌzn/"
+  },
+  "syllables": "cous·in",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /ˈkʌzn/ (KUZ-n): chữ “ou” đọc /ʌ/, chữ “s” đọc /z/; không đọc theo mặt chữ “cu-sin”.",
+   "Âm tiết thứ hai gần như chỉ còn /zn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "anh chị em họ",
+    "definition": "Con của cô, dì, chú, bác, cậu của mình.",
+    "examples": [
+     {
+      "en": "My cousin and I are the same age.",
+      "vi": "Em họ tôi bằng tuổi tôi."
+     },
+     {
+      "en": "All my cousins come home at Tet.",
+      "vi": "Tết nào các anh chị em họ của tôi cũng về."
+     },
+     {
+      "en": "She's my cousin on my father's side.",
+      "vi": "Cô ấy là chị họ bên nội tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cousins"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "first cousin",
+    "vi": "anh chị em con chú con bác",
+    "example": "He's my first cousin."
+   },
+   {
+    "en": "second cousin",
+    "vi": "anh chị em họ xa (con của anh chị em họ của bố mẹ)",
+    "example": "We're second cousins."
+   }
+  ],
+  "usage_notes": [
+   "“Cousin” dùng cho cả nam và nữ, cả lớn tuổi hơn và nhỏ tuổi hơn.",
+   "Không dùng “cousin brother/sister” trong tiếng Anh chuẩn; chỉ nói “my cousin”."
+  ],
+  "related": [
+   "aunt",
+   "uncle",
+   "relative",
+   "family"
+  ]
+ },
+ "couple": {
+  "ipa": {
+   "uk": "/ˈkʌpl/",
+   "us": "/ˈkʌpl/"
+  },
+  "syllables": "cou·ple",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “ou” đọc /ʌ/: KUP-l, không đọc thành “cu-pồ” hay “cáp-pồ”.",
+   "Âm tiết cuối chỉ là /pl/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cặp đôi, cặp vợ chồng",
+    "definition": "Hai người yêu nhau hoặc đã kết hôn.",
+    "examples": [
+     {
+      "en": "They are a lovely couple.",
+      "vi": "Họ là một cặp đôi dễ thương."
+     },
+     {
+      "en": "A young couple lives next door.",
+      "vi": "Một cặp vợ chồng trẻ sống ở nhà bên."
+     },
+     {
+      "en": "The couple got married in Da Nang.",
+      "vi": "Cặp đôi tổ chức đám cưới ở Đà Nẵng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "một vài, một cặp",
+    "definition": "Hai hoặc một số ít (a couple of).",
+    "pattern": "a couple of + N (số nhiều)",
+    "examples": [
+     {
+      "en": "I'll be back in a couple of minutes.",
+      "vi": "Tôi sẽ quay lại trong vài phút."
+     },
+     {
+      "en": "Can I borrow a couple of pens?",
+      "vi": "Cho mình mượn vài cái bút nhé?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "couples"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "married couple",
+    "vi": "cặp vợ chồng",
+    "example": "A married couple runs the shop."
+   },
+   {
+    "en": "young couple",
+    "vi": "cặp đôi trẻ",
+    "example": "The house is good for a young couple."
+   },
+   {
+    "en": "a couple of",
+    "vi": "vài, đôi",
+    "example": "I need a couple of days to finish."
+   }
+  ],
+  "usage_notes": [
+   "“A couple of” có thể nghĩa là đúng hai hoặc “vài”, tùy ngữ cảnh.",
+   "Khi nói về cặp đôi, “couple” có thể đi với động từ số nhiều: “The couple are very happy.”"
+  ],
+  "confusables": [
+   {
+    "word": "pair",
+    "note": "một đôi đồ vật (a pair of shoes); “couple” chủ yếu nói về người."
+   }
+  ],
+  "synonyms": [
+   "pair"
+  ],
+  "related": [
+   "husband",
+   "wife",
+   "partner",
+   "married"
+  ]
+ },
+ "come": {
+  "ipa": {
+   "uk": "/kʌm/",
+   "us": "/kʌm/"
+  },
+  "syllables": "come",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /kʌm/ (giống “câm” ngắn), không đọc theo chữ thành “com” hay “cơm”.",
+   "Âm /m/ cuối phải khép môi."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đến, tới",
+    "definition": "Di chuyển về phía người nói hoặc đến một nơi.",
+    "pattern": "come to + nơi chốn · come here/home",
+    "examples": [
+     {
+      "en": "Come here, please.",
+      "vi": "Lại đây nào."
+     },
+     {
+      "en": "Can you come to my party?",
+      "vi": "Bạn đến dự tiệc của mình được không?"
+     },
+     {
+      "en": "My cousin is coming from Hue tomorrow.",
+      "vi": "Mai em họ tôi từ Huế ra."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đến từ, quê ở",
+    "definition": "Có nguồn gốc từ nơi nào (come from).",
+    "pattern": "come from + nơi chốn",
+    "examples": [
+     {
+      "en": "I come from Vietnam.",
+      "vi": "Tôi đến từ Việt Nam."
+     },
+     {
+      "en": "This tea comes from Thai Nguyen.",
+      "vi": "Trà này đến từ Thái Nguyên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "came",
+    "ipa": "/keɪm/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "come",
+    "ipa": "/kʌm/"
+   },
+   {
+    "label": "V-ing",
+    "form": "coming"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "comes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "come in",
+    "vi": "vào đi",
+    "example": "Come in and sit down."
+   },
+   {
+    "en": "come back",
+    "vi": "quay lại",
+    "example": "Please come back soon."
+   },
+   {
+    "en": "come on",
+    "vi": "nhanh lên, cố lên",
+    "example": "Come on, we're late!"
+   },
+   {
+    "en": "come true",
+    "vi": "trở thành sự thật",
+    "example": "I hope your dream comes true."
+   },
+   {
+    "en": "come home",
+    "vi": "về nhà",
+    "example": "What time do you come home?"
+   }
+  ],
+  "usage_notes": [
+   "“Come” là đến chỗ người nói/nghe; “go” là đi xa khỏi chỗ người nói. Nói “I'm coming!” khi ai gọi mình.",
+   "Quá khứ phân từ giống nguyên mẫu: come → came → come."
+  ],
+  "confusables": [
+   {
+    "word": "go",
+    "note": "đi (ra xa khỏi người nói)."
+   }
+  ],
+  "antonyms": [
+   "go",
+   "leave"
+  ],
+  "related": [
+   "arrive",
+   "go",
+   "visit"
+  ]
+ },
+ "close": {
+  "ipa": {
+   "uk": "/kləʊz/",
+   "us": "/kloʊz/"
+  },
+  "syllables": "close",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Động từ “close” (đóng) đọc /kləʊz/ với âm /z/; tính từ “close” (gần) đọc /kləʊs/ với âm /s/.",
+   "Cụm /kl/ đọc liền, không chèn âm “ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đóng",
+    "definition": "Làm cho cửa, sách, mắt… không còn mở.",
+    "examples": [
+     {
+      "en": "Please close the door.",
+      "vi": "Làm ơn đóng cửa lại."
+     },
+     {
+      "en": "Close your eyes and listen.",
+      "vi": "Nhắm mắt lại và lắng nghe."
+     },
+     {
+      "en": "The market closes at six.",
+      "vi": "Chợ đóng cửa lúc sáu giờ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "gần, thân thiết",
+    "definition": "Ở gần (đọc /kləʊs/); quan hệ thân.",
+    "pattern": "close to + nơi chốn/người",
+    "examples": [
+     {
+      "en": "The school is close to my house.",
+      "vi": "Trường gần nhà tôi."
+     },
+     {
+      "en": "We are close friends.",
+      "vi": "Chúng tôi là bạn thân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "closed",
+    "ipa": "/kləʊzd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "closed",
+    "ipa": "/kləʊzd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "closing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "closes"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "closely",
+    "ipa": "/ˈkləʊsli/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "close the window",
+    "vi": "đóng cửa sổ",
+    "example": "It's cold. Close the window."
+   },
+   {
+    "en": "close friend",
+    "vi": "bạn thân",
+    "example": "Linh is my close friend."
+   },
+   {
+    "en": "close to",
+    "vi": "gần",
+    "example": "My office is close to the river."
+   },
+   {
+    "en": "closing time",
+    "vi": "giờ đóng cửa",
+    "example": "What's the closing time?"
+   }
+  ],
+  "usage_notes": [
+   "Cùng chữ nhưng khác âm cuối: đóng /z/, gần /s/.",
+   "Biển báo “Closed” nghĩa là đã đóng cửa."
+  ],
+  "antonyms": [
+   "open"
+  ],
+  "related": [
+   "shut",
+   "open",
+   "near"
+  ]
+ },
+ "call": {
+  "ipa": {
+   "uk": "/kɔːl/",
+   "us": "/kɔːl/"
+  },
+  "syllables": "call",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɔː/ dài tròn môi, âm /l/ cuối rõ: KAWL, không đọc thành “co” hay “côn”.",
+   "Phân biệt với “cold” /kəʊld/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "gọi điện",
+    "definition": "Gọi cho ai bằng điện thoại.",
+    "examples": [
+     {
+      "en": "I'll call you tonight.",
+      "vi": "Tối nay tôi sẽ gọi cho bạn."
+     },
+     {
+      "en": "Call me when you arrive.",
+      "vi": "Khi nào đến thì gọi cho tôi."
+     },
+     {
+      "en": "Mum called while you were out.",
+      "vi": "Mẹ gọi lúc bạn ra ngoài."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "gọi, đặt tên",
+    "definition": "Gọi ai bằng một cái tên; hoặc gọi to.",
+    "pattern": "call sb + tên",
+    "examples": [
+     {
+      "en": "My name is Thanh, but people call me Tom.",
+      "vi": "Tên tôi là Thanh nhưng mọi người gọi tôi là Tom."
+     },
+     {
+      "en": "Someone is calling your name.",
+      "vi": "Có người đang gọi tên bạn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cuộc gọi",
+    "definition": "Một lần gọi điện thoại.",
+    "examples": [
+     {
+      "en": "Give me a call tomorrow.",
+      "vi": "Mai gọi cho tôi nhé."
+     },
+     {
+      "en": "I missed your call.",
+      "vi": "Tôi lỡ cuộc gọi của bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "called",
+    "ipa": "/kɔːld/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "called",
+    "ipa": "/kɔːld/"
+   },
+   {
+    "label": "V-ing",
+    "form": "calling"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "calls"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "phone call",
+    "vi": "cuộc điện thoại",
+    "example": "I have to make a phone call."
+   },
+   {
+    "en": "call back",
+    "vi": "gọi lại",
+    "example": "I'll call you back later."
+   },
+   {
+    "en": "missed call",
+    "vi": "cuộc gọi nhỡ",
+    "example": "I have three missed calls."
+   },
+   {
+    "en": "be called",
+    "vi": "tên là",
+    "example": "What's this fruit called in English?"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “to” sau “call”: “call me”, không nói “call to me”.",
+   "“What is it called?” dùng để hỏi tên một vật."
+  ],
+  "synonyms": [
+   "phone",
+   "ring"
+  ],
+  "related": [
+   "phone",
+   "name",
+   "ring"
+  ]
+ },
+ "change": {
+  "ipa": {
+   "uk": "/tʃeɪndʒ/",
+   "us": "/tʃeɪndʒ/"
+  },
+  "syllables": "change",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /tʃ/ như “ch” và âm cuối /dʒ/ như “gi” bật: CHAYNJ, không đọc thành “chen” hay “chên”.",
+   "Nguyên âm đôi /eɪ/ ở giữa."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiền thừa, tiền lẻ",
+    "definition": "Tiền trả lại khi đưa nhiều hơn giá; hoặc tiền xu, tiền mệnh giá nhỏ.",
+    "pattern": "change (không đếm được)",
+    "examples": [
+     {
+      "en": "Here's your change.",
+      "vi": "Tiền thừa của bạn đây."
+     },
+     {
+      "en": "Keep the change.",
+      "vi": "Không cần thối lại đâu."
+     },
+     {
+      "en": "Do you have any change for the parking?",
+      "vi": "Bạn có tiền lẻ để gửi xe không?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thay đổi",
+    "definition": "Làm cho khác đi hoặc trở nên khác.",
+    "examples": [
+     {
+      "en": "Hanoi has changed a lot.",
+      "vi": "Hà Nội đã thay đổi nhiều."
+     },
+     {
+      "en": "I changed my mind.",
+      "vi": "Tôi đổi ý rồi."
+     },
+     {
+      "en": "Please change the password.",
+      "vi": "Hãy đổi mật khẩu."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thay (quần áo), đổi (tiền, xe)",
+    "definition": "Thay đồ, đổi tiền tệ hoặc chuyển tàu xe.",
+    "examples": [
+     {
+      "en": "I need to change my clothes.",
+      "vi": "Tôi cần thay quần áo."
+     },
+     {
+      "en": "Where can I change dollars into dong?",
+      "vi": "Tôi có thể đổi đô sang tiền đồng ở đâu?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự thay đổi",
+    "definition": "Việc thay đổi; điều mới mẻ.",
+    "examples": [
+     {
+      "en": "There will be a change of plan.",
+      "vi": "Sẽ có thay đổi kế hoạch."
+     },
+     {
+      "en": "Let's eat out for a change.",
+      "vi": "Đi ăn ngoài cho đổi món đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "changed",
+    "ipa": "/tʃeɪndʒd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "changed",
+    "ipa": "/tʃeɪndʒd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "changing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "changes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "keep the change",
+    "vi": "khỏi thối lại",
+    "example": "Here's 100,000 dong. Keep the change."
+   },
+   {
+    "en": "small change",
+    "vi": "tiền lẻ",
+    "example": "I don't have any small change."
+   },
+   {
+    "en": "change your mind",
+    "vi": "đổi ý",
+    "example": "Call me if you change your mind."
+   },
+   {
+    "en": "for a change",
+    "vi": "cho thay đổi",
+    "example": "Let's take the bus for a change."
+   },
+   {
+    "en": "climate change",
+    "vi": "biến đổi khí hậu",
+    "example": "Climate change affects the Mekong Delta."
+   }
+  ],
+  "usage_notes": [
+   "Với nghĩa tiền thừa/tiền lẻ, “change” không đếm được: “some change”, không nói “a change” hay “changes”.",
+   "Khi đổi tiền tệ: “change dollars into dong”."
+  ],
+  "synonyms": [
+   "coins",
+   "alter"
+  ],
+  "related": [
+   "money",
+   "coin",
+   "exchange",
+   "different"
+  ]
+ },
+ "carry": {
+  "ipa": {
+   "uk": "/ˈkæri/",
+   "us": "/ˈkæri/"
+  },
+  "syllables": "car·ry",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /æ/ mở rộng miệng: KA-ri; giọng Mỹ một số vùng đọc gần “ke-ri”.",
+   "Nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "mang, vác, xách",
+    "definition": "Cầm hoặc mang vật gì theo khi di chuyển.",
+    "examples": [
+     {
+      "en": "Can you carry this box for me?",
+      "vi": "Bạn bê giúp tôi cái hộp này được không?"
+     },
+     {
+      "en": "She carried her son on her back.",
+      "vi": "Cô ấy cõng con trên lưng."
+     },
+     {
+      "en": "I always carry an umbrella.",
+      "vi": "Tôi luôn mang theo ô."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chở, vận chuyển",
+    "definition": "Xe, tàu chở người hoặc hàng.",
+    "examples": [
+     {
+      "en": "The bus carries forty passengers.",
+      "vi": "Xe buýt chở bốn mươi hành khách."
+     },
+     {
+      "en": "The boat carries rice to the city.",
+      "vi": "Thuyền chở gạo lên thành phố."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "carried",
+    "ipa": "/ˈkærid/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "carried",
+    "ipa": "/ˈkærid/"
+   },
+   {
+    "label": "V-ing",
+    "form": "carrying"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "carries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "carry on",
+    "vi": "tiếp tục",
+    "example": "Carry on with your work."
+   },
+   {
+    "en": "carry a bag",
+    "vi": "xách túi",
+    "example": "He carried my bag to the car."
+   },
+   {
+    "en": "carry out",
+    "vi": "thực hiện",
+    "example": "We carried out a survey."
+   },
+   {
+    "en": "carry-on bag",
+    "vi": "hành lý xách tay",
+    "example": "You can take one carry-on bag."
+   }
+  ],
+  "usage_notes": [
+   "“Carry” nhấn vào việc mang theo khi di chuyển; “hold” chỉ là cầm, có thể đứng yên.",
+   "Đổi “y” thành “i” khi thêm -ed/-es: carried, carries."
+  ],
+  "confusables": [
+   {
+    "word": "hold",
+    "note": "cầm, giữ (không nhất thiết di chuyển)."
+   },
+   {
+    "word": "bring / take",
+    "note": "mang đến / mang đi (nhấn vào hướng)."
+   }
+  ],
+  "related": [
+   "bring",
+   "take",
+   "hold",
+   "lift"
+  ]
+ },
+ "cry": {
+  "ipa": {
+   "uk": "/kraɪ/",
+   "us": "/kraɪ/"
+  },
+  "syllables": "cry",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /kr/ đọc liền, không chèn âm “cờ-rai”. Chữ “y” cuối đọc /aɪ/ như “ai”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "khóc",
+    "definition": "Chảy nước mắt vì buồn, đau hoặc xúc động.",
+    "examples": [
+     {
+      "en": "The baby is crying.",
+      "vi": "Em bé đang khóc."
+     },
+     {
+      "en": "She cried when her cat died.",
+      "vi": "Cô ấy đã khóc khi con mèo chết."
+     },
+     {
+      "en": "Don't cry, everything will be OK.",
+      "vi": "Đừng khóc, mọi chuyện sẽ ổn thôi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "kêu lên, la lên",
+    "definition": "Hét to vì sợ, đau hoặc để gọi ai.",
+    "pattern": "cry out",
+    "examples": [
+     {
+      "en": "\"Help!\" she cried.",
+      "vi": "“Cứu với!” cô ấy kêu lên."
+     },
+     {
+      "en": "He cried out in pain.",
+      "vi": "Anh ấy kêu lên vì đau."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng kêu, tiếng khóc",
+    "definition": "Âm thanh to phát ra khi khóc hoặc la lên.",
+    "examples": [
+     {
+      "en": "We heard a cry for help.",
+      "vi": "Chúng tôi nghe thấy tiếng kêu cứu."
+     },
+     {
+      "en": "The baby's cry woke me up.",
+      "vi": "Tiếng khóc của em bé làm tôi thức giấc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cried",
+    "ipa": "/kraɪd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "crying"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "cries"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "cries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "start to cry",
+    "vi": "bắt đầu khóc",
+    "example": "The girl started to cry."
+   },
+   {
+    "en": "cry for help",
+    "vi": "kêu cứu",
+    "example": "Someone was crying for help."
+   },
+   {
+    "en": "cry yourself to sleep",
+    "vi": "khóc đến khi ngủ thiếp đi",
+    "example": "He cried himself to sleep."
+   }
+  ],
+  "usage_notes": [
+   "Chia động từ: cry → cries → cried (đổi y thành i). V-ing giữ nguyên y: crying."
+  ],
+  "confusables": [
+   {
+    "word": "shout",
+    "note": "hét to, không liên quan đến nước mắt."
+   }
+  ],
+  "synonyms": [
+   "weep",
+   "sob"
+  ],
+  "antonyms": [
+   "laugh"
+  ],
+  "related": [
+   "tear",
+   "sad",
+   "shout"
+  ]
+ },
+ "count": {
+  "ipa": {
+   "uk": "/kaʊnt/",
+   "us": "/kaʊnt/"
+  },
+  "syllables": "count",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ou” đọc /aʊ/ như “ao”, cuối là /nt/: KAUNT. Đừng bỏ âm /t/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đếm",
+    "definition": "Nói các số theo thứ tự, hoặc tính xem có bao nhiêu.",
+    "examples": [
+     {
+      "en": "Can you count to ten in English?",
+      "vi": "Con đếm đến mười bằng tiếng Anh được không?"
+     },
+     {
+      "en": "Count the apples in the basket.",
+      "vi": "Đếm số táo trong giỏ."
+     },
+     {
+      "en": "She counted the money twice.",
+      "vi": "Cô ấy đếm tiền hai lần."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tính, có giá trị",
+    "definition": "Được tính đến; quan trọng.",
+    "examples": [
+     {
+      "en": "Every vote counts.",
+      "vi": "Mỗi lá phiếu đều quan trọng."
+     },
+     {
+      "en": "That goal doesn't count.",
+      "vi": "Bàn thắng đó không được tính."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "counted"
+   },
+   {
+    "label": "V-ing",
+    "form": "counting"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "counts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "count to ten",
+    "vi": "đếm đến mười",
+    "example": "Close your eyes and count to ten."
+   },
+   {
+    "en": "count on somebody",
+    "vi": "trông cậy vào ai",
+    "example": "You can always count on me."
+   },
+   {
+    "en": "count down",
+    "vi": "đếm ngược",
+    "example": "Let's count down to the new year!"
+   },
+   {
+    "en": "count money",
+    "vi": "đếm tiền",
+    "example": "The cashier counts the money."
+   }
+  ],
+  "usage_notes": [
+   "“count on somebody” nghĩa là tin tưởng, trông cậy vào ai, không phải “đếm trên ai”.",
+   "Danh từ đếm được (countable) là danh từ có thể dùng với số: two books."
+  ],
+  "confusables": [
+   {
+    "word": "account",
+    "note": "tài khoản."
+   },
+   {
+    "word": "country",
+    "note": "đất nước; phát âm /ˈkʌntri/ khác hẳn."
+   }
+  ],
+  "synonyms": [
+   "add up"
+  ],
+  "related": [
+   "number",
+   "math",
+   "calculate"
+  ]
+ },
+ "cost": {
+  "ipa": {
+   "uk": "/kɒst/",
+   "us": "/kɔːst/"
+  },
+  "syllables": "cost",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Giọng Anh /kɒst/ (o ngắn), giọng Mỹ /kɔːst/. Cuối là /st/, đừng bỏ /t/ thành “cót”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "có giá, tốn",
+    "definition": "Cần trả một số tiền để mua hoặc làm gì.",
+    "pattern": "something costs (somebody) + số tiền",
+    "examples": [
+     {
+      "en": "How much does this shirt cost?",
+      "vi": "Cái áo này giá bao nhiêu?"
+     },
+     {
+      "en": "A bowl of pho costs 50,000 dong.",
+      "vi": "Một bát phở giá 50.000 đồng."
+     },
+     {
+      "en": "The trip cost us a lot.",
+      "vi": "Chuyến đi làm chúng tôi tốn khá nhiều."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chi phí, giá",
+    "definition": "Số tiền cần trả cho việc gì.",
+    "examples": [
+     {
+      "en": "The cost of living is rising.",
+      "vi": "Chi phí sinh hoạt đang tăng."
+     },
+     {
+      "en": "What's the cost of the ticket?",
+      "vi": "Giá vé là bao nhiêu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cost"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "cost"
+   },
+   {
+    "label": "V-ing",
+    "form": "costing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "costs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cost a lot",
+    "vi": "tốn nhiều tiền",
+    "example": "A new car costs a lot."
+   },
+   {
+    "en": "cost of living",
+    "vi": "chi phí sinh hoạt",
+    "example": "The cost of living in Hanoi is high."
+   },
+   {
+    "en": "low cost",
+    "vi": "giá rẻ, chi phí thấp",
+    "example": "We flew with a low-cost airline."
+   },
+   {
+    "en": "at all costs",
+    "vi": "bằng mọi giá",
+    "example": "We must win at all costs."
+   }
+  ],
+  "usage_notes": [
+   "Chủ ngữ của “cost” là món đồ, không phải người mua: The book costs 100,000 dong. Không nói “I cost 100,000 dong”.",
+   "Quá khứ và quá khứ phân từ giữ nguyên: cost → cost → cost."
+  ],
+  "confusables": [
+   {
+    "word": "price",
+    "note": "giá niêm yết của món hàng."
+   },
+   {
+    "word": "coast",
+    "note": "bờ biển, đọc /kəʊst/."
+   }
+  ],
+  "synonyms": [
+   "price"
+  ],
+  "related": [
+   "money",
+   "price",
+   "expensive",
+   "cheap"
+  ]
+ },
+ "catch": {
+  "ipa": {
+   "uk": "/kætʃ/",
+   "us": "/kætʃ/"
+  },
+  "syllables": "catch",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /æ/ là “a” bẹt, cuối là /tʃ/: KÆCH. Chữ “t” không đọc riêng.",
+   "Đừng đọc thành “két”: miệng mở rộng hơn."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "bắt, chụp",
+    "definition": "Giữ lấy vật đang bay hoặc đang chuyển động bằng tay.",
+    "examples": [
+     {
+      "en": "Catch the ball!",
+      "vi": "Bắt bóng đi!"
+     },
+     {
+      "en": "The cat caught a mouse.",
+      "vi": "Con mèo bắt được một con chuột."
+     },
+     {
+      "en": "He caught three fish in the river.",
+      "vi": "Anh ấy câu được ba con cá ở sông."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "bắt kịp (xe)",
+    "definition": "Kịp lên xe, tàu, máy bay.",
+    "examples": [
+     {
+      "en": "I need to catch the 7 o'clock bus.",
+      "vi": "Tôi phải bắt chuyến xe buýt lúc 7 giờ."
+     },
+     {
+      "en": "We ran to catch the train.",
+      "vi": "Chúng tôi chạy cho kịp tàu."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "mắc (bệnh)",
+    "definition": "Bị nhiễm bệnh, thường là cảm cúm.",
+    "examples": [
+     {
+      "en": "I caught a cold last week.",
+      "vi": "Tuần trước tôi bị cảm."
+     },
+     {
+      "en": "Wear a jacket or you'll catch a cold.",
+      "vi": "Mặc áo khoác vào kẻo bị cảm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "caught",
+    "ipa": "/kɔːt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "caught",
+    "ipa": "/kɔːt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "catching"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "catches"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "catch a ball",
+    "vi": "bắt bóng",
+    "example": "The goalkeeper caught the ball."
+   },
+   {
+    "en": "catch a bus",
+    "vi": "bắt xe buýt",
+    "example": "I catch the bus at 6:30."
+   },
+   {
+    "en": "catch a cold",
+    "vi": "bị cảm",
+    "example": "She caught a cold in the rain."
+   },
+   {
+    "en": "catch up with",
+    "vi": "đuổi kịp",
+    "example": "Walk slowly so I can catch up with you."
+   }
+  ],
+  "usage_notes": [
+   "Bất quy tắc: catch → caught → caught, đọc /kɔːt/ giống “court”.",
+   "“catch fish” là bắt hoặc câu được cá."
+  ],
+  "confusables": [
+   {
+    "word": "cat",
+    "note": "con mèo; chỉ khác âm cuối."
+   },
+   {
+    "word": "throw",
+    "note": "ném (chiều ngược lại)."
+   }
+  ],
+  "synonyms": [
+   "grab",
+   "get"
+  ],
+  "antonyms": [
+   "throw",
+   "miss"
+  ],
+  "related": [
+   "ball",
+   "throw",
+   "net"
+  ]
+ },
+ "cold": {
+  "ipa": {
+   "uk": "/kəʊld/",
+   "us": "/koʊld/"
+  },
+  "syllables": "cold",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /əʊ/ (Anh), /oʊ/ (Mỹ), cuối là /ld/: KÂULD. Đừng đọc “côn” mất /d/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "lạnh",
+    "definition": "Có nhiệt độ thấp.",
+    "examples": [
+     {
+      "en": "It's cold in Hanoi in winter.",
+      "vi": "Mùa đông ở Hà Nội trời lạnh."
+     },
+     {
+      "en": "I'd like a cold drink.",
+      "vi": "Tôi muốn uống gì đó lạnh."
+     },
+     {
+      "en": "Your hands are cold!",
+      "vi": "Tay bạn lạnh quá!"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bệnh cảm lạnh",
+    "definition": "Bệnh nhẹ làm sổ mũi, đau họng.",
+    "examples": [
+     {
+      "en": "I have a cold.",
+      "vi": "Tôi bị cảm."
+     },
+     {
+      "en": "She caught a cold in the rain.",
+      "vi": "Cô ấy bị cảm vì dầm mưa."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lạnh lùng",
+    "definition": "Không thân thiện, thiếu tình cảm.",
+    "examples": [
+     {
+      "en": "He gave me a cold look.",
+      "vi": "Anh ấy nhìn tôi lạnh lùng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "colder"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "coldest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "coldly (lạnh lùng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cold weather",
+    "vi": "thời tiết lạnh",
+    "example": "I don't like cold weather."
+   },
+   {
+    "en": "catch a cold",
+    "vi": "bị cảm",
+    "example": "Wear a coat or you'll catch a cold."
+   },
+   {
+    "en": "cold water",
+    "vi": "nước lạnh",
+    "example": "Wash it in cold water."
+   },
+   {
+    "en": "feel cold",
+    "vi": "thấy lạnh",
+    "example": "I feel cold. Close the window."
+   }
+  ],
+  "usage_notes": [
+   "“I'm cold” (tôi thấy lạnh) đúng; không nói “I'm feeling coldly”.",
+   "Bị cảm là “have a cold” hoặc “catch a cold”, có “a”."
+  ],
+  "confusables": [
+   {
+    "word": "cool",
+    "note": "mát (dễ chịu)."
+   },
+   {
+    "word": "coat",
+    "note": "áo khoác."
+   }
+  ],
+  "synonyms": [
+   "chilly",
+   "freezing"
+  ],
+  "antonyms": [
+   "hot",
+   "warm"
+  ],
+  "related": [
+   "winter",
+   "cool",
+   "freezing"
+  ]
+ },
+ "cool": {
+  "ipa": {
+   "uk": "/kuːl/",
+   "us": "/kuːl/"
+  },
+  "syllables": "cool",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“oo” đọc /uː/ dài, cuối là /l/: KUUL. Đừng đọc “cun” hay “cu”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "mát mẻ",
+    "definition": "Hơi lạnh một cách dễ chịu.",
+    "examples": [
+     {
+      "en": "Da Lat is cool all year round.",
+      "vi": "Đà Lạt mát mẻ quanh năm."
+     },
+     {
+      "en": "It's cool in the evening.",
+      "vi": "Buổi tối trời mát."
+     },
+     {
+      "en": "Keep the milk in a cool place.",
+      "vi": "Để sữa ở nơi thoáng mát."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tuyệt, ngầu",
+    "definition": "Rất hay, hợp thời (văn nói).",
+    "examples": [
+     {
+      "en": "Your new shoes are cool!",
+      "vi": "Giày mới của bạn ngầu quá!"
+     },
+     {
+      "en": "That's a cool idea.",
+      "vi": "Ý tưởng hay đấy."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "bình tĩnh",
+    "definition": "Không lo lắng, không nóng giận.",
+    "examples": [
+     {
+      "en": "Stay cool and answer the questions.",
+      "vi": "Bình tĩnh trả lời các câu hỏi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "cooler"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "coolest"
+   },
+   {
+    "label": "Động từ",
+    "form": "cool (down) (làm mát, nguội đi)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cool weather",
+    "vi": "thời tiết mát",
+    "example": "I love the cool weather in autumn."
+   },
+   {
+    "en": "cool down",
+    "vi": "nguội đi; bình tĩnh lại",
+    "example": "Let the soup cool down."
+   },
+   {
+    "en": "stay cool",
+    "vi": "giữ bình tĩnh",
+    "example": "Stay cool in the exam."
+   },
+   {
+    "en": "cool drink",
+    "vi": "đồ uống mát",
+    "example": "Have a cool drink."
+   }
+  ],
+  "usage_notes": [
+   "Trong văn nói, “Cool!” dùng để khen “hay quá, được đấy”.",
+   "“cool” (mát) dễ chịu hơn “cold” (lạnh)."
+  ],
+  "confusables": [
+   {
+    "word": "cold",
+    "note": "lạnh."
+   },
+   {
+    "word": "school",
+    "note": "trường học; vần giống cool."
+   }
+  ],
+  "synonyms": [
+   "chilly",
+   "great"
+  ],
+  "antonyms": [
+   "warm",
+   "hot"
+  ],
+  "related": [
+   "cold",
+   "warm",
+   "fresh"
+  ]
+ },
+ "clean": {
+  "ipa": {
+   "uk": "/kliːn/",
+   "us": "/kliːn/"
+  },
+  "syllables": "clean",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /kl/ đọc liền, “ea” là /iː/ dài, cuối /n/: KLIIN. Không đọc “cờ-lin”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "sạch",
+    "definition": "Không có bụi bẩn.",
+    "examples": [
+     {
+      "en": "Keep your room clean.",
+      "vi": "Giữ phòng sạch sẽ nhé."
+     },
+     {
+      "en": "Is the water clean?",
+      "vi": "Nước có sạch không?"
+     },
+     {
+      "en": "I need a clean shirt.",
+      "vi": "Tôi cần một cái áo sạch."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "lau chùi, dọn dẹp",
+    "definition": "Làm cho sạch.",
+    "pattern": "clean (up) + N",
+    "examples": [
+     {
+      "en": "We clean the house before Tet.",
+      "vi": "Chúng tôi dọn nhà trước Tết."
+     },
+     {
+      "en": "Clean your teeth twice a day.",
+      "vi": "Đánh răng hai lần mỗi ngày."
+     },
+     {
+      "en": "Who cleans the classroom?",
+      "vi": "Ai làm vệ sinh lớp học?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "cleaner"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "cleanest"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "cleaned"
+   },
+   {
+    "label": "Danh từ",
+    "form": "cleaner (người dọn dẹp)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clean water",
+    "vi": "nước sạch",
+    "example": "Many villages need clean water."
+   },
+   {
+    "en": "clean up",
+    "vi": "dọn sạch",
+    "example": "Let's clean up after the party."
+   },
+   {
+    "en": "clean the house",
+    "vi": "dọn nhà",
+    "example": "I clean the house on Saturdays."
+   },
+   {
+    "en": "clean air",
+    "vi": "không khí trong lành",
+    "example": "The countryside has clean air."
+   }
+  ],
+  "usage_notes": [
+   "“clean” vừa là tính từ vừa là động từ. “clean up” là dọn sạch hoàn toàn.",
+   "Rửa bát dùng “wash the dishes”, không dùng “clean the dishes” trong văn nói thường ngày."
+  ],
+  "confusables": [
+   {
+    "word": "clear",
+    "note": "trong, rõ ràng."
+   }
+  ],
+  "synonyms": [
+   "tidy"
+  ],
+  "antonyms": [
+   "dirty"
+  ],
+  "related": [
+   "dirty",
+   "wash",
+   "tidy"
+  ]
+ },
+ "cheap": {
+  "ipa": {
+   "uk": "/tʃiːp/",
+   "us": "/tʃiːp/"
+  },
+  "syllables": "cheap",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /tʃ/ như “ch” bật hơi, “ea” là /iː/ dài, cuối /p/: CHIIP. Phân biệt với “chip” /tʃɪp/ (i ngắn)."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "rẻ",
+    "definition": "Giá thấp, không tốn nhiều tiền.",
+    "examples": [
+     {
+      "en": "Street food in Vietnam is cheap.",
+      "vi": "Đồ ăn đường phố ở Việt Nam rẻ."
+     },
+     {
+      "en": "This phone is cheap but good.",
+      "vi": "Điện thoại này rẻ mà tốt."
+     },
+     {
+      "en": "Is there a cheaper hotel?",
+      "vi": "Có khách sạn nào rẻ hơn không?"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "rẻ tiền, kém chất lượng",
+    "definition": "Giá rẻ nhưng chất lượng không tốt.",
+    "examples": [
+     {
+      "en": "These shoes look cheap.",
+      "vi": "Đôi giày này trông rẻ tiền quá."
+     },
+     {
+      "en": "Don't buy cheap toys.",
+      "vi": "Đừng mua đồ chơi rẻ tiền."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "cheaper"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "cheapest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "cheaply"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cheap price",
+    "vi": "giá rẻ",
+    "example": "We got it at a cheap price."
+   },
+   {
+    "en": "cheap flight",
+    "vi": "vé máy bay giá rẻ",
+    "example": "I booked a cheap flight to Phu Quoc."
+   },
+   {
+    "en": "dirt cheap",
+    "vi": "rẻ như cho",
+    "example": "Vegetables at this market are dirt cheap."
+   }
+  ],
+  "usage_notes": [
+   "“cheap” đôi khi mang nghĩa xấu (rẻ tiền, kém). Muốn khen giá tốt có thể dùng “good value” hoặc “affordable”.",
+   "Nói giá cả thì “The price is low”, không nói “The price is cheap” (dù văn nói vẫn gặp)."
+  ],
+  "confusables": [
+   {
+    "word": "chip",
+    "note": "khoai tây chiên, con chip; i ngắn."
+   }
+  ],
+  "synonyms": [
+   "inexpensive",
+   "affordable"
+  ],
+  "antonyms": [
+   "expensive"
+  ],
+  "related": [
+   "price",
+   "expensive",
+   "money"
+  ]
+ },
+ "colour": {
+  "ipa": {
+   "uk": "/ˈkʌlə/",
+   "us": "/ˈkʌlər/"
+  },
+  "syllables": "col·our",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: KĂ-lə. Chữ “o” đầu đọc /ʌ/ như “ă”, không đọc “cô-lơ”.",
+   "Giọng Mỹ có /r/ ở cuối: /ˈkʌlər/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "màu sắc",
+    "definition": "Đỏ, xanh, vàng… những gì mắt thấy khi ánh sáng chiếu vào vật.",
+    "examples": [
+     {
+      "en": "What colour is your bike?",
+      "vi": "Xe đạp của bạn màu gì?"
+     },
+     {
+      "en": "Red is my favourite colour.",
+      "vi": "Màu đỏ là màu tôi thích nhất."
+     },
+     {
+      "en": "The rainbow has seven colours.",
+      "vi": "Cầu vồng có bảy màu."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tô màu",
+    "definition": "Dùng bút màu tô lên tranh.",
+    "pattern": "colour + N + màu",
+    "examples": [
+     {
+      "en": "Colour the flower yellow.",
+      "vi": "Tô bông hoa màu vàng."
+     },
+     {
+      "en": "The kids are colouring pictures.",
+      "vi": "Các bé đang tô màu tranh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "colours"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "color"
+   },
+   {
+    "label": "Tính từ",
+    "form": "colourful (nhiều màu sắc)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "favourite colour",
+    "vi": "màu yêu thích",
+    "example": "What's your favourite colour?"
+   },
+   {
+    "en": "bright colours",
+    "vi": "màu tươi sáng",
+    "example": "Children love bright colours."
+   },
+   {
+    "en": "colour in",
+    "vi": "tô màu (kín hình)",
+    "example": "Colour in the shapes."
+   },
+   {
+    "en": "in colour",
+    "vi": "có màu (không phải đen trắng)",
+    "example": "The photo is in colour."
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh viết “colour”, Anh – Mỹ viết “color”; phát âm như nhau.",
+   "Hỏi màu: “What colour is it?”, không nói “What colour it is?”"
+  ],
+  "confusables": [
+   {
+    "word": "collar",
+    "note": "cổ áo; phát âm /ˈkɒlə/ gần giống."
+   }
+  ],
+  "synonyms": [
+   "shade"
+  ],
+  "related": [
+   "red",
+   "blue",
+   "green",
+   "colourful"
+  ]
+ },
+ "corner": {
+  "ipa": {
+   "uk": "/ˈkɔːnə/",
+   "us": "/ˈkɔːrnər/"
+  },
+  "syllables": "cor·ner",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: KOR-nə. Giọng Anh không đọc /r/; giọng Mỹ có /r/ ở cả hai âm tiết."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "góc",
+    "definition": "Chỗ hai cạnh hoặc hai bức tường gặp nhau.",
+    "examples": [
+     {
+      "en": "Put the plant in the corner.",
+      "vi": "Đặt chậu cây ở góc phòng."
+     },
+     {
+      "en": "Write the date in the top corner.",
+      "vi": "Viết ngày ở góc trên."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "góc phố",
+    "definition": "Chỗ hai con đường gặp nhau.",
+    "examples": [
+     {
+      "en": "The café is on the corner.",
+      "vi": "Quán cà phê ở góc đường."
+     },
+     {
+      "en": "Turn left at the next corner.",
+      "vi": "Rẽ trái ở góc phố tiếp theo."
+     },
+     {
+      "en": "There's a bánh mì stall around the corner.",
+      "vi": "Quanh góc phố có một xe bánh mì."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "corners"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the corner",
+    "vi": "ở góc (trong phòng)",
+    "example": "The TV is in the corner."
+   },
+   {
+    "en": "on the corner",
+    "vi": "ở góc phố",
+    "example": "Meet me on the corner."
+   },
+   {
+    "en": "around the corner",
+    "vi": "quanh góc phố; sắp đến",
+    "example": "Tet is just around the corner."
+   },
+   {
+    "en": "corner kick",
+    "vi": "quả phạt góc",
+    "example": "Vietnam scored from a corner kick."
+   }
+  ],
+  "usage_notes": [
+   "Trong phòng dùng “in the corner”; ngoài phố dùng “on/at the corner”.",
+   "“just around the corner” còn nghĩa là sắp đến (thời gian)."
+  ],
+  "confusables": [
+   {
+    "word": "corn",
+    "note": "ngô."
+   },
+   {
+    "word": "angle",
+    "note": "góc (trong toán học)."
+   }
+  ],
+  "related": [
+   "angle",
+   "street",
+   "side"
+  ]
+ },
+ "chin": {
+  "ipa": {
+   "uk": "/tʃɪn/",
+   "us": "/tʃɪn/"
+  },
+  "syllables": "chin",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm /tʃ/ chu môi, bật hơi như “ch” tiếng Anh, khác “ch” tiếng Việt: CHIN.",
+   "Âm /ɪ/ ngắn; phân biệt với “chain” /tʃeɪn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cằm",
+    "definition": "Phần dưới cùng của khuôn mặt, dưới miệng.",
+    "examples": [
+     {
+      "en": "He has a beard on his chin.",
+      "vi": "Anh ấy có râu ở cằm."
+     },
+     {
+      "en": "She rested her chin on her hand.",
+      "vi": "Cô ấy chống cằm lên tay."
+     },
+     {
+      "en": "The ball hit him on the chin.",
+      "vi": "Quả bóng đập vào cằm anh ấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "chins"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "double chin",
+    "vi": "cằm đôi, nọng cằm"
+   },
+   {
+    "en": "pointed/square chin",
+    "vi": "cằm nhọn/cằm vuông"
+   },
+   {
+    "en": "chin up",
+    "vi": "ngẩng cằm, cố lên"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "Keep your chin up!",
+    "vi": "Cố lên! Đừng nản!",
+    "example": "Keep your chin up. You'll pass next time."
+   }
+  ],
+  "usage_notes": [
+   "“Chin up!” là lời động viên thân mật, nghĩa “vui lên, đừng buồn”.",
+   "Cằm khác “jaw” (hàm)."
+  ],
+  "confusables": [
+   {
+    "word": "jaw",
+    "note": "hàm, xương hàm."
+   },
+   {
+    "word": "cheek",
+    "note": "má."
+   }
+  ],
+  "related": [
+   "face",
+   "mouth",
+   "jaw",
+   "neck"
+  ]
+ },
+ "chest": {
+  "ipa": {
+   "uk": "/tʃest/",
+   "us": "/tʃest/"
+  },
+  "syllables": "chest",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /tʃ/ chu môi bật hơi; kết thúc cụm /st/ đọc đủ: CHEST, không đọc “chét”.",
+   "Âm /e/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngực",
+    "definition": "Phần trước của cơ thể giữa cổ và bụng.",
+    "examples": [
+     {
+      "en": "I have a pain in my chest.",
+      "vi": "Tôi bị đau ngực."
+     },
+     {
+      "en": "He has a broad chest.",
+      "vi": "Anh ấy có khuôn ngực rộng."
+     },
+     {
+      "en": "She held the baby to her chest.",
+      "vi": "Cô ấy ôm em bé vào ngực."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "rương, hòm",
+    "definition": "Hộp lớn chắc chắn có nắp, dùng để cất đồ.",
+    "examples": [
+     {
+      "en": "The old chest is full of photos.",
+      "vi": "Cái rương cũ đầy ảnh."
+     },
+     {
+      "en": "Pirates hid gold in a chest.",
+      "vi": "Bọn cướp biển giấu vàng trong một cái rương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "chests"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "chest pain",
+    "vi": "đau ngực",
+    "example": "Chest pain can be serious."
+   },
+   {
+    "en": "chest X-ray",
+    "vi": "chụp X-quang ngực"
+   },
+   {
+    "en": "treasure chest",
+    "vi": "rương báu"
+   },
+   {
+    "en": "chest of drawers",
+    "vi": "tủ ngăn kéo"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "get something off your chest",
+    "vi": "nói ra cho nhẹ lòng",
+    "example": "Tell me. Get it off your chest."
+   }
+  ],
+  "usage_notes": [
+   "“chest” dùng cho cả nam và nữ; “breast” là ngực phụ nữ hoặc thịt ức (chicken breast).",
+   "“Chest of drawers” là tủ có nhiều ngăn kéo, không phải cái rương."
+  ],
+  "confusables": [
+   {
+    "word": "breast",
+    "note": "ngực (phụ nữ), ức gà."
+   }
+  ],
+  "related": [
+   "heart",
+   "body",
+   "stomach",
+   "shoulder"
+  ]
+ },
+ "cough": {
+  "ipa": {
+   "uk": "/kɒf/",
+   "us": "/kɔːf/"
+  },
+  "syllables": "cough",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“-ough” ở đây đọc /ɒf/ (Anh) hoặc /ɔːf/ (Mỹ): KOF. Âm cuối là /f/, không đọc “cao” hay “cốt”.",
+   "So sánh các cách đọc “-ough” khác nhau: cough /kɒf/, though /ðəʊ/, through /θruː/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "ho",
+    "definition": "Đẩy mạnh không khí ra khỏi họng thành tiếng.",
+    "examples": [
+     {
+      "en": "He coughed all night.",
+      "vi": "Anh ấy ho suốt đêm."
+     },
+     {
+      "en": "Cover your mouth when you cough.",
+      "vi": "Che miệng khi ho."
+     },
+     {
+      "en": "The smoke made everyone cough.",
+      "vi": "Khói làm mọi người ho sặc sụa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cơn ho, bệnh ho",
+    "definition": "Tiếng ho hoặc tình trạng bị ho nhiều.",
+    "examples": [
+     {
+      "en": "I have a bad cough.",
+      "vi": "Tôi bị ho nặng."
+     },
+     {
+      "en": "This syrup is for your cough.",
+      "vi": "Siro này để trị ho."
+     },
+     {
+      "en": "Her cough is getting better.",
+      "vi": "Cô ấy đỡ ho rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "coughed",
+    "ipa": "/kɒft/"
+   },
+   {
+    "label": "V-ing",
+    "form": "coughing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "coughs"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "coughs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a cough",
+    "vi": "bị ho",
+    "example": "She has had a cough for a week."
+   },
+   {
+    "en": "dry cough",
+    "vi": "ho khan"
+   },
+   {
+    "en": "cough syrup/medicine",
+    "vi": "siro/thuốc ho"
+   },
+   {
+    "en": "cough up",
+    "vi": "ho ra; miễn cưỡng trả tiền",
+    "example": "He finally coughed up the money."
+   }
+  ],
+  "usage_notes": [
+   "“have a cough” (danh từ) và “cough” (động từ) đều dùng được: I have a cough = I'm coughing.",
+   "“cough up” trong văn nói còn nghĩa là chịu bỏ tiền ra."
+  ],
+  "related": [
+   "sneeze",
+   "sore throat",
+   "flu",
+   "cold",
+   "fever"
+  ]
+ },
+ "catch-a-cold": {
+  "ipa": {
+   "uk": "/ˌkætʃ ə ˈkəʊld/",
+   "us": "/ˌkætʃ ə ˈkoʊld/"
+  },
+  "syllables": "catch a cold",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nối âm: “catch a” đọc liền thành /ˈkætʃə/ “KÆ-chơ”.",
+   "“cold” có nguyên âm đôi /əʊ/ và cụm /ld/ cuối: KÂULD, không đọc “côn”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bị cảm lạnh",
+    "definition": "Bắt đầu bị cảm: sổ mũi, hắt hơi, đau họng nhẹ.",
+    "pattern": "catch a cold · catch cold (Anh)",
+    "examples": [
+     {
+      "en": "Wear a jacket or you'll catch a cold.",
+      "vi": "Mặc áo khoác vào kẻo bị cảm."
+     },
+     {
+      "en": "I caught a cold after the rain.",
+      "vi": "Tôi bị cảm sau trận mưa."
+     },
+     {
+      "en": "Kids catch colds easily at school.",
+      "vi": "Trẻ con ở trường rất dễ bị cảm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "caught a cold",
+    "ipa": "/kɔːt ə kəʊld/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a cold",
+    "vi": "đang bị cảm",
+    "example": "I have a cold, so I'm staying home."
+   },
+   {
+    "en": "a bad cold",
+    "vi": "cảm nặng"
+   },
+   {
+    "en": "common cold",
+    "vi": "cảm lạnh thông thường"
+   },
+   {
+    "en": "get over a cold",
+    "vi": "khỏi cảm"
+   }
+  ],
+  "usage_notes": [
+   "“catch a cold” là quá trình bị nhiễm (bắt đầu ốm); “have a cold” là đang bị cảm.",
+   "Quá khứ của catch là “caught”: I caught a cold, không nói “catched”."
+  ],
+  "synonyms": [
+   "get a cold"
+  ],
+  "related": [
+   "cold",
+   "flu",
+   "sneeze",
+   "sore throat",
+   "fever"
+  ]
+ },
+ "confused": {
+  "ipa": {
+   "uk": "/kənˈfjuːzd/",
+   "us": "/kənˈfjuːzd/"
+  },
+  "syllables": "con·fused",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: kơn-FIUUZD. Âm /juː/ như “iu” kéo dài.",
+   "Đuôi “-ed” chỉ đọc /d/: cụm /zd/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "bối rối, lúng túng",
+    "definition": "Không hiểu rõ hoặc không biết phải làm gì.",
+    "pattern": "be confused about/by something",
+    "examples": [
+     {
+      "en": "I'm confused. Can you explain again?",
+      "vi": "Tôi chưa hiểu. Bạn giải thích lại được không?"
+     },
+     {
+      "en": "Many learners are confused by English tenses.",
+      "vi": "Nhiều người học bối rối với các thì tiếng Anh."
+     },
+     {
+      "en": "He looked confused when I spoke English.",
+      "vi": "Anh ấy trông bối rối khi tôi nói tiếng Anh."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lộn xộn, khó hiểu",
+    "definition": "Không rõ ràng, rối rắm (thông tin, câu chuyện).",
+    "examples": [
+     {
+      "en": "The instructions were confused and hard to follow.",
+      "vi": "Hướng dẫn rối rắm và khó làm theo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "confuse"
+   },
+   {
+    "label": "Tính từ",
+    "form": "confusing (gây khó hiểu)"
+   },
+   {
+    "label": "Danh từ",
+    "form": "confusion"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bit confused",
+    "vi": "hơi rối"
+   },
+   {
+    "en": "get confused",
+    "vi": "bị lẫn lộn",
+    "example": "I always get confused between left and right."
+   },
+   {
+    "en": "confused about",
+    "vi": "bối rối về"
+   },
+   {
+    "en": "totally confused",
+    "vi": "hoàn toàn mù tịt"
+   }
+  ],
+  "usage_notes": [
+   "“confused” là cảm giác của người; “confusing” là điều gây rối: This map is confusing.",
+   "“confuse A with B” là nhầm A với B."
+  ],
+  "confusables": [
+   {
+    "word": "confusing",
+    "note": "gây khó hiểu."
+   }
+  ],
+  "synonyms": [
+   "puzzled",
+   "mixed up"
+  ],
+  "antonyms": [
+   "clear"
+  ],
+  "related": [
+   "confuse",
+   "confusion",
+   "understand"
+  ]
+ },
+ "calm": {
+  "ipa": {
+   "uk": "/kɑːm/",
+   "us": "/kɑːm/"
+  },
+  "syllables": "calm",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “l” câm: đọc /kɑːm/ “KAAM”, không đọc “kal-m”.",
+   "Âm /ɑː/ dài, mở miệng rộng."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "bình tĩnh",
+    "definition": "Không lo lắng, không tức giận hay hoảng hốt.",
+    "examples": [
+     {
+      "en": "Stay calm and call for help.",
+      "vi": "Giữ bình tĩnh và gọi người giúp."
+     },
+     {
+      "en": "She is always calm in difficult situations.",
+      "vi": "Cô ấy luôn bình tĩnh trong tình huống khó."
+     },
+     {
+      "en": "Try to keep calm during the test.",
+      "vi": "Cố giữ bình tĩnh trong lúc làm bài."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "yên tĩnh, lặng gió",
+    "definition": "(Thời tiết, biển) yên ả, không có sóng gió.",
+    "examples": [
+     {
+      "en": "The sea is calm today.",
+      "vi": "Hôm nay biển lặng."
+     },
+     {
+      "en": "It was a calm, sunny morning.",
+      "vi": "Đó là một buổi sáng nắng đẹp và yên ả."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm dịu, trấn an",
+    "definition": "Làm ai hoặc mình bình tĩnh lại.",
+    "pattern": "calm (somebody) down",
+    "examples": [
+     {
+      "en": "Calm down, please.",
+      "vi": "Bình tĩnh lại đi."
+     },
+     {
+      "en": "The mother tried to calm her crying baby.",
+      "vi": "Người mẹ cố dỗ đứa con đang khóc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự bình tĩnh, sự yên lặng",
+    "definition": "Trạng thái yên tĩnh, thanh thản.",
+    "examples": [
+     {
+      "en": "I love the calm of the countryside.",
+      "vi": "Tôi yêu sự yên bình của miền quê."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "calmer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "calmest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "calmly"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "calmed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "stay/keep calm",
+    "vi": "giữ bình tĩnh"
+   },
+   {
+    "en": "calm down",
+    "vi": "bình tĩnh lại",
+    "example": "Calm down and tell me what happened."
+   },
+   {
+    "en": "calm sea",
+    "vi": "biển lặng"
+   },
+   {
+    "en": "remain calm",
+    "vi": "vẫn bình tĩnh"
+   }
+  ],
+  "usage_notes": [
+   "“Calm down!” nói với người đang tức giận có thể làm họ khó chịu hơn; lịch sự hơn: “Let's take a moment.”",
+   "Nhớ chữ “l” câm như trong “palm”, “half”, “talk”."
+  ],
+  "synonyms": [
+   "relaxed",
+   "peaceful",
+   "quiet"
+  ],
+  "antonyms": [
+   "nervous",
+   "angry",
+   "stressed"
+  ],
+  "related": [
+   "relaxed",
+   "peace",
+   "quiet"
+  ]
+ },
+ "curious": {
+  "ipa": {
+   "uk": "/ˈkjʊəriəs/",
+   "us": "/ˈkjʊriəs/"
+  },
+  "syllables": "cu·ri·ous",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KIUƠ-ri-ơs. “cu” đọc /kjʊə/ có âm “iu”, không đọc “cu-ri-ớt”.",
+   "Đuôi “-ous” là /əs/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tò mò",
+    "definition": "Muốn biết hoặc tìm hiểu điều gì.",
+    "pattern": "be curious about + N · be curious to + V",
+    "examples": [
+     {
+      "en": "Children are curious about everything.",
+      "vi": "Trẻ con tò mò về mọi thứ."
+     },
+     {
+      "en": "I'm curious to know what happened.",
+      "vi": "Tôi tò mò muốn biết chuyện gì đã xảy ra."
+     },
+     {
+      "en": "The cat is very curious.",
+      "vi": "Con mèo rất tò mò."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lạ, kỳ lạ",
+    "definition": "Lạ lùng, khác thường.",
+    "examples": [
+     {
+      "en": "There was a curious smell in the kitchen.",
+      "vi": "Trong bếp có mùi gì lạ lạ."
+     },
+     {
+      "en": "It's curious that nobody noticed.",
+      "vi": "Lạ thật là không ai để ý."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "curiosity"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "curiously"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "curious about",
+    "vi": "tò mò về"
+   },
+   {
+    "en": "just curious",
+    "vi": "chỉ tò mò thôi",
+    "example": "Why do you ask? — Just curious."
+   },
+   {
+    "en": "curious to know/see",
+    "vi": "tò mò muốn biết/xem"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "curiosity killed the cat",
+    "vi": "tò mò quá dễ gặp rắc rối"
+   }
+  ],
+  "usage_notes": [
+   "“curious” mang nghĩa tích cực (ham hiểu biết), khác với “nosy” (tọc mạch chuyện người khác).",
+   "“Just curious” là câu trả lời ngắn rất tự nhiên khi ai hỏi sao bạn hỏi."
+  ],
+  "confusables": [
+   {
+    "word": "nosy",
+    "note": "tọc mạch, nhiều chuyện (tiêu cực)."
+   }
+  ],
+  "synonyms": [
+   "interested",
+   "inquisitive"
+  ],
+  "related": [
+   "curiosity",
+   "question",
+   "interested"
+  ]
+ },
+ "careful": {
+  "ipa": {
+   "uk": "/ˈkeəfl/",
+   "us": "/ˈkerfl/"
+  },
+  "syllables": "care·ful",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KEƠ-fl (Anh), KER-fl (Mỹ). “-ful” đọc nhẹ /fl/.",
+   "Đừng đọc “ca-rê-phun”: chữ “e” trong “care” câm."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "cẩn thận",
+    "definition": "Chú ý để tránh nguy hiểm, lỗi hoặc hư hỏng.",
+    "pattern": "be careful with/of something · be careful (not) to + V",
+    "examples": [
+     {
+      "en": "Be careful! The floor is wet.",
+      "vi": "Cẩn thận! Sàn nhà ướt đấy."
+     },
+     {
+      "en": "Be careful when you cross the street.",
+      "vi": "Cẩn thận khi qua đường."
+     },
+     {
+      "en": "She's a careful driver.",
+      "vi": "Cô ấy lái xe cẩn thận."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "kỹ lưỡng, chu đáo",
+    "definition": "Làm việc tỉ mỉ, có suy nghĩ kỹ.",
+    "examples": [
+     {
+      "en": "After careful thought, I said yes.",
+      "vi": "Sau khi suy nghĩ kỹ, tôi đã đồng ý."
+     },
+     {
+      "en": "The teacher gave a careful explanation.",
+      "vi": "Thầy giáo giải thích rất kỹ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "carefully"
+   },
+   {
+    "label": "Danh từ",
+    "form": "care"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "careless"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "be careful",
+    "vi": "hãy cẩn thận"
+   },
+   {
+    "en": "careful with",
+    "vi": "cẩn thận với",
+    "example": "Be careful with that knife."
+   },
+   {
+    "en": "careful driver",
+    "vi": "người lái xe cẩn thận"
+   },
+   {
+    "en": "drive carefully",
+    "vi": "lái xe cẩn thận",
+    "example": "Drive carefully. It's raining."
+   }
+  ],
+  "usage_notes": [
+   "“Be careful!” là câu cảnh báo rất hay dùng; “Watch out!” dùng khi nguy hiểm ngay trước mắt.",
+   "Sau động từ thường dùng trạng từ: drive carefully, không nói “drive careful” (văn chuẩn)."
+  ],
+  "synonyms": [
+   "cautious",
+   "thorough"
+  ],
+  "antonyms": [
+   "careless"
+  ],
+  "related": [
+   "care",
+   "safe",
+   "danger"
+  ]
+ },
+ "confident": {
+  "ipa": {
+   "uk": "/ˈkɒnfɪdənt/",
+   "us": "/ˈkɑːnfɪdənt/"
+  },
+  "syllables": "con·fi·dent",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KON-fi-đơnt (Anh), KAAN-fi-đơnt (Mỹ). Hai âm sau đọc nhẹ.",
+   "Đừng nhấn vào “-fi-” hoặc đọc “con-phi-đen”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tự tin",
+    "definition": "Tin vào khả năng của bản thân.",
+    "examples": [
+     {
+      "en": "She is confident when she speaks English.",
+      "vi": "Cô ấy tự tin khi nói tiếng Anh."
+     },
+     {
+      "en": "Practice makes you more confident.",
+      "vi": "Luyện tập giúp bạn tự tin hơn."
+     },
+     {
+      "en": "He looked confident before the match.",
+      "vi": "Anh ấy trông tự tin trước trận đấu."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tin chắc",
+    "definition": "Chắc chắn rằng điều gì sẽ xảy ra.",
+    "pattern": "be confident (that)… · be confident of/about something",
+    "examples": [
+     {
+      "en": "I'm confident that we will win.",
+      "vi": "Tôi tin chắc chúng ta sẽ thắng."
+     },
+     {
+      "en": "We are confident of success.",
+      "vi": "Chúng tôi tin chắc sẽ thành công."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "confidence"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "confidently"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "feel confident",
+    "vi": "thấy tự tin"
+   },
+   {
+    "en": "confident about",
+    "vi": "tự tin về",
+    "example": "I'm confident about the interview."
+   },
+   {
+    "en": "self-confident",
+    "vi": "tự tin vào bản thân"
+   },
+   {
+    "en": "speak confidently",
+    "vi": "nói một cách tự tin"
+   }
+  ],
+  "usage_notes": [
+   "“confident” (tự tin) khác “confidential” (bí mật, bảo mật).",
+   "Danh từ “confidence”: build your confidence = xây dựng sự tự tin."
+  ],
+  "confusables": [
+   {
+    "word": "confidential",
+    "note": "bí mật, mật."
+   }
+  ],
+  "synonyms": [
+   "sure",
+   "self-assured"
+  ],
+  "antonyms": [
+   "shy",
+   "nervous",
+   "unsure"
+  ],
+  "related": [
+   "confidence",
+   "brave",
+   "proud"
+  ]
+ },
+ "cake": {
+  "ipa": {
+   "uk": "/keɪk/",
+   "us": "/keɪk/"
+  },
+  "syllables": "cake",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eɪ/: KÂYK. Không đọc “kếch” hay “kéc”.",
+   "Âm /k/ cuối dứt khoát, “e” câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bánh ngọt, bánh kem",
+    "definition": "Bánh nướng làm từ bột, đường, trứng, bơ, thường ăn dịp vui.",
+    "examples": [
+     {
+      "en": "Mum made a birthday cake for me.",
+      "vi": "Mẹ làm bánh sinh nhật cho tôi."
+     },
+     {
+      "en": "Would you like a piece of cake?",
+      "vi": "Bạn ăn một miếng bánh không?"
+     },
+     {
+      "en": "This chocolate cake is delicious.",
+      "vi": "Bánh sô-cô-la này ngon quá."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bánh (các loại bánh truyền thống)",
+    "definition": "Từ dùng để dịch nhiều loại bánh truyền thống.",
+    "examples": [
+     {
+      "en": "We make sticky rice cakes for Tet.",
+      "vi": "Chúng tôi gói bánh chưng ngày Tết."
+     },
+     {
+      "en": "Mooncakes are eaten at Mid-Autumn.",
+      "vi": "Bánh trung thu được ăn vào dịp Trung thu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cakes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "birthday cake",
+    "vi": "bánh sinh nhật"
+   },
+   {
+    "en": "bake a cake",
+    "vi": "nướng bánh"
+   },
+   {
+    "en": "a piece/slice of cake",
+    "vi": "một miếng bánh"
+   },
+   {
+    "en": "wedding cake",
+    "vi": "bánh cưới"
+   },
+   {
+    "en": "cut the cake",
+    "vi": "cắt bánh"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a piece of cake",
+    "vi": "dễ như ăn kẹo",
+    "example": "The test was a piece of cake."
+   },
+   {
+    "en": "have your cake and eat it",
+    "vi": "được cả chì lẫn chài"
+   }
+  ],
+  "usage_notes": [
+   "Cả cái bánh đếm được (a cake); một phần bánh là “a piece of cake”.",
+   "“a piece of cake” còn là thành ngữ rất hay dùng nghĩa “dễ ợt”."
+  ],
+  "related": [
+   "cookie",
+   "bread",
+   "birthday",
+   "dessert",
+   "candy"
+  ]
+ },
+ "cookie": {
+  "ipa": {
+   "uk": "/ˈkʊki/",
+   "us": "/ˈkʊki/"
+  },
+  "syllables": "cook·ie",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KÚC-ki. “oo” ở đây đọc /ʊ/ ngắn như “book”, không phải /uː/.",
+   "Âm /k/ giữa bật rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bánh quy",
+    "definition": "Bánh nhỏ, dẹt, ngọt, nướng giòn hoặc mềm.",
+    "examples": [
+     {
+      "en": "My grandma bakes the best cookies.",
+      "vi": "Bà tôi nướng bánh quy ngon nhất."
+     },
+     {
+      "en": "Can I have a cookie, please?",
+      "vi": "Con ăn một cái bánh quy được không ạ?"
+     },
+     {
+      "en": "These butter cookies are a popular Tet gift.",
+      "vi": "Bánh quy bơ là món quà Tết phổ biến."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cookie (dữ liệu trang web)",
+    "definition": "Tệp nhỏ trang web lưu trên máy để ghi nhớ thông tin người dùng.",
+    "examples": [
+     {
+      "en": "This website uses cookies.",
+      "vi": "Trang web này sử dụng cookie."
+     },
+     {
+      "en": "Clear your cookies and try again.",
+      "vi": "Xóa cookie rồi thử lại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cookies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "chocolate chip cookie",
+    "vi": "bánh quy sô-cô-la chip"
+   },
+   {
+    "en": "bake cookies",
+    "vi": "nướng bánh quy"
+   },
+   {
+    "en": "accept cookies",
+    "vi": "chấp nhận cookie (trang web)"
+   },
+   {
+    "en": "a box of cookies",
+    "vi": "một hộp bánh quy"
+   }
+  ],
+  "usage_notes": [
+   "“cookie” là từ của Mỹ; người Anh hay dùng “biscuit” cho bánh quy giòn.",
+   "Trên web, nút “Accept cookies” xuất hiện rất thường xuyên."
+  ],
+  "synonyms": [
+   "biscuit"
+  ],
+  "related": [
+   "cake",
+   "candy",
+   "snack",
+   "chocolate"
+  ]
+ },
+ "chocolate": {
+  "ipa": {
+   "uk": "/ˈtʃɒklət/",
+   "us": "/ˈtʃɑːklət/"
+  },
+  "syllables": "choc·o·late",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Thường đọc hai âm tiết: CHOK-lơt (Anh), CHAAK-lơt (Mỹ). Chữ “o” thứ hai câm; đừng đọc “sô-cô-la”.",
+   "Âm đầu /tʃ/ chu môi bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sô-cô-la",
+    "definition": "Thực phẩm ngọt làm từ hạt ca cao.",
+    "examples": [
+     {
+      "en": "She gave me a box of chocolates.",
+      "vi": "Cô ấy tặng tôi một hộp sô-cô-la."
+     },
+     {
+      "en": "Dark chocolate is good for your heart.",
+      "vi": "Sô-cô-la đen tốt cho tim."
+     },
+     {
+      "en": "I can't stop eating chocolate.",
+      "vi": "Tôi không ngừng ăn sô-cô-la được."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ca cao nóng, đồ uống sô-cô-la",
+    "definition": "Đồ uống pha từ bột sô-cô-la và sữa.",
+    "examples": [
+     {
+      "en": "A cup of hot chocolate, please.",
+      "vi": "Cho tôi một cốc ca cao nóng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "màu nâu sô-cô-la; vị sô-cô-la",
+    "definition": "Có vị hoặc màu sô-cô-la.",
+    "examples": [
+     {
+      "en": "I'd like a chocolate cake.",
+      "vi": "Tôi muốn một chiếc bánh sô-cô-la."
+     },
+     {
+      "en": "She wore a chocolate brown coat.",
+      "vi": "Cô ấy mặc áo khoác màu nâu sô-cô-la."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "chocolates"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dark/milk/white chocolate",
+    "vi": "sô-cô-la đen/sữa/trắng"
+   },
+   {
+    "en": "a bar of chocolate",
+    "vi": "một thanh sô-cô-la"
+   },
+   {
+    "en": "a box of chocolates",
+    "vi": "một hộp kẹo sô-cô-la"
+   },
+   {
+    "en": "hot chocolate",
+    "vi": "ca cao nóng"
+   }
+  ],
+  "usage_notes": [
+   "Chất sô-cô-la không đếm được (some chocolate); từng viên kẹo đếm được (chocolates).",
+   "Đọc hai âm tiết CHOK-lơt là cách phổ biến nhất."
+  ],
+  "related": [
+   "candy",
+   "cake",
+   "cookie",
+   "sweet",
+   "cocoa"
+  ]
+ },
+ "candy": {
+  "ipa": {
+   "uk": "/ˈkændi/",
+   "us": "/ˈkændi/"
+  },
+  "syllables": "can·dy",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KÆN-đi. Âm /æ/ mở rộng.",
+   "Đừng đọc thành “can-đi” với /ɑː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kẹo",
+    "definition": "Đồ ngọt làm từ đường, sô-cô-la… (cách nói Mỹ).",
+    "examples": [
+     {
+      "en": "Don't eat too much candy.",
+      "vi": "Đừng ăn nhiều kẹo quá."
+     },
+     {
+      "en": "The kids got candy at Halloween.",
+      "vi": "Bọn trẻ được kẹo dịp Halloween."
+     },
+     {
+      "en": "Coconut candy is a speciality of Ben Tre.",
+      "vi": "Kẹo dừa là đặc sản Bến Tre."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "candies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a piece of candy",
+    "vi": "một viên kẹo"
+   },
+   {
+    "en": "cotton candy",
+    "vi": "kẹo bông gòn"
+   },
+   {
+    "en": "candy bar",
+    "vi": "thanh kẹo"
+   },
+   {
+    "en": "hard candy",
+    "vi": "kẹo cứng"
+   },
+   {
+    "en": "candy store",
+    "vi": "tiệm kẹo"
+   }
+  ],
+  "usage_notes": [
+   "“candy” là từ Mỹ; người Anh nói “sweets”.",
+   "Thường không đếm được: some candy; nói nhiều loại kẹo thì “candies”."
+  ],
+  "synonyms": [
+   "sweets"
+  ],
+  "related": [
+   "chocolate",
+   "sugar",
+   "cookie",
+   "snack"
+  ]
+ },
+ "cheese": {
+  "ipa": {
+   "uk": "/tʃiːz/",
+   "us": "/tʃiːz/"
+  },
+  "syllables": "cheese",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /tʃ/ bật hơi, /iː/ dài, kết thúc /z/ rung: CHIIZ.",
+   "Đừng đọc thành “chis” với /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phô mai",
+    "definition": "Thực phẩm làm từ sữa đông, có nhiều loại mềm, cứng.",
+    "examples": [
+     {
+      "en": "I'd like a cheese sandwich.",
+      "vi": "Cho tôi một bánh mì kẹp phô mai."
+     },
+     {
+      "en": "This pizza has too much cheese.",
+      "vi": "Pizza này nhiều phô mai quá."
+     },
+     {
+      "en": "France is famous for its cheeses.",
+      "vi": "Pháp nổi tiếng với các loại phô mai."
+     }
+    ]
+   },
+   {
+    "pos": "exclamation",
+    "vi": "cười lên nào (khi chụp ảnh)",
+    "definition": "Từ nói khi chụp ảnh để mọi người cười.",
+    "examples": [
+     {
+      "en": "Everyone, say cheese!",
+      "vi": "Mọi người cười lên nào!"
+     },
+     {
+      "en": "Say “cheese” and look at the camera.",
+      "vi": "Nói “cheese” và nhìn vào máy ảnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều (các loại)",
+    "form": "cheeses"
+   },
+   {
+    "label": "Tính từ",
+    "form": "cheesy (sến, rẻ tiền)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a slice/piece of cheese",
+    "vi": "một lát/miếng phô mai"
+   },
+   {
+    "en": "cheese sauce",
+    "vi": "sốt phô mai"
+   },
+   {
+    "en": "grated cheese",
+    "vi": "phô mai bào"
+   },
+   {
+    "en": "cream cheese",
+    "vi": "phô mai kem"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "Say cheese!",
+    "vi": "Cười lên nào! (chụp ảnh)"
+   }
+  ],
+  "usage_notes": [
+   "“cheese” thường không đếm được: some cheese.",
+   "“cheesy” ngoài nghĩa “nhiều phô mai” còn có nghĩa “sến súa”: a cheesy love song."
+  ],
+  "related": [
+   "milk",
+   "butter",
+   "pizza",
+   "sandwich"
+  ]
+ },
+ "coconut": {
+  "ipa": {
+   "uk": "/ˈkəʊkənʌt/",
+   "us": "/ˈkoʊkənʌt/"
+  },
+  "syllables": "co·co·nut",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KÂU-kơ-năt. Âm giữa đọc nhẹ /kə/.",
+   "“-nut” đọc /nʌt/ như “nắt”, không đọc “nút”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dừa, quả dừa",
+    "definition": "Quả to, vỏ cứng, bên trong có cùi trắng và nước ngọt.",
+    "examples": [
+     {
+      "en": "Ben Tre is famous for coconuts.",
+      "vi": "Bến Tre nổi tiếng về dừa."
+     },
+     {
+      "en": "I drank fresh coconut water at the beach.",
+      "vi": "Tôi uống nước dừa tươi ở bãi biển."
+     },
+     {
+      "en": "This curry is made with coconut milk.",
+      "vi": "Món cà ri này nấu với nước cốt dừa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "coconuts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "coconut water",
+    "vi": "nước dừa"
+   },
+   {
+    "en": "coconut milk",
+    "vi": "nước cốt dừa"
+   },
+   {
+    "en": "coconut tree/palm",
+    "vi": "cây dừa"
+   },
+   {
+    "en": "coconut candy",
+    "vi": "kẹo dừa"
+   },
+   {
+    "en": "coconut coffee",
+    "vi": "cà phê cốt dừa"
+   }
+  ],
+  "usage_notes": [
+   "“coconut water” (nước dừa uống trực tiếp) khác “coconut milk” (nước cốt dừa dùng nấu ăn).",
+   "Đếm được: a coconut; nói phần cùi dừa nạo thì không đếm được: some coconut."
+  ],
+  "related": [
+   "fruit",
+   "mango",
+   "banana",
+   "palm tree",
+   "beach"
+  ]
+ },
+ "carrot": {
+  "ipa": {
+   "uk": "/ˈkærət/",
+   "us": "/ˈkærət/"
+  },
+  "syllables": "car·rot",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KÆ-rơt. Âm sau đọc nhẹ /ət/, không đọc “ca-rốt” nhấn cuối như tiếng Việt.",
+   "Âm /æ/ đầu mở rộng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cà rốt",
+    "definition": "Củ dài màu cam, ăn sống hoặc nấu chín.",
+    "examples": [
+     {
+      "en": "Rabbits love carrots.",
+      "vi": "Thỏ thích cà rốt."
+     },
+     {
+      "en": "Carrots are good for your eyes.",
+      "vi": "Cà rốt tốt cho mắt."
+     },
+     {
+      "en": "Cut the carrots into small pieces.",
+      "vi": "Cắt cà rốt thành miếng nhỏ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phần thưởng (để dụ)",
+    "definition": "Lợi ích hứa hẹn để khuyến khích ai làm gì.",
+    "examples": [
+     {
+      "en": "The bonus is a carrot to make staff work harder.",
+      "vi": "Tiền thưởng là củ cà rốt để nhân viên làm chăm hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "carrots"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "carrot juice",
+    "vi": "nước ép cà rốt"
+   },
+   {
+    "en": "grated carrot",
+    "vi": "cà rốt bào"
+   },
+   {
+    "en": "carrot cake",
+    "vi": "bánh cà rốt"
+   },
+   {
+    "en": "pickled carrots",
+    "vi": "cà rốt ngâm chua",
+    "example": "Banh mi has pickled carrots inside."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "carrot and stick",
+    "vi": "cây gậy và củ cà rốt (vừa thưởng vừa phạt)",
+    "example": "The boss uses a carrot-and-stick approach."
+   }
+  ],
+  "usage_notes": [
+   "Đếm được: a carrot, two carrots; khi nói phần cà rốt đã nấu có thể không đếm được: some carrot.",
+   "Đồ chua trong bánh mì là “pickled carrots and daikon”."
+  ],
+  "related": [
+   "vegetable",
+   "potato",
+   "rabbit",
+   "onion"
+  ]
+ },
+ "corn": {
+  "ipa": {
+   "uk": "/kɔːn/",
+   "us": "/kɔːrn/"
+  },
+  "syllables": "corn",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ɔː/ dài: KOON (Anh), KOORN (Mỹ). Không đọc “con” ngắn.",
+   "Âm /n/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngô, bắp",
+    "definition": "Cây hoặc hạt ngô màu vàng, ăn được.",
+    "examples": [
+     {
+      "en": "Grilled corn is a popular street snack.",
+      "vi": "Ngô nướng là món ăn vặt đường phố phổ biến."
+     },
+     {
+      "en": "We had corn soup for dinner.",
+      "vi": "Tối nay chúng tôi ăn súp ngô."
+     },
+     {
+      "en": "Farmers grow corn on the hills.",
+      "vi": "Nông dân trồng ngô trên đồi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ngũ cốc (lúa mì, lúa mạch…; Anh)",
+    "definition": "Ở Anh, từ chỉ chung các loại hạt ngũ cốc.",
+    "examples": [
+     {
+      "en": "The farmer stored the corn in the barn.",
+      "vi": "Người nông dân cất lúa trong kho."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chai chân",
+    "definition": "Chỗ da dày cứng trên ngón chân do cọ xát.",
+    "examples": [
+     {
+      "en": "Tight shoes gave me a corn on my toe.",
+      "vi": "Giày chật làm ngón chân tôi bị chai."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "corn on the cob",
+    "vi": "bắp ngô nguyên trái"
+   },
+   {
+    "en": "sweet corn",
+    "vi": "ngô ngọt"
+   },
+   {
+    "en": "popcorn",
+    "vi": "bỏng ngô"
+   },
+   {
+    "en": "grilled corn",
+    "vi": "ngô nướng"
+   },
+   {
+    "en": "corn field",
+    "vi": "ruộng ngô"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay gọi ngô là “maize” hoặc “sweetcorn”; người Mỹ dùng “corn”.",
+   "“corn” thường không đếm được: some corn; một bắp là “an ear of corn” hoặc “a corn cob”."
+  ],
+  "synonyms": [
+   "maize"
+  ],
+  "related": [
+   "rice",
+   "popcorn",
+   "vegetable",
+   "farm"
+  ]
+ },
+ "cabbage": {
+  "ipa": {
+   "uk": "/ˈkæbɪdʒ/",
+   "us": "/ˈkæbɪdʒ/"
+  },
+  "syllables": "cab·bage",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KÆ-bij. “-age” đọc /ɪdʒ/, không đọc “ây-giơ” hay “a-giơ”.",
+   "Âm /æ/ đầu mở rộng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bắp cải",
+    "definition": "Rau có lá to xếp thành bắp tròn, xanh hoặc tím.",
+    "examples": [
+     {
+      "en": "Boiled cabbage with fish sauce is simple but tasty.",
+      "vi": "Bắp cải luộc chấm nước mắm đơn giản mà ngon."
+     },
+     {
+      "en": "Da Lat cabbages are very big.",
+      "vi": "Bắp cải Đà Lạt rất to."
+     },
+     {
+      "en": "Shred the cabbage for the salad.",
+      "vi": "Thái nhỏ bắp cải để làm salad."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cabbages"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "red/purple cabbage",
+    "vi": "bắp cải tím"
+   },
+   {
+    "en": "boiled cabbage",
+    "vi": "bắp cải luộc"
+   },
+   {
+    "en": "cabbage soup",
+    "vi": "canh bắp cải"
+   },
+   {
+    "en": "stir-fried cabbage",
+    "vi": "bắp cải xào"
+   },
+   {
+    "en": "Chinese cabbage",
+    "vi": "cải thảo"
+   }
+  ],
+  "usage_notes": [
+   "Cả bắp đếm được (a cabbage); phần rau đã thái hoặc nấu thì không đếm được (some cabbage).",
+   "Cải thảo là “Chinese cabbage” hoặc “napa cabbage”."
+  ],
+  "related": [
+   "vegetable",
+   "carrot",
+   "lettuce",
+   "salad"
+  ]
+ },
+ "cucumber": {
+  "ipa": {
+   "uk": "/ˈkjuːkʌmbə/",
+   "us": "/ˈkjuːkʌmbər/"
+  },
+  "syllables": "cu·cum·ber",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KIUU-kăm-bơ. Âm đầu /kjuː/ có “iu”, không đọc “cu-cum-bơ”.",
+   "Giọng Mỹ có /r/ ở cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dưa chuột, dưa leo",
+    "definition": "Quả dài vỏ xanh, ruột nhiều nước, thường ăn sống.",
+    "examples": [
+     {
+      "en": "Banh mi comes with cucumber and herbs.",
+      "vi": "Bánh mì có kèm dưa leo và rau thơm."
+     },
+     {
+      "en": "Slice the cucumber thinly.",
+      "vi": "Thái mỏng dưa chuột."
+     },
+     {
+      "en": "Cucumber is great on a hot day.",
+      "vi": "Dưa leo rất mát vào ngày nóng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cucumbers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sliced cucumber",
+    "vi": "dưa chuột thái lát"
+   },
+   {
+    "en": "cucumber salad",
+    "vi": "salad dưa chuột"
+   },
+   {
+    "en": "pickled cucumber",
+    "vi": "dưa chuột muối"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "as cool as a cucumber",
+    "vi": "bình tĩnh như không",
+    "example": "She stayed as cool as a cucumber in the interview."
+   }
+  ],
+  "usage_notes": [
+   "Đếm được: a cucumber; phần đã thái có thể không đếm được: some cucumber.",
+   "“as cool as a cucumber” là thành ngữ khá phổ biến khen ai rất điềm tĩnh."
+  ],
+  "related": [
+   "vegetable",
+   "salad",
+   "tomato",
+   "carrot"
+  ]
+ },
+ "chili": {
+  "ipa": {
+   "uk": "/ˈtʃɪli/",
+   "us": "/ˈtʃɪli/"
+  },
+  "syllables": "chil·i",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /tʃ/ đầu giống “ch” tiếng Việt nhưng tròn môi hơn: CHI-li.",
+   "Đọc giống hệt “chilly” (se lạnh); trọng âm ở âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả ớt",
+    "definition": "Quả nhỏ màu đỏ hoặc xanh, vị cay, dùng làm gia vị.",
+    "pattern": "fresh/dried chili",
+    "examples": [
+     {
+      "en": "Do you want chili in your pho?",
+      "vi": "Bạn có muốn cho ớt vào phở không?"
+     },
+     {
+      "en": "This chili is very hot.",
+      "vi": "Quả ớt này cay lắm."
+     },
+     {
+      "en": "Add some chili to the fish sauce.",
+      "vi": "Cho thêm ít ớt vào nước mắm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "món thịt hầm ớt (chili con carne)",
+    "definition": "Món hầm kiểu Mỹ - Mexico gồm thịt bò xay, đậu và ớt.",
+    "examples": [
+     {
+      "en": "We had chili and rice for dinner.",
+      "vi": "Bữa tối chúng tôi ăn thịt hầm ớt với cơm."
+     },
+     {
+      "en": "His chili is famous in our town.",
+      "vi": "Món chili của anh ấy nổi tiếng trong thị trấn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "chilies / chillies"
+   },
+   {
+    "label": "Chính tả Anh",
+    "form": "chilli"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "chili sauce",
+    "vi": "tương ớt",
+    "example": "Put some chili sauce on your banh mi."
+   },
+   {
+    "en": "chili powder",
+    "vi": "ớt bột"
+   },
+   {
+    "en": "red chili",
+    "vi": "ớt đỏ"
+   },
+   {
+    "en": "dried chili",
+    "vi": "ớt khô"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh viết “chilli” (hai chữ l), Mỹ viết “chili”.",
+   "Món cay nhiều ớt thì nói “spicy” hoặc “hot”, không nói “chili food”."
+  ],
+  "confusables": [
+   {
+    "word": "chilly",
+    "note": "se lạnh; đọc giống hệt chili."
+   },
+   {
+    "word": "pepper",
+    "note": "hạt tiêu; hoặc ớt chuông (bell pepper)."
+   }
+  ],
+  "related": [
+   "pepper",
+   "spicy",
+   "hot",
+   "garlic"
+  ]
+ },
+ "ceiling": {
+  "ipa": {
+   "uk": "/ˈsiːlɪŋ/",
+   "us": "/ˈsiːlɪŋ/"
+  },
+  "syllables": "ceil·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ “c” đọc /s/: XII-linh, trọng âm ở âm đầu.",
+   "“ei” đọc /iː/ dài; âm cuối /ŋ/ không đọc thành “n”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trần nhà",
+    "definition": "Mặt phía trên bên trong của một căn phòng.",
+    "pattern": "on the ceiling",
+    "examples": [
+     {
+      "en": "There's a fan on the ceiling.",
+      "vi": "Có một cái quạt trên trần nhà."
+     },
+     {
+      "en": "This room has a very high ceiling.",
+      "vi": "Căn phòng này có trần rất cao."
+     },
+     {
+      "en": "Water is dripping from the ceiling.",
+      "vi": "Nước đang nhỏ giọt từ trần nhà."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mức trần, giới hạn cao nhất",
+    "definition": "Mức tối đa của giá cả, số lượng.",
+    "pattern": "a ceiling on + N",
+    "examples": [
+     {
+      "en": "The government set a ceiling on prices.",
+      "vi": "Chính phủ đặt mức trần cho giá cả."
+     },
+     {
+      "en": "There's a ceiling of ten people per group.",
+      "vi": "Mỗi nhóm tối đa mười người."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ceilings"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ceiling fan",
+    "vi": "quạt trần",
+    "example": "Turn on the ceiling fan, please."
+   },
+   {
+    "en": "high ceiling",
+    "vi": "trần cao"
+   },
+   {
+    "en": "low ceiling",
+    "vi": "trần thấp"
+   },
+   {
+    "en": "price ceiling",
+    "vi": "giá trần"
+   }
+  ],
+  "usage_notes": [
+   "“ceiling” là mặt trần nhìn từ bên trong phòng; mặt ngoài phía trên ngôi nhà là “roof”.",
+   "Đèn treo trần gọi là “ceiling light”."
+  ],
+  "confusables": [
+   {
+    "word": "roof",
+    "note": "mái nhà."
+   },
+   {
+    "word": "sealing",
+    "note": "việc dán, bịt kín; đọc giống hệt ceiling."
+   }
+  ],
+  "antonyms": [
+   "floor"
+  ],
+  "related": [
+   "floor",
+   "wall",
+   "roof",
+   "fan"
+  ]
+ },
+ "chair": {
+  "ipa": {
+   "uk": "/tʃeə/",
+   "us": "/tʃer/"
+  },
+  "syllables": "chair",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /tʃ/ đầu + nguyên âm đôi /eə/: CHEƠ; giọng Mỹ /tʃer/ có /r/.",
+   "Không đọc “chai” hay “che” ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái ghế",
+    "definition": "Đồ để một người ngồi, có lưng tựa và thường có bốn chân.",
+    "pattern": "sit on/in a chair",
+    "examples": [
+     {
+      "en": "Please sit on this chair.",
+      "vi": "Mời bạn ngồi ghế này."
+     },
+     {
+      "en": "There are six chairs around the table.",
+      "vi": "Có sáu chiếc ghế quanh bàn."
+     },
+     {
+      "en": "Grandpa sleeps in his chair after lunch.",
+      "vi": "Ông ngủ trên ghế sau bữa trưa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chủ tọa, chủ tịch (cuộc họp)",
+    "definition": "Người điều khiển cuộc họp hoặc đứng đầu một ủy ban.",
+    "pattern": "the chair of + N",
+    "examples": [
+     {
+      "en": "She is the chair of the committee.",
+      "vi": "Bà ấy là chủ tịch ủy ban."
+     },
+     {
+      "en": "Please speak to the chair.",
+      "vi": "Vui lòng phát biểu với chủ tọa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chủ trì (cuộc họp)",
+    "definition": "Điều khiển một cuộc họp.",
+    "examples": [
+     {
+      "en": "Mr Nam will chair the meeting.",
+      "vi": "Ông Nam sẽ chủ trì cuộc họp."
+     },
+     {
+      "en": "Who is chairing today's meeting?",
+      "vi": "Ai chủ trì cuộc họp hôm nay?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "chairs"
+   },
+   {
+    "label": "Danh từ",
+    "form": "chairman / chairperson"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sit on a chair",
+    "vi": "ngồi trên ghế"
+   },
+   {
+    "en": "armchair",
+    "vi": "ghế bành"
+   },
+   {
+    "en": "wheelchair",
+    "vi": "xe lăn"
+   },
+   {
+    "en": "plastic chair",
+    "vi": "ghế nhựa",
+    "example": "We sat on plastic chairs at the street stall."
+   },
+   {
+    "en": "pull up a chair",
+    "vi": "kéo ghế ngồi"
+   }
+  ],
+  "usage_notes": [
+   "Ghế thường: “sit on a chair”; ghế bành có tay vịn sâu: “sit in an armchair”.",
+   "Ghế dài không lưng tựa là “stool” hoặc “bench”."
+  ],
+  "confusables": [
+   {
+    "word": "stool",
+    "note": "ghế đẩu (không tựa lưng)."
+   },
+   {
+    "word": "cheer",
+    "note": "cổ vũ /tʃɪə/; âm gần giống."
+   }
+  ],
+  "synonyms": [
+   "seat"
+  ],
+  "related": [
+   "table",
+   "sofa",
+   "stool",
+   "furniture"
+  ]
+ },
+ "curtain": {
+  "ipa": {
+   "uk": "/ˈkɜːtn/",
+   "us": "/ˈkɝːtn/"
+  },
+  "syllables": "cur·tain",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KƠƠ-t(n). Âm sau gần như chỉ còn /tn/, không đọc “cơ-ten”.",
+   "Giọng Mỹ có /r/: KƠR-tn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rèm cửa",
+    "definition": "Tấm vải treo ở cửa sổ để che ánh sáng hoặc tầm nhìn.",
+    "pattern": "open/close/draw the curtains",
+    "examples": [
+     {
+      "en": "Please close the curtains.",
+      "vi": "Làm ơn kéo rèm lại."
+     },
+     {
+      "en": "She opened the curtains to let the light in.",
+      "vi": "Cô ấy kéo rèm cho ánh sáng vào."
+     },
+     {
+      "en": "We bought blue curtains for the bedroom.",
+      "vi": "Chúng tôi mua rèm xanh cho phòng ngủ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "màn sân khấu",
+    "definition": "Tấm màn lớn trước sân khấu.",
+    "examples": [
+     {
+      "en": "The curtain rose and the show began.",
+      "vi": "Màn kéo lên và buổi diễn bắt đầu."
+     },
+     {
+      "en": "The actors came out after the final curtain.",
+      "vi": "Diễn viên ra chào sau khi màn hạ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "curtains"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "draw the curtains",
+    "vi": "kéo rèm (đóng hoặc mở)"
+   },
+   {
+    "en": "shower curtain",
+    "vi": "rèm phòng tắm"
+   },
+   {
+    "en": "curtain rail",
+    "vi": "thanh treo rèm"
+   },
+   {
+    "en": "blackout curtains",
+    "vi": "rèm cản sáng"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều “curtains” vì cửa sổ hay có hai tấm rèm.",
+   "“draw the curtains” có thể là kéo mở hoặc kéo đóng, tùy ngữ cảnh."
+  ],
+  "confusables": [
+   {
+    "word": "blind",
+    "note": "rèm cuốn, mành."
+   },
+   {
+    "word": "certain",
+    "note": "chắc chắn /ˈsɜːtn/; âm gần giống."
+   }
+  ],
+  "synonyms": [
+   "drapes"
+  ],
+  "related": [
+   "window",
+   "blind",
+   "carpet"
+  ]
+ },
+ "carpet": {
+  "ipa": {
+   "uk": "/ˈkɑːpɪt/",
+   "us": "/ˈkɑːrpɪt/"
+  },
+  "syllables": "car·pet",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KAA-pit; âm thứ hai là /ɪ/ ngắn, không đọc “ca-pét”.",
+   "Giọng Mỹ có /r/: KAAR-pit."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thảm trải sàn",
+    "definition": "Tấm vải dày trải trên sàn nhà.",
+    "pattern": "on the carpet",
+    "examples": [
+     {
+      "en": "The children are playing on the carpet.",
+      "vi": "Bọn trẻ đang chơi trên thảm."
+     },
+     {
+      "en": "Don't spill juice on the carpet!",
+      "vi": "Đừng làm đổ nước ép ra thảm!"
+     },
+     {
+      "en": "The hotel room has a red carpet.",
+      "vi": "Phòng khách sạn trải thảm đỏ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lớp phủ dày (hoa, lá, tuyết)",
+    "definition": "Lớp phủ dày đặc trên mặt đất.",
+    "pattern": "a carpet of + N",
+    "examples": [
+     {
+      "en": "A carpet of leaves covered the path.",
+      "vi": "Một lớp lá dày phủ kín lối đi."
+     },
+     {
+      "en": "The hill has a carpet of yellow flowers.",
+      "vi": "Ngọn đồi phủ một thảm hoa vàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "carpets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the carpet",
+    "vi": "trên thảm"
+   },
+   {
+    "en": "red carpet",
+    "vi": "thảm đỏ",
+    "example": "The stars walked down the red carpet."
+   },
+   {
+    "en": "vacuum the carpet",
+    "vi": "hút bụi thảm"
+   },
+   {
+    "en": "fitted carpet",
+    "vi": "thảm trải kín sàn"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "sweep something under the carpet",
+    "vi": "che giấu chuyện xấu",
+    "example": "Don't sweep the problem under the carpet."
+   }
+  ],
+  "usage_notes": [
+   "“carpet” thường trải kín sàn; tấm thảm nhỏ là “rug”.",
+   "Thảm chùi chân ở cửa là “doormat” hoặc “mat”."
+  ],
+  "confusables": [
+   {
+    "word": "rug",
+    "note": "tấm thảm nhỏ."
+   },
+   {
+    "word": "mat",
+    "note": "tấm thảm chùi chân, thảm tập."
+   }
+  ],
+  "synonyms": [
+   "rug"
+  ],
+  "related": [
+   "floor",
+   "rug",
+   "mat",
+   "curtain"
+  ]
+ },
+ "chopsticks": {
+  "ipa": {
+   "uk": "/ˈtʃɒpstɪks/",
+   "us": "/ˈtʃɑːpstɪks/"
+  },
+  "syllables": "chop·sticks",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: CHOP-xtiks. Cụm phụ âm /pst/ ở giữa cần đọc gọn.",
+   "Giữ âm /ks/ cuối của số nhiều."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đôi đũa",
+    "definition": "Hai que nhỏ bằng gỗ, tre… dùng để gắp thức ăn.",
+    "pattern": "a pair of chopsticks · eat with chopsticks",
+    "examples": [
+     {
+      "en": "Can you use chopsticks?",
+      "vi": "Bạn có biết dùng đũa không?"
+     },
+     {
+      "en": "We eat rice with chopsticks.",
+      "vi": "Chúng tôi ăn cơm bằng đũa."
+     },
+     {
+      "en": "Don't stick your chopsticks in the rice.",
+      "vi": "Đừng cắm đũa vào bát cơm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "chopstick (một chiếc đũa)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of chopsticks",
+    "vi": "một đôi đũa",
+    "example": "Can I have a pair of chopsticks?"
+   },
+   {
+    "en": "use chopsticks",
+    "vi": "dùng đũa"
+   },
+   {
+    "en": "bamboo chopsticks",
+    "vi": "đũa tre"
+   },
+   {
+    "en": "disposable chopsticks",
+    "vi": "đũa dùng một lần"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều “chopsticks”; một đôi đũa là “a pair of chopsticks”.",
+   "Giới từ đi kèm là “with”: eat with chopsticks."
+  ],
+  "confusables": [
+   {
+    "word": "chop",
+    "note": "chặt, thái."
+   },
+   {
+    "word": "stick",
+    "note": "cái que."
+   }
+  ],
+  "related": [
+   "spoon",
+   "fork",
+   "bowl",
+   "rice"
+  ]
+ },
+ "cup": {
+  "ipa": {
+   "uk": "/kʌp/",
+   "us": "/kʌp/"
+  },
+  "syllables": "cup",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ʌ/ ngắn: KĂP, không đọc “cúp”.",
+   "Bật nhẹ /p/ cuối, ngậm môi lại."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái tách, cái cốc, chén uống trà",
+    "definition": "Đồ đựng nhỏ để uống, thường có quai.",
+    "pattern": "a cup of + N",
+    "examples": [
+     {
+      "en": "Would you like a cup of tea?",
+      "vi": "Bạn uống một tách trà nhé?"
+     },
+     {
+      "en": "I drink two cups of coffee a day.",
+      "vi": "Mỗi ngày tôi uống hai cốc cà phê."
+     },
+     {
+      "en": "Be careful, the cup is hot.",
+      "vi": "Cẩn thận, tách nóng đấy."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cúp, giải đấu",
+    "definition": "Chiếc cúp trao cho người thắng; hoặc giải đấu tranh cúp.",
+    "pattern": "win the cup",
+    "examples": [
+     {
+      "en": "Vietnam won the AFF Cup.",
+      "vi": "Việt Nam đã vô địch AFF Cup."
+     },
+     {
+      "en": "The captain lifted the cup.",
+      "vi": "Đội trưởng nâng cao chiếc cúp."
+     },
+     {
+      "en": "Who will win the World Cup?",
+      "vi": "Ai sẽ vô địch World Cup?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cốc (đơn vị đo trong nấu ăn)",
+    "definition": "Đơn vị đo khoảng 240 ml trong công thức nấu ăn.",
+    "examples": [
+     {
+      "en": "Add one cup of flour.",
+      "vi": "Thêm một cốc bột mì."
+     },
+     {
+      "en": "You need half a cup of milk.",
+      "vi": "Bạn cần nửa cốc sữa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cups"
+   },
+   {
+    "label": "Danh từ",
+    "form": "cupful"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a cup of tea/coffee",
+    "vi": "một tách trà/cà phê"
+   },
+   {
+    "en": "paper cup",
+    "vi": "cốc giấy"
+   },
+   {
+    "en": "World Cup",
+    "vi": "Cúp bóng đá thế giới"
+   },
+   {
+    "en": "coffee cup",
+    "vi": "tách cà phê"
+   },
+   {
+    "en": "cup final",
+    "vi": "trận chung kết cúp"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "not my cup of tea",
+    "vi": "không phải sở thích của tôi",
+    "example": "Horror films are not my cup of tea."
+   }
+  ],
+  "usage_notes": [
+   "“cup” thường nhỏ, có quai, đi kèm đĩa lót, để uống đồ nóng; cốc thủy tinh uống nước lạnh là “glass”, cốc to có quai là “mug”.",
+   "Nói “a cup of tea”, không nói “a tea cup” khi ý là một tách trà (teacup là cái tách)."
+  ],
+  "confusables": [
+   {
+    "word": "cop",
+    "note": "cảnh sát (thân mật) /kɒp/."
+   },
+   {
+    "word": "cap",
+    "note": "mũ lưỡi trai /kæp/."
+   }
+  ],
+  "related": [
+   "mug",
+   "glass",
+   "saucer",
+   "teapot"
+  ]
+ },
+ "cap": {
+  "ipa": {
+   "uk": "/kæp/",
+   "us": "/kæp/"
+  },
+  "syllables": "cap",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /æ/: KEP, không đọc “cáp”.",
+   "Phân biệt với “cup” /kʌp/ và “cop” /kɒp/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mũ lưỡi trai",
+    "definition": "Mũ mềm có phần lưỡi trai ở phía trước.",
+    "pattern": "wear a cap",
+    "examples": [
+     {
+      "en": "He always wears a baseball cap.",
+      "vi": "Anh ấy lúc nào cũng đội mũ lưỡi trai."
+     },
+     {
+      "en": "Take your cap off in class.",
+      "vi": "Bỏ mũ ra khi ở trong lớp."
+     },
+     {
+      "en": "The team gave us free caps.",
+      "vi": "Đội đã tặng chúng tôi mũ miễn phí."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nắp (chai, bút)",
+    "definition": "Cái nắp nhỏ đậy chai, lọ, bút.",
+    "pattern": "bottle cap · pen cap",
+    "examples": [
+     {
+      "en": "Put the cap back on the pen.",
+      "vi": "Đậy nắp bút lại."
+     },
+     {
+      "en": "I can't open the bottle cap.",
+      "vi": "Tôi không mở được nắp chai."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mức trần, giới hạn",
+    "definition": "Giới hạn cao nhất về số tiền, số lượng.",
+    "pattern": "a cap on + N",
+    "examples": [
+     {
+      "en": "There's a cap on the number of visitors.",
+      "vi": "Có giới hạn về số lượng khách tham quan."
+     },
+     {
+      "en": "The government put a cap on prices.",
+      "vi": "Chính phủ áp mức trần cho giá cả."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "giới hạn; phủ lên trên",
+    "definition": "Đặt mức tối đa; hoặc phủ lên đỉnh.",
+    "examples": [
+     {
+      "en": "The tickets are capped at 100.",
+      "vi": "Số vé được giới hạn ở mức 100."
+     },
+     {
+      "en": "Snow capped the mountain.",
+      "vi": "Tuyết phủ trắng đỉnh núi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "caps"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "capped"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "baseball cap",
+    "vi": "mũ lưỡi trai"
+   },
+   {
+    "en": "bottle cap",
+    "vi": "nắp chai"
+   },
+   {
+    "en": "graduation cap",
+    "vi": "mũ tốt nghiệp"
+   },
+   {
+    "en": "swimming cap",
+    "vi": "mũ bơi"
+   }
+  ],
+  "usage_notes": [
+   "“cap” là mũ mềm có lưỡi trai; “hat” là mũ nói chung, thường có vành.",
+   "Quá khứ gấp đôi p: capped, capping."
+  ],
+  "confusables": [
+   {
+    "word": "cup",
+    "note": "cái tách /kʌp/."
+   },
+   {
+    "word": "cab",
+    "note": "xe taxi /kæb/."
+   }
+  ],
+  "related": [
+   "hat",
+   "lid",
+   "helmet"
+  ]
+ },
+ "cook-dinner": {
+  "ipa": {
+   "uk": "/ˌkʊk ˈdɪnə/",
+   "us": "/ˌkʊk ˈdɪnɚ/"
+  },
+  "syllables": "cook din·ner",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“cook” đọc /kʊk/ với /ʊ/ ngắn: KUK, không kéo dài thành “cúc”.",
+   "Trọng âm cụm ở “dinner”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nấu bữa tối, nấu cơm tối",
+    "definition": "Chuẩn bị và nấu món ăn cho bữa tối.",
+    "pattern": "cook dinner for somebody",
+    "examples": [
+     {
+      "en": "My dad cooks dinner on Sundays.",
+      "vi": "Chủ nhật bố tôi nấu cơm tối."
+     },
+     {
+      "en": "I'm cooking dinner for my family.",
+      "vi": "Tôi đang nấu bữa tối cho cả nhà."
+     },
+     {
+      "en": "Who will cook dinner tonight?",
+      "vi": "Tối nay ai nấu cơm?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cooked dinner"
+   },
+   {
+    "label": "V-ing",
+    "form": "cooking dinner"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cook dinner for",
+    "vi": "nấu bữa tối cho ai"
+   },
+   {
+    "en": "help cook dinner",
+    "vi": "phụ nấu bữa tối",
+    "example": "I help Mum cook dinner every day."
+   },
+   {
+    "en": "make dinner",
+    "vi": "làm bữa tối"
+   }
+  ],
+  "usage_notes": [
+   "Cũng có thể nói “make dinner” hoặc “make/get dinner ready” với nghĩa tương tự.",
+   "Không dùng “a” trước dinner: cook dinner, không nói “cook a dinner” trong ngữ cảnh hằng ngày."
+  ],
+  "confusables": [
+   {
+    "word": "cooker",
+    "note": "cái bếp, không phải người nấu (người nấu là cook)."
+   },
+   {
+    "word": "have dinner",
+    "note": "ăn tối."
+   }
+  ],
+  "synonyms": [
+   "make dinner"
+  ],
+  "related": [
+   "cook",
+   "dinner",
+   "kitchen",
+   "recipe"
+  ]
+ },
+ "cat": {
+  "ipa": {
+   "uk": "/kæt/",
+   "us": "/kæt/"
+  },
+  "syllables": "cat",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /æ/: KET, miệng mở rộng; không đọc “cát”.",
+   "Phân biệt với “cut” /kʌt/ và “cart” /kɑːt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con mèo",
+    "definition": "Con vật nhỏ có lông mềm, hay nuôi trong nhà để bắt chuột hoặc làm bạn.",
+    "pattern": "a pet cat",
+    "examples": [
+     {
+      "en": "We have two cats at home.",
+      "vi": "Nhà tôi nuôi hai con mèo."
+     },
+     {
+      "en": "The cat is sleeping in the sun.",
+      "vi": "Con mèo đang ngủ dưới nắng."
+     },
+     {
+      "en": "Our cat catches mice.",
+      "vi": "Con mèo nhà tôi bắt chuột."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "họ mèo (hổ, sư tử, báo…)",
+    "definition": "Các loài thú thuộc họ mèo, kể cả loài lớn.",
+    "pattern": "big cats",
+    "examples": [
+     {
+      "en": "Tigers are the biggest cats.",
+      "vi": "Hổ là loài lớn nhất trong họ mèo."
+     },
+     {
+      "en": "Big cats need large forests.",
+      "vi": "Các loài mèo lớn cần những khu rừng rộng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cats"
+   },
+   {
+    "label": "Con non",
+    "form": "kitten"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pet cat",
+    "vi": "mèo cưng"
+   },
+   {
+    "en": "feed the cat",
+    "vi": "cho mèo ăn",
+    "example": "Can you feed the cat tonight?"
+   },
+   {
+    "en": "black cat",
+    "vi": "mèo đen"
+   },
+   {
+    "en": "stray cat",
+    "vi": "mèo hoang"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "let the cat out of the bag",
+    "vi": "lỡ miệng để lộ bí mật",
+    "example": "Who let the cat out of the bag?"
+   },
+   {
+    "en": "rain cats and dogs",
+    "vi": "mưa như trút nước",
+    "example": "It's raining cats and dogs."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng kêu của mèo: “meow” (động từ cũng là meow); mèo kêu rừ rừ là “purr”.",
+   "Năm Mão ở Việt Nam là năm con mèo (the Year of the Cat), khác nhiều nước dùng con thỏ."
+  ],
+  "confusables": [
+   {
+    "word": "cut",
+    "note": "cắt /kʌt/."
+   },
+   {
+    "word": "kitten",
+    "note": "mèo con."
+   }
+  ],
+  "related": [
+   "kitten",
+   "dog",
+   "pet",
+   "mouse"
+  ]
+ },
+ "chick": {
+  "ipa": {
+   "uk": "/tʃɪk/",
+   "us": "/tʃɪk/"
+  },
+  "syllables": "chick",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /tʃ/ đầu + /ɪ/ ngắn: CHIK, không đọc “chích”.",
+   "Phân biệt với “cheek” /tʃiːk/ (má) có /iː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gà con, chim non",
+    "definition": "Con gà hoặc con chim mới nở.",
+    "pattern": "a hen and her chicks",
+    "examples": [
+     {
+      "en": "The hen has ten little chicks.",
+      "vi": "Con gà mái có mười chú gà con."
+     },
+     {
+      "en": "The chicks follow their mother everywhere.",
+      "vi": "Đàn gà con đi theo mẹ khắp nơi."
+     },
+     {
+      "en": "Baby birds are also called chicks.",
+      "vi": "Chim non cũng được gọi là chick."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "chicks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "baby chick",
+    "vi": "gà con"
+   },
+   {
+    "en": "a hen and her chicks",
+    "vi": "gà mẹ và đàn con"
+   },
+   {
+    "en": "chick flick",
+    "vi": "phim tình cảm cho phái nữ (thân mật)"
+   }
+  ],
+  "usage_notes": [
+   "“chick” là gà con; gà lớn là “chicken”, gà mái là “hen”, gà trống là “rooster/cock”.",
+   "Trong tiếng lóng “chick” còn chỉ cô gái trẻ, nhưng dễ bị coi là thiếu tôn trọng nên người học nên tránh."
+  ],
+  "confusables": [
+   {
+    "word": "cheek",
+    "note": "má /tʃiːk/."
+   },
+   {
+    "word": "chicken",
+    "note": "con gà, thịt gà."
+   }
+  ],
+  "related": [
+   "chicken",
+   "hen",
+   "egg",
+   "duck"
+  ]
+ },
+ "camel": {
+  "ipa": {
+   "uk": "/ˈkæml/",
+   "us": "/ˈkæml/"
+  },
+  "syllables": "cam·el",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /ˈkæml/: KEM-mồ, âm “el” cuối gần như không có nguyên âm.",
+   "Trọng âm âm tiết đầu; đừng đọc “ca-men”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con lạc đà",
+    "definition": "Loài thú lớn sống ở sa mạc, có một hoặc hai bướu trên lưng.",
+    "pattern": "ride a camel",
+    "examples": [
+     {
+      "en": "Camels can live without water for days.",
+      "vi": "Lạc đà có thể sống nhiều ngày không cần nước."
+     },
+     {
+      "en": "We rode a camel in the desert.",
+      "vi": "Chúng tôi cưỡi lạc đà trên sa mạc."
+     },
+     {
+      "en": "This camel has two humps.",
+      "vi": "Con lạc đà này có hai bướu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "camels",
+    "ipa": "/ˈkæmlz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ride a camel",
+    "vi": "cưỡi lạc đà"
+   },
+   {
+    "en": "camel's hump",
+    "vi": "bướu lạc đà"
+   },
+   {
+    "en": "camel milk",
+    "vi": "sữa lạc đà"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "the straw that broke the camel's back",
+    "vi": "giọt nước tràn ly",
+    "example": "Losing his phone was the straw that broke the camel's back."
+   }
+  ],
+  "usage_notes": [
+   "“Camel” còn chỉ màu nâu vàng nhạt (camel coat).",
+   "Viết “camel”, không phải “camle”."
+  ],
+  "confusables": [
+   {
+    "word": "caramel",
+    "note": "đường thắng, kẹo caramen."
+   }
+  ],
+  "related": [
+   "desert",
+   "hump",
+   "horse",
+   "sand"
+  ]
+ },
+ "countryside": {
+  "ipa": {
+   "uk": "/ˈkʌntrisaɪd/",
+   "us": "/ˈkʌntrisaɪd/"
+  },
+  "syllables": "coun·try·side",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm đầu: KĂN-tri-xai(d). “ou” đọc /ʌ/ như “ă”, không đọc “cao”.",
+   "Âm /d/ cuối nhẹ nhưng nên giữ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vùng quê, nông thôn",
+    "definition": "Vùng đất ngoài thành phố, có ruộng đồng, làng mạc.",
+    "pattern": "in the countryside",
+    "examples": [
+     {
+      "en": "My grandparents live in the countryside.",
+      "vi": "Ông bà tôi sống ở quê."
+     },
+     {
+      "en": "The air in the countryside is fresh.",
+      "vi": "Không khí ở nông thôn trong lành."
+     },
+     {
+      "en": "We cycled through the beautiful countryside.",
+      "vi": "Chúng tôi đạp xe qua vùng quê tươi đẹp."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the countryside",
+    "vi": "ở nông thôn"
+   },
+   {
+    "en": "beautiful countryside",
+    "vi": "vùng quê đẹp"
+   },
+   {
+    "en": "the open countryside",
+    "vi": "vùng đồng quê rộng mở"
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng “the countryside”, không đếm được (không nói “a countryside”, “countrysides”).",
+   "“The country” cũng có nghĩa nông thôn: live in the country."
+  ],
+  "confusables": [
+   {
+    "word": "country",
+    "note": "đất nước; cũng có nghĩa vùng quê."
+   },
+   {
+    "word": "village",
+    "note": "ngôi làng cụ thể."
+   }
+  ],
+  "antonyms": [
+   "city"
+  ],
+  "related": [
+   "village",
+   "farm",
+   "field",
+   "rural"
+  ]
+ }
+}

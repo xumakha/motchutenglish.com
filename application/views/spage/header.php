@@ -3,7 +3,7 @@ declare(strict_types=1);
 $data = json_decode(file_get_contents(__DIR__.'/home-content.json'), true, flags: JSON_THROW_ON_ERROR);
 $sourceLink = [Home::class, 'spageLink'];
 $groups = [4 => 'Từ vựng', 8 => 'Ngữ pháp & mẫu câu', 15 => 'Chơi & luyện', 17 => 'Về Một Chút English'];
-$shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-choi-hoc-tieng-anh'=>'Ôn tập vui','/tu-vung'=>'Từ vựng','/#faq'=>'Hỏi đáp'];
+$shortcuts = ['/lo-trinh-hoc-tieng-anh-tu-con-so-0'=>'Lộ trình','/tu-vung'=>'Từ vựng','/tu-dien'=>'Từ điển','/tro-choi-hoc-tieng-anh'=>'Game tiếng Anh','/bai-viet'=>'Bài viết'];
 ?>
 <!doctype html>
 <html lang="vi">
@@ -18,7 +18,8 @@ $shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-cho
     $socialTitle = preg_replace('/\s*\|\s*Một Chút English$/u', '', $title) ?: $title;
     $jsonLd = [
         ['@context' => 'https://schema.org', '@type' => 'Organization', '@id' => $siteUrl.'/#organization', 'name' => 'Một Chút English',
-            'url' => $siteUrl.'/', 'logo' => $siteUrl.'/android-chrome-512x512.png'],
+            'url' => $siteUrl.'/', 'logo' => $siteUrl.'/android-chrome-512x512.png',
+            'sameAs' => ['https://www.youtube.com/@motchutenglish2026', 'https://www.tiktok.com/@motchutenglish2026', 'https://www.facebook.com/motchutenglish2026']],
         ['@context' => 'https://schema.org', '@type' => 'WebSite', '@id' => $siteUrl.'/#website', 'name' => 'Một Chút English',
             'url' => $siteUrl.'/', 'inLanguage' => 'vi', 'publisher' => ['@id' => $siteUrl.'/#organization']],
         ...($jsonLd ?? []),

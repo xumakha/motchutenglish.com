@@ -1,0 +1,410 @@
+{
+ "you-re-welcome": {
+  "ipa": {
+   "uk": "/jɔː ˈwelkəm/",
+   "us": "/jʊr ˈwelkəm/"
+  },
+  "syllables": "you're wel·come",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“You're” đọc /jɔː/ (Anh) hoặc /jʊr/ (Mỹ), không đọc tách thành “you are”.",
+   "Nhấn vào “WEL-”; “-come” đọc nhẹ /kəm/, không đọc thành “com”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "không có gì",
+    "definition": "Câu đáp lại lịch sự khi ai đó cảm ơn mình.",
+    "examples": [
+     {
+      "en": "“Thank you for the book.” “You're welcome.”",
+      "vi": "“Cảm ơn bạn về quyển sách.” “Không có gì.”"
+     },
+     {
+      "en": "You're welcome. Come again soon!",
+      "vi": "Không có gì đâu. Lần sau lại đến nhé!"
+     },
+     {
+      "en": "“Thanks, Mum.” “You're welcome, sweetie.”",
+      "vi": "“Con cảm ơn mẹ.” “Không có gì, con yêu.”"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Viết đúng là “you're” (you are), không phải “your welcome”.",
+   "Cách đáp khác: “No problem” (thân mật), “My pleasure” (lịch sự), “Not at all” (Anh)."
+  ],
+  "confusables": [
+   {
+    "word": "your",
+    "note": "của bạn; dễ viết nhầm với “you're”."
+   },
+   {
+    "word": "welcome",
+    "note": "đứng một mình nghĩa là “chào mừng”."
+   }
+  ],
+  "related": [
+   "thank you",
+   "no problem",
+   "welcome"
+  ]
+ },
+ "younger-sister": {
+  "ipa": {
+   "uk": "/ˌjʌŋɡə ˈsɪstə/",
+   "us": "/ˌjʌŋɡər ˈsɪstər/"
+  },
+  "syllables": "young·er sis·ter",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“Younger” có âm /ŋɡ/: YUNG-gə, chữ “g” được đọc, khác với “young” /jʌŋ/.",
+   "Nhấn vào “SIS-”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "em gái",
+    "definition": "Em ruột là con gái, nhỏ tuổi hơn mình.",
+    "examples": [
+     {
+      "en": "My younger sister is in grade five.",
+      "vi": "Em gái tôi học lớp năm."
+     },
+     {
+      "en": "I walk my younger sister to school.",
+      "vi": "Tôi đưa em gái đi học."
+     },
+     {
+      "en": "She has two younger sisters.",
+      "vi": "Cô ấy có hai em gái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "younger sisters"
+   }
+  ],
+  "usage_notes": [
+   "Cách nói thân mật: “little sister”, “kid sister”.",
+   "Tiếng Anh không có từ đơn cho “em”; phải ghép “younger + brother/sister”."
+  ],
+  "synonyms": [
+   "little sister"
+  ],
+  "antonyms": [
+   "older sister"
+  ],
+  "related": [
+   "sister",
+   "older brother",
+   "sibling"
+  ]
+ },
+ "young": {
+  "ipa": {
+   "uk": "/jʌŋ/",
+   "us": "/jʌŋ/"
+  },
+  "syllables": "young",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /j/ như “d” nhẹ miền Nam (“i”), “ou” đọc /ʌ/ như “ă”, cuối /ŋ/ như “ng”: DĂNG. Không đọc “dâu” hay “yung”.",
+   "Không có âm /ɡ/ ở cuối."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "trẻ",
+    "definition": "Chưa nhiều tuổi.",
+    "examples": [
+     {
+      "en": "My mum looks very young.",
+      "vi": "Mẹ tôi trông rất trẻ."
+     },
+     {
+      "en": "Young people love TikTok.",
+      "vi": "Giới trẻ rất thích TikTok."
+     },
+     {
+      "en": "He started working when he was young.",
+      "vi": "Anh ấy đi làm từ khi còn trẻ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "con non (của động vật)",
+    "definition": "Những con vật mới sinh (dùng với “the”).",
+    "examples": [
+     {
+      "en": "The bird feeds its young.",
+      "vi": "Chim mẹ mớm mồi cho chim non."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "younger",
+    "ipa": "/ˈjʌŋɡə/"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "youngest",
+    "ipa": "/ˈjʌŋɡɪst/"
+   },
+   {
+    "label": "Danh từ",
+    "form": "youth (tuổi trẻ)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "young people",
+    "vi": "người trẻ",
+    "example": "Many young people move to the city."
+   },
+   {
+    "en": "young children",
+    "vi": "trẻ nhỏ",
+    "example": "This game is for young children."
+   },
+   {
+    "en": "younger brother/sister",
+    "vi": "em trai/em gái",
+    "example": "My younger sister is five."
+   },
+   {
+    "en": "look young",
+    "vi": "trông trẻ",
+    "example": "You look young for your age."
+   }
+  ],
+  "usage_notes": [
+   "“em trai/em gái” là “younger brother/sister”, không phải “small brother”.",
+   "So sánh “younger” đọc có âm /ɡ/: /ˈjʌŋɡə/, khác “young” không có /ɡ/."
+  ],
+  "confusables": [
+   {
+    "word": "yawn",
+    "note": "ngáp; phát âm khác."
+   },
+   {
+    "word": "youth",
+    "note": "tuổi trẻ, thanh niên."
+   }
+  ],
+  "antonyms": [
+   "old"
+  ],
+  "related": [
+   "child",
+   "youth",
+   "teenager"
+  ]
+ },
+ "year": {
+  "ipa": {
+   "uk": "/jɪə/",
+   "us": "/jɪr/"
+  },
+  "syllables": "year",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /j/ như “i”, “ear” đọc /ɪə/: YIA (Anh), YIR (Mỹ). Đừng đọc giống “ear” (cái tai) không có /j/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "năm",
+    "definition": "Khoảng thời gian 12 tháng.",
+    "examples": [
+     {
+      "en": "Happy New Year!",
+      "vi": "Chúc mừng năm mới!"
+     },
+     {
+      "en": "I was born in the year 2010.",
+      "vi": "Tôi sinh năm 2010."
+     },
+     {
+      "en": "We go to Da Lat every year.",
+      "vi": "Năm nào chúng tôi cũng đi Đà Lạt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tuổi",
+    "definition": "Dùng để nói tuổi (years old).",
+    "examples": [
+     {
+      "en": "My sister is ten years old.",
+      "vi": "Em gái tôi mười tuổi."
+     },
+     {
+      "en": "He's a five-year-old boy.",
+      "vi": "Cậu bé năm tuổi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "năm học, khối lớp",
+    "definition": "Năm học hoặc lớp (Anh).",
+    "examples": [
+     {
+      "en": "My son is in Year 3.",
+      "vi": "Con trai tôi học lớp 3."
+     },
+     {
+      "en": "The school year starts in September.",
+      "vi": "Năm học bắt đầu vào tháng Chín."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "years"
+   },
+   {
+    "label": "Tính từ/Trạng từ",
+    "form": "yearly (hằng năm)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "last year",
+    "vi": "năm ngoái",
+    "example": "I went to Japan last year."
+   },
+   {
+    "en": "next year",
+    "vi": "năm sau",
+    "example": "She will start school next year."
+   },
+   {
+    "en": "New Year",
+    "vi": "năm mới",
+    "example": "We celebrate Lunar New Year in Vietnam."
+   },
+   {
+    "en": "all year round",
+    "vi": "quanh năm",
+    "example": "It's sunny all year round."
+   }
+  ],
+  "usage_notes": [
+   "Tính từ ghép không thêm s: a ten-year-old girl (không nói ten-years-old).",
+   "Không dùng giới từ với “last/next/this year”."
+  ],
+  "confusables": [
+   {
+    "word": "ear",
+    "note": "cái tai, không có âm /j/."
+   },
+   {
+    "word": "yeah",
+    "note": "ừ (thân mật)."
+   }
+  ],
+  "related": [
+   "month",
+   "week",
+   "age",
+   "birthday"
+  ]
+ },
+ "yesterday": {
+  "ipa": {
+   "uk": "/ˈjestədeɪ/",
+   "us": "/ˈjestərdeɪ/"
+  },
+  "syllables": "yes·ter·day",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: YES-tə-day. Âm đầu /j/ như “i”, không đọc “dét”.",
+   "Âm cuối có thể đọc /deɪ/ hoặc /di/."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "hôm qua",
+    "definition": "Vào ngày trước hôm nay.",
+    "examples": [
+     {
+      "en": "I saw him yesterday.",
+      "vi": "Tôi gặp anh ấy hôm qua."
+     },
+     {
+      "en": "It rained a lot yesterday.",
+      "vi": "Hôm qua mưa nhiều."
+     },
+     {
+      "en": "Where were you yesterday?",
+      "vi": "Hôm qua bạn ở đâu?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hôm qua; quá khứ gần",
+    "definition": "Ngày hôm qua.",
+    "examples": [
+     {
+      "en": "Yesterday was Monday.",
+      "vi": "Hôm qua là thứ Hai."
+     },
+     {
+      "en": "Did you read yesterday's paper?",
+      "vi": "Bạn đọc báo hôm qua chưa?"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "yesterday morning",
+    "vi": "sáng hôm qua",
+    "example": "I went to the market yesterday morning."
+   },
+   {
+    "en": "the day before yesterday",
+    "vi": "hôm kia",
+    "example": "She arrived the day before yesterday."
+   },
+   {
+    "en": "only yesterday",
+    "vi": "mới hôm qua",
+    "example": "It seems like only yesterday."
+   }
+  ],
+  "usage_notes": [
+   "Câu có “yesterday” dùng thì quá khứ: I went…, không nói “I go… yesterday”.",
+   "Tối qua là “last night”, không nói “yesterday night”."
+  ],
+  "confusables": [
+   {
+    "word": "last night",
+    "note": "tối qua, đêm qua."
+   }
+  ],
+  "antonyms": [
+   "tomorrow"
+  ],
+  "related": [
+   "today",
+   "tomorrow",
+   "past",
+   "last"
+  ]
+ }
+}

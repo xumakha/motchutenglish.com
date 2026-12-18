@@ -1,0 +1,1940 @@
+{
+ "nice-to-meet-you": {
+  "ipa": {
+   "uk": "/ˈnaɪs tə ˈmiːt juː/",
+   "us": "/ˈnaɪs tə ˈmiːt juː/"
+  },
+  "syllables": "nice to meet you",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“to” đọc yếu thành /tə/. Âm /t/ cuối “meet” nối với “you” nghe như “mee-chu”.",
+   "Nhấn vào “NICE” và “MEET”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "rất vui được gặp bạn",
+    "definition": "Câu nói lịch sự khi gặp ai lần đầu.",
+    "examples": [
+     {
+      "en": "Hi, I'm Linh. Nice to meet you.",
+      "vi": "Chào bạn, mình là Linh. Rất vui được gặp bạn."
+     },
+     {
+      "en": "“Nice to meet you.” “Nice to meet you, too.”",
+      "vi": "“Rất vui được gặp bạn.” “Mình cũng vậy.”"
+     },
+     {
+      "en": "It's nice to meet you, Mr Smith.",
+      "vi": "Rất vui được gặp ông, ông Smith."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "nice to meet you too",
+    "vi": "tôi cũng rất vui được gặp bạn",
+    "example": "Nice to meet you too, Hoa."
+   },
+   {
+    "en": "nice to see you",
+    "vi": "rất vui được gặp lại",
+    "example": "Nice to see you again!"
+   }
+  ],
+  "usage_notes": [
+   "Chỉ dùng “Nice to meet you” khi gặp lần đầu; gặp lại người quen thì nói “Nice to see you”.",
+   "Khi chia tay sau lần gặp đầu tiên có thể nói “Nice meeting you”."
+  ],
+  "synonyms": [
+   "pleased to meet you"
+  ],
+  "related": [
+   "hello",
+   "how do you do"
+  ]
+ },
+ "no-thank-you": {
+  "ipa": {
+   "uk": "/ˌnəʊ ˈθæŋk juː/",
+   "us": "/ˌnoʊ ˈθæŋk juː/"
+  },
+  "syllables": "no thank you",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /θ/ trong “thank”: đầu lưỡi giữa hai răng, thổi hơi.",
+   "Nói nhẹ nhàng, ngữ điệu xuống để nghe lịch sự."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "dạ thôi, cảm ơn",
+    "definition": "Câu từ chối lịch sự khi được mời hoặc đề nghị điều gì.",
+    "examples": [
+     {
+      "en": "“More cake?” “No, thank you. I'm full.”",
+      "vi": "“Ăn thêm bánh nhé?” “Dạ thôi, cháu no rồi ạ.”"
+     },
+     {
+      "en": "No, thank you. I can carry it myself.",
+      "vi": "Thôi, cảm ơn. Tôi tự xách được."
+     },
+     {
+      "en": "“Do you need a bag?” “No, thank you.”",
+      "vi": "“Chị có cần túi không?” “Không, cảm ơn.”"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Thường viết “No, thank you” có dấu phẩy. Thân mật hơn: “No, thanks.”",
+   "Chỉ nói “No” khi được mời có thể nghe hơi cộc; nên thêm “thank you”."
+  ],
+  "synonyms": [
+   "no thanks"
+  ],
+  "antonyms": [
+   "yes, please"
+  ],
+  "related": [
+   "thank you",
+   "please"
+  ]
+ },
+ "number": {
+  "ipa": {
+   "uk": "/ˈnʌmbə/",
+   "us": "/ˈnʌmbər/"
+  },
+  "syllables": "num·ber",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ʌ/ ngắn như “â”: NUM-bə. Chữ “b” vẫn đọc, không nuốt mất.",
+   "Giọng Mỹ có âm /r/ cuối, giọng Anh kết thúc bằng /ə/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số, con số",
+    "definition": "Ký hiệu hoặc từ chỉ số lượng, như 1, 2, 3.",
+    "examples": [
+     {
+      "en": "Choose a number from one to ten.",
+      "vi": "Chọn một số từ 1 đến 10."
+     },
+     {
+      "en": "Seven is my lucky number.",
+      "vi": "Bảy là con số may mắn của tôi."
+     },
+     {
+      "en": "Write the numbers in words.",
+      "vi": "Hãy viết các con số bằng chữ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "số (điện thoại, nhà, phòng…)",
+    "definition": "Dãy số dùng để gọi hoặc xác định một thứ.",
+    "pattern": "phone/room/house number",
+    "examples": [
+     {
+      "en": "What's your phone number?",
+      "vi": "Số điện thoại của bạn là gì?"
+     },
+     {
+      "en": "We live at number 25, Le Loi Street.",
+      "vi": "Chúng tôi sống ở số 25 đường Lê Lợi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "số lượng",
+    "definition": "Lượng người hoặc vật (dùng với danh từ đếm được).",
+    "pattern": "a number of + N (số nhiều) · the number of + N (số nhiều) + V số ít",
+    "examples": [
+     {
+      "en": "A large number of tourists visit Hoi An.",
+      "vi": "Rất nhiều khách du lịch đến Hội An."
+     },
+     {
+      "en": "The number of students is growing.",
+      "vi": "Số lượng học sinh đang tăng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đánh số",
+    "definition": "Gán số thứ tự cho các thứ.",
+    "examples": [
+     {
+      "en": "Number the pictures from 1 to 6.",
+      "vi": "Đánh số các bức tranh từ 1 đến 6."
+     },
+     {
+      "en": "The pages are not numbered.",
+      "vi": "Các trang không được đánh số."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "numbers"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "numbered"
+   },
+   {
+    "label": "V-ing",
+    "form": "numbering"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "phone number",
+    "vi": "số điện thoại",
+    "example": "Can I have your phone number?"
+   },
+   {
+    "en": "lucky number",
+    "vi": "con số may mắn",
+    "example": "Eight is a lucky number in Vietnam."
+   },
+   {
+    "en": "a large number of",
+    "vi": "một số lượng lớn",
+    "example": "A large number of people came."
+   },
+   {
+    "en": "even/odd number",
+    "vi": "số chẵn/số lẻ",
+    "example": "Four is an even number."
+   },
+   {
+    "en": "wrong number",
+    "vi": "nhầm số",
+    "example": "Sorry, you have the wrong number."
+   }
+  ],
+  "usage_notes": [
+   "“A number of + danh từ số nhiều” đi với động từ số nhiều (A number of students are…), còn “the number of…” đi với động từ số ít (The number of students is…).",
+   "Viết tắt “No.” hoặc “#”: No. 5 = số 5."
+  ],
+  "confusables": [
+   {
+    "word": "amount",
+    "note": "lượng, dùng với danh từ không đếm được: the amount of water."
+   }
+  ],
+  "related": [
+   "count",
+   "figure",
+   "digit",
+   "amount"
+  ]
+ },
+ "nine": {
+  "ipa": {
+   "uk": "/naɪn/",
+   "us": "/naɪn/"
+  },
+  "syllables": "nine",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /n/ cuối phải rõ: /naɪn/, không đọc thành “nai”.",
+   "Chữ “e” cuối câm."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "chín",
+    "definition": "Số 9.",
+    "examples": [
+     {
+      "en": "Nine students passed the test.",
+      "vi": "Chín học sinh qua bài kiểm tra."
+     },
+     {
+      "en": "I go to bed at nine.",
+      "vi": "Tôi đi ngủ lúc chín giờ."
+     },
+     {
+      "en": "The baby is nine months old.",
+      "vi": "Em bé được chín tháng tuổi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số thứ tự",
+    "form": "ninth",
+    "ipa": "/naɪnθ/"
+   }
+  ],
+  "usage_notes": [
+   "Số đếm đứng trước danh từ số nhiều mà không cần “a”: “five books”, không nói “five book”.",
+   "Số thứ tự “ninth” bỏ chữ “e”: nine → ninth (không viết “nineth”)."
+  ],
+  "related": [
+   "ninth",
+   "nineteen",
+   "ninety"
+  ]
+ },
+ "nineteen": {
+  "ipa": {
+   "uk": "/ˌnaɪnˈtiːn/",
+   "us": "/ˌnaɪnˈtiːn/"
+  },
+  "syllables": "nine·teen",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đuôi “-teen” mang trọng âm và đọc dài /tiːn/; đừng đọc nhẹ thành “-ty” /ti/, nếu không người nghe sẽ hiểu nhầm thành số tròn chục.",
+   "Hai âm tiết nine·teen; khi đếm thì có thể nhấn âm đầu, nhưng khi đứng một mình hãy nhấn rõ “-teen”."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "mười chín",
+    "definition": "Số 19.",
+    "examples": [
+     {
+      "en": "He is nineteen and studies in Hue.",
+      "vi": "Cậu ấy mười chín tuổi, học ở Huế."
+     },
+     {
+      "en": "I was born in nineteen ninety-nine.",
+      "vi": "Tôi sinh năm 1999."
+     },
+     {
+      "en": "There are nineteen questions on the test.",
+      "vi": "Bài kiểm tra có mười chín câu hỏi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số thứ tự",
+    "form": "nineteenth",
+    "ipa": "/ˌnaɪnˈtiːnθ/"
+   }
+  ],
+  "usage_notes": [
+   "Số đếm đứng trước danh từ số nhiều mà không cần “a”: “five books”, không nói “five book”.",
+   "Từ 13 đến 19 gọi chung là “teens”; người ở độ tuổi này là “teenager”."
+  ],
+  "confusables": [
+   {
+    "word": "ninety",
+    "note": "số tròn chục, dễ nghe nhầm với nineteen."
+   }
+  ],
+  "related": [
+   "nineteenth",
+   "nine"
+  ]
+ },
+ "ninety": {
+  "ipa": {
+   "uk": "/ˈnaɪnti/",
+   "us": "/ˈnaɪnt̬i/"
+  },
+  "syllables": "nine·ty",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đuôi “-ty” đọc ngắn và nhẹ /ti/, trọng âm rơi vào âm tiết đầu; đừng kéo dài thành “-teen”.",
+   "Giọng Mỹ thường đọc chữ “t” trong đuôi “-ty” thành âm gần /d/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "chín mươi",
+    "definition": "Số 90.",
+    "examples": [
+     {
+      "en": "The old man is ninety years old.",
+      "vi": "Cụ ông chín mươi tuổi."
+     },
+     {
+      "en": "The film is ninety minutes long.",
+      "vi": "Bộ phim dài chín mươi phút."
+     },
+     {
+      "en": "Ninety percent of the room was full.",
+      "vi": "Chín mươi phần trăm phòng đã kín chỗ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số thứ tự",
+    "form": "ninetieth",
+    "ipa": "/ˈnaɪntiəθ/"
+   },
+   {
+    "label": "Danh từ (thập niên, độ tuổi)",
+    "form": "nineties"
+   }
+  ],
+  "usage_notes": [
+   "Số đếm đứng trước danh từ số nhiều mà không cần “a”: “five books”, không nói “five book”.",
+   "Số kết hợp viết có gạch nối: twenty-one, forty-five, ninety-nine.",
+   "Chính tả: “ninety” giữ chữ “e” (nine → ninety), khác “ninth” bỏ “e”."
+  ],
+  "confusables": [
+   {
+    "word": "nineteen",
+    "note": "số 19; dễ nghe nhầm với ninety."
+   }
+  ],
+  "related": [
+   "nineteen",
+   "ninetieth",
+   "nine"
+  ]
+ },
+ "neighbour": {
+  "ipa": {
+   "uk": "/ˈneɪbə/",
+   "us": "/ˈneɪbər/"
+  },
+  "syllables": "neigh·bour",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “gh” câm: NAY-bə. Âm /eɪ/ là nguyên âm đôi.",
+   "Giọng Mỹ có /r/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hàng xóm",
+    "definition": "Người sống gần hoặc cạnh nhà mình.",
+    "examples": [
+     {
+      "en": "Our neighbours are very friendly.",
+      "vi": "Hàng xóm của chúng tôi rất thân thiện."
+     },
+     {
+      "en": "My neighbour has a noisy dog.",
+      "vi": "Nhà hàng xóm có con chó rất ồn."
+     },
+     {
+      "en": "We share fruit with our neighbours.",
+      "vi": "Chúng tôi chia trái cây cho hàng xóm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người bên cạnh, nước láng giềng",
+    "definition": "Người ngồi cạnh hoặc nước có chung biên giới.",
+    "examples": [
+     {
+      "en": "Talk to your neighbour about the picture.",
+      "vi": "Hãy nói với bạn ngồi cạnh về bức tranh."
+     },
+     {
+      "en": "Laos is Vietnam's neighbour.",
+      "vi": "Lào là nước láng giềng của Việt Nam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "neighbours"
+   },
+   {
+    "label": "Chính tả Mỹ",
+    "form": "neighbor"
+   },
+   {
+    "label": "Danh từ",
+    "form": "neighbourhood (khu phố)"
+   },
+   {
+    "label": "Tính từ",
+    "form": "neighbouring"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "next-door neighbour",
+    "vi": "hàng xóm sát vách",
+    "example": "Our next-door neighbour is a doctor."
+   },
+   {
+    "en": "good neighbour",
+    "vi": "hàng xóm tốt",
+    "example": "They have always been good neighbours."
+   },
+   {
+    "en": "noisy neighbour",
+    "vi": "hàng xóm ồn ào",
+    "example": "We have noisy neighbours upstairs."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh Anh viết “neighbour”, tiếng Anh Mỹ viết “neighbor”.",
+   "“Neighbourhood” là khu phố, khu dân cư, không phải người hàng xóm."
+  ],
+  "related": [
+   "neighbourhood",
+   "next door",
+   "friend"
+  ]
+ },
+ "name": {
+  "ipa": {
+   "uk": "/neɪm/",
+   "us": "/neɪm/"
+  },
+  "syllables": "name",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eɪ/: NAYM, không đọc thành “nem” hay “nêm”.",
+   "Âm /m/ cuối khép môi rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tên",
+    "definition": "Từ dùng để gọi một người, con vật, nơi chốn hay đồ vật.",
+    "examples": [
+     {
+      "en": "What's your name?",
+      "vi": "Bạn tên là gì?"
+     },
+     {
+      "en": "My name is Lan.",
+      "vi": "Tôi tên là Lan."
+     },
+     {
+      "en": "Write your name at the top of the page.",
+      "vi": "Viết tên vào đầu trang."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đặt tên",
+    "definition": "Cho ai hoặc cái gì một cái tên.",
+    "pattern": "name sb/sth + tên · be named after sb",
+    "examples": [
+     {
+      "en": "They named the baby An.",
+      "vi": "Họ đặt tên em bé là An."
+     },
+     {
+      "en": "She was named after her grandmother.",
+      "vi": "Cô ấy được đặt theo tên bà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "names"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "named"
+   },
+   {
+    "label": "V-ing",
+    "form": "naming"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "first name",
+    "vi": "tên",
+    "example": "Her first name is Mai."
+   },
+   {
+    "en": "last name / surname",
+    "vi": "họ",
+    "example": "My last name is Tran."
+   },
+   {
+    "en": "full name",
+    "vi": "họ và tên",
+    "example": "Please write your full name."
+   },
+   {
+    "en": "call someone names",
+    "vi": "gọi tên chế giễu ai",
+    "example": "Don't call your friends names."
+   }
+  ],
+  "usage_notes": [
+   "Người Việt đặt họ trước tên, còn tiếng Anh thường đặt tên trước họ: “Minh Nguyen”. Khi điền form, “first name” là tên, “last name” là họ.",
+   "Hỏi tên lịch sự: “May I have your name, please?”"
+  ],
+  "related": [
+   "first name",
+   "surname",
+   "nickname",
+   "call"
+  ]
+ },
+ "new": {
+  "ipa": {
+   "uk": "/njuː/",
+   "us": "/nuː/"
+  },
+  "syllables": "new",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh có âm /j/ nhẹ: /njuː/ (“nhiu”); giọng Mỹ thường đọc /nuː/ (“nu”).",
+   "Đọc giống hệt “knew” (quá khứ của know)."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "mới",
+    "definition": "Vừa được làm ra, mua về hoặc mới có.",
+    "examples": [
+     {
+      "en": "I bought a new bike.",
+      "vi": "Tôi mua một chiếc xe đạp mới."
+     },
+     {
+      "en": "Happy New Year!",
+      "vi": "Chúc mừng năm mới!"
+     },
+     {
+      "en": "Is that phone new?",
+      "vi": "Điện thoại đó mới à?"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "mới (lạ, chưa quen)",
+    "definition": "Chưa từng thấy hoặc chưa từng làm; vừa mới đến.",
+    "pattern": "be new to + N",
+    "examples": [
+     {
+      "en": "She's the new teacher.",
+      "vi": "Cô ấy là giáo viên mới."
+     },
+     {
+      "en": "I'm new here.",
+      "vi": "Tôi mới đến đây."
+     },
+     {
+      "en": "Learning a new language is fun.",
+      "vi": "Học một ngôn ngữ mới thật thú vị."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "newer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "newest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "newly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "brand new",
+    "vi": "mới tinh",
+    "example": "He has a brand new car."
+   },
+   {
+    "en": "new year",
+    "vi": "năm mới",
+    "example": "What are your plans for the new year?"
+   },
+   {
+    "en": "new to",
+    "vi": "mới làm quen với",
+    "example": "I'm new to this job."
+   },
+   {
+    "en": "something new",
+    "vi": "điều gì mới",
+    "example": "Let's try something new."
+   }
+  ],
+  "usage_notes": [
+   "“new” khác “news”: news là tin tức, danh từ không đếm được.",
+   "“new” trái nghĩa với “old” khi nói đồ vật; với người trẻ thì dùng “young”."
+  ],
+  "confusables": [
+   {
+    "word": "knew",
+    "note": "quá khứ của know, đọc giống new."
+   },
+   {
+    "word": "news",
+    "note": "tin tức."
+   }
+  ],
+  "synonyms": [
+   "fresh",
+   "modern"
+  ],
+  "antonyms": [
+   "old"
+  ],
+  "related": [
+   "news",
+   "modern",
+   "young"
+  ]
+ },
+ "near": {
+  "ipa": {
+   "uk": "/nɪə/",
+   "us": "/nɪr/"
+  },
+  "syllables": "near",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ear” đọc /ɪə/ (Anh) như “nia”; giọng Mỹ /nɪr/ có /r/ uốn lưỡi."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "gần",
+    "definition": "Cách không xa.",
+    "examples": [
+     {
+      "en": "The school is very near.",
+      "vi": "Trường ở rất gần."
+     },
+     {
+      "en": "Where is the nearest bank?",
+      "vi": "Ngân hàng gần nhất ở đâu?"
+     }
+    ]
+   },
+   {
+    "pos": "preposition",
+    "vi": "gần",
+    "definition": "Ở chỗ không xa một nơi nào.",
+    "pattern": "near + nơi chốn",
+    "examples": [
+     {
+      "en": "I live near the market.",
+      "vi": "Tôi sống gần chợ."
+     },
+     {
+      "en": "Sit near me.",
+      "vi": "Ngồi gần mình đi."
+     },
+     {
+      "en": "Is there a hotel near here?",
+      "vi": "Gần đây có khách sạn không?"
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "gần, đến gần",
+    "definition": "Ở khoảng cách ngắn.",
+    "examples": [
+     {
+      "en": "Tet is getting near.",
+      "vi": "Tết sắp đến rồi."
+     },
+     {
+      "en": "Come near and look.",
+      "vi": "Lại gần mà xem."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "nearer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "nearest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "nearly (gần như)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "near here",
+    "vi": "gần đây",
+    "example": "Is there a pharmacy near here?"
+   },
+   {
+    "en": "the nearest",
+    "vi": "gần nhất",
+    "example": "Where's the nearest bus stop?"
+   },
+   {
+    "en": "in the near future",
+    "vi": "trong tương lai gần",
+    "example": "I hope to visit Japan in the near future."
+   }
+  ],
+  "usage_notes": [
+   "Giới từ “near” không cần “to” (near the park); “close to” thì có “to”.",
+   "“nearly” không phải “một cách gần” mà là “gần như”: I nearly fell."
+  ],
+  "confusables": [
+   {
+    "word": "nearly",
+    "note": "gần như, suýt."
+   },
+   {
+    "word": "close",
+    "note": "gần (close to)."
+   }
+  ],
+  "synonyms": [
+   "close"
+  ],
+  "antonyms": [
+   "far"
+  ],
+  "related": [
+   "close",
+   "far",
+   "next to"
+  ]
+ },
+ "noisy": {
+  "ipa": {
+   "uk": "/ˈnɔɪzi/",
+   "us": "/ˈnɔɪzi/"
+  },
+  "syllables": "noi·sy",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: NOI-zi. “oi” đọc /ɔɪ/ như “oi”, “s” đọc /z/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ồn ào",
+    "definition": "Có nhiều tiếng ồn hoặc gây ra tiếng ồn.",
+    "examples": [
+     {
+      "en": "The street outside is very noisy.",
+      "vi": "Con phố bên ngoài rất ồn."
+     },
+     {
+      "en": "The classroom was noisy before the teacher came.",
+      "vi": "Lớp ồn ào trước khi cô giáo vào."
+     },
+     {
+      "en": "Our neighbours are noisy.",
+      "vi": "Hàng xóm nhà tôi ồn ào lắm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "noisier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "noisiest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "noise (tiếng ồn)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "noisy street",
+    "vi": "phố ồn ào",
+    "example": "I can't sleep on this noisy street."
+   },
+   {
+    "en": "noisy neighbours",
+    "vi": "hàng xóm ồn ào",
+    "example": "We have noisy neighbours."
+   },
+   {
+    "en": "noisy city",
+    "vi": "thành phố ồn ào",
+    "example": "Hanoi is a noisy city."
+   }
+  ],
+  "usage_notes": [
+   "So sánh đổi y thành i: noisier, noisiest.",
+   "Danh từ “noise” không đếm được khi nói chung: There's too much noise."
+  ],
+  "confusables": [
+   {
+    "word": "nosy",
+    "note": "tọc mạch, đọc /ˈnəʊzi/."
+   }
+  ],
+  "synonyms": [
+   "loud"
+  ],
+  "antonyms": [
+   "quiet"
+  ],
+  "related": [
+   "noise",
+   "loud",
+   "quiet"
+  ]
+ },
+ "now": {
+  "ipa": {
+   "uk": "/naʊ/",
+   "us": "/naʊ/"
+  },
+  "syllables": "now",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ow” đọc /aʊ/ như “ao”: NAO. Không đọc “nâu” hay “nô”.",
+   "Phân biệt với “know” /nəʊ/ (biết)."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "bây giờ, ngay lúc này",
+    "definition": "Ở thời điểm hiện tại.",
+    "examples": [
+     {
+      "en": "Where are you now?",
+      "vi": "Bây giờ bạn ở đâu?"
+     },
+     {
+      "en": "I'm busy now. Call me later.",
+      "vi": "Giờ tôi đang bận. Gọi lại sau nhé."
+     },
+     {
+      "en": "He lives in Hanoi now.",
+      "vi": "Giờ anh ấy sống ở Hà Nội."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "ngay lập tức",
+    "definition": "Ngay, không chờ đợi.",
+    "examples": [
+     {
+      "en": "Do it now!",
+      "vi": "Làm ngay đi!"
+     },
+     {
+      "en": "We need to leave now.",
+      "vi": "Chúng ta phải đi ngay."
+     }
+    ]
+   },
+   {
+    "pos": "exclamation",
+    "vi": "nào, thôi nào",
+    "definition": "Dùng để thu hút sự chú ý hoặc chuyển ý.",
+    "examples": [
+     {
+      "en": "Now, let's start the lesson.",
+      "vi": "Nào, chúng ta bắt đầu bài học."
+     },
+     {
+      "en": "Now, listen to me.",
+      "vi": "Nào, nghe tôi nói đây."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "right now",
+    "vi": "ngay bây giờ",
+    "example": "I can't talk right now."
+   },
+   {
+    "en": "from now on",
+    "vi": "từ giờ trở đi",
+    "example": "From now on, I'll study harder."
+   },
+   {
+    "en": "by now",
+    "vi": "đến giờ này",
+    "example": "He should be home by now."
+   },
+   {
+    "en": "for now",
+    "vi": "tạm thời",
+    "example": "That's all for now."
+   }
+  ],
+  "usage_notes": [
+   "“now” thường đi với thì hiện tại tiếp diễn: I'm eating now.",
+   "“right now” nhấn mạnh hơn “now”."
+  ],
+  "confusables": [
+   {
+    "word": "know",
+    "note": "biết, đọc /nəʊ/."
+   },
+   {
+    "word": "new",
+    "note": "mới."
+   }
+  ],
+  "synonyms": [
+   "at the moment",
+   "currently"
+  ],
+  "antonyms": [
+   "then"
+  ],
+  "related": [
+   "today",
+   "moment",
+   "later"
+  ]
+ },
+ "night": {
+  "ipa": {
+   "uk": "/naɪt/",
+   "us": "/naɪt/"
+  },
+  "syllables": "night",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“gh” câm: night đọc /naɪt/ như “nai-t”, giống “knight”. Âm /t/ cuối phải có."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ban đêm",
+    "definition": "Khoảng thời gian trời tối, thường là lúc ngủ.",
+    "examples": [
+     {
+      "en": "I can't sleep at night.",
+      "vi": "Ban đêm tôi không ngủ được."
+     },
+     {
+      "en": "Owls hunt at night.",
+      "vi": "Cú săn mồi vào ban đêm."
+     },
+     {
+      "en": "Hanoi is beautiful at night.",
+      "vi": "Hà Nội về đêm rất đẹp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "buổi tối",
+    "definition": "Buổi tối, nhất là khi có sự kiện.",
+    "examples": [
+     {
+      "en": "Did you enjoy last night's party?",
+      "vi": "Bữa tiệc tối qua bạn có vui không?"
+     },
+     {
+      "en": "Friday night is movie night.",
+      "vi": "Tối thứ Sáu là tối xem phim."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nights"
+   },
+   {
+    "label": "Tính từ/Trạng từ",
+    "form": "nightly (hằng đêm)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at night",
+    "vi": "vào ban đêm",
+    "example": "It's cool at night."
+   },
+   {
+    "en": "last night",
+    "vi": "tối qua",
+    "example": "I went to bed late last night."
+   },
+   {
+    "en": "good night",
+    "vi": "chúc ngủ ngon",
+    "example": "Good night, sleep well."
+   },
+   {
+    "en": "night market",
+    "vi": "chợ đêm",
+    "example": "Let's go to the night market."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “at night”, không nói “in the night” cho nghĩa chung chung.",
+   "“Good night” chỉ dùng để chào tạm biệt hoặc trước khi đi ngủ."
+  ],
+  "confusables": [
+   {
+    "word": "knight",
+    "note": "hiệp sĩ; đọc giống night."
+   }
+  ],
+  "antonyms": [
+   "day"
+  ],
+  "related": [
+   "evening",
+   "dark",
+   "midnight",
+   "tonight"
+  ]
+ },
+ "november": {
+  "ipa": {
+   "uk": "/nəʊˈvembə/",
+   "us": "/noʊˈvembər/"
+  },
+  "syllables": "No·vem·ber",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: nâu-VEM-bơ.",
+   "Âm đầu “No-” là nguyên âm đôi /əʊ/ hoặc /oʊ/, không đọc thành “nô” ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng Mười Một",
+    "definition": "Tháng thứ mười một trong năm, sau tháng Mười.",
+    "pattern": "in November · on November + ngày",
+    "examples": [
+     {
+      "en": "Teachers' Day in Vietnam is on November 20th.",
+      "vi": "Ngày Nhà giáo Việt Nam là 20 tháng Mười Một."
+     },
+     {
+      "en": "It gets cold in the north in November.",
+      "vi": "Miền Bắc trở lạnh vào tháng Mười Một."
+     },
+     {
+      "en": "Our exam is in mid-November.",
+      "vi": "Kỳ thi của chúng tôi vào giữa tháng Mười Một."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in November",
+    "vi": "vào tháng Mười Một",
+    "example": "The rainy season ends in November in the south."
+   },
+   {
+    "en": "mid-November",
+    "vi": "giữa tháng Mười Một"
+   },
+   {
+    "en": "last November",
+    "vi": "tháng Mười Một năm ngoái"
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết hoa. Viết tắt: Nov.",
+   "Không thêm “the” trước tên tháng: nói “in November”, không nói “in the November”."
+  ],
+  "related": [
+   "October",
+   "December",
+   "month",
+   "autumn"
+  ]
+ },
+ "next-week": {
+  "ipa": {
+   "uk": "/ˌnekst ˈwiːk/",
+   "us": "/ˌnekst ˈwiːk/"
+  },
+  "syllables": "next week",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“next” kết thúc bằng cụm /kst/; khi nói nhanh /t/ thường bị nuốt: “neks week”.",
+   "Âm /iː/ trong “week” dài, khác “wick” /ɪ/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "tuần sau, tuần tới",
+    "definition": "Tuần ngay sau tuần hiện tại.",
+    "examples": [
+     {
+      "en": "See you next week!",
+      "vi": "Hẹn gặp bạn tuần sau!"
+     },
+     {
+      "en": "We will have an exam next week.",
+      "vi": "Tuần sau chúng tôi có bài thi."
+     },
+     {
+      "en": "My cousin is getting married next week.",
+      "vi": "Tuần tới anh họ tôi cưới."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "until next week",
+    "vi": "đến tuần sau",
+    "example": "The shop is closed until next week."
+   },
+   {
+    "en": "the week after next",
+    "vi": "tuần sau nữa",
+    "example": "The results come out the week after next."
+   },
+   {
+    "en": "next week's lesson",
+    "vi": "bài học tuần sau"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng giới từ: nói “next week”, không nói “in next week”.",
+   "Thường đi với “will”, “be going to” hoặc hiện tại tiếp diễn cho kế hoạch: I'm flying to Hue next week."
+  ],
+  "antonyms": [
+   "last week"
+  ],
+  "related": [
+   "this week",
+   "tomorrow",
+   "week"
+  ]
+ },
+ "nose": {
+  "ipa": {
+   "uk": "/nəʊz/",
+   "us": "/noʊz/"
+  },
+  "syllables": "nose",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /əʊ/ (Anh) hoặc /oʊ/ (Mỹ): “nâu-z”, không đọc “nốt” hay “nô”.",
+   "Chữ “s” đọc /z/, chữ “e” cuối câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mũi",
+    "definition": "Bộ phận ở giữa mặt dùng để thở và ngửi.",
+    "examples": [
+     {
+      "en": "I have a runny nose.",
+      "vi": "Tôi bị sổ mũi."
+     },
+     {
+      "en": "Breathe in through your nose.",
+      "vi": "Hít vào bằng mũi."
+     },
+     {
+      "en": "The baby has a small nose.",
+      "vi": "Em bé có cái mũi nhỏ xíu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "noses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "runny nose",
+    "vi": "sổ mũi, chảy nước mũi",
+    "example": "Take this medicine for your runny nose."
+   },
+   {
+    "en": "blow your nose",
+    "vi": "hỉ mũi",
+    "example": "Here's a tissue. Blow your nose."
+   },
+   {
+    "en": "blocked/stuffy nose",
+    "vi": "nghẹt mũi",
+    "example": "I can't sleep with a blocked nose."
+   },
+   {
+    "en": "pick your nose",
+    "vi": "ngoáy mũi"
+   }
+  ],
+  "usage_notes": [
+   "“Sổ mũi” là “a runny nose”, “nghẹt mũi” là “a blocked nose” (Anh) hoặc “a stuffy nose” (Mỹ).",
+   "Nhớ dùng mạo từ: “I have a runny nose”, không nói “I have runny nose”."
+  ],
+  "confusables": [
+   {
+    "word": "knows",
+    "note": "biết (ngôi 3 số ít); đọc giống “nose”."
+   }
+  ],
+  "related": [
+   "face",
+   "mouth",
+   "smell",
+   "breathe",
+   "sneeze"
+  ]
+ },
+ "neck": {
+  "ipa": {
+   "uk": "/nek/",
+   "us": "/nek/"
+  },
+  "syllables": "neck",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /e/ ngắn, kết thúc /k/ dứt khoát: NEK. Không đọc “néc” có thanh sắc kéo dài.",
+   "Đừng nhầm với “next” /nekst/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cổ",
+    "definition": "Phần cơ thể nối đầu với vai.",
+    "examples": [
+     {
+      "en": "Giraffes have very long necks.",
+      "vi": "Hươu cao cổ có cổ rất dài."
+     },
+     {
+      "en": "I have a pain in my neck.",
+      "vi": "Tôi bị đau cổ."
+     },
+     {
+      "en": "She wore a scarf around her neck.",
+      "vi": "Cô ấy quàng khăn quanh cổ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cổ áo; cổ (chai)",
+    "definition": "Phần áo quanh cổ hoặc phần hẹp ở đầu chai.",
+    "examples": [
+     {
+      "en": "This shirt has a round neck.",
+      "vi": "Áo này cổ tròn."
+     },
+     {
+      "en": "Hold the bottle by the neck.",
+      "vi": "Cầm chai ở phần cổ chai."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "necks"
+   },
+   {
+    "label": "Danh từ",
+    "form": "necklace",
+    "ipa": "/ˈnekləs/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "stiff neck",
+    "vi": "cứng cổ, vẹo cổ",
+    "example": "I woke up with a stiff neck."
+   },
+   {
+    "en": "neck pain",
+    "vi": "đau cổ"
+   },
+   {
+    "en": "V-neck / round neck",
+    "vi": "cổ chữ V / cổ tròn (áo)"
+   },
+   {
+    "en": "around your neck",
+    "vi": "quanh cổ"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a pain in the neck",
+    "vi": "người/việc phiền phức",
+    "example": "This traffic is a pain in the neck."
+   },
+   {
+    "en": "neck and neck",
+    "vi": "ngang ngửa nhau",
+    "example": "The two teams were neck and neck."
+   }
+  ],
+  "usage_notes": [
+   "“Cổ” trong “cổ tay” không phải “neck” mà là “wrist”; “cổ chân” là “ankle”.",
+   "“a pain in the neck” là thành ngữ thân mật, không phải bị đau cổ thật."
+  ],
+  "confusables": [
+   {
+    "word": "wrist",
+    "note": "cổ tay."
+   },
+   {
+    "word": "throat",
+    "note": "cổ họng, phần bên trong cổ."
+   }
+  ],
+  "related": [
+   "head",
+   "shoulder",
+   "throat",
+   "necklace",
+   "scarf"
+  ]
+ },
+ "nervous": {
+  "ipa": {
+   "uk": "/ˈnɜːvəs/",
+   "us": "/ˈnɜːrvəs/"
+  },
+  "syllables": "ner·vous",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: NƠƠ-vơs. Âm /ɜː/ dài; “-ous” đọc /əs/ nhẹ.",
+   "Âm /v/ rung, đừng đọc thành “nớt-bớt”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "hồi hộp, lo lắng",
+    "definition": "Lo lắng, căng thẳng trước một việc sắp diễn ra.",
+    "pattern": "be nervous about + N/V-ing",
+    "examples": [
+     {
+      "en": "I always get nervous before exams.",
+      "vi": "Tôi luôn hồi hộp trước kỳ thi."
+     },
+     {
+      "en": "She was nervous about her first day at work.",
+      "vi": "Cô ấy lo lắng về ngày đầu đi làm."
+     },
+     {
+      "en": "Speaking in public makes me nervous.",
+      "vi": "Nói trước đám đông làm tôi run."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "dễ lo âu, nhút nhát",
+    "definition": "Hay lo sợ, dễ giật mình (tính cách).",
+    "examples": [
+     {
+      "en": "Our dog is very nervous around strangers.",
+      "vi": "Con chó nhà tôi rất sợ người lạ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(thuộc) thần kinh",
+    "definition": "Liên quan đến hệ thần kinh.",
+    "examples": [
+     {
+      "en": "The nervous system controls the body.",
+      "vi": "Hệ thần kinh điều khiển cơ thể."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "nervously"
+   },
+   {
+    "label": "Danh từ",
+    "form": "nervousness"
+   },
+   {
+    "label": "Danh từ",
+    "form": "nerve"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get/feel nervous",
+    "vi": "thấy hồi hộp"
+   },
+   {
+    "en": "nervous about",
+    "vi": "lo lắng về"
+   },
+   {
+    "en": "a nervous smile",
+    "vi": "nụ cười gượng"
+   },
+   {
+    "en": "nervous system",
+    "vi": "hệ thần kinh"
+   },
+   {
+    "en": "nervous breakdown",
+    "vi": "suy sụp thần kinh"
+   }
+  ],
+  "usage_notes": [
+   "“nervous” không có nghĩa “nổi nóng” như nhiều người nghĩ; nó là “hồi hộp, lo”.",
+   "“butterflies in my stomach” là cách nói hình ảnh cho cảm giác “nervous”."
+  ],
+  "synonyms": [
+   "anxious",
+   "worried",
+   "tense"
+  ],
+  "antonyms": [
+   "calm",
+   "relaxed",
+   "confident"
+  ],
+  "related": [
+   "stressed",
+   "worried",
+   "shy",
+   "scared"
+  ]
+ },
+ "noodles": {
+  "ipa": {
+   "uk": "/ˈnuːdlz/",
+   "us": "/ˈnuːdlz/"
+  },
+  "syllables": "noo·dles",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: NUU-đlz. /uː/ dài; âm cuối /dlz/: lưỡi chạm lợi cho /d/ rồi /l/, kết thúc /z/.",
+   "Đừng đọc thành “nu-đồ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mì, bún, miến, phở (sợi)",
+    "definition": "Sợi làm từ bột mì, bột gạo…, nấu với nước dùng hoặc xào.",
+    "examples": [
+     {
+      "en": "I love beef noodle soup.",
+      "vi": "Tôi rất thích phở bò."
+     },
+     {
+      "en": "Instant noodles are cheap and quick.",
+      "vi": "Mì gói rẻ và nhanh."
+     },
+     {
+      "en": "We had fried noodles for dinner.",
+      "vi": "Tối nay chúng tôi ăn mì xào."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "noodle"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "instant noodles",
+    "vi": "mì ăn liền, mì gói"
+   },
+   {
+    "en": "noodle soup",
+    "vi": "món nước có sợi (phở, bún…)"
+   },
+   {
+    "en": "fried noodles",
+    "vi": "mì xào"
+   },
+   {
+    "en": "rice noodles",
+    "vi": "bánh phở, bún"
+   },
+   {
+    "en": "a bowl of noodles",
+    "vi": "một bát mì/phở"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều “noodles”. Khi làm tính từ thì dùng số ít: noodle soup, noodle shop.",
+   "Tiếng Anh không có từ riêng cho phở, bún, miến; thường giữ tên gốc: pho, bun, mien."
+  ],
+  "related": [
+   "rice",
+   "soup",
+   "pho",
+   "chopsticks",
+   "bowl"
+  ]
+ },
+ "nut": {
+  "ipa": {
+   "uk": "/nʌt/",
+   "us": "/nʌt/"
+  },
+  "syllables": "nut",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ʌ/ ngắn giống “ă”: NĂT; không đọc “nút”.",
+   "Âm /t/ cuối dứt khoát nhưng nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt (có vỏ cứng), quả hạch",
+    "definition": "Quả có vỏ cứng, bên trong là nhân ăn được như hạt điều, hạt óc chó.",
+    "pattern": "a bag of nuts · be allergic to nuts",
+    "examples": [
+     {
+      "en": "Cashew nuts are grown in Binh Phuoc.",
+      "vi": "Hạt điều được trồng ở Bình Phước."
+     },
+     {
+      "en": "I eat a handful of nuts every day.",
+      "vi": "Mỗi ngày tôi ăn một nắm hạt."
+     },
+     {
+      "en": "Some people are allergic to nuts.",
+      "vi": "Một số người bị dị ứng với các loại hạt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đai ốc, con tán",
+    "definition": "Miếng kim loại có lỗ ren, vặn vào bu lông để giữ chặt.",
+    "pattern": "nuts and bolts",
+    "examples": [
+     {
+      "en": "Tighten the nut with a spanner.",
+      "vi": "Vặn chặt đai ốc bằng cờ lê."
+     },
+     {
+      "en": "One nut fell off my bike.",
+      "vi": "Một con ốc bị rơi khỏi xe đạp của tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người mê, người cuồng (thân mật)",
+    "definition": "Người rất say mê một thứ gì đó.",
+    "pattern": "a + N + nut",
+    "examples": [
+     {
+      "en": "My brother is a football nut.",
+      "vi": "Anh tôi là một người cuồng bóng đá."
+     },
+     {
+      "en": "She's a real health nut.",
+      "vi": "Cô ấy cực kỳ chú trọng sức khỏe."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nuts"
+   },
+   {
+    "label": "Tính từ",
+    "form": "nutty"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cashew nuts",
+    "vi": "hạt điều"
+   },
+   {
+    "en": "mixed nuts",
+    "vi": "hạt tổng hợp"
+   },
+   {
+    "en": "nut allergy",
+    "vi": "dị ứng hạt",
+    "example": "Does anyone have a nut allergy?"
+   },
+   {
+    "en": "nuts and bolts",
+    "vi": "những chi tiết cơ bản"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a hard nut to crack",
+    "vi": "vấn đề khó giải quyết, người khó thuyết phục",
+    "example": "This maths problem is a hard nut to crack."
+   },
+   {
+    "en": "go nuts",
+    "vi": "phát điên, cực kỳ phấn khích",
+    "example": "The fans went nuts when we scored."
+   }
+  ],
+  "usage_notes": [
+   "Khi nói chung về các loại hạt, dùng số nhiều: I like nuts.",
+   "Đậu phộng (peanut) về mặt thực vật là đậu, nhưng trong ăn uống vẫn hay được xếp chung với nuts."
+  ],
+  "confusables": [
+   {
+    "word": "not",
+    "note": "không /nɒt/; nguyên âm khác."
+   },
+   {
+    "word": "seed",
+    "note": "hạt giống, hạt nhỏ (hạt bí, hạt hướng dương)."
+   }
+  ],
+  "related": [
+   "peanut",
+   "cashew",
+   "almond",
+   "walnut",
+   "seed"
+  ]
+ },
+ "necklace": {
+  "ipa": {
+   "uk": "/ˈnekləs/",
+   "us": "/ˈnekləs/"
+  },
+  "syllables": "neck·lace",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: NEK-lơs; âm sau là /ləs/ nhẹ, không đọc “néc-lây-xơ”.",
+   "Âm /k/ cuối “neck” nối liền /l/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vòng cổ, dây chuyền",
+    "definition": "Dây hoặc chuỗi đeo quanh cổ để trang sức.",
+    "pattern": "wear a necklace",
+    "examples": [
+     {
+      "en": "She's wearing a pearl necklace.",
+      "vi": "Cô ấy đeo một chuỗi vòng ngọc trai."
+     },
+     {
+      "en": "My mum gave me a gold necklace.",
+      "vi": "Mẹ tặng tôi một sợi dây chuyền vàng."
+     },
+     {
+      "en": "This necklace is handmade.",
+      "vi": "Chiếc vòng cổ này được làm thủ công."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "necklaces"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "gold necklace",
+    "vi": "dây chuyền vàng"
+   },
+   {
+    "en": "pearl necklace",
+    "vi": "vòng ngọc trai"
+   },
+   {
+    "en": "silver necklace",
+    "vi": "dây chuyền bạc"
+   },
+   {
+    "en": "wear a necklace",
+    "vi": "đeo vòng cổ"
+   }
+  ],
+  "usage_notes": [
+   "Mặt dây chuyền là “pendant”; dây chuyền mảnh thường gọi là “chain”.",
+   "Vòng tay là “bracelet”, không phải necklace."
+  ],
+  "confusables": [
+   {
+    "word": "necktie",
+    "note": "cà vạt."
+   },
+   {
+    "word": "bracelet",
+    "note": "vòng tay."
+   }
+  ],
+  "related": [
+   "ring",
+   "bracelet",
+   "earring",
+   "jewellery"
+  ]
+ },
+ "nature": {
+  "ipa": {
+   "uk": "/ˈneɪtʃə(r)/",
+   "us": "/ˈneɪtʃər/"
+  },
+  "syllables": "na·ture",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /ˈneɪtʃə/: NÊI-chơ, “t” trước “ure” đọc thành /tʃ/.",
+   "Trọng âm âm tiết đầu; không đọc “na-tu-rơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thiên nhiên, tự nhiên",
+    "definition": "Thế giới cây cỏ, động vật, núi sông… không do con người tạo ra.",
+    "pattern": "in nature · protect nature",
+    "examples": [
+     {
+      "en": "I love being close to nature.",
+      "vi": "Tôi thích được gần gũi với thiên nhiên."
+     },
+     {
+      "en": "Ha Long Bay is a wonder of nature.",
+      "vi": "Vịnh Hạ Long là một kỳ quan thiên nhiên."
+     },
+     {
+      "en": "We should protect nature for our children.",
+      "vi": "Chúng ta nên bảo vệ thiên nhiên cho con cháu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bản chất, tính cách",
+    "definition": "Tính chất cơ bản của một người hay sự vật.",
+    "pattern": "by nature · in somebody's nature",
+    "examples": [
+     {
+      "en": "It's not in her nature to lie.",
+      "vi": "Nói dối không phải bản tính của cô ấy."
+     },
+     {
+      "en": "He has a kind nature.",
+      "vi": "Anh ấy có bản tính tốt bụng."
+     },
+     {
+      "en": "Children are curious by nature.",
+      "vi": "Trẻ con vốn tò mò."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "loại, kiểu",
+    "definition": "Đặc điểm, loại của một việc (văn trang trọng).",
+    "pattern": "the nature of + N",
+    "examples": [
+     {
+      "en": "What is the nature of the problem?",
+      "vi": "Vấn đề thuộc loại gì?"
+     },
+     {
+      "en": "Her job is of a technical nature.",
+      "vi": "Công việc của cô ấy mang tính kỹ thuật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "natural",
+    "ipa": "/ˈnætʃrəl/"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "naturally"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "human nature",
+    "vi": "bản chất con người",
+    "example": "It's human nature to want praise."
+   },
+   {
+    "en": "nature reserve",
+    "vi": "khu bảo tồn thiên nhiên"
+   },
+   {
+    "en": "by nature",
+    "vi": "vốn dĩ, bẩm sinh"
+   },
+   {
+    "en": "Mother Nature",
+    "vi": "Mẹ Thiên nhiên"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "second nature",
+    "vi": "thói quen như bản năng",
+    "example": "After a month, typing became second nature."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “thiên nhiên” không dùng “the”: protect nature, không nói “protect the nature”.",
+   "Tính từ “natural” đọc khác hẳn: /ˈnætʃrəl/ (NE-chrồ)."
+  ],
+  "confusables": [
+   {
+    "word": "natural",
+    "note": "(tính từ) tự nhiên; nguyên âm đầu là /æ/."
+   }
+  ],
+  "related": [
+   "environment",
+   "wildlife",
+   "natural",
+   "earth"
+  ]
+ }
+}

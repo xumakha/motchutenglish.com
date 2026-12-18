@@ -153,8 +153,35 @@
         });
         return button;
     };
+    /* "Mục tiêu & kỹ năng" của mỗi chặng: bấm thì mở một cửa sổ nhỏ (không bung dài trang). */
+    const goalDialog = el('dialog', { className: 'rm-dialog rm-goal-dialog' });
+    goalDialog.setAttribute('aria-labelledby', 'rm-goal-title');
+    document.body.append(goalDialog);
+    goalDialog.addEventListener('click', (event) => { if (event.target === goalDialog) goalDialog.close(); });
+    const openGoals = (section) => {
+        const goal = section.querySelector(':scope > p:not(.rounded)');
+        const skills = goal ? section.querySelector(':scope > p:not(.rounded) ~ .wrap') : null;
+        const chips = skills ? [...skills.children].map((chip) => el('span', { className: 'rm-goal-chip' }, [
+            chip.querySelector('img') ? el('img', { src: chip.querySelector('img').getAttribute('src'), alt: '', width: 18, height: 18 }) : null,
+            chip.textContent.trim(),
+        ])) : [];
+        goalDialog.replaceChildren(el('div', { className: 'rm-dialog-body' }, [
+            el('div', { className: 'rm-dialog-head' }, [
+                el('h3', { id: 'rm-goal-title', className: 'rm-title', textContent: section.querySelector(':scope > h2')?.textContent.trim() || 'Mục tiêu' }),
+                el('button', { type: 'button', className: 'rm-dialog-close', ariaLabel: 'Đóng', textContent: '✕', onclick: () => goalDialog.close() }),
+            ]),
+            goal ? el('p', { className: 'rm-goal-label', textContent: '🎯 Mục tiêu' }) : null,
+            goal ? el('p', { className: 'rm-goal-text', textContent: goal.textContent.trim().replace(/^Đích đến của bạn là tự làm được việc sau\.\s*/, '') }) : null,
+            chips.length ? el('p', { className: 'rm-goal-label', textContent: '🧩 Kỹ năng luyện trong chặng' }) : null,
+            chips.length ? el('div', { className: 'rm-goal-chips' }, chips) : null,
+        ]));
+        goalDialog.showModal();
+    };
     for (const { section } of info) {
-        section.querySelector(':scope > h2')?.after(disclosure(section, 'Mục tiêu & kỹ năng'));
+        const button = el('button', { type: 'button', className: 'rm-disclosure rm-goal-btn', textContent: 'Mục tiêu & kỹ năng' });
+        button.setAttribute('aria-haspopup', 'dialog');
+        button.addEventListener('click', () => openGoals(section));
+        section.querySelector(':scope > h2')?.after(button);
     }
 
     const icon = (stage, size = 28) => stage.icon ? el('img', { src: stage.icon, alt: '', width: size, height: size }) : null;

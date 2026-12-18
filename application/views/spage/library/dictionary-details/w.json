@@ -1,0 +1,3299 @@
+{
+ "well-done": {
+  "ipa": {
+   "uk": "/ˌwel ˈdʌn/",
+   "us": "/ˌwel ˈdʌn/"
+  },
+  "syllables": "well done",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“Done” đọc /dʌn/ giống “dân” ngắn, không đọc thành “đôn” hay “đơn”.",
+   "Âm /l/ cuối “well” phải chạm lưỡi lên lợi trên."
+  ],
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "giỏi lắm, làm tốt lắm",
+    "definition": "Lời khen khi ai làm tốt việc gì.",
+    "examples": [
+     {
+      "en": "Well done, Nam! You got ten points.",
+      "vi": "Giỏi lắm Nam! Em được 10 điểm."
+     },
+     {
+      "en": "Well done on finishing the race.",
+      "vi": "Giỏi lắm, bạn đã về đích."
+     },
+     {
+      "en": "Well done, everyone. Great work today.",
+      "vi": "Cả lớp làm tốt lắm. Hôm nay rất giỏi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chín kỹ (thịt)",
+    "definition": "Nói về thịt được nấu chín hoàn toàn; viết là “well-done”.",
+    "examples": [
+     {
+      "en": "I'd like my steak well-done, please.",
+      "vi": "Cho tôi bít tết chín kỹ nhé."
+     },
+     {
+      "en": "The beef is well-done.",
+      "vi": "Thịt bò này chín kỹ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "well done on",
+    "vi": "giỏi lắm vì đã…",
+    "example": "Well done on your test results."
+   }
+  ],
+  "usage_notes": [
+   "Hay dùng để khen trẻ em, học sinh hoặc đồng nghiệp; người lớn khen nhau cũng được.",
+   "Khi gọi món bít tết: rare (tái), medium (vừa), well-done (chín kỹ)."
+  ],
+  "synonyms": [
+   "good job",
+   "great job"
+  ],
+  "related": [
+   "congratulations",
+   "excellent"
+  ]
+ },
+ "where-are-you-from": {
+  "ipa": {
+   "uk": "/weər ɑː juː frɒm/",
+   "us": "/wer ɑːr juː frʌm/"
+  },
+  "syllables": "where are you from",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Khi nói tự nhiên, “are” đọc yếu thành /ə/: “where-ə-you-FROM”, nhấn vào “from”.",
+   "“Where” bắt đầu bằng /w/ tròn môi, không đọc thành “oe” hay “que”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bạn đến từ đâu",
+    "definition": "Câu hỏi về quê quán hoặc quốc tịch của ai đó.",
+    "examples": [
+     {
+      "en": "“Where are you from?” “I'm from Vietnam.”",
+      "vi": "“Bạn đến từ đâu?” “Mình đến từ Việt Nam.”"
+     },
+     {
+      "en": "Where are you from in Vietnam?",
+      "vi": "Bạn ở đâu tại Việt Nam?"
+     },
+     {
+      "en": "Where are your parents from?",
+      "vi": "Bố mẹ bạn quê ở đâu?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trả lời: “I'm from + nơi chốn” hoặc “I come from…”. Không nói “I'm come from”.",
+   "Giới từ “from” đặt ở cuối câu hỏi; không bỏ “from”."
+  ],
+  "related": [
+   "country",
+   "nationality",
+   "hometown"
+  ]
+ },
+ "woman": {
+  "ipa": {
+   "uk": "/ˈwʊmən/",
+   "us": "/ˈwʊmən/"
+  },
+  "syllables": "wom·an",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“Woman” đọc /ˈwʊmən/ (WUU-mən); “women” đọc /ˈwɪmɪn/ (WI-min): khác ở nguyên âm đầu.",
+   "Chữ “o” trong “woman” đọc /ʊ/, không đọc thành “ô”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người phụ nữ",
+    "definition": "Người nữ trưởng thành.",
+    "examples": [
+     {
+      "en": "A woman asked me for directions.",
+      "vi": "Một người phụ nữ hỏi đường tôi."
+     },
+     {
+      "en": "My grandmother is a strong woman.",
+      "vi": "Bà tôi là người phụ nữ mạnh mẽ."
+     },
+     {
+      "en": "Many women work in this factory.",
+      "vi": "Nhiều phụ nữ làm việc ở nhà máy này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "women",
+    "ipa": "/ˈwɪmɪn/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "womanly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "young woman",
+    "vi": "cô gái trẻ",
+    "example": "A young woman sat next to me."
+   },
+   {
+    "en": "old woman",
+    "vi": "bà cụ",
+    "example": "An old woman sells flowers at the market."
+   },
+   {
+    "en": "business woman",
+    "vi": "nữ doanh nhân",
+    "example": "Her mother is a business woman."
+   },
+   {
+    "en": "Women's Day",
+    "vi": "Ngày Phụ nữ",
+    "example": "We give flowers on Women's Day."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều là “women”: chữ viết chỉ đổi “a” thành “e” nhưng âm đầu đổi từ /ʊ/ sang /ɪ/.",
+   "“Lady” lịch sự hơn “woman” khi nói trực tiếp về ai đó có mặt."
+  ],
+  "confusables": [
+   {
+    "word": "women",
+    "note": "số nhiều của woman; đọc /ˈwɪmɪn/."
+   }
+  ],
+  "synonyms": [
+   "lady"
+  ],
+  "antonyms": [
+   "man"
+  ],
+  "related": [
+   "girl",
+   "lady",
+   "female"
+  ]
+ },
+ "work": {
+  "ipa": {
+   "uk": "/wɜːk/",
+   "us": "/wɝːk/"
+  },
+  "syllables": "work",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /wɜːk/ với âm /ɜː/ như “ơ” dài, không tròn môi; đừng đọc giống “walk” /wɔːk/.",
+   "Âm /k/ cuối dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "làm việc",
+    "definition": "Làm một công việc, thường để kiếm tiền.",
+    "pattern": "work as + nghề · work for + công ty · work in/at + nơi",
+    "examples": [
+     {
+      "en": "My father works in a hospital.",
+      "vi": "Bố tôi làm việc ở bệnh viện."
+     },
+     {
+      "en": "I work from Monday to Friday.",
+      "vi": "Tôi làm việc từ thứ Hai đến thứ Sáu."
+     },
+     {
+      "en": "She works as a nurse.",
+      "vi": "Cô ấy làm y tá."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "hoạt động, có hiệu quả",
+    "definition": "Máy móc chạy tốt, hoặc cách làm có kết quả.",
+    "examples": [
+     {
+      "en": "My phone doesn't work.",
+      "vi": "Điện thoại của tôi không chạy."
+     },
+     {
+      "en": "This medicine really works.",
+      "vi": "Thuốc này thật sự có tác dụng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "công việc, việc làm",
+    "definition": "Việc làm hoặc nơi làm việc (không đếm được).",
+    "examples": [
+     {
+      "en": "I go to work by motorbike.",
+      "vi": "Tôi đi làm bằng xe máy."
+     },
+     {
+      "en": "I have a lot of work today.",
+      "vi": "Hôm nay tôi có nhiều việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "worked",
+    "ipa": "/wɜːkt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "worked",
+    "ipa": "/wɜːkt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "working"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "works"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "worker"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to work",
+    "vi": "đi làm",
+    "example": "I go to work at eight."
+   },
+   {
+    "en": "work hard",
+    "vi": "làm việc chăm chỉ",
+    "example": "She works hard every day."
+   },
+   {
+    "en": "at work",
+    "vi": "ở chỗ làm",
+    "example": "Dad is at work now."
+   },
+   {
+    "en": "work out",
+    "vi": "tập thể dục; tìm ra",
+    "example": "I work out at the gym."
+   },
+   {
+    "en": "homework",
+    "vi": "bài tập về nhà",
+    "example": "Have you done your homework?"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ “work” không đếm được: “a lot of work”, không nói “a work” hay “works” (với nghĩa công việc). Muốn đếm thì dùng “a job”.",
+   "“Go to work” không có “the”."
+  ],
+  "confusables": [
+   {
+    "word": "walk",
+    "note": "đi bộ; đọc /wɔːk/."
+   },
+   {
+    "word": "job",
+    "note": "công việc cụ thể, đếm được."
+   }
+  ],
+  "related": [
+   "job",
+   "worker",
+   "office",
+   "career"
+  ]
+ },
+ "wait": {
+  "ipa": {
+   "uk": "/weɪt/",
+   "us": "/weɪt/"
+  },
+  "syllables": "wait",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eɪ/: WAYT, không đọc thành “wết” hay “quết”.",
+   "Âm /t/ cuối nhẹ. Đọc giống hệt “weight” (cân nặng)."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "chờ, đợi",
+    "definition": "Ở lại cho đến khi ai đến hoặc việc gì xảy ra.",
+    "pattern": "wait for + sb/sth · wait to V",
+    "examples": [
+     {
+      "en": "Wait for me!",
+      "vi": "Đợi tôi với!"
+     },
+     {
+      "en": "We waited for the bus for twenty minutes.",
+      "vi": "Chúng tôi đợi xe buýt hai mươi phút."
+     },
+     {
+      "en": "Please wait here.",
+      "vi": "Vui lòng đợi ở đây."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự chờ đợi",
+    "definition": "Khoảng thời gian chờ.",
+    "examples": [
+     {
+      "en": "It was a long wait.",
+      "vi": "Đó là một lần chờ đợi lâu."
+     },
+     {
+      "en": "There's a two-hour wait at the clinic.",
+      "vi": "Ở phòng khám phải chờ hai tiếng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "waited",
+    "ipa": "/ˈweɪtɪd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "waited",
+    "ipa": "/ˈweɪtɪd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "waiting"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "waits"
+   },
+   {
+    "label": "Danh từ (người phục vụ)",
+    "form": "waiter / waitress"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wait for",
+    "vi": "chờ ai/cái gì",
+    "example": "I'm waiting for my mum."
+   },
+   {
+    "en": "wait a minute",
+    "vi": "chờ một chút",
+    "example": "Wait a minute, I'm coming."
+   },
+   {
+    "en": "can't wait",
+    "vi": "nóng lòng",
+    "example": "I can't wait to see you!"
+   },
+   {
+    "en": "waiting room",
+    "vi": "phòng chờ",
+    "example": "Please sit in the waiting room."
+   }
+  ],
+  "usage_notes": [
+   "Có tân ngữ thì cần “for”: “wait for the bus”, không nói “wait the bus”.",
+   "“I can't wait” nghĩa là rất mong chờ, không phải “không thể chờ”."
+  ],
+  "confusables": [
+   {
+    "word": "weight",
+    "note": "cân nặng; phát âm giống “wait”."
+   }
+  ],
+  "related": [
+   "waiter",
+   "patience",
+   "stay"
+  ]
+ },
+ "write": {
+  "ipa": {
+   "uk": "/raɪt/",
+   "us": "/raɪt/"
+  },
+  "syllables": "write",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “w” câm: đọc /raɪt/ giống hệt “right”.",
+   "Âm /r/ cuộn lưỡi, không rung như “r” tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "viết",
+    "definition": "Tạo chữ, câu trên giấy hoặc màn hình.",
+    "examples": [
+     {
+      "en": "Write your name here.",
+      "vi": "Viết tên vào đây."
+     },
+     {
+      "en": "My little sister is learning to write.",
+      "vi": "Em gái tôi đang tập viết."
+     },
+     {
+      "en": "I write in my diary every night.",
+      "vi": "Tối nào tôi cũng viết nhật ký."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "viết (thư, sách, bài hát)",
+    "definition": "Sáng tác hoặc viết cho ai.",
+    "pattern": "write to sb · write sb a letter",
+    "examples": [
+     {
+      "en": "He wrote a letter to his grandma.",
+      "vi": "Cậu ấy viết thư cho bà."
+     },
+     {
+      "en": "Who wrote this song?",
+      "vi": "Ai đã viết bài hát này?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "wrote",
+    "ipa": "/rəʊt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "written",
+    "ipa": "/ˈrɪtn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "writing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "writes"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "writer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "write down",
+    "vi": "ghi lại",
+    "example": "Write down the new words."
+   },
+   {
+    "en": "write a letter",
+    "vi": "viết thư",
+    "example": "I wrote a letter to my pen friend."
+   },
+   {
+    "en": "write an email",
+    "vi": "viết email",
+    "example": "Please write an email to the manager."
+   },
+   {
+    "en": "in writing",
+    "vi": "bằng văn bản",
+    "example": "Please send your answer in writing."
+   }
+  ],
+  "usage_notes": [
+   "Quá khứ phân từ “written” có hai chữ “t”; V-ing “writing” chỉ có một “t”.",
+   "Dễ nhầm chính tả với “right” vì phát âm giống nhau."
+  ],
+  "confusables": [
+   {
+    "word": "right",
+    "note": "đúng, bên phải; phát âm giống “write”."
+   }
+  ],
+  "related": [
+   "read",
+   "writer",
+   "pen",
+   "letter"
+  ]
+ },
+ "win": {
+  "ipa": {
+   "uk": "/wɪn/",
+   "us": "/wɪn/"
+  },
+  "syllables": "win",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /w/ đầu: tròn môi rồi mở ra, không đọc “uyn”. Âm /ɪ/ ngắn, /n/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thắng",
+    "definition": "Đứng đầu trong cuộc thi, trận đấu, hoặc đạt được giải.",
+    "examples": [
+     {
+      "en": "Our team won the match.",
+      "vi": "Đội chúng tôi thắng trận."
+     },
+     {
+      "en": "Who do you think will win?",
+      "vi": "Bạn nghĩ ai sẽ thắng?"
+     },
+     {
+      "en": "She won first prize.",
+      "vi": "Cô ấy đoạt giải nhất."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chiến thắng",
+    "definition": "Một lần thắng.",
+    "examples": [
+     {
+      "en": "It was a big win for Vietnam.",
+      "vi": "Đó là chiến thắng lớn của Việt Nam."
+     },
+     {
+      "en": "The team has three wins this season.",
+      "vi": "Đội có ba trận thắng mùa này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "won",
+    "ipa": "/wʌn/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "won",
+    "ipa": "/wʌn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "winning"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "wins"
+   },
+   {
+    "label": "Danh từ",
+    "form": "winner (người thắng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "win a game",
+    "vi": "thắng một trận",
+    "example": "We won the game 3–1."
+   },
+   {
+    "en": "win a prize",
+    "vi": "đoạt giải",
+    "example": "He won a prize for his drawing."
+   },
+   {
+    "en": "win a competition",
+    "vi": "thắng cuộc thi",
+    "example": "She won the singing competition."
+   },
+   {
+    "en": "win the lottery",
+    "vi": "trúng xổ số",
+    "example": "Imagine winning the lottery!"
+   }
+  ],
+  "usage_notes": [
+   "“win” đi với trận đấu, giải thưởng (win a match, win a prize); thắng đối thủ thì dùng “beat”: We beat Thailand.",
+   "Quá khứ “won” đọc /wʌn/, giống “one”."
+  ],
+  "confusables": [
+   {
+    "word": "beat",
+    "note": "đánh bại (đối thủ)."
+   },
+   {
+    "word": "won",
+    "note": "quá khứ của win, đọc giống “one”."
+   }
+  ],
+  "synonyms": [
+   "beat"
+  ],
+  "antonyms": [
+   "lose"
+  ],
+  "related": [
+   "prize",
+   "winner",
+   "match"
+  ]
+ },
+ "wash": {
+  "ipa": {
+   "uk": "/wɒʃ/",
+   "us": "/wɑːʃ/"
+  },
+  "syllables": "wash",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm cuối /ʃ/ giống “s” nặng, môi hơi chu ra: WOSH. Đừng đọc thành “oát”.",
+   "Giọng Anh /wɒʃ/ (o ngắn), giọng Mỹ /wɑːʃ/ (a dài)."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "rửa, giặt",
+    "definition": "Làm sạch bằng nước, thường có xà phòng.",
+    "examples": [
+     {
+      "en": "Wash your hands before eating.",
+      "vi": "Rửa tay trước khi ăn nhé."
+     },
+     {
+      "en": "I wash my clothes on Sundays.",
+      "vi": "Tôi giặt quần áo vào Chủ nhật."
+     },
+     {
+      "en": "Can you wash the dishes?",
+      "vi": "Con rửa bát được không?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự rửa, sự giặt",
+    "definition": "Một lần rửa hoặc giặt.",
+    "examples": [
+     {
+      "en": "The car needs a wash.",
+      "vi": "Xe cần được rửa rồi."
+     },
+     {
+      "en": "Give your face a quick wash.",
+      "vi": "Rửa mặt nhanh đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "washed",
+    "ipa": "/wɒʃt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "washing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "washes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wash your hands",
+    "vi": "rửa tay",
+    "example": "Always wash your hands."
+   },
+   {
+    "en": "wash the dishes",
+    "vi": "rửa bát",
+    "example": "It's my turn to wash the dishes."
+   },
+   {
+    "en": "wash your hair",
+    "vi": "gội đầu",
+    "example": "I wash my hair every day."
+   },
+   {
+    "en": "washing machine",
+    "vi": "máy giặt",
+    "example": "Put the clothes in the washing machine."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh dùng chung “wash” cho rửa tay, rửa bát, gội đầu, giặt đồ; tiếng Việt thì dùng nhiều từ khác nhau.",
+   "Ngôi 3 số ít thêm -es: washes /ˈwɒʃɪz/."
+  ],
+  "confusables": [
+   {
+    "word": "watch",
+    "note": "xem; phát âm gần giống nhưng cuối là /tʃ/."
+   }
+  ],
+  "synonyms": [
+   "clean",
+   "rinse"
+  ],
+  "related": [
+   "soap",
+   "water",
+   "clean",
+   "laundry"
+  ]
+ },
+ "wear": {
+  "ipa": {
+   "uk": "/weə/",
+   "us": "/wer/"
+  },
+  "syllables": "wear",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ear” trong từ này đọc /eə/ (Anh) giống “where”, không đọc /ɪə/ như “ear”.",
+   "Giọng Mỹ: /wer/ với /r/ uốn lưỡi ở cuối."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "mặc, đội, đeo",
+    "definition": "Có quần áo, mũ, kính, trang sức trên người.",
+    "examples": [
+     {
+      "en": "She is wearing a red áo dài.",
+      "vi": "Cô ấy đang mặc áo dài đỏ."
+     },
+     {
+      "en": "Wear a helmet when you ride.",
+      "vi": "Đội mũ bảo hiểm khi đi xe."
+     },
+     {
+      "en": "He wears glasses.",
+      "vi": "Anh ấy đeo kính."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "để (tóc), trang điểm",
+    "definition": "Có kiểu tóc, hoặc dùng son phấn, nước hoa.",
+    "examples": [
+     {
+      "en": "She wears her hair long.",
+      "vi": "Cô ấy để tóc dài."
+     },
+     {
+      "en": "I don't wear makeup to school.",
+      "vi": "Tôi không trang điểm khi đến trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "wore",
+    "ipa": "/wɔː/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "worn",
+    "ipa": "/wɔːn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "wearing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "wears"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear a uniform",
+    "vi": "mặc đồng phục",
+    "example": "We wear a uniform on Mondays."
+   },
+   {
+    "en": "wear a helmet",
+    "vi": "đội mũ bảo hiểm",
+    "example": "Always wear a helmet."
+   },
+   {
+    "en": "wear glasses",
+    "vi": "đeo kính",
+    "example": "My dad wears glasses for reading."
+   },
+   {
+    "en": "wear a mask",
+    "vi": "đeo khẩu trang",
+    "example": "Please wear a mask here."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Việt có mặc/đội/đeo/đi, tiếng Anh chỉ cần “wear” cho trạng thái đang có trên người.",
+   "“wear” là trạng thái đang mặc; hành động mặc vào là “put on”."
+  ],
+  "confusables": [
+   {
+    "word": "put on",
+    "note": "mặc vào (hành động)."
+   },
+   {
+    "word": "where",
+    "note": "ở đâu; phát âm giống “wear”."
+   }
+  ],
+  "synonyms": [
+   "have on"
+  ],
+  "antonyms": [
+   "take off"
+  ],
+  "related": [
+   "clothes",
+   "put on",
+   "dress"
+  ]
+ },
+ "warm": {
+  "ipa": {
+   "uk": "/wɔːm/",
+   "us": "/wɔːrm/"
+  },
+  "syllables": "warm",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ar” sau “w” đọc /ɔː/ như “o” dài: WOM, không đọc “wam”.",
+   "Giọng Mỹ: /wɔːrm/ có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ấm áp",
+    "definition": "Hơi nóng một cách dễ chịu.",
+    "examples": [
+     {
+      "en": "It's warm in Saigon all year.",
+      "vi": "Sài Gòn ấm áp quanh năm."
+     },
+     {
+      "en": "Drink some warm water.",
+      "vi": "Uống chút nước ấm đi."
+     },
+     {
+      "en": "This jacket keeps me warm.",
+      "vi": "Cái áo khoác này giữ ấm cho tôi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nồng hậu, thân thiện",
+    "definition": "Thể hiện tình cảm, thân thiện.",
+    "examples": [
+     {
+      "en": "They gave us a warm welcome.",
+      "vi": "Họ đón tiếp chúng tôi nồng hậu."
+     },
+     {
+      "en": "She has a warm smile.",
+      "vi": "Cô ấy có nụ cười ấm áp."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm ấm, hâm nóng",
+    "definition": "Làm cho ấm lên.",
+    "pattern": "warm up",
+    "examples": [
+     {
+      "en": "Warm the soup before eating.",
+      "vi": "Hâm nóng canh trước khi ăn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "warmer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "warmest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "warmth (sự ấm áp)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "keep warm",
+    "vi": "giữ ấm",
+    "example": "Wear a scarf to keep warm."
+   },
+   {
+    "en": "warm welcome",
+    "vi": "sự đón tiếp nồng hậu",
+    "example": "Thank you for the warm welcome."
+   },
+   {
+    "en": "warm up",
+    "vi": "khởi động; hâm nóng",
+    "example": "Let's warm up before running."
+   },
+   {
+    "en": "warm clothes",
+    "vi": "quần áo ấm",
+    "example": "Bring warm clothes to Sa Pa."
+   }
+  ],
+  "usage_notes": [
+   "“warm” dễ chịu hơn “hot”. Trời 35 độ là “hot”, không phải “warm”.",
+   "“warm up” trong thể thao là khởi động."
+  ],
+  "confusables": [
+   {
+    "word": "worm",
+    "note": "con sâu; phát âm /wɜːm/."
+   }
+  ],
+  "antonyms": [
+   "cool",
+   "cold"
+  ],
+  "related": [
+   "hot",
+   "cool",
+   "heat"
+  ]
+ },
+ "wrong": {
+  "ipa": {
+   "uk": "/rɒŋ/",
+   "us": "/rɔːŋ/"
+  },
+  "syllables": "wrong",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “w” câm: wrong đọc /rɒŋ/ (Anh), /rɔːŋ/ (Mỹ). Cuối /ŋ/ như “ng”, không có /ɡ/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "sai",
+    "definition": "Không đúng, không chính xác.",
+    "examples": [
+     {
+      "en": "Sorry, wrong number.",
+      "vi": "Xin lỗi, nhầm số rồi."
+     },
+     {
+      "en": "Your answer is wrong.",
+      "vi": "Câu trả lời của bạn sai."
+     },
+     {
+      "en": "We took the wrong bus.",
+      "vi": "Chúng tôi lên nhầm xe buýt."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "có vấn đề, trục trặc",
+    "definition": "Không ổn, có chuyện xảy ra.",
+    "pattern": "something is wrong with + N",
+    "examples": [
+     {
+      "en": "What's wrong?",
+      "vi": "Có chuyện gì vậy?"
+     },
+     {
+      "en": "Something is wrong with my phone.",
+      "vi": "Điện thoại của tôi có vấn đề."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "sai, nhầm",
+    "definition": "Theo cách không đúng.",
+    "examples": [
+     {
+      "en": "I spelled your name wrong.",
+      "vi": "Tôi viết sai tên bạn rồi."
+     },
+     {
+      "en": "Don't get me wrong.",
+      "vi": "Đừng hiểu lầm ý tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "wrongly"
+   },
+   {
+    "label": "Danh từ",
+    "form": "wrong (điều sai trái)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wrong answer",
+    "vi": "câu trả lời sai",
+    "example": "That's the wrong answer."
+   },
+   {
+    "en": "go wrong",
+    "vi": "trục trặc, hỏng",
+    "example": "Everything went wrong today."
+   },
+   {
+    "en": "what's wrong",
+    "vi": "có chuyện gì vậy",
+    "example": "You look sad. What's wrong?"
+   },
+   {
+    "en": "wrong number",
+    "vi": "nhầm số",
+    "example": "I think you have the wrong number."
+   }
+  ],
+  "usage_notes": [
+   "Hỏi han khi ai đó buồn: “What's wrong?” hoặc “Is anything wrong?”",
+   "“wrong” thường đi với “the”: the wrong bus, the wrong way."
+  ],
+  "confusables": [
+   {
+    "word": "long",
+    "note": "dài; khác âm đầu."
+   }
+  ],
+  "synonyms": [
+   "incorrect"
+  ],
+  "antonyms": [
+   "right",
+   "correct"
+  ],
+  "related": [
+   "mistake",
+   "right",
+   "error"
+  ]
+ },
+ "weak": {
+  "ipa": {
+   "uk": "/wiːk/",
+   "us": "/wiːk/"
+  },
+  "syllables": "weak",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“ea” đọc /iː/ dài, cuối /k/: WIIK. Đọc giống hệt “week” (tuần)."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "yếu",
+    "definition": "Không có nhiều sức lực.",
+    "examples": [
+     {
+      "en": "I feel weak after the flu.",
+      "vi": "Tôi thấy yếu sau khi bị cúm."
+     },
+     {
+      "en": "The old dog is very weak.",
+      "vi": "Con chó già rất yếu."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "kém, yếu (về môn gì)",
+    "definition": "Không giỏi một việc.",
+    "pattern": "be weak at/in + N",
+    "examples": [
+     {
+      "en": "I'm weak at grammar.",
+      "vi": "Tôi yếu ngữ pháp."
+     },
+     {
+      "en": "Maths is my weak subject.",
+      "vi": "Toán là môn yếu của tôi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "loãng, nhạt",
+    "definition": "Không đậm (đồ uống).",
+    "examples": [
+     {
+      "en": "This tea is too weak.",
+      "vi": "Trà này nhạt quá."
+     },
+     {
+      "en": "The Wi-Fi signal is weak here.",
+      "vi": "Sóng Wi-Fi ở đây yếu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "weaker"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "weakest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "weakness (điểm yếu)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "feel weak",
+    "vi": "thấy mệt, yếu",
+    "example": "She felt weak and dizzy."
+   },
+   {
+    "en": "weak signal",
+    "vi": "sóng yếu",
+    "example": "The phone signal is weak in the mountains."
+   },
+   {
+    "en": "weak point",
+    "vi": "điểm yếu",
+    "example": "Speaking is my weak point."
+   }
+  ],
+  "usage_notes": [
+   "“weak” và “week” đọc giống nhau; dựa vào ngữ cảnh để phân biệt.",
+   "Nói ai đó yếu môn gì: “weak at/in maths”."
+  ],
+  "confusables": [
+   {
+    "word": "week",
+    "note": "tuần; đọc giống weak."
+   }
+  ],
+  "synonyms": [
+   "feeble"
+  ],
+  "antonyms": [
+   "strong"
+  ],
+  "related": [
+   "strong",
+   "tired",
+   "sick"
+  ]
+ },
+ "wet": {
+  "ipa": {
+   "uk": "/wet/",
+   "us": "/wet/"
+  },
+  "syllables": "wet",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /w/ đầu tròn môi, /e/ ngắn, cuối /t/: WET. Đừng đọc “oét”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ướt, ẩm ướt",
+    "definition": "Dính nước hoặc chất lỏng.",
+    "examples": [
+     {
+      "en": "My shoes are wet.",
+      "vi": "Giày tôi bị ướt."
+     },
+     {
+      "en": "I got wet in the rain.",
+      "vi": "Tôi bị ướt vì mưa."
+     },
+     {
+      "en": "Be careful, the floor is wet.",
+      "vi": "Cẩn thận, sàn nhà ướt."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "mưa nhiều",
+    "definition": "Có mưa (thời tiết).",
+    "examples": [
+     {
+      "en": "It's the wet season in Saigon.",
+      "vi": "Đang là mùa mưa ở Sài Gòn."
+     },
+     {
+      "en": "We had a wet weekend.",
+      "vi": "Cuối tuần trời mưa suốt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "wetter"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "wettest"
+   },
+   {
+    "label": "Động từ",
+    "form": "wet (làm ướt)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get wet",
+    "vi": "bị ướt",
+    "example": "Take an umbrella or you'll get wet."
+   },
+   {
+    "en": "wet season",
+    "vi": "mùa mưa",
+    "example": "The wet season starts in May."
+   },
+   {
+    "en": "wet paint",
+    "vi": "sơn còn ướt",
+    "example": "Don't touch, wet paint!"
+   },
+   {
+    "en": "soaking wet",
+    "vi": "ướt sũng",
+    "example": "I came home soaking wet."
+   }
+  ],
+  "usage_notes": [
+   "So sánh gấp đôi “t”: wetter, wettest.",
+   "Miền Nam có hai mùa: “wet season” (mùa mưa) và “dry season” (mùa khô)."
+  ],
+  "confusables": [
+   {
+    "word": "damp",
+    "note": "ẩm (hơi ướt)."
+   },
+   {
+    "word": "vet",
+    "note": "bác sĩ thú y."
+   }
+  ],
+  "synonyms": [
+   "damp",
+   "soaked"
+  ],
+  "antonyms": [
+   "dry"
+  ],
+  "related": [
+   "rain",
+   "water",
+   "dry"
+  ]
+ },
+ "wide": {
+  "ipa": {
+   "uk": "/waɪd/",
+   "us": "/waɪd/"
+  },
+  "syllables": "wide",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm /aɪ/ như “ai”, cuối /d/: WAID. Khác “white” /waɪt/ có âm cuối /t/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "rộng",
+    "definition": "Có khoảng cách lớn từ bên này sang bên kia.",
+    "examples": [
+     {
+      "en": "The road is very wide.",
+      "vi": "Con đường rất rộng."
+     },
+     {
+      "en": "The river is 200 metres wide.",
+      "vi": "Con sông rộng 200 mét."
+     },
+     {
+      "en": "She gave a wide smile.",
+      "vi": "Cô ấy cười thật tươi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "đa dạng, nhiều",
+    "definition": "Có nhiều loại khác nhau.",
+    "examples": [
+     {
+      "en": "The shop has a wide choice of shoes.",
+      "vi": "Cửa hàng có nhiều mẫu giày."
+     },
+     {
+      "en": "We sell a wide range of products.",
+      "vi": "Chúng tôi bán nhiều loại sản phẩm."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "rộng, hết cỡ",
+    "definition": "Mở hết mức.",
+    "examples": [
+     {
+      "en": "Open your mouth wide.",
+      "vi": "Há miệng to ra."
+     },
+     {
+      "en": "The door was wide open.",
+      "vi": "Cánh cửa mở toang."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "wider"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "widest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "width (chiều rộng)"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "widely"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wide road",
+    "vi": "đường rộng",
+    "example": "They built a wide road to the airport."
+   },
+   {
+    "en": "wide range",
+    "vi": "nhiều loại",
+    "example": "There's a wide range of food."
+   },
+   {
+    "en": "wide open",
+    "vi": "mở toang",
+    "example": "Leave the window wide open."
+   },
+   {
+    "en": "wide awake",
+    "vi": "tỉnh táo hẳn",
+    "example": "I was wide awake at 3 a.m."
+   }
+  ],
+  "usage_notes": [
+   "“wide” thường dùng cho đường, sông, cửa (chiều ngang); “big/large” dùng cho phòng, nhà (diện tích).",
+   "Rộng bao nhiêu: “How wide is it?” – “It's 5 metres wide.”"
+  ],
+  "confusables": [
+   {
+    "word": "broad",
+    "note": "rộng (hay dùng cho vai, phạm vi)."
+   }
+  ],
+  "synonyms": [
+   "broad"
+  ],
+  "antonyms": [
+   "narrow"
+  ],
+  "related": [
+   "width",
+   "narrow",
+   "large"
+  ]
+ },
+ "week": {
+  "ipa": {
+   "uk": "/wiːk/",
+   "us": "/wiːk/"
+  },
+  "syllables": "week",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ee” là /iː/ dài, cuối /k/: WIIK. Đọc giống hệt “weak” (yếu)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tuần",
+    "definition": "Khoảng thời gian bảy ngày.",
+    "examples": [
+     {
+      "en": "I go swimming twice a week.",
+      "vi": "Tôi đi bơi hai lần một tuần."
+     },
+     {
+      "en": "See you next week!",
+      "vi": "Hẹn gặp tuần sau!"
+     },
+     {
+      "en": "We stayed in Phu Quoc for a week.",
+      "vi": "Chúng tôi ở Phú Quốc một tuần."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ngày trong tuần (ngày làm việc)",
+    "definition": "Thứ Hai đến thứ Sáu, khác với cuối tuần.",
+    "examples": [
+     {
+      "en": "I don't go out during the week.",
+      "vi": "Trong tuần tôi không đi chơi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "weeks"
+   },
+   {
+    "label": "Tính từ/Trạng từ",
+    "form": "weekly (hằng tuần)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "next week",
+    "vi": "tuần sau",
+    "example": "We have a test next week."
+   },
+   {
+    "en": "last week",
+    "vi": "tuần trước",
+    "example": "I visited my grandparents last week."
+   },
+   {
+    "en": "this week",
+    "vi": "tuần này",
+    "example": "I'm busy this week."
+   },
+   {
+    "en": "once a week",
+    "vi": "một lần một tuần",
+    "example": "I call my mum once a week."
+   }
+  ],
+  "usage_notes": [
+   "Không dùng giới từ trước “next/last/this week”: I'll see you next week, không nói “in next week”.",
+   "“weekday” là ngày thường (thứ Hai–thứ Sáu); “weekend” là cuối tuần."
+  ],
+  "confusables": [
+   {
+    "word": "weak",
+    "note": "yếu; đọc giống week."
+   }
+  ],
+  "related": [
+   "day",
+   "month",
+   "weekend",
+   "weekly"
+  ]
+ },
+ "weekend": {
+  "ipa": {
+   "uk": "/ˌwiːkˈend/",
+   "us": "/ˈwiːkend/"
+  },
+  "syllables": "week·end",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh thường nhấn âm sau: week-END; giọng Mỹ nhấn âm đầu: WEEK-end.",
+   "Nối âm /k/ với “end”: “wi-kend”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cuối tuần",
+    "definition": "Thứ Bảy và Chủ nhật.",
+    "examples": [
+     {
+      "en": "What did you do at the weekend?",
+      "vi": "Cuối tuần bạn đã làm gì?"
+     },
+     {
+      "en": "We go to the countryside every weekend.",
+      "vi": "Cuối tuần nào chúng tôi cũng về quê."
+     },
+     {
+      "en": "Have a nice weekend!",
+      "vi": "Chúc cuối tuần vui vẻ!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "weekends"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at the weekend",
+    "vi": "vào cuối tuần (Anh)",
+    "example": "I relax at the weekend."
+   },
+   {
+    "en": "on the weekend",
+    "vi": "vào cuối tuần (Mỹ)",
+    "example": "I sleep late on the weekend."
+   },
+   {
+    "en": "this weekend",
+    "vi": "cuối tuần này",
+    "example": "Are you busy this weekend?"
+   },
+   {
+    "en": "long weekend",
+    "vi": "kỳ nghỉ cuối tuần dài",
+    "example": "We have a long weekend in September."
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh nói “at the weekend”, Anh – Mỹ nói “on the weekend”; cả hai đều đúng.",
+   "Lời chào cuối tuần: “Have a nice weekend!” hoặc “Have a good one!”"
+  ],
+  "confusables": [
+   {
+    "word": "weekday",
+    "note": "ngày thường (thứ Hai–thứ Sáu)."
+   }
+  ],
+  "antonyms": [
+   "weekday"
+  ],
+  "related": [
+   "week",
+   "saturday",
+   "sunday",
+   "holiday"
+  ]
+ },
+ "wednesday": {
+  "ipa": {
+   "uk": "/ˈwenzdeɪ/",
+   "us": "/ˈwenzdeɪ/"
+  },
+  "syllables": "Wednes·day",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “d” đầu tiên câm: đọc WENZ-day (hai âm tiết), không đọc “wét-nét-đây”.",
+   "Mẹo nhớ cách viết: đọc tách “Wed-nes-day” trong đầu khi viết."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thứ Tư",
+    "definition": "Ngày sau thứ Ba và trước thứ Năm.",
+    "examples": [
+     {
+      "en": "My birthday is on Wednesday.",
+      "vi": "Sinh nhật tôi vào thứ Tư."
+     },
+     {
+      "en": "We don't have school on Wednesday afternoon.",
+      "vi": "Chiều thứ Tư chúng tôi được nghỉ học."
+     },
+     {
+      "en": "Is the museum open on Wednesdays?",
+      "vi": "Bảo tàng có mở cửa vào thứ Tư không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Wednesdays"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "Wed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on Wednesday",
+    "vi": "vào thứ Tư",
+    "example": "The test is on Wednesday."
+   },
+   {
+    "en": "Wednesday evening",
+    "vi": "tối thứ Tư",
+    "example": "I play badminton on Wednesday evening."
+   },
+   {
+    "en": "next Wednesday",
+    "vi": "thứ Tư tuần sau",
+    "example": "Let's meet next Wednesday."
+   }
+  ],
+  "usage_notes": [
+   "Đây là từ hay bị viết sai chính tả nhất trong các thứ: nhớ “Wed-nes-day”.",
+   "Viết hoa chữ cái đầu."
+  ],
+  "confusables": [
+   {
+    "word": "weekday",
+    "note": "ngày thường trong tuần."
+   }
+  ],
+  "related": [
+   "tuesday",
+   "thursday",
+   "week"
+  ]
+ },
+ "winter": {
+  "ipa": {
+   "uk": "/ˈwɪntə/",
+   "us": "/ˈwɪntər/"
+  },
+  "syllables": "win·ter",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /w/ tròn môi rồi mở ra, không đọc thành “vin”. Nhấn âm đầu: UYN-tơ.",
+   "Giọng Mỹ hay đọc /t/ sau /n/ rất nhẹ, nghe như “win-ner”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mùa đông",
+    "definition": "Mùa lạnh nhất trong năm, sau mùa thu.",
+    "examples": [
+     {
+      "en": "It's cold in Hanoi in winter.",
+      "vi": "Hà Nội lạnh vào mùa đông."
+     },
+     {
+      "en": "Do you need a coat in winter?",
+      "vi": "Mùa đông bạn có cần áo khoác không?"
+     },
+     {
+      "en": "It snowed in Sa Pa last winter.",
+      "vi": "Mùa đông năm ngoái Sa Pa có tuyết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "winters"
+   },
+   {
+    "label": "Tính từ",
+    "form": "wintry"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in (the) winter",
+    "vi": "vào mùa đông"
+   },
+   {
+    "en": "winter coat/clothes",
+    "vi": "áo khoác/quần áo mùa đông",
+    "example": "I bought a new winter coat."
+   },
+   {
+    "en": "a cold winter",
+    "vi": "một mùa đông lạnh",
+    "example": "It was a very cold winter."
+   },
+   {
+    "en": "winter holiday",
+    "vi": "kỳ nghỉ đông"
+   }
+  ],
+  "usage_notes": [
+   "Tên mùa không viết hoa: winter, không viết “Winter” giữa câu.",
+   "Miền Nam Việt Nam không có mùa đông thật sự; có thể nói “the dry season” thay thế."
+  ],
+  "antonyms": [
+   "summer"
+  ],
+  "related": [
+   "autumn",
+   "spring",
+   "cold",
+   "snow",
+   "season"
+  ]
+ },
+ "weight": {
+  "ipa": {
+   "uk": "/weɪt/",
+   "us": "/weɪt/"
+  },
+  "syllables": "weight",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc giống hệt “wait” /weɪt/: “gh” câm hoàn toàn.",
+   "Âm đầu /w/ tròn môi, đừng đọc “vây”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cân nặng, trọng lượng",
+    "definition": "Độ nặng của người hoặc vật.",
+    "examples": [
+     {
+      "en": "What's your weight?",
+      "vi": "Bạn nặng bao nhiêu cân?"
+     },
+     {
+      "en": "I want to lose weight before summer.",
+      "vi": "Tôi muốn giảm cân trước mùa hè."
+     },
+     {
+      "en": "The weight of the box is ten kilos.",
+      "vi": "Cái thùng nặng mười ký."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quả tạ; vật nặng",
+    "definition": "Vật nặng dùng để tập luyện hoặc để đè, nâng.",
+    "examples": [
+     {
+      "en": "He lifts weights at the gym.",
+      "vi": "Anh ấy tập tạ ở phòng gym."
+     },
+     {
+      "en": "Don't carry heavy weights after surgery.",
+      "vi": "Đừng mang vật nặng sau khi mổ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sức nặng, tầm quan trọng",
+    "definition": "Mức độ quan trọng, ảnh hưởng của ý kiến.",
+    "examples": [
+     {
+      "en": "Her opinion carries a lot of weight.",
+      "vi": "Ý kiến của cô ấy có sức nặng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "weigh",
+    "ipa": "/weɪ/"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "weights"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lose weight",
+    "vi": "giảm cân",
+    "example": "She lost five kilos."
+   },
+   {
+    "en": "gain/put on weight",
+    "vi": "tăng cân",
+    "example": "I put on weight during Tet."
+   },
+   {
+    "en": "lift weights",
+    "vi": "tập tạ"
+   },
+   {
+    "en": "ideal weight",
+    "vi": "cân nặng lý tưởng"
+   },
+   {
+    "en": "weight loss",
+    "vi": "sự giảm cân"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ là “weight”, động từ là “weigh”: How much do you weigh? = What's your weight?",
+   "Hỏi cân nặng người lạ có thể bị coi là bất lịch sự ở phương Tây."
+  ],
+  "confusables": [
+   {
+    "word": "wait",
+    "note": "chờ đợi; đọc giống “weight”."
+   },
+   {
+    "word": "weigh",
+    "note": "động từ: cân, nặng bao nhiêu."
+   }
+  ],
+  "related": [
+   "height",
+   "heavy",
+   "kilo",
+   "diet",
+   "fat"
+  ]
+ },
+ "worried": {
+  "ipa": {
+   "uk": "/ˈwʌrid/",
+   "us": "/ˈwɜːrid/"
+  },
+  "syllables": "wor·ried",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Giọng Anh: /ˈwʌrid/ “UĂ-rid”; giọng Mỹ: /ˈwɜːrid/. Đuôi “-ed” chỉ đọc /d/.",
+   "Đừng đọc “wo-ri-ét”; chỉ có hai âm tiết."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "lo lắng",
+    "definition": "Cảm thấy không yên vì nghĩ điều xấu có thể xảy ra.",
+    "pattern": "be worried about + N/V-ing · be worried (that)…",
+    "examples": [
+     {
+      "en": "I'm worried about my exam.",
+      "vi": "Tôi lo về kỳ thi."
+     },
+     {
+      "en": "Mum was worried because I came home late.",
+      "vi": "Mẹ lo vì tôi về nhà muộn."
+     },
+     {
+      "en": "Don't look so worried. Everything is fine.",
+      "vi": "Đừng lo lắng thế. Mọi chuyện ổn mà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "worry"
+   },
+   {
+    "label": "Tính từ",
+    "form": "worrying (đáng lo)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "worried about",
+    "vi": "lo về",
+    "example": "She's worried about her son."
+   },
+   {
+    "en": "really/very worried",
+    "vi": "rất lo"
+   },
+   {
+    "en": "worried sick",
+    "vi": "lo phát ốm",
+    "example": "We were worried sick about you."
+   },
+   {
+    "en": "a worried look",
+    "vi": "vẻ mặt lo lắng"
+   }
+  ],
+  "usage_notes": [
+   "“be worried” (tính từ) và “worry” (động từ) cùng nghĩa: I'm worried = I worry. “Don't worry” dùng động từ.",
+   "Dùng “about”, không dùng “for” trong đa số trường hợp: worried about the test."
+  ],
+  "synonyms": [
+   "anxious",
+   "nervous",
+   "concerned"
+  ],
+  "antonyms": [
+   "calm",
+   "relaxed"
+  ],
+  "related": [
+   "worry",
+   "stressed",
+   "nervous",
+   "scared"
+  ]
+ },
+ "window": {
+  "ipa": {
+   "uk": "/ˈwɪndəʊ/",
+   "us": "/ˈwɪndoʊ/"
+  },
+  "syllables": "win·dow",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: WIN-đâu. Âm /w/ tròn môi, không đọc “uyn”.",
+   "Âm cuối là nguyên âm đôi /əʊ/ hay /oʊ/, không đọc “đô” cụt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cửa sổ",
+    "definition": "Khoảng mở trên tường hoặc xe, thường có kính, để lấy ánh sáng và không khí.",
+    "pattern": "open/close the window · by/at the window",
+    "examples": [
+     {
+      "en": "Can you open the window? It's hot.",
+      "vi": "Bạn mở cửa sổ được không? Nóng quá."
+     },
+     {
+      "en": "The cat is sitting by the window.",
+      "vi": "Con mèo đang ngồi bên cửa sổ."
+     },
+     {
+      "en": "A ball broke the kitchen window.",
+      "vi": "Một quả bóng làm vỡ cửa sổ bếp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cửa sổ (trên máy tính)",
+    "definition": "Khung hiển thị một chương trình trên màn hình.",
+    "pattern": "in a new window",
+    "examples": [
+     {
+      "en": "Close that window and open a new one.",
+      "vi": "Đóng cửa sổ đó lại và mở một cửa sổ mới."
+     },
+     {
+      "en": "The video opened in a new window.",
+      "vi": "Video mở ra trong một cửa sổ mới."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khoảng thời gian (thuận lợi)",
+    "definition": "Một khoảng thời gian ngắn để làm việc gì.",
+    "examples": [
+     {
+      "en": "We have a small window to finish this.",
+      "vi": "Chúng ta chỉ có ít thời gian để làm xong việc này."
+     },
+     {
+      "en": "There's a two-hour window for delivery.",
+      "vi": "Khung giờ giao hàng kéo dài hai tiếng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "windows"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "open the window",
+    "vi": "mở cửa sổ"
+   },
+   {
+    "en": "look out of the window",
+    "vi": "nhìn ra ngoài cửa sổ",
+    "example": "She looked out of the window at the rain."
+   },
+   {
+    "en": "window seat",
+    "vi": "ghế cạnh cửa sổ"
+   },
+   {
+    "en": "shop window",
+    "vi": "tủ kính trưng bày"
+   }
+  ],
+  "usage_notes": [
+   "Nhìn ra ngoài cửa sổ: “look out of the window” (Anh) hoặc “look out the window” (Mỹ).",
+   "“window shopping” là đi ngắm hàng mà không mua."
+  ],
+  "confusables": [
+   {
+    "word": "widow",
+    "note": "góa phụ; thiếu chữ n."
+   },
+   {
+    "word": "door",
+    "note": "cửa ra vào."
+   }
+  ],
+  "related": [
+   "door",
+   "glass",
+   "curtain",
+   "wall"
+  ]
+ },
+ "wall": {
+  "ipa": {
+   "uk": "/wɔːl/",
+   "us": "/wɔːl/"
+  },
+  "syllables": "wall",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /wɔːl/: tròn môi ở /w/, âm /ɔː/ dài, kết thúc bằng /l/ tối. Không đọc “oan”.",
+   "Giọng Mỹ nhiều người đọc gần /wɑːl/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bức tường",
+    "definition": "Mặt đứng bằng gạch, bê tông… tạo thành các phòng hoặc bao quanh khu đất.",
+    "pattern": "on the wall",
+    "examples": [
+     {
+      "en": "There is a clock on the wall.",
+      "vi": "Có một cái đồng hồ trên tường."
+     },
+     {
+      "en": "We painted the walls blue.",
+      "vi": "Chúng tôi sơn tường màu xanh dương."
+     },
+     {
+      "en": "A high wall goes around the school.",
+      "vi": "Một bức tường cao bao quanh trường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "rào cản, bức tường (nghĩa bóng)",
+    "definition": "Thứ ngăn cách hoặc cản trở người ta.",
+    "examples": [
+     {
+      "en": "Language can be a wall between people.",
+      "vi": "Ngôn ngữ có thể là bức tường ngăn cách con người."
+     },
+     {
+      "en": "He built a wall around his feelings.",
+      "vi": "Anh ấy dựng một bức tường quanh cảm xúc của mình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "walls"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the wall",
+    "vi": "trên tường"
+   },
+   {
+    "en": "paint the wall",
+    "vi": "sơn tường"
+   },
+   {
+    "en": "brick wall",
+    "vi": "tường gạch"
+   },
+   {
+    "en": "the Great Wall",
+    "vi": "Vạn Lý Trường Thành"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "hit a wall",
+    "vi": "gặp bế tắc",
+    "example": "I hit a wall with my project."
+   },
+   {
+    "en": "walls have ears",
+    "vi": "tai vách mạch rừng",
+    "example": "Speak quietly. Walls have ears."
+   }
+  ],
+  "usage_notes": [
+   "Treo vật “on the wall” (trên tường), không nói “in the wall” trừ khi vật nằm bên trong tường.",
+   "Tường trong nhà và tường bao ngoài đều là “wall”; hàng rào thấp bằng gỗ là “fence”."
+  ],
+  "confusables": [
+   {
+    "word": "fence",
+    "note": "hàng rào."
+   },
+   {
+    "word": "war",
+    "note": "chiến tranh /wɔː/; dễ nhầm khi bỏ âm /l/."
+   }
+  ],
+  "related": [
+   "floor",
+   "ceiling",
+   "roof",
+   "fence"
+  ]
+ },
+ "washing-machine": {
+  "ipa": {
+   "uk": "/ˈwɒʃɪŋ məʃiːn/",
+   "us": "/ˈwɑːʃɪŋ məʃiːn/"
+  },
+  "syllables": "wash·ing ma·chine",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm cụm rơi vào “washing”: WO-shing mơ-shiin.",
+   "“machine” có trọng âm ở âm sau /məˈʃiːn/, chữ “ch” đọc /ʃ/, không đọc “ma-chin”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy giặt",
+    "definition": "Máy dùng để giặt quần áo.",
+    "pattern": "in the washing machine",
+    "examples": [
+     {
+      "en": "Put your clothes in the washing machine.",
+      "vi": "Cho quần áo vào máy giặt."
+     },
+     {
+      "en": "Our washing machine is broken.",
+      "vi": "Máy giặt nhà mình bị hỏng rồi."
+     },
+     {
+      "en": "The washing machine is on the balcony.",
+      "vi": "Máy giặt để ngoài ban công."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "washing machines"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "load the washing machine",
+    "vi": "cho đồ vào máy giặt"
+   },
+   {
+    "en": "turn on the washing machine",
+    "vi": "bật máy giặt"
+   },
+   {
+    "en": "front-loading washing machine",
+    "vi": "máy giặt cửa trước"
+   }
+  ],
+  "usage_notes": [
+   "Văn nói Mỹ hay gọi tắt là “washer”; máy sấy là “dryer”.",
+   "Giặt đồ là “do the laundry” hoặc “do the washing” (Anh)."
+  ],
+  "confusables": [
+   {
+    "word": "dishwasher",
+    "note": "máy rửa bát."
+   }
+  ],
+  "synonyms": [
+   "washer"
+  ],
+  "related": [
+   "dryer",
+   "laundry",
+   "detergent",
+   "dishwasher"
+  ]
+ },
+ "wake-up": {
+  "ipa": {
+   "uk": "/ˌweɪk ˈʌp/",
+   "us": "/ˌweɪk ˈʌp/"
+  },
+  "syllables": "wake up",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nối âm: “wake up” đọc liền “uêi-KĂP”, trọng âm ở “up”.",
+   "“wake” có nguyên âm đôi /eɪ/; âm /w/ tròn môi."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "thức dậy, tỉnh giấc",
+    "definition": "Hết ngủ, mở mắt tỉnh lại.",
+    "pattern": "wake up at + giờ",
+    "examples": [
+     {
+      "en": "I wake up at six every morning.",
+      "vi": "Sáng nào tôi cũng thức dậy lúc sáu giờ."
+     },
+     {
+      "en": "The baby woke up crying.",
+      "vi": "Em bé tỉnh dậy và khóc."
+     },
+     {
+      "en": "Wake up! You'll be late.",
+      "vi": "Dậy đi! Con sẽ muộn đấy."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "đánh thức ai",
+    "definition": "Làm cho người khác tỉnh dậy.",
+    "pattern": "wake somebody up",
+    "examples": [
+     {
+      "en": "Please wake me up at five.",
+      "vi": "Năm giờ gọi tôi dậy nhé."
+     },
+     {
+      "en": "The rooster wakes us up every day.",
+      "vi": "Con gà trống đánh thức chúng tôi mỗi ngày."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "nhận ra, tỉnh ngộ (wake up to)",
+    "definition": "Bắt đầu nhận thức về một vấn đề.",
+    "pattern": "wake up to + N",
+    "examples": [
+     {
+      "en": "People are waking up to plastic pollution.",
+      "vi": "Mọi người đang dần nhận ra ô nhiễm nhựa."
+     },
+     {
+      "en": "It's time to wake up to the facts.",
+      "vi": "Đã đến lúc nhìn vào sự thật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "woke up"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "woken up"
+   },
+   {
+    "label": "Danh từ",
+    "form": "wake-up call (cuộc gọi báo thức; lời cảnh tỉnh)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wake up early",
+    "vi": "dậy sớm"
+   },
+   {
+    "en": "wake up late",
+    "vi": "dậy muộn"
+   },
+   {
+    "en": "wake-up call",
+    "vi": "cuộc gọi báo thức; hồi chuông cảnh tỉnh",
+    "example": "The bad score was a wake-up call for me."
+   }
+  ],
+  "usage_notes": [
+   "“wake up” là tỉnh giấc (mở mắt); “get up” là ra khỏi giường. Có thể wake up rồi vẫn nằm thêm.",
+   "Với đại từ: wake me up, không nói “wake up me”."
+  ],
+  "confusables": [
+   {
+    "word": "get up",
+    "note": "ra khỏi giường."
+   },
+   {
+    "word": "awake",
+    "note": "tỉnh (tính từ): I'm awake."
+   }
+  ],
+  "synonyms": [
+   "awaken"
+  ],
+  "antonyms": [
+   "fall asleep"
+  ],
+  "related": [
+   "get up",
+   "alarm clock",
+   "sleep",
+   "morning"
+  ]
+ },
+ "watch-tv": {
+  "ipa": {
+   "uk": "/ˌwɒtʃ ˌtiː ˈviː/",
+   "us": "/ˌwɑːtʃ ˌtiː ˈviː/"
+  },
+  "syllables": "watch T·V",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái: TII-VII, trọng âm ở chữ V.",
+   "“watch” đọc /wɒtʃ/: UỐCH, kết thúc bằng /tʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "xem tivi",
+    "definition": "Ngồi xem các chương trình trên tivi.",
+    "pattern": "watch TV · watch + chương trình + on TV",
+    "examples": [
+     {
+      "en": "We watch TV after dinner.",
+      "vi": "Chúng tôi xem tivi sau bữa tối."
+     },
+     {
+      "en": "Don't watch TV too late.",
+      "vi": "Đừng xem tivi khuya quá."
+     },
+     {
+      "en": "My grandparents watch TV every evening.",
+      "vi": "Ông bà tôi xem tivi mỗi tối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "watched TV"
+   },
+   {
+    "label": "V-ing",
+    "form": "watching TV"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on TV",
+    "vi": "trên tivi",
+    "example": "What's on TV tonight?"
+   },
+   {
+    "en": "turn on the TV",
+    "vi": "bật tivi"
+   },
+   {
+    "en": "TV show",
+    "vi": "chương trình truyền hình"
+   },
+   {
+    "en": "watch too much TV",
+    "vi": "xem tivi quá nhiều"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “the” trong “watch TV”, nhưng nói “turn on the TV” (cái tivi).",
+   "Xem một chương trình trên tivi: “watch a film on TV”, không nói “in TV”. TV là viết tắt của television."
+  ],
+  "confusables": [
+   {
+    "word": "look at",
+    "note": "nhìn (vật đứng yên)."
+   },
+   {
+    "word": "see",
+    "note": "thấy; xem phim ở rạp: see a film."
+   }
+  ],
+  "synonyms": [
+   "watch television"
+  ],
+  "related": [
+   "television",
+   "remote control",
+   "channel",
+   "film"
+  ]
+ },
+ "wash-your-hands": {
+  "ipa": {
+   "uk": "/ˌwɒʃ jə ˈhændz/",
+   "us": "/ˌwɑːʃ jɚ ˈhændz/"
+  },
+  "syllables": "wash your hands",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“wash” đọc /wɒʃ/: UỐSH, kết thúc bằng /ʃ/.",
+   "“hands” giữ cụm /ndz/ cuối, nguyên âm /æ/ mở rộng."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "rửa tay",
+    "definition": "Làm sạch tay bằng nước và xà phòng.",
+    "pattern": "wash + my/your/his/her + hands",
+    "examples": [
+     {
+      "en": "Wash your hands before you eat.",
+      "vi": "Rửa tay trước khi ăn."
+     },
+     {
+      "en": "Always wash your hands with soap.",
+      "vi": "Luôn rửa tay bằng xà phòng."
+     },
+     {
+      "en": "Did you wash your hands after the toilet?",
+      "vi": "Con đã rửa tay sau khi đi vệ sinh chưa?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "washed (my) hands"
+   },
+   {
+    "label": "V-ing",
+    "form": "washing (my) hands"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wash your hands with soap",
+    "vi": "rửa tay bằng xà phòng"
+   },
+   {
+    "en": "hand sanitiser",
+    "vi": "nước rửa tay khô"
+   },
+   {
+    "en": "wash your face",
+    "vi": "rửa mặt",
+    "example": "Wash your face and brush your teeth."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "wash your hands of something",
+    "vi": "phủi tay, không dính líu nữa",
+    "example": "I wash my hands of this plan."
+   }
+  ],
+  "usage_notes": [
+   "Đổi tính từ sở hữu theo chủ ngữ: I wash my hands, he washes his hands.",
+   "Ngôi 3 số ít thêm “es”: washes /ˈwɒʃɪz/."
+  ],
+  "confusables": [
+   {
+    "word": "watch",
+    "note": "xem, đồng hồ /wɒtʃ/; âm cuối khác."
+   }
+  ],
+  "related": [
+   "soap",
+   "hand",
+   "sink",
+   "towel"
+  ]
+ },
+ "wing": {
+  "ipa": {
+   "uk": "/wɪŋ/",
+   "us": "/wɪŋ/"
+  },
+  "syllables": "wing",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm cuối /ŋ/: WING, lưỡi sau chạm vòm mềm, không đọc “uyn”.",
+   "Môi tròn cho /w/ ở đầu rồi mở nhanh sang /ɪ/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cánh (chim, côn trùng, máy bay)",
+    "definition": "Bộ phận dùng để bay.",
+    "examples": [
+     {
+      "en": "The bird hurt its wing.",
+      "vi": "Con chim bị đau cánh."
+     },
+     {
+      "en": "A butterfly has four wings.",
+      "vi": "Bướm có bốn cánh."
+     },
+     {
+      "en": "I could see the wing from my window seat.",
+      "vi": "Từ ghế cạnh cửa sổ, tôi nhìn thấy cánh máy bay."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cánh gà (món ăn)",
+    "definition": "Phần cánh của con gà dùng làm thức ăn.",
+    "pattern": "chicken wings",
+    "examples": [
+     {
+      "en": "Let's order some chicken wings.",
+      "vi": "Gọi ít cánh gà đi."
+     },
+     {
+      "en": "These fried wings are very spicy.",
+      "vi": "Mấy cái cánh gà chiên này cay lắm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dãy nhà, khu (của tòa nhà)",
+    "definition": "Một phần nhô ra hoặc tách riêng của tòa nhà lớn.",
+    "pattern": "the east/west wing",
+    "examples": [
+     {
+      "en": "The children's ward is in the east wing.",
+      "vi": "Khoa nhi nằm ở dãy phía đông."
+     },
+     {
+      "en": "The new wing of the museum opens today.",
+      "vi": "Khu mới của bảo tàng mở cửa hôm nay."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cánh (chính trị); cánh, biên (thể thao)",
+    "definition": "Một phe trong tổ chức chính trị; hoặc vị trí chơi ở hai biên sân.",
+    "examples": [
+     {
+      "en": "He plays on the left wing.",
+      "vi": "Anh ấy chơi ở cánh trái."
+     },
+     {
+      "en": "She belongs to the party's youth wing.",
+      "vi": "Cô ấy thuộc cánh thanh niên của đảng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "wings",
+    "ipa": "/wɪŋz/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "winged"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "chicken wings",
+    "vi": "cánh gà"
+   },
+   {
+    "en": "spread its wings",
+    "vi": "dang cánh",
+    "example": "The eagle spread its wings."
+   },
+   {
+    "en": "flap its wings",
+    "vi": "vỗ cánh"
+   },
+   {
+    "en": "left/right wing",
+    "vi": "cánh tả/hữu; cánh trái/phải"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "take somebody under your wing",
+    "vi": "che chở, dìu dắt ai",
+    "example": "The old teacher took me under her wing."
+   },
+   {
+    "en": "spread your wings",
+    "vi": "tự lập, thử sức điều mới",
+    "example": "After university, she wanted to spread her wings."
+   }
+  ],
+  "usage_notes": [
+   "“Wing” chỉ cánh; “feather” là lông vũ trên cánh.",
+   "Trong chính trị: left-wing (cánh tả), right-wing (cánh hữu)."
+  ],
+  "confusables": [
+   {
+    "word": "win",
+    "note": "thắng; âm cuối /n/ chứ không phải /ŋ/."
+   },
+   {
+    "word": "feather",
+    "note": "lông vũ."
+   }
+  ],
+  "related": [
+   "feather",
+   "bird",
+   "fly",
+   "plane"
+  ]
+ },
+ "world": {
+  "ipa": {
+   "uk": "/wɜːld/",
+   "us": "/wɜːrld/"
+  },
+  "syllables": "world",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /wɜːld/: môi tròn /w/ rồi “ơ” dài, kết thúc bằng /ld/: UƠƠ-l(d).",
+   "Đây là từ khó: giọng Mỹ có cả /r/ và /l/ liền nhau: WƠRLD. Đừng đọc giống “word”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thế giới",
+    "definition": "Trái Đất cùng tất cả các nước và con người trên đó.",
+    "pattern": "in the world · around the world",
+    "examples": [
+     {
+      "en": "I want to travel around the world.",
+      "vi": "Tôi muốn đi du lịch vòng quanh thế giới."
+     },
+     {
+      "en": "English is spoken all over the world.",
+      "vi": "Tiếng Anh được nói khắp thế giới."
+     },
+     {
+      "en": "Vietnam exports rice to many countries in the world.",
+      "vi": "Việt Nam xuất khẩu gạo sang nhiều nước trên thế giới."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giới, lĩnh vực",
+    "definition": "Một nhóm người hoặc lĩnh vực hoạt động riêng.",
+    "pattern": "the world of + N",
+    "examples": [
+     {
+      "en": "She is famous in the world of fashion.",
+      "vi": "Cô ấy nổi tiếng trong giới thời trang."
+     },
+     {
+      "en": "The business world changes fast.",
+      "vi": "Giới kinh doanh thay đổi rất nhanh."
+     },
+     {
+      "en": "Welcome to the world of computers.",
+      "vi": "Chào mừng đến với thế giới máy tính."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(thuộc) thế giới, toàn cầu",
+    "definition": "Dùng trước danh từ: liên quan đến cả thế giới.",
+    "pattern": "world record · world war",
+    "examples": [
+     {
+      "en": "Argentina won the World Cup in 2022.",
+      "vi": "Argentina vô địch World Cup năm 2022."
+     },
+     {
+      "en": "He holds the world record.",
+      "vi": "Anh ấy giữ kỷ lục thế giới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "worldwide"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "worlds"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "all over the world",
+    "vi": "khắp thế giới"
+   },
+   {
+    "en": "around the world",
+    "vi": "vòng quanh thế giới"
+   },
+   {
+    "en": "world record",
+    "vi": "kỷ lục thế giới"
+   },
+   {
+    "en": "the World Cup",
+    "vi": "Cúp bóng đá thế giới"
+   },
+   {
+    "en": "the real world",
+    "vi": "cuộc sống thực tế",
+    "example": "School doesn't always prepare you for the real world."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "mean the world to",
+    "vi": "có ý nghĩa vô cùng lớn với",
+    "example": "My family means the world to me."
+   },
+   {
+    "en": "out of this world",
+    "vi": "tuyệt vời, ngon tuyệt",
+    "example": "This pho is out of this world!"
+   }
+  ],
+  "usage_notes": [
+   "“In the world” đứng sau tính từ so sánh nhất: the tallest building in the world.",
+   "Phân biệt “world” (thế giới) và “word” (từ): khác ở âm /l/."
+  ],
+  "confusables": [
+   {
+    "word": "word",
+    "note": "từ, chữ /wɜːd/."
+   },
+   {
+    "word": "earth",
+    "note": "Trái Đất (hành tinh)."
+   }
+  ],
+  "related": [
+   "earth",
+   "global",
+   "country",
+   "planet"
+  ]
+ },
+ "wave": {
+  "ipa": {
+   "uk": "/weɪv/",
+   "us": "/weɪv/"
+  },
+  "syllables": "wave",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /weɪv/: UÊI-v, âm /v/ cuối cắn môi dưới, không đọc “uêp”.",
+   "Môi tròn cho /w/ ở đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sóng, con sóng",
+    "definition": "Khối nước dâng lên và di chuyển trên mặt biển, hồ.",
+    "examples": [
+     {
+      "en": "The waves are very big today.",
+      "vi": "Hôm nay sóng rất to."
+     },
+     {
+      "en": "We love surfing the waves in Da Nang.",
+      "vi": "Chúng tôi thích lướt sóng ở Đà Nẵng."
+     },
+     {
+      "en": "A wave knocked me over.",
+      "vi": "Một con sóng làm tôi ngã nhào."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "vẫy tay",
+    "definition": "Đưa tay qua lại để chào hoặc ra hiệu.",
+    "pattern": "wave to/at somebody · wave goodbye",
+    "examples": [
+     {
+      "en": "She waved goodbye to her parents.",
+      "vi": "Cô ấy vẫy tay chào tạm biệt bố mẹ."
+     },
+     {
+      "en": "Wave to Grandma!",
+      "vi": "Vẫy tay chào bà đi con!"
+     },
+     {
+      "en": "He waved at me from the bus.",
+      "vi": "Anh ấy vẫy tay với tôi từ trên xe buýt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái vẫy tay",
+    "definition": "Hành động vẫy tay.",
+    "pattern": "give a wave",
+    "examples": [
+     {
+      "en": "He gave us a friendly wave.",
+      "vi": "Anh ấy vẫy tay chào chúng tôi thân thiện."
+     },
+     {
+      "en": "With a wave, she was gone.",
+      "vi": "Vẫy tay một cái, rồi cô ấy đi mất."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "làn sóng, đợt",
+    "definition": "Sự xuất hiện hoặc tăng đột ngột của một hiện tượng.",
+    "pattern": "heat wave · a wave of + N",
+    "examples": [
+     {
+      "en": "A heat wave hit the north last week.",
+      "vi": "Một đợt nắng nóng tràn vào miền Bắc tuần trước."
+     },
+     {
+      "en": "There was a new wave of COVID cases.",
+      "vi": "Có một làn sóng ca COVID mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "waves"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "waved"
+   },
+   {
+    "label": "Tính từ",
+    "form": "wavy (gợn sóng, xoăn)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wave goodbye",
+    "vi": "vẫy tay tạm biệt"
+   },
+   {
+    "en": "big waves",
+    "vi": "sóng lớn"
+   },
+   {
+    "en": "heat wave",
+    "vi": "đợt nắng nóng"
+   },
+   {
+    "en": "radio waves",
+    "vi": "sóng vô tuyến"
+   },
+   {
+    "en": "wave your hand",
+    "vi": "vẫy tay"
+   }
+  ],
+  "usage_notes": [
+   "“Wave to/at somebody”: vẫy tay với ai.",
+   "Tóc gợn sóng là “wavy hair”."
+  ],
+  "confusables": [
+   {
+    "word": "weave",
+    "note": "đan, dệt /wiːv/."
+   }
+  ],
+  "related": [
+   "sea",
+   "ocean",
+   "surf",
+   "beach",
+   "hand"
+  ]
+ },
+ "weather": {
+  "ipa": {
+   "uk": "/ˈweðə(r)/",
+   "us": "/ˈweðər/"
+  },
+  "syllables": "weath·er",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“th” đọc /ð/: đặt lưỡi giữa răng và rung: UE-đhơ, không đọc “uê-dơ”.",
+   "Đọc giống hệt “whether” (liệu)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thời tiết",
+    "definition": "Tình trạng nắng, mưa, nóng, lạnh… ở một nơi trong thời gian ngắn.",
+    "pattern": "the weather · good/bad weather",
+    "examples": [
+     {
+      "en": "What's the weather like today?",
+      "vi": "Hôm nay thời tiết thế nào?"
+     },
+     {
+      "en": "The weather in Da Lat is cool all year.",
+      "vi": "Thời tiết Đà Lạt mát mẻ quanh năm."
+     },
+     {
+      "en": "We stayed home because of the bad weather.",
+      "vi": "Chúng tôi ở nhà vì thời tiết xấu."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "vượt qua (khó khăn)",
+    "definition": "Vượt qua được giai đoạn khó khăn.",
+    "pattern": "weather the storm",
+    "examples": [
+     {
+      "en": "The company weathered the crisis.",
+      "vi": "Công ty đã vượt qua khủng hoảng."
+     },
+     {
+      "en": "They weathered the storm together.",
+      "vi": "Họ cùng nhau vượt qua sóng gió."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "weathered"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "good/bad weather",
+    "vi": "thời tiết tốt/xấu"
+   },
+   {
+    "en": "weather forecast",
+    "vi": "dự báo thời tiết",
+    "example": "Let's check the weather forecast."
+   },
+   {
+    "en": "hot/cold weather",
+    "vi": "trời nóng/lạnh"
+   },
+   {
+    "en": "What's the weather like?",
+    "vi": "Thời tiết thế nào?"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "under the weather",
+    "vi": "hơi mệt, không khỏe",
+    "example": "I'm feeling a bit under the weather today."
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: không nói “a good weather”, mà nói “good weather” hoặc “a nice day”.",
+   "Hỏi thời tiết: “What's the weather like?”, không nói “How is the weather like?”."
+  ],
+  "confusables": [
+   {
+    "word": "whether",
+    "note": "liệu, hay không; đọc giống weather."
+   },
+   {
+    "word": "climate",
+    "note": "khí hậu (lâu dài)."
+   }
+  ],
+  "related": [
+   "climate",
+   "rain",
+   "sunny",
+   "temperature",
+   "forecast"
+  ]
+ },
+ "wind": {
+  "ipa": {
+   "uk": "/wɪnd/",
+   "us": "/wɪnd/"
+  },
+  "syllables": "wind",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Danh từ “gió” đọc /wɪnd/: UIN-đ, nguyên âm ngắn.",
+   "Động từ “wind” (quấn, uốn khúc) đọc /waɪnd/: UAIN-đ, khác hẳn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gió",
+    "definition": "Không khí chuyển động.",
+    "pattern": "the wind blows · strong wind",
+    "examples": [
+     {
+      "en": "The wind is very strong today.",
+      "vi": "Hôm nay gió rất mạnh."
+     },
+     {
+      "en": "The wind blew my hat away.",
+      "vi": "Gió thổi bay mũ của tôi."
+     },
+     {
+      "en": "There's a cold wind from the north.",
+      "vi": "Có gió lạnh từ phía bắc."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cuộn, quấn; (đường) uốn khúc",
+    "definition": "Quấn dây quanh vật gì; hoặc đường, sông uốn lượn (đọc /waɪnd/).",
+    "pattern": "wind around/through",
+    "examples": [
+     {
+      "en": "The road winds up the mountain.",
+      "vi": "Con đường uốn lượn lên núi."
+     },
+     {
+      "en": "Wind the string around the stick.",
+      "vi": "Quấn sợi dây quanh cây gậy."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "kết thúc, rốt cuộc là (wind up)",
+    "definition": "Kết thúc một việc; hoặc cuối cùng rơi vào tình huống nào đó.",
+    "pattern": "wind up + V-ing",
+    "examples": [
+     {
+      "en": "Let's wind up the meeting.",
+      "vi": "Mình kết thúc cuộc họp thôi."
+     },
+     {
+      "en": "We wound up eating at home.",
+      "vi": "Cuối cùng chúng tôi ăn ở nhà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "windy"
+   },
+   {
+    "label": "Quá khứ (quấn)",
+    "form": "wound",
+    "ipa": "/waʊnd/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "strong wind",
+    "vi": "gió mạnh"
+   },
+   {
+    "en": "the wind blows",
+    "vi": "gió thổi"
+   },
+   {
+    "en": "cold wind",
+    "vi": "gió lạnh"
+   },
+   {
+    "en": "wind power",
+    "vi": "điện gió",
+    "example": "Vietnam is building more wind farms."
+   }
+  ],
+  "usage_notes": [
+   "Cùng chữ “wind” nhưng hai cách đọc: /wɪnd/ (gió) và /waɪnd/ (quấn).",
+   "Gió nói chung không đếm được: a lot of wind; nói về các đợt gió có thể dùng số nhiều: strong winds."
+  ],
+  "confusables": [
+   {
+    "word": "window",
+    "note": "cửa sổ."
+   },
+   {
+    "word": "windy",
+    "note": "nhiều gió."
+   }
+  ],
+  "synonyms": [
+   "breeze"
+  ],
+  "related": [
+   "breeze",
+   "storm",
+   "air",
+   "windy"
+  ]
+ },
+ "windy": {
+  "ipa": {
+   "uk": "/ˈwɪndi/",
+   "us": "/ˈwɪndi/"
+  },
+  "syllables": "wind·y",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /ˈwɪndi/: UIN-đi, trọng âm đầu.",
+   "Âm /d/ ở giữa phải rõ; đừng đọc thành “win-ni”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "có gió, lộng gió",
+    "definition": "(Thời tiết, nơi chốn) có nhiều gió.",
+    "pattern": "It's windy · a windy day",
+    "examples": [
+     {
+      "en": "It's windy today, so hold your hat.",
+      "vi": "Hôm nay gió to, giữ mũ cho chắc."
+     },
+     {
+      "en": "Phan Rang is a windy place.",
+      "vi": "Phan Rang là vùng nhiều gió."
+     },
+     {
+      "en": "It's a good windy day for flying kites.",
+      "vi": "Hôm nay gió tốt, hợp để thả diều."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(đường) quanh co",
+    "definition": "Có nhiều khúc quanh (dùng như winding).",
+    "examples": [
+     {
+      "en": "We drove along a windy mountain road.",
+      "vi": "Chúng tôi lái xe trên con đường núi quanh co."
+     },
+     {
+      "en": "The path is narrow and windy.",
+      "vi": "Con đường mòn hẹp và quanh co."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "windier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "windiest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "wind"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "windy day",
+    "vi": "ngày nhiều gió"
+   },
+   {
+    "en": "windy weather",
+    "vi": "trời gió"
+   },
+   {
+    "en": "cold and windy",
+    "vi": "lạnh và nhiều gió",
+    "example": "It was cold and windy on the beach."
+   }
+  ],
+  "usage_notes": [
+   "“It's windy” chỉ thời tiết; không nói “It's wind”.",
+   "Nghĩa “quanh co”, từ “winding” phổ biến và rõ nghĩa hơn."
+  ],
+  "confusables": [
+   {
+    "word": "window",
+    "note": "cửa sổ; viết gần giống."
+   }
+  ],
+  "antonyms": [
+   "calm"
+  ],
+  "related": [
+   "wind",
+   "breeze",
+   "storm",
+   "weather"
+  ]
+ }
+}

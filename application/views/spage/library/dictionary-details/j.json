@@ -1,0 +1,708 @@
+{
+ "jump": {
+  "ipa": {
+   "uk": "/dʒʌmp/",
+   "us": "/dʒʌmp/"
+  },
+  "syllables": "jump",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/ giống “ch” nhưng có rung, không đọc “giăm”. Âm /ʌ/ như “ă”: JĂMP.",
+   "Cuối từ có /mp/: ngậm môi cho /m/ rồi bật nhẹ /p/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nhảy, bật nhảy",
+    "definition": "Dùng chân bật người lên khỏi mặt đất.",
+    "pattern": "jump over/into/off + N",
+    "examples": [
+     {
+      "en": "The frog jumped into the pond.",
+      "vi": "Con ếch nhảy xuống ao."
+     },
+     {
+      "en": "Can you jump over this rope?",
+      "vi": "Bạn nhảy qua sợi dây này được không?"
+     },
+     {
+      "en": "The kids jumped up and down.",
+      "vi": "Bọn trẻ nhảy cẫng lên."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "giật mình",
+    "definition": "Cử động bất ngờ vì sợ hoặc ngạc nhiên.",
+    "examples": [
+     {
+      "en": "The loud noise made me jump.",
+      "vi": "Tiếng động lớn làm tôi giật mình."
+     },
+     {
+      "en": "She jumped when the phone rang.",
+      "vi": "Cô ấy giật mình khi điện thoại reo."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cú nhảy",
+    "definition": "Một lần bật nhảy.",
+    "examples": [
+     {
+      "en": "That was a high jump!",
+      "vi": "Cú nhảy đó cao thật!"
+     },
+     {
+      "en": "He won the long jump.",
+      "vi": "Anh ấy thắng môn nhảy xa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "jumped",
+    "ipa": "/dʒʌmpt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "jumping"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "jumps"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "jump rope",
+    "vi": "nhảy dây",
+    "example": "Girls jump rope at break time."
+   },
+   {
+    "en": "jump over",
+    "vi": "nhảy qua",
+    "example": "The dog jumped over the fence."
+   },
+   {
+    "en": "high jump / long jump",
+    "vi": "nhảy cao / nhảy xa",
+    "example": "She is good at the long jump."
+   },
+   {
+    "en": "jump into",
+    "vi": "nhảy vào",
+    "example": "He jumped into the pool."
+   }
+  ],
+  "usage_notes": [
+   "“jump” là bật nhảy lên; nhảy múa theo nhạc là “dance”.",
+   "Quá khứ “jumped” đọc /dʒʌmpt/, đuôi -ed là /t/."
+  ],
+  "confusables": [
+   {
+    "word": "dance",
+    "note": "nhảy múa theo nhạc."
+   }
+  ],
+  "synonyms": [
+   "leap",
+   "hop"
+  ],
+  "related": [
+   "run",
+   "skip",
+   "climb"
+  ]
+ },
+ "january": {
+  "ipa": {
+   "uk": "/ˈdʒænjuəri/",
+   "us": "/ˈdʒænjueri/"
+  },
+  "syllables": "Jan·u·ar·y",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: JAN-yu-ə-ri. “J” đọc /dʒ/, không đọc “gia”.",
+   "Giọng Mỹ âm thứ ba rõ hơn: JAN-yu-e-ri."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng Một",
+    "definition": "Tháng đầu tiên của năm dương lịch.",
+    "examples": [
+     {
+      "en": "My birthday is in January.",
+      "vi": "Sinh nhật tôi vào tháng Một."
+     },
+     {
+      "en": "It's cold in Hanoi in January.",
+      "vi": "Tháng Một ở Hà Nội trời lạnh."
+     },
+     {
+      "en": "School starts again on 2nd January.",
+      "vi": "Trường học lại vào ngày 2 tháng Một."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "Jan"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in January",
+    "vi": "vào tháng Một",
+    "example": "Tet sometimes falls in January."
+   },
+   {
+    "en": "early January",
+    "vi": "đầu tháng Một",
+    "example": "We'll travel in early January."
+   },
+   {
+    "en": "last January",
+    "vi": "tháng Một năm ngoái",
+    "example": "I moved here last January."
+   }
+  ],
+  "usage_notes": [
+   "Tên tháng luôn viết hoa. Dùng “in” với tháng, “on” với ngày cụ thể: in January, on 1st January.",
+   "Tết Nguyên đán thường rơi vào cuối tháng Một hoặc tháng Hai dương lịch."
+  ],
+  "confusables": [
+   {
+    "word": "June",
+    "note": "tháng Sáu; cùng chữ J."
+   }
+  ],
+  "related": [
+   "february",
+   "month",
+   "year",
+   "new year"
+  ]
+ },
+ "june": {
+  "ipa": {
+   "uk": "/dʒuːn/",
+   "us": "/dʒuːn/"
+  },
+  "syllables": "June",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/ như “ch” có rung, “u” là /uː/ dài: JUUN. Không đọc “giun”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng Sáu",
+    "definition": "Tháng thứ sáu của năm dương lịch.",
+    "examples": [
+     {
+      "en": "Children's Day is on 1st June.",
+      "vi": "Ngày Quốc tế Thiếu nhi là 1 tháng Sáu."
+     },
+     {
+      "en": "Summer holidays start in June.",
+      "vi": "Kỳ nghỉ hè bắt đầu vào tháng Sáu."
+     },
+     {
+      "en": "It's very hot in June.",
+      "vi": "Tháng Sáu trời rất nóng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "Jun"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in June",
+    "vi": "vào tháng Sáu",
+    "example": "The high school exam is in June."
+   },
+   {
+    "en": "early June",
+    "vi": "đầu tháng Sáu",
+    "example": "We'll go to Ha Long in early June."
+   },
+   {
+    "en": "last June",
+    "vi": "tháng Sáu năm ngoái",
+    "example": "They got married last June."
+   }
+  ],
+  "usage_notes": [
+   "Đừng nhầm June (tháng Sáu) với July (tháng Bảy): June có một âm tiết, July có hai âm tiết.",
+   "Tên tháng viết hoa."
+  ],
+  "confusables": [
+   {
+    "word": "July",
+    "note": "tháng Bảy; hai âm tiết, trọng âm cuối."
+   }
+  ],
+  "related": [
+   "may",
+   "july",
+   "summer",
+   "month"
+  ]
+ },
+ "july": {
+  "ipa": {
+   "uk": "/dʒuˈlaɪ/",
+   "us": "/dʒuˈlaɪ/"
+  },
+  "syllables": "Ju·ly",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: ju-LAI. Đây là tháng duy nhất có trọng âm ở cuối.",
+   "“y” đọc /aɪ/ như “ai”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng Bảy",
+    "definition": "Tháng thứ bảy của năm dương lịch.",
+    "examples": [
+     {
+      "en": "My family goes to the beach in July.",
+      "vi": "Gia đình tôi đi biển vào tháng Bảy."
+     },
+     {
+      "en": "It rains a lot in July.",
+      "vi": "Tháng Bảy mưa nhiều."
+     },
+     {
+      "en": "The festival is on 15th July.",
+      "vi": "Lễ hội vào ngày 15 tháng Bảy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "Jul"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in July",
+    "vi": "vào tháng Bảy",
+    "example": "Exam results come out in July."
+   },
+   {
+    "en": "mid-July",
+    "vi": "giữa tháng Bảy",
+    "example": "We leave in mid-July."
+   },
+   {
+    "en": "next July",
+    "vi": "tháng Bảy năm sau",
+    "example": "I'll graduate next July."
+   }
+  ],
+  "usage_notes": [
+   "Trọng âm ở âm tiết thứ hai (ju-LY), khác với June chỉ có một âm tiết.",
+   "Ngày 4/7 (Fourth of July) là Quốc khánh Mỹ."
+  ],
+  "confusables": [
+   {
+    "word": "June",
+    "note": "tháng Sáu."
+   }
+  ],
+  "related": [
+   "june",
+   "august",
+   "summer",
+   "month"
+  ]
+ },
+ "jealous": {
+  "ipa": {
+   "uk": "/ˈdʒeləs/",
+   "us": "/ˈdʒeləs/"
+  },
+  "syllables": "jeal·ous",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: GIEL-lơs. “j” là /dʒ/; “ea” đọc /e/ ngắn.",
+   "“-ous” chỉ là /əs/ nhẹ, không đọc “ao-xơ”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ghen tị, đố kỵ",
+    "definition": "Khó chịu vì người khác có thứ mình muốn.",
+    "pattern": "be jealous of somebody/something",
+    "examples": [
+     {
+      "en": "She's jealous of her sister's new phone.",
+      "vi": "Cô bé ghen tị với điện thoại mới của chị."
+     },
+     {
+      "en": "Don't be jealous. Your turn will come.",
+      "vi": "Đừng ghen tị. Rồi sẽ đến lượt bạn."
+     },
+     {
+      "en": "I'm so jealous! You're going to Japan!",
+      "vi": "Ghen tị quá! Bạn được đi Nhật kìa!"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "ghen (trong tình yêu)",
+    "definition": "Sợ người yêu, vợ/chồng thích người khác.",
+    "examples": [
+     {
+      "en": "He gets jealous when she talks to other men.",
+      "vi": "Anh ấy ghen khi cô nói chuyện với đàn ông khác."
+     },
+     {
+      "en": "My girlfriend is a bit jealous.",
+      "vi": "Bạn gái tôi hơi hay ghen."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "jealousy"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "jealously"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "jealous of",
+    "vi": "ghen tị với"
+   },
+   {
+    "en": "get jealous",
+    "vi": "nổi ghen"
+   },
+   {
+    "en": "a jealous husband/wife",
+    "vi": "người chồng/vợ hay ghen"
+   },
+   {
+    "en": "make somebody jealous",
+    "vi": "làm ai ghen"
+   }
+  ],
+  "usage_notes": [
+   "Đi với “of”: jealous of him, không nói “jealous with him”.",
+   "Văn nói hay dùng “I'm so jealous!” một cách vui vẻ, nghĩa là “thích quá, ước gì mình cũng được”."
+  ],
+  "synonyms": [
+   "envious"
+  ],
+  "related": [
+   "envy",
+   "angry",
+   "love"
+  ]
+ },
+ "joke": {
+  "ipa": {
+   "uk": "/dʒəʊk/",
+   "us": "/dʒoʊk/"
+  },
+  "syllables": "joke",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/ như “j” trong “jam”; nguyên âm đôi /əʊ/ hoặc /oʊ/: JÂUK.",
+   "Âm /k/ cuối dứt khoát; “e” câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "câu chuyện cười, lời nói đùa",
+    "definition": "Điều nói hay kể để gây cười.",
+    "examples": [
+     {
+      "en": "My grandpa loves telling jokes.",
+      "vi": "Ông tôi rất thích kể chuyện cười."
+     },
+     {
+      "en": "It was just a joke. Don't be angry.",
+      "vi": "Chỉ đùa thôi mà. Đừng giận."
+     },
+     {
+      "en": "I didn't get the joke.",
+      "vi": "Tôi không hiểu câu đùa đó."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nói đùa",
+    "definition": "Nói điều gì không nghiêm túc để gây cười.",
+    "pattern": "joke about something · joke with somebody",
+    "examples": [
+     {
+      "en": "I'm only joking!",
+      "vi": "Tôi chỉ đùa thôi!"
+     },
+     {
+      "en": "Are you joking?",
+      "vi": "Bạn đùa à?"
+     },
+     {
+      "en": "They joked about the bad weather.",
+      "vi": "Họ đùa về thời tiết xấu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trò hề, chuyện nực cười",
+    "definition": "Việc hay người tệ đến mức nực cười.",
+    "examples": [
+     {
+      "en": "The new bus timetable is a joke.",
+      "vi": "Lịch xe buýt mới thật nực cười."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jokes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "joked"
+   },
+   {
+    "label": "V-ing",
+    "form": "joking"
+   },
+   {
+    "label": "Danh từ",
+    "form": "joker"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tell a joke",
+    "vi": "kể chuyện cười"
+   },
+   {
+    "en": "make a joke",
+    "vi": "nói đùa"
+   },
+   {
+    "en": "play a joke on",
+    "vi": "trêu ai",
+    "example": "They played a joke on their teacher."
+   },
+   {
+    "en": "get the joke",
+    "vi": "hiểu câu đùa"
+   },
+   {
+    "en": "just joking",
+    "vi": "đùa thôi"
+   }
+  ],
+  "usage_notes": [
+   "“Kể chuyện cười” là “tell a joke”, không nói “say a joke”.",
+   "“You must be joking!” = Đùa à! (thể hiện không tin)."
+  ],
+  "synonyms": [
+   "gag",
+   "kid"
+  ],
+  "related": [
+   "funny",
+   "laugh",
+   "humour"
+  ]
+ },
+ "juice": {
+  "ipa": {
+   "uk": "/dʒuːs/",
+   "us": "/dʒuːs/"
+  },
+  "syllables": "juice",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /dʒuːs/ “JUUS”: “ui” là /uː/, chữ “e” câm. Không đọc “giu-i-xơ”.",
+   "Âm cuối là /s/ (không rung)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nước ép, nước trái cây",
+    "definition": "Nước ép từ trái cây hoặc rau.",
+    "examples": [
+     {
+      "en": "I'd like a glass of orange juice.",
+      "vi": "Cho tôi một ly nước cam."
+     },
+     {
+      "en": "Sugarcane juice is cheap and refreshing.",
+      "vi": "Nước mía rẻ và mát."
+     },
+     {
+      "en": "This juice has no sugar.",
+      "vi": "Nước ép này không có đường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nước (trong thịt, trái cây)",
+    "definition": "Chất lỏng tiết ra từ thịt khi nấu hoặc từ trái cây.",
+    "examples": [
+     {
+      "en": "Pour the meat juices over the rice.",
+      "vi": "Rưới nước thịt lên cơm."
+     },
+     {
+      "en": "Squeeze the juice from a lime.",
+      "vi": "Vắt nước từ một quả chanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "juices"
+   },
+   {
+    "label": "Tính từ",
+    "form": "juicy (mọng nước)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fruit juice",
+    "vi": "nước trái cây"
+   },
+   {
+    "en": "fresh juice",
+    "vi": "nước ép tươi"
+   },
+   {
+    "en": "apple/carrot juice",
+    "vi": "nước táo/cà rốt"
+   },
+   {
+    "en": "sugarcane juice",
+    "vi": "nước mía"
+   }
+  ],
+  "usage_notes": [
+   "“juice” thường không đếm được: some juice, a glass of juice; gọi đồ uống có thể nói “two juices”.",
+   "“juicy” là mọng nước; còn có nghĩa “hấp dẫn” khi nói về tin đồn: juicy gossip."
+  ],
+  "related": [
+   "orange juice",
+   "fruit",
+   "drink",
+   "water"
+  ]
+ },
+ "jeans": {
+  "ipa": {
+   "uk": "/dʒiːnz/",
+   "us": "/dʒiːnz/"
+  },
+  "syllables": "jeans",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /dʒiːnz/: GIINZ với /iː/ dài; kết thúc bằng /z/.",
+   "Đọc giống hệt “genes” (gen di truyền)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quần bò, quần jean",
+    "definition": "Quần làm bằng vải bò (denim), thường màu xanh.",
+    "pattern": "a pair of jeans",
+    "examples": [
+     {
+      "en": "I usually wear jeans and a T-shirt.",
+      "vi": "Tôi thường mặc quần bò và áo phông."
+     },
+     {
+      "en": "These jeans are too tight.",
+      "vi": "Chiếc quần jean này chật quá."
+     },
+     {
+      "en": "She bought a new pair of jeans.",
+      "vi": "Cô ấy mua một chiếc quần bò mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng ghép",
+    "form": "jean (jean jacket)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of jeans",
+    "vi": "một chiếc quần bò"
+   },
+   {
+    "en": "blue jeans",
+    "vi": "quần bò xanh"
+   },
+   {
+    "en": "skinny jeans",
+    "vi": "quần bò bó"
+   },
+   {
+    "en": "ripped jeans",
+    "vi": "quần bò rách"
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều: My jeans are new, không nói “a jean”.",
+   "Áo khoác bò là “denim jacket” hoặc “jean jacket”."
+  ],
+  "confusables": [
+   {
+    "word": "genes",
+    "note": "gen di truyền; đọc giống hệt."
+   },
+   {
+    "word": "denim",
+    "note": "vải bò."
+   }
+  ],
+  "related": [
+   "trousers",
+   "denim",
+   "T-shirt",
+   "shorts"
+  ]
+ }
+}

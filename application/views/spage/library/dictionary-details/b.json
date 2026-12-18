@@ -1,0 +1,4799 @@
+{
+ "brother": {
+  "ipa": {
+   "uk": "/ˈbrʌðə/",
+   "us": "/ˈbrʌðər/"
+  },
+  "syllables": "broth·er",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm “th” ở đây là /ð/ hữu thanh: lưỡi giữa răng và rung; không đọc thành “bờ-ra-đơ”.",
+   "Cụm /br/ đọc liền, không chèn âm “ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "anh trai, em trai",
+    "definition": "Con trai cùng bố mẹ với mình.",
+    "examples": [
+     {
+      "en": "I have one brother and two sisters.",
+      "vi": "Tôi có một anh/em trai và hai chị/em gái."
+     },
+     {
+      "en": "My brother is a student in Ho Chi Minh City.",
+      "vi": "Anh trai tôi là sinh viên ở TP.HCM."
+     },
+     {
+      "en": "She looks after her little brother.",
+      "vi": "Cô ấy trông em trai."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "brothers"
+   },
+   {
+    "label": "Danh từ",
+    "form": "brotherhood (tình anh em)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "older/big brother",
+    "vi": "anh trai",
+    "example": "My big brother taught me to ride a bike."
+   },
+   {
+    "en": "younger/little brother",
+    "vi": "em trai",
+    "example": "My little brother is five."
+   },
+   {
+    "en": "brother-in-law",
+    "vi": "anh/em rể, anh/em vợ, anh/em chồng",
+    "example": "My brother-in-law is a doctor."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh không phân biệt anh và em; muốn rõ thì thêm “older/younger” hoặc “big/little”.",
+   "Hỏi “Do you have any brothers or sisters?” để biết ai có anh chị em không."
+  ],
+  "synonyms": [
+   "sibling"
+  ],
+  "antonyms": [
+   "sister"
+  ],
+  "related": [
+   "sister",
+   "sibling",
+   "family"
+  ]
+ },
+ "baby": {
+  "ipa": {
+   "uk": "/ˈbeɪbi/",
+   "us": "/ˈbeɪbi/"
+  },
+  "syllables": "ba·by",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /eɪ/ là nguyên âm đôi: BAY-bi, không đọc thành “bê-bi”.",
+   "Nhấn âm tiết đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "em bé",
+    "definition": "Trẻ rất nhỏ, mới sinh hoặc chưa biết đi.",
+    "examples": [
+     {
+      "en": "The baby is sleeping.",
+      "vi": "Em bé đang ngủ."
+     },
+     {
+      "en": "My aunt just had a baby girl.",
+      "vi": "Dì tôi vừa sinh một bé gái."
+     },
+     {
+      "en": "Don't wake the baby!",
+      "vi": "Đừng đánh thức em bé!"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cưng, em yêu (cách gọi thân mật)",
+    "definition": "Cách gọi người yêu, rất thân mật.",
+    "examples": [
+     {
+      "en": "I miss you, baby.",
+      "vi": "Anh nhớ em, cưng à."
+     },
+     {
+      "en": "Don't cry, baby.",
+      "vi": "Đừng khóc nữa, cưng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "babies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a baby",
+    "vi": "sinh con",
+    "example": "She's going to have a baby in May."
+   },
+   {
+    "en": "baby boy/girl",
+    "vi": "bé trai/bé gái",
+    "example": "It's a baby girl!"
+   },
+   {
+    "en": "baby food",
+    "vi": "đồ ăn dặm",
+    "example": "This shop sells baby food."
+   }
+  ],
+  "usage_notes": [
+   "“Have a baby” nghĩa là sinh con; “be going to have a baby” là đang mang thai.",
+   "Dùng “it” cho em bé chưa rõ giới tính có thể nghe thiếu tế nhị; nên hỏi “Is it a boy or a girl?”."
+  ],
+  "synonyms": [
+   "infant"
+  ],
+  "related": [
+   "child",
+   "kid",
+   "toddler",
+   "newborn"
+  ]
+ },
+ "boy": {
+  "ipa": {
+   "uk": "/bɔɪ/",
+   "us": "/bɔɪ/"
+  },
+  "syllables": "boy",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /ɔɪ/: tròn môi ở “o” rồi trượt sang “i”, như “boi”.",
+   "Âm /b/ đầu rung nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con trai, cậu bé",
+    "definition": "Trẻ em hoặc thanh niên nam.",
+    "examples": [
+     {
+      "en": "There are fifteen boys in my class.",
+      "vi": "Lớp tôi có mười lăm bạn nam."
+     },
+     {
+      "en": "The boy is flying a kite.",
+      "vi": "Cậu bé đang thả diều."
+     },
+     {
+      "en": "Is the baby a boy or a girl?",
+      "vi": "Em bé là trai hay gái?"
+     }
+    ]
+   },
+   {
+    "pos": "exclamation",
+    "vi": "trời ơi, ồ",
+    "definition": "Dùng để bày tỏ cảm xúc mạnh (oh boy).",
+    "examples": [
+     {
+      "en": "Oh boy, it's hot today!",
+      "vi": "Trời ơi, hôm nay nóng quá!"
+     },
+     {
+      "en": "Boy, that was a long test.",
+      "vi": "Ôi, bài kiểm tra dài thật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "boys"
+   },
+   {
+    "label": "Danh từ",
+    "form": "boyhood (thời niên thiếu)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "little boy",
+    "vi": "cậu bé",
+    "example": "The little boy is crying."
+   },
+   {
+    "en": "baby boy",
+    "vi": "bé trai",
+    "example": "They had a baby boy."
+   },
+   {
+    "en": "boys and girls",
+    "vi": "các em (cách gọi học sinh)",
+    "example": "Good morning, boys and girls!"
+   }
+  ],
+  "usage_notes": [
+   "“Boy” chỉ trẻ em hoặc thanh niên nam; con trai của ai thì dùng “son”.",
+   "Gọi đàn ông trưởng thành là “boy” có thể bị coi là thiếu tôn trọng."
+  ],
+  "confusables": [
+   {
+    "word": "son",
+    "note": "con trai (quan hệ với bố mẹ)."
+   }
+  ],
+  "antonyms": [
+   "girl"
+  ],
+  "related": [
+   "man",
+   "son",
+   "boyfriend",
+   "child"
+  ]
+ },
+ "boyfriend": {
+  "ipa": {
+   "uk": "/ˈbɔɪfrend/",
+   "us": "/ˈbɔɪfrend/"
+  },
+  "syllables": "boy·friend",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: BOY-frend. Âm /d/ cuối nhẹ.",
+   "Cụm /fr/ đọc liền, không chèn âm “ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bạn trai",
+    "definition": "Người con trai mà mình đang hẹn hò, yêu đương.",
+    "examples": [
+     {
+      "en": "Her boyfriend is very tall.",
+      "vi": "Bạn trai cô ấy rất cao."
+     },
+     {
+      "en": "Do you have a boyfriend?",
+      "vi": "Bạn có bạn trai chưa?"
+     },
+     {
+      "en": "She met her boyfriend at university.",
+      "vi": "Cô ấy quen bạn trai ở trường đại học."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "boyfriends"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ex-boyfriend",
+    "vi": "bạn trai cũ",
+    "example": "I saw my ex-boyfriend at the café."
+   },
+   {
+    "en": "new boyfriend",
+    "vi": "bạn trai mới",
+    "example": "She introduced her new boyfriend to us."
+   }
+  ],
+  "usage_notes": [
+   "“Boyfriend” mang nghĩa người yêu; bạn bè là con trai thì nói “a friend” hoặc “a male friend”.",
+   "Hỏi “Do you have a boyfriend?” có thể là câu riêng tư, cần tế nhị."
+  ],
+  "confusables": [
+   {
+    "word": "friend",
+    "note": "bạn bè nói chung."
+   }
+  ],
+  "antonyms": [
+   "girlfriend"
+  ],
+  "related": [
+   "girlfriend",
+   "partner",
+   "date",
+   "couple"
+  ]
+ },
+ "born": {
+  "ipa": {
+   "uk": "/bɔːn/",
+   "us": "/bɔːrn/"
+  },
+  "syllables": "born",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɔː/ dài và tròn môi; giọng Mỹ có /r/. Không đọc thành “bon” ngắn.",
+   "Âm /n/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "được sinh ra",
+    "definition": "Dạng bị động của “bear”, dùng trong cấu trúc “be born”.",
+    "pattern": "be born + in/on/at",
+    "examples": [
+     {
+      "en": "I was born in 2005.",
+      "vi": "Tôi sinh năm 2005."
+     },
+     {
+      "en": "My sister was born in Hai Phong.",
+      "vi": "Em gái tôi sinh ở Hải Phòng."
+     },
+     {
+      "en": "Where were you born?",
+      "vi": "Bạn sinh ra ở đâu?"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "bẩm sinh",
+    "definition": "Có tài năng tự nhiên từ khi sinh ra.",
+    "examples": [
+     {
+      "en": "She is a born teacher.",
+      "vi": "Cô ấy là giáo viên bẩm sinh."
+     },
+     {
+      "en": "He's a born leader.",
+      "vi": "Anh ấy là người lãnh đạo bẩm sinh."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "be born in",
+    "vi": "sinh vào năm/tháng/nơi",
+    "example": "He was born in May."
+   },
+   {
+    "en": "be born on",
+    "vi": "sinh vào ngày",
+    "example": "I was born on 2 September."
+   },
+   {
+    "en": "newborn",
+    "vi": "trẻ sơ sinh",
+    "example": "The newborn baby is sleeping."
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng “was/were born”, không nói “I born in…” hay “I am born in…” khi nói về quá khứ.",
+   "Giới từ: “in” + năm/tháng/nơi chốn, “on” + ngày cụ thể."
+  ],
+  "confusables": [
+   {
+    "word": "borne",
+    "note": "quá khứ phân từ khác của “bear” (chịu đựng, mang); phát âm giống “born”."
+   }
+  ],
+  "related": [
+   "birth",
+   "birthday",
+   "baby"
+  ]
+ },
+ "bring": {
+  "ipa": {
+   "uk": "/brɪŋ/",
+   "us": "/brɪŋ/"
+  },
+  "syllables": "bring",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /br/ đọc liền; âm cuối /ŋ/ như “inh”, không bật /ɡ/.",
+   "Quá khứ “brought” đọc /brɔːt/, chữ “gh” câm."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "mang đến, đem theo",
+    "definition": "Mang cái gì hoặc dẫn ai đến chỗ người nói/nghe.",
+    "pattern": "bring sb sth · bring sth to sb",
+    "examples": [
+     {
+      "en": "Bring your book tomorrow.",
+      "vi": "Mai mang sách theo nhé."
+     },
+     {
+      "en": "Can you bring me a glass of water?",
+      "vi": "Bạn mang cho tôi một cốc nước được không?"
+     },
+     {
+      "en": "She brought her sister to the party.",
+      "vi": "Cô ấy dẫn em gái đến bữa tiệc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "brought",
+    "ipa": "/brɔːt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "brought",
+    "ipa": "/brɔːt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "bringing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "brings"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bring back",
+    "vi": "mang trả lại, gợi lại",
+    "example": "This song brings back memories."
+   },
+   {
+    "en": "bring up",
+    "vi": "nuôi nấng; nêu ra",
+    "example": "She was brought up by her grandparents."
+   },
+   {
+    "en": "bring luck",
+    "vi": "mang lại may mắn",
+    "example": "Red envelopes bring luck at Tet."
+   }
+  ],
+  "usage_notes": [
+   "“Bring” hướng về phía người nói (đến đây); “take” hướng ra xa (đến đó).",
+   "Quá khứ là “brought”, không phải “bringed” hay “brang”."
+  ],
+  "confusables": [
+   {
+    "word": "take",
+    "note": "mang đi (ra xa người nói)."
+   },
+   {
+    "word": "brought / bought",
+    "note": "quá khứ của bring và buy, dễ nhầm."
+   }
+  ],
+  "related": [
+   "take",
+   "carry",
+   "fetch"
+  ]
+ },
+ "buy": {
+  "ipa": {
+   "uk": "/baɪ/",
+   "us": "/baɪ/"
+  },
+  "syllables": "buy",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /baɪ/ giống hệt “bye” và “by”; chữ “u” câm.",
+   "Quá khứ “bought” đọc /bɔːt/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "mua",
+    "definition": "Trả tiền để có được thứ gì.",
+    "pattern": "buy sb sth · buy sth for sb · buy sth from sb",
+    "examples": [
+     {
+      "en": "I bought a new bike.",
+      "vi": "Tôi mua một chiếc xe đạp mới."
+     },
+     {
+      "en": "Where can I buy a SIM card?",
+      "vi": "Tôi có thể mua sim điện thoại ở đâu?"
+     },
+     {
+      "en": "Mum buys vegetables at the market.",
+      "vi": "Mẹ mua rau ở chợ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "bought",
+    "ipa": "/bɔːt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "bought",
+    "ipa": "/bɔːt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "buying"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "buys"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "buyer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "buy online",
+    "vi": "mua trực tuyến",
+    "example": "I usually buy clothes online."
+   },
+   {
+    "en": "buy a ticket",
+    "vi": "mua vé",
+    "example": "We bought tickets for the concert."
+   },
+   {
+    "en": "buy something for someone",
+    "vi": "mua gì cho ai",
+    "example": "I bought a gift for my dad."
+   }
+  ],
+  "usage_notes": [
+   "Hai cấu trúc tương đương: “buy my mum flowers” = “buy flowers for my mum”.",
+   "Quá khứ là “bought”, không phải “buyed”; dễ nhầm với “brought” (quá khứ của bring)."
+  ],
+  "confusables": [
+   {
+    "word": "brought",
+    "note": "quá khứ của bring (mang đến)."
+   },
+   {
+    "word": "bye",
+    "note": "tạm biệt; phát âm giống “buy”."
+   }
+  ],
+  "synonyms": [
+   "purchase"
+  ],
+  "antonyms": [
+   "sell"
+  ],
+  "related": [
+   "sell",
+   "shop",
+   "pay",
+   "price"
+  ]
+ },
+ "build": {
+  "ipa": {
+   "uk": "/bɪld/",
+   "us": "/bɪld/"
+  },
+  "syllables": "build",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “u” câm: build đọc /bɪld/ như “bild”, không đọc “bu-ild”.",
+   "Cuối từ /ld/: lưỡi chạm chân răng cho /l/ rồi bật nhẹ /d/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "xây, dựng",
+    "definition": "Làm ra nhà cửa, cầu đường hoặc đồ vật bằng cách ghép các phần lại.",
+    "examples": [
+     {
+      "en": "They are building a new bridge.",
+      "vi": "Họ đang xây một cây cầu mới."
+     },
+     {
+      "en": "My father built this house.",
+      "vi": "Bố tôi đã xây ngôi nhà này."
+     },
+     {
+      "en": "The kids built a sandcastle.",
+      "vi": "Bọn trẻ đắp một lâu đài cát."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "xây dựng, tạo dựng",
+    "definition": "Phát triển dần một điều gì đó như sự tin tưởng, sự nghiệp.",
+    "examples": [
+     {
+      "en": "It takes time to build trust.",
+      "vi": "Cần thời gian để xây dựng lòng tin."
+     },
+     {
+      "en": "She built her business from nothing.",
+      "vi": "Cô ấy gây dựng việc kinh doanh từ con số 0."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "built",
+    "ipa": "/bɪlt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "built",
+    "ipa": "/bɪlt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "building"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "builds"
+   },
+   {
+    "label": "Danh từ",
+    "form": "building (tòa nhà), builder (thợ xây)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "build a house",
+    "vi": "xây nhà",
+    "example": "They built a house by the river."
+   },
+   {
+    "en": "build a bridge",
+    "vi": "xây cầu",
+    "example": "The city will build a new bridge."
+   },
+   {
+    "en": "build trust",
+    "vi": "xây dựng lòng tin",
+    "example": "Good teachers build trust with students."
+   },
+   {
+    "en": "build up",
+    "vi": "tăng dần, tích lũy",
+    "example": "Exercise builds up your strength."
+   }
+  ],
+  "usage_notes": [
+   "Bất quy tắc: build → built → built (đọc /bɪlt/).",
+   "“building” vừa là V-ing vừa là danh từ “tòa nhà”."
+  ],
+  "confusables": [
+   {
+    "word": "built",
+    "note": "quá khứ, đọc /bɪlt/."
+   },
+   {
+    "word": "bill",
+    "note": "hóa đơn; phát âm gần giống phần đầu."
+   }
+  ],
+  "synonyms": [
+   "construct",
+   "make"
+  ],
+  "antonyms": [
+   "destroy"
+  ],
+  "related": [
+   "building",
+   "house",
+   "bridge"
+  ]
+ },
+ "borrow": {
+  "ipa": {
+   "uk": "/ˈbɒrəʊ/",
+   "us": "/ˈbɑːroʊ/"
+  },
+  "syllables": "bor·row",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: BOR-row. Chữ “w” cuối không đọc riêng; âm cuối là nguyên âm đôi /əʊ/ (Anh), /oʊ/ (Mỹ).",
+   "Chỉ đọc một âm /r/ dù viết “rr”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "mượn, vay",
+    "definition": "Lấy tạm vật hoặc tiền của người khác và sẽ trả lại.",
+    "pattern": "borrow something from somebody",
+    "examples": [
+     {
+      "en": "Can I borrow your pen?",
+      "vi": "Mình mượn cây bút của bạn được không?"
+     },
+     {
+      "en": "I borrowed a book from the library.",
+      "vi": "Tôi mượn một cuốn sách ở thư viện."
+     },
+     {
+      "en": "He borrowed money from the bank.",
+      "vi": "Anh ấy vay tiền ngân hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "borrowed"
+   },
+   {
+    "label": "V-ing",
+    "form": "borrowing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "borrows"
+   },
+   {
+    "label": "Danh từ",
+    "form": "borrower (người vay)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "borrow money",
+    "vi": "vay tiền",
+    "example": "Never borrow money you can't pay back."
+   },
+   {
+    "en": "borrow from",
+    "vi": "mượn từ",
+    "example": "I borrowed it from my brother."
+   },
+   {
+    "en": "borrow a book",
+    "vi": "mượn sách",
+    "example": "Students can borrow three books a week."
+   }
+  ],
+  "usage_notes": [
+   "Hay nhầm với “lend”: borrow là người mượn nhận vào, lend là người cho mượn đưa đi. Can I borrow your pen? = Can you lend me your pen?",
+   "Không nói “borrow me”; muốn ai cho mình mượn thì dùng “lend me”."
+  ],
+  "confusables": [
+   {
+    "word": "lend",
+    "note": "cho mượn, cho vay (chiều ngược lại)."
+   }
+  ],
+  "antonyms": [
+   "lend"
+  ],
+  "related": [
+   "lend",
+   "return",
+   "library",
+   "loan"
+  ]
+ },
+ "bad": {
+  "ipa": {
+   "uk": "/bæd/",
+   "us": "/bæd/"
+  },
+  "syllables": "bad",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /æ/ là “a” bẹt, miệng mở to: BÆD. Phân biệt với “bed” /bed/ (cái giường) có miệng hẹp hơn.",
+   "Âm /d/ cuối phải có, đừng đọc thành “bát”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "xấu, tệ, dở",
+    "definition": "Có chất lượng kém, không như mong muốn.",
+    "examples": [
+     {
+      "en": "The weather is bad today.",
+      "vi": "Hôm nay thời tiết xấu."
+     },
+     {
+      "en": "That was a bad film.",
+      "vi": "Phim đó dở quá."
+     },
+     {
+      "en": "I have some bad news.",
+      "vi": "Tôi có tin không vui."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "kém, dở (về việc gì)",
+    "definition": "Không giỏi làm việc gì.",
+    "pattern": "be bad at + N/V-ing",
+    "examples": [
+     {
+      "en": "I'm bad at cooking.",
+      "vi": "Tôi nấu ăn dở lắm."
+     },
+     {
+      "en": "He is bad at remembering names.",
+      "vi": "Anh ấy rất kém nhớ tên người."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "có hại",
+    "definition": "Gây hại cho sức khỏe hoặc cho ai.",
+    "pattern": "be bad for + somebody/something",
+    "examples": [
+     {
+      "en": "Smoking is bad for you.",
+      "vi": "Hút thuốc có hại cho sức khỏe."
+     },
+     {
+      "en": "Too much sugar is bad for your teeth.",
+      "vi": "Ăn nhiều đường hại răng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nặng, nghiêm trọng",
+    "definition": "Rất nghiêm trọng (tai nạn, bệnh).",
+    "examples": [
+     {
+      "en": "She has a bad cold.",
+      "vi": "Cô ấy bị cảm nặng."
+     },
+     {
+      "en": "There was a bad accident on the highway.",
+      "vi": "Có một vụ tai nạn nghiêm trọng trên cao tốc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "worse",
+    "ipa": "/wɜːs/"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "worst",
+    "ipa": "/wɜːst/"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "badly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bad news",
+    "vi": "tin xấu",
+    "example": "I'm afraid I have bad news."
+   },
+   {
+    "en": "bad at",
+    "vi": "kém về",
+    "example": "I'm bad at maths."
+   },
+   {
+    "en": "bad for",
+    "vi": "có hại cho",
+    "example": "Fast food is bad for your health."
+   },
+   {
+    "en": "feel bad",
+    "vi": "cảm thấy áy náy",
+    "example": "I feel bad about yesterday."
+   }
+  ],
+  "usage_notes": [
+   "So sánh bất quy tắc: bad → worse → worst.",
+   "“not bad” trong văn nói nghĩa là “khá tốt”: How was the test? Not bad!"
+  ],
+  "confusables": [
+   {
+    "word": "bed",
+    "note": "cái giường; phát âm khác nguyên âm."
+   },
+   {
+    "word": "badly",
+    "note": "trạng từ: tệ, nặng."
+   }
+  ],
+  "synonyms": [
+   "poor",
+   "terrible",
+   "awful"
+  ],
+  "antonyms": [
+   "good"
+  ],
+  "related": [
+   "worse",
+   "worst",
+   "badly"
+  ]
+ },
+ "big": {
+  "ipa": {
+   "uk": "/bɪɡ/",
+   "us": "/bɪɡ/"
+  },
+  "syllables": "big",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn, cuối là /ɡ/ nhẹ: BIG. Đừng đọc thành “bích” hay “bít”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "to, lớn",
+    "definition": "Có kích thước, số lượng hoặc mức độ lớn.",
+    "examples": [
+     {
+      "en": "They live in a big house.",
+      "vi": "Họ sống trong một ngôi nhà to."
+     },
+     {
+      "en": "Ho Chi Minh City is a big city.",
+      "vi": "TP.HCM là một thành phố lớn."
+     },
+     {
+      "en": "That's a big problem.",
+      "vi": "Đó là một vấn đề lớn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lớn (tuổi hơn)",
+    "definition": "Lớn tuổi hơn, thường dùng với anh chị em.",
+    "examples": [
+     {
+      "en": "This is my big sister.",
+      "vi": "Đây là chị gái tôi."
+     },
+     {
+      "en": "You're a big boy now.",
+      "vi": "Con lớn rồi đấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "bigger"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "biggest"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "big city",
+    "vi": "thành phố lớn",
+    "example": "I want to live in a big city."
+   },
+   {
+    "en": "big brother/sister",
+    "vi": "anh trai/chị gái",
+    "example": "My big brother is a doctor."
+   },
+   {
+    "en": "big deal",
+    "vi": "chuyện lớn",
+    "example": "Don't worry, it's no big deal."
+   },
+   {
+    "en": "big smile",
+    "vi": "nụ cười tươi",
+    "example": "He had a big smile on his face."
+   }
+  ],
+  "usage_notes": [
+   "So sánh gấp đôi “g”: bigger, biggest.",
+   "“big” thân mật, dùng nhiều trong văn nói; “large” hay dùng cho kích cỡ, số lượng trong văn viết."
+  ],
+  "confusables": [
+   {
+    "word": "large",
+    "note": "lớn (về kích cỡ, hay dùng cho size)."
+   },
+   {
+    "word": "bag",
+    "note": "cái túi; phát âm khác nguyên âm."
+   }
+  ],
+  "synonyms": [
+   "large",
+   "huge"
+  ],
+  "antonyms": [
+   "small",
+   "little"
+  ],
+  "related": [
+   "huge",
+   "large",
+   "size"
+  ]
+ },
+ "busy": {
+  "ipa": {
+   "uk": "/ˈbɪzi/",
+   "us": "/ˈbɪzi/"
+  },
+  "syllables": "bus·y",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“u” trong busy đọc /ɪ/: BI-zi. Đừng đọc theo chữ thành “bớt-xi” hay “bu-zi”.",
+   "Chữ “s” đọc /z/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "bận, bận rộn",
+    "definition": "Có nhiều việc phải làm.",
+    "pattern": "be busy + V-ing · be busy with + N",
+    "examples": [
+     {
+      "en": "I'm busy right now.",
+      "vi": "Bây giờ tôi đang bận."
+     },
+     {
+      "en": "Mum is busy cooking.",
+      "vi": "Mẹ đang bận nấu ăn."
+     },
+     {
+      "en": "She had a busy week.",
+      "vi": "Cô ấy có một tuần bận rộn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "đông đúc, nhộn nhịp",
+    "definition": "Có nhiều người, xe cộ.",
+    "examples": [
+     {
+      "en": "Ben Thanh Market is always busy.",
+      "vi": "Chợ Bến Thành lúc nào cũng đông."
+     },
+     {
+      "en": "This is a busy street.",
+      "vi": "Đây là con phố đông đúc."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "đang bận máy (điện thoại)",
+    "definition": "Đường dây đang có người dùng.",
+    "examples": [
+     {
+      "en": "The line is busy.",
+      "vi": "Máy đang bận."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "busier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "busiest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "business (kinh doanh)",
+    "ipa": "/ˈbɪznəs/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "busy with",
+    "vi": "bận với",
+    "example": "I'm busy with my homework."
+   },
+   {
+    "en": "busy day",
+    "vi": "ngày bận rộn",
+    "example": "Monday is my busiest day."
+   },
+   {
+    "en": "busy street",
+    "vi": "phố đông đúc",
+    "example": "Be careful on busy streets."
+   },
+   {
+    "en": "keep busy",
+    "vi": "giữ cho bận rộn",
+    "example": "Grandpa keeps busy in his garden."
+   }
+  ],
+  "usage_notes": [
+   "Bận làm gì dùng “busy + V-ing”: I'm busy studying. Không nói “busy to study”.",
+   "So sánh đổi y thành i: busier, busiest."
+  ],
+  "confusables": [
+   {
+    "word": "business",
+    "note": "công việc kinh doanh; đọc /ˈbɪznəs/."
+   }
+  ],
+  "synonyms": [
+   "occupied"
+  ],
+  "antonyms": [
+   "free"
+  ],
+  "related": [
+   "free",
+   "work",
+   "crowded"
+  ]
+ },
+ "boring": {
+  "ipa": {
+   "uk": "/ˈbɔːrɪŋ/",
+   "us": "/ˈbɔːrɪŋ/"
+  },
+  "syllables": "bor·ing",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: BOR-ing. Cuối /ɪŋ/ như “ing”, không đọc “bo-rin”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "chán, nhàm chán",
+    "definition": "Không thú vị, làm người ta chán.",
+    "examples": [
+     {
+      "en": "The film was boring.",
+      "vi": "Bộ phim chán quá."
+     },
+     {
+      "en": "This lesson isn't boring at all.",
+      "vi": "Bài học này không hề nhàm chán."
+     },
+     {
+      "en": "My job is a bit boring.",
+      "vi": "Công việc của tôi hơi nhàm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "bored (cảm thấy chán)"
+   },
+   {
+    "label": "Động từ",
+    "form": "bore (làm chán)"
+   },
+   {
+    "label": "Danh từ",
+    "form": "boredom (sự buồn chán)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "boring film",
+    "vi": "phim chán",
+    "example": "I fell asleep during the boring film."
+   },
+   {
+    "en": "boring job",
+    "vi": "công việc nhàm chán",
+    "example": "He quit his boring job."
+   },
+   {
+    "en": "really boring",
+    "vi": "chán thật sự",
+    "example": "The trip was really boring."
+   }
+  ],
+  "usage_notes": [
+   "Phân biệt: “boring” là cái gây chán (The film is boring), “bored” là người thấy chán (I'm bored).",
+   "Nói “I'm boring” nghĩa là “tôi là người nhạt nhẽo”, không phải “tôi thấy chán”."
+  ],
+  "confusables": [
+   {
+    "word": "bored",
+    "note": "cảm thấy chán (dùng cho người)."
+   }
+  ],
+  "synonyms": [
+   "dull"
+  ],
+  "antonyms": [
+   "interesting",
+   "exciting"
+  ],
+  "related": [
+   "bored",
+   "interesting",
+   "fun"
+  ]
+ },
+ "blue": {
+  "ipa": {
+   "uk": "/bluː/",
+   "us": "/bluː/"
+  },
+  "syllables": "blue",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /bl/ đọc liền, “ue” là /uː/ dài: BLUU. Không đọc “bờ-lu”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu xanh dương",
+    "definition": "Có màu của bầu trời trong hoặc biển.",
+    "examples": [
+     {
+      "en": "The sky is blue today.",
+      "vi": "Hôm nay trời xanh."
+     },
+     {
+      "en": "She has a blue dress.",
+      "vi": "Cô ấy có một chiếc váy màu xanh dương."
+     },
+     {
+      "en": "Our school uniform is white and blue.",
+      "vi": "Đồng phục trường tôi màu trắng và xanh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "màu xanh dương",
+    "definition": "Tên của màu này.",
+    "examples": [
+     {
+      "en": "Blue is my favourite colour.",
+      "vi": "Xanh dương là màu tôi thích nhất."
+     },
+     {
+      "en": "The room is painted in light blue.",
+      "vi": "Căn phòng sơn màu xanh nhạt."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "buồn (thân mật)",
+    "definition": "Cảm thấy buồn.",
+    "examples": [
+     {
+      "en": "I'm feeling a bit blue today.",
+      "vi": "Hôm nay tôi thấy hơi buồn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "bluer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "bluest"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dark blue",
+    "vi": "xanh đậm, xanh than",
+    "example": "He wore a dark blue suit."
+   },
+   {
+    "en": "light blue",
+    "vi": "xanh nhạt",
+    "example": "I like light blue shirts."
+   },
+   {
+    "en": "navy blue",
+    "vi": "xanh hải quân",
+    "example": "Navy blue is a dark blue."
+   },
+   {
+    "en": "sky blue",
+    "vi": "xanh da trời",
+    "example": "She painted the wall sky blue."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "once in a blue moon",
+    "vi": "hiếm khi, năm thì mười họa",
+    "example": "We eat out once in a blue moon."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Việt dùng “xanh” cho cả blue và green; tiếng Anh tách riêng: trời là blue, lá cây là green.",
+   "“blue” còn có nghĩa “buồn” trong văn nói."
+  ],
+  "confusables": [
+   {
+    "word": "blew",
+    "note": "quá khứ của blow (thổi), đọc giống blue."
+   },
+   {
+    "word": "green",
+    "note": "xanh lá."
+   }
+  ],
+  "related": [
+   "colour",
+   "green",
+   "sky",
+   "sea"
+  ]
+ },
+ "bright": {
+  "ipa": {
+   "uk": "/braɪt/",
+   "us": "/braɪt/"
+  },
+  "syllables": "bright",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Cụm /br/ đọc liền, “igh” là /aɪ/, cuối /t/: BRAIT. Không đọc “bờ-rai”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tươi (màu)",
+    "definition": "Màu rực rỡ, nổi bật.",
+    "examples": [
+     {
+      "en": "She likes bright colours.",
+      "vi": "Cô ấy thích màu tươi."
+     },
+     {
+      "en": "He wore a bright red shirt.",
+      "vi": "Anh ấy mặc áo đỏ tươi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "sáng",
+    "definition": "Có nhiều ánh sáng, chói.",
+    "examples": [
+     {
+      "en": "The sun is very bright today.",
+      "vi": "Hôm nay nắng chói chang."
+     },
+     {
+      "en": "The room is bright and clean.",
+      "vi": "Căn phòng sáng sủa và sạch sẽ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thông minh, sáng dạ",
+    "definition": "Nhanh hiểu, học giỏi.",
+    "examples": [
+     {
+      "en": "She's a bright student.",
+      "vi": "Cô ấy là học sinh sáng dạ."
+     },
+     {
+      "en": "That's a bright idea!",
+      "vi": "Ý hay đấy!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "brighter"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "brightest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "brightly"
+   },
+   {
+    "label": "Động từ",
+    "form": "brighten (làm sáng lên)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bright colours",
+    "vi": "màu tươi sáng",
+    "example": "Kids' toys come in bright colours."
+   },
+   {
+    "en": "bright light",
+    "vi": "ánh sáng chói",
+    "example": "The bright light hurt my eyes."
+   },
+   {
+    "en": "bright future",
+    "vi": "tương lai tươi sáng",
+    "example": "You have a bright future."
+   },
+   {
+    "en": "bright student",
+    "vi": "học sinh sáng dạ",
+    "example": "He's a bright student."
+   }
+  ],
+  "usage_notes": [
+   "“bright” trước màu nghĩa là tươi, rực: bright yellow, bright green.",
+   "Khen ai thông minh, “bright” nhẹ nhàng hơn “clever”."
+  ],
+  "confusables": [
+   {
+    "word": "light",
+    "note": "nhạt (màu), sáng."
+   },
+   {
+    "word": "bride",
+    "note": "cô dâu."
+   }
+  ],
+  "synonyms": [
+   "shiny",
+   "clever"
+  ],
+  "antonyms": [
+   "dark",
+   "dull"
+  ],
+  "related": [
+   "light",
+   "sun",
+   "colour"
+  ]
+ },
+ "bottom": {
+  "ipa": {
+   "uk": "/ˈbɒtəm/",
+   "us": "/ˈbɑːtəm/"
+  },
+  "syllables": "bot·tom",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: BOT-təm. Giọng Mỹ, “tt” thường đọc như /d/ nhẹ: BA-đờm.",
+   "Âm cuối /əm/ nhẹ, ngậm môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phía dưới, đáy",
+    "definition": "Phần thấp nhất của vật hoặc nơi.",
+    "examples": [
+     {
+      "en": "Write your name at the bottom of the page.",
+      "vi": "Viết tên ở cuối trang."
+     },
+     {
+      "en": "The coins are at the bottom of the bag.",
+      "vi": "Mấy đồng xu ở dưới đáy túi."
+     },
+     {
+      "en": "We stopped at the bottom of the hill.",
+      "vi": "Chúng tôi dừng ở chân đồi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "dưới cùng",
+    "definition": "Ở vị trí thấp nhất.",
+    "examples": [
+     {
+      "en": "The plates are on the bottom shelf.",
+      "vi": "Đĩa để ở kệ dưới cùng."
+     },
+     {
+      "en": "Look at the bottom picture.",
+      "vi": "Nhìn bức tranh phía dưới cùng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mông (thân mật)",
+    "definition": "Phần cơ thể dùng để ngồi.",
+    "examples": [
+     {
+      "en": "The baby fell on his bottom.",
+      "vi": "Em bé ngã ngồi phịch xuống."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bottoms"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at the bottom of",
+    "vi": "ở dưới cùng của",
+    "example": "Sign at the bottom of the form."
+   },
+   {
+    "en": "bottom shelf",
+    "vi": "kệ dưới cùng",
+    "example": "The books are on the bottom shelf."
+   },
+   {
+    "en": "from the bottom of my heart",
+    "vi": "từ tận đáy lòng",
+    "example": "Thank you from the bottom of my heart."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “at the bottom of” cho vị trí dưới cùng; trái nghĩa là “at the top of”."
+  ],
+  "confusables": [
+   {
+    "word": "button",
+    "note": "cái nút, cúc áo."
+   }
+  ],
+  "synonyms": [
+   "base"
+  ],
+  "antonyms": [
+   "top"
+  ],
+  "related": [
+   "top",
+   "under",
+   "below"
+  ]
+ },
+ "body": {
+  "ipa": {
+   "uk": "/ˈbɒdi/",
+   "us": "/ˈbɑːdi/"
+  },
+  "syllables": "bo·dy",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh: “o” là /ɒ/ ngắn, tròn môi (BO-đi); giọng Mỹ mở miệng rộng /ɑː/ (BA-đi), và /d/ đọc rất nhẹ.",
+   "Nhấn âm đầu, “-dy” đọc /di/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cơ thể",
+    "definition": "Toàn bộ phần vật chất của người hoặc con vật.",
+    "examples": [
+     {
+      "en": "Exercise is good for your body.",
+      "vi": "Tập thể dục tốt cho cơ thể."
+     },
+     {
+      "en": "The human body needs water.",
+      "vi": "Cơ thể người cần nước."
+     },
+     {
+      "en": "My whole body hurts after the game.",
+      "vi": "Sau trận đấu, cả người tôi đau nhức."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thân mình",
+    "definition": "Phần chính của cơ thể, không tính đầu, tay và chân.",
+    "examples": [
+     {
+      "en": "The snake has a long body.",
+      "vi": "Con rắn có thân dài."
+     },
+     {
+      "en": "He has a strong body but thin legs.",
+      "vi": "Anh ấy có thân hình khỏe nhưng chân gầy."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thi thể, xác",
+    "definition": "Cơ thể của người đã chết.",
+    "examples": [
+     {
+      "en": "The police found a body in the river.",
+      "vi": "Cảnh sát tìm thấy một thi thể dưới sông."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cơ quan, tổ chức",
+    "definition": "Một nhóm người hoặc tổ chức làm việc chung, nhất là của nhà nước.",
+    "examples": [
+     {
+      "en": "The school's governing body meets every month.",
+      "vi": "Hội đồng quản lý của trường họp mỗi tháng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bodies"
+   },
+   {
+    "label": "Tính từ",
+    "form": "bodily"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "parts of the body",
+    "vi": "các bộ phận cơ thể",
+    "example": "Let's learn the parts of the body."
+   },
+   {
+    "en": "a healthy body",
+    "vi": "cơ thể khỏe mạnh"
+   },
+   {
+    "en": "body language",
+    "vi": "ngôn ngữ cơ thể",
+    "example": "Body language is important in interviews."
+   },
+   {
+    "en": "body temperature",
+    "vi": "thân nhiệt",
+    "example": "Normal body temperature is about 37 degrees."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều đổi “y” thành “ies”: bodies.",
+   "“Somebody/nobody/everybody” có gốc từ “body” nhưng nghĩa là “ai đó/không ai/mọi người”."
+  ],
+  "related": [
+   "head",
+   "arm",
+   "leg",
+   "health",
+   "skin"
+  ]
+ },
+ "back": {
+  "ipa": {
+   "uk": "/bæk/",
+   "us": "/bæk/"
+  },
+  "syllables": "back",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /æ/ mở miệng rộng; âm /k/ cuối dứt khoát: BÆK. Không đọc “béc”.",
+   "Khác “bag” /bæɡ/ (âm cuối rung) và “black” /blæk/."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "lại, trở lại, về",
+    "definition": "Về lại nơi, trạng thái trước đó, hoặc đáp lại ai.",
+    "pattern": "come/go/get back · call/give back",
+    "examples": [
+     {
+      "en": "I'll be back in five minutes.",
+      "vi": "Năm phút nữa tôi quay lại."
+     },
+     {
+      "en": "Please call me back later.",
+      "vi": "Lát nữa gọi lại cho tôi nhé."
+     },
+     {
+      "en": "When did you come back from Da Lat?",
+      "vi": "Bạn từ Đà Lạt về khi nào?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lưng",
+    "definition": "Phần phía sau cơ thể, từ cổ đến mông.",
+    "examples": [
+     {
+      "en": "My back hurts after sitting all day.",
+      "vi": "Ngồi cả ngày nên lưng tôi đau."
+     },
+     {
+      "en": "He lay on his back and looked at the sky.",
+      "vi": "Anh ấy nằm ngửa nhìn trời."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phía sau, mặt sau",
+    "definition": "Phần sau cùng của một nơi hoặc một vật.",
+    "examples": [
+     {
+      "en": "Let's sit at the back of the bus.",
+      "vi": "Ngồi ở cuối xe buýt đi."
+     },
+     {
+      "en": "Write your name on the back of the paper.",
+      "vi": "Viết tên vào mặt sau tờ giấy."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "sau, phía sau",
+    "definition": "Ở phía sau.",
+    "examples": [
+     {
+      "en": "Use the back door, please.",
+      "vi": "Làm ơn đi cửa sau."
+     },
+     {
+      "en": "Kids sit in the back seat.",
+      "vi": "Trẻ em ngồi ghế sau."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "ủng hộ; lùi (xe)",
+    "definition": "Ủng hộ ai hoặc cho xe đi lùi.",
+    "pattern": "back somebody (up) · back (something) out/into",
+    "examples": [
+     {
+      "en": "My parents backed my decision.",
+      "vi": "Bố mẹ ủng hộ quyết định của tôi."
+     },
+     {
+      "en": "She backed the car out of the garage.",
+      "vi": "Cô ấy lùi xe ra khỏi ga-ra."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "backs"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "backed"
+   },
+   {
+    "label": "V-ing",
+    "form": "backing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "come back",
+    "vi": "quay lại",
+    "example": "Come back soon!"
+   },
+   {
+    "en": "call back",
+    "vi": "gọi lại"
+   },
+   {
+    "en": "back pain",
+    "vi": "đau lưng",
+    "example": "Many office workers have back pain."
+   },
+   {
+    "en": "at the back",
+    "vi": "ở phía sau"
+   },
+   {
+    "en": "back up",
+    "vi": "ủng hộ; sao lưu",
+    "example": "Back up your files every week."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "behind somebody's back",
+    "vi": "sau lưng ai",
+    "example": "Don't talk about her behind her back."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “trở lại” (come back, give back) gặp nhiều hơn nghĩa “lưng” trong giao tiếp hằng ngày.",
+   "“Đau lưng” là “back pain” hoặc “My back hurts”; “backache” cũng đúng."
+  ],
+  "antonyms": [
+   "front"
+  ],
+  "related": [
+   "body",
+   "shoulder",
+   "return",
+   "behind"
+  ]
+ },
+ "bone": {
+  "ipa": {
+   "uk": "/bəʊn/",
+   "us": "/boʊn/"
+  },
+  "syllables": "bone",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /əʊ/ hoặc /oʊ/: BÂUN, không đọc “bôn” hay “bon”.",
+   "Chữ “e” cuối câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xương",
+    "definition": "Phần cứng bên trong cơ thể người và động vật.",
+    "examples": [
+     {
+      "en": "He broke a bone in his foot.",
+      "vi": "Anh ấy bị gãy một xương ở bàn chân."
+     },
+     {
+      "en": "Milk is good for your bones.",
+      "vi": "Sữa tốt cho xương."
+     },
+     {
+      "en": "The dog is chewing a bone.",
+      "vi": "Con chó đang gặm khúc xương."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "xương (cá), hóc xương",
+    "definition": "Xương nhỏ trong cá hoặc thịt khi ăn.",
+    "examples": [
+     {
+      "en": "Be careful, this fish has many bones.",
+      "vi": "Cẩn thận, cá này nhiều xương lắm."
+     },
+     {
+      "en": "I got a fish bone stuck in my throat.",
+      "vi": "Tôi bị hóc xương cá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bones"
+   },
+   {
+    "label": "Tính từ",
+    "form": "bony"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "break a bone",
+    "vi": "gãy xương"
+   },
+   {
+    "en": "fish bone",
+    "vi": "xương cá"
+   },
+   {
+    "en": "chicken bones",
+    "vi": "xương gà"
+   },
+   {
+    "en": "bone broth",
+    "vi": "nước hầm xương",
+    "example": "Pho is made with bone broth."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "bone dry",
+    "vi": "khô khốc",
+    "example": "The field was bone dry."
+   },
+   {
+    "en": "have a bone to pick with somebody",
+    "vi": "có chuyện cần nói phải trái với ai"
+   }
+  ],
+  "usage_notes": [
+   "“Gãy xương” là “break a bone”, không nói “broke bone” thiếu mạo từ.",
+   "Nước dùng phở, bún hầm từ xương là “bone broth”."
+  ],
+  "related": [
+   "body",
+   "skeleton",
+   "blood",
+   "skin"
+  ]
+ },
+ "blood": {
+  "ipa": {
+   "uk": "/blʌd/",
+   "us": "/blʌd/"
+  },
+  "syllables": "blood",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“oo” ở đây đọc /ʌ/ ngắn (giống “ă”): BLĂD. Không đọc /uː/ như “food”.",
+   "Cụm /bl/ đầu đọc liền, âm /d/ cuối nhẹ nhưng phải có."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máu",
+    "definition": "Chất lỏng màu đỏ chảy trong cơ thể.",
+    "examples": [
+     {
+      "en": "There's blood on your shirt.",
+      "vi": "Áo bạn dính máu kìa."
+     },
+     {
+      "en": "The nurse took a blood sample.",
+      "vi": "Y tá lấy mẫu máu."
+     },
+     {
+      "en": "He gives blood twice a year.",
+      "vi": "Anh ấy hiến máu hai lần một năm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dòng dõi, huyết thống",
+    "definition": "Quan hệ gia đình, dòng họ.",
+    "examples": [
+     {
+      "en": "Music is in her blood.",
+      "vi": "Âm nhạc ngấm trong máu cô ấy."
+     },
+     {
+      "en": "We are related by blood.",
+      "vi": "Chúng tôi có quan hệ máu mủ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "bloody"
+   },
+   {
+    "label": "Động từ",
+    "form": "bleed (chảy máu)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "blood pressure",
+    "vi": "huyết áp",
+    "example": "My mum checks her blood pressure every day."
+   },
+   {
+    "en": "blood test",
+    "vi": "xét nghiệm máu"
+   },
+   {
+    "en": "give/donate blood",
+    "vi": "hiến máu"
+   },
+   {
+    "en": "blood type",
+    "vi": "nhóm máu",
+    "example": "My blood type is O."
+   },
+   {
+    "en": "lose blood",
+    "vi": "mất máu"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "blood is thicker than water",
+    "vi": "một giọt máu đào hơn ao nước lã"
+   }
+  ],
+  "usage_notes": [
+   "“blood” không đếm được: không nói “a blood” hay “bloods”.",
+   "Chảy máu là động từ “bleed” (quá khứ “bled”): My nose is bleeding."
+  ],
+  "confusables": [
+   {
+    "word": "flood",
+    "note": "lũ lụt; cùng cách đọc /ʌ/."
+   }
+  ],
+  "related": [
+   "heart",
+   "body",
+   "bleed",
+   "bone"
+  ]
+ },
+ "brain": {
+  "ipa": {
+   "uk": "/breɪn/",
+   "us": "/breɪn/"
+  },
+  "syllables": "brain",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eɪ/: BRÂYN. Cụm /br/ đầu đọc liền.",
+   "Âm /n/ cuối rõ; đừng đọc thành “brem”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "não, bộ não",
+    "definition": "Cơ quan trong đầu điều khiển suy nghĩ, cảm giác và cử động.",
+    "examples": [
+     {
+      "en": "The brain controls the body.",
+      "vi": "Não điều khiển cơ thể."
+     },
+     {
+      "en": "Sleep is important for your brain.",
+      "vi": "Giấc ngủ quan trọng với não bộ."
+     },
+     {
+      "en": "Reading is good exercise for the brain.",
+      "vi": "Đọc sách là bài tập tốt cho não."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trí óc, trí thông minh; người giỏi",
+    "definition": "Khả năng suy nghĩ; hoặc người rất thông minh (thân mật).",
+    "examples": [
+     {
+      "en": "Use your brain!",
+      "vi": "Động não đi!"
+     },
+     {
+      "en": "She's the brains of the team.",
+      "vi": "Cô ấy là bộ não của cả nhóm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "brains"
+   },
+   {
+    "label": "Tính từ",
+    "form": "brainy (thông minh)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "brain damage",
+    "vi": "tổn thương não"
+   },
+   {
+    "en": "brainstorm",
+    "vi": "động não, cùng nghĩ ý tưởng",
+    "example": "Let's brainstorm some ideas."
+   },
+   {
+    "en": "rack your brain(s)",
+    "vi": "vắt óc suy nghĩ",
+    "example": "I racked my brain for the answer."
+   },
+   {
+    "en": "left/right brain",
+    "vi": "não trái/phải"
+   }
+  ],
+  "usage_notes": [
+   "“the brains” (số nhiều) có thể chỉ người lên ý tưởng chính: He's the brains behind the project.",
+   "“Brain drain” là chảy máu chất xám."
+  ],
+  "synonyms": [
+   "mind"
+  ],
+  "related": [
+   "head",
+   "think",
+   "smart",
+   "body"
+  ]
+ },
+ "breathe": {
+  "ipa": {
+   "uk": "/briːð/",
+   "us": "/briːð/"
+  },
+  "syllables": "breathe",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài và âm cuối /ð/ rung (lưỡi giữa răng, có rung cổ): BRIIDH.",
+   "Phân biệt với danh từ “breath” /breθ/: nguyên âm ngắn, /θ/ không rung."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thở, hít thở",
+    "definition": "Đưa không khí vào và ra khỏi phổi.",
+    "pattern": "breathe in/out",
+    "examples": [
+     {
+      "en": "Breathe in through your nose.",
+      "vi": "Hít vào bằng mũi."
+     },
+     {
+      "en": "It's hard to breathe in this smoke.",
+      "vi": "Trong khói này khó thở quá."
+     },
+     {
+      "en": "Relax and breathe slowly.",
+      "vi": "Thư giãn và thở chậm thôi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thổi vào, mang lại (sức sống)",
+    "definition": "Mang lại sinh khí, năng lượng mới.",
+    "pattern": "breathe life into something",
+    "examples": [
+     {
+      "en": "The new manager breathed life into the team.",
+      "vi": "Quản lý mới thổi luồng sinh khí vào đội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "breathed"
+   },
+   {
+    "label": "V-ing",
+    "form": "breathing"
+   },
+   {
+    "label": "Danh từ",
+    "form": "breath",
+    "ipa": "/breθ/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "breathe in/out",
+    "vi": "hít vào/thở ra",
+    "example": "Breathe in deeply, then breathe out."
+   },
+   {
+    "en": "breathe deeply",
+    "vi": "thở sâu"
+   },
+   {
+    "en": "breathe fresh air",
+    "vi": "hít thở không khí trong lành"
+   },
+   {
+    "en": "hard to breathe",
+    "vi": "khó thở"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "breathe a sigh of relief",
+    "vi": "thở phào nhẹ nhõm",
+    "example": "We breathed a sigh of relief when he arrived."
+   }
+  ],
+  "usage_notes": [
+   "“breathe” là động từ, “breath” là danh từ: take a deep breath (hít một hơi thật sâu).",
+   "Chú ý chữ “e” cuối làm đổi cả nguyên âm và phụ âm cuối."
+  ],
+  "confusables": [
+   {
+    "word": "breath",
+    "note": "hơi thở (danh từ); /breθ/."
+   }
+  ],
+  "related": [
+   "breath",
+   "air",
+   "lung",
+   "nose"
+  ]
+ },
+ "bored": {
+  "ipa": {
+   "uk": "/bɔːd/",
+   "us": "/bɔːrd/"
+  },
+  "syllables": "bored",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc một âm tiết: BOOD (Anh), BOORD (Mỹ). Đuôi “-ed” đọc /d/.",
+   "Đọc giống hệt “board” (tấm bảng)."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "chán, buồn chán",
+    "definition": "Cảm thấy chán vì không có gì thú vị để làm.",
+    "pattern": "be bored with/of something",
+    "examples": [
+     {
+      "en": "I'm bored. Let's go out.",
+      "vi": "Chán quá. Đi chơi đi."
+     },
+     {
+      "en": "The students looked bored in class.",
+      "vi": "Học sinh trông chán nản trong giờ học."
+     },
+     {
+      "en": "He's bored with his job.",
+      "vi": "Anh ấy chán công việc của mình rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "bore"
+   },
+   {
+    "label": "Tính từ",
+    "form": "boring (nhàm chán)"
+   },
+   {
+    "label": "Danh từ",
+    "form": "boredom"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bored with",
+    "vi": "chán cái gì"
+   },
+   {
+    "en": "get bored",
+    "vi": "bắt đầu chán",
+    "example": "Children get bored easily."
+   },
+   {
+    "en": "bored to death/tears",
+    "vi": "chán muốn chết"
+   },
+   {
+    "en": "feel bored",
+    "vi": "cảm thấy chán"
+   }
+  ],
+  "usage_notes": [
+   "“I'm bored” = tôi thấy chán; “I'm boring” = tôi là người nhạt nhẽo. Người Việt hay nhầm hai từ này.",
+   "“bored with” chuẩn hơn; “bored of” phổ biến trong văn nói Anh."
+  ],
+  "confusables": [
+   {
+    "word": "boring",
+    "note": "nhàm chán (miêu tả sự việc, người)."
+   },
+   {
+    "word": "board",
+    "note": "tấm bảng; đọc giống “bored”."
+   }
+  ],
+  "antonyms": [
+   "excited",
+   "interested"
+  ],
+  "related": [
+   "boring",
+   "tired",
+   "boredom"
+  ]
+ },
+ "brave": {
+  "ipa": {
+   "uk": "/breɪv/",
+   "us": "/breɪv/"
+  },
+  "syllables": "brave",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eɪ/, kết thúc /v/ rung: BRÂYV. Đừng đọc /v/ thành /p/ hay bỏ đi.",
+   "Chữ “e” cuối câm."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "dũng cảm, can đảm",
+    "definition": "Không sợ nguy hiểm hay khó khăn.",
+    "examples": [
+     {
+      "en": "The firefighters were very brave.",
+      "vi": "Những người lính cứu hỏa rất dũng cảm."
+     },
+     {
+      "en": "Be brave! It's just a small injection.",
+      "vi": "Can đảm lên! Chỉ là mũi tiêm nhỏ thôi."
+     },
+     {
+      "en": "It was brave of you to speak up.",
+      "vi": "Bạn thật can đảm khi dám lên tiếng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đương đầu, bất chấp",
+    "definition": "Đối mặt với điều khó khăn, khó chịu.",
+    "pattern": "brave the rain/cold/crowds",
+    "examples": [
+     {
+      "en": "Thousands braved the rain to watch the fireworks.",
+      "vi": "Hàng nghìn người đội mưa xem pháo hoa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "braver"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "bravest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "bravery"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "bravely"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "brave soldier",
+    "vi": "người lính dũng cảm"
+   },
+   {
+    "en": "a brave decision",
+    "vi": "một quyết định can đảm"
+   },
+   {
+    "en": "brave the weather",
+    "vi": "bất chấp thời tiết"
+   },
+   {
+    "en": "It's brave of you to…",
+    "vi": "Bạn thật can đảm khi…"
+   }
+  ],
+  "usage_notes": [
+   "“brave” thường khen ai; “bold” cũng là táo bạo nhưng có thể mang nghĩa liều.",
+   "Dỗ trẻ con: “Be a brave girl/boy!”"
+  ],
+  "synonyms": [
+   "courageous",
+   "bold",
+   "fearless"
+  ],
+  "antonyms": [
+   "scared",
+   "cowardly"
+  ],
+  "related": [
+   "hero",
+   "fear",
+   "confident"
+  ]
+ },
+ "breakfast": {
+  "ipa": {
+   "uk": "/ˈbrekfəst/",
+   "us": "/ˈbrekfəst/"
+  },
+  "syllables": "break·fast",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc BREK-fơst: “ea” là /e/ ngắn, không đọc “brếch-phát” hay /iː/.",
+   "“-fast” đọc nhẹ /fəst/, không đọc như từ “fast” /fɑːst/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bữa sáng",
+    "definition": "Bữa ăn đầu tiên trong ngày.",
+    "examples": [
+     {
+      "en": "I have pho for breakfast.",
+      "vi": "Tôi ăn phở vào bữa sáng."
+     },
+     {
+      "en": "Breakfast is the most important meal of the day.",
+      "vi": "Bữa sáng là bữa quan trọng nhất trong ngày."
+     },
+     {
+      "en": "Did you have breakfast yet?",
+      "vi": "Bạn ăn sáng chưa?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "ăn sáng (trang trọng)",
+    "definition": "Ăn bữa sáng.",
+    "examples": [
+     {
+      "en": "We breakfasted on the hotel terrace.",
+      "vi": "Chúng tôi ăn sáng trên sân hiên khách sạn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have breakfast",
+    "vi": "ăn sáng",
+    "example": "We have breakfast at seven."
+   },
+   {
+    "en": "eat breakfast",
+    "vi": "ăn sáng"
+   },
+   {
+    "en": "skip breakfast",
+    "vi": "bỏ bữa sáng",
+    "example": "Don't skip breakfast."
+   },
+   {
+    "en": "for breakfast",
+    "vi": "cho bữa sáng"
+   },
+   {
+    "en": "breakfast included",
+    "vi": "bao gồm bữa sáng (khách sạn)"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng mạo từ: “have breakfast”, không nói “have a breakfast” (trừ khi có tính từ: a big breakfast).",
+   "Ăn gì vào bữa sáng dùng “for”: bread for breakfast."
+  ],
+  "related": [
+   "lunch",
+   "dinner",
+   "meal",
+   "morning",
+   "brunch"
+  ]
+ },
+ "beef": {
+  "ipa": {
+   "uk": "/biːf/",
+   "us": "/biːf/"
+  },
+  "syllables": "beef",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài, /f/ cuối: BIIF. Đừng đọc “bíp” với /p/.",
+   "Âm /b/ đầu rung, không đọc /p/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thịt bò",
+    "definition": "Thịt của con bò dùng làm thức ăn.",
+    "examples": [
+     {
+      "en": "I'd like a bowl of beef pho.",
+      "vi": "Cho tôi một bát phở bò."
+     },
+     {
+      "en": "Beef is more expensive than pork.",
+      "vi": "Thịt bò đắt hơn thịt lợn."
+     },
+     {
+      "en": "She stir-fried the beef with onions.",
+      "vi": "Cô ấy xào thịt bò với hành tây."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mâu thuẫn, bất hòa (lóng)",
+    "definition": "Sự hiềm khích, cãi vã (tiếng lóng).",
+    "examples": [
+     {
+      "en": "The two singers have beef with each other.",
+      "vi": "Hai ca sĩ đang có mâu thuẫn với nhau."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tăng cường (beef up)",
+    "definition": "Làm cho mạnh hơn, lớn hơn.",
+    "pattern": "beef up something",
+    "examples": [
+     {
+      "en": "The city beefed up security for New Year.",
+      "vi": "Thành phố tăng cường an ninh dịp năm mới."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "beef pho",
+    "vi": "phở bò"
+   },
+   {
+    "en": "grilled beef",
+    "vi": "bò nướng"
+   },
+   {
+    "en": "ground/minced beef",
+    "vi": "thịt bò xay"
+   },
+   {
+    "en": "beef steak",
+    "vi": "bít tết bò"
+   },
+   {
+    "en": "beef up",
+    "vi": "tăng cường"
+   }
+  ],
+  "usage_notes": [
+   "“beef” không đếm được: some beef, không nói “a beef” (nghĩa thịt).",
+   "Con bò là “cow”, thịt bò là “beef”."
+  ],
+  "related": [
+   "meat",
+   "pork",
+   "cow",
+   "steak"
+  ]
+ },
+ "butter": {
+  "ipa": {
+   "uk": "/ˈbʌtə/",
+   "us": "/ˈbʌtər/"
+  },
+  "syllables": "but·ter",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: BĂ-tơ. Giọng Mỹ đọc /t/ thành âm bật nhẹ như “đ”: BĂ-đơ.",
+   "Âm /ʌ/ như “ă”, không đọc “bu-tơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bơ (làm từ sữa)",
+    "definition": "Chất béo màu vàng làm từ sữa, phết bánh mì hoặc nấu ăn.",
+    "examples": [
+     {
+      "en": "I like bread with butter and jam.",
+      "vi": "Tôi thích bánh mì phết bơ và mứt."
+     },
+     {
+      "en": "Fry the garlic in butter.",
+      "vi": "Phi tỏi với bơ."
+     },
+     {
+      "en": "Corn with butter is a tasty street snack.",
+      "vi": "Ngô xào bơ là món ăn vặt ngon."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "phết bơ",
+    "definition": "Phết bơ lên bánh mì.",
+    "pattern": "butter up somebody (= nịnh)",
+    "examples": [
+     {
+      "en": "Butter the bread, then add the cheese.",
+      "vi": "Phết bơ lên bánh mì rồi cho phô mai vào."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "buttered"
+   },
+   {
+    "label": "Tính từ",
+    "form": "buttery"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bread and butter",
+    "vi": "bánh mì bơ; kế sinh nhai"
+   },
+   {
+    "en": "peanut butter",
+    "vi": "bơ đậu phộng"
+   },
+   {
+    "en": "melted butter",
+    "vi": "bơ đun chảy"
+   },
+   {
+    "en": "butter cookies",
+    "vi": "bánh quy bơ"
+   },
+   {
+    "en": "butter up",
+    "vi": "nịnh nọt",
+    "example": "He's buttering up the boss."
+   }
+  ],
+  "usage_notes": [
+   "Chú ý: “butter” là bơ từ sữa; quả bơ là “avocado”. Người Việt rất hay nhầm hai từ này.",
+   "“butter” không đếm được: some butter."
+  ],
+  "confusables": [
+   {
+    "word": "avocado",
+    "note": "quả bơ."
+   },
+   {
+    "word": "better",
+    "note": "tốt hơn; /ˈbetə/."
+   }
+  ],
+  "related": [
+   "bread",
+   "milk",
+   "cheese",
+   "cream"
+  ]
+ },
+ "banana": {
+  "ipa": {
+   "uk": "/bəˈnɑːnə/",
+   "us": "/bəˈnænə/"
+  },
+  "syllables": "ba·na·na",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm giữa: bơ-NAA-nơ (Anh), bơ-NÆ-nơ (Mỹ). Âm đầu và cuối đọc nhẹ /ə/.",
+   "Không đọc đều “ba-na-na” như tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuối, quả chuối",
+    "definition": "Quả dài, vỏ vàng, ruột mềm và ngọt.",
+    "examples": [
+     {
+      "en": "Monkeys love bananas.",
+      "vi": "Khỉ thích chuối."
+     },
+     {
+      "en": "I eat a banana before running.",
+      "vi": "Tôi ăn một quả chuối trước khi chạy."
+     },
+     {
+      "en": "Grilled banana with sticky rice is delicious.",
+      "vi": "Chuối nướng ăn với xôi rất ngon."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bananas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bunch of bananas",
+    "vi": "một nải chuối"
+   },
+   {
+    "en": "ripe banana",
+    "vi": "chuối chín"
+   },
+   {
+    "en": "banana leaf",
+    "vi": "lá chuối",
+    "example": "Banh chung is wrapped in banana leaves."
+   },
+   {
+    "en": "banana skin/peel",
+    "vi": "vỏ chuối"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "go bananas",
+    "vi": "phát điên, nổi khùng (thân mật)",
+    "example": "My mum went bananas when she saw the mess."
+   }
+  ],
+  "usage_notes": [
+   "“banana” đếm được: a banana, two bananas.",
+   "Lá chuối là “banana leaf”, rất hữu ích khi giới thiệu món ăn Việt."
+  ],
+  "related": [
+   "fruit",
+   "mango",
+   "coconut",
+   "monkey"
+  ]
+ },
+ "bean": {
+  "ipa": {
+   "uk": "/biːn/",
+   "us": "/biːn/"
+  },
+  "syllables": "bean",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /iː/ dài: BIIN, kéo dài hơn “bin” (thùng rác).",
+   "Kết thúc bằng /n/ rõ, không nuốt mất."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt đậu, đỗ",
+    "definition": "Hạt hoặc quả của các loại cây họ đậu, dùng làm thức ăn.",
+    "pattern": "green/black/red beans",
+    "examples": [
+     {
+      "en": "I like green beans with garlic.",
+      "vi": "Tôi thích đậu cô ve xào tỏi."
+     },
+     {
+      "en": "My grandma makes sweet soup with black beans.",
+      "vi": "Bà tôi nấu chè đậu đen."
+     },
+     {
+      "en": "Soy beans are used to make tofu.",
+      "vi": "Đậu nành được dùng để làm đậu phụ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hạt (cà phê, ca cao)",
+    "definition": "Hạt của cây cà phê hoặc ca cao.",
+    "pattern": "coffee beans · cocoa beans",
+    "examples": [
+     {
+      "en": "Vietnam exports a lot of coffee beans.",
+      "vi": "Việt Nam xuất khẩu rất nhiều hạt cà phê."
+     },
+     {
+      "en": "These cocoa beans come from Ben Tre.",
+      "vi": "Những hạt ca cao này đến từ Bến Tre."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "beans",
+    "ipa": "/biːnz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "green beans",
+    "vi": "đậu cô ve, đậu que",
+    "example": "We had green beans for dinner."
+   },
+   {
+    "en": "black beans",
+    "vi": "đậu đen"
+   },
+   {
+    "en": "bean sprouts",
+    "vi": "giá đỗ",
+    "example": "Add some bean sprouts to the pho."
+   },
+   {
+    "en": "coffee beans",
+    "vi": "hạt cà phê"
+   },
+   {
+    "en": "baked beans",
+    "vi": "đậu sốt cà chua (món Anh)"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "full of beans",
+    "vi": "tràn đầy năng lượng, hiếu động",
+    "example": "The kids are full of beans this morning."
+   },
+   {
+    "en": "spill the beans",
+    "vi": "lỡ để lộ bí mật",
+    "example": "Who spilled the beans about the party?"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều khi nói về món ăn: I eat beans, không nói “I eat bean”.",
+   "Tiếng Việt phân biệt đậu/đỗ theo vùng, tiếng Anh đều là “bean”; riêng đậu phộng là “peanut”."
+  ],
+  "confusables": [
+   {
+    "word": "been",
+    "note": "quá khứ phân từ của be; giọng Anh /biːn/ đọc giống “bean”."
+   },
+   {
+    "word": "pea",
+    "note": "đậu Hà Lan (hạt tròn nhỏ)."
+   }
+  ],
+  "related": [
+   "pea",
+   "soybean",
+   "tofu",
+   "coffee",
+   "vegetable"
+  ]
+ },
+ "boil": {
+  "ipa": {
+   "uk": "/bɔɪl/",
+   "us": "/bɔɪl/"
+  },
+  "syllables": "boil",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /ɔɪ/: BOI-l, như “boy” thêm /l/.",
+   "Âm /l/ cuối là âm “l tối”, lưỡi cong lên, không bỏ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đun sôi, (nước) sôi",
+    "definition": "Làm chất lỏng nóng đến khi sủi bọt; hoặc tự sôi.",
+    "pattern": "boil water/milk · the kettle is boiling",
+    "examples": [
+     {
+      "en": "Boil the water before you drink it.",
+      "vi": "Đun sôi nước trước khi uống."
+     },
+     {
+      "en": "The water is boiling.",
+      "vi": "Nước đang sôi."
+     },
+     {
+      "en": "Water boils at 100 degrees.",
+      "vi": "Nước sôi ở 100 độ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "luộc",
+    "definition": "Nấu thức ăn trong nước sôi.",
+    "pattern": "boil + thực phẩm",
+    "examples": [
+     {
+      "en": "Mum boiled a chicken for the Tet altar.",
+      "vi": "Mẹ luộc một con gà để cúng Tết."
+     },
+     {
+      "en": "Boil the eggs for eight minutes.",
+      "vi": "Luộc trứng trong tám phút."
+     },
+     {
+      "en": "I like boiled vegetables.",
+      "vi": "Tôi thích rau luộc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trạng thái sôi",
+    "definition": "Thời điểm chất lỏng bắt đầu sôi.",
+    "pattern": "bring to the boil (Anh) / to a boil (Mỹ)",
+    "examples": [
+     {
+      "en": "Bring the soup to the boil.",
+      "vi": "Đun canh cho đến khi sôi."
+     },
+     {
+      "en": "Let it come to a boil, then turn it down.",
+      "vi": "Để sôi rồi vặn nhỏ lửa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "boiled"
+   },
+   {
+    "label": "V-ing",
+    "form": "boiling"
+   },
+   {
+    "label": "Tính từ",
+    "form": "boiled / boiling"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "boiled eggs",
+    "vi": "trứng luộc"
+   },
+   {
+    "en": "boiling water",
+    "vi": "nước sôi",
+    "example": "Be careful with boiling water."
+   },
+   {
+    "en": "bring to the boil",
+    "vi": "đun sôi"
+   },
+   {
+    "en": "boil over",
+    "vi": "sôi tràn"
+   },
+   {
+    "en": "boiled chicken",
+    "vi": "gà luộc"
+   }
+  ],
+  "usage_notes": [
+   "“boiled” là đã được luộc/đun (boiled eggs); “boiling” là đang sôi hoặc nóng như nước sôi (boiling water, It's boiling today!).",
+   "“Đun nước” trong văn nói thường là “boil the kettle” (Anh) hoặc “boil some water”."
+  ],
+  "confusables": [
+   {
+    "word": "steam",
+    "note": "hấp."
+   },
+   {
+    "word": "simmer",
+    "note": "đun liu riu."
+   }
+  ],
+  "related": [
+   "fry",
+   "steam",
+   "cook",
+   "kettle",
+   "bake"
+  ]
+ },
+ "bake": {
+  "ipa": {
+   "uk": "/beɪk/",
+   "us": "/beɪk/"
+  },
+  "syllables": "bake",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eɪ/: BÊIK, không đọc “béc”.",
+   "“baked” đọc /beɪkt/ một âm tiết, kết thúc /kt/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nướng (bánh, bằng lò)",
+    "definition": "Làm chín thức ăn bằng hơi nóng khô trong lò, thường là bánh mì, bánh ngọt.",
+    "pattern": "bake a cake/bread/cookies",
+    "examples": [
+     {
+      "en": "My sister likes to bake cakes.",
+      "vi": "Chị tôi thích nướng bánh."
+     },
+     {
+      "en": "The bread is baked fresh every morning.",
+      "vi": "Bánh mì được nướng mới mỗi sáng."
+     },
+     {
+      "en": "Bake the chicken for forty minutes.",
+      "vi": "Nướng gà trong lò bốn mươi phút."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nóng như thiêu (thân mật)",
+    "definition": "Rất nóng, như đang bị nướng.",
+    "examples": [
+     {
+      "en": "We're baking in this hot sun.",
+      "vi": "Chúng tôi nóng như bị nướng dưới nắng."
+     },
+     {
+      "en": "It's baking in Saigon today.",
+      "vi": "Hôm nay Sài Gòn nóng như lò nướng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "baked",
+    "ipa": "/beɪkt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "baking"
+   },
+   {
+    "label": "Danh từ",
+    "form": "baker (thợ làm bánh), bakery (tiệm bánh)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bake a cake",
+    "vi": "nướng bánh",
+    "example": "Let's bake a cake for Dad's birthday."
+   },
+   {
+    "en": "baked potato",
+    "vi": "khoai tây nướng"
+   },
+   {
+    "en": "home-baked",
+    "vi": "tự nướng tại nhà"
+   },
+   {
+    "en": "freshly baked",
+    "vi": "mới ra lò"
+   }
+  ],
+  "usage_notes": [
+   "“bake” là nướng trong lò (bánh mì, bánh ngọt); nướng trên than là “grill”, quay thịt trong lò là “roast”.",
+   "“Baking” còn là danh từ chỉ việc làm bánh: I love baking."
+  ],
+  "confusables": [
+   {
+    "word": "grill",
+    "note": "nướng vỉ, nướng than."
+   },
+   {
+    "word": "roast",
+    "note": "quay, nướng thịt nguyên miếng trong lò."
+   }
+  ],
+  "related": [
+   "oven",
+   "bakery",
+   "cake",
+   "bread",
+   "roast"
+  ]
+ },
+ "bedroom": {
+  "ipa": {
+   "uk": "/ˈbedruːm/",
+   "us": "/ˈbedruːm/"
+  },
+  "syllables": "bed·room",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: BED-rum. Âm /d/ nối liền với /r/.",
+   "“bed” có /e/ ngắn, không kéo dài thành “bê”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng ngủ",
+    "definition": "Phòng có giường để ngủ.",
+    "pattern": "in my bedroom",
+    "examples": [
+     {
+      "en": "My bedroom is small but tidy.",
+      "vi": "Phòng ngủ của tôi nhỏ nhưng gọn gàng."
+     },
+     {
+      "en": "I share a bedroom with my sister.",
+      "vi": "Tôi ở chung phòng ngủ với chị gái."
+     },
+     {
+      "en": "The house has three bedrooms.",
+      "vi": "Ngôi nhà có ba phòng ngủ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bedrooms"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "share a bedroom",
+    "vi": "ở chung phòng ngủ"
+   },
+   {
+    "en": "master bedroom",
+    "vi": "phòng ngủ chính",
+    "example": "The master bedroom has a balcony."
+   },
+   {
+    "en": "spare bedroom",
+    "vi": "phòng ngủ cho khách"
+   },
+   {
+    "en": "two-bedroom",
+    "vi": "(nhà, căn hộ) có hai phòng ngủ"
+   }
+  ],
+  "usage_notes": [
+   "Khi mô tả nhà/căn hộ: a three-bedroom apartment (không thêm s vào bedroom khi làm tính từ).",
+   "Viết liền một từ: bedroom, không viết “bed room”."
+  ],
+  "confusables": [
+   {
+    "word": "bathroom",
+    "note": "phòng tắm."
+   },
+   {
+    "word": "bed",
+    "note": "cái giường."
+   }
+  ],
+  "related": [
+   "bed",
+   "living room",
+   "bathroom",
+   "pillow"
+  ]
+ },
+ "bathroom": {
+  "ipa": {
+   "uk": "/ˈbɑːθruːm/",
+   "us": "/ˈbæθruːm/"
+  },
+  "syllables": "bath·room",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /θ/: đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi, không đọc thành “t” hay “ph”.",
+   "Giọng Anh “bath” là /bɑːθ/, giọng Mỹ là /bæθ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng tắm",
+    "definition": "Phòng có vòi sen hoặc bồn tắm, bồn rửa và thường có bồn cầu.",
+    "pattern": "in the bathroom",
+    "examples": [
+     {
+      "en": "The bathroom is next to my bedroom.",
+      "vi": "Phòng tắm ở cạnh phòng ngủ của tôi."
+     },
+     {
+      "en": "Please clean the bathroom on Sunday.",
+      "vi": "Chủ nhật con dọn phòng tắm nhé."
+     },
+     {
+      "en": "Someone is in the bathroom.",
+      "vi": "Có người đang ở trong phòng tắm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nhà vệ sinh (cách nói lịch sự, Mỹ)",
+    "definition": "Ở Mỹ dùng để chỉ nhà vệ sinh, kể cả ở nơi công cộng.",
+    "pattern": "go to the bathroom",
+    "examples": [
+     {
+      "en": "Excuse me, where's the bathroom?",
+      "vi": "Xin lỗi, nhà vệ sinh ở đâu ạ?"
+     },
+     {
+      "en": "Can I go to the bathroom?",
+      "vi": "Em xin phép đi vệ sinh được không ạ?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bathrooms"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to the bathroom",
+    "vi": "đi vệ sinh (Mỹ)"
+   },
+   {
+    "en": "bathroom sink",
+    "vi": "bồn rửa mặt"
+   },
+   {
+    "en": "en suite bathroom",
+    "vi": "phòng tắm riêng trong phòng ngủ"
+   },
+   {
+    "en": "clean the bathroom",
+    "vi": "dọn phòng tắm"
+   }
+  ],
+  "usage_notes": [
+   "Người Mỹ dùng “bathroom” để hỏi nhà vệ sinh một cách lịch sự; người Anh hay nói “toilet” hoặc “loo”.",
+   "Ở nơi công cộng, Mỹ còn dùng “restroom”."
+  ],
+  "confusables": [
+   {
+    "word": "toilet",
+    "note": "bồn cầu; ở Anh cũng là nhà vệ sinh."
+   },
+   {
+    "word": "bedroom",
+    "note": "phòng ngủ."
+   }
+  ],
+  "synonyms": [
+   "restroom",
+   "toilet"
+  ],
+  "related": [
+   "shower",
+   "toilet",
+   "sink",
+   "towel"
+  ]
+ },
+ "bed": {
+  "ipa": {
+   "uk": "/bed/",
+   "us": "/bed/"
+  },
+  "syllables": "bed",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /e/ ngắn: BED, không đọc “bê” hay “bét”.",
+   "Phân biệt với “bad” /bæd/: bad mở miệng rộng hơn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái giường",
+    "definition": "Đồ để nằm ngủ.",
+    "pattern": "go to bed · in bed",
+    "examples": [
+     {
+      "en": "It's time for bed.",
+      "vi": "Đến giờ đi ngủ rồi."
+     },
+     {
+      "en": "My bed is next to the window.",
+      "vi": "Giường tôi ở cạnh cửa sổ."
+     },
+     {
+      "en": "She is still in bed.",
+      "vi": "Cô ấy vẫn còn nằm trên giường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lòng (sông, biển); luống (hoa)",
+    "definition": "Đáy của sông, hồ, biển; hoặc khoảnh đất trồng hoa, rau.",
+    "pattern": "river bed · flower bed",
+    "examples": [
+     {
+      "en": "The river bed is dry in summer.",
+      "vi": "Lòng sông khô cạn vào mùa hè."
+     },
+     {
+      "en": "Grandma planted a flower bed.",
+      "vi": "Bà trồng một luống hoa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "beds"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to bed",
+    "vi": "đi ngủ"
+   },
+   {
+    "en": "make the bed",
+    "vi": "dọn giường"
+   },
+   {
+    "en": "in bed",
+    "vi": "trên giường (đang nằm)"
+   },
+   {
+    "en": "single/double bed",
+    "vi": "giường đơn/đôi"
+   },
+   {
+    "en": "bunk bed",
+    "vi": "giường tầng",
+    "example": "My brother and I sleep in bunk beds."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "get up on the wrong side of the bed",
+    "vi": "dậy với tâm trạng cáu kỉnh",
+    "example": "He got up on the wrong side of the bed today."
+   }
+  ],
+  "usage_notes": [
+   "“go to bed” và “in bed” không có “the”: I'm in bed, không nói “I'm in the bed” khi chỉ việc đang nằm ngủ.",
+   "“on the bed” là ngồi/nằm trên mặt giường (không chui vào chăn)."
+  ],
+  "confusables": [
+   {
+    "word": "bad",
+    "note": "xấu, tồi /bæd/."
+   },
+   {
+    "word": "bet",
+    "note": "cá cược /bet/; âm cuối khác."
+   }
+  ],
+  "related": [
+   "bedroom",
+   "pillow",
+   "blanket",
+   "sleep"
+  ]
+ },
+ "blanket": {
+  "ipa": {
+   "uk": "/ˈblæŋkɪt/",
+   "us": "/ˈblæŋkɪt/"
+  },
+  "syllables": "blan·ket",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: BLENG-kit; “an” trước /k/ đọc /æŋ/.",
+   "Âm thứ hai /ɪ/ ngắn, không đọc “blăng-két”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chăn, mền",
+    "definition": "Tấm vải dày, ấm để đắp khi ngủ.",
+    "pattern": "under a blanket",
+    "examples": [
+     {
+      "en": "It's cold, so take an extra blanket.",
+      "vi": "Trời lạnh, lấy thêm một cái chăn đi."
+     },
+     {
+      "en": "The baby is sleeping under a blanket.",
+      "vi": "Em bé đang ngủ dưới tấm chăn."
+     },
+     {
+      "en": "Mum washed all the blankets.",
+      "vi": "Mẹ đã giặt hết chăn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lớp phủ dày",
+    "definition": "Lớp dày bao phủ một khu vực.",
+    "pattern": "a blanket of + N",
+    "examples": [
+     {
+      "en": "A blanket of fog covered Sa Pa.",
+      "vi": "Một lớp sương mù dày phủ kín Sa Pa."
+     },
+     {
+      "en": "The town was under a blanket of snow.",
+      "vi": "Thị trấn chìm dưới lớp tuyết dày."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chung, áp dụng cho tất cả",
+    "definition": "Áp dụng cho mọi trường hợp, không ngoại lệ.",
+    "examples": [
+     {
+      "en": "There is a blanket ban on smoking here.",
+      "vi": "Ở đây cấm hút thuốc hoàn toàn."
+     },
+     {
+      "en": "We can't make a blanket rule.",
+      "vi": "Chúng ta không thể đặt ra quy tắc chung cho tất cả."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "blankets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wool blanket",
+    "vi": "chăn len"
+   },
+   {
+    "en": "electric blanket",
+    "vi": "chăn điện"
+   },
+   {
+    "en": "a blanket of snow/fog",
+    "vi": "lớp tuyết/sương dày"
+   },
+   {
+    "en": "blanket ban",
+    "vi": "lệnh cấm hoàn toàn"
+   }
+  ],
+  "usage_notes": [
+   "Chăn bông dày nhồi ruột thường gọi là “duvet” (Anh) hoặc “comforter” (Mỹ).",
+   "Đắp chăn: “cover with a blanket” hoặc “sleep under a blanket”."
+  ],
+  "confusables": [
+   {
+    "word": "duvet",
+    "note": "chăn bông có ruột."
+   },
+   {
+    "word": "bucket",
+    "note": "cái xô; âm cuối giống."
+   }
+  ],
+  "related": [
+   "pillow",
+   "bed",
+   "sheet",
+   "duvet"
+  ]
+ },
+ "bowl": {
+  "ipa": {
+   "uk": "/bəʊl/",
+   "us": "/boʊl/"
+  },
+  "syllables": "bowl",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /bəʊl/ (Anh), /boʊl/ (Mỹ): BÂUL; “ow” ở đây đọc như “go”, không như “cow”.",
+   "Giữ âm /l/ cuối; nếu bỏ /l/ sẽ nghe thành “bow” /bəʊ/ (cái nơ, cây cung)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái bát, cái tô, cái chén",
+    "definition": "Đồ đựng tròn, sâu lòng để đựng cơm, canh, phở.",
+    "pattern": "a bowl of + N",
+    "examples": [
+     {
+      "en": "I'd like a bowl of pho, please.",
+      "vi": "Cho tôi một bát phở."
+     },
+     {
+      "en": "He ate three bowls of rice.",
+      "vi": "Anh ấy ăn ba bát cơm."
+     },
+     {
+      "en": "Put the salad in a big bowl.",
+      "vi": "Cho sa lát vào một cái bát lớn."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "lăn bóng, ném bóng (cricket, bowling)",
+    "definition": "Ném hoặc lăn bóng trong một số môn thể thao.",
+    "examples": [
+     {
+      "en": "It's your turn to bowl.",
+      "vi": "Đến lượt bạn ném bóng."
+     },
+     {
+      "en": "He bowled very fast.",
+      "vi": "Anh ấy ném bóng rất nhanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bowls"
+   },
+   {
+    "label": "Danh từ",
+    "form": "bowling (môn bowling)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bowl of",
+    "vi": "một bát",
+    "example": "She had a bowl of noodle soup."
+   },
+   {
+    "en": "rice bowl",
+    "vi": "bát cơm"
+   },
+   {
+    "en": "soup bowl",
+    "vi": "bát canh, tô súp"
+   },
+   {
+    "en": "salad bowl",
+    "vi": "bát trộn sa lát"
+   }
+  ],
+  "usage_notes": [
+   "Miền Bắc gọi “bát”, miền Nam gọi “chén” (nhỏ) hoặc “tô” (lớn): tiếng Anh đều là “bowl”.",
+   "Không nhầm “bowl” với “ball” (quả bóng)."
+  ],
+  "confusables": [
+   {
+    "word": "ball",
+    "note": "quả bóng /bɔːl/."
+   },
+   {
+    "word": "bowel",
+    "note": "ruột /ˈbaʊəl/."
+   }
+  ],
+  "related": [
+   "plate",
+   "cup",
+   "spoon",
+   "chopsticks"
+  ]
+ },
+ "bottle": {
+  "ipa": {
+   "uk": "/ˈbɒtl/",
+   "us": "/ˈbɑːtl/"
+  },
+  "syllables": "bot·tle",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: BO-tl; âm sau gần như chỉ còn /tl/, không đọc “bốt-tồ”.",
+   "Giọng Mỹ “tt” thường thành âm vỗ /ɾ/: BAA-đồl."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái chai, cái bình",
+    "definition": "Đồ đựng chất lỏng, cổ hẹp, bằng nhựa hoặc thủy tinh.",
+    "pattern": "a bottle of + N",
+    "examples": [
+     {
+      "en": "I bought a bottle of water.",
+      "vi": "Tôi mua một chai nước."
+     },
+     {
+      "en": "Don't throw plastic bottles in the river.",
+      "vi": "Đừng vứt chai nhựa xuống sông."
+     },
+     {
+      "en": "The baby is drinking from a bottle.",
+      "vi": "Em bé đang bú bình."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đóng chai",
+    "definition": "Cho chất lỏng vào chai để bán hoặc cất giữ.",
+    "pattern": "bottled water",
+    "examples": [
+     {
+      "en": "This water is bottled in Da Lat.",
+      "vi": "Nước này được đóng chai ở Đà Lạt."
+     },
+     {
+      "en": "They bottle fish sauce in Phu Quoc.",
+      "vi": "Họ đóng chai nước mắm ở Phú Quốc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bottles"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "bottled"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bottle of water",
+    "vi": "một chai nước"
+   },
+   {
+    "en": "plastic bottle",
+    "vi": "chai nhựa"
+   },
+   {
+    "en": "water bottle",
+    "vi": "bình nước",
+    "example": "Bring your water bottle to school."
+   },
+   {
+    "en": "baby bottle",
+    "vi": "bình sữa"
+   },
+   {
+    "en": "bottled water",
+    "vi": "nước đóng chai"
+   }
+  ],
+  "usage_notes": [
+   "“a bottle of water” là chai có nước; “a water bottle” là cái bình dùng để đựng nước.",
+   "“bottle up” (feelings) là kìm nén cảm xúc trong lòng."
+  ],
+  "confusables": [
+   {
+    "word": "battle",
+    "note": "trận chiến /ˈbætl/."
+   },
+   {
+    "word": "jar",
+    "note": "lọ, hũ miệng rộng."
+   }
+  ],
+  "related": [
+   "glass",
+   "jar",
+   "can",
+   "cup"
+  ]
+ },
+ "box": {
+  "ipa": {
+   "uk": "/bɒks/",
+   "us": "/bɑːks/"
+  },
+  "syllables": "box",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh /bɒks/ như “bốc-x” ngắn; giọng Mỹ /bɑːks/ mở miệng hơn.",
+   "Chữ “x” đọc /ks/, giữ đủ âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái hộp, cái thùng",
+    "definition": "Đồ đựng có đáy, thành và thường có nắp.",
+    "pattern": "a box of + N",
+    "examples": [
+     {
+      "en": "Put the toys back in the box.",
+      "vi": "Cất đồ chơi vào hộp đi."
+     },
+     {
+      "en": "I bought a box of chocolates.",
+      "vi": "Tôi mua một hộp sô-cô-la."
+     },
+     {
+      "en": "The box is too heavy to carry.",
+      "vi": "Cái thùng nặng quá không bê được."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ô (trên giấy, màn hình)",
+    "definition": "Ô vuông để điền hoặc đánh dấu.",
+    "pattern": "tick/check the box",
+    "examples": [
+     {
+      "en": "Tick the box if you agree.",
+      "vi": "Đánh dấu vào ô nếu bạn đồng ý."
+     },
+     {
+      "en": "Write your name in the box.",
+      "vi": "Viết tên vào ô này."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đấm bốc, đánh quyền anh",
+    "definition": "Thi đấu quyền anh.",
+    "examples": [
+     {
+      "en": "He boxes at the gym every weekend.",
+      "vi": "Cuối tuần nào anh ấy cũng tập đấm bốc ở phòng tập."
+     },
+     {
+      "en": "My cousin learned to box.",
+      "vi": "Anh họ tôi đã học quyền anh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "boxes",
+    "ipa": "/ˈbɒksɪz/"
+   },
+   {
+    "label": "Danh từ",
+    "form": "boxing (quyền anh), boxer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a box of",
+    "vi": "một hộp",
+    "example": "She gave me a box of tissues."
+   },
+   {
+    "en": "cardboard box",
+    "vi": "thùng các-tông"
+   },
+   {
+    "en": "lunch box",
+    "vi": "hộp cơm"
+   },
+   {
+    "en": "tick the box",
+    "vi": "đánh dấu vào ô"
+   },
+   {
+    "en": "gift box",
+    "vi": "hộp quà"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "think outside the box",
+    "vi": "suy nghĩ sáng tạo, khác lối mòn",
+    "example": "We need to think outside the box."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thêm “es”: boxes /ˈbɒksɪz/.",
+   "Hộp đựng nhỏ có thể là “case” (hộp bút: pencil case)."
+  ],
+  "confusables": [
+   {
+    "word": "books",
+    "note": "những quyển sách /bʊks/; nghe gần giống khi nói nhanh."
+   },
+   {
+    "word": "case",
+    "note": "hộp đựng (kính, bút)."
+   }
+  ],
+  "related": [
+   "package",
+   "container",
+   "case",
+   "carton"
+  ]
+ },
+ "bag": {
+  "ipa": {
+   "uk": "/bæɡ/",
+   "us": "/bæɡ/"
+  },
+  "syllables": "bag",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /æ/: BEG, miệng mở rộng; không đọc “bác” hay “béc”.",
+   "Phân biệt với “back” /bæk/: bag kết thúc bằng /g/ hữu thanh, nguyên âm hơi dài hơn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái túi, cái cặp, giỏ xách",
+    "definition": "Đồ đựng bằng vải, da, giấy hoặc nhựa, có miệng mở và thường có quai.",
+    "pattern": "a bag of + N",
+    "examples": [
+     {
+      "en": "I put my books in my school bag.",
+      "vi": "Tôi cho sách vào cặp."
+     },
+     {
+      "en": "Do you need a plastic bag?",
+      "vi": "Anh có cần túi ni lông không?"
+     },
+     {
+      "en": "She carried two heavy bags.",
+      "vi": "Cô ấy xách hai cái túi nặng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "túi (lượng đựng trong túi)",
+    "definition": "Lượng chứa trong một túi.",
+    "pattern": "a bag of rice/sugar",
+    "examples": [
+     {
+      "en": "We ate a whole bag of chips.",
+      "vi": "Chúng tôi ăn hết cả túi khoai chiên."
+     },
+     {
+      "en": "Buy a bag of rice on your way home.",
+      "vi": "Trên đường về mua một bao gạo nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quầng thâm (dưới mắt)",
+    "definition": "Dạng số nhiều chỉ quầng thâm dưới mắt khi mệt.",
+    "pattern": "bags under one's eyes",
+    "examples": [
+     {
+      "en": "I have bags under my eyes.",
+      "vi": "Tôi bị thâm quầng mắt."
+     },
+     {
+      "en": "He looks tired with dark bags under his eyes.",
+      "vi": "Anh ấy trông mệt mỏi với quầng mắt thâm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bags"
+   },
+   {
+    "label": "Quá khứ (động từ)",
+    "form": "bagged"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "school bag",
+    "vi": "cặp sách"
+   },
+   {
+    "en": "plastic bag",
+    "vi": "túi ni lông"
+   },
+   {
+    "en": "pack your bags",
+    "vi": "thu dọn hành lý",
+    "example": "Pack your bags, we leave tomorrow."
+   },
+   {
+    "en": "shopping bag",
+    "vi": "túi đi chợ"
+   },
+   {
+    "en": "sleeping bag",
+    "vi": "túi ngủ"
+   }
+  ],
+  "usage_notes": [
+   "“bag” là từ chung cho mọi loại túi; túi xách của phụ nữ là “handbag” (Anh) hay “purse” (Mỹ).",
+   "Hành lý nói chung là “bags” hoặc “luggage/baggage” (không đếm được)."
+  ],
+  "confusables": [
+   {
+    "word": "back",
+    "note": "lưng, phía sau /bæk/."
+   },
+   {
+    "word": "beg",
+    "note": "van xin /beɡ/."
+   }
+  ],
+  "related": [
+   "handbag",
+   "backpack",
+   "pocket",
+   "suitcase"
+  ]
+ },
+ "basket": {
+  "ipa": {
+   "uk": "/ˈbɑːskɪt/",
+   "us": "/ˈbæskɪt/"
+  },
+  "syllables": "bas·ket",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: BAAS-kit (Anh), BES-kit (Mỹ).",
+   "Âm thứ hai /ɪ/ ngắn, không đọc “bát-két”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái giỏ, cái rổ",
+    "definition": "Đồ đựng đan bằng tre, mây, nhựa…, thường có quai.",
+    "pattern": "a basket of + N",
+    "examples": [
+     {
+      "en": "Mum takes a basket to the market.",
+      "vi": "Mẹ xách giỏ đi chợ."
+     },
+     {
+      "en": "There are mangoes in the basket.",
+      "vi": "Trong rổ có xoài."
+     },
+     {
+      "en": "Put the dirty clothes in the basket.",
+      "vi": "Bỏ quần áo bẩn vào giỏ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "rổ (bóng rổ); điểm ném rổ",
+    "definition": "Vòng có lưới trong bóng rổ; một lần ném vào rổ.",
+    "examples": [
+     {
+      "en": "He scored the last basket.",
+      "vi": "Anh ấy ghi cú ném rổ cuối cùng."
+     },
+     {
+      "en": "The ball went into the basket.",
+      "vi": "Quả bóng đi vào rổ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "baskets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "shopping basket",
+    "vi": "giỏ mua hàng"
+   },
+   {
+    "en": "fruit basket",
+    "vi": "giỏ trái cây"
+   },
+   {
+    "en": "laundry basket",
+    "vi": "giỏ đựng đồ giặt"
+   },
+   {
+    "en": "a basket of",
+    "vi": "một giỏ",
+    "example": "She brought a basket of eggs."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "put all your eggs in one basket",
+    "vi": "dồn hết vào một chỗ, được ăn cả ngã về không",
+    "example": "Don't put all your eggs in one basket."
+   }
+  ],
+  "usage_notes": [
+   "Trong mua sắm online, “basket” (Anh) hay “cart” (Mỹ) là giỏ hàng.",
+   "Rổ rá đan bằng tre ở Việt Nam đều có thể gọi là “basket”; cái nia lớn là “flat basket”."
+  ],
+  "confusables": [
+   {
+    "word": "bucket",
+    "note": "cái xô; dễ nhầm vì đều là đồ đựng."
+   }
+  ],
+  "related": [
+   "bag",
+   "bucket",
+   "box",
+   "basketball"
+  ]
+ },
+ "bucket": {
+  "ipa": {
+   "uk": "/ˈbʌkɪt/",
+   "us": "/ˈbʌkɪt/"
+  },
+  "syllables": "buck·et",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: BĂ-kit; chữ “u” đọc /ʌ/, không đọc “bu-kệt”.",
+   "Âm thứ hai /ɪ/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái xô, cái thùng",
+    "definition": "Đồ đựng tròn, có quai xách, để đựng nước hoặc đồ.",
+    "pattern": "a bucket of + N",
+    "examples": [
+     {
+      "en": "Fill the bucket with water.",
+      "vi": "Đổ đầy nước vào xô."
+     },
+     {
+      "en": "The kids play with a bucket on the beach.",
+      "vi": "Bọn trẻ chơi với cái xô trên bãi biển."
+     },
+     {
+      "en": "We used buckets when the roof leaked.",
+      "vi": "Chúng tôi dùng xô hứng khi mái dột."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "buckets"
+   },
+   {
+    "label": "Danh từ",
+    "form": "bucketful"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bucket of water",
+    "vi": "một xô nước"
+   },
+   {
+    "en": "plastic bucket",
+    "vi": "xô nhựa"
+   },
+   {
+    "en": "ice bucket",
+    "vi": "xô đá"
+   },
+   {
+    "en": "bucket list",
+    "vi": "danh sách những điều muốn làm trong đời",
+    "example": "Visiting Ha Long Bay is on my bucket list."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "kick the bucket",
+    "vi": "chết, ngỏm (rất thân mật, hài hước)",
+    "example": "In the film, the old man kicks the bucket."
+   }
+  ],
+  "usage_notes": [
+   "Mỹ cũng dùng “pail” với nghĩa tương tự.",
+   "“It's raining buckets” (thân mật) nghĩa là mưa như trút nước."
+  ],
+  "confusables": [
+   {
+    "word": "basket",
+    "note": "cái giỏ."
+   },
+   {
+    "word": "bouquet",
+    "note": "bó hoa /buˈkeɪ/; chính tả hơi giống."
+   }
+  ],
+  "synonyms": [
+   "pail"
+  ],
+  "related": [
+   "basket",
+   "water",
+   "mop",
+   "bowl"
+  ]
+ },
+ "boot": {
+  "ipa": {
+   "uk": "/buːt/",
+   "us": "/buːt/"
+  },
+  "syllables": "boot",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /uː/ dài: BUUT, không đọc “bốt” ngắn như tiếng Việt.",
+   "Phân biệt với “but” /bʌt/ và “boat” /bəʊt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giày cao cổ, ủng, bốt",
+    "definition": "Giày che kín bàn chân và một phần cổ chân hoặc bắp chân.",
+    "pattern": "a pair of boots",
+    "examples": [
+     {
+      "en": "She bought a pair of black boots.",
+      "vi": "Cô ấy mua một đôi bốt đen."
+     },
+     {
+      "en": "Wear rain boots in the wet season.",
+      "vi": "Đi ủng vào mùa mưa."
+     },
+     {
+      "en": "Football players wear boots.",
+      "vi": "Cầu thủ bóng đá đi giày đinh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cốp xe (Anh)",
+    "definition": "Khoang để hành lý phía sau ô tô.",
+    "pattern": "in the boot",
+    "examples": [
+     {
+      "en": "Put the bags in the boot.",
+      "vi": "Để túi vào cốp xe."
+     },
+     {
+      "en": "The boot is full of fruit from the market.",
+      "vi": "Cốp xe đầy trái cây từ chợ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "khởi động (máy tính)",
+    "definition": "Bật máy tính để hệ điều hành chạy (boot up).",
+    "pattern": "boot (up)",
+    "examples": [
+     {
+      "en": "My laptop takes ages to boot up.",
+      "vi": "Máy tính xách tay của tôi khởi động lâu quá."
+     },
+     {
+      "en": "Restart and boot the computer again.",
+      "vi": "Khởi động lại máy tính đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "boots"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "booted"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of boots",
+    "vi": "một đôi bốt"
+   },
+   {
+    "en": "rain boots",
+    "vi": "ủng đi mưa"
+   },
+   {
+    "en": "football boots",
+    "vi": "giày đá bóng"
+   },
+   {
+    "en": "car boot",
+    "vi": "cốp xe"
+   },
+   {
+    "en": "boot up",
+    "vi": "khởi động máy"
+   }
+  ],
+  "usage_notes": [
+   "Cốp xe: Anh nói “boot”, Mỹ nói “trunk”.",
+   "Thường dùng số nhiều khi nói về giày: wear boots."
+  ],
+  "confusables": [
+   {
+    "word": "boat",
+    "note": "con thuyền /bəʊt/."
+   },
+   {
+    "word": "booth",
+    "note": "quầy, buồng nhỏ."
+   }
+  ],
+  "related": [
+   "shoe",
+   "sock",
+   "sandal",
+   "trunk"
+  ]
+ },
+ "belt": {
+  "ipa": {
+   "uk": "/belt/",
+   "us": "/belt/"
+  },
+  "syllables": "belt",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /e/ ngắn và cụm /lt/ cuối: BELT, không đọc “ben”.",
+   "Âm /l/ trước /t/ là âm “l tối”, lưỡi cong lên."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thắt lưng, dây lưng",
+    "definition": "Dây da hoặc vải đeo quanh eo để giữ quần.",
+    "pattern": "wear a belt",
+    "examples": [
+     {
+      "en": "These trousers are big. I need a belt.",
+      "vi": "Quần này rộng. Tôi cần một cái thắt lưng."
+     },
+     {
+      "en": "He bought a leather belt.",
+      "vi": "Anh ấy mua một chiếc thắt lưng da."
+     },
+     {
+      "en": "Tighten your belt a little.",
+      "vi": "Thắt lưng chặt thêm một chút."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dây an toàn",
+    "definition": "Dây đeo giữ người ngồi trên xe, máy bay.",
+    "pattern": "seat belt",
+    "examples": [
+     {
+      "en": "Please fasten your seat belt.",
+      "vi": "Vui lòng thắt dây an toàn."
+     },
+     {
+      "en": "Always wear a seat belt in the car.",
+      "vi": "Luôn thắt dây an toàn khi ngồi ô tô."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vành đai, khu vực",
+    "definition": "Vùng đất dài có đặc điểm chung.",
+    "examples": [
+     {
+      "en": "The city has a green belt around it.",
+      "vi": "Thành phố có vành đai xanh bao quanh."
+     },
+     {
+      "en": "This is the rice belt of the country.",
+      "vi": "Đây là vựa lúa của cả nước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "belts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "leather belt",
+    "vi": "thắt lưng da"
+   },
+   {
+    "en": "seat belt",
+    "vi": "dây an toàn"
+   },
+   {
+    "en": "fasten your belt",
+    "vi": "thắt dây"
+   },
+   {
+    "en": "black belt",
+    "vi": "đai đen (võ)",
+    "example": "She has a black belt in karate."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "tighten your belt",
+    "vi": "thắt lưng buộc bụng, chi tiêu tiết kiệm",
+    "example": "Prices are rising, so we must tighten our belts."
+   }
+  ],
+  "usage_notes": [
+   "Thắt dây an toàn: “fasten/put on your seat belt” hoặc “buckle up”.",
+   "Đai trong võ thuật cũng là “belt”: yellow belt, black belt."
+  ],
+  "confusables": [
+   {
+    "word": "bell",
+    "note": "cái chuông."
+   },
+   {
+    "word": "built",
+    "note": "quá khứ của build."
+   }
+  ],
+  "related": [
+   "trousers",
+   "seat belt",
+   "buckle"
+  ]
+ },
+ "brush-your-teeth": {
+  "ipa": {
+   "uk": "/ˌbrʌʃ jə ˈtiːθ/",
+   "us": "/ˌbrʌʃ jɚ ˈtiːθ/"
+  },
+  "syllables": "brush your teeth",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“teeth” có /iː/ dài và kết thúc bằng /θ/ (đầu lưỡi giữa hai răng, thổi hơi), không đọc “tít”.",
+   "“your” trong cụm đọc nhẹ /jə/; “brush” có /ʌ/ ngắn: BRĂSH."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đánh răng",
+    "definition": "Làm sạch răng bằng bàn chải và kem đánh răng.",
+    "pattern": "brush + my/your/his/her + teeth",
+    "examples": [
+     {
+      "en": "Brush your teeth before bed.",
+      "vi": "Đánh răng trước khi đi ngủ nhé."
+     },
+     {
+      "en": "I brush my teeth twice a day.",
+      "vi": "Tôi đánh răng hai lần một ngày."
+     },
+     {
+      "en": "Did you brush your teeth this morning?",
+      "vi": "Sáng nay con đã đánh răng chưa?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "brushed (my) teeth"
+   },
+   {
+    "label": "V-ing",
+    "form": "brushing (my) teeth"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "toothbrush",
+    "vi": "bàn chải đánh răng"
+   },
+   {
+    "en": "toothpaste",
+    "vi": "kem đánh răng"
+   },
+   {
+    "en": "brush your teeth twice a day",
+    "vi": "đánh răng hai lần mỗi ngày"
+   }
+  ],
+  "usage_notes": [
+   "Đổi tính từ sở hữu theo chủ ngữ: I brush my teeth, she brushes her teeth; không nói “brush the teeth” khi nói về chính mình.",
+   "“teeth” là số nhiều của “tooth” (một chiếc răng)."
+  ],
+  "confusables": [
+   {
+    "word": "tooth",
+    "note": "một chiếc răng."
+   },
+   {
+    "word": "clean your teeth",
+    "note": "cách nói khác (Anh) với cùng nghĩa."
+   }
+  ],
+  "synonyms": [
+   "clean your teeth"
+  ],
+  "related": [
+   "toothbrush",
+   "toothpaste",
+   "wash your face",
+   "teeth"
+  ]
+ },
+ "bear": {
+  "ipa": {
+   "uk": "/beə/",
+   "us": "/ber/"
+  },
+  "syllables": "bear",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /beə/ (Anh), /ber/ (Mỹ): BEƠ; giống hệt “bare” (trần trụi).",
+   "Không đọc theo chữ “ea” thành “bia” (beer)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con gấu",
+    "definition": "Loài thú lớn, lông dày, có thể đứng bằng hai chân.",
+    "pattern": "a brown/black bear",
+    "examples": [
+     {
+      "en": "Bears like to eat honey.",
+      "vi": "Gấu thích ăn mật ong."
+     },
+     {
+      "en": "We saw a brown bear in the forest.",
+      "vi": "Chúng tôi thấy một con gấu nâu trong rừng."
+     },
+     {
+      "en": "My little sister sleeps with a teddy bear.",
+      "vi": "Em gái tôi ngủ với một chú gấu bông."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chịu đựng (can't bear)",
+    "definition": "Chịu được điều khó chịu, thường dùng trong câu phủ định.",
+    "pattern": "can't bear + N / to V / V-ing",
+    "examples": [
+     {
+      "en": "I can't bear this heat.",
+      "vi": "Tôi không chịu nổi cái nóng này."
+     },
+     {
+      "en": "She can't bear to see animals suffer.",
+      "vi": "Cô ấy không chịu nổi khi thấy động vật bị khổ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "mang, chịu (trách nhiệm, sức nặng)",
+    "definition": "Gánh, chịu một sức nặng hoặc trách nhiệm (trang trọng).",
+    "pattern": "bear the cost/weight/responsibility",
+    "examples": [
+     {
+      "en": "The bridge can't bear heavy trucks.",
+      "vi": "Cây cầu không chịu được xe tải nặng."
+     },
+     {
+      "en": "You must bear the cost yourself.",
+      "vi": "Bạn phải tự chịu chi phí."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "sinh (con); ra (quả)",
+    "definition": "Sinh ra con; cây cho quả (trang trọng).",
+    "pattern": "be born · bear fruit",
+    "examples": [
+     {
+      "en": "She was born in Hai Phong.",
+      "vi": "Cô ấy sinh ra ở Hải Phòng."
+     },
+     {
+      "en": "This tree bears a lot of fruit.",
+      "vi": "Cái cây này ra rất nhiều quả."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bears"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "bore"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "borne / born"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "teddy bear",
+    "vi": "gấu bông"
+   },
+   {
+    "en": "polar bear",
+    "vi": "gấu Bắc Cực"
+   },
+   {
+    "en": "can't bear",
+    "vi": "không chịu nổi"
+   },
+   {
+    "en": "bear in mind",
+    "vi": "ghi nhớ, lưu ý",
+    "example": "Bear in mind that the shop closes at six."
+   },
+   {
+    "en": "bear fruit",
+    "vi": "đơm hoa kết trái, có kết quả"
+   }
+  ],
+  "usage_notes": [
+   "Động từ bất quy tắc: bear – bore – borne; “be born” (được sinh ra) cũng xuất phát từ bear.",
+   "“can't bear” và “can't stand” gần nghĩa nhau, đều là không chịu nổi."
+  ],
+  "confusables": [
+   {
+    "word": "bare",
+    "note": "trần, trống; đọc giống hệt bear."
+   },
+   {
+    "word": "beer",
+    "note": "bia /bɪə/."
+   }
+  ],
+  "related": [
+   "panda",
+   "teddy bear",
+   "forest",
+   "honey"
+  ]
+ },
+ "bee": {
+  "ipa": {
+   "uk": "/biː/",
+   "us": "/biː/"
+  },
+  "syllables": "bee",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài: BIII, đọc giống hệt chữ cái “B”.",
+   "Mím môi rồi bật /b/ nhẹ, không đọc thành /p/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con ong",
+    "definition": "Loài côn trùng có cánh, biết đốt, làm mật ong.",
+    "examples": [
+     {
+      "en": "Bees make honey.",
+      "vi": "Ong làm ra mật."
+     },
+     {
+      "en": "A bee stung my hand.",
+      "vi": "Một con ong đốt vào tay tôi."
+     },
+     {
+      "en": "Bees fly from flower to flower.",
+      "vi": "Ong bay từ hoa này sang hoa khác."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bees",
+    "ipa": "/biːz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "honey bee",
+    "vi": "ong mật"
+   },
+   {
+    "en": "bee sting",
+    "vi": "vết ong đốt"
+   },
+   {
+    "en": "queen bee",
+    "vi": "ong chúa"
+   },
+   {
+    "en": "bees buzz",
+    "vi": "ong kêu vo ve",
+    "example": "I can hear the bees buzzing."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "as busy as a bee",
+    "vi": "bận tối mắt",
+    "example": "Mum is as busy as a bee before Tet."
+   },
+   {
+    "en": "make a beeline for",
+    "vi": "đi thẳng một mạch tới",
+    "example": "The kids made a beeline for the cake."
+   }
+  ],
+  "usage_notes": [
+   "Ong đốt dùng động từ “sting” (sting – stung – stung).",
+   "Tổ ong là “beehive” hoặc “hive”."
+  ],
+  "confusables": [
+   {
+    "word": "be",
+    "note": "động từ thì là; đọc giống hệt bee."
+   },
+   {
+    "word": "wasp",
+    "note": "ong bắp cày."
+   }
+  ],
+  "related": [
+   "honey",
+   "hive",
+   "wasp",
+   "insect",
+   "flower"
+  ]
+ },
+ "butterfly": {
+  "ipa": {
+   "uk": "/ˈbʌtəflaɪ/",
+   "us": "/ˈbʌtərflaɪ/"
+  },
+  "syllables": "but·ter·fly",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm tiết đầu: BĂ-tơ-flai.",
+   "Giọng Mỹ “tt” nghe gần /d/ và có /r/: BĂ-đơr-flai.",
+   "Cụm /fl/ đọc liền, không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con bướm",
+    "definition": "Côn trùng có cánh to, nhiều màu sắc, bay ban ngày.",
+    "examples": [
+     {
+      "en": "A butterfly landed on the flower.",
+      "vi": "Một con bướm đậu trên bông hoa."
+     },
+     {
+      "en": "The children are chasing butterflies.",
+      "vi": "Bọn trẻ đang đuổi theo những con bướm."
+     },
+     {
+      "en": "A caterpillar turns into a butterfly.",
+      "vi": "Sâu bướm hóa thành bướm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kiểu bơi bướm",
+    "definition": "Một kiểu bơi, hai tay vung lên cùng lúc.",
+    "examples": [
+     {
+      "en": "She won the 100-metre butterfly.",
+      "vi": "Cô ấy thắng nội dung 100 mét bơi bướm."
+     },
+     {
+      "en": "Butterfly is the hardest stroke for me.",
+      "vi": "Bơi bướm là kiểu khó nhất với tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "butterflies",
+    "ipa": "/ˈbʌtəflaɪz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "butterfly wings",
+    "vi": "cánh bướm"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "have butterflies in your stomach",
+    "vi": "hồi hộp, run",
+    "example": "I had butterflies in my stomach before the exam."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều đổi y thành -ies: butterflies.",
+   "Câu “butterflies in my stomach” rất hay dùng khi nói hồi hộp trước thi, phỏng vấn."
+  ],
+  "confusables": [
+   {
+    "word": "moth",
+    "note": "con ngài, bướm đêm."
+   }
+  ],
+  "related": [
+   "caterpillar",
+   "moth",
+   "insect",
+   "wing"
+  ]
+ }
+}

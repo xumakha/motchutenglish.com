@@ -1,0 +1,1970 @@
+{
+ "run": {
+  "ipa": {
+   "uk": "/rʌn/",
+   "us": "/rʌn/"
+  },
+  "syllables": "run",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /r/ đầu: cuộn lưỡi, không chạm vòm miệng; không đọc thành “răn” với “r” rung tiếng Việt.",
+   "Âm /ʌ/ ngắn như “â”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "chạy",
+    "definition": "Di chuyển bằng chân nhanh hơn đi bộ.",
+    "examples": [
+     {
+      "en": "I run in the park every morning.",
+      "vi": "Sáng nào tôi cũng chạy bộ trong công viên."
+     },
+     {
+      "en": "Don't run in the classroom!",
+      "vi": "Đừng chạy trong lớp!"
+     },
+     {
+      "en": "He ran to catch the bus.",
+      "vi": "Anh ấy chạy để kịp xe buýt."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "điều hành, quản lý",
+    "definition": "Quản lý một cửa hàng, công ty.",
+    "examples": [
+     {
+      "en": "My aunt runs a small restaurant.",
+      "vi": "Dì tôi mở một nhà hàng nhỏ."
+     },
+     {
+      "en": "Who runs this company?",
+      "vi": "Ai điều hành công ty này?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chạy (máy, xe)",
+    "definition": "Máy móc hoạt động; xe chạy theo tuyến.",
+    "examples": [
+     {
+      "en": "The buses run every ten minutes.",
+      "vi": "Xe buýt chạy mười phút một chuyến."
+     },
+     {
+      "en": "The engine is still running.",
+      "vi": "Máy vẫn đang chạy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "ran",
+    "ipa": "/ræn/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "run",
+    "ipa": "/rʌn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "running"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "runs"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "runner"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "run away",
+    "vi": "chạy trốn",
+    "example": "The cat ran away."
+   },
+   {
+    "en": "run out of",
+    "vi": "hết",
+    "example": "We've run out of rice."
+   },
+   {
+    "en": "go for a run",
+    "vi": "đi chạy bộ",
+    "example": "Let's go for a run."
+   },
+   {
+    "en": "run a business",
+    "vi": "điều hành việc kinh doanh",
+    "example": "She runs a business online."
+   }
+  ],
+  "usage_notes": [
+   "V-ing gấp đôi “n”: running. Quá khứ phân từ giống nguyên mẫu: run → ran → run.",
+   "“Run out of” rất hay dùng: “My phone has run out of battery.”"
+  ],
+  "related": [
+   "walk",
+   "jog",
+   "runner",
+   "race"
+  ]
+ },
+ "ride": {
+  "ipa": {
+   "uk": "/raɪd/",
+   "us": "/raɪd/"
+  },
+  "syllables": "ride",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /r/ đầu không rung lưỡi như tiếng Việt; uốn lưỡi nhẹ. Âm /d/ cuối nhẹ nhưng phải có."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đi (xe đạp, xe máy), cưỡi",
+    "definition": "Ngồi trên xe đạp, xe máy hoặc con vật và điều khiển nó.",
+    "pattern": "ride a bike/motorbike/horse",
+    "examples": [
+     {
+      "en": "I ride my bike to school.",
+      "vi": "Tôi đạp xe đến trường."
+     },
+     {
+      "en": "He rides a motorbike to work.",
+      "vi": "Anh ấy đi xe máy đi làm."
+     },
+     {
+      "en": "Have you ever ridden a horse?",
+      "vi": "Bạn đã từng cưỡi ngựa chưa?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chuyến đi (xe)",
+    "definition": "Một lần đi bằng xe hoặc trên con vật.",
+    "examples": [
+     {
+      "en": "Can I give you a ride home?",
+      "vi": "Để tôi chở bạn về nhé?"
+     },
+     {
+      "en": "It's a short bus ride.",
+      "vi": "Đi xe buýt một quãng ngắn thôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "rode",
+    "ipa": "/rəʊd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "ridden",
+    "ipa": "/ˈrɪdn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "riding"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "rides"
+   },
+   {
+    "label": "Danh từ",
+    "form": "rider (người lái, người cưỡi)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ride a bike",
+    "vi": "đạp xe",
+    "example": "Can you ride a bike?"
+   },
+   {
+    "en": "ride a motorbike",
+    "vi": "đi xe máy",
+    "example": "Most people ride motorbikes in Hanoi."
+   },
+   {
+    "en": "give somebody a ride",
+    "vi": "cho ai đi nhờ",
+    "example": "He gave me a ride to the market."
+   },
+   {
+    "en": "go for a ride",
+    "vi": "đi dạo bằng xe",
+    "example": "Let's go for a ride."
+   }
+  ],
+  "usage_notes": [
+   "Xe có tay lái mà mình ngồi trên (xe đạp, xe máy, ngựa) dùng “ride”; ô tô dùng “drive”.",
+   "Bất quy tắc: ride → rode → ridden."
+  ],
+  "confusables": [
+   {
+    "word": "drive",
+    "note": "lái ô tô."
+   },
+   {
+    "word": "write",
+    "note": "viết; phát âm gần giống nhưng âm cuối /t/."
+   }
+  ],
+  "related": [
+   "bike",
+   "motorbike",
+   "horse",
+   "drive"
+  ]
+ },
+ "rest": {
+  "ipa": {
+   "uk": "/rest/",
+   "us": "/rest/"
+  },
+  "syllables": "rest",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm cuối /st/ phải đọc đủ: REST. Người Việt hay bỏ /t/ thành “res”.",
+   "Âm /e/ như “e” tiếng Việt, ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nghỉ ngơi",
+    "definition": "Ngừng làm việc hoặc hoạt động để thư giãn, lấy lại sức.",
+    "examples": [
+     {
+      "en": "You should rest after work.",
+      "vi": "Bạn nên nghỉ ngơi sau giờ làm."
+     },
+     {
+      "en": "Let's rest here for a while.",
+      "vi": "Nghỉ ở đây một lát đi."
+     },
+     {
+      "en": "The doctor told me to rest.",
+      "vi": "Bác sĩ bảo tôi nghỉ ngơi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự nghỉ ngơi",
+    "definition": "Khoảng thời gian nghỉ.",
+    "examples": [
+     {
+      "en": "You need some rest.",
+      "vi": "Bạn cần nghỉ ngơi một chút."
+     },
+     {
+      "en": "Let's take a rest.",
+      "vi": "Mình nghỉ một lát nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phần còn lại",
+    "definition": "Những người hoặc thứ còn lại.",
+    "pattern": "the rest of + N",
+    "examples": [
+     {
+      "en": "I'll eat the rest tomorrow.",
+      "vi": "Mai tôi ăn nốt phần còn lại."
+     },
+     {
+      "en": "The rest of the class went home.",
+      "vi": "Cả lớp còn lại đã về nhà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "rested"
+   },
+   {
+    "label": "V-ing",
+    "form": "resting"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "rests"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take a rest",
+    "vi": "nghỉ một lát",
+    "example": "Take a rest if you feel tired."
+   },
+   {
+    "en": "get some rest",
+    "vi": "nghỉ ngơi",
+    "example": "Go home and get some rest."
+   },
+   {
+    "en": "the rest of",
+    "vi": "phần còn lại của",
+    "example": "I spent the rest of the day at home."
+   },
+   {
+    "en": "rest day",
+    "vi": "ngày nghỉ",
+    "example": "Sunday is my rest day."
+   }
+  ],
+  "usage_notes": [
+   "“the rest” (phần còn lại) luôn có “the”. Động từ theo sau chia theo danh từ: The rest of the students are here.",
+   "“have a rest” (Anh) và “take a rest” đều dùng được."
+  ],
+  "confusables": [
+   {
+    "word": "relax",
+    "note": "thư giãn (tâm trạng thoải mái)."
+   },
+   {
+    "word": "break",
+    "note": "giờ nghỉ giải lao."
+   }
+  ],
+  "synonyms": [
+   "relax",
+   "break"
+  ],
+  "antonyms": [
+   "work"
+  ],
+  "related": [
+   "tired",
+   "sleep",
+   "relax",
+   "break"
+  ]
+ },
+ "right": {
+  "ipa": {
+   "uk": "/raɪt/",
+   "us": "/raɪt/"
+  },
+  "syllables": "right",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“gh” câm: right đọc /raɪt/ giống hệt “write”. Cuối là /t/, đừng bỏ."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đúng",
+    "definition": "Chính xác, không sai.",
+    "examples": [
+     {
+      "en": "That's the right answer.",
+      "vi": "Đó là câu trả lời đúng."
+     },
+     {
+      "en": "You're right.",
+      "vi": "Bạn nói đúng."
+     },
+     {
+      "en": "Is this the right way to the station?",
+      "vi": "Đây có phải đường đến ga không?"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "bên phải",
+    "definition": "Ở phía tay phải.",
+    "examples": [
+     {
+      "en": "Raise your right hand.",
+      "vi": "Giơ tay phải lên."
+     },
+     {
+      "en": "Turn right at the traffic lights.",
+      "vi": "Rẽ phải ở đèn giao thông."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quyền",
+    "definition": "Điều mà ai được phép làm hoặc có.",
+    "examples": [
+     {
+      "en": "Every child has the right to go to school.",
+      "vi": "Mọi trẻ em đều có quyền đi học."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "ngay",
+    "definition": "Ngay lập tức; chính xác ở chỗ đó.",
+    "examples": [
+     {
+      "en": "I'll be right back.",
+      "vi": "Tôi quay lại ngay."
+     },
+     {
+      "en": "The bank is right next to the post office.",
+      "vi": "Ngân hàng ở ngay cạnh bưu điện."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "rightly (đúng đắn)"
+   },
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "rights"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "right answer",
+    "vi": "câu trả lời đúng",
+    "example": "Who knows the right answer?"
+   },
+   {
+    "en": "turn right",
+    "vi": "rẽ phải",
+    "example": "Turn right after the bridge."
+   },
+   {
+    "en": "right now",
+    "vi": "ngay bây giờ",
+    "example": "I'm busy right now."
+   },
+   {
+    "en": "on the right",
+    "vi": "ở bên phải",
+    "example": "The school is on the right."
+   }
+  ],
+  "usage_notes": [
+   "“You're right” là bạn nói đúng; “That's right” là đúng rồi. Không nói “You're correct right”.",
+   "“right” có nhiều nghĩa (đúng, bên phải, quyền); dựa vào ngữ cảnh để hiểu."
+  ],
+  "confusables": [
+   {
+    "word": "write",
+    "note": "viết; đọc giống right."
+   },
+   {
+    "word": "light",
+    "note": "ánh sáng, đèn; khác âm /l/."
+   }
+  ],
+  "synonyms": [
+   "correct"
+  ],
+  "antonyms": [
+   "wrong",
+   "left"
+  ],
+  "related": [
+   "correct",
+   "left",
+   "wrong"
+  ]
+ },
+ "rich": {
+  "ipa": {
+   "uk": "/rɪtʃ/",
+   "us": "/rɪtʃ/"
+  },
+  "syllables": "rich",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn, cuối /tʃ/ như “ch” bật hơi: RICH. Đừng đọc “rít” mất âm cuối."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "giàu",
+    "definition": "Có nhiều tiền, tài sản.",
+    "examples": [
+     {
+      "en": "He is a rich businessman.",
+      "vi": "Ông ấy là một doanh nhân giàu có."
+     },
+     {
+      "en": "She wants to be rich.",
+      "vi": "Cô ấy muốn giàu."
+     },
+     {
+      "en": "Is Singapore a rich country?",
+      "vi": "Singapore có phải nước giàu không?"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "phong phú, giàu (chất gì)",
+    "definition": "Có nhiều một thứ gì đó.",
+    "pattern": "rich in + N",
+    "examples": [
+     {
+      "en": "Vietnam is rich in culture.",
+      "vi": "Việt Nam giàu văn hóa."
+     },
+     {
+      "en": "Oranges are rich in vitamin C.",
+      "vi": "Cam giàu vitamin C."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "béo, ngậy (đồ ăn)",
+    "definition": "Có nhiều bơ, kem, dầu mỡ.",
+    "examples": [
+     {
+      "en": "This cake is too rich for me.",
+      "vi": "Bánh này béo quá với tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "richer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "richest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "the rich (người giàu)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rich in",
+    "vi": "giàu (chất gì)",
+    "example": "Fish is rich in protein."
+   },
+   {
+    "en": "get rich",
+    "vi": "trở nên giàu",
+    "example": "He got rich selling coffee."
+   },
+   {
+    "en": "rich and poor",
+    "vi": "người giàu và người nghèo",
+    "example": "The gap between rich and poor is growing."
+   },
+   {
+    "en": "rich culture",
+    "vi": "văn hóa phong phú",
+    "example": "Hue has a rich culture."
+   }
+  ],
+  "usage_notes": [
+   "“the rich” là người giàu nói chung, động từ chia số nhiều: The rich are getting richer.",
+   "“rich in” nghĩa là có nhiều chất gì."
+  ],
+  "confusables": [
+   {
+    "word": "reach",
+    "note": "với tới, đến; phát âm /riːtʃ/ với i dài."
+   }
+  ],
+  "synonyms": [
+   "wealthy"
+  ],
+  "antonyms": [
+   "poor"
+  ],
+  "related": [
+   "money",
+   "poor",
+   "wealthy"
+  ]
+ },
+ "round": {
+  "ipa": {
+   "uk": "/raʊnd/",
+   "us": "/raʊnd/"
+  },
+  "syllables": "round",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ou” đọc /aʊ/ như “ao”, cuối /nd/: RAUND. Đừng bỏ /d/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tròn",
+    "definition": "Có hình tròn hoặc hình cầu.",
+    "examples": [
+     {
+      "en": "The Earth is round.",
+      "vi": "Trái Đất hình tròn."
+     },
+     {
+      "en": "We sat at a round table.",
+      "vi": "Chúng tôi ngồi quanh một chiếc bàn tròn."
+     },
+     {
+      "en": "Mooncakes are usually round.",
+      "vi": "Bánh Trung thu thường có hình tròn."
+     }
+    ]
+   },
+   {
+    "pos": "preposition",
+    "vi": "quanh",
+    "definition": "Xung quanh, vòng quanh.",
+    "examples": [
+     {
+      "en": "We sat round the fire.",
+      "vi": "Chúng tôi ngồi quanh đống lửa."
+     },
+     {
+      "en": "The Earth goes round the Sun.",
+      "vi": "Trái Đất quay quanh Mặt Trời."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vòng (thi đấu)",
+    "definition": "Một giai đoạn của cuộc thi.",
+    "examples": [
+     {
+      "en": "She won the first round.",
+      "vi": "Cô ấy thắng vòng đầu tiên."
+     },
+     {
+      "en": "This round of drinks is on me.",
+      "vi": "Lượt đồ uống này tôi mời."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "rounder"
+   },
+   {
+    "label": "Danh từ",
+    "form": "roundness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "round table",
+    "vi": "bàn tròn",
+    "example": "Our family eats at a round table."
+   },
+   {
+    "en": "round trip",
+    "vi": "khứ hồi",
+    "example": "A round trip ticket to Da Nang, please."
+   },
+   {
+    "en": "all year round",
+    "vi": "quanh năm",
+    "example": "It's warm all year round in Saigon."
+   },
+   {
+    "en": "turn round",
+    "vi": "quay lại",
+    "example": "Turn round and look at me."
+   }
+  ],
+  "usage_notes": [
+   "“round” và “around” thường dùng thay nhau với nghĩa “quanh”; Anh – Mỹ ưa “around” hơn.",
+   "Vé khứ hồi: “round-trip ticket” (Mỹ) hoặc “return ticket” (Anh)."
+  ],
+  "confusables": [
+   {
+    "word": "around",
+    "note": "xung quanh, khoảng."
+   },
+   {
+    "word": "circle",
+    "note": "hình tròn (danh từ)."
+   }
+  ],
+  "synonyms": [
+   "circular"
+  ],
+  "antonyms": [
+   "square"
+  ],
+  "related": [
+   "circle",
+   "ball",
+   "shape"
+  ]
+ },
+ "relaxed": {
+  "ipa": {
+   "uk": "/rɪˈlækst/",
+   "us": "/rɪˈlækst/"
+  },
+  "syllables": "re·laxed",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: ri-LÆKST. Đuôi “-ed” sau /ks/ đọc /t/: cụm cuối /kst/.",
+   "Âm /æ/ mở rộng miệng."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thư giãn, thoải mái",
+    "definition": "Bình tĩnh, không lo lắng hay căng thẳng.",
+    "examples": [
+     {
+      "en": "I feel relaxed after a hot shower.",
+      "vi": "Tắm nước nóng xong tôi thấy thư giãn."
+     },
+     {
+      "en": "He looked relaxed before the interview.",
+      "vi": "Anh ấy trông thoải mái trước buổi phỏng vấn."
+     },
+     {
+      "en": "Our holiday in Da Lat was very relaxed.",
+      "vi": "Kỳ nghỉ ở Đà Lạt của chúng tôi rất thư thái."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thoải mái, dễ chịu (bầu không khí)",
+    "definition": "Không trang trọng, không gò bó.",
+    "pattern": "relaxed about something",
+    "examples": [
+     {
+      "en": "The cafe has a relaxed atmosphere.",
+      "vi": "Quán cà phê có không khí thoải mái."
+     },
+     {
+      "en": "Our boss is very relaxed about dress.",
+      "vi": "Sếp chúng tôi rất dễ tính chuyện ăn mặc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "relax"
+   },
+   {
+    "label": "Tính từ",
+    "form": "relaxing (giúp thư giãn)"
+   },
+   {
+    "label": "Danh từ",
+    "form": "relaxation"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "feel relaxed",
+    "vi": "thấy thư giãn"
+   },
+   {
+    "en": "relaxed atmosphere",
+    "vi": "bầu không khí thoải mái"
+   },
+   {
+    "en": "look relaxed",
+    "vi": "trông thư thái"
+   }
+  ],
+  "usage_notes": [
+   "“relaxed” là cảm giác của người; “relaxing” là thứ giúp thư giãn: a relaxing massage.",
+   "Mời ai thư giãn: “Just relax!” (động từ)."
+  ],
+  "confusables": [
+   {
+    "word": "relaxing",
+    "note": "giúp thư giãn (miêu tả hoạt động, nơi chốn)."
+   }
+  ],
+  "synonyms": [
+   "calm",
+   "comfortable"
+  ],
+  "antonyms": [
+   "stressed",
+   "nervous",
+   "tense"
+  ],
+  "related": [
+   "relax",
+   "calm",
+   "rest"
+  ]
+ },
+ "rude": {
+  "ipa": {
+   "uk": "/ruːd/",
+   "us": "/ruːd/"
+  },
+  "syllables": "rude",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /ruːd/ “RUUD” với /uː/ dài; âm /r/ không rung lưỡi như tiếng Việt.",
+   "Âm /d/ cuối rõ; đọc giống “rued”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thô lỗ, bất lịch sự",
+    "definition": "Cư xử không tôn trọng người khác.",
+    "pattern": "be rude to somebody · It's rude to + V",
+    "examples": [
+     {
+      "en": "Don't be rude to your grandmother.",
+      "vi": "Đừng hỗn với bà."
+     },
+     {
+      "en": "It's rude to talk with your mouth full.",
+      "vi": "Vừa nhai vừa nói là bất lịch sự."
+     },
+     {
+      "en": "The waiter was very rude to us.",
+      "vi": "Người phục vụ rất thô lỗ với chúng tôi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tục tĩu",
+    "definition": "Có nội dung thô tục, khiếm nhã.",
+    "examples": [
+     {
+      "en": "He told a rude joke.",
+      "vi": "Anh ta kể một câu chuyện cười tục."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "đột ngột, bất ngờ (khó chịu)",
+    "definition": "Xảy ra bất ngờ và gây sốc.",
+    "pattern": "a rude shock/awakening",
+    "examples": [
+     {
+      "en": "Losing his job was a rude shock.",
+      "vi": "Mất việc là một cú sốc bất ngờ với anh ấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "ruder"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "rudest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "rudely"
+   },
+   {
+    "label": "Danh từ",
+    "form": "rudeness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rude to",
+    "vi": "thô lỗ với"
+   },
+   {
+    "en": "rude behaviour",
+    "vi": "hành vi bất lịch sự"
+   },
+   {
+    "en": "rude word",
+    "vi": "từ thô tục"
+   },
+   {
+    "en": "a rude awakening",
+    "vi": "cú sốc tỉnh ngộ"
+   }
+  ],
+  "usage_notes": [
+   "“rude” mạnh hơn “impolite”. Muốn nói nhẹ nhàng: “That's not very polite.”",
+   "Khi lỡ ngắt lời ai: “Sorry, I don't mean to be rude, but…”"
+  ],
+  "synonyms": [
+   "impolite",
+   "offensive"
+  ],
+  "antonyms": [
+   "polite",
+   "kind"
+  ],
+  "related": [
+   "polite",
+   "manners",
+   "angry"
+  ]
+ },
+ "rice": {
+  "ipa": {
+   "uk": "/raɪs/",
+   "us": "/raɪs/"
+  },
+  "syllables": "rice",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /raɪs/ “RAIS”, âm /s/ cuối rõ. Đừng nhầm với “rise” /raɪz/ (âm /z/).",
+   "/r/ tiếng Anh không rung lưỡi, uốn nhẹ lưỡi về sau."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cơm",
+    "definition": "Gạo đã nấu chín, món ăn chính của người Việt.",
+    "examples": [
+     {
+      "en": "We eat rice every day.",
+      "vi": "Ngày nào chúng tôi cũng ăn cơm."
+     },
+     {
+      "en": "Would you like some more rice?",
+      "vi": "Bạn ăn thêm cơm không?"
+     },
+     {
+      "en": "Broken rice is famous in Saigon.",
+      "vi": "Cơm tấm rất nổi tiếng ở Sài Gòn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "gạo; lúa",
+    "definition": "Hạt gạo chưa nấu, hoặc cây lúa.",
+    "examples": [
+     {
+      "en": "Vietnam exports a lot of rice.",
+      "vi": "Việt Nam xuất khẩu nhiều gạo."
+     },
+     {
+      "en": "Farmers plant rice in the rainy season.",
+      "vi": "Nông dân cấy lúa vào mùa mưa."
+     },
+     {
+      "en": "Buy a bag of rice on your way home.",
+      "vi": "Trên đường về mua một bao gạo nhé."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cook rice",
+    "vi": "nấu cơm"
+   },
+   {
+    "en": "fried rice",
+    "vi": "cơm rang, cơm chiên",
+    "example": "I'll have the fried rice."
+   },
+   {
+    "en": "sticky rice",
+    "vi": "xôi, gạo nếp"
+   },
+   {
+    "en": "rice field/paddy",
+    "vi": "ruộng lúa"
+   },
+   {
+    "en": "rice cooker",
+    "vi": "nồi cơm điện"
+   },
+   {
+    "en": "broken rice",
+    "vi": "cơm tấm"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh dùng một từ “rice” cho cả lúa, gạo, cơm; ngữ cảnh sẽ cho biết nghĩa nào.",
+   "“rice” không đếm được: some rice, a bowl of rice; không nói “rices”."
+  ],
+  "confusables": [
+   {
+    "word": "rise",
+    "note": "tăng, mọc lên; /raɪz/."
+   }
+  ],
+  "related": [
+   "noodles",
+   "bread",
+   "meal",
+   "bowl",
+   "chopsticks"
+  ]
+ },
+ "recipe": {
+  "ipa": {
+   "uk": "/ˈresəpi/",
+   "us": "/ˈresəpi/"
+  },
+  "syllables": "rec·i·pe",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Có 3 âm tiết: RE-xơ-pi. Chữ “e” cuối phải đọc thành /i/, không đọc “ri-xíp”.",
+   "Trọng âm ở âm tiết đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "công thức nấu ăn",
+    "definition": "Hướng dẫn nguyên liệu và các bước để làm một món ăn.",
+    "pattern": "a recipe for + món ăn",
+    "examples": [
+     {
+      "en": "Can you give me your recipe for pho?",
+      "vi": "Chị cho em công thức nấu phở được không?"
+     },
+     {
+      "en": "Follow the recipe carefully.",
+      "vi": "Làm đúng theo công thức nhé."
+     },
+     {
+      "en": "This cake recipe is very easy.",
+      "vi": "Công thức làm bánh này rất dễ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bí quyết, con đường dẫn tới (kết quả)",
+    "definition": "Cách làm có khả năng dẫn tới một kết quả, tốt hoặc xấu.",
+    "pattern": "a recipe for success/disaster",
+    "examples": [
+     {
+      "en": "Hard work is the recipe for success.",
+      "vi": "Chăm chỉ là bí quyết thành công."
+     },
+     {
+      "en": "Driving tired is a recipe for disaster.",
+      "vi": "Lái xe khi mệt là con đường dẫn tới tai họa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "recipes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "follow a recipe",
+    "vi": "làm theo công thức"
+   },
+   {
+    "en": "recipe book",
+    "vi": "sách dạy nấu ăn"
+   },
+   {
+    "en": "family recipe",
+    "vi": "công thức gia truyền",
+    "example": "This is an old family recipe."
+   },
+   {
+    "en": "a recipe for disaster",
+    "vi": "con đường dẫn đến thảm họa"
+   }
+  ],
+  "usage_notes": [
+   "Dùng giới từ “for”: a recipe for spring rolls.",
+   "Đơn thuốc của bác sĩ là “prescription”, không phải recipe."
+  ],
+  "confusables": [
+   {
+    "word": "receipt",
+    "note": "hóa đơn, biên lai /rɪˈsiːt/; chính tả gần giống."
+   },
+   {
+    "word": "prescription",
+    "note": "đơn thuốc."
+   }
+  ],
+  "related": [
+   "cook",
+   "ingredient",
+   "cookbook",
+   "dish"
+  ]
+ },
+ "room": {
+  "ipa": {
+   "uk": "/ruːm/",
+   "us": "/ruːm/"
+  },
+  "syllables": "room",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /uː/ dài: RUUM, không đọc “rùm” ngắn. Một số người Mỹ đọc /rʊm/ ngắn hơn.",
+   "Âm /r/ đầu cong lưỡi, không đọc thành “z” hay “l”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "căn phòng",
+    "definition": "Một khu vực trong nhà, có tường và cửa riêng.",
+    "pattern": "in my room",
+    "examples": [
+     {
+      "en": "My room is on the second floor.",
+      "vi": "Phòng tôi ở tầng hai."
+     },
+     {
+      "en": "Please clean your room.",
+      "vi": "Con dọn phòng đi."
+     },
+     {
+      "en": "The hotel room has a nice view.",
+      "vi": "Phòng khách sạn có cảnh đẹp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chỗ, không gian trống",
+    "definition": "Khoảng trống đủ để chứa ai hoặc thứ gì (không đếm được).",
+    "pattern": "room for + N · make room",
+    "examples": [
+     {
+      "en": "Is there room for one more?",
+      "vi": "Còn chỗ cho thêm một người không?"
+     },
+     {
+      "en": "This table takes up too much room.",
+      "vi": "Cái bàn này chiếm quá nhiều chỗ."
+     },
+     {
+      "en": "Leave some room for dessert!",
+      "vi": "Chừa bụng cho món tráng miệng nhé!"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khả năng, cơ hội (để làm gì)",
+    "definition": "Khả năng có thể xảy ra hoặc cải thiện.",
+    "pattern": "room for improvement/error",
+    "examples": [
+     {
+      "en": "There's room for improvement.",
+      "vi": "Vẫn còn chỗ để cải thiện."
+     },
+     {
+      "en": "There is no room for mistakes.",
+      "vi": "Không được phép mắc lỗi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rooms"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "living room",
+    "vi": "phòng khách"
+   },
+   {
+    "en": "make room",
+    "vi": "nhường chỗ, dọn chỗ",
+    "example": "Can you make room for Grandma?"
+   },
+   {
+    "en": "double room",
+    "vi": "phòng đôi"
+   },
+   {
+    "en": "room service",
+    "vi": "dịch vụ phòng"
+   },
+   {
+    "en": "room for improvement",
+    "vi": "còn có thể làm tốt hơn"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “chỗ trống” không đếm được: There's no room, không nói “no rooms”.",
+   "Ở khách sạn: single room (phòng đơn), double room (giường đôi), twin room (hai giường)."
+  ],
+  "confusables": [
+   {
+    "word": "rum",
+    "note": "rượu rum /rʌm/; nguyên âm ngắn."
+   },
+   {
+    "word": "space",
+    "note": "không gian; gần nghĩa “room” (chỗ trống)."
+   }
+  ],
+  "synonyms": [
+   "space"
+  ],
+  "related": [
+   "bedroom",
+   "kitchen",
+   "house",
+   "floor"
+  ]
+ },
+ "roof": {
+  "ipa": {
+   "uk": "/ruːf/",
+   "us": "/ruːf/"
+  },
+  "syllables": "roof",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /ruːf/ với /uː/ dài; một số người Mỹ đọc /rʊf/ ngắn hơn.",
+   "Âm /f/ cuối phải nghe rõ, chạm răng trên vào môi dưới."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mái nhà",
+    "definition": "Phần che phía trên cùng của ngôi nhà hoặc xe.",
+    "pattern": "on the roof",
+    "examples": [
+     {
+      "en": "The roof leaks when it rains.",
+      "vi": "Mái nhà bị dột khi trời mưa."
+     },
+     {
+      "en": "There's a cat on the roof.",
+      "vi": "Có một con mèo trên mái nhà."
+     },
+     {
+      "en": "Old houses in Hoi An have tiled roofs.",
+      "vi": "Nhà cổ ở Hội An có mái ngói."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nóc (xe), vòm (miệng)",
+    "definition": "Phần trên cùng của xe hoặc bên trong miệng.",
+    "examples": [
+     {
+      "en": "Put the bags on the roof of the car.",
+      "vi": "Để túi lên nóc xe."
+     },
+     {
+      "en": "I burned the roof of my mouth.",
+      "vi": "Tôi bị bỏng vòm miệng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "roofs",
+    "ipa": "/ruːfs/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the roof",
+    "vi": "trên mái nhà"
+   },
+   {
+    "en": "tiled roof",
+    "vi": "mái ngói"
+   },
+   {
+    "en": "leaking roof",
+    "vi": "mái dột"
+   },
+   {
+    "en": "roof terrace",
+    "vi": "sân thượng"
+   },
+   {
+    "en": "under one roof",
+    "vi": "dưới cùng một mái nhà",
+    "example": "Three generations live under one roof."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "go through the roof",
+    "vi": "tăng vọt; nổi giận",
+    "example": "Prices have gone through the roof."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều là “roofs”, không đổi thành “rooves” như “leaf → leaves”.",
+   "Sân thượng để phơi đồ, ngồi chơi thường gọi là “rooftop” hoặc “roof terrace”."
+  ],
+  "confusables": [
+   {
+    "word": "ceiling",
+    "note": "trần nhà (nhìn từ bên trong)."
+   },
+   {
+    "word": "rough",
+    "note": "thô ráp /rʌf/."
+   }
+  ],
+  "related": [
+   "ceiling",
+   "wall",
+   "house",
+   "chimney"
+  ]
+ },
+ "rent": {
+  "ipa": {
+   "uk": "/rent/",
+   "us": "/rent/"
+  },
+  "syllables": "rent",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /e/ ngắn: RENT, không đọc “ren” bỏ /t/.",
+   "Âm /r/ đầu cong lưỡi, không đọc thành “z”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thuê (nhà, xe…)",
+    "definition": "Trả tiền để được dùng nhà, xe, đồ của người khác trong một thời gian.",
+    "pattern": "rent + N (from somebody)",
+    "examples": [
+     {
+      "en": "We rent a small apartment in District 3.",
+      "vi": "Chúng tôi thuê một căn hộ nhỏ ở Quận 3."
+     },
+     {
+      "en": "You can rent a motorbike in Hoi An.",
+      "vi": "Bạn có thể thuê xe máy ở Hội An."
+     },
+     {
+      "en": "Many students rent rooms near the university.",
+      "vi": "Nhiều sinh viên thuê phòng gần trường đại học."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiền thuê (nhà)",
+    "definition": "Số tiền trả định kỳ để thuê nhà, đất.",
+    "pattern": "pay the rent",
+    "examples": [
+     {
+      "en": "The rent is five million dong a month.",
+      "vi": "Tiền thuê là năm triệu đồng một tháng."
+     },
+     {
+      "en": "I pay the rent on the first day of the month.",
+      "vi": "Tôi trả tiền thuê nhà vào ngày đầu tháng."
+     },
+     {
+      "en": "Rents in the city centre are high.",
+      "vi": "Giá thuê nhà ở trung tâm thành phố rất cao."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cho thuê (rent out)",
+    "definition": "Cho người khác thuê nhà, đồ của mình để lấy tiền.",
+    "pattern": "rent (out) + N + to somebody",
+    "examples": [
+     {
+      "en": "They rent out rooms to tourists.",
+      "vi": "Họ cho khách du lịch thuê phòng."
+     },
+     {
+      "en": "My aunt rents her house to a family.",
+      "vi": "Cô tôi cho một gia đình thuê nhà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "rented"
+   },
+   {
+    "label": "V-ing",
+    "form": "renting"
+   },
+   {
+    "label": "Danh từ",
+    "form": "rental (việc cho thuê), renter (người thuê)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pay the rent",
+    "vi": "trả tiền thuê nhà"
+   },
+   {
+    "en": "rent a car/motorbike",
+    "vi": "thuê ô tô/xe máy"
+   },
+   {
+    "en": "for rent",
+    "vi": "cho thuê",
+    "example": "There's a house for rent on our street."
+   },
+   {
+    "en": "rent out",
+    "vi": "cho thuê"
+   },
+   {
+    "en": "high rent",
+    "vi": "tiền thuê cao"
+   }
+  ],
+  "usage_notes": [
+   "“rent” dùng được cho cả người thuê và người cho thuê; muốn rõ nghĩa cho thuê thì dùng “rent out”.",
+   "Ở Anh, thuê xe, thuê thuyền ngắn hạn hay dùng “hire”: hire a car."
+  ],
+  "confusables": [
+   {
+    "word": "hire",
+    "note": "thuê (người làm, xe ngắn hạn ở Anh)."
+   },
+   {
+    "word": "lend",
+    "note": "cho mượn (không lấy tiền)."
+   }
+  ],
+  "synonyms": [
+   "lease",
+   "hire"
+  ],
+  "related": [
+   "landlord",
+   "tenant",
+   "apartment",
+   "deposit"
+  ]
+ },
+ "ring": {
+  "ipa": {
+   "uk": "/rɪŋ/",
+   "us": "/rɪŋ/"
+  },
+  "syllables": "ring",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm cuối /ŋ/: RING, lưỡi chạm vòm mềm, không đọc “rin”.",
+   "Âm /r/ đầu cong lưỡi; nếu đọc thành /l/ sẽ ra “ling”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chiếc nhẫn",
+    "definition": "Vòng nhỏ bằng kim loại đeo ở ngón tay.",
+    "pattern": "wear a ring",
+    "examples": [
+     {
+      "en": "He gave her a gold ring.",
+      "vi": "Anh ấy tặng cô ấy một chiếc nhẫn vàng."
+     },
+     {
+      "en": "She wears a ring on her finger.",
+      "vi": "Cô ấy đeo nhẫn trên ngón tay."
+     },
+     {
+      "en": "I lost my wedding ring.",
+      "vi": "Tôi làm mất nhẫn cưới."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "(chuông, điện thoại) reo; bấm chuông",
+    "definition": "Phát ra tiếng chuông; hoặc làm cho chuông kêu.",
+    "pattern": "the phone rings · ring the bell",
+    "examples": [
+     {
+      "en": "Your phone is ringing.",
+      "vi": "Điện thoại của bạn đang reo."
+     },
+     {
+      "en": "Ring the bell when you arrive.",
+      "vi": "Đến nơi thì bấm chuông nhé."
+     },
+     {
+      "en": "The school bell rang at five.",
+      "vi": "Chuông trường reo lúc năm giờ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "gọi điện (Anh)",
+    "definition": "Gọi điện thoại cho ai.",
+    "pattern": "ring somebody (up)",
+    "examples": [
+     {
+      "en": "I'll ring you tomorrow.",
+      "vi": "Mai tôi gọi cho bạn."
+     },
+     {
+      "en": "Ring me when you get home.",
+      "vi": "Về đến nhà thì gọi cho tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vòng tròn; võ đài",
+    "definition": "Hình tròn; hoặc sàn đấu quyền anh, sàn diễn xiếc.",
+    "pattern": "in a ring",
+    "examples": [
+     {
+      "en": "The children sat in a ring.",
+      "vi": "Bọn trẻ ngồi thành vòng tròn."
+     },
+     {
+      "en": "The boxers entered the ring.",
+      "vi": "Hai võ sĩ bước lên võ đài."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng chuông; cuộc gọi",
+    "definition": "Âm thanh của chuông; một cuộc gọi điện.",
+    "pattern": "give somebody a ring",
+    "examples": [
+     {
+      "en": "Give me a ring later.",
+      "vi": "Lát nữa gọi cho tôi nhé."
+     },
+     {
+      "en": "I heard a ring at the door.",
+      "vi": "Tôi nghe tiếng chuông cửa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rings"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "rang"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "rung"
+   },
+   {
+    "label": "Quá khứ (bao quanh)",
+    "form": "ringed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wedding ring",
+    "vi": "nhẫn cưới"
+   },
+   {
+    "en": "engagement ring",
+    "vi": "nhẫn đính hôn"
+   },
+   {
+    "en": "ring the bell",
+    "vi": "bấm chuông"
+   },
+   {
+    "en": "give somebody a ring",
+    "vi": "gọi điện cho ai"
+   },
+   {
+    "en": "ring a bell",
+    "vi": "nghe quen quen"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "ring a bell",
+    "vi": "nghe quen quen, gợi nhớ",
+    "example": "His name rings a bell."
+   }
+  ],
+  "usage_notes": [
+   "Động từ “ring” (reo, gọi điện) bất quy tắc: ring – rang – rung. Nghĩa “vây quanh” dùng ringed.",
+   "“Gọi điện” Anh hay nói “ring”, Mỹ hay nói “call”."
+  ],
+  "confusables": [
+   {
+    "word": "wring",
+    "note": "vắt (quần áo); đọc giống hệt ring."
+   },
+   {
+    "word": "link",
+    "note": "đường dẫn, mắt xích /lɪŋk/."
+   }
+  ],
+  "related": [
+   "necklace",
+   "bracelet",
+   "bell",
+   "jewellery"
+  ]
+ },
+ "river": {
+  "ipa": {
+   "uk": "/ˈrɪvə(r)/",
+   "us": "/ˈrɪvər/"
+  },
+  "syllables": "riv·er",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm đầu: RI-vơ. Âm /ɪ/ ngắn, không đọc “rai-vơ”.",
+   "Âm /v/ cắn môi dưới, không đọc thành “b” hay “d”: RI-vơ, không phải “ri-bơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sông, dòng sông",
+    "definition": "Dòng nước lớn chảy ra biển hoặc hồ.",
+    "pattern": "the + tên + River · across the river",
+    "examples": [
+     {
+      "en": "The Red River flows through Hanoi.",
+      "vi": "Sông Hồng chảy qua Hà Nội."
+     },
+     {
+      "en": "We went swimming in the river.",
+      "vi": "Chúng tôi đi bơi ở sông."
+     },
+     {
+      "en": "There is a bridge across the river.",
+      "vi": "Có một cây cầu bắc qua sông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rivers",
+    "ipa": "/ˈrɪvəz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "river bank",
+    "vi": "bờ sông",
+    "example": "We had a picnic on the river bank."
+   },
+   {
+    "en": "across the river",
+    "vi": "bên kia sông, qua sông"
+   },
+   {
+    "en": "the Mekong River",
+    "vi": "sông Mê Kông"
+   },
+   {
+    "en": "river boat",
+    "vi": "thuyền trên sông"
+   }
+  ],
+  "usage_notes": [
+   "Tên sông dùng “the”: the Mekong (River), the Red River.",
+   "Nói “on the river” khi ở trên mặt sông (đi thuyền), “in the river” khi ở dưới nước."
+  ],
+  "confusables": [
+   {
+    "word": "liver",
+    "note": "lá gan; dễ nhầm l/r."
+   },
+   {
+    "word": "stream",
+    "note": "suối, dòng nhỏ."
+   }
+  ],
+  "related": [
+   "stream",
+   "lake",
+   "bridge",
+   "bank",
+   "sea"
+  ]
+ },
+ "rock": {
+  "ipa": {
+   "uk": "/rɒk/",
+   "us": "/rɑːk/"
+  },
+  "syllables": "rock",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Anh – Anh /rɒk/ gần “rốc”; Anh – Mỹ /rɑːk/ gần “raak”.",
+   "Cong lưỡi cho /r/, đừng đọc thành “lock” (/l/)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đá, tảng đá",
+    "definition": "Chất cứng tạo nên phần lớn bề mặt Trái Đất; hoặc một khối đá lớn.",
+    "examples": [
+     {
+      "en": "We sat on a big rock by the sea.",
+      "vi": "Chúng tôi ngồi trên một tảng đá lớn bên biển."
+     },
+     {
+      "en": "The mountain is made of hard rock.",
+      "vi": "Ngọn núi được tạo bởi đá cứng."
+     },
+     {
+      "en": "Watch out for falling rocks.",
+      "vi": "Coi chừng đá lở."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nhạc rock",
+    "definition": "Thể loại nhạc mạnh dùng guitar điện và trống.",
+    "pattern": "rock music · rock band",
+    "examples": [
+     {
+      "en": "My brother loves rock music.",
+      "vi": "Anh tôi mê nhạc rock."
+     },
+     {
+      "en": "They play in a rock band.",
+      "vi": "Họ chơi trong một ban nhạc rock."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đu đưa, lắc nhẹ",
+    "definition": "Đung đưa qua lại nhẹ nhàng.",
+    "examples": [
+     {
+      "en": "She rocked the baby to sleep.",
+      "vi": "Cô ấy đung đưa ru em bé ngủ."
+     },
+     {
+      "en": "The boat rocked on the waves.",
+      "vi": "Con thuyền chòng chành trên sóng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "rất tuyệt (lóng)",
+    "definition": "Dùng để khen ai/cái gì rất hay.",
+    "examples": [
+     {
+      "en": "You rock! Thanks for your help.",
+      "vi": "Bạn đỉnh thật! Cảm ơn đã giúp nhé."
+     },
+     {
+      "en": "This new game rocks.",
+      "vi": "Trò chơi mới này đỉnh quá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rocks"
+   },
+   {
+    "label": "Tính từ",
+    "form": "rocky (nhiều đá)"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "rocked"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rock music",
+    "vi": "nhạc rock"
+   },
+   {
+    "en": "rock band",
+    "vi": "ban nhạc rock"
+   },
+   {
+    "en": "rock climbing",
+    "vi": "leo núi đá",
+    "example": "Rock climbing is popular in Ha Giang."
+   },
+   {
+    "en": "rock the baby",
+    "vi": "ru em bé"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "on the rocks",
+    "vi": "(quan hệ) đang trục trặc; (đồ uống) có đá",
+    "example": "Their marriage is on the rocks."
+   }
+  ],
+  "usage_notes": [
+   "“Rock” thường to và gắn với đất; “stone” thường nhỏ hơn, cầm được. Người Mỹ dùng “rock” cho cả hòn đá nhỏ.",
+   "Chất liệu đá nói chung: không đếm được (hard rock)."
+  ],
+  "confusables": [
+   {
+    "word": "stone",
+    "note": "hòn đá (thường nhỏ hơn)."
+   },
+   {
+    "word": "lock",
+    "note": "khóa; dễ nhầm l/r."
+   }
+  ],
+  "related": [
+   "stone",
+   "mountain",
+   "music",
+   "cliff"
+  ]
+ },
+ "rainy": {
+  "ipa": {
+   "uk": "/ˈreɪni/",
+   "us": "/ˈreɪni/"
+  },
+  "syllables": "rain·y",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /ˈreɪni/: RÊI-ni, nguyên âm đôi /eɪ/.",
+   "Cong lưỡi cho /r/, không đọc thành “lây-ni”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "có mưa, nhiều mưa",
+    "definition": "(Thời tiết, ngày, mùa) có mưa.",
+    "pattern": "rainy day · rainy season",
+    "examples": [
+     {
+      "en": "It's rainy today, so take an umbrella.",
+      "vi": "Hôm nay trời mưa, mang ô theo nhé."
+     },
+     {
+      "en": "The rainy season in the South starts in May.",
+      "vi": "Mùa mưa ở miền Nam bắt đầu vào tháng Năm."
+     },
+     {
+      "en": "I like reading books on rainy days.",
+      "vi": "Tôi thích đọc sách vào những ngày mưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "rainier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "rainiest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "rain"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rainy season",
+    "vi": "mùa mưa"
+   },
+   {
+    "en": "rainy day",
+    "vi": "ngày mưa"
+   },
+   {
+    "en": "rainy weather",
+    "vi": "thời tiết mưa"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "save for a rainy day",
+    "vi": "để dành phòng khi khó khăn",
+    "example": "Try to save some money for a rainy day."
+   }
+  ],
+  "usage_notes": [
+   "“It's rainy” mô tả trời nhiều mưa; “It's raining” là trời đang mưa ngay lúc này.",
+   "Miền Nam Việt Nam có hai mùa: rainy season và dry season."
+  ],
+  "confusables": [
+   {
+    "word": "raining",
+    "note": "đang mưa (động từ)."
+   }
+  ],
+  "synonyms": [
+   "wet"
+  ],
+  "antonyms": [
+   "sunny",
+   "dry"
+  ],
+  "related": [
+   "rain",
+   "umbrella",
+   "wet",
+   "weather"
+  ]
+ }
+}

@@ -1,0 +1,1127 @@
+{
+ "one": {
+  "ipa": {
+   "uk": "/wʌn/",
+   "us": "/wʌn/"
+  },
+  "syllables": "one",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“One” đọc /wʌn/, giống hệt “won”; không đọc theo mặt chữ thành “ôn” hay “oan”.",
+   "Bắt đầu bằng âm /w/ tròn môi dù chữ viết là “o”."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "một",
+    "definition": "Số 1.",
+    "examples": [
+     {
+      "en": "I have one brother.",
+      "vi": "Tôi có một anh trai."
+     },
+     {
+      "en": "One coffee with milk, please.",
+      "vi": "Cho tôi một cà phê sữa."
+     },
+     {
+      "en": "The film starts at one o'clock.",
+      "vi": "Phim bắt đầu lúc một giờ."
+     }
+    ]
+   },
+   {
+    "pos": "pronoun",
+    "vi": "cái, người (thay cho danh từ)",
+    "definition": "Dùng thay cho một danh từ đếm được đã nhắc đến.",
+    "pattern": "the + adj + one · which one",
+    "examples": [
+     {
+      "en": "I don't like the red shirt. I prefer the blue one.",
+      "vi": "Tôi không thích cái áo đỏ, tôi thích cái xanh hơn."
+     },
+     {
+      "en": "Which one do you want?",
+      "vi": "Bạn muốn cái nào?"
+     }
+    ]
+   },
+   {
+    "pos": "determiner",
+    "vi": "một (ngày nào đó)",
+    "definition": "Chỉ một thời điểm không xác định.",
+    "examples": [
+     {
+      "en": "One day, I will visit Paris.",
+      "vi": "Một ngày nào đó tôi sẽ đến Paris."
+     },
+     {
+      "en": "One morning, it snowed in Sa Pa.",
+      "vi": "Một buổi sáng nọ, Sa Pa có tuyết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số thứ tự",
+    "form": "first",
+    "ipa": "/fɜːst/"
+   },
+   {
+    "label": "Số nhiều (đại từ)",
+    "form": "ones"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "one by one",
+    "vi": "lần lượt từng người/cái",
+    "example": "The students came in one by one."
+   },
+   {
+    "en": "one day",
+    "vi": "một ngày nào đó",
+    "example": "One day I'll be a doctor."
+   },
+   {
+    "en": "one another",
+    "vi": "lẫn nhau",
+    "example": "They help one another."
+   },
+   {
+    "en": "no one",
+    "vi": "không ai",
+    "example": "No one was at home."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “one” thay cho danh từ đã nhắc để tránh lặp: “a big one”, “this one”.",
+   "“One” mang nhấn mạnh số lượng; khi chỉ muốn nói “một cái bất kỳ” thì dùng “a/an”."
+  ],
+  "confusables": [
+   {
+    "word": "won",
+    "note": "quá khứ của win; phát âm giống hệt “one”."
+   }
+  ],
+  "related": [
+   "first",
+   "once",
+   "single",
+   "two"
+  ]
+ },
+ "older-brother": {
+  "ipa": {
+   "uk": "/ˌəʊldə ˈbrʌðə/",
+   "us": "/ˌoʊldər ˈbrʌðər/"
+  },
+  "syllables": "old·er broth·er",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“Older” có cụm /ld/ ở giữa, cần chạm lưỡi rõ; nhấn vào “BROTH-”.",
+   "Âm “th” trong “brother” là /ð/ rung."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "anh trai",
+    "definition": "Anh ruột, lớn tuổi hơn mình.",
+    "examples": [
+     {
+      "en": "My older brother is a doctor.",
+      "vi": "Anh trai tôi là bác sĩ."
+     },
+     {
+      "en": "I have an older brother and a younger sister.",
+      "vi": "Tôi có một anh trai và một em gái."
+     },
+     {
+      "en": "My older brother taught me to swim.",
+      "vi": "Anh trai dạy tôi bơi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "older brothers"
+   }
+  ],
+  "usage_notes": [
+   "Cách nói khác: “big brother” (thân mật), “elder brother” (trang trọng, Anh).",
+   "Người bản ngữ thường chỉ nói “my brother”; thêm “older” khi cần phân biệt."
+  ],
+  "synonyms": [
+   "big brother",
+   "elder brother"
+  ],
+  "antonyms": [
+   "younger brother"
+  ],
+  "related": [
+   "brother",
+   "younger sister",
+   "sibling"
+  ]
+ },
+ "open": {
+  "ipa": {
+   "uk": "/ˈəʊpən/",
+   "us": "/ˈoʊpən/"
+  },
+  "syllables": "o·pen",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: OH-pən. Âm tiết sau đọc nhẹ /pən/, không đọc thành “ô-pần” đều nhau.",
+   "Nguyên âm đầu là /əʊ/ (Anh) hoặc /oʊ/ (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "mở",
+    "definition": "Làm cho cửa, hộp, sách… không còn đóng.",
+    "examples": [
+     {
+      "en": "Open your books to page ten.",
+      "vi": "Mở sách trang mười."
+     },
+     {
+      "en": "Can you open the window?",
+      "vi": "Bạn mở cửa sổ được không?"
+     },
+     {
+      "en": "The shop opens at seven a.m.",
+      "vi": "Cửa hàng mở cửa lúc bảy giờ sáng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "mở, đang mở cửa",
+    "definition": "Không đóng; cửa hàng đang hoạt động.",
+    "examples": [
+     {
+      "en": "The door is open.",
+      "vi": "Cửa đang mở."
+     },
+     {
+      "en": "Is the bank open on Saturday?",
+      "vi": "Ngân hàng có mở cửa thứ Bảy không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "opened",
+    "ipa": "/ˈəʊpənd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "opened",
+    "ipa": "/ˈəʊpənd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "opening"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "opens"
+   },
+   {
+    "label": "Danh từ",
+    "form": "opening"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "open the door",
+    "vi": "mở cửa",
+    "example": "Please open the door for me."
+   },
+   {
+    "en": "open a bank account",
+    "vi": "mở tài khoản ngân hàng",
+    "example": "I want to open a bank account."
+   },
+   {
+    "en": "wide open",
+    "vi": "mở toang",
+    "example": "The windows were wide open."
+   },
+   {
+    "en": "open-minded",
+    "vi": "cởi mở",
+    "example": "She is very open-minded."
+   }
+  ],
+  "usage_notes": [
+   "Tính từ là “open”, không phải “opened”: “The shop is open”, không nói “The shop is opened” khi muốn nói đang mở cửa.",
+   "“Open” còn có nghĩa “cởi mở” khi nói về tính cách."
+  ],
+  "antonyms": [
+   "close",
+   "shut"
+  ],
+  "related": [
+   "close",
+   "door",
+   "opening"
+  ]
+ },
+ "order": {
+  "ipa": {
+   "uk": "/ˈɔːdə/",
+   "us": "/ˈɔːrdər/"
+  },
+  "syllables": "or·der",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: OR-der. Giọng Anh không đọc /r/: /ˈɔːdə/; giọng Mỹ có /r/ ở cả hai âm tiết.",
+   "Âm /d/ ở giữa rõ, đừng đọc “o-đơ” với âm “đ” nặng."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đặt hàng, gọi món",
+    "definition": "Yêu cầu mua hàng hoặc gọi đồ ăn uống.",
+    "examples": [
+     {
+      "en": "Are you ready to order?",
+      "vi": "Anh chị gọi món chưa ạ?"
+     },
+     {
+      "en": "I ordered a coffee and a bánh mì.",
+      "vi": "Tôi gọi một ly cà phê và một ổ bánh mì."
+     },
+     {
+      "en": "She ordered a dress online.",
+      "vi": "Cô ấy đặt mua một chiếc váy trên mạng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "món đã gọi, đơn hàng",
+    "definition": "Những thứ đã yêu cầu mua hoặc gọi.",
+    "examples": [
+     {
+      "en": "Can I take your order?",
+      "vi": "Tôi ghi món cho anh chị nhé?"
+     },
+     {
+      "en": "Your order will arrive tomorrow.",
+      "vi": "Đơn hàng của bạn sẽ đến vào ngày mai."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thứ tự",
+    "definition": "Cách sắp xếp trước sau.",
+    "examples": [
+     {
+      "en": "Put the words in the correct order.",
+      "vi": "Sắp xếp các từ theo đúng thứ tự."
+     },
+     {
+      "en": "The names are in alphabetical order.",
+      "vi": "Tên được xếp theo thứ tự chữ cái."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "ra lệnh",
+    "definition": "Bảo ai phải làm gì.",
+    "pattern": "order somebody to + V",
+    "examples": [
+     {
+      "en": "The doctor ordered him to rest.",
+      "vi": "Bác sĩ yêu cầu anh ấy nghỉ ngơi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "orders"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "ordered"
+   },
+   {
+    "label": "V-ing",
+    "form": "ordering"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "orders"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "order food",
+    "vi": "gọi đồ ăn",
+    "example": "Let's order food tonight."
+   },
+   {
+    "en": "place an order",
+    "vi": "đặt hàng",
+    "example": "I placed an order on Shopee."
+   },
+   {
+    "en": "in order",
+    "vi": "theo thứ tự; ngăn nắp",
+    "example": "Keep your papers in order."
+   },
+   {
+    "en": "out of order",
+    "vi": "hỏng, không hoạt động",
+    "example": "The lift is out of order."
+   }
+  ],
+  "usage_notes": [
+   "“in order to + V” nghĩa là “để”: I study hard in order to pass the exam.",
+   "Ở nhà hàng, người phục vụ hay hỏi “Are you ready to order?”"
+  ],
+  "confusables": [
+   {
+    "word": "other",
+    "note": "khác; phát âm /ˈʌðə/."
+   }
+  ],
+  "synonyms": [
+   "request",
+   "command"
+  ],
+  "related": [
+   "menu",
+   "restaurant",
+   "buy",
+   "delivery"
+  ]
+ },
+ "old": {
+  "ipa": {
+   "uk": "/əʊld/",
+   "us": "/oʊld/"
+  },
+  "syllables": "old",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu là nguyên âm đôi /əʊ/ (Anh) hay /oʊ/ (Mỹ), không đọc “ôn” cụt. Cuối là /ld/: lưỡi chạm chân răng cho /l/ rồi đến /d/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "già",
+    "definition": "Đã sống nhiều năm.",
+    "examples": [
+     {
+      "en": "My grandfather is very old.",
+      "vi": "Ông tôi rất già rồi."
+     },
+     {
+      "en": "Help the old man cross the road.",
+      "vi": "Giúp ông cụ qua đường nhé."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "cũ",
+    "definition": "Đã có hoặc đã dùng lâu; trước đây.",
+    "examples": [
+     {
+      "en": "I still use my old phone.",
+      "vi": "Tôi vẫn dùng điện thoại cũ."
+     },
+     {
+      "en": "This is my old school.",
+      "vi": "Đây là trường cũ của tôi."
+     },
+     {
+      "en": "Hoi An has many old houses.",
+      "vi": "Hội An có nhiều ngôi nhà cổ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(bao nhiêu) tuổi",
+    "definition": "Dùng để nói hoặc hỏi tuổi.",
+    "pattern": "số + years old",
+    "examples": [
+     {
+      "en": "How old are you?",
+      "vi": "Bạn bao nhiêu tuổi?"
+     },
+     {
+      "en": "I'm twelve years old.",
+      "vi": "Em mười hai tuổi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "older / elder"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "oldest / eldest"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "years old",
+    "vi": "tuổi",
+    "example": "My sister is ten years old."
+   },
+   {
+    "en": "old friend",
+    "vi": "bạn cũ, bạn lâu năm",
+    "example": "I met an old friend yesterday."
+   },
+   {
+    "en": "old town",
+    "vi": "phố cổ",
+    "example": "Let's walk around the old town."
+   },
+   {
+    "en": "get old",
+    "vi": "già đi",
+    "example": "Everyone gets old."
+   }
+  ],
+  "usage_notes": [
+   "Hỏi tuổi: “How old are you?” Trả lời “I'm 12” hoặc “I'm 12 years old”, không nói “I'm 12 years”.",
+   "“elder/eldest” chỉ dùng cho anh chị em trong gia đình: my elder brother."
+  ],
+  "confusables": [
+   {
+    "word": "elderly",
+    "note": "cao tuổi (lịch sự hơn old khi nói về người)."
+   }
+  ],
+  "synonyms": [
+   "elderly",
+   "ancient"
+  ],
+  "antonyms": [
+   "new",
+   "young"
+  ],
+  "related": [
+   "age",
+   "young",
+   "elderly"
+  ]
+ },
+ "o-clock": {
+  "ipa": {
+   "uk": "/əˈklɒk/",
+   "us": "/əˈklɑːk/"
+  },
+  "syllables": "o'·clock",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở “clock”: ə-KLOK. Chữ “o'” đọc rất nhẹ /ə/.",
+   "Cụm /kl/ đọc liền, cuối /k/."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "giờ đúng",
+    "definition": "Dùng sau số từ 1 đến 12 để chỉ giờ chẵn.",
+    "pattern": "số (1–12) + o'clock",
+    "examples": [
+     {
+      "en": "It's seven o'clock.",
+      "vi": "Bây giờ là bảy giờ đúng."
+     },
+     {
+      "en": "School starts at seven o'clock.",
+      "vi": "Trường vào học lúc bảy giờ."
+     },
+     {
+      "en": "I'll meet you at three o'clock.",
+      "vi": "Tôi sẽ gặp bạn lúc ba giờ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at ... o'clock",
+    "vi": "lúc … giờ",
+    "example": "The film starts at eight o'clock."
+   },
+   {
+    "en": "about ... o'clock",
+    "vi": "khoảng … giờ",
+    "example": "Come at about five o'clock."
+   }
+  ],
+  "usage_notes": [
+   "Chỉ dùng “o'clock” với giờ chẵn: seven o'clock. Có phút lẻ thì nói “seven fifteen”, không nói “seven fifteen o'clock”.",
+   "“o'clock” là cách viết tắt của “of the clock”, luôn có dấu nháy."
+  ],
+  "confusables": [
+   {
+    "word": "clock",
+    "note": "đồng hồ treo tường."
+   }
+  ],
+  "related": [
+   "time",
+   "hour",
+   "clock",
+   "minute"
+  ]
+ },
+ "october": {
+  "ipa": {
+   "uk": "/ɒkˈtəʊbə/",
+   "us": "/ɑːkˈtoʊbər/"
+  },
+  "syllables": "Oc·to·ber",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm giữa: ok-TÂU-bơ. Không đọc “ốc-tô-bờ” đều đều như tiếng Việt.",
+   "“-to-” là nguyên âm đôi /əʊ/ (Anh) hoặc /oʊ/ (Mỹ), kéo nhẹ từ “ơ” sang “u”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng Mười",
+    "definition": "Tháng thứ mười trong năm, sau tháng Chín.",
+    "pattern": "in October · on October + ngày",
+    "examples": [
+     {
+      "en": "Halloween is on October 31st.",
+      "vi": "Lễ Halloween vào ngày 31 tháng Mười."
+     },
+     {
+      "en": "Vietnamese Women's Day is in October.",
+      "vi": "Ngày Phụ nữ Việt Nam vào tháng Mười."
+     },
+     {
+      "en": "The leaves start to fall in October.",
+      "vi": "Lá bắt đầu rụng vào tháng Mười."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in October",
+    "vi": "vào tháng Mười",
+    "example": "I'll finish the course in October."
+   },
+   {
+    "en": "early/late October",
+    "vi": "đầu/cuối tháng Mười"
+   },
+   {
+    "en": "next October",
+    "vi": "tháng Mười năm sau"
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết hoa. Viết tắt: Oct.",
+   "Dùng “in October” cho cả tháng, “on October 20th” cho một ngày cụ thể."
+  ],
+  "related": [
+   "September",
+   "November",
+   "month",
+   "autumn"
+  ]
+ },
+ "orange-juice": {
+  "ipa": {
+   "uk": "/ˈɒrɪndʒ dʒuːs/",
+   "us": "/ˈɔːrɪndʒ dʒuːs/"
+  },
+  "syllables": "or·ange juice",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“orange” có hai âm tiết: O-rinj (Anh), OO-rinj (Mỹ). Đừng đọc “o-ran-giơ”.",
+   "Hai âm /dʒ/ liền nhau: cuối “orange” và đầu “juice” gần như nối thành một."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nước cam",
+    "definition": "Nước ép từ quả cam.",
+    "examples": [
+     {
+      "en": "I drink orange juice every morning.",
+      "vi": "Sáng nào tôi cũng uống nước cam."
+     },
+     {
+      "en": "Two glasses of orange juice, please.",
+      "vi": "Cho hai ly nước cam."
+     },
+     {
+      "en": "Fresh orange juice is full of vitamin C.",
+      "vi": "Nước cam tươi giàu vitamin C."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a glass of orange juice",
+    "vi": "một ly nước cam"
+   },
+   {
+    "en": "freshly squeezed orange juice",
+    "vi": "nước cam vắt tươi"
+   },
+   {
+    "en": "orange juice with no ice",
+    "vi": "nước cam không đá"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt trên thực đơn Mỹ: OJ.",
+   "Không đếm được khi nói chung: I like orange juice; gọi món thì “an orange juice” vẫn được dùng."
+  ],
+  "related": [
+   "juice",
+   "orange",
+   "fruit",
+   "breakfast"
+  ]
+ },
+ "onion": {
+  "ipa": {
+   "uk": "/ˈʌnjən/",
+   "us": "/ˈʌnjən/"
+  },
+  "syllables": "on·ion",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /ˈʌnjən/ “ĂN-niơn”: chữ “o” đầu là /ʌ/ (như “ă”), không đọc “ô-ni-ông”.",
+   "“-ion” đọc /jən/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hành tây",
+    "definition": "Củ tròn nhiều lớp, có vị hăng, làm chảy nước mắt khi cắt.",
+    "examples": [
+     {
+      "en": "Cutting onions makes me cry.",
+      "vi": "Thái hành tây làm tôi chảy nước mắt."
+     },
+     {
+      "en": "Fry the beef with onions.",
+      "vi": "Xào thịt bò với hành tây."
+     },
+     {
+      "en": "No onions on my burger, please.",
+      "vi": "Hamburger của tôi đừng cho hành nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hành (nói chung: hành lá, hành tím)",
+    "definition": "Dùng trong các cụm chỉ các loại hành khác.",
+    "examples": [
+     {
+      "en": "Sprinkle some green onions on the pho.",
+      "vi": "Rắc ít hành lá lên phở."
+     },
+     {
+      "en": "Fried shallots and onions add flavour.",
+      "vi": "Hành phi làm món ăn thơm hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "onions"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "chop/slice an onion",
+    "vi": "thái hành"
+   },
+   {
+    "en": "green/spring onion",
+    "vi": "hành lá"
+   },
+   {
+    "en": "red onion",
+    "vi": "hành tím (to)"
+   },
+   {
+    "en": "fried onions",
+    "vi": "hành phi"
+   },
+   {
+    "en": "onion rings",
+    "vi": "hành tây chiên giòn"
+   }
+  ],
+  "usage_notes": [
+   "Hành lá: “spring onion” (Anh) / “green onion” hoặc “scallion” (Mỹ). Hành tím nhỏ là “shallot”.",
+   "Đếm được: an onion, two onions."
+  ],
+  "related": [
+   "garlic",
+   "vegetable",
+   "potato",
+   "carrot"
+  ]
+ },
+ "oven": {
+  "ipa": {
+   "uk": "/ˈʌvn/",
+   "us": "/ˈʌvn/"
+  },
+  "syllables": "ov·en",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “o” đọc /ʌ/: Ă-vn, không đọc “ô-ven”.",
+   "Âm sau rất nhẹ, gần như chỉ còn /vn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lò nướng",
+    "definition": "Thiết bị kín, có nhiệt để nướng bánh hoặc thức ăn.",
+    "pattern": "in the oven",
+    "examples": [
+     {
+      "en": "Put the cake in the oven.",
+      "vi": "Cho bánh vào lò nướng."
+     },
+     {
+      "en": "Heat the oven to 180 degrees.",
+      "vi": "Làm nóng lò ở 180 độ."
+     },
+     {
+      "en": "The chicken is still in the oven.",
+      "vi": "Gà vẫn đang ở trong lò."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ovens"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "preheat the oven",
+    "vi": "làm nóng lò trước",
+    "example": "Preheat the oven before you bake."
+   },
+   {
+    "en": "in the oven",
+    "vi": "trong lò"
+   },
+   {
+    "en": "oven gloves",
+    "vi": "găng tay lò nướng"
+   },
+   {
+    "en": "electric oven",
+    "vi": "lò nướng điện"
+   }
+  ],
+  "usage_notes": [
+   "Lò vi sóng là “microwave”, không phải oven.",
+   "Món nướng trong lò: bake (bánh), roast (thịt)."
+  ],
+  "confusables": [
+   {
+    "word": "microwave",
+    "note": "lò vi sóng."
+   },
+   {
+    "word": "stove",
+    "note": "bếp nấu."
+   }
+  ],
+  "related": [
+   "bake",
+   "microwave",
+   "stove",
+   "kitchen"
+  ]
+ },
+ "on-time": {
+  "ipa": {
+   "uk": "/ˌɒn ˈtaɪm/",
+   "us": "/ˌɑːn ˈtaɪm/"
+  },
+  "syllables": "on time",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở “time”: on-TAIM. Âm /t/ đầu “time” bật hơi.",
+   "Nguyên âm đôi /aɪ/ trong “time”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đúng giờ",
+    "definition": "Đúng thời gian đã hẹn hoặc theo kế hoạch, không sớm không muộn.",
+    "pattern": "be on time (for + N)",
+    "examples": [
+     {
+      "en": "The train left on time.",
+      "vi": "Tàu khởi hành đúng giờ."
+     },
+     {
+      "en": "Please be on time for the meeting.",
+      "vi": "Hãy đến cuộc họp đúng giờ."
+     },
+     {
+      "en": "She always pays her bills on time.",
+      "vi": "Cô ấy luôn thanh toán hóa đơn đúng hạn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "arrive on time",
+    "vi": "đến đúng giờ"
+   },
+   {
+    "en": "right on time",
+    "vi": "đúng giờ chính xác",
+    "example": "You're right on time!"
+   },
+   {
+    "en": "on time for school",
+    "vi": "đúng giờ học"
+   },
+   {
+    "en": "finish on time",
+    "vi": "hoàn thành đúng hạn"
+   }
+  ],
+  "usage_notes": [
+   "“on time” là đúng giờ đã định; “in time” là kịp lúc (trước khi quá muộn): We got there in time to see the start.",
+   "Muộn là “late”; người hay đúng giờ là “punctual”."
+  ],
+  "confusables": [
+   {
+    "word": "in time",
+    "note": "kịp lúc."
+   },
+   {
+    "word": "at times",
+    "note": "đôi khi."
+   }
+  ],
+  "synonyms": [
+   "punctual"
+  ],
+  "antonyms": [
+   "late"
+  ],
+  "related": [
+   "late",
+   "early",
+   "punctual",
+   "schedule"
+  ]
+ },
+ "owl": {
+  "ipa": {
+   "uk": "/aʊl/",
+   "us": "/aʊl/"
+  },
+  "syllables": "owl",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /aʊl/: AO-ồ, nguyên âm đôi như trong “how”, không đọc “ô-l”.",
+   "Chữ “w” không đọc thành âm riêng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con cú",
+    "definition": "Loài chim săn mồi ban đêm, mắt to, đầu tròn.",
+    "examples": [
+     {
+      "en": "Owls hunt at night.",
+      "vi": "Cú đi săn vào ban đêm."
+     },
+     {
+      "en": "I heard an owl in the garden last night.",
+      "vi": "Tối qua tôi nghe tiếng cú trong vườn."
+     },
+     {
+      "en": "The owl turned its head slowly.",
+      "vi": "Con cú từ từ quay đầu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "owls",
+    "ipa": "/aʊlz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "night owl",
+    "vi": "cú đêm, người hay thức khuya",
+    "example": "I'm a night owl, I often study after midnight."
+   },
+   {
+    "en": "barn owl",
+    "vi": "cú lợn"
+   },
+   {
+    "en": "as wise as an owl",
+    "vi": "khôn ngoan như cú"
+   }
+  ],
+  "usage_notes": [
+   "“Night owl” chỉ người hay thức khuya; ngược lại là “early bird”.",
+   "Ở phương Tây, cú tượng trưng cho sự thông thái, khác với quan niệm dân gian Việt Nam."
+  ],
+  "confusables": [
+   {
+    "word": "bowl",
+    "note": "cái bát /bəʊl/; nguyên âm khác."
+   },
+   {
+    "word": "own",
+    "note": "của riêng /əʊn/."
+   }
+  ],
+  "related": [
+   "bird",
+   "eagle",
+   "night"
+  ]
+ },
+ "ocean": {
+  "ipa": {
+   "uk": "/ˈəʊʃn/",
+   "us": "/ˈoʊʃn/"
+  },
+  "syllables": "o·cean",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“c” đọc /ʃ/: ÂU-sần, không đọc “ô-xê-an”.",
+   "Trọng âm âm tiết đầu; âm tiết sau gần như không có nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đại dương",
+    "definition": "Vùng biển rất lớn bao phủ phần lớn Trái Đất.",
+    "pattern": "the + tên + Ocean",
+    "examples": [
+     {
+      "en": "The Pacific is the largest ocean.",
+      "vi": "Thái Bình Dương là đại dương lớn nhất."
+     },
+     {
+      "en": "Whales live in the ocean.",
+      "vi": "Cá voi sống ở đại dương."
+     },
+     {
+      "en": "Plastic is a big problem for our oceans.",
+      "vi": "Nhựa là vấn đề lớn với các đại dương của chúng ta."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "biển (Mỹ, nói chung)",
+    "definition": "Trong tiếng Anh – Mỹ, “the ocean” thường dùng như “the sea”.",
+    "examples": [
+     {
+      "en": "Let's go swimming in the ocean.",
+      "vi": "Đi bơi biển đi."
+     },
+     {
+      "en": "Their house is near the ocean.",
+      "vi": "Nhà họ ở gần biển."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oceans",
+    "ipa": "/ˈəʊʃnz/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "oceanic"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the Pacific Ocean",
+    "vi": "Thái Bình Dương"
+   },
+   {
+    "en": "the Atlantic Ocean",
+    "vi": "Đại Tây Dương"
+   },
+   {
+    "en": "the Indian Ocean",
+    "vi": "Ấn Độ Dương"
+   },
+   {
+    "en": "ocean floor",
+    "vi": "đáy đại dương"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a drop in the ocean",
+    "vi": "muối bỏ bể",
+    "example": "Our donation is just a drop in the ocean."
+   }
+  ],
+  "usage_notes": [
+   "Tên đại dương dùng “the”: the Pacific (Ocean).",
+   "Người Anh nói “the sea” khi đi biển; người Mỹ hay nói “the ocean”."
+  ],
+  "confusables": [
+   {
+    "word": "sea",
+    "note": "biển (nhỏ hơn đại dương)."
+   }
+  ],
+  "related": [
+   "sea",
+   "wave",
+   "beach",
+   "whale"
+  ]
+ }
+}

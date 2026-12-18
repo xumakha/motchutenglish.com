@@ -1,0 +1,3443 @@
+{
+ "please": {
+  "ipa": {
+   "uk": "/pliːz/",
+   "us": "/pliːz/"
+  },
+  "syllables": "please",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài và âm cuối /z/ rung, không đọc thành “pli” hay “plít”.",
+   "Cụm /pl/ đầu từ phải đọc liền, không chèn thêm nguyên âm thành “pơ-li”."
+  ],
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "làm ơn, vui lòng",
+    "definition": "Từ thêm vào lời đề nghị hoặc yêu cầu cho lịch sự.",
+    "examples": [
+     {
+      "en": "Can I have some water, please?",
+      "vi": "Cho con xin ít nước ạ."
+     },
+     {
+      "en": "Please sit down.",
+      "vi": "Mời em ngồi xuống."
+     },
+     {
+      "en": "Two coffees, please.",
+      "vi": "Cho tôi hai ly cà phê nhé."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm vui lòng, làm hài lòng",
+    "definition": "Làm cho ai đó vui hoặc thỏa mãn.",
+    "examples": [
+     {
+      "en": "It's hard to please everyone.",
+      "vi": "Thật khó làm vừa lòng tất cả mọi người."
+     },
+     {
+      "en": "She works hard to please her parents.",
+      "vi": "Cô ấy chăm chỉ để bố mẹ vui lòng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "pleased"
+   },
+   {
+    "label": "V-ing",
+    "form": "pleasing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "pleases"
+   },
+   {
+    "label": "Tính từ",
+    "form": "pleased / pleasant"
+   },
+   {
+    "label": "Danh từ",
+    "form": "pleasure"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "yes, please",
+    "vi": "vâng, cho tôi xin",
+    "example": "More rice? Yes, please."
+   },
+   {
+    "en": "please don't",
+    "vi": "xin đừng",
+    "example": "Please don't be late."
+   },
+   {
+    "en": "hard to please",
+    "vi": "khó tính, khó chiều",
+    "example": "My boss is hard to please."
+   }
+  ],
+  "usage_notes": [
+   "“Please” đặt ở đầu hoặc cuối câu; ở cuối câu thường có dấu phẩy trước: “Help me, please.”",
+   "Người Việt hay quên “please” khi nhờ vả bằng tiếng Anh, khiến câu nghe cộc lốc. Thêm “please” hoặc dùng “Could you…?” sẽ lịch sự hơn."
+  ],
+  "confusables": [
+   {
+    "word": "pleased",
+    "note": "hài lòng, vui (tính từ): I'm pleased to meet you."
+   },
+   {
+    "word": "pleasure",
+    "note": "niềm vui; “My pleasure” là “không có gì”."
+   }
+  ],
+  "related": [
+   "thank you",
+   "excuse me",
+   "kindly"
+  ]
+ },
+ "parents": {
+  "ipa": {
+   "uk": "/ˈpeərənts/",
+   "us": "/ˈperənts/"
+  },
+  "syllables": "par·ents",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: PAIR-ənts; âm /eə/ là nguyên âm đôi.",
+   "Cụm cuối /nts/ cần đọc đủ, nhất là âm /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bố mẹ, cha mẹ",
+    "definition": "Bố và mẹ của một người.",
+    "examples": [
+     {
+      "en": "My parents are teachers.",
+      "vi": "Bố mẹ tôi là giáo viên."
+     },
+     {
+      "en": "I live with my parents in Hai Phong.",
+      "vi": "Tôi sống với bố mẹ ở Hải Phòng."
+     },
+     {
+      "en": "Call your parents more often.",
+      "vi": "Hãy gọi điện cho bố mẹ thường xuyên hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "parent",
+    "ipa": "/ˈpeərənt/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "parental"
+   },
+   {
+    "label": "Danh từ",
+    "form": "parenting (việc nuôi dạy con)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "single parent",
+    "vi": "bố/mẹ đơn thân",
+    "example": "She is a single parent."
+   },
+   {
+    "en": "parents' meeting",
+    "vi": "họp phụ huynh",
+    "example": "There's a parents' meeting on Friday."
+   },
+   {
+    "en": "live with your parents",
+    "vi": "sống cùng bố mẹ",
+    "example": "Many young people live with their parents."
+   }
+  ],
+  "usage_notes": [
+   "“Parents” luôn là số nhiều khi chỉ cả bố và mẹ; một người thì là “a parent”.",
+   "“Parents” không dùng cho họ hàng; “họ hàng” là “relatives”."
+  ],
+  "confusables": [
+   {
+    "word": "relatives",
+    "note": "họ hàng; người Việt hay nhầm với “parents”."
+   }
+  ],
+  "related": [
+   "father",
+   "mother",
+   "family",
+   "child"
+  ]
+ },
+ "person": {
+  "ipa": {
+   "uk": "/ˈpɜːsn/",
+   "us": "/ˈpɝːsn/"
+  },
+  "syllables": "per·son",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɜː/ dài, môi không tròn; âm tiết sau gần như chỉ còn /sn/: PER-sn.",
+   "Đừng đọc thành “pơ-sơn” với hai âm tiết rõ ràng như tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người",
+    "definition": "Một con người cụ thể (nam hoặc nữ).",
+    "examples": [
+     {
+      "en": "She is a very kind person.",
+      "vi": "Cô ấy là người rất tốt bụng."
+     },
+     {
+      "en": "The ticket costs 50,000 dong per person.",
+      "vi": "Vé giá 50.000 đồng mỗi người."
+     },
+     {
+      "en": "He's the right person for the job.",
+      "vi": "Anh ấy là người phù hợp với công việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "people (thường dùng) / persons (trang trọng)"
+   },
+   {
+    "label": "Tính từ",
+    "form": "personal"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in person",
+    "vi": "trực tiếp",
+    "example": "I want to thank her in person."
+   },
+   {
+    "en": "per person",
+    "vi": "mỗi người",
+    "example": "Lunch is 80,000 dong per person."
+   },
+   {
+    "en": "morning person",
+    "vi": "người thích dậy sớm",
+    "example": "I'm not a morning person."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thông dụng là “people”; “persons” chỉ dùng trong văn bản pháp lý, biển báo.",
+   "“Person” không phân biệt giới tính nên hay dùng thay cho “man/woman”."
+  ],
+  "related": [
+   "people",
+   "human",
+   "individual",
+   "personal"
+  ]
+ },
+ "people": {
+  "ipa": {
+   "uk": "/ˈpiːpl/",
+   "us": "/ˈpiːpl/"
+  },
+  "syllables": "peo·ple",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài; âm tiết sau chỉ là /pl/: PEE-pl, không đọc thành “pi-pồ”.",
+   "Chữ “o” câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mọi người, người ta",
+    "definition": "Nhiều người; dạng số nhiều của “person”.",
+    "examples": [
+     {
+      "en": "Many people ride motorbikes in Hanoi.",
+      "vi": "Nhiều người đi xe máy ở Hà Nội."
+     },
+     {
+      "en": "How many people are coming?",
+      "vi": "Bao nhiêu người sẽ đến?"
+     },
+     {
+      "en": "People say this café is good.",
+      "vi": "Người ta nói quán cà phê này ngon."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dân tộc, nhân dân",
+    "definition": "Toàn bộ người thuộc một quốc gia hoặc dân tộc.",
+    "examples": [
+     {
+      "en": "The Vietnamese people are friendly.",
+      "vi": "Người Việt Nam thân thiện."
+     },
+     {
+      "en": "There are 54 peoples in Vietnam.",
+      "vi": "Việt Nam có 54 dân tộc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "person"
+   },
+   {
+    "label": "Số nhiều (dân tộc)",
+    "form": "peoples"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "young people",
+    "vi": "giới trẻ",
+    "example": "Young people love this app."
+   },
+   {
+    "en": "local people",
+    "vi": "người dân địa phương",
+    "example": "Local people are very helpful."
+   },
+   {
+    "en": "most people",
+    "vi": "hầu hết mọi người",
+    "example": "Most people agree with you."
+   }
+  ],
+  "usage_notes": [
+   "“People” là danh từ số nhiều: “People are…”, không nói “People is…” hay “peoples” (trừ nghĩa dân tộc).",
+   "Không nói “a people” để chỉ một người; dùng “a person”."
+  ],
+  "related": [
+   "person",
+   "public",
+   "crowd",
+   "human"
+  ]
+ },
+ "partner": {
+  "ipa": {
+   "uk": "/ˈpɑːtnə/",
+   "us": "/ˈpɑːrtnər/"
+  },
+  "syllables": "part·ner",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: PART-nə. Âm /t/ trước /n/ thường giữ lại, không bật mạnh.",
+   "Giọng Mỹ có /r/ ở cả hai âm tiết."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bạn cùng cặp",
+    "definition": "Người cùng làm bài, cùng chơi hoặc nhảy với mình.",
+    "examples": [
+     {
+      "en": "Work with a partner.",
+      "vi": "Làm việc theo cặp."
+     },
+     {
+      "en": "Ask your partner these questions.",
+      "vi": "Hỏi bạn cùng cặp những câu hỏi này."
+     },
+     {
+      "en": "She is my tennis partner.",
+      "vi": "Cô ấy là bạn đánh quần vợt cùng tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bạn đời, người yêu",
+    "definition": "Vợ, chồng hoặc người đang chung sống, yêu nhau.",
+    "examples": [
+     {
+      "en": "Bring your partner to the party.",
+      "vi": "Hãy đưa người yêu/vợ/chồng đến bữa tiệc."
+     },
+     {
+      "en": "My partner and I live in Da Nang.",
+      "vi": "Tôi và bạn đời sống ở Đà Nẵng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đối tác",
+    "definition": "Người hoặc công ty cùng làm ăn.",
+    "examples": [
+     {
+      "en": "He is a partner in a law firm.",
+      "vi": "Ông ấy là đối tác trong một công ty luật."
+     },
+     {
+      "en": "Japan is an important trade partner.",
+      "vi": "Nhật Bản là đối tác thương mại quan trọng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "partners"
+   },
+   {
+    "label": "Danh từ",
+    "form": "partnership (quan hệ đối tác)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "business partner",
+    "vi": "đối tác kinh doanh",
+    "example": "My business partner lives in Singapore."
+   },
+   {
+    "en": "work with a partner",
+    "vi": "làm việc theo cặp",
+    "example": "Now work with a partner and practise."
+   },
+   {
+    "en": "dance partner",
+    "vi": "bạn nhảy",
+    "example": "Who is your dance partner?"
+   },
+   {
+    "en": "trade partner",
+    "vi": "đối tác thương mại",
+    "example": "The US is a big trade partner."
+   }
+  ],
+  "usage_notes": [
+   "“Partner” không cho biết giới tính và tình trạng hôn nhân, nên hay được dùng thay cho husband/wife/boyfriend/girlfriend.",
+   "Trong lớp học, “Work with a partner” nghĩa là làm việc theo cặp."
+  ],
+  "related": [
+   "teammate",
+   "husband",
+   "wife",
+   "colleague"
+  ]
+ },
+ "put": {
+  "ipa": {
+   "uk": "/pʊt/",
+   "us": "/pʊt/"
+  },
+  "syllables": "put",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ʊ/ ngắn: PUT, không đọc giống “but” /bʌt/ hay “pút” dài.",
+   "Ba dạng giống nhau: put – put – put."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đặt, để",
+    "definition": "Di chuyển cái gì đến một vị trí.",
+    "pattern": "put sth + in/on/under + nơi chốn",
+    "examples": [
+     {
+      "en": "Put your bag on the chair.",
+      "vi": "Để cặp lên ghế đi."
+     },
+     {
+      "en": "Where did you put my keys?",
+      "vi": "Bạn để chìa khóa của tôi ở đâu?"
+     },
+     {
+      "en": "Put the milk in the fridge.",
+      "vi": "Cất sữa vào tủ lạnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "put",
+    "ipa": "/pʊt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "put",
+    "ipa": "/pʊt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "putting"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "puts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put on",
+    "vi": "mặc vào, đội vào",
+    "example": "Put on your jacket. It's cold."
+   },
+   {
+    "en": "put away",
+    "vi": "cất đi",
+    "example": "Put away your toys."
+   },
+   {
+    "en": "put off",
+    "vi": "hoãn lại",
+    "example": "Don't put off your homework."
+   },
+   {
+    "en": "put down",
+    "vi": "đặt xuống",
+    "example": "Put down your pens."
+   }
+  ],
+  "usage_notes": [
+   "Quá khứ và quá khứ phân từ đều là “put”; V-ing gấp đôi “t”: “putting”.",
+   "Sau “put” luôn cần nơi chốn: “Put it here”, không chỉ nói “Put it.”"
+  ],
+  "synonyms": [
+   "place",
+   "set"
+  ],
+  "related": [
+   "place",
+   "set",
+   "leave"
+  ]
+ },
+ "play": {
+  "ipa": {
+   "uk": "/pleɪ/",
+   "us": "/pleɪ/"
+  },
+  "syllables": "play",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /pl/ đọc liền, nguyên âm đôi /eɪ/: PLAY, không đọc thành “pơ-lê”.",
+   "Quá khứ “played” đọc /pleɪd/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "chơi",
+    "definition": "Chơi đùa, chơi trò chơi hoặc môn thể thao.",
+    "pattern": "play + môn thể thao (không có the)",
+    "examples": [
+     {
+      "en": "The children are playing in the park.",
+      "vi": "Bọn trẻ đang chơi trong công viên."
+     },
+     {
+      "en": "Do you play football?",
+      "vi": "Bạn có chơi bóng đá không?"
+     },
+     {
+      "en": "Let's play a game.",
+      "vi": "Chơi một trò nhé."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chơi (nhạc cụ), bật (nhạc)",
+    "definition": "Chơi đàn, nhạc cụ hoặc mở nhạc, video.",
+    "pattern": "play the + nhạc cụ",
+    "examples": [
+     {
+      "en": "She plays the piano very well.",
+      "vi": "Cô ấy chơi piano rất hay."
+     },
+     {
+      "en": "Play my favourite song, please.",
+      "vi": "Bật bài hát yêu thích của tôi đi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vở kịch",
+    "definition": "Tác phẩm sân khấu.",
+    "examples": [
+     {
+      "en": "We saw a play at the theatre.",
+      "vi": "Chúng tôi xem một vở kịch ở nhà hát."
+     },
+     {
+      "en": "The students acted in a school play.",
+      "vi": "Học sinh diễn một vở kịch ở trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "played",
+    "ipa": "/pleɪd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "played",
+    "ipa": "/pleɪd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "playing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "plays"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "player"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play football",
+    "vi": "chơi bóng đá",
+    "example": "We play football after school."
+   },
+   {
+    "en": "play the guitar",
+    "vi": "chơi đàn ghi-ta",
+    "example": "My brother plays the guitar."
+   },
+   {
+    "en": "play games",
+    "vi": "chơi trò chơi",
+    "example": "Don't play games all day."
+   },
+   {
+    "en": "play with",
+    "vi": "chơi với",
+    "example": "She plays with her cat."
+   }
+  ],
+  "usage_notes": [
+   "Môn thể thao không có “the”: play tennis; nhạc cụ thường có “the”: play the piano.",
+   "Các môn như bơi, chạy dùng “go”: go swimming; võ thuật dùng “do”: do karate."
+  ],
+  "related": [
+   "game",
+   "player",
+   "fun",
+   "sport"
+  ]
+ },
+ "pay": {
+  "ipa": {
+   "uk": "/peɪ/",
+   "us": "/peɪ/"
+  },
+  "syllables": "pay",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /p/ bật hơi, nguyên âm đôi /eɪ/: PAY, không đọc thành “pê”.",
+   "Quá khứ “paid” /peɪd/ (không phải “payed”)."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "trả tiền, thanh toán",
+    "definition": "Đưa tiền để mua hàng hoặc dịch vụ.",
+    "pattern": "pay for + sth · pay sb · pay + số tiền + for sth",
+    "examples": [
+     {
+      "en": "Can I pay by card?",
+      "vi": "Tôi trả bằng thẻ được không?"
+     },
+     {
+      "en": "I paid 30,000 dong for this coffee.",
+      "vi": "Tôi trả 30.000 đồng cho ly cà phê này."
+     },
+     {
+      "en": "Who will pay the bill?",
+      "vi": "Ai sẽ trả tiền?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiền lương",
+    "definition": "Tiền nhận được khi làm việc.",
+    "examples": [
+     {
+      "en": "The pay is good at this company.",
+      "vi": "Lương ở công ty này khá."
+     },
+     {
+      "en": "He gets his pay every month.",
+      "vi": "Anh ấy nhận lương hằng tháng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "paid",
+    "ipa": "/peɪd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "paid",
+    "ipa": "/peɪd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "paying"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "pays"
+   },
+   {
+    "label": "Danh từ",
+    "form": "payment (sự thanh toán)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pay for",
+    "vi": "trả tiền cho",
+    "example": "I'll pay for dinner."
+   },
+   {
+    "en": "pay by card",
+    "vi": "trả bằng thẻ",
+    "example": "You can pay by card here."
+   },
+   {
+    "en": "pay in cash",
+    "vi": "trả tiền mặt",
+    "example": "Most people pay in cash at the market."
+   },
+   {
+    "en": "pay attention",
+    "vi": "chú ý",
+    "example": "Pay attention to the teacher."
+   },
+   {
+    "en": "pay a visit",
+    "vi": "đến thăm",
+    "example": "Let's pay a visit to Grandma."
+   }
+  ],
+  "usage_notes": [
+   "“Pay for” + món hàng: “pay for the tickets”; “pay” + người: “pay the driver”.",
+   "“Pay attention to” nghĩa là chú ý, không liên quan đến tiền."
+  ],
+  "synonyms": [
+   "spend"
+  ],
+  "related": [
+   "money",
+   "bill",
+   "price",
+   "buy"
+  ]
+ },
+ "push": {
+  "ipa": {
+   "uk": "/pʊʃ/",
+   "us": "/pʊʃ/"
+  },
+  "syllables": "push",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ʊ/ ngắn và âm cuối /ʃ/: PUSH, không đọc thành “pút” hay “pu”.",
+   "Âm /p/ đầu bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đẩy",
+    "definition": "Dùng lực để đẩy cái gì ra xa mình.",
+    "examples": [
+     {
+      "en": "Push the door to open it.",
+      "vi": "Đẩy cửa để mở."
+     },
+     {
+      "en": "Don't push! Wait in line.",
+      "vi": "Đừng chen lấn! Xếp hàng đi."
+     },
+     {
+      "en": "He pushed his motorbike home.",
+      "vi": "Anh ấy dắt xe máy về nhà."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thúc ép",
+    "definition": "Thúc giục ai làm gì.",
+    "pattern": "push sb to V",
+    "examples": [
+     {
+      "en": "My parents pushed me to study harder.",
+      "vi": "Bố mẹ thúc tôi học chăm hơn."
+     },
+     {
+      "en": "Don't push yourself too hard.",
+      "vi": "Đừng ép bản thân quá sức."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cú đẩy",
+    "definition": "Hành động đẩy.",
+    "examples": [
+     {
+      "en": "Give the door a push.",
+      "vi": "Đẩy cửa một cái."
+     },
+     {
+      "en": "The car needs a push.",
+      "vi": "Xe cần đẩy một chút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "pushed",
+    "ipa": "/pʊʃt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "pushed",
+    "ipa": "/pʊʃt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "pushing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "pushes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "push a button",
+    "vi": "nhấn nút",
+    "example": "Push the green button to start."
+   },
+   {
+    "en": "push the door",
+    "vi": "đẩy cửa",
+    "example": "Push the door, don't pull it."
+   },
+   {
+    "en": "push-up",
+    "vi": "chống đẩy",
+    "example": "I do twenty push-ups every morning."
+   }
+  ],
+  "usage_notes": [
+   "Trên cửa thường ghi “PUSH” (đẩy) và “PULL” (kéo).",
+   "“Push a bike/motorbike” là dắt xe."
+  ],
+  "antonyms": [
+   "pull"
+  ],
+  "related": [
+   "pull",
+   "press",
+   "move"
+  ]
+ },
+ "pick-up": {
+  "ipa": {
+   "uk": "/ˌpɪk ˈʌp/",
+   "us": "/ˌpɪk ˈʌp/"
+  },
+  "syllables": "pick up",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc nối âm /k/ sang “up”: “pi-KUP”, nhấn vào “UP”.",
+   "Âm /ɪ/ trong “pick” ngắn; âm /p/ cuối khép môi."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "nhặt lên",
+    "definition": "Cầm vật gì từ dưới đất hoặc mặt bàn lên.",
+    "pattern": "pick sth up · pick up sth (đại từ phải đứng giữa: pick it up)",
+    "examples": [
+     {
+      "en": "Pick up your toys, please.",
+      "vi": "Nhặt đồ chơi lên đi con."
+     },
+     {
+      "en": "She picked up a shell on the beach.",
+      "vi": "Cô ấy nhặt một cái vỏ sò trên bãi biển."
+     },
+     {
+      "en": "Can you pick up that pen for me?",
+      "vi": "Bạn nhặt giúp tôi cây bút đó nhé?"
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "đón (ai)",
+    "definition": "Đến đón ai bằng xe.",
+    "examples": [
+     {
+      "en": "I'll pick you up at six.",
+      "vi": "Sáu giờ tôi đến đón bạn."
+     },
+     {
+      "en": "Dad picks me up from school.",
+      "vi": "Bố đón tôi ở trường."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "nhấc máy (điện thoại)",
+    "definition": "Trả lời cuộc gọi.",
+    "examples": [
+     {
+      "en": "She didn't pick up the phone.",
+      "vi": "Cô ấy không nghe máy."
+     },
+     {
+      "en": "Pick up! It's me.",
+      "vi": "Nghe máy đi! Tôi đây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "picked up",
+    "ipa": "/pɪkt ʌp/"
+   },
+   {
+    "label": "V-ing",
+    "form": "picking up"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "picks up"
+   },
+   {
+    "label": "Danh từ",
+    "form": "pickup (xe bán tải; việc đón)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pick up the phone",
+    "vi": "nghe máy",
+    "example": "Please pick up the phone!"
+   },
+   {
+    "en": "pick someone up from",
+    "vi": "đón ai từ đâu",
+    "example": "I'll pick you up from the airport."
+   },
+   {
+    "en": "pick up rubbish",
+    "vi": "nhặt rác",
+    "example": "Students pick up rubbish in the park."
+   }
+  ],
+  "usage_notes": [
+   "Với đại từ, phải đặt giữa: “pick it up”, không nói “pick up it”.",
+   "“Pick up” còn có nghĩa học lỏm, học được: “I picked up some Korean from TV.”"
+  ],
+  "antonyms": [
+   "drop",
+   "put down"
+  ],
+  "related": [
+   "drop",
+   "collect",
+   "lift"
+  ]
+ },
+ "practise": {
+  "ipa": {
+   "uk": "/ˈpræktɪs/",
+   "us": "/ˈpræktɪs/"
+  },
+  "syllables": "prac·tise",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: PRAK-tis. Cụm /kt/ ở giữa phải có cả /k/ lẫn /t/.",
+   "Đuôi “-tise” đọc /tɪs/, không đọc “tai” hay “tai-z”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "luyện tập",
+    "definition": "Làm đi làm lại nhiều lần để giỏi hơn.",
+    "pattern": "practise + N/V-ing",
+    "examples": [
+     {
+      "en": "I practise English every day.",
+      "vi": "Tôi luyện tiếng Anh mỗi ngày."
+     },
+     {
+      "en": "She practises the piano after school.",
+      "vi": "Cô bé tập đàn piano sau giờ học."
+     },
+     {
+      "en": "Let's practise speaking together.",
+      "vi": "Cùng luyện nói nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "practised"
+   },
+   {
+    "label": "V-ing",
+    "form": "practising"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "practises"
+   },
+   {
+    "label": "Danh từ",
+    "form": "practice (sự luyện tập)"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "practice"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "practise speaking",
+    "vi": "luyện nói",
+    "example": "Practise speaking with a partner."
+   },
+   {
+    "en": "practise hard",
+    "vi": "tập luyện chăm chỉ",
+    "example": "He practises hard every day."
+   },
+   {
+    "en": "practise the piano",
+    "vi": "tập đàn piano",
+    "example": "I practise the piano for an hour."
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh: động từ viết “practise”, danh từ viết “practice”. Anh – Mỹ viết “practice” cho cả hai.",
+   "Sau “practise” dùng V-ing: practise speaking, không nói “practise to speak”."
+  ],
+  "confusables": [
+   {
+    "word": "practice",
+    "note": "danh từ (Anh); cả danh từ lẫn động từ (Mỹ)."
+   }
+  ],
+  "synonyms": [
+   "train",
+   "rehearse"
+  ],
+  "related": [
+   "exercise",
+   "lesson",
+   "skill"
+  ]
+ },
+ "put-on": {
+  "ipa": {
+   "uk": "/pʊt ˈɒn/",
+   "us": "/pʊt ˈɑːn/"
+  },
+  "syllables": "put on",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nối âm: /t/ của “put” dính sang “on” nghe như “pu-ton”. Trọng âm rơi vào “on”.",
+   "“put” có /ʊ/ ngắn như “u”, không đọc “pất”."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "mặc vào, đi vào",
+    "definition": "Cho quần áo, giày, mũ lên người.",
+    "pattern": "put on + N · put + N + on · put it on",
+    "examples": [
+     {
+      "en": "Put on your jacket, it's cold.",
+      "vi": "Mặc áo khoác vào, trời lạnh đấy."
+     },
+     {
+      "en": "She put her shoes on and left.",
+      "vi": "Cô ấy đi giày rồi ra ngoài."
+     },
+     {
+      "en": "Put on your helmet before riding.",
+      "vi": "Đội mũ bảo hiểm trước khi đi xe."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "bật (nhạc, đèn); tăng (cân)",
+    "definition": "Cho thiết bị chạy; tăng cân.",
+    "examples": [
+     {
+      "en": "Can you put on some music?",
+      "vi": "Bật chút nhạc lên được không?"
+     },
+     {
+      "en": "I put on two kilos during Tet.",
+      "vi": "Tôi tăng hai cân dịp Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "put on"
+   },
+   {
+    "label": "V-ing",
+    "form": "putting on"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "puts on"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put on clothes",
+    "vi": "mặc quần áo",
+    "example": "Put on clean clothes."
+   },
+   {
+    "en": "put on make-up",
+    "vi": "trang điểm",
+    "example": "She put on some make-up."
+   },
+   {
+    "en": "put on weight",
+    "vi": "tăng cân",
+    "example": "He put on weight after the holiday."
+   }
+  ],
+  "usage_notes": [
+   "Với đại từ phải tách: put it on, không nói “put on it”.",
+   "“put on” là hành động mặc vào; “wear” là trạng thái đang mặc."
+  ],
+  "confusables": [
+   {
+    "word": "wear",
+    "note": "đang mặc (trạng thái)."
+   }
+  ],
+  "synonyms": [
+   "wear"
+  ],
+  "antonyms": [
+   "take off"
+  ],
+  "related": [
+   "wear",
+   "clothes",
+   "take off"
+  ]
+ },
+ "poor": {
+  "ipa": {
+   "uk": "/pɔː/",
+   "us": "/pʊr/"
+  },
+  "syllables": "poor",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh hiện đại thường đọc /pɔː/ (giống “pour”), có người đọc /pʊə/; giọng Mỹ /pʊr/.",
+   "Âm /p/ đầu bật hơi, không đọc “bua”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nghèo",
+    "definition": "Có ít tiền.",
+    "examples": [
+     {
+      "en": "They were very poor.",
+      "vi": "Họ đã rất nghèo."
+     },
+     {
+      "en": "He grew up in a poor village.",
+      "vi": "Anh ấy lớn lên ở một làng quê nghèo."
+     },
+     {
+      "en": "We help poor children at Tet.",
+      "vi": "Chúng tôi giúp trẻ em nghèo dịp Tết."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tội nghiệp",
+    "definition": "Đáng thương (thể hiện sự cảm thông).",
+    "examples": [
+     {
+      "en": "Poor you!",
+      "vi": "Tội nghiệp bạn quá!"
+     },
+     {
+      "en": "The poor dog is lost.",
+      "vi": "Con chó tội nghiệp bị lạc."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "kém, tồi",
+    "definition": "Có chất lượng thấp.",
+    "examples": [
+     {
+      "en": "His English is poor.",
+      "vi": "Tiếng Anh của anh ấy kém."
+     },
+     {
+      "en": "The food was poor quality.",
+      "vi": "Đồ ăn chất lượng kém."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "poorer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "poorest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "poverty (sự nghèo đói), the poor (người nghèo)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "poor family",
+    "vi": "gia đình nghèo",
+    "example": "She comes from a poor family."
+   },
+   {
+    "en": "poor quality",
+    "vi": "chất lượng kém",
+    "example": "Don't buy poor quality shoes."
+   },
+   {
+    "en": "poor health",
+    "vi": "sức khỏe yếu",
+    "example": "My grandma is in poor health."
+   },
+   {
+    "en": "poor thing",
+    "vi": "tội nghiệp",
+    "example": "Oh, poor thing!"
+   }
+  ],
+  "usage_notes": [
+   "“poor” đứng trước danh từ chỉ người thường mang nghĩa “tội nghiệp”, không phải nghèo: the poor girl.",
+   "“Poor you!” là câu thể hiện cảm thông."
+  ],
+  "confusables": [
+   {
+    "word": "pour",
+    "note": "rót; giọng Anh đọc giống poor."
+   },
+   {
+    "word": "bad",
+    "note": "tệ."
+   }
+  ],
+  "synonyms": [
+   "needy"
+  ],
+  "antonyms": [
+   "rich"
+  ],
+  "related": [
+   "poverty",
+   "rich",
+   "money"
+  ]
+ },
+ "pink": {
+  "ipa": {
+   "uk": "/pɪŋk/",
+   "us": "/pɪŋk/"
+  },
+  "syllables": "pink",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn, “nk” đọc /ŋk/: PINK. Đừng đọc “pin” mất âm /k/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu hồng",
+    "definition": "Có màu đỏ nhạt pha trắng.",
+    "examples": [
+     {
+      "en": "My daughter loves pink dresses.",
+      "vi": "Con gái tôi thích váy hồng."
+     },
+     {
+      "en": "Peach blossoms are pink.",
+      "vi": "Hoa đào màu hồng."
+     },
+     {
+      "en": "Her cheeks turned pink.",
+      "vi": "Má cô ấy ửng hồng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "màu hồng",
+    "definition": "Tên của màu này.",
+    "examples": [
+     {
+      "en": "Pink is her favourite colour.",
+      "vi": "Hồng là màu cô ấy thích nhất."
+     },
+     {
+      "en": "The room is painted in pink.",
+      "vi": "Căn phòng sơn màu hồng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "pinker"
+   },
+   {
+    "label": "Tính từ",
+    "form": "pinkish (hơi hồng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "light pink",
+    "vi": "hồng nhạt",
+    "example": "She wore a light pink shirt."
+   },
+   {
+    "en": "hot pink",
+    "vi": "hồng đậm, hồng chói",
+    "example": "Her phone case is hot pink."
+   },
+   {
+    "en": "turn pink",
+    "vi": "ửng hồng",
+    "example": "The sky turned pink at sunset."
+   }
+  ],
+  "usage_notes": [
+   "Hoa đào ngày Tết miền Bắc thường được tả là “pink peach blossoms”.",
+   "Màu hồng nhạt pha tím đôi khi gọi là “rose”."
+  ],
+  "confusables": [
+   {
+    "word": "purple",
+    "note": "màu tím."
+   }
+  ],
+  "related": [
+   "colour",
+   "red",
+   "purple",
+   "white"
+  ]
+ },
+ "past": {
+  "ipa": {
+   "uk": "/pɑːst/",
+   "us": "/pæst/"
+  },
+  "syllables": "past",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Giọng Anh /pɑːst/ (a dài), giọng Mỹ /pæst/. Cuối /st/, đừng bỏ /t/.",
+   "Đọc giống “passed” (quá khứ của pass)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quá khứ, ngày xưa",
+    "definition": "Khoảng thời gian trước bây giờ.",
+    "examples": [
+     {
+      "en": "Let's forget the past.",
+      "vi": "Hãy quên quá khứ đi."
+     },
+     {
+      "en": "In the past, people travelled by horse.",
+      "vi": "Ngày xưa người ta đi lại bằng ngựa."
+     },
+     {
+      "en": "He never talks about his past.",
+      "vi": "Anh ấy không bao giờ nói về quá khứ của mình."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "đã qua, vừa qua",
+    "definition": "Đã xảy ra trước đây.",
+    "examples": [
+     {
+      "en": "It's been very hot for the past week.",
+      "vi": "Tuần vừa qua trời rất nóng."
+     },
+     {
+      "en": "Winter is past.",
+      "vi": "Mùa đông đã qua."
+     }
+    ]
+   },
+   {
+    "pos": "preposition",
+    "vi": "quá, qua",
+    "definition": "Sau (giờ); đi ngang qua.",
+    "examples": [
+     {
+      "en": "It's ten past seven.",
+      "vi": "Bây giờ là bảy giờ mười."
+     },
+     {
+      "en": "Walk past the bank and turn left.",
+      "vi": "Đi qua ngân hàng rồi rẽ trái."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the past",
+    "vi": "trong quá khứ, ngày xưa",
+    "example": "In the past, there were no phones."
+   },
+   {
+    "en": "past tense",
+    "vi": "thì quá khứ",
+    "example": "“Went” is the past tense of “go”."
+   },
+   {
+    "en": "half past",
+    "vi": "rưỡi",
+    "example": "It's half past six."
+   },
+   {
+    "en": "for the past",
+    "vi": "trong … vừa qua",
+    "example": "I've been sick for the past two days."
+   }
+  ],
+  "usage_notes": [
+   "Nói giờ: “ten past seven” = 7 giờ 10; “half past six” = 6 giờ 30.",
+   "“past” khác “passed”: passed là động từ (I passed the exam), past là danh từ/tính từ/giới từ."
+  ],
+  "confusables": [
+   {
+    "word": "passed",
+    "note": "quá khứ của pass, đọc giống past."
+   }
+  ],
+  "synonyms": [
+   "history"
+  ],
+  "antonyms": [
+   "future",
+   "present"
+  ],
+  "related": [
+   "future",
+   "present",
+   "history"
+  ]
+ },
+ "pain": {
+  "ipa": {
+   "uk": "/peɪn/",
+   "us": "/peɪn/"
+  },
+  "syllables": "pain",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eɪ/: PÂYN. Âm /p/ đầu bật hơi mạnh.",
+   "Đọc giống hệt “pane” (ô kính); khác “pen” /pen/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cơn đau, sự đau",
+    "definition": "Cảm giác đau trên cơ thể do bệnh hoặc chấn thương.",
+    "examples": [
+     {
+      "en": "I have a pain in my back.",
+      "vi": "Tôi bị đau lưng."
+     },
+     {
+      "en": "Take this medicine if you're in pain.",
+      "vi": "Uống thuốc này nếu bạn bị đau."
+     },
+     {
+      "en": "The pain went away after an hour.",
+      "vi": "Một tiếng sau thì hết đau."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nỗi đau, nỗi buồn",
+    "definition": "Sự đau khổ về tinh thần.",
+    "examples": [
+     {
+      "en": "Nothing can ease the pain of losing a friend.",
+      "vi": "Không gì xoa dịu được nỗi đau mất bạn."
+     },
+     {
+      "en": "She hid her pain behind a smile.",
+      "vi": "Cô ấy giấu nỗi đau sau nụ cười."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người/việc phiền phức (thân mật)",
+    "definition": "Điều hoặc người gây khó chịu, phiền toái.",
+    "examples": [
+     {
+      "en": "Filling in these forms is a real pain.",
+      "vi": "Điền mấy tờ đơn này thật phiền."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pains"
+   },
+   {
+    "label": "Tính từ",
+    "form": "painful"
+   },
+   {
+    "label": "Tính từ",
+    "form": "painless"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "back/chest pain",
+    "vi": "đau lưng/đau ngực"
+   },
+   {
+    "en": "in pain",
+    "vi": "đang bị đau",
+    "example": "He was in a lot of pain."
+   },
+   {
+    "en": "painkiller",
+    "vi": "thuốc giảm đau",
+    "example": "Take a painkiller for your headache."
+   },
+   {
+    "en": "sharp/dull pain",
+    "vi": "đau nhói/đau âm ỉ"
+   },
+   {
+    "en": "feel pain",
+    "vi": "cảm thấy đau"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a pain in the neck",
+    "vi": "người/việc phiền phức",
+    "example": "My little brother is a pain in the neck."
+   },
+   {
+    "en": "no pain, no gain",
+    "vi": "có khổ mới có thành quả"
+   }
+  ],
+  "usage_notes": [
+   "“pain” có thể đếm được (a pain in my leg) hoặc không đếm được (in pain).",
+   "“Đau” làm động từ thì dùng “hurt”: My leg hurts, không nói “My leg pains”."
+  ],
+  "confusables": [
+   {
+    "word": "pane",
+    "note": "ô kính cửa sổ; đọc giống “pain”."
+   },
+   {
+    "word": "hurt",
+    "note": "động từ: đau, làm đau."
+   }
+  ],
+  "synonyms": [
+   "ache"
+  ],
+  "related": [
+   "hurt",
+   "headache",
+   "sore",
+   "medicine"
+  ]
+ },
+ "pill": {
+  "ipa": {
+   "uk": "/pɪl/",
+   "us": "/pɪl/"
+  },
+  "syllables": "pill",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn, /l/ cuối rõ: PIL. Phân biệt với “peel” /piːl/ (gọt vỏ) có /iː/ dài.",
+   "Âm /p/ đầu bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "viên thuốc",
+    "definition": "Viên thuốc nhỏ, tròn, uống nguyên viên.",
+    "examples": [
+     {
+      "en": "Take two pills a day.",
+      "vi": "Uống hai viên mỗi ngày."
+     },
+     {
+      "en": "This pill is hard to swallow.",
+      "vi": "Viên thuốc này khó nuốt."
+     },
+     {
+      "en": "I took a pill for my headache.",
+      "vi": "Tôi uống một viên thuốc trị đau đầu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thuốc tránh thai (the pill)",
+    "definition": "Thuốc tránh thai uống hằng ngày, dùng với “the”.",
+    "examples": [
+     {
+      "en": "She is on the pill.",
+      "vi": "Cô ấy đang dùng thuốc tránh thai."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pills"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take a pill",
+    "vi": "uống thuốc",
+    "example": "Take a pill with water."
+   },
+   {
+    "en": "sleeping pill",
+    "vi": "thuốc ngủ"
+   },
+   {
+    "en": "vitamin pill",
+    "vi": "viên vitamin"
+   },
+   {
+    "en": "swallow a pill",
+    "vi": "nuốt viên thuốc"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a bitter pill to swallow",
+    "vi": "sự thật khó chấp nhận",
+    "example": "Losing the final was a bitter pill to swallow."
+   }
+  ],
+  "usage_notes": [
+   "“pill” đếm được; “medicine” thường không đếm được.",
+   "“tablet” gần nghĩa với “pill” (viên nén), hay gặp trên nhãn thuốc."
+  ],
+  "confusables": [
+   {
+    "word": "peel",
+    "note": "gọt vỏ, vỏ trái cây; /piːl/."
+   }
+  ],
+  "synonyms": [
+   "tablet",
+   "capsule"
+  ],
+  "related": [
+   "medicine",
+   "doctor",
+   "pharmacy"
+  ]
+ },
+ "patient": {
+  "ipa": {
+   "uk": "/ˈpeɪʃnt/",
+   "us": "/ˈpeɪʃnt/"
+  },
+  "syllables": "pa·tient",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: PÂY-shnt. “ti” đọc /ʃ/ (“sh”), không đọc “pa-ti-en”.",
+   "Âm tiết sau rất nhẹ, gần như chỉ còn /ʃnt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bệnh nhân",
+    "definition": "Người đang được bác sĩ khám hoặc điều trị.",
+    "examples": [
+     {
+      "en": "The doctor sees forty patients a day.",
+      "vi": "Bác sĩ khám bốn mươi bệnh nhân mỗi ngày."
+     },
+     {
+      "en": "The patient is resting in room 12.",
+      "vi": "Bệnh nhân đang nghỉ ở phòng 12."
+     },
+     {
+      "en": "Nurses take care of patients day and night.",
+      "vi": "Y tá chăm sóc bệnh nhân ngày đêm."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "kiên nhẫn",
+    "definition": "Có thể chờ đợi hoặc chịu đựng mà không bực bội.",
+    "pattern": "be patient with somebody",
+    "examples": [
+     {
+      "en": "Please be patient. The bus is coming.",
+      "vi": "Xin hãy kiên nhẫn. Xe buýt sắp tới rồi."
+     },
+     {
+      "en": "She is very patient with young children.",
+      "vi": "Cô ấy rất kiên nhẫn với trẻ nhỏ."
+     },
+     {
+      "en": "Learning a language takes a patient mind.",
+      "vi": "Học ngoại ngữ đòi hỏi sự kiên nhẫn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "patients"
+   },
+   {
+    "label": "Danh từ",
+    "form": "patience",
+    "ipa": "/ˈpeɪʃns/"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "patiently"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "impatient"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "be patient",
+    "vi": "kiên nhẫn",
+    "example": "Be patient. It takes time."
+   },
+   {
+    "en": "cancer/heart patient",
+    "vi": "bệnh nhân ung thư/tim"
+   },
+   {
+    "en": "patient with",
+    "vi": "kiên nhẫn với"
+   },
+   {
+    "en": "wait patiently",
+    "vi": "kiên nhẫn chờ đợi"
+   }
+  ],
+  "usage_notes": [
+   "Cùng một từ có hai nghĩa rất khác nhau: danh từ “bệnh nhân” và tính từ “kiên nhẫn”.",
+   "Danh từ “sự kiên nhẫn” là “patience”, đừng nhầm với “patients” (các bệnh nhân) dù đọc gần giống."
+  ],
+  "confusables": [
+   {
+    "word": "patience",
+    "note": "sự kiên nhẫn; đọc gần giống “patients”."
+   }
+  ],
+  "antonyms": [
+   "impatient"
+  ],
+  "related": [
+   "doctor",
+   "nurse",
+   "hospital",
+   "patience"
+  ]
+ },
+ "proud": {
+  "ipa": {
+   "uk": "/praʊd/",
+   "us": "/praʊd/"
+  },
+  "syllables": "proud",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /aʊ/ như “ao”: PRAOD. Âm /d/ cuối phải có, đừng thành “prao”.",
+   "Cụm /pr/ đầu đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tự hào",
+    "definition": "Vui và hãnh diện về mình hoặc người khác.",
+    "pattern": "be proud of + N/V-ing · be proud to + V",
+    "examples": [
+     {
+      "en": "I'm so proud of you!",
+      "vi": "Bố mẹ rất tự hào về con!"
+     },
+     {
+      "en": "We are proud of our country.",
+      "vi": "Chúng tôi tự hào về đất nước mình."
+     },
+     {
+      "en": "He was proud to win the prize.",
+      "vi": "Anh ấy tự hào khi giành giải."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "kiêu ngạo, tự cao",
+    "definition": "Nghĩ mình hơn người khác; quá tự trọng.",
+    "examples": [
+     {
+      "en": "He's too proud to say sorry.",
+      "vi": "Anh ta quá kiêu ngạo nên không chịu xin lỗi."
+     },
+     {
+      "en": "She was too proud to ask for help.",
+      "vi": "Cô ấy sĩ diện không chịu nhờ giúp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "prouder"
+   },
+   {
+    "label": "Danh từ",
+    "form": "pride"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "proudly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "proud of",
+    "vi": "tự hào về"
+   },
+   {
+    "en": "very/so proud",
+    "vi": "rất tự hào"
+   },
+   {
+    "en": "a proud moment",
+    "vi": "khoảnh khắc đáng tự hào",
+    "example": "Graduation was a proud moment for my family."
+   },
+   {
+    "en": "make somebody proud",
+    "vi": "làm ai tự hào",
+    "example": "I want to make my parents proud."
+   }
+  ],
+  "usage_notes": [
+   "Đi với giới từ “of”: proud of you, không nói “proud about you”.",
+   "Danh từ là “pride” (niềm tự hào, lòng kiêu hãnh)."
+  ],
+  "synonyms": [
+   "pleased"
+  ],
+  "antonyms": [
+   "ashamed",
+   "humble"
+  ],
+  "related": [
+   "pride",
+   "happy",
+   "confident"
+  ]
+ },
+ "polite": {
+  "ipa": {
+   "uk": "/pəˈlaɪt/",
+   "us": "/pəˈlaɪt/"
+  },
+  "syllables": "po·lite",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: pơ-LAIT. “po-” đọc nhẹ /pə/, không đọc “pô”.",
+   "Âm /t/ cuối nhẹ nhưng cần có."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "lịch sự, lễ phép",
+    "definition": "Cư xử nhã nhặn, tôn trọng người khác.",
+    "pattern": "be polite to somebody · It's polite to + V",
+    "examples": [
+     {
+      "en": "Please be polite to customers.",
+      "vi": "Hãy lịch sự với khách hàng."
+     },
+     {
+      "en": "It's polite to say “thank you”.",
+      "vi": "Nói “cảm ơn” là phép lịch sự."
+     },
+     {
+      "en": "Vietnamese children are taught to be polite to elders.",
+      "vi": "Trẻ em Việt Nam được dạy lễ phép với người lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "politer / more polite"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "politely"
+   },
+   {
+    "label": "Danh từ",
+    "form": "politeness"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "impolite"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "polite to",
+    "vi": "lịch sự với"
+   },
+   {
+    "en": "ask politely",
+    "vi": "hỏi lịch sự",
+    "example": "Ask politely and he'll help."
+   },
+   {
+    "en": "a polite request",
+    "vi": "lời đề nghị lịch sự"
+   },
+   {
+    "en": "just being polite",
+    "vi": "chỉ là xã giao"
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa có hai từ: “impolite” (trung tính) và “rude” (mạnh hơn, thô lỗ).",
+   "Tiếng Anh thể hiện lễ phép bằng “please”, “could you…”, không có từ như “ạ”."
+  ],
+  "synonyms": [
+   "courteous",
+   "well-mannered"
+  ],
+  "antonyms": [
+   "rude",
+   "impolite"
+  ],
+  "related": [
+   "manners",
+   "kind",
+   "friendly",
+   "please"
+  ]
+ },
+ "pork": {
+  "ipa": {
+   "uk": "/pɔːk/",
+   "us": "/pɔːrk/"
+  },
+  "syllables": "pork",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɔː/ dài: POOK (Anh), POORK (Mỹ). Không đọc “pót” hay “pọc”.",
+   "Âm /p/ đầu bật hơi; /k/ cuối dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thịt lợn, thịt heo",
+    "definition": "Thịt của con lợn dùng làm thức ăn.",
+    "examples": [
+     {
+      "en": "Braised pork with eggs is a Tet dish.",
+      "vi": "Thịt kho trứng là món ngày Tết."
+     },
+     {
+      "en": "I bought half a kilo of pork.",
+      "vi": "Tôi mua nửa cân thịt lợn."
+     },
+     {
+      "en": "Grilled pork with rice is my favourite.",
+      "vi": "Cơm thịt nướng là món tôi thích nhất."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "grilled pork",
+    "vi": "thịt heo nướng"
+   },
+   {
+    "en": "braised pork",
+    "vi": "thịt kho"
+   },
+   {
+    "en": "pork belly",
+    "vi": "thịt ba chỉ"
+   },
+   {
+    "en": "pork ribs",
+    "vi": "sườn heo"
+   },
+   {
+    "en": "pork chop",
+    "vi": "sườn cốt lết"
+   }
+  ],
+  "usage_notes": [
+   "Con lợn là “pig”, thịt lợn là “pork”.",
+   "“pork” không đếm được: some pork, a piece of pork."
+  ],
+  "confusables": [
+   {
+    "word": "park",
+    "note": "công viên; /pɑːk/."
+   }
+  ],
+  "related": [
+   "meat",
+   "beef",
+   "pig",
+   "chicken"
+  ]
+ },
+ "pizza": {
+  "ipa": {
+   "uk": "/ˈpiːtsə/",
+   "us": "/ˈpiːtsə/"
+  },
+  "syllables": "piz·za",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“zz” đọc /ts/: PIIT-xơ, không đọc “pi-za” với /z/.",
+   "Nhấn âm đầu, /iː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bánh pizza",
+    "definition": "Bánh dẹt nướng, phủ sốt cà chua, phô mai và các loại nhân.",
+    "examples": [
+     {
+      "en": "Let's order a pizza tonight.",
+      "vi": "Tối nay gọi pizza đi."
+     },
+     {
+      "en": "I'd like a large seafood pizza.",
+      "vi": "Cho tôi một pizza hải sản cỡ lớn."
+     },
+     {
+      "en": "We shared a pizza after the movie.",
+      "vi": "Xem phim xong chúng tôi chia nhau một cái pizza."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pizzas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "order a pizza",
+    "vi": "gọi pizza"
+   },
+   {
+    "en": "a slice of pizza",
+    "vi": "một miếng pizza",
+    "example": "Can I have another slice of pizza?"
+   },
+   {
+    "en": "pizza delivery",
+    "vi": "giao pizza tận nơi"
+   },
+   {
+    "en": "cheese pizza",
+    "vi": "pizza phô mai"
+   }
+  ],
+  "usage_notes": [
+   "Cả cái bánh là “a pizza”, một miếng là “a slice/piece of pizza”.",
+   "Nói chung về món ăn thì không đếm được: I love pizza."
+  ],
+  "related": [
+   "hamburger",
+   "cheese",
+   "fast food",
+   "tomato"
+  ]
+ },
+ "peach": {
+  "ipa": {
+   "uk": "/piːtʃ/",
+   "us": "/piːtʃ/"
+  },
+  "syllables": "peach",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /iː/ dài và kết thúc /tʃ/: PIICH. Đừng đọc “pích” ngắn.",
+   "Phân biệt với “pitch” /pɪtʃ/ (sân bóng) có /ɪ/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả đào",
+    "definition": "Quả tròn, vỏ có lông mịn, ruột ngọt mọng nước, có hạt to.",
+    "examples": [
+     {
+      "en": "These peaches are sweet and juicy.",
+      "vi": "Mấy quả đào này ngọt và mọng nước."
+     },
+     {
+      "en": "I'd like a peach tea, please.",
+      "vi": "Cho tôi một ly trà đào."
+     },
+     {
+      "en": "Peach juice is my favourite drink.",
+      "vi": "Nước đào là đồ uống tôi thích nhất."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hoa đào, cây đào",
+    "definition": "Cây đào; hoa đào là biểu tượng Tết miền Bắc.",
+    "examples": [
+     {
+      "en": "People buy peach blossoms for Tet.",
+      "vi": "Mọi người mua hoa đào chơi Tết."
+     },
+     {
+      "en": "There is a peach tree in front of my house.",
+      "vi": "Trước nhà tôi có một cây đào."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "màu hồng đào",
+    "definition": "Có màu hồng cam nhạt như quả đào.",
+    "examples": [
+     {
+      "en": "She wore a peach dress.",
+      "vi": "Cô ấy mặc váy màu hồng đào."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "peaches"
+   },
+   {
+    "label": "Tính từ",
+    "form": "peachy (tuyệt vời, thân mật)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "peach tea",
+    "vi": "trà đào"
+   },
+   {
+    "en": "peach blossom",
+    "vi": "hoa đào"
+   },
+   {
+    "en": "ripe peach",
+    "vi": "đào chín"
+   },
+   {
+    "en": "peach tree",
+    "vi": "cây đào"
+   }
+  ],
+  "usage_notes": [
+   "Hoa đào ngày Tết là “peach blossom”; hoa mai là “apricot blossom” (hoặc “ochna”).",
+   "“peachy” (thân mật) nghĩa là ổn, tuyệt: Everything is peachy."
+  ],
+  "confusables": [
+   {
+    "word": "pitch",
+    "note": "sân bóng; độ cao âm; /pɪtʃ/."
+   }
+  ],
+  "related": [
+   "fruit",
+   "apple",
+   "blossom",
+   "Tet"
+  ]
+ },
+ "potato": {
+  "ipa": {
+   "uk": "/pəˈteɪtəʊ/",
+   "us": "/pəˈteɪtoʊ/"
+  },
+  "syllables": "po·ta·to",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm giữa: pơ-TÂY-tâu. Âm đầu nhẹ /pə/, không đọc “pô-ta-tô”.",
+   "Giọng Mỹ đọc /t/ thứ hai như “đ” nhẹ: pơ-TÂY-đâu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khoai tây",
+    "definition": "Củ tròn, vỏ mỏng, ruột trắng hoặc vàng, nấu, chiên, luộc đều được.",
+    "examples": [
+     {
+      "en": "I'd like chicken with fried potatoes.",
+      "vi": "Cho tôi gà với khoai tây chiên."
+     },
+     {
+      "en": "Peel the potatoes and boil them.",
+      "vi": "Gọt khoai tây rồi luộc."
+     },
+     {
+      "en": "Da Lat grows a lot of potatoes.",
+      "vi": "Đà Lạt trồng nhiều khoai tây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "potatoes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "mashed potatoes",
+    "vi": "khoai tây nghiền"
+   },
+   {
+    "en": "baked potato",
+    "vi": "khoai tây nướng"
+   },
+   {
+    "en": "potato chips/crisps",
+    "vi": "khoai tây chiên lát (snack)"
+   },
+   {
+    "en": "sweet potato",
+    "vi": "khoai lang"
+   },
+   {
+    "en": "French fries",
+    "vi": "khoai tây chiên que"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "couch potato",
+    "vi": "người lười chỉ nằm xem TV",
+    "example": "Don't be a couch potato. Go outside!"
+   },
+   {
+    "en": "hot potato",
+    "vi": "vấn đề nóng, khó xử"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thêm “-es”: potatoes (giống tomatoes).",
+   "Khoai lang là “sweet potato”, khoai môn là “taro”."
+  ],
+  "related": [
+   "vegetable",
+   "carrot",
+   "onion",
+   "sweet potato",
+   "fries"
+  ]
+ },
+ "popcorn": {
+  "ipa": {
+   "uk": "/ˈpɒpkɔːn/",
+   "us": "/ˈpɑːpkɔːrn/"
+  },
+  "syllables": "pop·corn",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: POP-coon. Âm /p/ cuối “pop” nhẹ, nối vào /k/.",
+   "Giọng Mỹ có /r/: PÁP-cỏrn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bỏng ngô, bắp rang",
+    "definition": "Hạt ngô rang nở bung, ăn với muối, bơ hoặc đường.",
+    "pattern": "a bag/box of popcorn",
+    "examples": [
+     {
+      "en": "Let's buy popcorn before the movie.",
+      "vi": "Mua bỏng ngô trước khi xem phim đi."
+     },
+     {
+      "en": "This popcorn is too salty.",
+      "vi": "Bỏng ngô này mặn quá."
+     },
+     {
+      "en": "The kids love caramel popcorn.",
+      "vi": "Bọn trẻ rất thích bắp rang caramen."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bag of popcorn",
+    "vi": "một túi bỏng ngô"
+   },
+   {
+    "en": "make popcorn",
+    "vi": "làm bỏng ngô",
+    "example": "We made popcorn in the microwave."
+   },
+   {
+    "en": "caramel popcorn",
+    "vi": "bỏng ngô caramen"
+   },
+   {
+    "en": "butter popcorn",
+    "vi": "bỏng ngô bơ"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: some popcorn, a box of popcorn, không nói “a popcorn” hay “popcorns”.",
+   "Bỏng ngô và nước ngọt là đồ ăn vặt quen thuộc ở rạp phim (cinema snacks)."
+  ],
+  "confusables": [
+   {
+    "word": "corn",
+    "note": "ngô, bắp (nguyên liệu); Anh – Anh hay gọi là “maize” hoặc “sweetcorn”."
+   }
+  ],
+  "related": [
+   "corn",
+   "cinema",
+   "snack",
+   "movie"
+  ]
+ },
+ "peanut": {
+  "ipa": {
+   "uk": "/ˈpiːnʌt/",
+   "us": "/ˈpiːnʌt/"
+  },
+  "syllables": "pea·nut",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: PII-năt, âm /iː/ dài.",
+   "Không đọc “pi-nút”; âm thứ hai là /ʌ/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đậu phộng, lạc",
+    "definition": "Hạt nhỏ trong vỏ mỏng, mọc dưới đất, ăn rang hoặc làm dầu.",
+    "pattern": "roasted/boiled peanuts",
+    "examples": [
+     {
+      "en": "Sticky rice with peanuts is tasty.",
+      "vi": "Xôi lạc rất ngon."
+     },
+     {
+      "en": "He is allergic to peanuts.",
+      "vi": "Anh ấy bị dị ứng đậu phộng."
+     },
+     {
+      "en": "Grandma roasts peanuts for Tet.",
+      "vi": "Bà rang lạc để ăn Tết."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "số tiền rất ít (peanuts, thân mật)",
+    "definition": "Dùng ở số nhiều để chỉ khoản tiền rất nhỏ.",
+    "examples": [
+     {
+      "en": "He works hard but earns peanuts.",
+      "vi": "Anh ấy làm vất vả mà lương chẳng đáng là bao."
+     },
+     {
+      "en": "They pay peanuts for this job.",
+      "vi": "Họ trả lương bèo bọt cho công việc này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "peanuts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "peanut butter",
+    "vi": "bơ đậu phộng",
+    "example": "I like toast with peanut butter."
+   },
+   {
+    "en": "roasted peanuts",
+    "vi": "lạc rang"
+   },
+   {
+    "en": "boiled peanuts",
+    "vi": "lạc luộc"
+   },
+   {
+    "en": "peanut oil",
+    "vi": "dầu lạc"
+   }
+  ],
+  "usage_notes": [
+   "Miền Bắc gọi là lạc, miền Nam gọi là đậu phộng: tiếng Anh đều là “peanut”.",
+   "Ở Anh đôi khi gọi là “groundnut” trong văn bản nông nghiệp."
+  ],
+  "confusables": [
+   {
+    "word": "pea",
+    "note": "đậu Hà Lan."
+   },
+   {
+    "word": "nut",
+    "note": "hạt có vỏ cứng nói chung."
+   }
+  ],
+  "synonyms": [
+   "groundnut"
+  ],
+  "related": [
+   "nut",
+   "cashew",
+   "bean",
+   "peanut butter"
+  ]
+ },
+ "pillow": {
+  "ipa": {
+   "uk": "/ˈpɪləʊ/",
+   "us": "/ˈpɪloʊ/"
+  },
+  "syllables": "pil·low",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: PI-lâu; âm cuối là nguyên âm đôi /əʊ/.",
+   "Âm /ɪ/ ngắn, không kéo thành “pii”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái gối",
+    "definition": "Túi vải mềm để kê đầu khi nằm ngủ.",
+    "pattern": "on the pillow",
+    "examples": [
+     {
+      "en": "I need a softer pillow.",
+      "vi": "Tôi cần một cái gối mềm hơn."
+     },
+     {
+      "en": "She put her head on the pillow.",
+      "vi": "Cô ấy gối đầu lên gối."
+     },
+     {
+      "en": "Kids love pillow fights.",
+      "vi": "Trẻ con thích đánh nhau bằng gối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pillows"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pillowcase",
+    "vi": "vỏ gối",
+    "example": "Change the pillowcases every week."
+   },
+   {
+    "en": "pillow fight",
+    "vi": "trò đánh gối"
+   },
+   {
+    "en": "soft pillow",
+    "vi": "gối mềm"
+   },
+   {
+    "en": "bolster",
+    "vi": "gối ôm (dài)"
+   }
+  ],
+  "usage_notes": [
+   "Gối để kê đầu là “pillow”; gối tựa trên sofa là “cushion”.",
+   "Gối ôm thường gọi là “bolster” hoặc “body pillow”."
+  ],
+  "confusables": [
+   {
+    "word": "cushion",
+    "note": "gối tựa, đệm ghế."
+   },
+   {
+    "word": "pillar",
+    "note": "cột trụ /ˈpɪlə/."
+   }
+  ],
+  "related": [
+   "bed",
+   "blanket",
+   "cushion",
+   "sheet"
+  ]
+ },
+ "plate": {
+  "ipa": {
+   "uk": "/pleɪt/",
+   "us": "/pleɪt/"
+  },
+  "syllables": "plate",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eɪ/: PLÊIT; cụm /pl/ đọc liền.",
+   "Không đọc “plết”; âm /t/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái đĩa (ăn)",
+    "definition": "Đồ phẳng, tròn để đựng thức ăn.",
+    "pattern": "a plate of + N",
+    "examples": [
+     {
+      "en": "Put the fish on a big plate.",
+      "vi": "Bày cá ra một cái đĩa lớn."
+     },
+     {
+      "en": "He ate a whole plate of rice.",
+      "vi": "Anh ấy ăn hết cả đĩa cơm."
+     },
+     {
+      "en": "Please help me wash the plates.",
+      "vi": "Giúp mẹ rửa đĩa nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "biển số xe",
+    "definition": "Tấm kim loại ghi số đăng ký của xe.",
+    "pattern": "number plate (Anh) · license plate (Mỹ)",
+    "examples": [
+     {
+      "en": "I didn't see the number plate.",
+      "vi": "Tôi không nhìn thấy biển số xe."
+     },
+     {
+      "en": "The car has Hanoi plates.",
+      "vi": "Chiếc xe mang biển số Hà Nội."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tấm (kim loại); bảng tên",
+    "definition": "Tấm kim loại phẳng, mỏng; hoặc bảng ghi tên trên cửa.",
+    "examples": [
+     {
+      "en": "There's a name plate on the door.",
+      "vi": "Có một tấm biển tên trên cửa."
+     },
+     {
+      "en": "The machine has a steel plate inside.",
+      "vi": "Bên trong máy có một tấm thép."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "plates"
+   },
+   {
+    "label": "Danh từ",
+    "form": "plateful (một đĩa đầy)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a plate of",
+    "vi": "một đĩa",
+    "example": "I'd like a plate of fried noodles."
+   },
+   {
+    "en": "paper plate",
+    "vi": "đĩa giấy"
+   },
+   {
+    "en": "number plate",
+    "vi": "biển số xe"
+   },
+   {
+    "en": "clean your plate",
+    "vi": "ăn hết sạch đĩa"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "have a lot on your plate",
+    "vi": "có nhiều việc phải lo",
+    "example": "I have a lot on my plate this week."
+   }
+  ],
+  "usage_notes": [
+   "“plate” là đĩa phẳng; đĩa sâu lòng hoặc đĩa đựng món chung có khi gọi là “dish”.",
+   "Đĩa lót tách trà là “saucer”."
+  ],
+  "confusables": [
+   {
+    "word": "dish",
+    "note": "món ăn; đĩa đựng thức ăn."
+   },
+   {
+    "word": "plait",
+    "note": "bím tóc /plæt/; chính tả gần giống."
+   }
+  ],
+  "synonyms": [
+   "dish"
+  ],
+  "related": [
+   "bowl",
+   "dish",
+   "fork",
+   "saucer"
+  ]
+ },
+ "pyjamas": {
+  "ipa": {
+   "uk": "/pəˈdʒɑːməz/",
+   "us": "/pəˈdʒæməz/"
+  },
+  "syllables": "py·ja·mas",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: pơ-GIAA-mơz; không đọc “pi-gia-ma” đều ba âm như tiếng Việt.",
+   "Giọng Mỹ: /pəˈdʒæməz/ hoặc /pəˈdʒɑːməz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bộ đồ ngủ, bộ pijama",
+    "definition": "Bộ áo và quần rộng, mềm mặc khi ngủ.",
+    "pattern": "a pair of pyjamas · in (one's) pyjamas",
+    "examples": [
+     {
+      "en": "Put on your pyjamas and go to bed.",
+      "vi": "Mặc đồ ngủ vào rồi đi ngủ đi."
+     },
+     {
+      "en": "He's still in his pyjamas at noon.",
+      "vi": "Đến trưa mà anh ấy vẫn mặc đồ ngủ."
+     },
+     {
+      "en": "I got new pyjamas for my birthday.",
+      "vi": "Tôi được tặng bộ đồ ngủ mới vào sinh nhật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Chính tả Mỹ",
+    "form": "pajamas"
+   },
+   {
+    "label": "Dạng ghép",
+    "form": "pyjama (pyjama top)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of pyjamas",
+    "vi": "một bộ đồ ngủ"
+   },
+   {
+    "en": "in your pyjamas",
+    "vi": "đang mặc đồ ngủ"
+   },
+   {
+    "en": "silk pyjamas",
+    "vi": "đồ ngủ lụa"
+   },
+   {
+    "en": "pyjama party",
+    "vi": "tiệc ngủ (Anh)"
+   }
+  ],
+  "usage_notes": [
+   "Luôn ở số nhiều: My pyjamas are blue.",
+   "Anh viết “pyjamas”, Mỹ viết “pajamas”; thân mật gọi “PJs”."
+  ],
+  "confusables": [
+   {
+    "word": "nightdress",
+    "note": "váy ngủ."
+   }
+  ],
+  "synonyms": [
+   "pajamas",
+   "PJs",
+   "nightwear"
+  ],
+  "related": [
+   "bed",
+   "nightdress",
+   "slippers"
+  ]
+ },
+ "pocket": {
+  "ipa": {
+   "uk": "/ˈpɒkɪt/",
+   "us": "/ˈpɑːkɪt/"
+  },
+  "syllables": "pock·et",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: PO-kit; âm sau /ɪ/ ngắn, không đọc “po-kẹt”.",
+   "Giọng Mỹ âm đầu mở hơn: PAA-kit."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "túi (áo, quần)",
+    "definition": "Túi nhỏ may vào quần áo để đựng đồ.",
+    "pattern": "in one's pocket",
+    "examples": [
+     {
+      "en": "My phone is in my pocket.",
+      "vi": "Điện thoại của tôi ở trong túi."
+     },
+     {
+      "en": "He put his hands in his pockets.",
+      "vi": "Anh ấy đút tay vào túi."
+     },
+     {
+      "en": "This shirt has no pockets.",
+      "vi": "Cái áo này không có túi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "bỏ túi, cỡ nhỏ",
+    "definition": "Nhỏ gọn, có thể để trong túi.",
+    "pattern": "pocket + N",
+    "examples": [
+     {
+      "en": "I bought a pocket dictionary.",
+      "vi": "Tôi mua một cuốn từ điển bỏ túi."
+     },
+     {
+      "en": "He carries a pocket knife.",
+      "vi": "Anh ấy mang theo một con dao bỏ túi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "bỏ túi, lấy (tiền) cho mình",
+    "definition": "Bỏ vào túi; hoặc chiếm lấy tiền, thường không đúng.",
+    "examples": [
+     {
+      "en": "He pocketed the change.",
+      "vi": "Anh ấy bỏ túi tiền thối lại."
+     },
+     {
+      "en": "She pocketed the money and left.",
+      "vi": "Cô ấy cầm tiền bỏ túi rồi đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pockets"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "pocketed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pocket money",
+    "vi": "tiền tiêu vặt",
+    "example": "My parents give me pocket money every week."
+   },
+   {
+    "en": "trouser pocket",
+    "vi": "túi quần"
+   },
+   {
+    "en": "jacket pocket",
+    "vi": "túi áo khoác"
+   },
+   {
+    "en": "out of pocket",
+    "vi": "bị lỗ, mất tiền"
+   },
+   {
+    "en": "pickpocket",
+    "vi": "kẻ móc túi"
+   }
+  ],
+  "usage_notes": [
+   "“pocket” là túi may trên quần áo; túi xách rời là “bag”.",
+   "“pocket money” là tiền bố mẹ cho con tiêu vặt."
+  ],
+  "confusables": [
+   {
+    "word": "packet",
+    "note": "gói nhỏ /ˈpækɪt/."
+   },
+   {
+    "word": "bag",
+    "note": "túi xách, túi đựng."
+   }
+  ],
+  "related": [
+   "bag",
+   "wallet",
+   "pickpocket",
+   "pocket money"
+  ]
+ },
+ "pet": {
+  "ipa": {
+   "uk": "/pet/",
+   "us": "/pet/"
+  },
+  "syllables": "pet",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /e/ ngắn: PET, không kéo dài.",
+   "Âm /p/ đầu bật hơi; /t/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thú cưng, vật nuôi trong nhà",
+    "definition": "Con vật được nuôi để làm bạn, không phải để lấy thịt hay làm việc.",
+    "pattern": "have/keep a pet",
+    "examples": [
+     {
+      "en": "Do you have any pets?",
+      "vi": "Bạn có nuôi thú cưng nào không?"
+     },
+     {
+      "en": "My pet is a little dog called Lu.",
+      "vi": "Thú cưng của tôi là chú chó nhỏ tên Lu."
+     },
+     {
+      "en": "Fish are easy pets to look after.",
+      "vi": "Cá là vật nuôi dễ chăm sóc."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(con vật) được nuôi làm cảnh; yêu thích",
+    "definition": "Được nuôi trong nhà; hoặc điều mình đặc biệt thích.",
+    "pattern": "pet + con vật · pet hate/peeve",
+    "examples": [
+     {
+      "en": "She has a pet rabbit.",
+      "vi": "Cô ấy nuôi một con thỏ cưng."
+     },
+     {
+      "en": "Traffic noise is my pet hate.",
+      "vi": "Tiếng ồn xe cộ là thứ tôi ghét nhất."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "vuốt ve, nựng",
+    "definition": "Vuốt ve nhẹ nhàng một con vật.",
+    "examples": [
+     {
+      "en": "Can I pet your dog?",
+      "vi": "Tôi vuốt ve con chó của bạn được không?"
+     },
+     {
+      "en": "The kids petted the kitten gently.",
+      "vi": "Bọn trẻ nhẹ nhàng vuốt ve chú mèo con."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pets"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "petted"
+   },
+   {
+    "label": "V-ing",
+    "form": "petting"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "keep a pet",
+    "vi": "nuôi thú cưng"
+   },
+   {
+    "en": "pet shop",
+    "vi": "cửa hàng thú cưng"
+   },
+   {
+    "en": "pet food",
+    "vi": "thức ăn cho thú cưng"
+   },
+   {
+    "en": "pet owner",
+    "vi": "chủ nuôi thú cưng"
+   },
+   {
+    "en": "pet hate",
+    "vi": "điều ghét nhất"
+   }
+  ],
+  "usage_notes": [
+   "“pet” là con vật nuôi làm bạn; vật nuôi trang trại là “farm animals” hoặc “livestock”.",
+   "Động từ nhân đôi t: petted, petting."
+  ],
+  "confusables": [
+   {
+    "word": "bet",
+    "note": "cá cược."
+   },
+   {
+    "word": "pat",
+    "note": "vỗ nhẹ /pæt/."
+   }
+  ],
+  "related": [
+   "dog",
+   "cat",
+   "animal",
+   "vet"
+  ]
+ },
+ "pig": {
+  "ipa": {
+   "uk": "/pɪɡ/",
+   "us": "/pɪɡ/"
+  },
+  "syllables": "pig",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn: PIG, kết thúc bằng /g/ hữu thanh nhẹ.",
+   "Phân biệt với “big” /bɪɡ/: /p/ bật hơi, không rung."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con lợn, con heo",
+    "definition": "Con vật nuôi to, mũi tẹt, nuôi để lấy thịt.",
+    "pattern": "keep/raise pigs",
+    "examples": [
+     {
+      "en": "My grandparents keep pigs on the farm.",
+      "vi": "Ông bà tôi nuôi lợn ở trang trại."
+     },
+     {
+      "en": "The pig is eating in the mud.",
+      "vi": "Con heo đang ăn trong bùn."
+     },
+     {
+      "en": "2019 was the Year of the Pig.",
+      "vi": "Năm 2019 là năm Hợi (con lợn)."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người tham ăn, người bẩn thỉu (thân mật, chê)",
+    "definition": "Dùng để chê người ăn nhiều hoặc thiếu lịch sự.",
+    "examples": [
+     {
+      "en": "Don't be a pig. Leave some for us!",
+      "vi": "Đừng tham ăn thế. Để lại cho bọn tớ với!"
+     },
+     {
+      "en": "He ate like a pig.",
+      "vi": "Anh ta ăn như hạm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pigs"
+   },
+   {
+    "label": "Con non",
+    "form": "piglet"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "raise pigs",
+    "vi": "nuôi lợn"
+   },
+   {
+    "en": "pig farm",
+    "vi": "trại lợn"
+   },
+   {
+    "en": "piggy bank",
+    "vi": "con lợn đất tiết kiệm",
+    "example": "I keep my coins in a piggy bank."
+   },
+   {
+    "en": "guinea pig",
+    "vi": "chuột lang; người bị thử nghiệm"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "when pigs fly",
+    "vi": "chuyện không bao giờ xảy ra",
+    "example": "He'll clean his room when pigs fly."
+   }
+  ],
+  "usage_notes": [
+   "Thịt lợn gọi là “pork”, không nói “pig meat”.",
+   "Nói ai đó là “pig” là thô lỗ; chỉ dùng đùa thân mật."
+  ],
+  "confusables": [
+   {
+    "word": "big",
+    "note": "to lớn."
+   },
+   {
+    "word": "pork",
+    "note": "thịt lợn."
+   }
+  ],
+  "synonyms": [
+   "hog",
+   "swine"
+  ],
+  "related": [
+   "pork",
+   "piglet",
+   "farm",
+   "cow"
+  ]
+ },
+ "panda": {
+  "ipa": {
+   "uk": "/ˈpændə/",
+   "us": "/ˈpændə/"
+  },
+  "syllables": "pan·da",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /æ/ mở rộng miệng: PEN-đơ, không đọc “pan-đa” như tiếng Việt.",
+   "Trọng âm ở âm tiết đầu; âm cuối là /ə/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gấu trúc",
+    "definition": "Loài gấu lông đen trắng sống ở Trung Quốc, ăn chủ yếu là tre.",
+    "pattern": "giant panda · red panda",
+    "examples": [
+     {
+      "en": "Pandas eat a lot of bamboo every day.",
+      "vi": "Gấu trúc ăn rất nhiều tre mỗi ngày."
+     },
+     {
+      "en": "My little sister loves her panda toy.",
+      "vi": "Em gái tôi rất thích con gấu trúc đồ chơi."
+     },
+     {
+      "en": "Giant pandas live in the mountains of China.",
+      "vi": "Gấu trúc lớn sống ở vùng núi Trung Quốc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pandas",
+    "ipa": "/ˈpændəz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "giant panda",
+    "vi": "gấu trúc lớn"
+   },
+   {
+    "en": "red panda",
+    "vi": "gấu trúc đỏ",
+    "example": "The red panda looks like a small fox."
+   },
+   {
+    "en": "baby panda",
+    "vi": "gấu trúc con"
+   }
+  ],
+  "usage_notes": [
+   "“Panda” thường hiểu là gấu trúc lớn (giant panda); gấu trúc đỏ (red panda) là loài khác hẳn.",
+   "Ở Việt Nam đôi khi gọi gấu mèo, nhưng gấu mèo (raccoon) là con vật khác."
+  ],
+  "confusables": [
+   {
+    "word": "raccoon",
+    "note": "gấu mèo (gấu trúc Mỹ), con vật khác."
+   },
+   {
+    "word": "koala",
+    "note": "gấu túi, sống ở Úc."
+   }
+  ],
+  "related": [
+   "bear",
+   "bamboo",
+   "koala",
+   "China"
+  ]
+ },
+ "plant": {
+  "ipa": {
+   "uk": "/plɑːnt/",
+   "us": "/plænt/"
+  },
+  "syllables": "plant",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Anh – Anh /plɑːnt/ (PLAANT), Anh – Mỹ /plænt/ (PLENT).",
+   "Cụm /pl/ đầu đọc liền, không chèn “pờ-lan”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây, thực vật",
+    "definition": "Sinh vật sống mọc từ đất, có lá, như cây, cỏ, hoa.",
+    "pattern": "water the plants",
+    "examples": [
+     {
+      "en": "Plants need water and sunlight.",
+      "vi": "Cây cần nước và ánh sáng."
+     },
+     {
+      "en": "My mum keeps many plants on the balcony.",
+      "vi": "Mẹ tôi trồng nhiều cây ngoài ban công."
+     },
+     {
+      "en": "Don't forget to water the plants.",
+      "vi": "Đừng quên tưới cây nhé."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "trồng, gieo",
+    "definition": "Đặt cây, hạt vào đất để mọc.",
+    "pattern": "plant + cây/hạt",
+    "examples": [
+     {
+      "en": "We planted rice in May.",
+      "vi": "Chúng tôi cấy lúa vào tháng Năm."
+     },
+     {
+      "en": "Let's plant some trees in the schoolyard.",
+      "vi": "Mình trồng ít cây ở sân trường nhé."
+     },
+     {
+      "en": "Grandpa planted this tree in 1990.",
+      "vi": "Ông tôi trồng cây này năm 1990."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nhà máy, xưởng",
+    "definition": "Nơi sản xuất công nghiệp hoặc sản xuất điện.",
+    "pattern": "power plant · car plant",
+    "examples": [
+     {
+      "en": "He works at a car plant.",
+      "vi": "Anh ấy làm ở nhà máy ô tô."
+     },
+     {
+      "en": "The power plant supplies the whole city.",
+      "vi": "Nhà máy điện cung cấp cho cả thành phố."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "plants"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "planted"
+   },
+   {
+    "label": "Danh từ",
+    "form": "plantation (đồn điền)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "water the plants",
+    "vi": "tưới cây"
+   },
+   {
+    "en": "house plant",
+    "vi": "cây cảnh trong nhà"
+   },
+   {
+    "en": "plant a tree",
+    "vi": "trồng cây",
+    "example": "Each student planted a tree."
+   },
+   {
+    "en": "power plant",
+    "vi": "nhà máy điện"
+   }
+  ],
+  "usage_notes": [
+   "“Plant” là cây nói chung; cây to thân gỗ là “tree”.",
+   "Động từ “trồng” cây dùng “plant”; trồng (nuôi lớn) rau, lúa cũng có thể dùng “grow”."
+  ],
+  "confusables": [
+   {
+    "word": "planet",
+    "note": "hành tinh; thêm âm tiết /ɪ/."
+   },
+   {
+    "word": "tree",
+    "note": "cây thân gỗ."
+   }
+  ],
+  "related": [
+   "tree",
+   "flower",
+   "grow",
+   "seed",
+   "garden"
+  ]
+ },
+ "pollution": {
+  "ipa": {
+   "uk": "/pəˈluːʃn/",
+   "us": "/pəˈluːʃn/"
+  },
+  "syllables": "pol·lu·tion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm tiết thứ hai: pơ-LUU-sần.",
+   "“-tion” đọc /ʃn/ (sần), không đọc “ti-ôn”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự ô nhiễm",
+    "definition": "Việc làm bẩn không khí, nước, đất bằng chất độc hại.",
+    "pattern": "air/water/noise pollution",
+    "examples": [
+     {
+      "en": "Air pollution in Hanoi is serious in winter.",
+      "vi": "Ô nhiễm không khí ở Hà Nội nghiêm trọng vào mùa đông."
+     },
+     {
+      "en": "Motorbikes cause a lot of pollution.",
+      "vi": "Xe máy gây ra nhiều ô nhiễm."
+     },
+     {
+      "en": "Water pollution kills many fish.",
+      "vi": "Ô nhiễm nước làm chết nhiều cá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "pollute"
+   },
+   {
+    "label": "Tính từ",
+    "form": "polluted"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "air pollution",
+    "vi": "ô nhiễm không khí"
+   },
+   {
+    "en": "water pollution",
+    "vi": "ô nhiễm nước"
+   },
+   {
+    "en": "noise pollution",
+    "vi": "ô nhiễm tiếng ồn"
+   },
+   {
+    "en": "reduce pollution",
+    "vi": "giảm ô nhiễm",
+    "example": "Planting trees can reduce pollution."
+   },
+   {
+    "en": "plastic pollution",
+    "vi": "ô nhiễm nhựa"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: a lot of pollution, không nói “pollutions”.",
+   "Tính từ “polluted” (bị ô nhiễm): a polluted river."
+  ],
+  "confusables": [
+   {
+    "word": "population",
+    "note": "dân số; chính tả gần giống."
+   }
+  ],
+  "related": [
+   "environment",
+   "smoke",
+   "waste",
+   "pollute"
+  ]
+ }
+}

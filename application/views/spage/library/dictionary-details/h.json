@@ -1,0 +1,4399 @@
+{
+ "hello": {
+  "ipa": {
+   "uk": "/həˈləʊ/",
+   "us": "/həˈloʊ/"
+  },
+  "syllables": "hel·lo",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm rơi vào âm tiết thứ hai: he-LLO. Âm đầu /h/ phải bật hơi nhẹ, không bỏ.",
+   "Âm cuối /əʊ/ (Anh) hay /oʊ/ (Mỹ) là nguyên âm đôi, miệng tròn dần, không đọc thành “lô” cụt."
+  ],
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "xin chào, chào bạn",
+    "definition": "Lời chào khi gặp ai đó hoặc khi bắt đầu nói chuyện.",
+    "examples": [
+     {
+      "en": "Hello, my name is Minh.",
+      "vi": "Xin chào, mình tên là Minh."
+     },
+     {
+      "en": "Say hello to your grandma.",
+      "vi": "Chào bà đi con."
+     },
+     {
+      "en": "Hello, everyone! Let's start the lesson.",
+      "vi": "Chào cả lớp! Chúng ta bắt đầu bài học nhé."
+     }
+    ]
+   },
+   {
+    "pos": "exclamation",
+    "vi": "a lô (khi nghe điện thoại)",
+    "definition": "Câu mở đầu khi nhấc máy điện thoại.",
+    "examples": [
+     {
+      "en": "Hello? Who's speaking, please?",
+      "vi": "A lô? Ai đang gọi đấy ạ?"
+     },
+     {
+      "en": "Hello, this is Lan.",
+      "vi": "A lô, Lan đây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Biến thể",
+    "form": "hallo / hullo (Anh, ít dùng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "say hello to",
+    "vi": "gửi lời chào tới",
+    "example": "Say hello to your parents for me."
+   },
+   {
+    "en": "hello there",
+    "vi": "chào bạn (thân mật)",
+    "example": "Hello there! How are you?"
+   }
+  ],
+  "usage_notes": [
+   "“Hello” dùng được trong hầu hết tình huống; “Hi” thân mật hơn, “Good morning” lịch sự hơn.",
+   "“Say hello to someone” nghĩa là chào ai hoặc nhờ gửi lời hỏi thăm."
+  ],
+  "confusables": [
+   {
+    "word": "hi",
+    "note": "chào (thân mật hơn hello)."
+   },
+   {
+    "word": "hollow",
+    "note": "rỗng; phát âm và nghĩa khác hẳn."
+   }
+  ],
+  "synonyms": [
+   "hi",
+   "hey"
+  ],
+  "antonyms": [
+   "goodbye"
+  ],
+  "related": [
+   "greeting",
+   "welcome"
+  ]
+ },
+ "how-are-you": {
+  "ipa": {
+   "uk": "/ˌhaʊ ə ˈjuː/",
+   "us": "/ˌhaʊ ər ˈjuː/"
+  },
+  "syllables": "how are you",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc liền cả câu, nhấn vào “YOU”; “are” đọc yếu thành /ə/ (Anh) hoặc /ər/ (Mỹ).",
+   "Ngữ điệu xuống ở cuối vì đây là câu hỏi có từ để hỏi."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bạn có khỏe không",
+    "definition": "Câu hỏi thăm sức khỏe, cũng là một cách chào thông thường.",
+    "examples": [
+     {
+      "en": "Hi, Nam! How are you?",
+      "vi": "Chào Nam! Cậu khỏe không?"
+     },
+     {
+      "en": "How are you today, Grandma?",
+      "vi": "Hôm nay bà thấy trong người thế nào ạ?"
+     },
+     {
+      "en": "“How are you?” “I'm fine, thanks.”",
+      "vi": "“Bạn khỏe không?” “Mình khỏe, cảm ơn.”"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "how are you doing",
+    "vi": "dạo này thế nào",
+    "example": "Hey, how are you doing?"
+   },
+   {
+    "en": "how are you feeling",
+    "vi": "bạn thấy trong người thế nào",
+    "example": "How are you feeling now?"
+   }
+  ],
+  "usage_notes": [
+   "Với người bản ngữ, “How are you?” nhiều khi chỉ là lời chào; câu đáp ngắn như “Good, thanks. And you?” là đủ.",
+   "Thân mật hơn: “How's it going?”, “How are things?”."
+  ],
+  "related": [
+   "I'm fine",
+   "hello",
+   "how do you do"
+  ]
+ },
+ "here-you-are": {
+  "ipa": {
+   "uk": "/ˈhɪə juː ˈɑː/",
+   "us": "/ˈhɪr juː ˈɑːr/"
+  },
+  "syllables": "here you are",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc liền: “here-you-ARE”, nhấn vào “are”.",
+   "Giọng Mỹ có âm /r/ cuối ở “here” và “are”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "của bạn đây, đây ạ",
+    "definition": "Câu nói khi đưa cho ai thứ họ cần hoặc đã hỏi xin.",
+    "examples": [
+     {
+      "en": "Here you are. Your change is 5,000 dong.",
+      "vi": "Của anh đây. Tiền thừa là 5.000 đồng."
+     },
+     {
+      "en": "“Can I borrow a pen?” “Sure, here you are.”",
+      "vi": "“Cho mình mượn cái bút nhé?” “Được, đây.”"
+     },
+     {
+      "en": "Here you are, Grandpa. Your glasses.",
+      "vi": "Kính của ông đây ạ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Đồng nghĩa với “Here you go” (thân mật hơn). Đáp lại bằng “Thank you”.",
+   "Cũng có thể nói “Here it is” khi tìm thấy hoặc đưa đúng một vật."
+  ],
+  "synonyms": [
+   "here you go"
+  ],
+  "related": [
+   "thank you",
+   "please"
+  ]
+ },
+ "have-a-nice-day": {
+  "ipa": {
+   "uk": "/hæv ə ˈnaɪs deɪ/",
+   "us": "/hæv ə ˈnaɪs deɪ/"
+  },
+  "syllables": "have a nice day",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“Have a” nối liền thành “ha-və”. Âm /v/ phải chạm răng trên vào môi dưới.",
+   "Nhấn vào “NICE”; “day” đọc /deɪ/, không đọc thành “đê”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "chúc một ngày tốt lành",
+    "definition": "Lời chúc khi chia tay, hay dùng ở cửa hàng, nơi làm việc.",
+    "examples": [
+     {
+      "en": "Thank you for shopping. Have a nice day!",
+      "vi": "Cảm ơn quý khách. Chúc một ngày tốt lành!"
+     },
+     {
+      "en": "Have a nice day at school, sweetie.",
+      "vi": "Đi học vui nhé con."
+     },
+     {
+      "en": "“Have a nice day.” “You too.”",
+      "vi": "“Chúc một ngày tốt lành.” “Bạn cũng vậy nhé.”"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a nice weekend",
+    "vi": "cuối tuần vui vẻ",
+    "example": "See you Monday. Have a nice weekend!"
+   },
+   {
+    "en": "have a good day",
+    "vi": "chúc một ngày tốt lành",
+    "example": "Have a good day at work."
+   }
+  ],
+  "usage_notes": [
+   "Đáp lại thường là “You too” hoặc “Thanks, you too”.",
+   "Có thể thay “nice” bằng “good”, “great”, “lovely”."
+  ],
+  "synonyms": [
+   "have a good day"
+  ],
+  "related": [
+   "goodbye",
+   "take care"
+  ]
+ },
+ "hundred": {
+  "ipa": {
+   "uk": "/ˈhʌndrəd/",
+   "us": "/ˈhʌndrəd/"
+  },
+  "syllables": "hun·dred",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /h/ đầu phải bật hơi; âm /ʌ/ ngắn như “â”: HUN-drəd.",
+   "Cụm /dr/ đọc liền, âm cuối /d/ nhẹ, không đọc thành “hăn-đờ-rết”."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "một trăm",
+    "definition": "Số 100.",
+    "pattern": "a/one hundred · số + hundred (không thêm s)",
+    "examples": [
+     {
+      "en": "There are a hundred students in the hall.",
+      "vi": "Có một trăm học sinh trong hội trường."
+     },
+     {
+      "en": "This pen costs five hundred dong.",
+      "vi": "Cái bút này giá năm trăm đồng."
+     },
+     {
+      "en": "My grandpa lived to a hundred.",
+      "vi": "Ông cố tôi sống đến một trăm tuổi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hàng trăm (hundreds)",
+    "definition": "Dạng số nhiều chỉ một số lượng rất lớn, không chính xác.",
+    "pattern": "hundreds of + N",
+    "examples": [
+     {
+      "en": "Hundreds of people came to the festival.",
+      "vi": "Hàng trăm người đến lễ hội."
+     },
+     {
+      "en": "I've told you hundreds of times!",
+      "vi": "Mẹ đã nói con hàng trăm lần rồi!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hundreds"
+   },
+   {
+    "label": "Số thứ tự",
+    "form": "hundredth",
+    "ipa": "/ˈhʌndrədθ/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hundreds of",
+    "vi": "hàng trăm",
+    "example": "Hundreds of birds flew over the field."
+   },
+   {
+    "en": "a hundred percent",
+    "vi": "một trăm phần trăm, hoàn toàn",
+    "example": "I agree a hundred percent."
+   }
+  ],
+  "usage_notes": [
+   "Sau một con số cụ thể, “hundred” không thêm “s”: “three hundred”, không nói “three hundreds”.",
+   "Tiếng Anh Anh thêm “and” sau hundred: “one hundred and twenty”; tiếng Anh Mỹ thường bỏ “and”."
+  ],
+  "related": [
+   "thousand",
+   "million",
+   "percent",
+   "century"
+  ]
+ },
+ "half": {
+  "ipa": {
+   "uk": "/hɑːf/",
+   "us": "/hæf/"
+  },
+  "syllables": "half",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “l” câm: đọc /hɑːf/ (Anh) hoặc /hæf/ (Mỹ), không đọc thành “hôn” hay “han”.",
+   "Âm /f/ cuối phải rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "một nửa",
+    "definition": "Một trong hai phần bằng nhau.",
+    "pattern": "half (of) + N · in half",
+    "examples": [
+     {
+      "en": "Half of the students are girls.",
+      "vi": "Một nửa học sinh là nữ."
+     },
+     {
+      "en": "Cut the orange in half.",
+      "vi": "Cắt quả cam làm đôi."
+     },
+     {
+      "en": "I ate half the cake.",
+      "vi": "Tôi ăn một nửa cái bánh."
+     }
+    ]
+   },
+   {
+    "pos": "determiner",
+    "vi": "nửa",
+    "definition": "Bằng một nửa số lượng hoặc thời gian.",
+    "pattern": "half an hour · half past + giờ",
+    "examples": [
+     {
+      "en": "I waited for half an hour.",
+      "vi": "Tôi đợi nửa tiếng."
+     },
+     {
+      "en": "It's half past six.",
+      "vi": "Bây giờ là sáu giờ rưỡi."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "một nửa, phần nào",
+    "definition": "Không hoàn toàn.",
+    "examples": [
+     {
+      "en": "The bottle is half empty.",
+      "vi": "Chai còn một nửa."
+     },
+     {
+      "en": "I was half asleep.",
+      "vi": "Tôi đang ngái ngủ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "halves",
+    "ipa": "/hɑːvz/"
+   },
+   {
+    "label": "Động từ",
+    "form": "halve",
+    "ipa": "/hɑːv/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "half an hour",
+    "vi": "nửa tiếng",
+    "example": "The train leaves in half an hour."
+   },
+   {
+    "en": "half past",
+    "vi": "rưỡi (giờ)",
+    "example": "Let's meet at half past seven."
+   },
+   {
+    "en": "in half",
+    "vi": "làm đôi",
+    "example": "Fold the paper in half."
+   },
+   {
+    "en": "half price",
+    "vi": "nửa giá",
+    "example": "These shoes are half price today."
+   }
+  ],
+  "usage_notes": [
+   "Nói “half an hour”, không nói “a half hour” trong tiếng Anh Anh (tiếng Mỹ thì có dùng).",
+   "Số nhiều là “halves”, không phải “halfs”."
+  ],
+  "related": [
+   "quarter",
+   "third",
+   "double",
+   "whole"
+  ]
+ },
+ "hear": {
+  "ipa": {
+   "uk": "/hɪə/",
+   "us": "/hɪr/"
+  },
+  "syllables": "hear",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /hɪə/ giống hệt “here”; âm /h/ đầu bật hơi.",
+   "Quá khứ “heard” đọc /hɜːd/, khác hẳn nguyên âm của “hear”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nghe thấy",
+    "definition": "Nhận biết âm thanh bằng tai (không chủ ý).",
+    "examples": [
+     {
+      "en": "Can you hear me?",
+      "vi": "Bạn có nghe thấy tôi không?"
+     },
+     {
+      "en": "I heard a strange noise last night.",
+      "vi": "Tối qua tôi nghe thấy một tiếng động lạ."
+     },
+     {
+      "en": "Speak louder, I can't hear you.",
+      "vi": "Nói to hơn, tôi không nghe thấy."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nghe nói, biết tin",
+    "definition": "Được người khác kể hoặc biết tin về điều gì.",
+    "pattern": "hear about/of + N · hear that + mệnh đề",
+    "examples": [
+     {
+      "en": "Did you hear about the new teacher?",
+      "vi": "Bạn đã nghe về cô giáo mới chưa?"
+     },
+     {
+      "en": "I heard that you passed the exam.",
+      "vi": "Nghe nói bạn thi đỗ rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "heard",
+    "ipa": "/hɜːd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "heard",
+    "ipa": "/hɜːd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "hearing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "hears"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hear a noise",
+    "vi": "nghe thấy tiếng động",
+    "example": "I heard a noise downstairs."
+   },
+   {
+    "en": "hear about",
+    "vi": "nghe nói về",
+    "example": "Have you heard about the festival?"
+   },
+   {
+    "en": "hear from",
+    "vi": "nhận tin từ",
+    "example": "I haven't heard from her for months."
+   }
+  ],
+  "usage_notes": [
+   "“Hear” là nghe thấy (âm thanh tự đến tai), “listen to” là chủ động lắng nghe.",
+   "Ít dùng “hear” ở thì tiếp diễn; nói “I can hear music”, không nói “I'm hearing music”."
+  ],
+  "confusables": [
+   {
+    "word": "listen",
+    "note": "chủ động lắng nghe."
+   },
+   {
+    "word": "here",
+    "note": "ở đây; phát âm giống “hear”."
+   }
+  ],
+  "related": [
+   "listen",
+   "ear",
+   "sound",
+   "hearing"
+  ]
+ },
+ "help": {
+  "ipa": {
+   "uk": "/help/",
+   "us": "/help/"
+  },
+  "syllables": "help",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /h/ đầu bật hơi, cụm cuối /lp/ đọc đủ: HELP, không đọc thành “heo” hay “hép”.",
+   "Quá khứ “helped” đọc /helpt/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "giúp, giúp đỡ",
+    "definition": "Làm cho việc của ai dễ dàng hơn.",
+    "pattern": "help sb (to) V · help sb with sth",
+    "examples": [
+     {
+      "en": "Can you help me, please?",
+      "vi": "Bạn giúp tôi được không?"
+     },
+     {
+      "en": "I help my mum cook dinner.",
+      "vi": "Tôi giúp mẹ nấu cơm tối."
+     },
+     {
+      "en": "This app helps you learn English.",
+      "vi": "Ứng dụng này giúp bạn học tiếng Anh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự giúp đỡ",
+    "definition": "Hành động giúp ai.",
+    "examples": [
+     {
+      "en": "Thank you for your help.",
+      "vi": "Cảm ơn bạn đã giúp đỡ."
+     },
+     {
+      "en": "Do you need any help?",
+      "vi": "Bạn có cần giúp gì không?"
+     }
+    ]
+   },
+   {
+    "pos": "exclamation",
+    "vi": "cứu với!",
+    "definition": "Tiếng kêu cứu khi gặp nguy hiểm.",
+    "examples": [
+     {
+      "en": "Help! I can't swim!",
+      "vi": "Cứu với! Tôi không biết bơi!"
+     },
+     {
+      "en": "Somebody shouted, “Help!”",
+      "vi": "Ai đó hét lên: “Cứu với!”"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "helped",
+    "ipa": "/helpt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "helped",
+    "ipa": "/helpt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "helping"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "helps"
+   },
+   {
+    "label": "Tính từ",
+    "form": "helpful"
+   },
+   {
+    "label": "Danh từ (người giúp)",
+    "form": "helper"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "help with",
+    "vi": "giúp việc gì",
+    "example": "Can you help me with my homework?"
+   },
+   {
+    "en": "ask for help",
+    "vi": "nhờ giúp",
+    "example": "Ask your teacher for help."
+   },
+   {
+    "en": "need help",
+    "vi": "cần giúp đỡ",
+    "example": "Call me if you need help."
+   },
+   {
+    "en": "help yourself",
+    "vi": "cứ tự nhiên (lấy đồ ăn)",
+    "example": "Help yourself to some fruit."
+   }
+  ],
+  "usage_notes": [
+   "Sau “help sb” có thể dùng V nguyên mẫu có hoặc không có “to”: “help me (to) carry”.",
+   "Không nói “help me my homework”; phải có “with”: “help me with my homework”."
+  ],
+  "synonyms": [
+   "assist",
+   "support"
+  ],
+  "related": [
+   "helpful",
+   "support",
+   "aid"
+  ]
+ },
+ "hope": {
+  "ipa": {
+   "uk": "/həʊp/",
+   "us": "/hoʊp/"
+  },
+  "syllables": "hope",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /h/ đầu bật hơi, nguyên âm đôi /əʊ/: HOHP, không đọc thành “hốp”.",
+   "Âm /p/ cuối khép môi."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "hy vọng",
+    "definition": "Mong điều gì xảy ra.",
+    "pattern": "hope (that) + mệnh đề · hope to V",
+    "examples": [
+     {
+      "en": "I hope you feel better soon.",
+      "vi": "Mong bạn sớm khỏe lại."
+     },
+     {
+      "en": "We hope to visit Japan next year.",
+      "vi": "Chúng tôi hy vọng năm sau đi Nhật."
+     },
+     {
+      "en": "I hope it doesn't rain tomorrow.",
+      "vi": "Mong là mai trời không mưa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "niềm hy vọng",
+    "definition": "Cảm giác hoặc khả năng điều tốt sẽ xảy ra.",
+    "examples": [
+     {
+      "en": "Don't lose hope.",
+      "vi": "Đừng mất hy vọng."
+     },
+     {
+      "en": "There is still hope.",
+      "vi": "Vẫn còn hy vọng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "hoped",
+    "ipa": "/həʊpt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "hoped",
+    "ipa": "/həʊpt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "hoping"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "hopes"
+   },
+   {
+    "label": "Tính từ",
+    "form": "hopeful / hopeless"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "hopefully"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "I hope so",
+    "vi": "mong là vậy",
+    "example": "“Will she come?” “I hope so.”"
+   },
+   {
+    "en": "lose hope",
+    "vi": "mất hy vọng",
+    "example": "Never lose hope."
+   },
+   {
+    "en": "hope for the best",
+    "vi": "hy vọng điều tốt đẹp nhất",
+    "example": "We can only hope for the best."
+   }
+  ],
+  "usage_notes": [
+   "Sau “hope” thường dùng thì hiện tại để nói về tương lai: “I hope you have a good time.”",
+   "Phủ định: “I hope not” (mong là không); không nói “I don't hope”."
+  ],
+  "confusables": [
+   {
+    "word": "wish",
+    "note": "ước (điều khó xảy ra hoặc không có thật)."
+   }
+  ],
+  "related": [
+   "wish",
+   "want",
+   "dream",
+   "hopeful"
+  ]
+ },
+ "hold": {
+  "ipa": {
+   "uk": "/həʊld/",
+   "us": "/hoʊld/"
+  },
+  "syllables": "hold",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /əʊ/ và cụm cuối /ld/: HOHLD, không đọc thành “hôn” hay “hô”.",
+   "Âm /h/ đầu bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "cầm, nắm, giữ",
+    "definition": "Giữ trong tay hoặc vòng tay.",
+    "examples": [
+     {
+      "en": "Hold my hand when we cross the road.",
+      "vi": "Nắm tay mẹ khi qua đường nhé."
+     },
+     {
+      "en": "She is holding a baby.",
+      "vi": "Cô ấy đang bế một em bé."
+     },
+     {
+      "en": "Can you hold my bag for a minute?",
+      "vi": "Bạn cầm giúp tôi cái túi một lát nhé?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tổ chức",
+    "definition": "Tổ chức cuộc họp, sự kiện.",
+    "examples": [
+     {
+      "en": "The school holds a festival every spring.",
+      "vi": "Trường tổ chức lễ hội mỗi mùa xuân."
+     },
+     {
+      "en": "The meeting will be held on Monday.",
+      "vi": "Cuộc họp sẽ được tổ chức vào thứ Hai."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chứa được",
+    "definition": "Có sức chứa bao nhiêu.",
+    "examples": [
+     {
+      "en": "This bottle holds one litre.",
+      "vi": "Chai này chứa được một lít."
+     },
+     {
+      "en": "The hall holds 500 people.",
+      "vi": "Hội trường chứa được 500 người."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "held",
+    "ipa": "/held/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "held",
+    "ipa": "/held/"
+   },
+   {
+    "label": "V-ing",
+    "form": "holding"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "holds"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hold hands",
+    "vi": "nắm tay nhau",
+    "example": "The couple walked along holding hands."
+   },
+   {
+    "en": "hold on",
+    "vi": "chờ chút; giữ chặt",
+    "example": "Hold on, I'll get my pen."
+   },
+   {
+    "en": "hold a meeting",
+    "vi": "tổ chức cuộc họp",
+    "example": "We hold a meeting every Friday."
+   },
+   {
+    "en": "hold your breath",
+    "vi": "nín thở",
+    "example": "Hold your breath and dive."
+   }
+  ],
+  "usage_notes": [
+   "“Hold on” trên điện thoại nghĩa là “xin chờ máy”.",
+   "Quá khứ bất quy tắc: hold → held → held."
+  ],
+  "synonyms": [
+   "grip",
+   "keep"
+  ],
+  "antonyms": [
+   "drop",
+   "release"
+  ],
+  "related": [
+   "carry",
+   "keep",
+   "grab"
+  ]
+ },
+ "hide": {
+  "ipa": {
+   "uk": "/haɪd/",
+   "us": "/haɪd/"
+  },
+  "syllables": "hide",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /aɪ/ như “hai”, kết thúc bằng /d/ rất nhẹ: HAID. Đừng bỏ âm /d/ cuối, nếu không dễ nghe thành “high”.",
+   "Quá khứ “hid” /hɪd/ có âm /ɪ/ ngắn, khác hẳn “hide”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "trốn, nấp",
+    "definition": "Đi vào chỗ không ai nhìn thấy mình.",
+    "pattern": "hide + giới từ chỉ nơi chốn (behind, under, in)",
+    "examples": [
+     {
+      "en": "The kids are hiding behind the door.",
+      "vi": "Bọn trẻ đang nấp sau cánh cửa."
+     },
+     {
+      "en": "The cat hid under the bed.",
+      "vi": "Con mèo trốn dưới gầm giường."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "giấu, cất giấu",
+    "definition": "Đặt vật gì ở chỗ người khác không tìm thấy, hoặc che giấu cảm xúc, sự thật.",
+    "pattern": "hide something (from somebody)",
+    "examples": [
+     {
+      "en": "Mum hides the candy on the top shelf.",
+      "vi": "Mẹ giấu kẹo trên kệ cao nhất."
+     },
+     {
+      "en": "He tried to hide his phone from the teacher.",
+      "vi": "Cậu ấy cố giấu điện thoại không cho cô giáo thấy."
+     },
+     {
+      "en": "She couldn't hide her smile.",
+      "vi": "Cô ấy không giấu được nụ cười."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "hid",
+    "ipa": "/hɪd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "hidden",
+    "ipa": "/ˈhɪdn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "hiding"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "hides"
+   },
+   {
+    "label": "Tính từ",
+    "form": "hidden (bị giấu, ẩn)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hide and seek",
+    "vi": "trò trốn tìm",
+    "example": "Let's play hide and seek!"
+   },
+   {
+    "en": "hide from somebody",
+    "vi": "trốn ai đó",
+    "example": "The puppy hid from the noise."
+   },
+   {
+    "en": "hide your feelings",
+    "vi": "che giấu cảm xúc",
+    "example": "He always hides his feelings."
+   },
+   {
+    "en": "hiding place",
+    "vi": "chỗ trốn, chỗ giấu",
+    "example": "This is a good hiding place."
+   }
+  ],
+  "usage_notes": [
+   "“hide” dùng được cả nội động từ (tự trốn) lẫn ngoại động từ (giấu cái gì). Muốn nói giấu khỏi ai, dùng “from”: hide it from my brother.",
+   "Bất quy tắc: hide → hid → hidden."
+  ],
+  "confusables": [
+   {
+    "word": "hid",
+    "note": "quá khứ của hide, phát âm /hɪd/."
+   },
+   {
+    "word": "high",
+    "note": "cao; nghe gần giống nếu bỏ âm /d/."
+   }
+  ],
+  "synonyms": [
+   "conceal"
+  ],
+  "antonyms": [
+   "show",
+   "find"
+  ],
+  "related": [
+   "seek",
+   "secret",
+   "cover"
+  ]
+ },
+ "hug": {
+  "ipa": {
+   "uk": "/hʌɡ/",
+   "us": "/hʌɡ/"
+  },
+  "syllables": "hug",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ʌ/ như “ă”, cuối là /ɡ/ nhẹ: HĂG. Âm /h/ đầu phải bật hơi, đừng đọc thành “ug”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "ôm",
+    "definition": "Vòng tay ôm lấy ai để thể hiện tình cảm.",
+    "examples": [
+     {
+      "en": "She hugged her mother.",
+      "vi": "Cô ấy ôm mẹ."
+     },
+     {
+      "en": "The kids hugged each other.",
+      "vi": "Bọn trẻ ôm nhau."
+     },
+     {
+      "en": "Can I hug you?",
+      "vi": "Mình ôm bạn được không?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái ôm",
+    "definition": "Một lần ôm.",
+    "examples": [
+     {
+      "en": "Give me a hug!",
+      "vi": "Ôm mình một cái nào!"
+     },
+     {
+      "en": "He gave his son a big hug.",
+      "vi": "Anh ấy ôm con trai thật chặt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hugs"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "hugged"
+   },
+   {
+    "label": "V-ing",
+    "form": "hugging"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "hugs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "give somebody a hug",
+    "vi": "ôm ai",
+    "example": "Give Grandpa a hug."
+   },
+   {
+    "en": "a big hug",
+    "vi": "cái ôm thật chặt",
+    "example": "She gave me a big hug."
+   },
+   {
+    "en": "hug each other",
+    "vi": "ôm nhau",
+    "example": "The friends hugged each other."
+   }
+  ],
+  "usage_notes": [
+   "Quá khứ và V-ing gấp đôi “g”: hugged, hugging.",
+   "“hug” thân mật, dùng cho người thân, bạn bè; “embrace” trang trọng hơn."
+  ],
+  "confusables": [
+   {
+    "word": "hook",
+    "note": "cái móc; phát âm khác."
+   }
+  ],
+  "synonyms": [
+   "embrace",
+   "cuddle"
+  ],
+  "related": [
+   "kiss",
+   "love",
+   "arm"
+  ]
+ },
+ "high": {
+  "ipa": {
+   "uk": "/haɪ/",
+   "us": "/haɪ/"
+  },
+  "syllables": "high",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“gh” câm: high đọc /haɪ/ giống “hi” (lời chào). Âm /h/ đầu phải bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "cao",
+    "definition": "Ở xa mặt đất; có độ cao lớn (núi, tường, kệ).",
+    "examples": [
+     {
+      "en": "Fansipan is a high mountain.",
+      "vi": "Fansipan là một ngọn núi cao."
+     },
+     {
+      "en": "The shelf is too high for me.",
+      "vi": "Cái kệ cao quá tôi với không tới."
+     },
+     {
+      "en": "The wall is two metres high.",
+      "vi": "Bức tường cao hai mét."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "cao (về mức độ)",
+    "definition": "Lớn hơn bình thường về giá, nhiệt độ, tốc độ, điểm số.",
+    "examples": [
+     {
+      "en": "Prices are high in Tet season.",
+      "vi": "Giá cả cao vào mùa Tết."
+     },
+     {
+      "en": "She got a high score.",
+      "vi": "Cô ấy được điểm cao."
+     },
+     {
+      "en": "He has a high fever.",
+      "vi": "Anh ấy sốt cao."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "cao, lên cao",
+    "definition": "Ở vị trí cao, lên cao.",
+    "examples": [
+     {
+      "en": "The kite flew high in the sky.",
+      "vi": "Con diều bay cao trên trời."
+     },
+     {
+      "en": "Jump as high as you can!",
+      "vi": "Nhảy cao hết mức có thể nào!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "higher"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "highest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "height (chiều cao)",
+    "ipa": "/haɪt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "high school",
+    "vi": "trường trung học",
+    "example": "My brother is in high school."
+   },
+   {
+    "en": "high price",
+    "vi": "giá cao",
+    "example": "The high price surprised me."
+   },
+   {
+    "en": "high temperature",
+    "vi": "nhiệt độ cao",
+    "example": "Expect high temperatures this week."
+   },
+   {
+    "en": "high speed",
+    "vi": "tốc độ cao",
+    "example": "The train runs at high speed."
+   }
+  ],
+  "usage_notes": [
+   "Người thì dùng “tall”, không dùng “high”: a tall boy, không nói “a high boy”.",
+   "“high” đi với giá, nhiệt độ, điểm số, tốc độ."
+  ],
+  "confusables": [
+   {
+    "word": "tall",
+    "note": "cao (người, cây, tòa nhà)."
+   },
+   {
+    "word": "hi",
+    "note": "chào; đọc giống high."
+   }
+  ],
+  "synonyms": [
+   "tall"
+  ],
+  "antonyms": [
+   "low"
+  ],
+  "related": [
+   "height",
+   "low",
+   "tall"
+  ]
+ },
+ "heavy": {
+  "ipa": {
+   "uk": "/ˈhevi/",
+   "us": "/ˈhevi/"
+  },
+  "syllables": "heav·y",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: HEV-i. “ea” đọc /e/ ngắn, không đọc “hi-vi”.",
+   "Âm /h/ đầu phải bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nặng",
+    "definition": "Có trọng lượng lớn, khó mang.",
+    "examples": [
+     {
+      "en": "This box is very heavy.",
+      "vi": "Cái hộp này nặng quá."
+     },
+     {
+      "en": "My school bag is too heavy.",
+      "vi": "Cặp sách của em nặng quá."
+     },
+     {
+      "en": "How heavy is your suitcase?",
+      "vi": "Va li của bạn nặng bao nhiêu?"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nặng, nhiều (mức độ)",
+    "definition": "Lớn hơn bình thường về lượng, mức độ.",
+    "examples": [
+     {
+      "en": "There was heavy rain last night.",
+      "vi": "Đêm qua mưa to."
+     },
+     {
+      "en": "Traffic is heavy in the morning.",
+      "vi": "Buổi sáng giao thông đông đúc."
+     },
+     {
+      "en": "He's a heavy smoker.",
+      "vi": "Anh ấy nghiện thuốc lá nặng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "heavier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "heaviest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "heavily"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "heavy rain",
+    "vi": "mưa to",
+    "example": "Heavy rain caused flooding."
+   },
+   {
+    "en": "heavy traffic",
+    "vi": "giao thông đông đúc",
+    "example": "We got stuck in heavy traffic."
+   },
+   {
+    "en": "heavy bag",
+    "vi": "túi nặng",
+    "example": "Let me carry that heavy bag."
+   },
+   {
+    "en": "heavy meal",
+    "vi": "bữa ăn no nê, khó tiêu",
+    "example": "I had a heavy meal at lunch."
+   }
+  ],
+  "usage_notes": [
+   "Mưa to là “heavy rain”, không nói “big rain” hay “strong rain”.",
+   "So sánh đổi y thành i: heavier, heaviest."
+  ],
+  "confusables": [
+   {
+    "word": "heavenly",
+    "note": "tuyệt vời, thuộc thiên đường."
+   }
+  ],
+  "antonyms": [
+   "light"
+  ],
+  "related": [
+   "weight",
+   "light",
+   "kilo"
+  ]
+ },
+ "hard": {
+  "ipa": {
+   "uk": "/hɑːd/",
+   "us": "/hɑːrd/"
+  },
+  "syllables": "hard",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /h/ đầu bật hơi, “ar” đọc /ɑː/ dài: HAAD (Anh), HAARD (Mỹ, có /r/). Âm /d/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "cứng",
+    "definition": "Rắn, không dễ ấn hay bẻ.",
+    "examples": [
+     {
+      "en": "This bed is too hard.",
+      "vi": "Cái giường này cứng quá."
+     },
+     {
+      "en": "The bread is hard.",
+      "vi": "Bánh mì cứng rồi."
+     },
+     {
+      "en": "Diamonds are very hard.",
+      "vi": "Kim cương rất cứng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "khó",
+    "definition": "Cần nhiều công sức.",
+    "pattern": "It's hard to + V",
+    "examples": [
+     {
+      "en": "The test was hard.",
+      "vi": "Bài kiểm tra khó."
+     },
+     {
+      "en": "It's hard to say goodbye.",
+      "vi": "Thật khó để nói lời tạm biệt."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "chăm chỉ, mạnh",
+    "definition": "Với nhiều cố gắng; mạnh.",
+    "examples": [
+     {
+      "en": "She studies hard.",
+      "vi": "Cô ấy học chăm chỉ."
+     },
+     {
+      "en": "It's raining hard.",
+      "vi": "Trời đang mưa to."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "harder"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "hardest"
+   },
+   {
+    "label": "Động từ",
+    "form": "harden (làm cứng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "work hard",
+    "vi": "làm việc chăm chỉ",
+    "example": "My parents work hard."
+   },
+   {
+    "en": "hard work",
+    "vi": "sự chăm chỉ, công việc vất vả",
+    "example": "Success comes from hard work."
+   },
+   {
+    "en": "hard question",
+    "vi": "câu hỏi khó",
+    "example": "That's a hard question."
+   },
+   {
+    "en": "try hard",
+    "vi": "cố gắng hết sức",
+    "example": "Try hard and you'll pass."
+   }
+  ],
+  "usage_notes": [
+   "“hard” vừa là tính từ vừa là trạng từ. “hardly” nghĩa khác hẳn: hầu như không. He hardly works = Anh ấy hầu như không làm gì.",
+   "“hard” (khó) thân mật hơn “difficult”."
+  ],
+  "confusables": [
+   {
+    "word": "hardly",
+    "note": "hầu như không."
+   },
+   {
+    "word": "heart",
+    "note": "trái tim, đọc /hɑːt/."
+   }
+  ],
+  "synonyms": [
+   "difficult",
+   "firm"
+  ],
+  "antonyms": [
+   "soft",
+   "easy"
+  ],
+  "related": [
+   "difficult",
+   "soft",
+   "hardly"
+  ]
+ },
+ "huge": {
+  "ipa": {
+   "uk": "/hjuːdʒ/",
+   "us": "/hjuːdʒ/"
+  },
+  "syllables": "huge",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /hjuːdʒ/: có âm /j/ nhẹ sau /h/ (“hiu”), cuối /dʒ/. Đừng đọc “hu-gơ” hay “húc”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "khổng lồ, to đùng",
+    "definition": "Rất to, rất lớn.",
+    "examples": [
+     {
+      "en": "They live in a huge house.",
+      "vi": "Họ sống trong một ngôi nhà to đùng."
+     },
+     {
+      "en": "An elephant is a huge animal.",
+      "vi": "Voi là một loài vật khổng lồ."
+     },
+     {
+      "en": "Son Doong is a huge cave.",
+      "vi": "Sơn Đoòng là một hang động khổng lồ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "rất lớn (mức độ)",
+    "definition": "Rất nhiều, rất quan trọng.",
+    "examples": [
+     {
+      "en": "The concert was a huge success.",
+      "vi": "Buổi hòa nhạc thành công rực rỡ."
+     },
+     {
+      "en": "That's a huge mistake.",
+      "vi": "Đó là một sai lầm rất lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "huger (ít dùng)"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "hugely (vô cùng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "huge amount",
+    "vi": "lượng rất lớn",
+    "example": "He spent a huge amount of money."
+   },
+   {
+    "en": "huge success",
+    "vi": "thành công lớn",
+    "example": "The film was a huge success."
+   },
+   {
+    "en": "huge crowd",
+    "vi": "đám đông khổng lồ",
+    "example": "A huge crowd watched the fireworks."
+   }
+  ],
+  "usage_notes": [
+   "“huge” đã mang nghĩa rất to, nên không dùng “very huge”; có thể nói “absolutely huge”.",
+   "Thường không dùng so sánh “huger”; nói “bigger” thay thế."
+  ],
+  "confusables": [
+   {
+    "word": "hug",
+    "note": "ôm, đọc /hʌɡ/."
+   }
+  ],
+  "synonyms": [
+   "enormous",
+   "giant",
+   "massive"
+  ],
+  "antonyms": [
+   "tiny"
+  ],
+  "related": [
+   "big",
+   "giant",
+   "enormous"
+  ]
+ },
+ "hour": {
+  "ipa": {
+   "uk": "/ˈaʊə/",
+   "us": "/ˈaʊər/"
+  },
+  "syllables": "hour",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “h” câm: hour đọc /ˈaʊə/ như “ao-ơ”, giống “our”.",
+   "Vì “h” câm nên dùng “an”: an hour."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giờ, tiếng đồng hồ",
+    "definition": "Khoảng thời gian 60 phút.",
+    "examples": [
+     {
+      "en": "I sleep eight hours a night.",
+      "vi": "Tôi ngủ tám tiếng mỗi đêm."
+     },
+     {
+      "en": "The bus to Hai Phong takes two hours.",
+      "vi": "Xe đi Hải Phòng mất hai tiếng."
+     },
+     {
+      "en": "I'll be back in an hour.",
+      "vi": "Một tiếng nữa tôi quay lại."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giờ (làm việc, mở cửa)",
+    "definition": "Khoảng thời gian dành cho việc gì.",
+    "examples": [
+     {
+      "en": "What are your opening hours?",
+      "vi": "Cửa hàng mở cửa giờ nào?"
+     },
+     {
+      "en": "I work long hours.",
+      "vi": "Tôi làm việc nhiều giờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hours"
+   },
+   {
+    "label": "Tính từ/Trạng từ",
+    "form": "hourly (hằng giờ)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "an hour",
+    "vi": "một tiếng",
+    "example": "It takes an hour to get there."
+   },
+   {
+    "en": "half an hour",
+    "vi": "nửa tiếng",
+    "example": "Wait half an hour."
+   },
+   {
+    "en": "rush hour",
+    "vi": "giờ cao điểm",
+    "example": "Traffic is terrible at rush hour."
+   },
+   {
+    "en": "for hours",
+    "vi": "hàng giờ liền",
+    "example": "We talked for hours."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “an hour” chứ không phải “a hour” vì âm đầu là nguyên âm.",
+   "“hour” là khoảng 60 phút; giờ trên đồng hồ dùng “o'clock” hoặc “time”: What time is it?"
+  ],
+  "confusables": [
+   {
+    "word": "our",
+    "note": "của chúng tôi; đọc giống hour."
+   },
+   {
+    "word": "o'clock",
+    "note": "giờ đúng."
+   }
+  ],
+  "related": [
+   "minute",
+   "time",
+   "o'clock",
+   "clock"
+  ]
+ },
+ "head": {
+  "ipa": {
+   "uk": "/hed/",
+   "us": "/hed/"
+  },
+  "syllables": "head",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ea” ở đây đọc /e/ ngắn, không đọc /iː/: HED, không phải “hít”.",
+   "Âm /d/ cuối phải nghe được, nếu bỏ sẽ thành “he”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đầu",
+    "definition": "Phần trên cùng của cơ thể, có mắt, mũi, miệng và não.",
+    "examples": [
+     {
+      "en": "He hit his head on the door.",
+      "vi": "Anh ấy đập đầu vào cửa."
+     },
+     {
+      "en": "Wear a helmet to protect your head.",
+      "vi": "Hãy đội mũ bảo hiểm để bảo vệ đầu."
+     },
+     {
+      "en": "She shook her head and said no.",
+      "vi": "Cô ấy lắc đầu và nói không."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đi về phía, hướng tới",
+    "definition": "Di chuyển về một nơi nào đó.",
+    "pattern": "head for/to + nơi chốn",
+    "examples": [
+     {
+      "en": "We're heading home now.",
+      "vi": "Giờ chúng tôi đang về nhà."
+     },
+     {
+      "en": "Where are you heading?",
+      "vi": "Bạn đang đi đâu đấy?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người đứng đầu, trưởng",
+    "definition": "Người lãnh đạo một tổ chức, bộ phận hay trường học.",
+    "examples": [
+     {
+      "en": "She is the head of the marketing team.",
+      "vi": "Chị ấy là trưởng nhóm marketing."
+     },
+     {
+      "en": "The head teacher gave a speech.",
+      "vi": "Thầy hiệu trưởng phát biểu."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đứng đầu, dẫn đầu; đánh đầu (bóng)",
+    "definition": "Lãnh đạo một nhóm; hoặc dùng đầu chạm bóng.",
+    "examples": [
+     {
+      "en": "Mr Nam heads the sales department.",
+      "vi": "Anh Nam đứng đầu phòng kinh doanh."
+     },
+     {
+      "en": "He headed the ball into the goal.",
+      "vi": "Anh ấy đánh đầu đưa bóng vào lưới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "heads"
+   },
+   {
+    "label": "V-ing",
+    "form": "heading"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "headed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "shake your head",
+    "vi": "lắc đầu"
+   },
+   {
+    "en": "nod your head",
+    "vi": "gật đầu",
+    "example": "He nodded his head in agreement."
+   },
+   {
+    "en": "head of department",
+    "vi": "trưởng phòng/khoa"
+   },
+   {
+    "en": "head for",
+    "vi": "hướng tới, đi về",
+    "example": "Let's head for the beach."
+   },
+   {
+    "en": "from head to toe",
+    "vi": "từ đầu đến chân",
+    "example": "He was wet from head to toe."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "keep your head",
+    "vi": "giữ bình tĩnh",
+    "example": "Try to keep your head in an emergency."
+   },
+   {
+    "en": "over my head",
+    "vi": "quá khó hiểu đối với tôi",
+    "example": "The lecture went over my head."
+   }
+  ],
+  "usage_notes": [
+   "Lắc đầu là “shake your head”, gật đầu là “nod”; tiếng Anh thường dùng tính từ sở hữu (my/your/her head).",
+   "“Head” làm động từ rất hay gặp trong văn nói: I'm heading out = Tôi ra ngoài đây."
+  ],
+  "related": [
+   "hair",
+   "face",
+   "brain",
+   "headache",
+   "body"
+  ]
+ },
+ "hair": {
+  "ipa": {
+   "uk": "/heə/",
+   "us": "/her/"
+  },
+  "syllables": "hair",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eə/ (Anh) như “e-ơ”; giọng Mỹ đọc /er/ có cong lưỡi.",
+   "Đọc giống hệt “hare” (con thỏ rừng); chữ “h” đầu phải bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tóc",
+    "definition": "Những sợi mọc trên đầu người.",
+    "examples": [
+     {
+      "en": "She has long black hair.",
+      "vi": "Cô ấy có mái tóc đen dài."
+     },
+     {
+      "en": "I need to get my hair cut.",
+      "vi": "Tôi cần đi cắt tóc."
+     },
+     {
+      "en": "Dry your hair before you go to bed.",
+      "vi": "Sấy khô tóc trước khi đi ngủ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lông, sợi lông",
+    "definition": "Sợi lông trên người hoặc trên con vật; một sợi tóc.",
+    "examples": [
+     {
+      "en": "There's a hair in my soup!",
+      "vi": "Có một sợi tóc trong bát canh của tôi!"
+     },
+     {
+      "en": "My shirt is covered in cat hair.",
+      "vi": "Áo tôi dính đầy lông mèo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều (sợi tóc)",
+    "form": "hairs"
+   },
+   {
+    "label": "Tính từ",
+    "form": "hairy"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "long/short hair",
+    "vi": "tóc dài/ngắn"
+   },
+   {
+    "en": "brush/comb your hair",
+    "vi": "chải tóc",
+    "example": "Brush your hair before school."
+   },
+   {
+    "en": "wash your hair",
+    "vi": "gội đầu",
+    "example": "I wash my hair every evening."
+   },
+   {
+    "en": "get a haircut",
+    "vi": "đi cắt tóc",
+    "example": "He got a haircut yesterday."
+   },
+   {
+    "en": "dye your hair",
+    "vi": "nhuộm tóc"
+   }
+  ],
+  "usage_notes": [
+   "Nói về cả mái tóc thì “hair” không đếm được: “Her hair is long”, không nói “Her hairs are long”.",
+   "Chỉ dùng “a hair/hairs” khi nói về từng sợi tóc riêng lẻ.",
+   "“Gội đầu” trong tiếng Anh là “wash your hair”, không phải “wash your head”."
+  ],
+  "confusables": [
+   {
+    "word": "hare",
+    "note": "con thỏ rừng; đọc giống “hair”."
+   },
+   {
+    "word": "air",
+    "note": "không khí; không có âm /h/."
+   }
+  ],
+  "related": [
+   "head",
+   "haircut",
+   "barber",
+   "comb"
+  ]
+ },
+ "hand": {
+  "ipa": {
+   "uk": "/hænd/",
+   "us": "/hænd/"
+  },
+  "syllables": "hand",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /æ/ mở miệng rộng, giữa “a” và “e”: HÆND. Không đọc “hen” hay “han”.",
+   "Giữ đủ cụm cuối /nd/; nếu bỏ /d/ người nghe dễ hiểu nhầm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bàn tay",
+    "definition": "Phần ở cuối cánh tay, có năm ngón.",
+    "examples": [
+     {
+      "en": "Wash your hands before eating.",
+      "vi": "Rửa tay trước khi ăn."
+     },
+     {
+      "en": "Raise your hand if you have a question.",
+      "vi": "Giơ tay nếu bạn có câu hỏi."
+     },
+     {
+      "en": "She held her son's hand.",
+      "vi": "Cô ấy nắm tay con trai."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự giúp đỡ",
+    "definition": "Sự giúp một tay với việc gì đó.",
+    "pattern": "give somebody a hand (with something)",
+    "examples": [
+     {
+      "en": "Can you give me a hand with these boxes?",
+      "vi": "Bạn giúp tôi một tay với mấy cái thùng này được không?"
+     },
+     {
+      "en": "Do you need a hand?",
+      "vi": "Bạn có cần giúp không?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đưa, trao",
+    "definition": "Đưa vật gì cho người khác bằng tay.",
+    "pattern": "hand somebody something · hand in",
+    "examples": [
+     {
+      "en": "Please hand me the scissors.",
+      "vi": "Làm ơn đưa tôi cái kéo."
+     },
+     {
+      "en": "Hand in your homework on Friday.",
+      "vi": "Nộp bài tập về nhà vào thứ Sáu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kim (đồng hồ)",
+    "definition": "Que chỉ giờ hoặc phút trên mặt đồng hồ.",
+    "examples": [
+     {
+      "en": "The minute hand is broken.",
+      "vi": "Kim phút bị hỏng rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hands"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "handed"
+   },
+   {
+    "label": "Tính từ",
+    "form": "handy"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wash your hands",
+    "vi": "rửa tay"
+   },
+   {
+    "en": "shake hands",
+    "vi": "bắt tay",
+    "example": "They shook hands after the meeting."
+   },
+   {
+    "en": "give somebody a hand",
+    "vi": "giúp ai một tay"
+   },
+   {
+    "en": "hand in",
+    "vi": "nộp (bài)",
+    "example": "Hand in your test now."
+   },
+   {
+    "en": "on the other hand",
+    "vi": "mặt khác",
+    "example": "The city is noisy. On the other hand, it's exciting."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "hand in hand",
+    "vi": "tay trong tay",
+    "example": "The couple walked hand in hand."
+   }
+  ],
+  "usage_notes": [
+   "“Tay” trong tiếng Việt có thể là “hand” (bàn tay) hoặc “arm” (cánh tay); cầm, nắm, rửa tay thường là “hand”.",
+   "“Give me a hand” rất tự nhiên khi nhờ giúp; không hiểu theo nghĩa đen."
+  ],
+  "related": [
+   "arm",
+   "finger",
+   "thumb",
+   "body"
+  ]
+ },
+ "heart": {
+  "ipa": {
+   "uk": "/hɑːt/",
+   "us": "/hɑːrt/"
+  },
+  "syllables": "heart",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ea” ở đây đọc /ɑː/ dài như trong “car”: HAAT. Không đọc /iː/ như “heat” hay /ɜː/ như “hurt”.",
+   "Giọng Mỹ có /r/: HAART."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tim, trái tim",
+    "definition": "Cơ quan trong ngực bơm máu đi khắp cơ thể.",
+    "examples": [
+     {
+      "en": "My heart was beating fast.",
+      "vi": "Tim tôi đập nhanh."
+     },
+     {
+      "en": "Exercise keeps your heart healthy.",
+      "vi": "Tập thể dục giúp tim khỏe."
+     },
+     {
+      "en": "My grandfather has heart disease.",
+      "vi": "Ông tôi bị bệnh tim."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tấm lòng, tình cảm",
+    "definition": "Nơi được coi là chứa cảm xúc, tình yêu, lòng tốt.",
+    "examples": [
+     {
+      "en": "She has a kind heart.",
+      "vi": "Cô ấy có tấm lòng nhân hậu."
+     },
+     {
+      "en": "Thank you from the bottom of my heart.",
+      "vi": "Cảm ơn bạn từ tận đáy lòng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trung tâm, phần cốt lõi",
+    "definition": "Phần ở giữa hoặc quan trọng nhất của một nơi, một vấn đề.",
+    "examples": [
+     {
+      "en": "The hotel is in the heart of Hanoi.",
+      "vi": "Khách sạn nằm ở trung tâm Hà Nội."
+     },
+     {
+      "en": "Let's get to the heart of the problem.",
+      "vi": "Hãy đi vào cốt lõi của vấn đề."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hình trái tim; cơ (lá bài)",
+    "definition": "Hình biểu tượng trái tim, hoặc chất cơ trong bộ bài.",
+    "examples": [
+     {
+      "en": "She drew a heart on the card.",
+      "vi": "Cô ấy vẽ một trái tim lên tấm thiệp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hearts"
+   },
+   {
+    "label": "Tính từ",
+    "form": "hearty"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "heart attack",
+    "vi": "cơn đau tim, nhồi máu cơ tim",
+    "example": "He had a heart attack last year."
+   },
+   {
+    "en": "heart disease",
+    "vi": "bệnh tim"
+   },
+   {
+    "en": "learn by heart",
+    "vi": "học thuộc lòng",
+    "example": "Learn these words by heart."
+   },
+   {
+    "en": "broken heart",
+    "vi": "trái tim tan vỡ"
+   },
+   {
+    "en": "kind heart",
+    "vi": "tấm lòng tốt"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "by heart",
+    "vi": "thuộc lòng",
+    "example": "I know this song by heart."
+   },
+   {
+    "en": "break somebody's heart",
+    "vi": "làm ai đau lòng"
+   }
+  ],
+  "usage_notes": [
+   "“Học thuộc lòng” là “learn by heart”, cụm rất hữu ích cho học sinh.",
+   "Tiếng Việt hay dùng “lòng”, “bụng” cho cảm xúc; tiếng Anh dùng “heart”."
+  ],
+  "confusables": [
+   {
+    "word": "hurt",
+    "note": "đau; đọc /hɜːt/, khác nguyên âm."
+   },
+   {
+    "word": "heat",
+    "note": "hơi nóng; đọc /hiːt/."
+   }
+  ],
+  "related": [
+   "blood",
+   "chest",
+   "love",
+   "body"
+  ]
+ },
+ "health": {
+  "ipa": {
+   "uk": "/helθ/",
+   "us": "/helθ/"
+  },
+  "syllables": "health",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“ea” đọc /e/ ngắn: HELTH. Cụm cuối /lθ/: lưỡi chạm lợi cho /l/ rồi đưa ra giữa răng cho /θ/.",
+   "Đừng bỏ /l/ hay đọc /θ/ thành /t/ (“het”)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sức khỏe",
+    "definition": "Tình trạng cơ thể và tinh thần của một người.",
+    "examples": [
+     {
+      "en": "Smoking is bad for your health.",
+      "vi": "Hút thuốc có hại cho sức khỏe."
+     },
+     {
+      "en": "My grandmother is in good health.",
+      "vi": "Bà tôi vẫn khỏe mạnh."
+     },
+     {
+      "en": "Health is more important than money.",
+      "vi": "Sức khỏe quan trọng hơn tiền bạc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "y tế",
+    "definition": "Lĩnh vực chăm sóc sức khỏe, khám chữa bệnh.",
+    "examples": [
+     {
+      "en": "She works in public health.",
+      "vi": "Chị ấy làm trong ngành y tế công cộng."
+     },
+     {
+      "en": "The Ministry of Health gave new advice.",
+      "vi": "Bộ Y tế đưa ra khuyến cáo mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "healthy"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "healthily"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "good/poor health",
+    "vi": "sức khỏe tốt/kém"
+   },
+   {
+    "en": "mental health",
+    "vi": "sức khỏe tinh thần",
+    "example": "Mental health is just as important."
+   },
+   {
+    "en": "health insurance",
+    "vi": "bảo hiểm y tế",
+    "example": "Do you have health insurance?"
+   },
+   {
+    "en": "health care",
+    "vi": "chăm sóc sức khỏe, y tế"
+   },
+   {
+    "en": "health check",
+    "vi": "khám sức khỏe"
+   }
+  ],
+  "usage_notes": [
+   "“health” không đếm được: nói “good health”, không nói “a good health”.",
+   "Đừng dùng “health” như tính từ: “a healthy person”, không phải “a health person”."
+  ],
+  "related": [
+   "healthy",
+   "sick",
+   "doctor",
+   "medicine",
+   "exercise"
+  ]
+ },
+ "healthy": {
+  "ipa": {
+   "uk": "/ˈhelθi/",
+   "us": "/ˈhelθi/"
+  },
+  "syllables": "heal·thy",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: HEL-thi. Giữ cả /l/ và /θ/, tránh đọc “hen-ti”.",
+   "“ea” là /e/ ngắn như trong “health”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "khỏe mạnh",
+    "definition": "Có sức khỏe tốt, không ốm đau.",
+    "examples": [
+     {
+      "en": "My baby is happy and healthy.",
+      "vi": "Em bé nhà tôi vui vẻ và khỏe mạnh."
+     },
+     {
+      "en": "You look very healthy.",
+      "vi": "Trông bạn rất khỏe."
+     },
+     {
+      "en": "Healthy teeth are white and strong.",
+      "vi": "Răng khỏe thì trắng và chắc."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lành mạnh, tốt cho sức khỏe",
+    "definition": "Giúp cơ thể khỏe; có lợi.",
+    "examples": [
+     {
+      "en": "Vegetables are healthy food.",
+      "vi": "Rau là thực phẩm lành mạnh."
+     },
+     {
+      "en": "Try to keep a healthy lifestyle.",
+      "vi": "Hãy cố giữ lối sống lành mạnh."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tốt, vững mạnh",
+    "definition": "Ở tình trạng tốt, phát triển ổn định (kinh tế, mối quan hệ…).",
+    "examples": [
+     {
+      "en": "They have a healthy relationship.",
+      "vi": "Họ có một mối quan hệ lành mạnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "healthier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "healthiest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "healthily"
+   },
+   {
+    "label": "Danh từ",
+    "form": "health"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "healthy food",
+    "vi": "đồ ăn lành mạnh"
+   },
+   {
+    "en": "healthy diet",
+    "vi": "chế độ ăn lành mạnh",
+    "example": "A healthy diet includes lots of fruit."
+   },
+   {
+    "en": "healthy lifestyle",
+    "vi": "lối sống lành mạnh"
+   },
+   {
+    "en": "stay healthy",
+    "vi": "giữ sức khỏe",
+    "example": "Walk every day to stay healthy."
+   },
+   {
+    "en": "healthy eating",
+    "vi": "ăn uống lành mạnh"
+   }
+  ],
+  "usage_notes": [
+   "“healthy” dùng cho cả người (khỏe mạnh) và đồ ăn, thói quen (lành mạnh).",
+   "So sánh hơn là “healthier”, không nói “more healthy” trong văn chuẩn."
+  ],
+  "synonyms": [
+   "fit",
+   "well"
+  ],
+  "antonyms": [
+   "unhealthy",
+   "sick"
+  ],
+  "related": [
+   "health",
+   "exercise",
+   "diet"
+  ]
+ },
+ "hurt": {
+  "ipa": {
+   "uk": "/hɜːt/",
+   "us": "/hɜːrt/"
+  },
+  "syllables": "hurt",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm /ɜː/ dài như “ơ” kéo, môi không tròn: HƠƠT. Không đọc “hớt” ngắn hay “hút”.",
+   "Giọng Mỹ có /r/ cong lưỡi: /hɜːrt/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đau",
+    "definition": "(Bộ phận cơ thể) bị đau.",
+    "examples": [
+     {
+      "en": "My head hurts.",
+      "vi": "Tôi đau đầu."
+     },
+     {
+      "en": "Does it hurt when I press here?",
+      "vi": "Tôi ấn vào đây có đau không?"
+     },
+     {
+      "en": "My legs hurt after the run.",
+      "vi": "Chạy xong chân tôi đau nhức."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm đau, làm bị thương",
+    "definition": "Gây đau hoặc thương tích cho ai, cho mình.",
+    "examples": [
+     {
+      "en": "I hurt my hand playing football.",
+      "vi": "Tôi bị đau tay khi đá bóng."
+     },
+     {
+      "en": "Be careful! You'll hurt yourself.",
+      "vi": "Cẩn thận! Con sẽ bị đau đấy."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm tổn thương (tình cảm)",
+    "definition": "Làm ai buồn, tổn thương về tinh thần.",
+    "pattern": "hurt somebody's feelings",
+    "examples": [
+     {
+      "en": "Your words really hurt me.",
+      "vi": "Lời bạn nói làm tôi rất tổn thương."
+     },
+     {
+      "en": "I didn't mean to hurt your feelings.",
+      "vi": "Tôi không cố ý làm bạn buồn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "bị thương; bị tổn thương",
+    "definition": "Bị đau, bị thương hoặc buồn lòng.",
+    "examples": [
+     {
+      "en": "Was anyone hurt in the accident?",
+      "vi": "Có ai bị thương trong vụ tai nạn không?"
+     },
+     {
+      "en": "She felt hurt when he forgot her birthday.",
+      "vi": "Cô ấy thấy buồn khi anh ấy quên sinh nhật cô."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "hurt"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "hurt"
+   },
+   {
+    "label": "V-ing",
+    "form": "hurting"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "hurts"
+   },
+   {
+    "label": "Tính từ",
+    "form": "hurtful"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hurt yourself",
+    "vi": "tự làm mình đau"
+   },
+   {
+    "en": "get hurt",
+    "vi": "bị thương",
+    "example": "Nobody got hurt."
+   },
+   {
+    "en": "badly hurt",
+    "vi": "bị thương nặng"
+   },
+   {
+    "en": "hurt somebody's feelings",
+    "vi": "làm ai tổn thương"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "It doesn't hurt to ask.",
+    "vi": "Hỏi thử cũng chẳng mất gì."
+   }
+  ],
+  "usage_notes": [
+   "Động từ bất quy tắc nhưng 3 dạng giống nhau: hurt – hurt – hurt.",
+   "“My leg hurts” (chân tôi đau) và “I hurt my leg” (tôi làm đau chân) đều đúng nhưng cấu trúc khác nhau."
+  ],
+  "confusables": [
+   {
+    "word": "heart",
+    "note": "trái tim; /hɑːt/."
+   },
+   {
+    "word": "pain",
+    "note": "danh từ: cơn đau."
+   }
+  ],
+  "related": [
+   "pain",
+   "injure",
+   "ache",
+   "sore"
+  ]
+ },
+ "headache": {
+  "ipa": {
+   "uk": "/ˈhedeɪk/",
+   "us": "/ˈhedeɪk/"
+  },
+  "syllables": "head·ache",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“ache” đọc /eɪk/ (ÂYK), chữ “ch” đọc /k/ chứ không phải /tʃ/: HED-âyk.",
+   "Nhấn âm đầu “HEAD”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chứng đau đầu",
+    "definition": "Cơn đau ở trong đầu.",
+    "examples": [
+     {
+      "en": "I have a headache.",
+      "vi": "Tôi bị đau đầu."
+     },
+     {
+      "en": "Too much screen time gives me a headache.",
+      "vi": "Nhìn màn hình nhiều quá làm tôi đau đầu."
+     },
+     {
+      "en": "Take a rest if your headache gets worse.",
+      "vi": "Nếu đau đầu nặng hơn thì nghỉ ngơi đi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chuyện đau đầu, rắc rối",
+    "definition": "Vấn đề gây phiền phức, khó giải quyết.",
+    "examples": [
+     {
+      "en": "Traffic jams are a big headache in Hanoi.",
+      "vi": "Tắc đường là chuyện đau đầu ở Hà Nội."
+     },
+     {
+      "en": "This project is a real headache.",
+      "vi": "Dự án này thật nhức đầu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "headaches"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have/get a headache",
+    "vi": "bị đau đầu",
+    "example": "I often get headaches."
+   },
+   {
+    "en": "a bad/terrible headache",
+    "vi": "đau đầu dữ dội"
+   },
+   {
+    "en": "a splitting headache",
+    "vi": "đau như búa bổ"
+   },
+   {
+    "en": "give somebody a headache",
+    "vi": "làm ai đau đầu"
+   }
+  ],
+  "usage_notes": [
+   "Nhớ có mạo từ: “I have a headache”, không nói “I have headache”.",
+   "Các từ đau tương tự: toothache, stomachache, backache, earache."
+  ],
+  "synonyms": [
+   "migraine"
+  ],
+  "related": [
+   "head",
+   "pain",
+   "fever",
+   "medicine",
+   "toothache"
+  ]
+ },
+ "happy": {
+  "ipa": {
+   "uk": "/ˈhæpi/",
+   "us": "/ˈhæpi/"
+  },
+  "syllables": "hap·py",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: HÆ-pi. Âm /æ/ mở miệng rộng, giữa “a” và “e”.",
+   "Âm /h/ đầu phải bật hơi; đừng đọc thành “áp-pi”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "vui, hạnh phúc",
+    "definition": "Cảm thấy vui vẻ, hài lòng.",
+    "examples": [
+     {
+      "en": "I'm so happy to see you.",
+      "vi": "Gặp bạn mình vui quá."
+     },
+     {
+      "en": "They look very happy together.",
+      "vi": "Họ trông rất hạnh phúc bên nhau."
+     },
+     {
+      "en": "She had a happy childhood.",
+      "vi": "Cô ấy có tuổi thơ hạnh phúc."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "hài lòng, sẵn lòng",
+    "definition": "Hài lòng với điều gì; sẵn sàng làm gì.",
+    "pattern": "be happy with something · be happy to do something",
+    "examples": [
+     {
+      "en": "Are you happy with your new phone?",
+      "vi": "Bạn có hài lòng với điện thoại mới không?"
+     },
+     {
+      "en": "I'm happy to help.",
+      "vi": "Tôi sẵn lòng giúp."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chúc mừng (trong lời chúc)",
+    "definition": "Dùng trong lời chúc dịp đặc biệt.",
+    "examples": [
+     {
+      "en": "Happy birthday, Mai!",
+      "vi": "Chúc mừng sinh nhật Mai!"
+     },
+     {
+      "en": "Happy New Year!",
+      "vi": "Chúc mừng năm mới!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "happier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "happiest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "happiness"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "happily"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "unhappy"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "happy birthday",
+    "vi": "chúc mừng sinh nhật"
+   },
+   {
+    "en": "happy ending",
+    "vi": "kết thúc có hậu",
+    "example": "I like films with happy endings."
+   },
+   {
+    "en": "happy with",
+    "vi": "hài lòng với"
+   },
+   {
+    "en": "make somebody happy",
+    "vi": "làm ai vui",
+    "example": "Your gift made her happy."
+   }
+  ],
+  "usage_notes": [
+   "“happy” vừa là “vui” vừa là “hài lòng”: I'm not happy with the service = Tôi không hài lòng với dịch vụ.",
+   "So sánh hơn đổi “y” thành “i”: happier, không nói “more happy”."
+  ],
+  "synonyms": [
+   "glad",
+   "pleased",
+   "cheerful"
+  ],
+  "antonyms": [
+   "sad",
+   "unhappy"
+  ],
+  "related": [
+   "smile",
+   "laugh",
+   "excited",
+   "happiness"
+  ]
+ },
+ "hungry": {
+  "ipa": {
+   "uk": "/ˈhʌŋɡri/",
+   "us": "/ˈhʌŋɡri/"
+  },
+  "syllables": "hun·gry",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: HĂNG-gri. Âm /ʌ/ như “ă”, rồi /ŋɡ/: “ng” và bật nhẹ /ɡ/.",
+   "Đừng nhầm với “angry” /ˈæŋɡri/ (tức giận): khác âm đầu /h/ và nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đói",
+    "definition": "Cảm thấy cần ăn.",
+    "examples": [
+     {
+      "en": "I'm hungry. What's for dinner?",
+      "vi": "Con đói rồi. Tối nay ăn gì ạ?"
+     },
+     {
+      "en": "The kids are always hungry after school.",
+      "vi": "Tan học là bọn trẻ đói meo."
+     },
+     {
+      "en": "I skipped breakfast, so I'm really hungry.",
+      "vi": "Tôi bỏ bữa sáng nên giờ đói lắm."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "khao khát",
+    "definition": "Rất muốn có điều gì (thành công, kiến thức…).",
+    "pattern": "hungry for something",
+    "examples": [
+     {
+      "en": "The young team is hungry for success.",
+      "vi": "Đội trẻ khao khát thành công."
+     },
+     {
+      "en": "She is hungry for knowledge.",
+      "vi": "Cô ấy ham học hỏi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "hungrier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "hungriest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "hunger"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "feel/get hungry",
+    "vi": "thấy/bắt đầu đói",
+    "example": "I get hungry around 11."
+   },
+   {
+    "en": "very/so hungry",
+    "vi": "rất đói"
+   },
+   {
+    "en": "go hungry",
+    "vi": "chịu đói",
+    "example": "No child should go hungry."
+   },
+   {
+    "en": "hungry for",
+    "vi": "khao khát"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "I could eat a horse",
+    "vi": "đói muốn xỉu (cách nói vui)",
+    "example": "I'm so hungry I could eat a horse."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “be hungry”, không nói “I hungry” hay “I have hungry”.",
+   "“starving” mạnh hơn “hungry”, văn nói hay dùng: I'm starving!"
+  ],
+  "confusables": [
+   {
+    "word": "angry",
+    "note": "tức giận; đọc gần giống."
+   }
+  ],
+  "synonyms": [
+   "starving"
+  ],
+  "antonyms": [
+   "full"
+  ],
+  "related": [
+   "thirsty",
+   "eat",
+   "food",
+   "meal"
+  ]
+ },
+ "honest": {
+  "ipa": {
+   "uk": "/ˈɒnɪst/",
+   "us": "/ˈɑːnɪst/"
+  },
+  "syllables": "hon·est",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “h” câm: đọc O-nist (Anh) / AA-nist (Mỹ). Vì vậy dùng “an”: an honest man.",
+   "Nhấn âm đầu; cụm /st/ cuối đọc đủ."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "trung thực, thật thà",
+    "definition": "Không nói dối, không gian lận.",
+    "pattern": "be honest with somebody",
+    "examples": [
+     {
+      "en": "He is an honest man.",
+      "vi": "Ông ấy là người thật thà."
+     },
+     {
+      "en": "Please be honest with me.",
+      "vi": "Hãy thành thật với tôi."
+     },
+     {
+      "en": "An honest taxi driver returned my wallet.",
+      "vi": "Một tài xế taxi trung thực đã trả lại ví cho tôi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thẳng thắn, thật lòng",
+    "definition": "Nói ra suy nghĩ thật của mình.",
+    "pattern": "to be honest, …",
+    "examples": [
+     {
+      "en": "To be honest, I don't like this dress.",
+      "vi": "Nói thật, tôi không thích cái váy này."
+     },
+     {
+      "en": "Give me your honest opinion.",
+      "vi": "Cho tôi ý kiến thật lòng của bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "honestly"
+   },
+   {
+    "label": "Danh từ",
+    "form": "honesty"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "dishonest"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "to be honest",
+    "vi": "nói thật là",
+    "example": "To be honest, I forgot."
+   },
+   {
+    "en": "honest with",
+    "vi": "thành thật với"
+   },
+   {
+    "en": "honest opinion/answer",
+    "vi": "ý kiến/câu trả lời thật lòng"
+   },
+   {
+    "en": "honest mistake",
+    "vi": "lỗi vô ý"
+   }
+  ],
+  "usage_notes": [
+   "Vì “h” câm nên dùng “an honest”, không phải “a honest”. Tương tự: hour, honour.",
+   "“To be honest” / “Honestly” là cụm rất hay mở đầu câu trong văn nói."
+  ],
+  "synonyms": [
+   "truthful",
+   "sincere"
+  ],
+  "antonyms": [
+   "dishonest"
+  ],
+  "related": [
+   "honesty",
+   "truth",
+   "lie",
+   "trust"
+  ]
+ },
+ "hard-working": {
+  "ipa": {
+   "uk": "/ˌhɑːd ˈwɜːkɪŋ/",
+   "us": "/ˌhɑːrd ˈwɜːrkɪŋ/"
+  },
+  "syllables": "hard-work·ing",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn mạnh “WORK”: haad-WƠƠ-king. “work” có /ɜː/ (ơ dài), không đọc “uốc”.",
+   "Âm /d/ cuối “hard” thường nuốt khi nói nhanh."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "chăm chỉ, cần cù",
+    "definition": "Làm việc hoặc học tập nhiều và nghiêm túc.",
+    "examples": [
+     {
+      "en": "She is a hard-working student.",
+      "vi": "Cô ấy là học sinh chăm chỉ."
+     },
+     {
+      "en": "Vietnamese farmers are very hard-working.",
+      "vi": "Nông dân Việt Nam rất cần cù."
+     },
+     {
+      "en": "My dad is the most hard-working person I know.",
+      "vi": "Bố tôi là người chăm chỉ nhất mà tôi biết."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hard-working student/staff",
+    "vi": "học sinh/nhân viên chăm chỉ"
+   },
+   {
+    "en": "honest and hard-working",
+    "vi": "thật thà và chăm chỉ"
+   },
+   {
+    "en": "work hard",
+    "vi": "làm việc chăm chỉ",
+    "example": "You must work hard to pass."
+   }
+  ],
+  "usage_notes": [
+   "Có thể viết “hard-working” hoặc “hardworking”.",
+   "Đừng dùng “hardly” với nghĩa “chăm chỉ”: “hardly” nghĩa là “hầu như không”. Chăm chỉ làm việc là “work hard”."
+  ],
+  "confusables": [
+   {
+    "word": "hardly",
+    "note": "hầu như không."
+   }
+  ],
+  "synonyms": [
+   "diligent",
+   "industrious"
+  ],
+  "antonyms": [
+   "lazy"
+  ],
+  "related": [
+   "work",
+   "busy",
+   "careful"
+  ]
+ },
+ "helpful": {
+  "ipa": {
+   "uk": "/ˈhelpfl/",
+   "us": "/ˈhelpfl/"
+  },
+  "syllables": "help·ful",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: HELP-fl. Giữ cụm /lpf/: /l/ rồi /p/ rồi /f/; “-ful” đọc nhẹ /fl/.",
+   "Đừng bỏ /p/ thành “hen-phun”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "có ích, hữu ích",
+    "definition": "Mang lại lợi ích, giúp giải quyết việc gì.",
+    "examples": [
+     {
+      "en": "Thanks, that's very helpful.",
+      "vi": "Cảm ơn, thông tin đó rất hữu ích."
+     },
+     {
+      "en": "This app is helpful for learning words.",
+      "vi": "Ứng dụng này hữu ích để học từ vựng."
+     },
+     {
+      "en": "Your advice was really helpful.",
+      "vi": "Lời khuyên của bạn thật sự có ích."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "hay giúp đỡ, sẵn lòng giúp",
+    "definition": "(Người) sẵn sàng giúp người khác.",
+    "pattern": "helpful to somebody",
+    "examples": [
+     {
+      "en": "The hotel staff were very helpful.",
+      "vi": "Nhân viên khách sạn rất nhiệt tình giúp đỡ."
+     },
+     {
+      "en": "My neighbour is kind and helpful.",
+      "vi": "Hàng xóm tôi tốt bụng và hay giúp đỡ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "helpfully"
+   },
+   {
+    "label": "Danh từ",
+    "form": "helpfulness"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "unhelpful"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "very/really helpful",
+    "vi": "rất hữu ích"
+   },
+   {
+    "en": "helpful advice/tips",
+    "vi": "lời khuyên/mẹo hữu ích"
+   },
+   {
+    "en": "helpful staff",
+    "vi": "nhân viên nhiệt tình"
+   },
+   {
+    "en": "find something helpful",
+    "vi": "thấy cái gì hữu ích",
+    "example": "I found the video helpful."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “hữu ích” (dùng cho thông tin, lời khuyên) phổ biến hơn nghĩa “hay giúp người”.",
+   "“That's helpful” là cách cảm ơn tự nhiên khi ai đưa thông tin."
+  ],
+  "synonyms": [
+   "useful",
+   "kind"
+  ],
+  "antonyms": [
+   "unhelpful",
+   "useless"
+  ],
+  "related": [
+   "help",
+   "useful",
+   "kind"
+  ]
+ },
+ "hamburger": {
+  "ipa": {
+   "uk": "/ˈhæmbɜːɡə/",
+   "us": "/ˈhæmbɜːrɡər/"
+  },
+  "syllables": "ham·bur·ger",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: HÆM-bơ-gơ. Đừng nhấn vào “-bur-”.",
+   "Giọng Mỹ có /r/ ở hai chỗ: HAM-bur-ger."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bánh hamburger",
+    "definition": "Bánh mì tròn kẹp thịt bò xay nướng, rau, sốt.",
+    "examples": [
+     {
+      "en": "My son loves hamburgers and fries.",
+      "vi": "Con trai tôi rất thích hamburger và khoai tây chiên."
+     },
+     {
+      "en": "I'd like a hamburger with no onions.",
+      "vi": "Cho tôi một hamburger không có hành tây."
+     },
+     {
+      "en": "Eating too many hamburgers is unhealthy.",
+      "vi": "Ăn quá nhiều hamburger không tốt cho sức khỏe."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thịt bò xay (Mỹ)",
+    "definition": "Thịt bò băm nhỏ (cách dùng ở Mỹ).",
+    "examples": [
+     {
+      "en": "Buy a pound of hamburger for the party.",
+      "vi": "Mua một pao thịt bò xay cho bữa tiệc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hamburgers"
+   },
+   {
+    "label": "Thân mật",
+    "form": "burger"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hamburger and fries",
+    "vi": "hamburger và khoai tây chiên"
+   },
+   {
+    "en": "cheeseburger",
+    "vi": "hamburger kẹp phô mai"
+   },
+   {
+    "en": "order a hamburger",
+    "vi": "gọi một hamburger"
+   }
+  ],
+  "usage_notes": [
+   "Văn nói hay dùng ngắn gọn “burger”.",
+   "Dù có chữ “ham”, hamburger làm từ thịt bò, không phải giăm bông."
+  ],
+  "synonyms": [
+   "burger"
+  ],
+  "related": [
+   "sandwich",
+   "fast food",
+   "pizza",
+   "fries"
+  ]
+ },
+ "ham": {
+  "ipa": {
+   "uk": "/hæm/",
+   "us": "/hæm/"
+  },
+  "syllables": "ham",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /æ/: miệng mở rộng, giữa “a” và “e”: HEM-M, không đọc “ham” như tiếng Việt.",
+   "Ngậm môi ở /m/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giăm bông, thịt đùi heo muối",
+    "definition": "Thịt đùi lợn đã ướp muối hoặc hun khói, thường ăn nguội.",
+    "pattern": "a slice of ham · ham sandwich",
+    "examples": [
+     {
+      "en": "I'd like a ham sandwich, please.",
+      "vi": "Cho tôi một bánh mì kẹp giăm bông."
+     },
+     {
+      "en": "She put two slices of ham on the bread.",
+      "vi": "Cô ấy đặt hai lát giăm bông lên bánh mì."
+     },
+     {
+      "en": "Ham is popular at Christmas in many countries.",
+      "vi": "Giăm bông rất phổ biến dịp Giáng sinh ở nhiều nước."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ham sandwich",
+    "vi": "bánh mì kẹp giăm bông"
+   },
+   {
+    "en": "a slice of ham",
+    "vi": "một lát giăm bông"
+   },
+   {
+    "en": "ham and eggs",
+    "vi": "giăm bông và trứng",
+    "example": "He had ham and eggs for breakfast."
+   },
+   {
+    "en": "smoked ham",
+    "vi": "giăm bông hun khói"
+   }
+  ],
+  "usage_notes": [
+   "Là danh từ không đếm được khi chỉ món ăn: some ham, a slice of ham.",
+   "Khác với “chả lụa” (Vietnamese pork roll/sausage), dù người ta hay dịch tạm là ham."
+  ],
+  "confusables": [
+   {
+    "word": "hem",
+    "note": "gấu quần, gấu áo; nguyên âm khác."
+   },
+   {
+    "word": "bacon",
+    "note": "thịt xông khói thái lát mỏng."
+   }
+  ],
+  "related": [
+   "bacon",
+   "sausage",
+   "pork",
+   "sandwich"
+  ]
+ },
+ "honey": {
+  "ipa": {
+   "uk": "/ˈhʌni/",
+   "us": "/ˈhʌni/"
+  },
+  "syllables": "hon·ey",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “o” đọc /ʌ/ như “ă” ngắn: HĂ-ni, không đọc “hô-ni”.",
+   "Trọng âm ở âm tiết đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mật ong",
+    "definition": "Chất lỏng ngọt, sánh do ong làm từ mật hoa.",
+    "pattern": "a spoonful of honey",
+    "examples": [
+     {
+      "en": "Put some honey in your tea.",
+      "vi": "Cho một ít mật ong vào trà đi."
+     },
+     {
+      "en": "Honey with lemon is good for a sore throat.",
+      "vi": "Mật ong chanh tốt cho người đau họng."
+     },
+     {
+      "en": "This honey comes from Hoa Binh.",
+      "vi": "Mật ong này đến từ Hòa Bình."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cưng, em yêu, anh yêu",
+    "definition": "Cách gọi thân mật với người yêu, vợ chồng hoặc con nhỏ.",
+    "examples": [
+     {
+      "en": "Honey, I'm home!",
+      "vi": "Em yêu, anh về rồi đây!"
+     },
+     {
+      "en": "Are you okay, honey?",
+      "vi": "Con ổn chứ, cưng?"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a spoonful of honey",
+    "vi": "một thìa mật ong"
+   },
+   {
+    "en": "honey and lemon",
+    "vi": "mật ong chanh",
+    "example": "Drink warm honey and lemon when you have a cold."
+   },
+   {
+    "en": "raw honey",
+    "vi": "mật ong nguyên chất"
+   },
+   {
+    "en": "honey cake",
+    "vi": "bánh mật ong"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “mật ong” không đếm được: some honey, không nói “a honey”.",
+   "Cách gọi “honey” rất thân mật, chỉ dùng với người thân; Mỹ hay rút gọn là “hon”."
+  ],
+  "confusables": [
+   {
+    "word": "money",
+    "note": "tiền; chỉ khác chữ cái đầu, cùng nguyên âm /ʌ/."
+   },
+   {
+    "word": "honeymoon",
+    "note": "tuần trăng mật."
+   }
+  ],
+  "synonyms": [
+   "darling",
+   "sweetheart"
+  ],
+  "related": [
+   "bee",
+   "sugar",
+   "sweet",
+   "honeymoon"
+  ]
+ },
+ "house": {
+  "ipa": {
+   "uk": "/haʊs/",
+   "us": "/haʊs/"
+  },
+  "syllables": "house",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /aʊ/: HAOS, kết thúc bằng /s/.",
+   "Số nhiều “houses” đọc /ˈhaʊzɪz/: chữ s giữa chuyển thành /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngôi nhà, căn nhà",
+    "definition": "Tòa nhà để một gia đình ở, thường có một hoặc vài tầng.",
+    "pattern": "at someone's house",
+    "examples": [
+     {
+      "en": "They live in a big house near the river.",
+      "vi": "Họ sống trong một ngôi nhà lớn gần sông."
+     },
+     {
+      "en": "My house has three floors.",
+      "vi": "Nhà tôi có ba tầng."
+     },
+     {
+      "en": "Come to my house after school.",
+      "vi": "Tan học thì đến nhà mình nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cả nhà, người trong nhà",
+    "definition": "Tất cả những người sống trong một ngôi nhà.",
+    "examples": [
+     {
+      "en": "The whole house was asleep.",
+      "vi": "Cả nhà đã ngủ."
+     },
+     {
+      "en": "You'll wake the whole house!",
+      "vi": "Con sẽ làm cả nhà thức giấc đấy!"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "viện (quốc hội); khán phòng",
+    "definition": "Cơ quan lập pháp; hoặc khán giả trong rạp.",
+    "pattern": "full house",
+    "examples": [
+     {
+      "en": "The House voted on the new law.",
+      "vi": "Hạ viện đã bỏ phiếu về luật mới."
+     },
+     {
+      "en": "The show played to a full house.",
+      "vi": "Buổi diễn kín chỗ ngồi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cung cấp chỗ ở, chứa",
+    "definition": "Cho ai ở; hoặc là nơi chứa đựng thứ gì.",
+    "examples": [
+     {
+      "en": "The building houses a small library.",
+      "vi": "Tòa nhà có một thư viện nhỏ."
+     },
+     {
+      "en": "The city housed people after the flood.",
+      "vi": "Thành phố bố trí chỗ ở cho người dân sau lũ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "houses",
+    "ipa": "/ˈhaʊzɪz/"
+   },
+   {
+    "label": "Động từ",
+    "form": "house",
+    "ipa": "/haʊz/"
+   },
+   {
+    "label": "Danh từ",
+    "form": "housing (nhà ở)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "move house",
+    "vi": "chuyển nhà",
+    "example": "We moved house last year."
+   },
+   {
+    "en": "at my house",
+    "vi": "ở nhà tôi"
+   },
+   {
+    "en": "house party",
+    "vi": "tiệc tại nhà"
+   },
+   {
+    "en": "haunted house",
+    "vi": "nhà ma"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "on the house",
+    "vi": "quán mời, miễn phí",
+    "example": "The drinks are on the house tonight."
+   },
+   {
+    "en": "get on like a house on fire",
+    "vi": "rất hợp nhau ngay",
+    "example": "The two girls got on like a house on fire."
+   }
+  ],
+  "usage_notes": [
+   "“house” là công trình, tòa nhà; “home” là nơi mình sống, có cảm giác gia đình. Về nhà là “go home”, không nói “go to house”.",
+   "Động từ “house” đọc /haʊz/ với âm /z/."
+  ],
+  "confusables": [
+   {
+    "word": "home",
+    "note": "nhà (tổ ấm, nơi mình sống)."
+   },
+   {
+    "word": "horse",
+    "note": "con ngựa /hɔːs/; nguyên âm khác."
+   }
+  ],
+  "related": [
+   "home",
+   "apartment",
+   "building",
+   "room",
+   "garden"
+  ]
+ },
+ "home": {
+  "ipa": {
+   "uk": "/həʊm/",
+   "us": "/hoʊm/"
+  },
+  "syllables": "home",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /əʊ/ (Anh) hay /oʊ/ (Mỹ): HÂUM, không đọc “hôm” cụt.",
+   "Ngậm môi ở /m/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà, tổ ấm, nơi ở",
+    "definition": "Nơi một người sống cùng gia đình, có cảm giác thân thuộc.",
+    "pattern": "at home · leave home",
+    "examples": [
+     {
+      "en": "There's no place like home.",
+      "vi": "Không đâu bằng nhà mình."
+     },
+     {
+      "en": "Their home is small but cosy.",
+      "vi": "Nhà họ nhỏ nhưng ấm cúng."
+     },
+     {
+      "en": "Hue is my home now.",
+      "vi": "Giờ Huế là nhà của tôi."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "về nhà, ở nhà",
+    "definition": "Đến hoặc ở nơi mình sống (dùng không cần giới từ “to”).",
+    "pattern": "go/come/get home",
+    "examples": [
+     {
+      "en": "I go home at five o'clock.",
+      "vi": "Tôi về nhà lúc năm giờ."
+     },
+     {
+      "en": "Is your dad home?",
+      "vi": "Bố bạn có nhà không?"
+     },
+     {
+      "en": "Call me when you get home.",
+      "vi": "Về đến nhà thì gọi cho tôi nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quê hương, nơi sinh sống",
+    "definition": "Nơi sinh ra, đất nước hoặc nơi một loài, một thứ sinh sống.",
+    "pattern": "be home to + N",
+    "examples": [
+     {
+      "en": "Vietnam is home to many rare animals.",
+      "vi": "Việt Nam là nơi sinh sống của nhiều loài động vật quý hiếm."
+     },
+     {
+      "en": "Ha Long Bay is home to thousands of islands.",
+      "vi": "Vịnh Hạ Long có hàng nghìn hòn đảo."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "viện dưỡng lão, mái ấm",
+    "definition": "Nơi chăm sóc người già, trẻ mồ côi hoặc người cần giúp đỡ.",
+    "pattern": "care home · children's home",
+    "examples": [
+     {
+      "en": "Grandpa lives in a care home.",
+      "vi": "Ông sống ở viện dưỡng lão."
+     },
+     {
+      "en": "They visited a children's home.",
+      "vi": "Họ đến thăm một mái ấm trẻ em."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(thuộc) nhà; (đội) chủ nhà",
+    "definition": "Liên quan đến nhà mình, đất nước mình hoặc sân nhà.",
+    "pattern": "home address/town/team",
+    "examples": [
+     {
+      "en": "Write your home address here.",
+      "vi": "Viết địa chỉ nhà bạn ở đây."
+     },
+     {
+      "en": "The home team won 2–0.",
+      "vi": "Đội chủ nhà thắng 2–0."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "homeless (vô gia cư)"
+   },
+   {
+    "label": "Danh từ",
+    "form": "homework (bài tập về nhà)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at home",
+    "vi": "ở nhà",
+    "example": "I stayed at home all weekend."
+   },
+   {
+    "en": "go home",
+    "vi": "về nhà"
+   },
+   {
+    "en": "feel at home",
+    "vi": "cảm thấy như ở nhà"
+   },
+   {
+    "en": "home town",
+    "vi": "quê nhà"
+   },
+   {
+    "en": "home-made",
+    "vi": "nhà làm, tự làm"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "make yourself at home",
+    "vi": "cứ tự nhiên như ở nhà",
+    "example": "Come in and make yourself at home."
+   },
+   {
+    "en": "home sweet home",
+    "vi": "về nhà vẫn là nhất",
+    "example": "Home sweet home! I missed my bed."
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “to” trước home: go home, come home, get home (không nói “go to home”).",
+   "“at home” là ở nhà; văn nói Mỹ hay bỏ “at”: Is he home?"
+  ],
+  "confusables": [
+   {
+    "word": "house",
+    "note": "tòa nhà, công trình."
+   },
+   {
+    "word": "hometown",
+    "note": "quê nhà, thị trấn nơi mình lớn lên."
+   }
+  ],
+  "antonyms": [
+   "away"
+  ],
+  "related": [
+   "house",
+   "family",
+   "hometown",
+   "homework"
+  ]
+ },
+ "hat": {
+  "ipa": {
+   "uk": "/hæt/",
+   "us": "/hæt/"
+  },
+  "syllables": "hat",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /æ/: HET, miệng mở rộng; giữ âm /h/ đầu.",
+   "Phân biệt với “hot” /hɒt/, “hut” /hʌt/ và “heart” /hɑːt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái mũ, cái nón",
+    "definition": "Đồ đội trên đầu, có vành hoặc không, để che nắng, giữ ấm, trang trí.",
+    "pattern": "wear/put on/take off a hat",
+    "examples": [
+     {
+      "en": "Wear a hat. The sun is strong.",
+      "vi": "Đội mũ vào. Nắng to đấy."
+     },
+     {
+      "en": "She bought a conical hat in Hue.",
+      "vi": "Cô ấy mua một chiếc nón lá ở Huế."
+     },
+     {
+      "en": "Take off your hat inside the temple.",
+      "vi": "Bỏ mũ ra khi vào trong chùa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hats"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear a hat",
+    "vi": "đội mũ"
+   },
+   {
+    "en": "conical hat",
+    "vi": "nón lá",
+    "example": "The conical hat is a symbol of Vietnam."
+   },
+   {
+    "en": "sun hat",
+    "vi": "mũ che nắng"
+   },
+   {
+    "en": "straw hat",
+    "vi": "mũ rơm"
+   },
+   {
+    "en": "take off your hat",
+    "vi": "bỏ mũ ra"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "hats off to",
+    "vi": "xin ngả mũ thán phục",
+    "example": "Hats off to the team for their hard work!"
+   }
+  ],
+  "usage_notes": [
+   "“hat” là mũ nói chung (thường có vành); mũ lưỡi trai là “cap”, mũ bảo hiểm là “helmet”.",
+   "Đội mũ dùng “wear” (trạng thái) hoặc “put on” (hành động)."
+  ],
+  "confusables": [
+   {
+    "word": "hot",
+    "note": "nóng /hɒt/."
+   },
+   {
+    "word": "helmet",
+    "note": "mũ bảo hiểm."
+   }
+  ],
+  "related": [
+   "cap",
+   "helmet",
+   "scarf",
+   "clothes"
+  ]
+ },
+ "handbag": {
+  "ipa": {
+   "uk": "/ˈhændbæɡ/",
+   "us": "/ˈhændbæɡ/"
+  },
+  "syllables": "hand·bag",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: HEND-beg; cả hai âm đều có /æ/.",
+   "Chữ “d” giữa rất nhẹ, gần như nuốt: HEN-beg."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "túi xách (tay)",
+    "definition": "Túi nhỏ phụ nữ mang theo để đựng ví, điện thoại, đồ cá nhân.",
+    "pattern": "in her handbag",
+    "examples": [
+     {
+      "en": "She put her phone in her handbag.",
+      "vi": "Cô ấy cất điện thoại vào túi xách."
+     },
+     {
+      "en": "My handbag was stolen at the market.",
+      "vi": "Túi xách của tôi bị lấy cắp ở chợ."
+     },
+     {
+      "en": "This leather handbag is expensive.",
+      "vi": "Chiếc túi xách da này đắt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "handbags"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "leather handbag",
+    "vi": "túi xách da"
+   },
+   {
+    "en": "designer handbag",
+    "vi": "túi xách hàng hiệu"
+   },
+   {
+    "en": "in my handbag",
+    "vi": "trong túi xách"
+   }
+  ],
+  "usage_notes": [
+   "“handbag” là từ Anh – Anh; Mỹ thường gọi là “purse”.",
+   "Ở Anh, “purse” lại là ví nhỏ đựng tiền của phụ nữ."
+  ],
+  "confusables": [
+   {
+    "word": "purse",
+    "note": "túi xách (Mỹ); ví nữ (Anh)."
+   },
+   {
+    "word": "wallet",
+    "note": "ví đựng tiền."
+   }
+  ],
+  "synonyms": [
+   "purse",
+   "bag"
+  ],
+  "related": [
+   "bag",
+   "wallet",
+   "backpack"
+  ]
+ },
+ "have-a-bath": {
+  "ipa": {
+   "uk": "/ˌhæv ə ˈbɑːθ/",
+   "us": "/ˌhæv ə ˈbæθ/"
+  },
+  "syllables": "have a bath",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“bath” kết thúc bằng /θ/: đặt lưỡi giữa răng, thổi hơi; không đọc “bát”.",
+   "Giọng Anh /bɑːθ/, giọng Mỹ /bæθ/; nối âm “have a” thành “HE-vơ”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "tắm (trong bồn tắm); đi tắm",
+    "definition": "Ngồi hoặc nằm trong bồn nước để tắm.",
+    "pattern": "have a hot/warm bath",
+    "examples": [
+     {
+      "en": "I have a bath every Sunday evening.",
+      "vi": "Tối chủ nhật nào tôi cũng tắm bồn."
+     },
+     {
+      "en": "The kids are having a bath now.",
+      "vi": "Bọn trẻ đang tắm."
+     },
+     {
+      "en": "A warm bath helps you sleep.",
+      "vi": "Tắm nước ấm giúp bạn dễ ngủ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "had a bath"
+   },
+   {
+    "label": "V-ing",
+    "form": "having a bath"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a hot bath",
+    "vi": "tắm nước nóng"
+   },
+   {
+    "en": "run a bath",
+    "vi": "xả nước vào bồn tắm",
+    "example": "I'll run a bath for you."
+   },
+   {
+    "en": "bath time",
+    "vi": "giờ tắm (của trẻ)"
+   }
+  ],
+  "usage_notes": [
+   "“have a bath” là cách nói Anh – Anh; Mỹ nói “take a bath”.",
+   "Ở Việt Nam phần lớn tắm vòi sen nên nói “have/take a shower” thường tự nhiên hơn; “have a bath” hay dùng khi tắm cho em bé hoặc tắm bồn."
+  ],
+  "confusables": [
+   {
+    "word": "bathe",
+    "note": "/beɪð/ tắm (trang trọng), tắm sông biển."
+   },
+   {
+    "word": "take a shower",
+    "note": "tắm vòi sen."
+   }
+  ],
+  "synonyms": [
+   "take a bath"
+  ],
+  "related": [
+   "bath",
+   "bathroom",
+   "take a shower",
+   "towel"
+  ]
+ },
+ "have-breakfast": {
+  "ipa": {
+   "uk": "/ˌhæv ˈbrekfəst/",
+   "us": "/ˌhæv ˈbrekfəst/"
+  },
+  "syllables": "have break·fast",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“breakfast” đọc /ˈbrekfəst/: BREK-fơst, chữ “ea” đọc /e/ ngắn, không đọc “brếch-phát”.",
+   "Trọng âm ở âm đầu của breakfast; giữ /st/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "ăn sáng",
+    "definition": "Ăn bữa đầu tiên trong ngày.",
+    "pattern": "have breakfast · have + món + for breakfast",
+    "examples": [
+     {
+      "en": "I have breakfast at seven.",
+      "vi": "Tôi ăn sáng lúc bảy giờ."
+     },
+     {
+      "en": "We had pho for breakfast.",
+      "vi": "Chúng tôi ăn phở sáng."
+     },
+     {
+      "en": "Don't go to school without having breakfast.",
+      "vi": "Đừng đi học mà không ăn sáng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "had breakfast"
+   },
+   {
+    "label": "V-ing",
+    "form": "having breakfast"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a big breakfast",
+    "vi": "ăn sáng no"
+   },
+   {
+    "en": "for breakfast",
+    "vi": "cho bữa sáng",
+    "example": "What did you have for breakfast?"
+   },
+   {
+    "en": "skip breakfast",
+    "vi": "bỏ bữa sáng"
+   },
+   {
+    "en": "breakfast time",
+    "vi": "giờ ăn sáng"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “a/the” trước tên bữa ăn: have breakfast, không nói “have a breakfast” (trừ khi có tính từ: a big breakfast).",
+   "Ăn món gì vào bữa sáng: “have + món + for breakfast”."
+  ],
+  "confusables": [
+   {
+    "word": "have lunch",
+    "note": "ăn trưa."
+   },
+   {
+    "word": "brunch",
+    "note": "bữa ăn gộp sáng và trưa."
+   }
+  ],
+  "synonyms": [
+   "eat breakfast"
+  ],
+  "related": [
+   "breakfast",
+   "have lunch",
+   "have dinner",
+   "meal"
+  ]
+ },
+ "have-lunch": {
+  "ipa": {
+   "uk": "/ˌhæv ˈlʌntʃ/",
+   "us": "/ˌhæv ˈlʌntʃ/"
+  },
+  "syllables": "have lunch",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“lunch” đọc /lʌntʃ/: LĂNCH với /ʌ/ ngắn và /tʃ/ cuối, không đọc “lâu-chơ”.",
+   "“have” nhẹ, trọng âm ở “lunch”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "ăn trưa",
+    "definition": "Ăn bữa giữa ngày.",
+    "pattern": "have lunch with somebody · have + món + for lunch",
+    "examples": [
+     {
+      "en": "We have lunch at noon.",
+      "vi": "Chúng tôi ăn trưa lúc mười hai giờ."
+     },
+     {
+      "en": "Let's have lunch together tomorrow.",
+      "vi": "Mai mình cùng ăn trưa nhé."
+     },
+     {
+      "en": "I had rice and fish for lunch.",
+      "vi": "Trưa nay tôi ăn cơm với cá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "had lunch"
+   },
+   {
+    "label": "V-ing",
+    "form": "having lunch"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have lunch with",
+    "vi": "ăn trưa với ai",
+    "example": "I'm having lunch with my boss."
+   },
+   {
+    "en": "for lunch",
+    "vi": "cho bữa trưa"
+   },
+   {
+    "en": "lunch break",
+    "vi": "giờ nghỉ trưa"
+   },
+   {
+    "en": "packed lunch",
+    "vi": "cơm hộp mang theo"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “a” trước lunch: have lunch (nhưng: a quick lunch, a light lunch).",
+   "Mời ai đi ăn trưa: “Would you like to have lunch with me?”."
+  ],
+  "confusables": [
+   {
+    "word": "launch",
+    "note": "phóng, ra mắt /lɔːntʃ/; chính tả gần giống."
+   },
+   {
+    "word": "have dinner",
+    "note": "ăn tối."
+   }
+  ],
+  "synonyms": [
+   "eat lunch"
+  ],
+  "related": [
+   "lunch",
+   "have breakfast",
+   "have dinner",
+   "lunch break"
+  ]
+ },
+ "have-dinner": {
+  "ipa": {
+   "uk": "/ˌhæv ˈdɪnə/",
+   "us": "/ˌhæv ˈdɪnɚ/"
+  },
+  "syllables": "have din·ner",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“dinner” đọc /ˈdɪnə/: ĐI-nơ, âm /ɪ/ ngắn, trọng âm ở âm đầu.",
+   "Không nhầm với “diner” /ˈdaɪnə/ (quán ăn, thực khách)."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "ăn tối",
+    "definition": "Ăn bữa chính vào buổi tối.",
+    "pattern": "have dinner with somebody · have + món + for dinner",
+    "examples": [
+     {
+      "en": "We have dinner at seven o'clock.",
+      "vi": "Chúng tôi ăn tối lúc bảy giờ."
+     },
+     {
+      "en": "My family always has dinner together.",
+      "vi": "Gia đình tôi luôn ăn tối cùng nhau."
+     },
+     {
+      "en": "What are we having for dinner?",
+      "vi": "Tối nay nhà mình ăn gì?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "had dinner"
+   },
+   {
+    "label": "V-ing",
+    "form": "having dinner"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have dinner together",
+    "vi": "ăn tối cùng nhau"
+   },
+   {
+    "en": "for dinner",
+    "vi": "cho bữa tối"
+   },
+   {
+    "en": "go out for dinner",
+    "vi": "ra ngoài ăn tối",
+    "example": "Let's go out for dinner tonight."
+   },
+   {
+    "en": "dinner party",
+    "vi": "tiệc tối"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “a” trước dinner trong cách nói thông thường: have dinner.",
+   "Ở một số vùng nước Anh, “dinner” có thể chỉ bữa trưa và bữa tối gọi là “tea”; ở Việt Nam, cứ dùng dinner cho bữa tối."
+  ],
+  "confusables": [
+   {
+    "word": "diner",
+    "note": "quán ăn bình dân (Mỹ); thực khách."
+   },
+   {
+    "word": "supper",
+    "note": "bữa tối nhẹ, muộn."
+   }
+  ],
+  "synonyms": [
+   "eat dinner"
+  ],
+  "related": [
+   "dinner",
+   "cook dinner",
+   "have lunch",
+   "supper"
+  ]
+ },
+ "housework": {
+  "ipa": {
+   "uk": "/ˈhaʊswɜːk/",
+   "us": "/ˈhaʊswɝːk/"
+  },
+  "syllables": "house·work",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: HAOS-wơơk.",
+   "“work” có /ɜː/ dài, không đọc “woóc”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "việc nhà",
+    "definition": "Công việc dọn dẹp, giặt giũ, nấu nướng trong gia đình.",
+    "pattern": "do the housework",
+    "examples": [
+     {
+      "en": "I help my mum with the housework.",
+      "vi": "Tôi giúp mẹ làm việc nhà."
+     },
+     {
+      "en": "We share the housework at home.",
+      "vi": "Ở nhà chúng tôi chia nhau làm việc nhà."
+     },
+     {
+      "en": "He hates doing housework.",
+      "vi": "Anh ấy ghét làm việc nhà."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do the housework",
+    "vi": "làm việc nhà",
+    "example": "Who does the housework in your family?"
+   },
+   {
+    "en": "help with the housework",
+    "vi": "phụ làm việc nhà"
+   },
+   {
+    "en": "share the housework",
+    "vi": "chia sẻ việc nhà"
+   }
+  ],
+  "usage_notes": [
+   "Dùng động từ “do”: do the housework, không nói “make housework”.",
+   "Không đếm được: không nói “a housework” hay “houseworks”; việc vặt cụ thể là “chores” (đếm được)."
+  ],
+  "confusables": [
+   {
+    "word": "homework",
+    "note": "bài tập về nhà."
+   },
+   {
+    "word": "chores",
+    "note": "những việc vặt trong nhà (đếm được)."
+   }
+  ],
+  "synonyms": [
+   "chores"
+  ],
+  "related": [
+   "chores",
+   "make the bed",
+   "laundry",
+   "cleaning"
+  ]
+ },
+ "hill": {
+  "ipa": {
+   "uk": "/hɪl/",
+   "us": "/hɪl/"
+  },
+  "syllables": "hill",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn: HIL, không kéo dài thành “hiil” (heel).",
+   "Bật hơi /h/ rõ; /l/ cuối là “l tối” nghe như “ồ” nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồi, quả đồi",
+    "definition": "Khu đất nhô cao, thấp và thoải hơn núi.",
+    "pattern": "up/down the hill · on a hill",
+    "examples": [
+     {
+      "en": "Our house is at the top of the hill.",
+      "vi": "Nhà chúng tôi ở trên đỉnh đồi."
+     },
+     {
+      "en": "Da Lat has many green hills.",
+      "vi": "Đà Lạt có nhiều đồi xanh."
+     },
+     {
+      "en": "The children ran down the hill.",
+      "vi": "Bọn trẻ chạy xuống đồi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dốc",
+    "definition": "Con đường dốc lên hoặc xuống.",
+    "examples": [
+     {
+      "en": "It's hard to cycle up this hill.",
+      "vi": "Đạp xe lên con dốc này thật khó."
+     },
+     {
+      "en": "Drive slowly down the hill.",
+      "vi": "Lái chậm khi xuống dốc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hills",
+    "ipa": "/hɪlz/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "hilly (nhiều đồi)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at the top of the hill",
+    "vi": "trên đỉnh đồi"
+   },
+   {
+    "en": "up the hill",
+    "vi": "lên đồi, lên dốc"
+   },
+   {
+    "en": "tea hill",
+    "vi": "đồi chè",
+    "example": "We visited the tea hills in Moc Chau."
+   },
+   {
+    "en": "steep hill",
+    "vi": "con dốc đứng"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "over the hill",
+    "vi": "quá già, hết thời",
+    "example": "At thirty, he felt over the hill as a footballer."
+   }
+  ],
+  "usage_notes": [
+   "Đồi thấp hơn núi: hill nhỏ hơn mountain.",
+   "Nhà dốc, đường dốc đều có thể dùng “hill”."
+  ],
+  "confusables": [
+   {
+    "word": "heel",
+    "note": "gót chân /hiːl/; nguyên âm dài."
+   },
+   {
+    "word": "mountain",
+    "note": "núi, cao hơn đồi."
+   }
+  ],
+  "related": [
+   "mountain",
+   "valley",
+   "slope",
+   "hilly"
+  ]
+ }
+}

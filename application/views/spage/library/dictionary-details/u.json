@@ -1,0 +1,370 @@
+{
+ "uncle": {
+  "ipa": {
+   "uk": "/ˈʌŋkl/",
+   "us": "/ˈʌŋkl/"
+  },
+  "syllables": "un·cle",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ʌŋ/ đầu giống “âng”; âm cuối /kl/ không có nguyên âm: UNG-kl, không đọc “ăn-cồ”.",
+   "Chữ “n” trước “c” đọc thành /ŋ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chú, bác, cậu, dượng",
+    "definition": "Anh hoặc em trai của bố mẹ; cũng là chồng của cô, dì.",
+    "examples": [
+     {
+      "en": "My uncle is a taxi driver.",
+      "vi": "Chú tôi là tài xế taxi."
+     },
+     {
+      "en": "Uncle Hung gave me lucky money.",
+      "vi": "Chú Hùng cho tôi tiền lì xì."
+     },
+     {
+      "en": "I stayed with my uncle in Da Lat.",
+      "vi": "Tôi ở nhà cậu tôi tại Đà Lạt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "uncles"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "great-uncle",
+    "vi": "ông chú, ông bác (chú/bác của bố mẹ)",
+    "example": "My great-uncle fought in the war."
+   },
+   {
+    "en": "aunt and uncle",
+    "vi": "cô chú, dì dượng",
+    "example": "My aunt and uncle live in Hue."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh dùng một từ “uncle” cho chú, bác, cậu, dượng. Muốn rõ, nói “my father's brother” hoặc “my mother's brother”.",
+   "Trẻ em Việt hay gọi người lạ là “uncle”, nhưng người bản ngữ chỉ dùng cho họ hàng hoặc bạn rất thân của gia đình."
+  ],
+  "antonyms": [
+   "aunt"
+  ],
+  "related": [
+   "aunt",
+   "nephew",
+   "niece",
+   "cousin"
+  ]
+ },
+ "use": {
+  "ipa": {
+   "uk": "/juːz/",
+   "us": "/juːz/"
+  },
+  "syllables": "use",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Động từ “use” đọc /juːz/ (âm cuối /z/); danh từ “use” đọc /juːs/ (âm cuối /s/).",
+   "Bắt đầu bằng âm /j/ như “diu”: YOOZ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "dùng, sử dụng",
+    "definition": "Dùng cái gì để làm việc gì.",
+    "pattern": "use sth to V · use sth for V-ing",
+    "examples": [
+     {
+      "en": "Can I use your phone?",
+      "vi": "Tôi dùng điện thoại của bạn được không?"
+     },
+     {
+      "en": "We use chopsticks to eat rice.",
+      "vi": "Chúng tôi dùng đũa để ăn cơm."
+     },
+     {
+      "en": "How do you use this machine?",
+      "vi": "Cái máy này dùng thế nào?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "việc sử dụng, công dụng",
+    "definition": "Việc dùng cái gì; mục đích sử dụng.",
+    "examples": [
+     {
+      "en": "This room is for staff use only.",
+      "vi": "Phòng này chỉ dành cho nhân viên."
+     },
+     {
+      "en": "It's no use crying.",
+      "vi": "Khóc cũng chẳng ích gì."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "used",
+    "ipa": "/juːzd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "used",
+    "ipa": "/juːzd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "using"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "uses"
+   },
+   {
+    "label": "Tính từ",
+    "form": "useful / useless"
+   },
+   {
+    "label": "Danh từ (người dùng)",
+    "form": "user"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "use up",
+    "vi": "dùng hết",
+    "example": "We used up all the milk."
+   },
+   {
+    "en": "easy to use",
+    "vi": "dễ sử dụng",
+    "example": "This app is easy to use."
+   },
+   {
+    "en": "make use of",
+    "vi": "tận dụng",
+    "example": "Make use of your free time."
+   },
+   {
+    "en": "it's no use",
+    "vi": "vô ích",
+    "example": "It's no use asking him."
+   }
+  ],
+  "usage_notes": [
+   "“Used to + V” (đã từng) đọc /juːst tə/ và khác hoàn toàn với “use”: “I used to live in Hue.”",
+   "Danh từ “use” đọc /juːs/, động từ đọc /juːz/."
+  ],
+  "confusables": [
+   {
+    "word": "used to",
+    "note": "đã từng (thói quen trong quá khứ)."
+   }
+  ],
+  "related": [
+   "useful",
+   "user",
+   "tool",
+   "apply"
+  ]
+ },
+ "ugly": {
+  "ipa": {
+   "uk": "/ˈʌɡli/",
+   "us": "/ˈʌɡli/"
+  },
+  "syllables": "ug·ly",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: UG-ly. “u” đọc /ʌ/ như “ă”: ĂG-li, không đọc “ục-li”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "xấu xí",
+    "definition": "Không đẹp, trông khó coi.",
+    "examples": [
+     {
+      "en": "That building is ugly.",
+      "vi": "Tòa nhà đó xấu quá."
+     },
+     {
+      "en": "I think this sweater is ugly.",
+      "vi": "Tôi thấy cái áo len này xấu."
+     },
+     {
+      "en": "The duckling thought it was ugly.",
+      "vi": "Chú vịt con nghĩ mình xấu xí."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "khó chịu, đáng sợ",
+    "definition": "Tình huống căng thẳng, xấu.",
+    "examples": [
+     {
+      "en": "The argument turned ugly.",
+      "vi": "Cuộc cãi vã trở nên căng thẳng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "uglier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "ugliest"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ugly duckling",
+    "vi": "vịt con xấu xí",
+    "example": "She was the ugly duckling of the class."
+   },
+   {
+    "en": "look ugly",
+    "vi": "trông xấu",
+    "example": "This colour looks ugly on me."
+   }
+  ],
+  "usage_notes": [
+   "Nói người khác “ugly” rất bất lịch sự. Có thể nói nhẹ hơn: “not very attractive”.",
+   "“bad” nói về chất lượng, “ugly” nói về vẻ ngoài: xấu (về hình thức) là ugly."
+  ],
+  "confusables": [
+   {
+    "word": "bad",
+    "note": "xấu, tệ (chất lượng)."
+   }
+  ],
+  "synonyms": [
+   "unattractive"
+  ],
+  "antonyms": [
+   "beautiful",
+   "pretty"
+  ],
+  "related": [
+   "beautiful",
+   "pretty",
+   "handsome"
+  ]
+ },
+ "upstairs": {
+  "ipa": {
+   "uk": "/ˌʌpˈsteəz/",
+   "us": "/ˌʌpˈsterz/"
+  },
+  "syllables": "up·stairs",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở âm sau: ăp-STEƠZ. Âm /p/ nối liền /st/.",
+   "Âm cuối /z/, không đọc “s”."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "lên lầu, ở trên lầu",
+    "definition": "Lên hoặc ở tầng trên trong một ngôi nhà.",
+    "pattern": "go/run upstairs",
+    "examples": [
+     {
+      "en": "My bedroom is upstairs.",
+      "vi": "Phòng ngủ của tôi ở trên lầu."
+     },
+     {
+      "en": "Go upstairs and wash your hands.",
+      "vi": "Lên lầu rửa tay đi."
+     },
+     {
+      "en": "I heard a noise upstairs.",
+      "vi": "Tôi nghe thấy tiếng động trên lầu."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(ở) tầng trên",
+    "definition": "Nằm ở tầng trên.",
+    "pattern": "upstairs + N",
+    "examples": [
+     {
+      "en": "The upstairs bathroom is bigger.",
+      "vi": "Phòng tắm tầng trên rộng hơn."
+     },
+     {
+      "en": "Our upstairs neighbours are noisy.",
+      "vi": "Hàng xóm tầng trên rất ồn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tầng trên",
+    "definition": "Phần tầng trên của ngôi nhà.",
+    "examples": [
+     {
+      "en": "The upstairs of the house is quiet.",
+      "vi": "Tầng trên của ngôi nhà yên tĩnh."
+     },
+     {
+      "en": "We painted the upstairs last year.",
+      "vi": "Năm ngoái chúng tôi sơn lại tầng trên."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go upstairs",
+    "vi": "lên lầu",
+    "example": "Go upstairs and get your bag."
+   },
+   {
+    "en": "upstairs neighbour",
+    "vi": "hàng xóm tầng trên"
+   },
+   {
+    "en": "run upstairs",
+    "vi": "chạy lên lầu"
+   }
+  ],
+  "usage_notes": [
+   "Là trạng từ nên không cần giới từ: go upstairs, không nói “go to upstairs”.",
+   "Dùng cho tầng trên trong cùng một tòa nhà, không dùng cho núi, đồi."
+  ],
+  "confusables": [
+   {
+    "word": "downstairs",
+    "note": "dưới lầu, tầng dưới."
+   },
+   {
+    "word": "stairs",
+    "note": "cầu thang."
+   }
+  ],
+  "antonyms": [
+   "downstairs"
+  ],
+  "related": [
+   "stairs",
+   "floor",
+   "downstairs"
+  ]
+ }
+}

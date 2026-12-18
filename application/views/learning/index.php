@@ -10,7 +10,7 @@
 <label>Đáp án đúng <select name="answer"><option value="one">Lựa chọn thứ nhất</option><option value="two" <?=($draft['answer_id']??'')==='two'?'selected':''?>>Lựa chọn thứ hai</option></select></label><p><button class="button">Lưu bản nháp</button></p></form></section>
 <?php else: ?><section class="panel green"><h2><?=h($xp)?> XP - Cấp hoạt động <?=1+(int)floor($xp/200)?></h2><p>XP ghi nhận hoạt động, không đại diện trình độ tiếng Anh.</p></section><?php endif ?>
 <h2><?=$section==='admin'?'Nội dung':'Bài học đã xuất bản'?></h2>
-<?php if (!$lessons): ?><p>Chưa có bài học được xuất bản trong hệ thống mới. <a href="/courses">Xem các bài học thử hiện có</a>.</p><?php endif ?>
+<?php if (!$lessons): ?><p>Chưa có bài học được xuất bản trong hệ thống mới. <a href="/lo-trinh-hoc-tieng-anh-tu-con-so-0">Xem lộ trình học</a>.</p><?php endif ?>
 <?php foreach ($lessons as $item): ?><section class="panel"><h3><?=h($item['title'])?></h3>
 <?php if ($section==='admin' && $item['status']==='draft'): ?><p><a href="/admin?edit=<?=$item['id']?>">Sửa bản nháp</a></p><?php endif ?>
 <?php if ($section==='admin'): ?><p><a href="/admin/preview/<?=$item['id']?>">Xem trước</a></p><p><?=h($item['status']==='draft'?'Bản nháp':'Đã xuất bản')?></p><?php if ($item['status']==='draft' && $role==='admin'): ?><form method="post"><input type="hidden" name="csrf" value="<?=h($_SESSION['csrf'])?>"><input type="hidden" name="action" value="publish"><input type="hidden" name="lesson_id" value="<?=$item['id']?>"><button class="button">Xuất bản</button></form><?php endif ?><?php endif ?>

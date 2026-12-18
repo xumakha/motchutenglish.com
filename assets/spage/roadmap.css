@@ -582,3 +582,38 @@ a.rm-save { color: var(--primary, #2864dc); }
     .rm-card.is-course .rm-next .rm-actions { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
     .rm-card.is-course .rm-next .rm-btn { justify-content: center; padding: 8px 6px; font-size: .86rem; }
 }
+
+/* Gọn hơn: từ tiếng Anh trong mô tả nằm cùng dòng (không xuống dòng riêng), hàng nút nằm ngang */
+.library-content section[id^="chang-"] li p.small > span[lang="en"] { display: inline; margin: 0; font-weight: 700; color: var(--ink, #142957); }
+.library-content section[id^="chang-"] > ol.grid > li.white { padding: 14px 0; }
+@container (max-width: 640px) {
+    .library-content section[id^="chang-"] > ol.grid > li.white { gap: 8px 10px; padding: 12px 0; }
+    .library-content section[id^="chang-"] h3.bold { font-size: 1.08rem; }
+    .library-content section[id^="chang-"] h3 + p.small { font-size: .9rem; line-height: 1.5; margin-top: 3px; }
+    .library-content section[id^="chang-"] li p + .wrap { display: none; }
+    .library-content section[id^="chang-"] li > div:last-child { display: flex; gap: 8px; align-items: stretch; }
+    .library-content section[id^="chang-"] li > div:last-child > a.align-center { flex: 1; min-height: 40px; padding: 6px 10px; }
+    .library-content section[id^="chang-"] li > div:last-child > .rm-check { flex: none; min-height: 40px; padding: 6px 10px; font-size: .8rem; }
+}
+/* Mobile: khối "Chặng · Đổi chặng" khi dính trên cùng thì cách thanh đầu trang một chút */
+@media (max-width: 960px) {
+    .rm-stagebar { top: calc(var(--header-offset, 64px) + 10px); }
+}
+
+/* Popup "Mục tiêu & kỹ năng" */
+.rm-goal-dialog { width: min(440px, calc(100vw - 32px)); }
+.rm-goal-dialog .rm-title { font-size: 1.15rem; line-height: 1.3; margin: 0; }
+.rm-goal-label { margin: 14px 0 4px; font-size: .78rem; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: var(--primary, #2864dc); }
+.rm-goal-text { margin: 0; font-size: .95rem; line-height: 1.55; }
+.rm-goal-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.rm-goal-chip { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; background: #eef3ff; font-size: .85rem; font-weight: 700; }
+.rm-goal-chip img { width: 18px; height: 18px; }
+@container (max-width: 560px) { .rm-goal-btn::after { transform: rotate(-45deg) !important; } }
+
+/* Nút "Đánh dấu đã học": nút thật (viền liền, nền trắng), cao và rộng bằng nút bên trái */
+.rm-check { border-style: solid; border-color: #c9d5ea; color: #4b5d7c; }
+.rm-check:hover { border-color: #2aa865; background: #f3fbf6; }
+.library-content section[id^="chang-"] li > div:last-child > .rm-check { min-height: 42px; border-radius: 10px; }
+@container (max-width: 640px) {
+    .library-content section[id^="chang-"] li > div:last-child > :is(a.align-center, .rm-check) { flex: 1 1 0; min-width: 0; min-height: 42px; font-size: .85rem; }
+}

@@ -3,7 +3,7 @@
 $shellData ??= json_decode(file_get_contents(__DIR__.'/home-content.json'), true, flags: JSON_THROW_ON_ERROR);
 $sourceLink ??= [Home::class, 'spageLink'];
 $groups ??= [4 => 'Từ vựng', 8 => 'Ngữ pháp & mẫu câu', 15 => 'Chơi & luyện', 17 => 'Về Một Chút English'];
-$shortcuts ??= ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-choi-hoc-tieng-anh'=>'Ôn tập vui','/tu-vung'=>'Từ vựng','/#faq'=>'Hỏi đáp'];
+$shortcuts ??= ['/lo-trinh-hoc-tieng-anh-tu-con-so-0'=>'Lộ trình','/tu-vung'=>'Từ vựng','/tu-dien'=>'Từ điển','/tro-choi-hoc-tieng-anh'=>'Game tiếng Anh','/bai-viet'=>'Bài viết'];
 $currentPath ??= '/';
 $chromeUser = current_user();
 $chromeName = $chromeUser ? trim((string) $chromeUser['name']) : '';

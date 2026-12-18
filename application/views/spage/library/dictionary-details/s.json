@@ -1,0 +1,8922 @@
+{
+ "sorry": {
+  "ipa": {
+   "uk": "/ˈsɒri/",
+   "us": "/ˈsɑːri/"
+  },
+  "syllables": "sor·ry",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh đọc /ˈsɒri/ với âm /ɒ/ ngắn, tròn môi; giọng Mỹ đọc /ˈsɑːri/, miệng mở rộng hơn.",
+   "Âm /s/ đầu là âm gió rõ, không đọc thành “x” nặng hay “sô-ri” kéo dài."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "xin lỗi",
+    "definition": "Dùng để nhận lỗi hoặc xin lỗi ai.",
+    "pattern": "be sorry for/about + N/V-ing",
+    "examples": [
+     {
+      "en": "Sorry, I'm late.",
+      "vi": "Xin lỗi, em đến muộn."
+     },
+     {
+      "en": "I'm sorry for breaking your cup.",
+      "vi": "Mình xin lỗi vì làm vỡ cốc của bạn."
+     },
+     {
+      "en": "Sorry, I didn't hear you.",
+      "vi": "Xin lỗi, tôi không nghe rõ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lấy làm tiếc, buồn",
+    "definition": "Cảm thấy buồn hoặc tiếc cho điều gì, hoặc thương cảm cho ai.",
+    "pattern": "be sorry to hear · feel sorry for + sb",
+    "examples": [
+     {
+      "en": "I'm sorry to hear about your grandfather.",
+      "vi": "Tôi rất tiếc khi nghe tin về ông của bạn."
+     },
+     {
+      "en": "I feel sorry for that little dog.",
+      "vi": "Tôi thấy thương con chó nhỏ đó."
+     }
+    ]
+   },
+   {
+    "pos": "exclamation",
+    "vi": "xin lỗi, gì cơ ạ",
+    "definition": "Dùng để nhờ người khác nhắc lại điều vừa nói.",
+    "examples": [
+     {
+      "en": "Sorry? Could you say that again?",
+      "vi": "Xin lỗi, bạn nói lại được không?"
+     },
+     {
+      "en": "Sorry, what's your name again?",
+      "vi": "Xin lỗi, bạn tên gì nhỉ?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "sorrier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "sorriest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "sorrow"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "so sorry",
+    "vi": "rất xin lỗi",
+    "example": "I'm so sorry about yesterday."
+   },
+   {
+    "en": "feel sorry for",
+    "vi": "thấy thương, tội nghiệp ai",
+    "example": "I feel sorry for him."
+   },
+   {
+    "en": "sorry to hear that",
+    "vi": "rất tiếc khi nghe điều đó",
+    "example": "Oh, I'm sorry to hear that."
+   },
+   {
+    "en": "say sorry",
+    "vi": "nói xin lỗi",
+    "example": "Say sorry to your sister."
+   }
+  ],
+  "usage_notes": [
+   "“Sorry” cũng dùng để chia buồn, không chỉ để nhận lỗi: “I'm sorry to hear that.”",
+   "Muốn xin phép đi qua hay gây chú ý thì dùng “Excuse me”, còn đã làm phiền rồi thì dùng “Sorry”."
+  ],
+  "confusables": [
+   {
+    "word": "excuse me",
+    "note": "dùng trước khi làm phiền ai; “sorry” dùng sau khi đã làm phiền."
+   }
+  ],
+  "synonyms": [
+   "apologetic"
+  ],
+  "related": [
+   "apologize",
+   "excuse me",
+   "apology"
+  ]
+ },
+ "see-you-later": {
+  "ipa": {
+   "uk": "/ˈsiː juː ˈleɪtə/",
+   "us": "/ˈsiː juː ˈleɪt̬ər/"
+  },
+  "syllables": "see you la·ter",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Mỹ đọc âm /t/ trong “later” gần như /d/ nhẹ: “lay-der”.",
+   "Âm /eɪ/ trong “la-” là nguyên âm đôi, không đọc thành “lê”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "hẹn gặp lại, lát gặp nhé",
+    "definition": "Lời chào tạm biệt thân mật khi sẽ gặp lại.",
+    "examples": [
+     {
+      "en": "Bye, Mai! See you later.",
+      "vi": "Chào Mai! Lát gặp nhé."
+     },
+     {
+      "en": "I have to go now. See you later!",
+      "vi": "Mình phải đi rồi. Gặp lại sau nhé!"
+     },
+     {
+      "en": "See you later at the café.",
+      "vi": "Lát nữa gặp ở quán cà phê nhé."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "see you soon",
+    "vi": "sớm gặp lại",
+    "example": "Take care. See you soon!"
+   },
+   {
+    "en": "see you tomorrow",
+    "vi": "mai gặp",
+    "example": "See you tomorrow at school."
+   },
+   {
+    "en": "see you around",
+    "vi": "gặp lại sau nhé (không hẹn cụ thể)",
+    "example": "Nice talking to you. See you around."
+   }
+  ],
+  "usage_notes": [
+   "Rất thân mật, hay rút gọn thành “See you!” hoặc “See ya!”.",
+   "Không nhất thiết phải gặp lại trong ngày; đây chỉ là cách chào tạm biệt."
+  ],
+  "synonyms": [
+   "see you",
+   "bye"
+  ],
+  "related": [
+   "goodbye",
+   "take care"
+  ]
+ },
+ "six": {
+  "ipa": {
+   "uk": "/sɪks/",
+   "us": "/sɪks/"
+  },
+  "syllables": "six",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm cuối /ks/ phải đọc đủ cả /k/ và /s/, không đọc thành “xích” hay “sít”.",
+   "Nguyên âm /ɪ/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "sáu",
+    "definition": "Số 6.",
+    "examples": [
+     {
+      "en": "I get up at six every morning.",
+      "vi": "Tôi dậy lúc sáu giờ mỗi sáng."
+     },
+     {
+      "en": "Six students were absent today.",
+      "vi": "Hôm nay sáu học sinh vắng mặt."
+     },
+     {
+      "en": "We bought six eggs.",
+      "vi": "Chúng tôi mua sáu quả trứng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số thứ tự",
+    "form": "sixth",
+    "ipa": "/sɪksθ/"
+   }
+  ],
+  "usage_notes": [
+   "Số đếm đứng trước danh từ số nhiều mà không cần “a”: “five books”, không nói “five book”."
+  ],
+  "related": [
+   "sixth",
+   "sixteen",
+   "sixty",
+   "half a dozen"
+  ]
+ },
+ "seven": {
+  "ipa": {
+   "uk": "/ˈsevən/",
+   "us": "/ˈsevən/"
+  },
+  "syllables": "sev·en",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Hai âm tiết, nhấn âm đầu: SEV-ən. Âm /v/ ở giữa phải rõ, không đọc thành “se-bần”.",
+   "Âm tiết thứ hai đọc nhẹ /ən/."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "bảy",
+    "definition": "Số 7.",
+    "examples": [
+     {
+      "en": "There are seven days in a week.",
+      "vi": "Một tuần có bảy ngày."
+     },
+     {
+      "en": "Seven is a lucky number for some people.",
+      "vi": "Với nhiều người, bảy là số may mắn."
+     },
+     {
+      "en": "The shop opens at seven a.m.",
+      "vi": "Cửa hàng mở cửa lúc 7 giờ sáng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số thứ tự",
+    "form": "seventh",
+    "ipa": "/ˈsevənθ/"
+   }
+  ],
+  "usage_notes": [
+   "Số đếm đứng trước danh từ số nhiều mà không cần “a”: “five books”, không nói “five book”."
+  ],
+  "related": [
+   "seventh",
+   "seventeen",
+   "seventy",
+   "week"
+  ]
+ },
+ "sixteen": {
+  "ipa": {
+   "uk": "/ˌsɪksˈtiːn/",
+   "us": "/ˌsɪksˈtiːn/"
+  },
+  "syllables": "six·teen",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đuôi “-teen” mang trọng âm và đọc dài /tiːn/; đừng đọc nhẹ thành “-ty” /ti/, nếu không người nghe sẽ hiểu nhầm thành số tròn chục.",
+   "Hai âm tiết six·teen; khi đếm thì có thể nhấn âm đầu, nhưng khi đứng một mình hãy nhấn rõ “-teen”."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "mười sáu",
+    "definition": "Số 16.",
+    "examples": [
+     {
+      "en": "He turned sixteen last week.",
+      "vi": "Cậu ấy tròn mười sáu tuổi tuần trước."
+     },
+     {
+      "en": "Our team has sixteen members.",
+      "vi": "Đội chúng tôi có mười sáu thành viên."
+     },
+     {
+      "en": "Bus number sixteen goes to the zoo.",
+      "vi": "Xe buýt số 16 đi đến sở thú."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số thứ tự",
+    "form": "sixteenth",
+    "ipa": "/ˌsɪksˈtiːnθ/"
+   }
+  ],
+  "usage_notes": [
+   "Số đếm đứng trước danh từ số nhiều mà không cần “a”: “five books”, không nói “five book”.",
+   "Từ 13 đến 19 gọi chung là “teens”; người ở độ tuổi này là “teenager”."
+  ],
+  "confusables": [
+   {
+    "word": "sixty",
+    "note": "số tròn chục, dễ nghe nhầm với sixteen."
+   }
+  ],
+  "related": [
+   "sixteenth",
+   "six"
+  ]
+ },
+ "seventeen": {
+  "ipa": {
+   "uk": "/ˌsevənˈtiːn/",
+   "us": "/ˌsevənˈtiːn/"
+  },
+  "syllables": "sev·en·teen",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đuôi “-teen” mang trọng âm và đọc dài /tiːn/; đừng đọc nhẹ thành “-ty” /ti/, nếu không người nghe sẽ hiểu nhầm thành số tròn chục.",
+   "Hai âm tiết sev·en·teen; khi đếm thì có thể nhấn âm đầu, nhưng khi đứng một mình hãy nhấn rõ “-teen”."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "mười bảy",
+    "definition": "Số 17.",
+    "examples": [
+     {
+      "en": "My sister is seventeen.",
+      "vi": "Chị tôi mười bảy tuổi."
+     },
+     {
+      "en": "There are seventeen chairs in the room.",
+      "vi": "Trong phòng có mười bảy cái ghế."
+     },
+     {
+      "en": "We met at seventeen.",
+      "vi": "Chúng tôi gặp nhau năm mười bảy tuổi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số thứ tự",
+    "form": "seventeenth",
+    "ipa": "/ˌsevənˈtiːnθ/"
+   }
+  ],
+  "usage_notes": [
+   "Số đếm đứng trước danh từ số nhiều mà không cần “a”: “five books”, không nói “five book”.",
+   "Từ 13 đến 19 gọi chung là “teens”; người ở độ tuổi này là “teenager”."
+  ],
+  "confusables": [
+   {
+    "word": "seventy",
+    "note": "số tròn chục, dễ nghe nhầm với seventeen."
+   }
+  ],
+  "related": [
+   "seventeenth",
+   "seven"
+  ]
+ },
+ "sixty": {
+  "ipa": {
+   "uk": "/ˈsɪksti/",
+   "us": "/ˈsɪksti/"
+  },
+  "syllables": "six·ty",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đuôi “-ty” đọc ngắn và nhẹ /ti/, trọng âm rơi vào âm tiết đầu; đừng kéo dài thành “-teen”.",
+   "Giọng Mỹ thường đọc chữ “t” trong đuôi “-ty” thành âm gần /d/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "sáu mươi",
+    "definition": "Số 60.",
+    "examples": [
+     {
+      "en": "There are sixty minutes in an hour.",
+      "vi": "Một giờ có sáu mươi phút."
+     },
+     {
+      "en": "My grandfather is sixty.",
+      "vi": "Ông tôi sáu mươi tuổi."
+     },
+     {
+      "en": "Drive at sixty kilometres per hour.",
+      "vi": "Lái xe ở tốc độ sáu mươi cây số một giờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số thứ tự",
+    "form": "sixtieth",
+    "ipa": "/ˈsɪkstiəθ/"
+   },
+   {
+    "label": "Danh từ (thập niên, độ tuổi)",
+    "form": "sixties"
+   }
+  ],
+  "usage_notes": [
+   "Số đếm đứng trước danh từ số nhiều mà không cần “a”: “five books”, không nói “five book”.",
+   "Số kết hợp viết có gạch nối: twenty-one, forty-five, ninety-nine."
+  ],
+  "confusables": [
+   {
+    "word": "sixteen",
+    "note": "số 16; dễ nghe nhầm với sixty."
+   }
+  ],
+  "related": [
+   "sixteen",
+   "sixtieth",
+   "six",
+   "minute"
+  ]
+ },
+ "seventy": {
+  "ipa": {
+   "uk": "/ˈsevənti/",
+   "us": "/ˈsevənti/"
+  },
+  "syllables": "sev·en·ty",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đuôi “-ty” đọc ngắn và nhẹ /ti/, trọng âm rơi vào âm tiết đầu; đừng kéo dài thành “-teen”.",
+   "Giọng Mỹ thường đọc chữ “t” trong đuôi “-ty” thành âm gần /d/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "bảy mươi",
+    "definition": "Số 70.",
+    "examples": [
+     {
+      "en": "My grandma is seventy.",
+      "vi": "Bà tôi bảy mươi tuổi."
+     },
+     {
+      "en": "Seventy percent of the students passed.",
+      "vi": "Bảy mươi phần trăm học sinh đỗ."
+     },
+     {
+      "en": "The book has seventy pages.",
+      "vi": "Cuốn sách có bảy mươi trang."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số thứ tự",
+    "form": "seventieth",
+    "ipa": "/ˈsevəntiəθ/"
+   },
+   {
+    "label": "Danh từ (thập niên, độ tuổi)",
+    "form": "seventies"
+   }
+  ],
+  "usage_notes": [
+   "Số đếm đứng trước danh từ số nhiều mà không cần “a”: “five books”, không nói “five book”.",
+   "Số kết hợp viết có gạch nối: twenty-one, forty-five, ninety-nine."
+  ],
+  "confusables": [
+   {
+    "word": "seventeen",
+    "note": "số 17; dễ nghe nhầm với seventy."
+   }
+  ],
+  "related": [
+   "seventeen",
+   "seventieth",
+   "seven"
+  ]
+ },
+ "second": {
+  "ipa": {
+   "uk": "/ˈsekənd/",
+   "us": "/ˈsekənd/"
+  },
+  "syllables": "sec·ond",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Hai âm tiết, nhấn âm đầu: SEK-ənd; âm /d/ cuối nhẹ, không đọc thành “xê-côn”.",
+   "Âm tiết thứ hai đọc nhẹ /ənd/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thứ hai",
+    "definition": "Đứng ở vị trí sau thứ nhất.",
+    "examples": [
+     {
+      "en": "She is in the second grade.",
+      "vi": "Bé học lớp hai."
+     },
+     {
+      "en": "Our classroom is on the second floor.",
+      "vi": "Lớp học của chúng tôi ở tầng hai."
+     },
+     {
+      "en": "He came second in the race.",
+      "vi": "Cậu ấy về nhì trong cuộc đua."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giây",
+    "definition": "Đơn vị thời gian, 1/60 phút.",
+    "examples": [
+     {
+      "en": "Wait a second, please.",
+      "vi": "Chờ một chút nhé."
+     },
+     {
+      "en": "There are sixty seconds in a minute.",
+      "vi": "Một phút có sáu mươi giây."
+     },
+     {
+      "en": "The bus left ten seconds ago.",
+      "vi": "Xe buýt vừa đi mười giây trước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số đếm",
+    "form": "two"
+   },
+   {
+    "label": "Số nhiều (giây)",
+    "form": "seconds"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "secondly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wait a second",
+    "vi": "chờ một chút",
+    "example": "Wait a second, I'm coming."
+   },
+   {
+    "en": "second-hand",
+    "vi": "đồ cũ, đã qua sử dụng",
+    "example": "I bought a second-hand bike."
+   },
+   {
+    "en": "second language",
+    "vi": "ngôn ngữ thứ hai",
+    "example": "English is my second language."
+   },
+   {
+    "en": "in a second",
+    "vi": "ngay lập tức",
+    "example": "I'll be there in a second."
+   }
+  ],
+  "usage_notes": [
+   "Tầng: giọng Anh gọi tầng trệt là “ground floor”, nên “second floor” là tầng 3 kiểu Việt; giọng Mỹ thì “second floor” là tầng 2.",
+   "“Just a second” là cách nói thân mật để nhờ ai chờ một lát."
+  ],
+  "related": [
+   "first",
+   "third",
+   "minute",
+   "two"
+  ]
+ },
+ "sister": {
+  "ipa": {
+   "uk": "/ˈsɪstə/",
+   "us": "/ˈsɪstər/"
+  },
+  "syllables": "sis·ter",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /s/ ở cả hai chỗ, không đọc thành “xít-tơ” với âm “x” nặng.",
+   "Nhấn âm đầu: SIS-tə; giọng Mỹ có /r/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chị gái, em gái",
+    "definition": "Con gái cùng bố mẹ với mình.",
+    "examples": [
+     {
+      "en": "My sister works in a bank.",
+      "vi": "Chị tôi làm ở ngân hàng."
+     },
+     {
+      "en": "I share a room with my sister.",
+      "vi": "Tôi ở chung phòng với chị gái."
+     },
+     {
+      "en": "Her little sister is in grade three.",
+      "vi": "Em gái cô ấy học lớp ba."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nữ tu, sơ",
+    "definition": "Người phụ nữ tu hành trong đạo Công giáo.",
+    "examples": [
+     {
+      "en": "Sister Maria teaches at the school.",
+      "vi": "Sơ Maria dạy ở trường."
+     },
+     {
+      "en": "The sisters help poor children.",
+      "vi": "Các sơ giúp đỡ trẻ em nghèo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sisters"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "older/big sister",
+    "vi": "chị gái",
+    "example": "My big sister is getting married."
+   },
+   {
+    "en": "younger/little sister",
+    "vi": "em gái",
+    "example": "My little sister loves cartoons."
+   },
+   {
+    "en": "sister-in-law",
+    "vi": "chị/em dâu, chị/em vợ, chị/em chồng",
+    "example": "My sister-in-law is from Hue."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh không phân biệt chị và em; thêm “older/younger” khi cần.",
+   "Không gọi chị gái là “sister” khi nói chuyện trực tiếp; người Anh gọi bằng tên."
+  ],
+  "synonyms": [
+   "sibling"
+  ],
+  "antonyms": [
+   "brother"
+  ],
+  "related": [
+   "brother",
+   "sibling",
+   "family"
+  ]
+ },
+ "son": {
+  "ipa": {
+   "uk": "/sʌn/",
+   "us": "/sʌn/"
+  },
+  "syllables": "son",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“Son” đọc /sʌn/ giống hệt “sun” (mặt trời); không đọc thành “xon” hay “sơn”.",
+   "Âm /ʌ/ ngắn như “â” trong “sân”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con trai",
+    "definition": "Con là con trai của bố mẹ.",
+    "examples": [
+     {
+      "en": "They have two sons and a daughter.",
+      "vi": "Họ có hai con trai và một con gái."
+     },
+     {
+      "en": "Their son is studying in Australia.",
+      "vi": "Con trai họ đang du học ở Úc."
+     },
+     {
+      "en": "My son is starting first grade.",
+      "vi": "Con trai tôi sắp vào lớp một."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sons"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "only son",
+    "vi": "con trai một",
+    "example": "He is their only son."
+   },
+   {
+    "en": "eldest/youngest son",
+    "vi": "con trai cả/út",
+    "example": "Their eldest son is a pilot."
+   },
+   {
+    "en": "son-in-law",
+    "vi": "con rể",
+    "example": "Their son-in-law is very kind."
+   }
+  ],
+  "usage_notes": [
+   "“Son” chỉ quan hệ với bố mẹ; “cậu bé” nói chung là “boy”.",
+   "Người lớn tuổi đôi khi gọi thân mật một chàng trai trẻ là “son”."
+  ],
+  "confusables": [
+   {
+    "word": "sun",
+    "note": "mặt trời; phát âm giống hệt “son”."
+   },
+   {
+    "word": "boy",
+    "note": "cậu bé nói chung."
+   }
+  ],
+  "antonyms": [
+   "daughter"
+  ],
+  "related": [
+   "daughter",
+   "child",
+   "parents"
+  ]
+ },
+ "see": {
+  "ipa": {
+   "uk": "/siː/",
+   "us": "/siː/"
+  },
+  "syllables": "see",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /s/ đầu nhẹ (không phải “x” nặng), âm /iː/ dài: SEE.",
+   "Đọc giống hệt “sea” (biển)."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nhìn thấy",
+    "definition": "Nhận biết bằng mắt.",
+    "examples": [
+     {
+      "en": "I can see the sea from my window.",
+      "vi": "Tôi có thể thấy biển từ cửa sổ."
+     },
+     {
+      "en": "Did you see that bird?",
+      "vi": "Bạn có thấy con chim đó không?"
+     },
+     {
+      "en": "I can't see without my glasses.",
+      "vi": "Không có kính tôi chẳng nhìn thấy gì."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "gặp",
+    "definition": "Gặp hoặc thăm ai.",
+    "examples": [
+     {
+      "en": "I'm seeing my friends tonight.",
+      "vi": "Tối nay tôi gặp bạn bè."
+     },
+     {
+      "en": "You should see a doctor.",
+      "vi": "Bạn nên đi khám bác sĩ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "hiểu",
+    "definition": "Hiểu ra điều gì.",
+    "examples": [
+     {
+      "en": "I see what you mean.",
+      "vi": "Tôi hiểu ý bạn."
+     },
+     {
+      "en": "Oh, I see.",
+      "vi": "À, ra vậy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "saw",
+    "ipa": "/sɔː/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "seen",
+    "ipa": "/siːn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "seeing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "sees"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "see a film",
+    "vi": "xem phim (ở rạp)",
+    "example": "Let's see a film tonight."
+   },
+   {
+    "en": "see a doctor",
+    "vi": "đi khám bác sĩ",
+    "example": "You look ill. See a doctor."
+   },
+   {
+    "en": "see you",
+    "vi": "hẹn gặp lại",
+    "example": "See you tomorrow!"
+   },
+   {
+    "en": "let me see",
+    "vi": "để tôi xem nào",
+    "example": "Let me see… it's on Tuesday."
+   }
+  ],
+  "usage_notes": [
+   "“See” là thấy (không chủ ý), “look at” là chủ động nhìn, “watch” là xem thứ đang chuyển động (TV, trận bóng).",
+   "Thường dùng với “can”: “I can see…”, ít dùng ở thì tiếp diễn với nghĩa “nhìn thấy”."
+  ],
+  "confusables": [
+   {
+    "word": "look",
+    "note": "nhìn (chủ động)."
+   },
+   {
+    "word": "watch",
+    "note": "xem, theo dõi."
+   },
+   {
+    "word": "sea",
+    "note": "biển; phát âm giống “see”."
+   }
+  ],
+  "related": [
+   "look",
+   "watch",
+   "eye",
+   "notice"
+  ]
+ },
+ "show": {
+  "ipa": {
+   "uk": "/ʃəʊ/",
+   "us": "/ʃoʊ/"
+  },
+  "syllables": "show",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ʃ/ như “s” uốn lưỡi, tròn môi; không đọc thành “sô” hay “xô”.",
+   "Nguyên âm đôi /əʊ/ (Anh) hoặc /oʊ/ (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "cho xem, chỉ cho",
+    "definition": "Để ai nhìn thấy hoặc chỉ cho ai biết cách làm.",
+    "pattern": "show sb sth · show sb how to V",
+    "examples": [
+     {
+      "en": "Show me your homework.",
+      "vi": "Cho cô xem bài tập về nhà."
+     },
+     {
+      "en": "Can you show me the way to the post office?",
+      "vi": "Bạn chỉ đường cho tôi đến bưu điện được không?"
+     },
+     {
+      "en": "Let me show you how to cook rice.",
+      "vi": "Để tôi chỉ bạn cách nấu cơm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "buổi biểu diễn, chương trình",
+    "definition": "Buổi trình diễn, chương trình truyền hình.",
+    "examples": [
+     {
+      "en": "We watched a music show last night.",
+      "vi": "Tối qua chúng tôi xem một buổi biểu diễn âm nhạc."
+     },
+     {
+      "en": "This is my favourite TV show.",
+      "vi": "Đây là chương trình TV yêu thích của tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "showed",
+    "ipa": "/ʃəʊd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "shown",
+    "ipa": "/ʃəʊn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "showing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "shows"
+   },
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "shows"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "show someone around",
+    "vi": "dẫn ai đi tham quan",
+    "example": "I'll show you around the school."
+   },
+   {
+    "en": "TV show",
+    "vi": "chương trình truyền hình",
+    "example": "Do you watch that TV show?"
+   },
+   {
+    "en": "show up",
+    "vi": "xuất hiện, đến",
+    "example": "He didn't show up for class."
+   },
+   {
+    "en": "fashion show",
+    "vi": "buổi trình diễn thời trang",
+    "example": "She went to a fashion show in Hanoi."
+   }
+  ],
+  "usage_notes": [
+   "“Show” + người + vật: “Show me the photo” (cho tôi xem bức ảnh).",
+   "Quá khứ phân từ có thể là “shown” hoặc “showed”, nhưng “shown” phổ biến hơn."
+  ],
+  "related": [
+   "display",
+   "tell",
+   "teach",
+   "programme"
+  ]
+ },
+ "sleep": {
+  "ipa": {
+   "uk": "/sliːp/",
+   "us": "/sliːp/"
+  },
+  "syllables": "sleep",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài: SLEEP; phân biệt với “slip” /slɪp/ (trượt) có âm ngắn.",
+   "Cụm /sl/ đọc liền, không chèn âm “ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "ngủ",
+    "definition": "Nghỉ ngơi với mắt nhắm, cơ thể không hoạt động.",
+    "examples": [
+     {
+      "en": "I sleep eight hours a night.",
+      "vi": "Tôi ngủ tám tiếng mỗi đêm."
+     },
+     {
+      "en": "The baby is sleeping.",
+      "vi": "Em bé đang ngủ."
+     },
+     {
+      "en": "Did you sleep well?",
+      "vi": "Bạn ngủ ngon không?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giấc ngủ",
+    "definition": "Trạng thái ngủ hoặc một khoảng thời gian ngủ.",
+    "examples": [
+     {
+      "en": "You need more sleep.",
+      "vi": "Bạn cần ngủ nhiều hơn."
+     },
+     {
+      "en": "I had a good sleep last night.",
+      "vi": "Tối qua tôi ngủ ngon."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "slept",
+    "ipa": "/slept/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "slept",
+    "ipa": "/slept/"
+   },
+   {
+    "label": "V-ing",
+    "form": "sleeping"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "sleeps"
+   },
+   {
+    "label": "Tính từ",
+    "form": "sleepy (buồn ngủ) / asleep (đang ngủ)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to sleep",
+    "vi": "đi ngủ, chìm vào giấc ngủ",
+    "example": "Go to sleep. It's late."
+   },
+   {
+    "en": "sleep well",
+    "vi": "ngủ ngon",
+    "example": "Good night. Sleep well!"
+   },
+   {
+    "en": "fall asleep",
+    "vi": "ngủ thiếp đi",
+    "example": "I fell asleep on the bus."
+   },
+   {
+    "en": "get enough sleep",
+    "vi": "ngủ đủ giấc",
+    "example": "Teenagers need to get enough sleep."
+   }
+  ],
+  "usage_notes": [
+   "“Go to bed” là lên giường đi ngủ; “go to sleep” là bắt đầu ngủ; “fall asleep” là ngủ thiếp đi.",
+   "Dùng “asleep” sau động từ “be”: “He is asleep”, không nói “He is sleep”."
+  ],
+  "confusables": [
+   {
+    "word": "slip",
+    "note": "trượt; nguyên âm ngắn /ɪ/."
+   }
+  ],
+  "antonyms": [
+   "wake"
+  ],
+  "related": [
+   "bed",
+   "asleep",
+   "sleepy",
+   "dream"
+  ]
+ },
+ "sit": {
+  "ipa": {
+   "uk": "/sɪt/",
+   "us": "/sɪt/"
+  },
+  "syllables": "sit",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn: SIT; phân biệt với “seat” /siːt/ (chỗ ngồi) có âm dài.",
+   "Âm /s/ nhẹ, không đọc thành “xít”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "ngồi",
+    "definition": "Ở tư thế ngồi hoặc ngồi xuống.",
+    "pattern": "sit on/in/at + nơi · sit down",
+    "examples": [
+     {
+      "en": "Sit down, please.",
+      "vi": "Mời ngồi."
+     },
+     {
+      "en": "I sit next to Mai in class.",
+      "vi": "Trong lớp tôi ngồi cạnh Mai."
+     },
+     {
+      "en": "We sat on the beach and watched the sunset.",
+      "vi": "Chúng tôi ngồi trên bãi biển ngắm hoàng hôn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "sat",
+    "ipa": "/sæt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "sat",
+    "ipa": "/sæt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "sitting"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "sits"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sit down",
+    "vi": "ngồi xuống",
+    "example": "Please sit down."
+   },
+   {
+    "en": "sit up",
+    "vi": "ngồi thẳng; ngồi dậy",
+    "example": "Sit up straight!"
+   },
+   {
+    "en": "sit an exam",
+    "vi": "dự thi (Anh)",
+    "example": "She sits her exams in June."
+   },
+   {
+    "en": "sit still",
+    "vi": "ngồi yên",
+    "example": "Kids can't sit still for long."
+   }
+  ],
+  "usage_notes": [
+   "“Sit in a chair” (ghế bành, có tay vịn) nhưng “sit on a chair/stool” (ghế đơn giản). Cả hai đều thường gặp.",
+   "V-ing gấp đôi “t”: sitting."
+  ],
+  "confusables": [
+   {
+    "word": "seat",
+    "note": "chỗ ngồi; âm /iː/ dài."
+   },
+   {
+    "word": "set",
+    "note": "đặt, bộ; âm /e/."
+   }
+  ],
+  "antonyms": [
+   "stand"
+  ],
+  "related": [
+   "seat",
+   "chair",
+   "stand"
+  ]
+ },
+ "stand": {
+  "ipa": {
+   "uk": "/stænd/",
+   "us": "/stænd/"
+  },
+  "syllables": "stand",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm đầu /st/ và cuối /nd/ cần đọc đủ: STAND, không đọc thành “sờ-ten”.",
+   "Âm /æ/ mở miệng rộng."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đứng",
+    "definition": "Ở tư thế đứng hoặc đứng dậy.",
+    "pattern": "stand up · stand + nơi chốn",
+    "examples": [
+     {
+      "en": "Please stand up.",
+      "vi": "Mời các em đứng dậy."
+     },
+     {
+      "en": "We stood in line for the bus.",
+      "vi": "Chúng tôi xếp hàng đợi xe buýt."
+     },
+     {
+      "en": "Don't stand near the edge.",
+      "vi": "Đừng đứng gần mép."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chịu đựng",
+    "definition": "Chịu được (thường ở câu phủ định).",
+    "pattern": "can't stand + N/V-ing",
+    "examples": [
+     {
+      "en": "I can't stand the heat.",
+      "vi": "Tôi không chịu nổi cái nóng."
+     },
+     {
+      "en": "She can't stand waiting.",
+      "vi": "Cô ấy không chịu được việc phải chờ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quầy hàng",
+    "definition": "Quầy nhỏ bán hàng ngoài trời hoặc ở hội chợ.",
+    "examples": [
+     {
+      "en": "He sells sugarcane juice at a small stand.",
+      "vi": "Anh ấy bán nước mía ở một quầy nhỏ."
+     },
+     {
+      "en": "Visit our stand at the book fair.",
+      "vi": "Hãy ghé quầy của chúng tôi ở hội sách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "stood",
+    "ipa": "/stʊd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "stood",
+    "ipa": "/stʊd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "standing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "stands"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "stand up",
+    "vi": "đứng dậy",
+    "example": "Stand up when the teacher comes in."
+   },
+   {
+    "en": "stand in line",
+    "vi": "xếp hàng",
+    "example": "We stood in line for tickets."
+   },
+   {
+    "en": "stand for",
+    "vi": "viết tắt của",
+    "example": "“UN” stands for United Nations."
+   },
+   {
+    "en": "can't stand",
+    "vi": "không chịu được",
+    "example": "I can't stand loud music."
+   }
+  ],
+  "usage_notes": [
+   "Quá khứ bất quy tắc: stand → stood → stood.",
+   "“Stand for” rất hay dùng để giải thích chữ viết tắt."
+  ],
+  "antonyms": [
+   "sit"
+  ],
+  "related": [
+   "sit",
+   "stay",
+   "wait"
+  ]
+ },
+ "start": {
+  "ipa": {
+   "uk": "/stɑːt/",
+   "us": "/stɑːrt/"
+  },
+  "syllables": "start",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /st/ đầu đọc liền, âm /ɑː/ dài: START. Giọng Mỹ có /r/.",
+   "Quá khứ “started” đọc /ˈstɑːtɪd/, thêm âm tiết /ɪd/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "bắt đầu",
+    "definition": "Bắt đầu làm hoặc bắt đầu diễn ra.",
+    "pattern": "start + V-ing / to V",
+    "examples": [
+     {
+      "en": "The class starts at seven.",
+      "vi": "Lớp học bắt đầu lúc bảy giờ."
+     },
+     {
+      "en": "Let's start the lesson.",
+      "vi": "Chúng ta bắt đầu bài học nhé."
+     },
+     {
+      "en": "It started to rain.",
+      "vi": "Trời bắt đầu mưa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "khởi động, thành lập",
+    "definition": "Cho máy chạy; mở công ty, doanh nghiệp.",
+    "examples": [
+     {
+      "en": "I can't start the motorbike.",
+      "vi": "Tôi không nổ được xe máy."
+     },
+     {
+      "en": "She started her own business.",
+      "vi": "Cô ấy tự mở doanh nghiệp riêng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự bắt đầu, khởi đầu",
+    "definition": "Điểm hoặc lúc bắt đầu.",
+    "examples": [
+     {
+      "en": "We were late for the start of the film.",
+      "vi": "Chúng tôi đến muộn, lỡ đầu phim."
+     },
+     {
+      "en": "It's a good start.",
+      "vi": "Đó là một khởi đầu tốt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "started",
+    "ipa": "/ˈstɑːtɪd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "started",
+    "ipa": "/ˈstɑːtɪd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "starting"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "starts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "start work",
+    "vi": "bắt đầu làm việc",
+    "example": "I start work at eight."
+   },
+   {
+    "en": "start school",
+    "vi": "bắt đầu đi học",
+    "example": "My son starts school in September."
+   },
+   {
+    "en": "from the start",
+    "vi": "ngay từ đầu",
+    "example": "I liked her from the start."
+   },
+   {
+    "en": "start a business",
+    "vi": "khởi nghiệp",
+    "example": "He wants to start a business."
+   }
+  ],
+  "usage_notes": [
+   "Sau “start” dùng được cả V-ing và to V với nghĩa gần như nhau: start learning = start to learn.",
+   "“Begin” trang trọng hơn một chút; với máy móc chỉ dùng “start”."
+  ],
+  "synonyms": [
+   "begin"
+  ],
+  "antonyms": [
+   "finish",
+   "stop",
+   "end"
+  ],
+  "related": [
+   "begin",
+   "beginning",
+   "finish"
+  ]
+ },
+ "stop": {
+  "ipa": {
+   "uk": "/stɒp/",
+   "us": "/stɑːp/"
+  },
+  "syllables": "stop",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /st/ đầu đọc liền; giọng Anh âm /ɒ/ ngắn tròn môi, giọng Mỹ /ɑː/ mở rộng.",
+   "Âm /p/ cuối khép môi dứt khoát, không đọc thành “sờ-tốp”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "dừng lại, ngừng",
+    "definition": "Không tiếp tục di chuyển hoặc làm việc gì.",
+    "pattern": "stop + V-ing (ngừng làm) · stop to V (dừng lại để làm)",
+    "examples": [
+     {
+      "en": "Stop! The light is red.",
+      "vi": "Dừng lại! Đèn đỏ rồi."
+     },
+     {
+      "en": "The rain stopped at noon.",
+      "vi": "Mưa tạnh lúc trưa."
+     },
+     {
+      "en": "Stop talking, please.",
+      "vi": "Đừng nói chuyện nữa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trạm, điểm dừng",
+    "definition": "Nơi xe buýt, tàu dừng đón khách.",
+    "examples": [
+     {
+      "en": "Get off at the next stop.",
+      "vi": "Xuống ở trạm tiếp theo."
+     },
+     {
+      "en": "The bus stop is near my school.",
+      "vi": "Trạm xe buýt ở gần trường tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "stopped",
+    "ipa": "/stɒpt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "stopped",
+    "ipa": "/stɒpt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "stopping"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "stops"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bus stop",
+    "vi": "trạm xe buýt",
+    "example": "Wait for me at the bus stop."
+   },
+   {
+    "en": "stop by",
+    "vi": "ghé qua",
+    "example": "Stop by my house after school."
+   },
+   {
+    "en": "stop someone from",
+    "vi": "ngăn ai làm gì",
+    "example": "The rain stopped us from going out."
+   },
+   {
+    "en": "come to a stop",
+    "vi": "dừng hẳn",
+    "example": "The train came to a stop."
+   }
+  ],
+  "usage_notes": [
+   "“Stop smoking” (bỏ hút thuốc) khác “stop to smoke” (dừng lại để hút thuốc).",
+   "Gấp đôi “p” khi thêm đuôi: stopped, stopping."
+  ],
+  "synonyms": [
+   "end",
+   "quit"
+  ],
+  "antonyms": [
+   "start",
+   "go",
+   "continue"
+  ],
+  "related": [
+   "finish",
+   "pause",
+   "station"
+  ]
+ },
+ "sell": {
+  "ipa": {
+   "uk": "/sel/",
+   "us": "/sel/"
+  },
+  "syllables": "sell",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /l/ cuối là “l tối”, cần chạm lưỡi; không đọc thành “seo”.",
+   "Đọc giống hệt “cell”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "bán",
+    "definition": "Đổi hàng hóa lấy tiền.",
+    "pattern": "sell sb sth · sell sth to sb · sell sth for + giá",
+    "examples": [
+     {
+      "en": "They sell fruit at the market.",
+      "vi": "Họ bán trái cây ở chợ."
+     },
+     {
+      "en": "He sold his old motorbike.",
+      "vi": "Anh ấy đã bán chiếc xe máy cũ."
+     },
+     {
+      "en": "Do you sell phone cards?",
+      "vi": "Ở đây có bán thẻ điện thoại không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "sold",
+    "ipa": "/səʊld/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "sold",
+    "ipa": "/səʊld/"
+   },
+   {
+    "label": "V-ing",
+    "form": "selling"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "sells"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "seller"
+   },
+   {
+    "label": "Danh từ",
+    "form": "sale"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sell out",
+    "vi": "bán hết",
+    "example": "The tickets sold out in an hour."
+   },
+   {
+    "en": "sell well",
+    "vi": "bán chạy",
+    "example": "This book sells well."
+   },
+   {
+    "en": "for sale",
+    "vi": "rao bán",
+    "example": "This house is for sale."
+   },
+   {
+    "en": "best-seller",
+    "vi": "sách/sản phẩm bán chạy nhất",
+    "example": "Her new novel is a best-seller."
+   }
+  ],
+  "usage_notes": [
+   "“Sold out” là “hết hàng, hết vé”.",
+   "Quá khứ bất quy tắc: sell → sold → sold."
+  ],
+  "confusables": [
+   {
+    "word": "cell",
+    "note": "tế bào; phòng giam; phát âm giống “sell”."
+   }
+  ],
+  "antonyms": [
+   "buy"
+  ],
+  "related": [
+   "buy",
+   "sale",
+   "shop",
+   "seller"
+  ]
+ },
+ "send": {
+  "ipa": {
+   "uk": "/send/",
+   "us": "/send/"
+  },
+  "syllables": "send",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /s/ nhẹ, cụm cuối /nd/ đọc đủ: SEND, không đọc thành “xen” hay “sén”.",
+   "Quá khứ “sent” kết thúc bằng /t/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "gửi",
+    "definition": "Làm cho thư, tin nhắn, hàng hóa đến với ai.",
+    "pattern": "send sb sth · send sth to sb",
+    "examples": [
+     {
+      "en": "Send me a message when you get home.",
+      "vi": "Về đến nhà thì nhắn tin cho tôi."
+     },
+     {
+      "en": "I sent the photos by email.",
+      "vi": "Tôi đã gửi ảnh qua email."
+     },
+     {
+      "en": "My aunt sent us a box of mangoes.",
+      "vi": "Dì tôi gửi cho chúng tôi một thùng xoài."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "sent",
+    "ipa": "/sent/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "sent",
+    "ipa": "/sent/"
+   },
+   {
+    "label": "V-ing",
+    "form": "sending"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "sends"
+   },
+   {
+    "label": "Danh từ (người gửi)",
+    "form": "sender"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "send a message",
+    "vi": "gửi tin nhắn",
+    "example": "I'll send you a message later."
+   },
+   {
+    "en": "send an email",
+    "vi": "gửi email",
+    "example": "Please send an email to the school."
+   },
+   {
+    "en": "send back",
+    "vi": "gửi trả lại",
+    "example": "The shirt was too small, so I sent it back."
+   },
+   {
+    "en": "send my love/regards",
+    "vi": "gửi lời hỏi thăm",
+    "example": "Send my love to your mum."
+   }
+  ],
+  "usage_notes": [
+   "“Send” + người + vật: “send me the file” = “send the file to me”.",
+   "Quá khứ bất quy tắc: send → sent → sent (không phải “sended”)."
+  ],
+  "antonyms": [
+   "receive"
+  ],
+  "related": [
+   "receive",
+   "mail",
+   "message",
+   "post"
+  ]
+ },
+ "stay": {
+  "ipa": {
+   "uk": "/steɪ/",
+   "us": "/steɪ/"
+  },
+  "syllables": "stay",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /st/ đầu đọc liền, nguyên âm đôi /eɪ/: STAY, không đọc thành “sờ-tê”.",
+   "Âm /t/ sau /s/ không bật hơi mạnh."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "ở lại",
+    "definition": "Tiếp tục ở một nơi, không rời đi.",
+    "examples": [
+     {
+      "en": "Stay here. I'll be back.",
+      "vi": "Ở đây nhé, tôi sẽ quay lại."
+     },
+     {
+      "en": "I stayed at home last weekend.",
+      "vi": "Cuối tuần trước tôi ở nhà."
+     },
+     {
+      "en": "Can you stay for dinner?",
+      "vi": "Bạn ở lại ăn tối được không?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "lưu trú, ở tạm",
+    "definition": "Sống tạm ở đâu trong thời gian ngắn.",
+    "pattern": "stay at/in + nơi · stay with + người",
+    "examples": [
+     {
+      "en": "We stayed in a hotel near the beach.",
+      "vi": "Chúng tôi ở khách sạn gần biển."
+     },
+     {
+      "en": "I'm staying with my aunt in Saigon.",
+      "vi": "Tôi đang ở nhờ nhà dì ở Sài Gòn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thời gian lưu trú",
+    "definition": "Khoảng thời gian ở một nơi.",
+    "examples": [
+     {
+      "en": "Enjoy your stay in Hoi An!",
+      "vi": "Chúc bạn có kỳ lưu trú vui ở Hội An!"
+     },
+     {
+      "en": "We had a short stay in Hue.",
+      "vi": "Chúng tôi ở Huế một thời gian ngắn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "stayed",
+    "ipa": "/steɪd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "stayed",
+    "ipa": "/steɪd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "staying"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "stays"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "stay at home",
+    "vi": "ở nhà",
+    "example": "I stayed at home because it rained."
+   },
+   {
+    "en": "stay up",
+    "vi": "thức khuya",
+    "example": "Don't stay up too late."
+   },
+   {
+    "en": "stay in touch",
+    "vi": "giữ liên lạc",
+    "example": "Let's stay in touch."
+   },
+   {
+    "en": "stay healthy",
+    "vi": "giữ gìn sức khỏe",
+    "example": "Eat well to stay healthy."
+   }
+  ],
+  "usage_notes": [
+   "“Stay” chỉ việc ở tạm; sống lâu dài ở đâu thì dùng “live”: “I live in Hanoi” (thường trú), “I'm staying in Hanoi” (đang ở tạm).",
+   "“Stay” + tính từ nghĩa là “giữ ở trạng thái”: stay calm, stay awake."
+  ],
+  "confusables": [
+   {
+    "word": "live",
+    "note": "sống, cư trú lâu dài."
+   }
+  ],
+  "antonyms": [
+   "leave",
+   "go"
+  ],
+  "related": [
+   "live",
+   "remain",
+   "hotel",
+   "visit"
+  ]
+ },
+ "smile": {
+  "ipa": {
+   "uk": "/smaɪl/",
+   "us": "/smaɪl/"
+  },
+  "syllables": "smile",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm phụ âm đầu /sm/ đọc liền, không chèn âm “sờ-mai”. Nguyên âm /aɪ/ rồi đến /l/ cuối: SMAIL.",
+   "Chữ “e” cuối câm, không đọc."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nụ cười",
+    "definition": "Vẻ mặt vui khi khóe miệng nhếch lên, thường không phát ra tiếng.",
+    "examples": [
+     {
+      "en": "She has a lovely smile.",
+      "vi": "Cô ấy có nụ cười rất đẹp."
+     },
+     {
+      "en": "The baby gave me a big smile.",
+      "vi": "Em bé cười với tôi thật tươi."
+     },
+     {
+      "en": "He said hello with a smile.",
+      "vi": "Anh ấy chào với một nụ cười."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "mỉm cười",
+    "definition": "Làm nét mặt vui vẻ, khóe miệng cong lên.",
+    "pattern": "smile at somebody",
+    "examples": [
+     {
+      "en": "Smile for the photo!",
+      "vi": "Cười lên để chụp ảnh nào!"
+     },
+     {
+      "en": "My grandma always smiles at me.",
+      "vi": "Bà tôi lúc nào cũng mỉm cười với tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "smiles"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "smiled"
+   },
+   {
+    "label": "V-ing",
+    "form": "smiling"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "smiles"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a big smile",
+    "vi": "nụ cười tươi",
+    "example": "She gave a big smile."
+   },
+   {
+    "en": "smile at",
+    "vi": "mỉm cười với",
+    "example": "The waiter smiled at us."
+   },
+   {
+    "en": "with a smile",
+    "vi": "với nụ cười",
+    "example": "Answer the phone with a smile."
+   },
+   {
+    "en": "make somebody smile",
+    "vi": "làm ai đó mỉm cười",
+    "example": "Your message made me smile."
+   }
+  ],
+  "usage_notes": [
+   "“smile” là cười mỉm, không thành tiếng; cười thành tiếng là “laugh”.",
+   "Mỉm cười với ai dùng “smile at”, không dùng “smile to”."
+  ],
+  "confusables": [
+   {
+    "word": "laugh",
+    "note": "cười thành tiếng, cười to."
+   }
+  ],
+  "synonyms": [
+   "grin"
+  ],
+  "antonyms": [
+   "frown"
+  ],
+  "related": [
+   "laugh",
+   "happy",
+   "face"
+  ]
+ },
+ "swim": {
+  "ipa": {
+   "uk": "/swɪm/",
+   "us": "/swɪm/"
+  },
+  "syllables": "swim",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /sw/ đọc liền, môi tròn khi bắt đầu: SWIM. Âm /ɪ/ ngắn như “i” trong “ít”.",
+   "Âm /m/ cuối phải ngậm môi lại, không bỏ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "bơi",
+    "definition": "Di chuyển trong nước bằng tay và chân.",
+    "examples": [
+     {
+      "en": "Can you swim?",
+      "vi": "Bạn biết bơi không?"
+     },
+     {
+      "en": "We swim in the sea at Nha Trang.",
+      "vi": "Chúng tôi bơi ở biển Nha Trang."
+     },
+     {
+      "en": "Fish swim in the river.",
+      "vi": "Cá bơi dưới sông."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lần bơi, cuộc bơi",
+    "definition": "Một lần đi bơi.",
+    "examples": [
+     {
+      "en": "Let's go for a swim.",
+      "vi": "Đi bơi một chút nào."
+     },
+     {
+      "en": "I had a quick swim before work.",
+      "vi": "Tôi bơi nhanh một lúc trước khi đi làm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "swam",
+    "ipa": "/swæm/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "swum",
+    "ipa": "/swʌm/"
+   },
+   {
+    "label": "V-ing",
+    "form": "swimming"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "swims"
+   },
+   {
+    "label": "Danh từ",
+    "form": "swimmer (người bơi)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go swimming",
+    "vi": "đi bơi",
+    "example": "We go swimming every Sunday."
+   },
+   {
+    "en": "swimming pool",
+    "vi": "bể bơi",
+    "example": "The hotel has a swimming pool."
+   },
+   {
+    "en": "learn to swim",
+    "vi": "học bơi",
+    "example": "Children should learn to swim."
+   },
+   {
+    "en": "go for a swim",
+    "vi": "đi bơi một lúc",
+    "example": "Let's go for a swim."
+   }
+  ],
+  "usage_notes": [
+   "V-ing gấp đôi “m”: swimming. Bất quy tắc: swim → swam → swum.",
+   "Nói “đi bơi” dùng “go swimming”, không nói “go to swim”."
+  ],
+  "confusables": [
+   {
+    "word": "swing",
+    "note": "đu, cái xích đu: chỉ khác âm cuối."
+   }
+  ],
+  "related": [
+   "pool",
+   "water",
+   "sea",
+   "dive"
+  ]
+ },
+ "smell": {
+  "ipa": {
+   "uk": "/smel/",
+   "us": "/smel/"
+  },
+  "syllables": "smell",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Cụm /sm/ đọc liền, cuối là /l/: SMEL. Đừng chèn âm “sờ-meo”.",
+   "Âm /l/ cuối: đặt lưỡi lên chân răng trên, không biến thành “o”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "ngửi",
+    "definition": "Dùng mũi để nhận biết mùi.",
+    "examples": [
+     {
+      "en": "Smell these flowers!",
+      "vi": "Ngửi mấy bông hoa này xem!"
+     },
+     {
+      "en": "Can you smell something burning?",
+      "vi": "Bạn có ngửi thấy mùi gì cháy không?"
+     },
+     {
+      "en": "The dog smelled my bag.",
+      "vi": "Con chó ngửi túi của tôi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "có mùi",
+    "definition": "Tỏa ra mùi nào đó (+ tính từ hoặc like).",
+    "pattern": "smell + tính từ · smell like/of + N",
+    "examples": [
+     {
+      "en": "This soup smells good.",
+      "vi": "Món canh này thơm quá."
+     },
+     {
+      "en": "Your shoes smell bad!",
+      "vi": "Giày của bạn hôi quá!"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mùi",
+    "definition": "Thứ mà mũi nhận biết được.",
+    "examples": [
+     {
+      "en": "I love the smell of coffee.",
+      "vi": "Tôi thích mùi cà phê."
+     },
+     {
+      "en": "What's that smell?",
+      "vi": "Mùi gì thế?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "smelled / smelt (Anh)"
+   },
+   {
+    "label": "V-ing",
+    "form": "smelling"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "smells"
+   },
+   {
+    "label": "Tính từ",
+    "form": "smelly (hôi)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "smell good",
+    "vi": "thơm",
+    "example": "The bread smells good."
+   },
+   {
+    "en": "smell bad",
+    "vi": "hôi, có mùi khó chịu",
+    "example": "The rubbish smells bad."
+   },
+   {
+    "en": "sense of smell",
+    "vi": "khứu giác",
+    "example": "Dogs have a great sense of smell."
+   },
+   {
+    "en": "smell of",
+    "vi": "có mùi của",
+    "example": "The kitchen smells of fish sauce."
+   }
+  ],
+  "usage_notes": [
+   "Sau “smell” (có mùi) dùng tính từ, không dùng trạng từ: It smells good, không nói “smells well”.",
+   "“smell” một mình (không có tính từ) thường hiểu là có mùi hôi: Your socks smell!"
+  ],
+  "confusables": [
+   {
+    "word": "taste",
+    "note": "nếm, có vị."
+   },
+   {
+    "word": "smile",
+    "note": "nụ cười; viết gần giống."
+   }
+  ],
+  "synonyms": [
+   "scent",
+   "odour"
+  ],
+  "related": [
+   "nose",
+   "taste",
+   "smelly",
+   "perfume"
+  ]
+ },
+ "spend": {
+  "ipa": {
+   "uk": "/spend/",
+   "us": "/spend/"
+  },
+  "syllables": "spend",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /sp/ đầu đọc liền, /p/ không bật hơi mạnh. Cuối là /nd/: SPEND, đừng bỏ /d/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "tiêu (tiền)",
+    "definition": "Dùng tiền để mua thứ gì.",
+    "pattern": "spend + tiền + on + N",
+    "examples": [
+     {
+      "en": "How much did you spend?",
+      "vi": "Bạn đã tiêu bao nhiêu tiền?"
+     },
+     {
+      "en": "I spent 200,000 dong on books.",
+      "vi": "Tôi tiêu 200.000 đồng mua sách."
+     },
+     {
+      "en": "Don't spend all your money.",
+      "vi": "Đừng tiêu hết tiền nhé."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "dành (thời gian)",
+    "definition": "Dùng thời gian để làm việc gì hoặc ở đâu.",
+    "pattern": "spend + thời gian + V-ing",
+    "examples": [
+     {
+      "en": "We spent Tet with our grandparents.",
+      "vi": "Chúng tôi đón Tết cùng ông bà."
+     },
+     {
+      "en": "She spends two hours a day studying.",
+      "vi": "Cô ấy dành hai giờ mỗi ngày để học."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "spent",
+    "ipa": "/spent/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "spent",
+    "ipa": "/spent/"
+   },
+   {
+    "label": "V-ing",
+    "form": "spending"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "spends"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "spend money",
+    "vi": "tiêu tiền",
+    "example": "He spends a lot of money on games."
+   },
+   {
+    "en": "spend time",
+    "vi": "dành thời gian",
+    "example": "I want to spend more time with my kids."
+   },
+   {
+    "en": "spend the night",
+    "vi": "ở lại qua đêm",
+    "example": "We spent the night in Da Lat."
+   },
+   {
+    "en": "spend the weekend",
+    "vi": "trải qua cuối tuần",
+    "example": "How did you spend the weekend?"
+   }
+  ],
+  "usage_notes": [
+   "Cấu trúc hay dùng: spend money ON something, spend time V-ing. Không nói “spend money to buy”.",
+   "Bất quy tắc: spend → spent → spent."
+  ],
+  "confusables": [
+   {
+    "word": "pay",
+    "note": "trả tiền (cho ai, cho cái gì)."
+   },
+   {
+    "word": "waste",
+    "note": "lãng phí."
+   }
+  ],
+  "antonyms": [
+   "save",
+   "earn"
+  ],
+  "related": [
+   "money",
+   "buy",
+   "shopping",
+   "time"
+  ]
+ },
+ "save": {
+  "ipa": {
+   "uk": "/seɪv/",
+   "us": "/seɪv/"
+  },
+  "syllables": "save",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm /eɪ/ như “ây”, âm cuối /v/ có rung: SEIV. Đừng đọc “sếp” hay “seo”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "tiết kiệm, để dành",
+    "definition": "Giữ lại tiền hoặc vật để dùng sau.",
+    "pattern": "save (up) for + N",
+    "examples": [
+     {
+      "en": "I save some money every month.",
+      "vi": "Mỗi tháng tôi để dành một ít tiền."
+     },
+     {
+      "en": "She's saving for a new phone.",
+      "vi": "Cô ấy đang tiết kiệm để mua điện thoại mới."
+     },
+     {
+      "en": "Turn off the lights to save electricity.",
+      "vi": "Tắt đèn để tiết kiệm điện."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cứu",
+    "definition": "Giúp ai thoát khỏi nguy hiểm.",
+    "examples": [
+     {
+      "en": "The firefighter saved the child.",
+      "vi": "Lính cứu hỏa đã cứu đứa bé."
+     },
+     {
+      "en": "Wearing a helmet can save your life.",
+      "vi": "Đội mũ bảo hiểm có thể cứu mạng bạn."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "lưu (tệp)",
+    "definition": "Ghi dữ liệu lại trên máy tính, điện thoại.",
+    "examples": [
+     {
+      "en": "Don't forget to save your file.",
+      "vi": "Đừng quên lưu tệp nhé."
+     },
+     {
+      "en": "Save the photo to your phone.",
+      "vi": "Lưu ảnh vào điện thoại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "saved"
+   },
+   {
+    "label": "V-ing",
+    "form": "saving"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "saves"
+   },
+   {
+    "label": "Danh từ",
+    "form": "savings (tiền tiết kiệm)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "save money",
+    "vi": "tiết kiệm tiền",
+    "example": "I want to save money for college."
+   },
+   {
+    "en": "save time",
+    "vi": "tiết kiệm thời gian",
+    "example": "Taking the motorway saves time."
+   },
+   {
+    "en": "save somebody's life",
+    "vi": "cứu mạng ai",
+    "example": "The doctor saved his life."
+   },
+   {
+    "en": "save up",
+    "vi": "dành dụm",
+    "example": "He's saving up for a bike."
+   }
+  ],
+  "usage_notes": [
+   "“save money” là để dành tiền; “spend money” là tiêu tiền. Hai từ trái nghĩa nhau.",
+   "“save” còn dùng cho thủ môn: The goalkeeper made a great save (pha cứu thua)."
+  ],
+  "confusables": [
+   {
+    "word": "safe",
+    "note": "an toàn (tính từ), đọc /seɪf/."
+   },
+   {
+    "word": "keep",
+    "note": "giữ (không nhất thiết để dành)."
+   }
+  ],
+  "synonyms": [
+   "keep",
+   "rescue"
+  ],
+  "antonyms": [
+   "spend",
+   "waste"
+  ],
+  "related": [
+   "money",
+   "bank",
+   "savings"
+  ]
+ },
+ "search": {
+  "ipa": {
+   "uk": "/sɜːtʃ/",
+   "us": "/sɝːtʃ/"
+  },
+  "syllables": "search",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“ear” ở đây đọc /ɜː/ như “ơ” dài, cuối là /tʃ/: SƠ-CH. Đừng đọc “sia” hay “sợt”.",
+   "Giọng Mỹ có âm /r/ uốn lưỡi: /sɝːtʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "tìm kiếm",
+    "definition": "Tìm kỹ để thấy ai hoặc cái gì; tìm thông tin trên mạng.",
+    "pattern": "search for + N · search + nơi",
+    "examples": [
+     {
+      "en": "I searched everywhere for my keys.",
+      "vi": "Tôi tìm chìa khóa khắp nơi."
+     },
+     {
+      "en": "Search the word online.",
+      "vi": "Tìm từ đó trên mạng đi."
+     },
+     {
+      "en": "Police searched the house.",
+      "vi": "Cảnh sát lục soát ngôi nhà."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự tìm kiếm",
+    "definition": "Việc tìm kiếm.",
+    "examples": [
+     {
+      "en": "The search for the missing boy continues.",
+      "vi": "Cuộc tìm kiếm cậu bé mất tích vẫn tiếp tục."
+     },
+     {
+      "en": "Do a quick search on Google.",
+      "vi": "Tìm nhanh trên Google đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "searched",
+    "ipa": "/sɜːtʃt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "searching"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "searches"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "search for",
+    "vi": "tìm kiếm (cái gì)",
+    "example": "They are searching for a new house."
+   },
+   {
+    "en": "search online",
+    "vi": "tìm trên mạng",
+    "example": "I searched online for recipes."
+   },
+   {
+    "en": "search engine",
+    "vi": "công cụ tìm kiếm",
+    "example": "Google is a search engine."
+   },
+   {
+    "en": "in search of",
+    "vi": "đi tìm",
+    "example": "They went in search of food."
+   }
+  ],
+  "usage_notes": [
+   "“search the room” là lục soát căn phòng; “search for the key” là tìm chìa khóa. Thiếu “for” nghĩa thay đổi.",
+   "“look for” thông dụng hơn trong văn nói hằng ngày."
+  ],
+  "confusables": [
+   {
+    "word": "look for",
+    "note": "tìm (thân mật hơn)."
+   },
+   {
+    "word": "research",
+    "note": "nghiên cứu."
+   }
+  ],
+  "synonyms": [
+   "look for",
+   "seek"
+  ],
+  "antonyms": [
+   "find"
+  ],
+  "related": [
+   "find",
+   "look",
+   "internet"
+  ]
+ },
+ "small": {
+  "ipa": {
+   "uk": "/smɔːl/",
+   "us": "/smɔːl/"
+  },
+  "syllables": "small",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“a” trước “ll” đọc /ɔː/ như “o” dài: SMOL. Đừng đọc “sờ-man” hay “smôn”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nhỏ, bé",
+    "definition": "Có kích thước, số lượng hoặc mức độ nhỏ.",
+    "examples": [
+     {
+      "en": "I live in a small village.",
+      "vi": "Tôi sống ở một ngôi làng nhỏ."
+     },
+     {
+      "en": "Can I have a small coffee?",
+      "vi": "Cho tôi một ly cà phê nhỏ."
+     },
+     {
+      "en": "This shirt is too small for me.",
+      "vi": "Cái áo này chật quá với tôi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nhỏ tuổi",
+    "definition": "Còn bé, ít tuổi.",
+    "examples": [
+     {
+      "en": "They have two small children.",
+      "vi": "Họ có hai đứa con nhỏ."
+     },
+     {
+      "en": "When I was small, I lived in Hue.",
+      "vi": "Hồi nhỏ, tôi sống ở Huế."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "smaller"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "smallest"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "small town",
+    "vi": "thị trấn nhỏ",
+    "example": "She grew up in a small town."
+   },
+   {
+    "en": "small talk",
+    "vi": "chuyện phiếm xã giao",
+    "example": "I'm not good at small talk."
+   },
+   {
+    "en": "small amount",
+    "vi": "lượng nhỏ",
+    "example": "Add a small amount of salt."
+   },
+   {
+    "en": "small size",
+    "vi": "cỡ nhỏ",
+    "example": "Do you have this in a small size?"
+   }
+  ],
+  "usage_notes": [
+   "“small” nói về kích thước khách quan; “little” thường mang cảm xúc dễ thương: a little puppy.",
+   "Quần áo chật thường nói “too small” chứ không dùng “narrow”."
+  ],
+  "confusables": [
+   {
+    "word": "little",
+    "note": "nhỏ, bé (thêm sắc thái tình cảm)."
+   }
+  ],
+  "synonyms": [
+   "little",
+   "tiny"
+  ],
+  "antonyms": [
+   "big",
+   "large"
+  ],
+  "related": [
+   "tiny",
+   "little",
+   "size"
+  ]
+ },
+ "short": {
+  "ipa": {
+   "uk": "/ʃɔːt/",
+   "us": "/ʃɔːrt/"
+  },
+  "syllables": "short",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /ʃ/ như “s” nặng, môi chu ra; “or” đọc /ɔː/ dài. Cuối là /t/: SHOT, đừng bỏ /t/.",
+   "Giọng Mỹ có /r/ uốn lưỡi: /ʃɔːrt/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ngắn",
+    "definition": "Có chiều dài hoặc thời gian nhỏ.",
+    "examples": [
+     {
+      "en": "She has short hair.",
+      "vi": "Cô ấy để tóc ngắn."
+     },
+     {
+      "en": "This is a short story.",
+      "vi": "Đây là một truyện ngắn."
+     },
+     {
+      "en": "We had a short break.",
+      "vi": "Chúng tôi nghỉ giải lao một lát."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thấp",
+    "definition": "Có chiều cao dưới mức bình thường (người).",
+    "examples": [
+     {
+      "en": "My brother is short but strong.",
+      "vi": "Anh tôi thấp nhưng khỏe."
+     },
+     {
+      "en": "I'm shorter than my sister.",
+      "vi": "Tôi thấp hơn chị tôi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thiếu",
+    "definition": "Không đủ (tiền, thời gian, người).",
+    "pattern": "be short of + N",
+    "examples": [
+     {
+      "en": "I'm 10,000 dong short.",
+      "vi": "Tôi thiếu 10.000 đồng."
+     },
+     {
+      "en": "We are short of time.",
+      "vi": "Chúng ta không còn nhiều thời gian."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "shorter"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "shortest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "shortly (sắp, chẳng bao lâu)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "short hair",
+    "vi": "tóc ngắn",
+    "example": "He has short hair."
+   },
+   {
+    "en": "short time",
+    "vi": "thời gian ngắn",
+    "example": "I lived there for a short time."
+   },
+   {
+    "en": "short of money",
+    "vi": "thiếu tiền",
+    "example": "I'm a bit short of money this month."
+   },
+   {
+    "en": "for short",
+    "vi": "gọi tắt",
+    "example": "His name is Nguyen, Win for short."
+   }
+  ],
+  "usage_notes": [
+   "Người thấp là “short”, không phải “low”. “low” dùng cho vật (bàn thấp, tường thấp).",
+   "Số nhiều “shorts” là quần soóc, khác nghĩa với tính từ “short”."
+  ],
+  "confusables": [
+   {
+    "word": "shorts",
+    "note": "quần soóc, quần đùi."
+   },
+   {
+    "word": "low",
+    "note": "thấp (vật, mức độ)."
+   }
+  ],
+  "synonyms": [
+   "brief"
+  ],
+  "antonyms": [
+   "long",
+   "tall"
+  ],
+  "related": [
+   "shorts",
+   "long",
+   "tall"
+  ]
+ },
+ "slow": {
+  "ipa": {
+   "uk": "/sləʊ/",
+   "us": "/sloʊ/"
+  },
+  "syllables": "slow",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /sl/ đọc liền, “ow” đọc /əʊ/ (Anh), /oʊ/ (Mỹ): SLÂU. Không đọc “sờ-lô”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "chậm",
+    "definition": "Có tốc độ thấp, mất nhiều thời gian.",
+    "examples": [
+     {
+      "en": "The bus is very slow today.",
+      "vi": "Hôm nay xe buýt chạy chậm quá."
+     },
+     {
+      "en": "He's a slow eater.",
+      "vi": "Anh ấy ăn chậm."
+     },
+     {
+      "en": "My computer is so slow.",
+      "vi": "Máy tính của tôi chậm quá."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chậm (đồng hồ)",
+    "definition": "Chạy trễ hơn giờ thật.",
+    "examples": [
+     {
+      "en": "The clock is ten minutes slow.",
+      "vi": "Đồng hồ chạy chậm mười phút."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chậm lại",
+    "definition": "Giảm tốc độ.",
+    "pattern": "slow down",
+    "examples": [
+     {
+      "en": "Slow down, there's a school ahead.",
+      "vi": "Chậm lại, phía trước có trường học."
+     },
+     {
+      "en": "The car slowed down at the corner.",
+      "vi": "Xe chạy chậm lại ở góc đường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "slower"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "slowest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "slowly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "slow down",
+    "vi": "chậm lại",
+    "example": "Please slow down!"
+   },
+   {
+    "en": "slow internet",
+    "vi": "mạng chậm",
+    "example": "The slow internet drives me crazy."
+   },
+   {
+    "en": "slow motion",
+    "vi": "quay chậm",
+    "example": "Watch it in slow motion."
+   }
+  ],
+  "usage_notes": [
+   "Trạng từ chuẩn là “slowly”: Speak slowly, please. Trong văn nói đôi khi nghe “Go slow!”.",
+   "Nhờ ai nói chậm lại: “Could you speak more slowly?”"
+  ],
+  "confusables": [
+   {
+    "word": "slowly",
+    "note": "trạng từ: một cách chậm."
+   }
+  ],
+  "antonyms": [
+   "fast",
+   "quick"
+  ],
+  "related": [
+   "slowly",
+   "fast",
+   "speed"
+  ]
+ },
+ "same": {
+  "ipa": {
+   "uk": "/seɪm/",
+   "us": "/seɪm/"
+  },
+  "syllables": "same",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm /eɪ/ như “ây”, cuối /m/ ngậm môi: SEIM. Đừng đọc “sêm” cụt."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "giống nhau, cùng",
+    "definition": "Không khác; chính là cái đó.",
+    "pattern": "the same + N · the same as + N",
+    "examples": [
+     {
+      "en": "We are in the same class.",
+      "vi": "Chúng tôi học cùng lớp."
+     },
+     {
+      "en": "These two shirts are the same.",
+      "vi": "Hai cái áo này giống nhau."
+     },
+     {
+      "en": "She wears the same dress every Tet.",
+      "vi": "Tết nào cô ấy cũng mặc cùng một chiếc váy."
+     }
+    ]
+   },
+   {
+    "pos": "pronoun",
+    "vi": "cái giống vậy, điều tương tự",
+    "definition": "Cùng một thứ, một việc.",
+    "examples": [
+     {
+      "en": "I'll have the same, please.",
+      "vi": "Cho tôi một phần giống vậy."
+     },
+     {
+      "en": "Happy New Year! – The same to you!",
+      "vi": "Chúc mừng năm mới! – Bạn cũng vậy nhé!"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the same as",
+    "vi": "giống như",
+    "example": "My bag is the same as yours."
+   },
+   {
+    "en": "at the same time",
+    "vi": "cùng lúc",
+    "example": "We arrived at the same time."
+   },
+   {
+    "en": "the same age",
+    "vi": "cùng tuổi",
+    "example": "We are the same age."
+   },
+   {
+    "en": "all the same",
+    "vi": "dù sao đi nữa",
+    "example": "Thanks all the same."
+   }
+  ],
+  "usage_notes": [
+   "“same” hầu như luôn có “the”: the same, không nói “a same”.",
+   "Giống như dùng “the same as”, không dùng “the same like”."
+  ],
+  "confusables": [
+   {
+    "word": "similar",
+    "note": "tương tự (gần giống, không hoàn toàn giống)."
+   }
+  ],
+  "synonyms": [
+   "identical",
+   "similar"
+  ],
+  "antonyms": [
+   "different"
+  ],
+  "related": [
+   "similar",
+   "different",
+   "equal"
+  ]
+ },
+ "strong": {
+  "ipa": {
+   "uk": "/strɒŋ/",
+   "us": "/strɔːŋ/"
+  },
+  "syllables": "strong",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm ba phụ âm /str/ đọc liền một hơi, không chèn nguyên âm “sờ-tờ-rong”.",
+   "Cuối /ŋ/ như “ng”, không có /ɡ/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "khỏe, mạnh",
+    "definition": "Có nhiều sức lực.",
+    "examples": [
+     {
+      "en": "My dad is very strong.",
+      "vi": "Bố tôi rất khỏe."
+     },
+     {
+      "en": "You need strong arms to row a boat.",
+      "vi": "Cần tay khỏe mới chèo thuyền được."
+     },
+     {
+      "en": "Eat well to grow strong.",
+      "vi": "Ăn uống tốt để lớn lên khỏe mạnh."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "mạnh (mức độ)",
+    "definition": "Có sức tác động lớn (gió, mùi, vị).",
+    "examples": [
+     {
+      "en": "A strong wind blew all night.",
+      "vi": "Gió mạnh thổi suốt đêm."
+     },
+     {
+      "en": "I like strong coffee.",
+      "vi": "Tôi thích cà phê đậm."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chắc, bền",
+    "definition": "Khó vỡ, khó hỏng.",
+    "examples": [
+     {
+      "en": "This bridge is strong.",
+      "vi": "Cây cầu này rất chắc chắn."
+     },
+     {
+      "en": "Use a strong bag for the books.",
+      "vi": "Dùng túi chắc để đựng sách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "stronger",
+    "ipa": "/ˈstrɒŋɡə/"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "strongest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "strength (sức mạnh)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "strong wind",
+    "vi": "gió mạnh",
+    "example": "Strong winds hit the coast."
+   },
+   {
+    "en": "strong coffee",
+    "vi": "cà phê đậm",
+    "example": "Vietnamese coffee is strong."
+   },
+   {
+    "en": "strong feeling",
+    "vi": "cảm xúc mạnh mẽ",
+    "example": "I have a strong feeling she's right."
+   },
+   {
+    "en": "get stronger",
+    "vi": "khỏe hơn",
+    "example": "Exercise to get stronger."
+   }
+  ],
+  "usage_notes": [
+   "Mưa to nói “heavy rain”, không nói “strong rain”; nhưng gió mạnh lại là “strong wind”.",
+   "So sánh “stronger” đọc có âm /ɡ/."
+  ],
+  "confusables": [
+   {
+    "word": "hard",
+    "note": "cứng; chăm chỉ."
+   }
+  ],
+  "synonyms": [
+   "powerful"
+  ],
+  "antonyms": [
+   "weak"
+  ],
+  "related": [
+   "strength",
+   "weak",
+   "muscle"
+  ]
+ },
+ "safe": {
+  "ipa": {
+   "uk": "/seɪf/",
+   "us": "/seɪf/"
+  },
+  "syllables": "safe",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm /eɪ/ như “ây”, cuối là /f/ (không rung): SEIF. Khác “save” /seɪv/ có /v/ rung."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "an toàn",
+    "definition": "Không nguy hiểm, không bị hại.",
+    "pattern": "It's safe to + V",
+    "examples": [
+     {
+      "en": "Is it safe to swim here?",
+      "vi": "Bơi ở đây có an toàn không?"
+     },
+     {
+      "en": "Keep your passport in a safe place.",
+      "vi": "Cất hộ chiếu ở nơi an toàn."
+     },
+     {
+      "en": "We arrived home safe.",
+      "vi": "Chúng tôi về nhà an toàn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "két sắt",
+    "definition": "Hộp sắt chắc để cất tiền, đồ quý.",
+    "examples": [
+     {
+      "en": "Put your money in the hotel safe.",
+      "vi": "Cất tiền vào két sắt của khách sạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "safer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "safest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "safely"
+   },
+   {
+    "label": "Danh từ",
+    "form": "safety (sự an toàn)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "safe place",
+    "vi": "nơi an toàn",
+    "example": "Keep the key in a safe place."
+   },
+   {
+    "en": "stay safe",
+    "vi": "giữ an toàn",
+    "example": "Stay safe on the road!"
+   },
+   {
+    "en": "safe and sound",
+    "vi": "bình an vô sự",
+    "example": "They came back safe and sound."
+   },
+   {
+    "en": "safe from",
+    "vi": "an toàn khỏi",
+    "example": "The house is safe from floods."
+   }
+  ],
+  "usage_notes": [
+   "Chúc ai đi đường an toàn: “Have a safe trip!”",
+   "“safe” là tính từ, “safety” là danh từ: road safety (an toàn giao thông)."
+  ],
+  "confusables": [
+   {
+    "word": "save",
+    "note": "cứu, tiết kiệm; âm cuối /v/."
+   }
+  ],
+  "synonyms": [
+   "secure"
+  ],
+  "antonyms": [
+   "dangerous"
+  ],
+  "related": [
+   "safety",
+   "danger",
+   "protect"
+  ]
+ },
+ "sweet": {
+  "ipa": {
+   "uk": "/swiːt/",
+   "us": "/swiːt/"
+  },
+  "syllables": "sweet",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /sw/ đọc liền, “ee” là /iː/ dài, cuối /t/: SWIIT. Đừng đọc “suýt”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ngọt",
+    "definition": "Có vị như đường hoặc mật ong.",
+    "examples": [
+     {
+      "en": "Mangoes are very sweet.",
+      "vi": "Xoài rất ngọt."
+     },
+     {
+      "en": "I don't like sweet coffee.",
+      "vi": "Tôi không thích cà phê ngọt."
+     },
+     {
+      "en": "This chè is too sweet.",
+      "vi": "Chè này ngọt quá."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "dễ thương, ngọt ngào",
+    "definition": "Đáng yêu, tử tế.",
+    "examples": [
+     {
+      "en": "What a sweet baby!",
+      "vi": "Em bé dễ thương quá!"
+     },
+     {
+      "en": "It's sweet of you to help.",
+      "vi": "Bạn thật tốt bụng khi giúp đỡ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kẹo; món tráng miệng",
+    "definition": "Kẹo (Anh); món ngọt sau bữa ăn.",
+    "examples": [
+     {
+      "en": "Don't eat too many sweets.",
+      "vi": "Đừng ăn nhiều kẹo quá."
+     },
+     {
+      "en": "What's for sweet?",
+      "vi": "Tráng miệng có món gì?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "sweeter"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "sweetest"
+   },
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "sweets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sweet tooth",
+    "vi": "thích ăn đồ ngọt",
+    "example": "My son has a sweet tooth."
+   },
+   {
+    "en": "sweet dreams",
+    "vi": "ngủ ngon nhé",
+    "example": "Good night and sweet dreams."
+   },
+   {
+    "en": "sweet potato",
+    "vi": "khoai lang",
+    "example": "Grandma grows sweet potatoes."
+   },
+   {
+    "en": "sweet and sour",
+    "vi": "chua ngọt",
+    "example": "I love sweet and sour fish soup."
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh gọi kẹo là “sweets”, Anh – Mỹ gọi là “candy”.",
+   "“That's so sweet of you” là câu cảm ơn khi ai đó tử tế với mình."
+  ],
+  "confusables": [
+   {
+    "word": "sweat",
+    "note": "mồ hôi, đọc /swet/."
+   }
+  ],
+  "synonyms": [
+   "sugary",
+   "cute"
+  ],
+  "antonyms": [
+   "bitter",
+   "sour"
+  ],
+  "related": [
+   "sugar",
+   "candy",
+   "sour",
+   "bitter"
+  ]
+ },
+ "soft": {
+  "ipa": {
+   "uk": "/sɒft/",
+   "us": "/sɔːft/"
+  },
+  "syllables": "soft",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Giọng Anh /sɒft/ (o ngắn), giọng Mỹ /sɔːft/. Cuối /ft/: đọc đủ cả /f/ và /t/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "mềm",
+    "definition": "Dễ ấn, dễ uốn, không cứng.",
+    "examples": [
+     {
+      "en": "This pillow is very soft.",
+      "vi": "Cái gối này rất mềm."
+     },
+     {
+      "en": "The baby has soft skin.",
+      "vi": "Em bé có làn da mềm mại."
+     },
+     {
+      "en": "Cook the rice until it's soft.",
+      "vi": "Nấu cơm đến khi mềm."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nhẹ nhàng, êm dịu",
+    "definition": "Không to, không mạnh (âm thanh, ánh sáng).",
+    "examples": [
+     {
+      "en": "She has a soft voice.",
+      "vi": "Cô ấy có giọng nói nhẹ nhàng."
+     },
+     {
+      "en": "The room has soft lighting.",
+      "vi": "Căn phòng có ánh đèn dịu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "softer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "softest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "softly"
+   },
+   {
+    "label": "Động từ",
+    "form": "soften (làm mềm)",
+    "ipa": "/ˈsɒfn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "soft drink",
+    "vi": "nước ngọt có ga",
+    "example": "Too many soft drinks are bad for you."
+   },
+   {
+    "en": "soft voice",
+    "vi": "giọng nói nhẹ nhàng",
+    "example": "She spoke in a soft voice."
+   },
+   {
+    "en": "soft skin",
+    "vi": "làn da mềm",
+    "example": "Babies have soft skin."
+   },
+   {
+    "en": "soft toy",
+    "vi": "thú nhồi bông",
+    "example": "My daughter loves her soft toys."
+   }
+  ],
+  "usage_notes": [
+   "“soft drink” là nước ngọt (Coca, 7Up…), không phải “đồ uống mềm”.",
+   "“soft” tả giọng nói nghĩa là nhỏ nhẹ, êm."
+  ],
+  "confusables": [
+   {
+    "word": "sofa",
+    "note": "ghế sô-pha; phát âm khác."
+   }
+  ],
+  "synonyms": [
+   "gentle",
+   "smooth"
+  ],
+  "antonyms": [
+   "hard"
+  ],
+  "related": [
+   "hard",
+   "smooth",
+   "gentle"
+  ]
+ },
+ "shape": {
+  "ipa": {
+   "uk": "/ʃeɪp/",
+   "us": "/ʃeɪp/"
+  },
+  "syllables": "shape",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /ʃ/ như “s” nặng (môi chu), /eɪ/ như “ây”, cuối /p/: SHEIP. Không đọc “sếp”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình dạng",
+    "definition": "Hình bên ngoài của một vật (tròn, vuông…).",
+    "examples": [
+     {
+      "en": "What shape is it? – It's a circle.",
+      "vi": "Nó hình gì? – Hình tròn."
+     },
+     {
+      "en": "The cake is in the shape of a heart.",
+      "vi": "Bánh có hình trái tim."
+     },
+     {
+      "en": "Draw three different shapes.",
+      "vi": "Vẽ ba hình khác nhau."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tình trạng, thể lực",
+    "definition": "Tình trạng sức khỏe hoặc chất lượng.",
+    "examples": [
+     {
+      "en": "I go jogging to stay in shape.",
+      "vi": "Tôi chạy bộ để giữ dáng."
+     },
+     {
+      "en": "The old house is in bad shape.",
+      "vi": "Ngôi nhà cũ trong tình trạng tồi tệ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nặn, tạo hình",
+    "definition": "Làm cho vật có hình dạng nào đó.",
+    "pattern": "shape + N + into + N",
+    "examples": [
+     {
+      "en": "Shape the dough into balls.",
+      "vi": "Nặn bột thành viên tròn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shapes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "shaped"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the shape of",
+    "vi": "có hình",
+    "example": "The lamp is in the shape of a star."
+   },
+   {
+    "en": "stay in shape",
+    "vi": "giữ dáng",
+    "example": "She swims to stay in shape."
+   },
+   {
+    "en": "out of shape",
+    "vi": "không còn khỏe, mất dáng",
+    "example": "I'm out of shape after Tet."
+   },
+   {
+    "en": "different shapes",
+    "vi": "các hình khác nhau",
+    "example": "Sort the blocks by different shapes."
+   }
+  ],
+  "usage_notes": [
+   "Hỏi hình dạng: “What shape is it?” giống cách hỏi màu.",
+   "Tên các hình: circle, square, triangle, rectangle, star, heart."
+  ],
+  "confusables": [
+   {
+    "word": "sharp",
+    "note": "sắc, nhọn."
+   }
+  ],
+  "synonyms": [
+   "form"
+  ],
+  "related": [
+   "circle",
+   "square",
+   "triangle",
+   "rectangle"
+  ]
+ },
+ "straight": {
+  "ipa": {
+   "uk": "/streɪt/",
+   "us": "/streɪt/"
+  },
+  "syllables": "straight",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“aigh” đọc /eɪ/, cụm /str/ đầu đọc liền: STREIT. “gh” câm.",
+   "Cuối /t/ phải có."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thẳng",
+    "definition": "Không cong, không gấp khúc.",
+    "examples": [
+     {
+      "en": "Draw a straight line.",
+      "vi": "Vẽ một đường thẳng."
+     },
+     {
+      "en": "She has long straight hair.",
+      "vi": "Cô ấy có mái tóc dài thẳng."
+     },
+     {
+      "en": "Sit up straight!",
+      "vi": "Ngồi thẳng lưng lên!"
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "thẳng, ngay",
+    "definition": "Theo đường thẳng; ngay lập tức.",
+    "examples": [
+     {
+      "en": "Go straight ahead.",
+      "vi": "Đi thẳng về phía trước."
+     },
+     {
+      "en": "Come straight home after school.",
+      "vi": "Tan học về thẳng nhà nhé."
+     },
+     {
+      "en": "I went straight to bed.",
+      "vi": "Tôi đi ngủ ngay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "straighter"
+   },
+   {
+    "label": "Động từ",
+    "form": "straighten (làm thẳng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go straight",
+    "vi": "đi thẳng",
+    "example": "Go straight for 200 metres."
+   },
+   {
+    "en": "straight hair",
+    "vi": "tóc thẳng",
+    "example": "She has straight black hair."
+   },
+   {
+    "en": "straight away",
+    "vi": "ngay lập tức",
+    "example": "Call me straight away."
+   },
+   {
+    "en": "straight line",
+    "vi": "đường thẳng",
+    "example": "Draw a straight line."
+   }
+  ],
+  "usage_notes": [
+   "Chỉ đường: “Go straight on/ahead, then turn left.”",
+   "“straight” không có dạng “straightly”."
+  ],
+  "confusables": [
+   {
+    "word": "strait",
+    "note": "eo biển; đọc giống straight."
+   }
+  ],
+  "synonyms": [
+   "direct"
+  ],
+  "antonyms": [
+   "curved",
+   "crooked"
+  ],
+  "related": [
+   "line",
+   "direct",
+   "curly"
+  ]
+ },
+ "soon": {
+  "ipa": {
+   "uk": "/suːn/",
+   "us": "/suːn/"
+  },
+  "syllables": "soon",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“oo” là /uː/ dài, cuối /n/: SUUN. Phân biệt với “sun” /sʌn/ (mặt trời) có âm “ă” ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "sắp, chẳng bao lâu nữa",
+    "definition": "Sau một thời gian ngắn tính từ bây giờ.",
+    "examples": [
+     {
+      "en": "Tet is coming soon.",
+      "vi": "Tết sắp đến rồi."
+     },
+     {
+      "en": "See you soon!",
+      "vi": "Hẹn sớm gặp lại!"
+     },
+     {
+      "en": "The rain will stop soon.",
+      "vi": "Mưa sẽ sớm tạnh thôi."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "sớm",
+    "definition": "Sớm (so với dự kiến).",
+    "examples": [
+     {
+      "en": "Please reply as soon as possible.",
+      "vi": "Vui lòng trả lời càng sớm càng tốt."
+     },
+     {
+      "en": "It's too soon to say.",
+      "vi": "Còn quá sớm để nói."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "sooner"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "soonest"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "see you soon",
+    "vi": "hẹn sớm gặp lại",
+    "example": "Bye, see you soon!"
+   },
+   {
+    "en": "as soon as",
+    "vi": "ngay khi",
+    "example": "Call me as soon as you arrive."
+   },
+   {
+    "en": "as soon as possible",
+    "vi": "càng sớm càng tốt",
+    "example": "Send it as soon as possible."
+   },
+   {
+    "en": "very soon",
+    "vi": "rất sớm",
+    "example": "We'll meet again very soon."
+   }
+  ],
+  "usage_notes": [
+   "Sau “as soon as” dùng thì hiện tại cho việc tương lai: As soon as I get home, I'll call you.",
+   "“soon” khác “early”: soon là sắp, early là sớm hơn giờ bình thường."
+  ],
+  "confusables": [
+   {
+    "word": "sun",
+    "note": "mặt trời, đọc /sʌn/."
+   },
+   {
+    "word": "early",
+    "note": "sớm (trước giờ)."
+   }
+  ],
+  "synonyms": [
+   "shortly"
+  ],
+  "antonyms": [
+   "later"
+  ],
+  "related": [
+   "later",
+   "now",
+   "early"
+  ]
+ },
+ "saturday": {
+  "ipa": {
+   "uk": "/ˈsætədeɪ/",
+   "us": "/ˈsætərdeɪ/"
+  },
+  "syllables": "Sat·ur·day",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: SAT-ə-day. “a” đầu là /æ/ bẹt; “ur” đọc nhẹ /ə/.",
+   "Giọng Mỹ, “t” giữa nghe như /d/ nhẹ: SAD-ər-day."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thứ Bảy",
+    "definition": "Ngày sau thứ Sáu và trước Chủ nhật.",
+    "examples": [
+     {
+      "en": "I don't work on Saturdays.",
+      "vi": "Thứ Bảy tôi không đi làm."
+     },
+     {
+      "en": "We went to the zoo last Saturday.",
+      "vi": "Thứ Bảy tuần trước chúng tôi đi sở thú."
+     },
+     {
+      "en": "Saturday is my favourite day.",
+      "vi": "Thứ Bảy là ngày tôi thích nhất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Saturdays"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "Sat"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on Saturday",
+    "vi": "vào thứ Bảy",
+    "example": "The wedding is on Saturday."
+   },
+   {
+    "en": "Saturday morning",
+    "vi": "sáng thứ Bảy",
+    "example": "I clean the house on Saturday morning."
+   },
+   {
+    "en": "last Saturday",
+    "vi": "thứ Bảy tuần trước",
+    "example": "I saw a film last Saturday."
+   }
+  ],
+  "usage_notes": [
+   "Thứ Bảy và Chủ nhật gọi chung là “the weekend”.",
+   "Viết hoa chữ cái đầu."
+  ],
+  "confusables": [
+   {
+    "word": "Sunday",
+    "note": "Chủ nhật."
+   }
+  ],
+  "related": [
+   "friday",
+   "sunday",
+   "weekend"
+  ]
+ },
+ "sunday": {
+  "ipa": {
+   "uk": "/ˈsʌndeɪ/",
+   "us": "/ˈsʌndeɪ/"
+  },
+  "syllables": "Sun·day",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“u” đọc /ʌ/ như “ă”: SĂN-day. Đừng đọc “xun-đây” với “u” tròn môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Chủ nhật",
+    "definition": "Ngày sau thứ Bảy và trước thứ Hai.",
+    "examples": [
+     {
+      "en": "We visit Grandma every Sunday.",
+      "vi": "Chủ nhật nào chúng tôi cũng thăm bà."
+     },
+     {
+      "en": "Shops are busy on Sundays.",
+      "vi": "Các cửa hàng đông khách vào Chủ nhật."
+     },
+     {
+      "en": "What are you doing on Sunday?",
+      "vi": "Chủ nhật bạn làm gì?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Sundays"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "Sun"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on Sunday",
+    "vi": "vào Chủ nhật",
+    "example": "I sleep late on Sunday."
+   },
+   {
+    "en": "Sunday morning",
+    "vi": "sáng Chủ nhật",
+    "example": "We have phở on Sunday morning."
+   },
+   {
+    "en": "every Sunday",
+    "vi": "mỗi Chủ nhật",
+    "example": "He goes fishing every Sunday."
+   },
+   {
+    "en": "Sunday school",
+    "vi": "lớp giáo lý Chủ nhật",
+    "example": "She goes to Sunday school."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Việt gọi “Chủ nhật”, không theo số; tiếng Anh vẫn có “-day” như các thứ khác.",
+   "Nhiều lịch tiếng Anh (nhất là ở Mỹ) bắt đầu tuần bằng Sunday."
+  ],
+  "confusables": [
+   {
+    "word": "sun",
+    "note": "mặt trời; Sunday nghĩa gốc là “ngày của mặt trời”."
+   }
+  ],
+  "related": [
+   "saturday",
+   "monday",
+   "weekend"
+  ]
+ },
+ "september": {
+  "ipa": {
+   "uk": "/sepˈtembə/",
+   "us": "/sepˈtembər/"
+  },
+  "syllables": "Sep·tem·ber",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: sep-TEM-bơ. Người Việt hay nhấn sai vào âm đầu.",
+   "Âm cuối “-ber” giọng Anh đọc /bə/ nhẹ, giọng Mỹ có /r/: /bər/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng Chín",
+    "definition": "Tháng thứ chín trong năm, sau tháng Tám.",
+    "pattern": "in September · on September + ngày",
+    "examples": [
+     {
+      "en": "The new school year begins in September.",
+      "vi": "Năm học mới bắt đầu vào tháng Chín."
+     },
+     {
+      "en": "Vietnam's National Day is on September 2nd.",
+      "vi": "Quốc khánh Việt Nam là ngày 2 tháng Chín."
+     },
+     {
+      "en": "We moved to Hanoi last September.",
+      "vi": "Chúng tôi chuyển ra Hà Nội vào tháng Chín năm ngoái."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in September",
+    "vi": "vào tháng Chín",
+    "example": "The weather gets cooler in September."
+   },
+   {
+    "en": "early/mid/late September",
+    "vi": "đầu/giữa/cuối tháng Chín"
+   },
+   {
+    "en": "since September",
+    "vi": "từ tháng Chín",
+    "example": "I have studied English since September."
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết hoa chữ cái đầu. Viết tắt: Sep hoặc Sept.",
+   "Ngày tháng kiểu Mỹ hay viết “September 2”, kiểu Anh hay viết “2 September”; cả hai đều đọc được là “the second of September”."
+  ],
+  "related": [
+   "August",
+   "October",
+   "month",
+   "autumn"
+  ]
+ },
+ "season": {
+  "ipa": {
+   "uk": "/ˈsiːzn/",
+   "us": "/ˈsiːzn/"
+  },
+  "syllables": "sea·son",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài ở “sea-”, rồi “-son” đọc gần như chỉ còn /zn/: XI-zn. Chữ “s” giữa từ đọc /z/, không đọc /s/.",
+   "Nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mùa",
+    "definition": "Một trong bốn phần của năm (xuân, hạ, thu, đông) hoặc mùa mưa, mùa khô.",
+    "examples": [
+     {
+      "en": "Which season do you like best?",
+      "vi": "Bạn thích mùa nào nhất?"
+     },
+     {
+      "en": "Ho Chi Minh City has two seasons: rainy and dry.",
+      "vi": "TP. Hồ Chí Minh có hai mùa: mùa mưa và mùa khô."
+     },
+     {
+      "en": "Autumn is the best season in Hanoi.",
+      "vi": "Mùa thu là mùa đẹp nhất ở Hà Nội."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mùa (thời điểm), mùa giải, phần (phim)",
+    "definition": "Khoảng thời gian trong năm khi một việc thường diễn ra: mùa du lịch, mùa giải thể thao; hoặc một phần của phim bộ.",
+    "pattern": "the + N + season",
+    "examples": [
+     {
+      "en": "Hotels are expensive in the holiday season.",
+      "vi": "Khách sạn đắt vào mùa nghỉ lễ."
+     },
+     {
+      "en": "The football season starts in August.",
+      "vi": "Mùa giải bóng đá bắt đầu vào tháng Tám."
+     },
+     {
+      "en": "Have you watched season two yet?",
+      "vi": "Bạn xem phần hai chưa?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nêm, ướp gia vị",
+    "definition": "Cho muối, tiêu, gia vị vào món ăn cho đậm vị.",
+    "pattern": "season something with something",
+    "examples": [
+     {
+      "en": "Season the soup with salt and pepper.",
+      "vi": "Nêm canh với muối và tiêu."
+     },
+     {
+      "en": "The meat is seasoned with fish sauce.",
+      "vi": "Thịt được ướp nước mắm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "seasons"
+   },
+   {
+    "label": "Tính từ",
+    "form": "seasonal",
+    "ipa": "/ˈsiːzənl/"
+   },
+   {
+    "label": "Danh từ (gia vị)",
+    "form": "seasoning"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rainy/dry season",
+    "vi": "mùa mưa/mùa khô",
+    "example": "The rainy season lasts until November."
+   },
+   {
+    "en": "holiday season",
+    "vi": "mùa lễ hội, mùa nghỉ lễ"
+   },
+   {
+    "en": "in season",
+    "vi": "đúng mùa (trái cây, rau)",
+    "example": "Mangoes are in season now."
+   },
+   {
+    "en": "the four seasons",
+    "vi": "bốn mùa"
+   },
+   {
+    "en": "high/low season",
+    "vi": "mùa cao điểm/thấp điểm (du lịch)",
+    "example": "Flights are cheaper in the low season."
+   }
+  ],
+  "usage_notes": [
+   "Nói “in the rainy season”, “in (the) summer”: dùng “in” với mùa.",
+   "“Season” trong phim bộ là “mùa”/“phần”: season 2 = phần 2."
+  ],
+  "related": [
+   "spring",
+   "summer",
+   "autumn",
+   "winter",
+   "weather"
+  ]
+ },
+ "spring": {
+  "ipa": {
+   "uk": "/sprɪŋ/",
+   "us": "/sprɪŋ/"
+  },
+  "syllables": "spring",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /spr/ đầu từ đọc liền một hơi, không chèn nguyên âm thành “xơ-prinh”.",
+   "Âm cuối /ŋ/ giống “ng” trong “bóng”, không đọc thành “nh” hay bật /ɡ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mùa xuân",
+    "definition": "Mùa giữa mùa đông và mùa hè, khi cây cối đâm chồi.",
+    "examples": [
+     {
+      "en": "Flowers bloom in spring.",
+      "vi": "Hoa nở vào mùa xuân."
+     },
+     {
+      "en": "Tet usually comes at the start of spring.",
+      "vi": "Tết thường đến vào đầu mùa xuân."
+     },
+     {
+      "en": "We plan to visit Japan next spring.",
+      "vi": "Chúng tôi định đi Nhật vào mùa xuân năm sau."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lò xo",
+    "definition": "Sợi kim loại cuộn tròn, bị ép hay kéo thì bật trở lại.",
+    "examples": [
+     {
+      "en": "The spring in this pen is broken.",
+      "vi": "Lò xo trong cây bút này bị hỏng rồi."
+     },
+     {
+      "en": "This old bed has noisy springs.",
+      "vi": "Chiếc giường cũ này có lò xo kêu cót két."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "suối, mạch nước",
+    "definition": "Nơi nước từ dưới đất chảy lên.",
+    "examples": [
+     {
+      "en": "There is a hot spring near the village.",
+      "vi": "Gần làng có một suối nước nóng."
+     },
+     {
+      "en": "The villagers get water from a spring.",
+      "vi": "Dân làng lấy nước từ một mạch suối."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nhảy, bật lên",
+    "definition": "Nhảy hoặc bật đi thật nhanh và đột ngột.",
+    "pattern": "spring up/onto/out of",
+    "examples": [
+     {
+      "en": "The cat sprang onto the table.",
+      "vi": "Con mèo nhảy phốc lên bàn."
+     },
+     {
+      "en": "He sprang out of bed when the alarm rang.",
+      "vi": "Chuông báo thức reo, anh ấy bật dậy khỏi giường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "springs"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "sprang"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "sprung"
+   },
+   {
+    "label": "V-ing",
+    "form": "springing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in (the) spring",
+    "vi": "vào mùa xuân",
+    "example": "It's warm in spring."
+   },
+   {
+    "en": "spring roll",
+    "vi": "chả giò, nem rán",
+    "example": "My mum makes great spring rolls."
+   },
+   {
+    "en": "hot spring",
+    "vi": "suối nước nóng"
+   },
+   {
+    "en": "spring cleaning",
+    "vi": "tổng vệ sinh (dịp đầu năm)",
+    "example": "We do spring cleaning before Tet."
+   }
+  ],
+  "usage_notes": [
+   "Nói “in spring” hoặc “in the spring” đều đúng; không viết hoa tên mùa.",
+   "“Spring roll” là món nem rán/chả giò, rất hay gặp trong thực đơn món Việt."
+  ],
+  "related": [
+   "summer",
+   "autumn",
+   "winter",
+   "season",
+   "flower"
+  ]
+ },
+ "summer": {
+  "ipa": {
+   "uk": "/ˈsʌmə/",
+   "us": "/ˈsʌmər/"
+  },
+  "syllables": "sum·mer",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“u” đọc /ʌ/ ngắn, gần “ă” trong tiếng Việt: XĂM-mơ.",
+   "Nhấn âm đầu; giọng Mỹ có /r/ ở cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mùa hè",
+    "definition": "Mùa nóng nhất trong năm, giữa mùa xuân và mùa thu.",
+    "examples": [
+     {
+      "en": "Summer in Vietnam is very hot.",
+      "vi": "Mùa hè ở Việt Nam rất nóng."
+     },
+     {
+      "en": "We go to the beach every summer.",
+      "vi": "Mùa hè nào chúng tôi cũng đi biển."
+     },
+     {
+      "en": "What did you do last summer?",
+      "vi": "Hè năm ngoái bạn đã làm gì?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "summers"
+   },
+   {
+    "label": "Tính từ",
+    "form": "summery"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "summer holiday/vacation",
+    "vi": "kỳ nghỉ hè",
+    "example": "The summer holiday lasts three months."
+   },
+   {
+    "en": "summer camp",
+    "vi": "trại hè",
+    "example": "My son is going to summer camp."
+   },
+   {
+    "en": "in (the) summer",
+    "vi": "vào mùa hè"
+   },
+   {
+    "en": "summer job",
+    "vi": "việc làm thêm mùa hè",
+    "example": "She has a summer job at a cafe."
+   }
+  ],
+  "usage_notes": [
+   "“Summer holiday” là cách nói Anh, “summer vacation” là cách nói Mỹ.",
+   "Không dùng giới từ với “this/last/next”: nói “last summer”, không nói “in last summer”."
+  ],
+  "confusables": [
+   {
+    "word": "simmer",
+    "note": "đun liu riu; viết và đọc gần giống."
+   }
+  ],
+  "antonyms": [
+   "winter"
+  ],
+  "related": [
+   "spring",
+   "autumn",
+   "season",
+   "hot",
+   "beach"
+  ]
+ },
+ "shoulder": {
+  "ipa": {
+   "uk": "/ˈʃəʊldə/",
+   "us": "/ˈʃoʊldər/"
+  },
+  "syllables": "shoul·der",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“ou” đọc /əʊ/ (Anh) hoặc /oʊ/ (Mỹ): SHÂUL-đơ, không đọc “su-đơ” hay “sao-đơ”.",
+   "Âm đầu /ʃ/ (“sh”) chu môi, khác /s/; giữ âm /l/ trước /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vai",
+    "definition": "Phần cơ thể nơi cánh tay nối với thân.",
+    "examples": [
+     {
+      "en": "He carried his son on his shoulders.",
+      "vi": "Anh ấy công con trên vai."
+     },
+     {
+      "en": "My shoulder hurts after playing badminton.",
+      "vi": "Tôi đau vai sau khi đánh cầu lông."
+     },
+     {
+      "en": "She put her hand on my shoulder.",
+      "vi": "Cô ấy đặt tay lên vai tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lề đường (xa lộ)",
+    "definition": "Phần mép đường cao tốc, nơi xe có thể dừng khẩn cấp.",
+    "examples": [
+     {
+      "en": "The truck stopped on the shoulder.",
+      "vi": "Chiếc xe tải dừng ở làn khẩn cấp."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "gánh vác (trách nhiệm)",
+    "definition": "Nhận lấy trách nhiệm, gánh nặng.",
+    "pattern": "shoulder the responsibility/cost",
+    "examples": [
+     {
+      "en": "She shouldered all the housework.",
+      "vi": "Cô ấy gánh hết việc nhà."
+     },
+     {
+      "en": "He has to shoulder the cost of the trip.",
+      "vi": "Anh ấy phải gánh chi phí chuyến đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shoulders"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "shouldered"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "shoulder pain",
+    "vi": "đau vai"
+   },
+   {
+    "en": "shrug your shoulders",
+    "vi": "nhún vai",
+    "example": "He just shrugged his shoulders."
+   },
+   {
+    "en": "shoulder bag",
+    "vi": "túi đeo vai"
+   },
+   {
+    "en": "over your shoulder",
+    "vi": "qua vai",
+    "example": "She looked over her shoulder."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a shoulder to cry on",
+    "vi": "người để dựa vào, tâm sự",
+    "example": "Thanks for being a shoulder to cry on."
+   },
+   {
+    "en": "shoulder to shoulder",
+    "vi": "kề vai sát cánh"
+   }
+  ],
+  "usage_notes": [
+   "Nhún vai là “shrug your shoulders”, một cử chỉ nghĩa “không biết/không quan tâm”.",
+   "Nghĩa “gánh vác” (shoulder the responsibility) hay gặp trong báo chí."
+  ],
+  "related": [
+   "arm",
+   "neck",
+   "back",
+   "elbow",
+   "body"
+  ]
+ },
+ "stomach": {
+  "ipa": {
+   "uk": "/ˈstʌmək/",
+   "us": "/ˈstʌmək/"
+  },
+  "syllables": "stom·ach",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“o” đọc /ʌ/ (gần “ă”), “-ach” đọc /ək/: XTĂM-mơk. Không đọc “xtô-mách”.",
+   "Chữ “ch” cuối đọc /k/, không đọc /tʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bụng",
+    "definition": "Phần trước của cơ thể giữa ngực và hông (cách nói thông thường).",
+    "examples": [
+     {
+      "en": "I have a pain in my stomach.",
+      "vi": "Tôi bị đau bụng."
+     },
+     {
+      "en": "Don't swim on a full stomach.",
+      "vi": "Đừng bơi khi vừa ăn no."
+     },
+     {
+      "en": "Lie on your stomach, please.",
+      "vi": "Hãy nằm sấp xuống."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dạ dày",
+    "definition": "Cơ quan trong cơ thể nơi thức ăn được tiêu hóa.",
+    "examples": [
+     {
+      "en": "Spicy food can upset your stomach.",
+      "vi": "Đồ cay có thể làm bạn khó chịu dạ dày."
+     },
+     {
+      "en": "He has stomach problems.",
+      "vi": "Anh ấy bị bệnh dạ dày."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chịu được (thường dùng phủ định)",
+    "definition": "Chấp nhận, chịu đựng một điều khó chịu.",
+    "pattern": "can't stomach something",
+    "examples": [
+     {
+      "en": "I can't stomach violent films.",
+      "vi": "Tôi không chịu nổi phim bạo lực."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stomachs"
+   },
+   {
+    "label": "Danh từ",
+    "form": "stomachache"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "stomachache",
+    "vi": "đau bụng",
+    "example": "I've got a stomachache."
+   },
+   {
+    "en": "on an empty stomach",
+    "vi": "lúc bụng đói",
+    "example": "Don't take this medicine on an empty stomach."
+   },
+   {
+    "en": "upset stomach",
+    "vi": "rối loạn tiêu hóa, khó chịu bụng"
+   },
+   {
+    "en": "lie on your stomach",
+    "vi": "nằm sấp"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "butterflies in my stomach",
+    "vi": "hồi hộp, bồn chồn",
+    "example": "I had butterflies in my stomach before the exam."
+   }
+  ],
+  "usage_notes": [
+   "Văn nói hay dùng “stomach” cho cả “bụng”; “belly” và “tummy” (trẻ em) thân mật hơn.",
+   "“Đau bụng” nói “I have a stomachache” hoặc “My stomach hurts”."
+  ],
+  "synonyms": [
+   "belly",
+   "tummy"
+  ],
+  "related": [
+   "body",
+   "hungry",
+   "chest",
+   "food"
+  ]
+ },
+ "skin": {
+  "ipa": {
+   "uk": "/skɪn/",
+   "us": "/skɪn/"
+  },
+  "syllables": "skin",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Cụm /sk/ đầu đọc liền, /k/ không bật hơi sau /s/: nghe gần “sgin”. Không chèn “xơ-kin”.",
+   "Âm /ɪ/ ngắn, kết thúc /n/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "da",
+    "definition": "Lớp ngoài bao phủ cơ thể người và động vật.",
+    "examples": [
+     {
+      "en": "She has very soft skin.",
+      "vi": "Cô ấy có làn da rất mềm."
+     },
+     {
+      "en": "Use sunscreen to protect your skin.",
+      "vi": "Dùng kem chống nắng để bảo vệ da."
+     },
+     {
+      "en": "My skin gets dry in winter.",
+      "vi": "Da tôi bị khô vào mùa đông."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vỏ (trái cây), da (động vật)",
+    "definition": "Lớp ngoài của trái cây, rau củ, hoặc da thú đã lột.",
+    "examples": [
+     {
+      "en": "Don't throw banana skins on the street.",
+      "vi": "Đừng vứt vỏ chuối ra đường."
+     },
+     {
+      "en": "Wash the apple and eat it with the skin.",
+      "vi": "Rửa táo rồi ăn cả vỏ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "lột da, gọt vỏ; trầy da",
+    "definition": "Lột da hay vỏ; hoặc làm trầy một mảng da.",
+    "examples": [
+     {
+      "en": "I skinned my knee when I fell.",
+      "vi": "Tôi ngã bị trầy đầu gối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "skins"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "skinned"
+   },
+   {
+    "label": "Tính từ",
+    "form": "skinny (gầy nhom)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "skin care",
+    "vi": "chăm sóc da",
+    "example": "She spends a lot on skin care."
+   },
+   {
+    "en": "dry/oily skin",
+    "vi": "da khô/da dầu"
+   },
+   {
+    "en": "skin cancer",
+    "vi": "ung thư da"
+   },
+   {
+    "en": "dark/fair skin",
+    "vi": "da ngăm/da trắng"
+   },
+   {
+    "en": "banana skin",
+    "vi": "vỏ chuối"
+   }
+  ],
+  "usage_notes": [
+   "Chăm sóc da là “skin care” (hoặc “skincare”), cụm rất hay dùng.",
+   "Vỏ cam, chuối có thể là “skin” hoặc “peel”; vỏ cứng (dừa, trứng) là “shell”."
+  ],
+  "related": [
+   "body",
+   "face",
+   "hair",
+   "sunscreen"
+  ]
+ },
+ "sick": {
+  "ipa": {
+   "uk": "/sɪk/",
+   "us": "/sɪk/"
+  },
+  "syllables": "sick",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn, kết thúc /k/: XIK. Phân biệt với “seek” /siːk/ (tìm kiếm) có /iː/ dài.",
+   "Đừng đọc thành “xích”: âm /k/ không biến thành “ch”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ốm, bệnh",
+    "definition": "Không khỏe, bị bệnh.",
+    "examples": [
+     {
+      "en": "I'm sick today, so I can't go to school.",
+      "vi": "Hôm nay tôi ốm nên không đi học được."
+     },
+     {
+      "en": "My mum takes care of me when I'm sick.",
+      "vi": "Mẹ chăm sóc tôi khi tôi ốm."
+     },
+     {
+      "en": "He called in sick this morning.",
+      "vi": "Sáng nay anh ấy gọi báo ốm xin nghỉ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "buồn nôn",
+    "definition": "Cảm thấy muốn nôn.",
+    "pattern": "feel sick · be sick (= nôn, Anh)",
+    "examples": [
+     {
+      "en": "I feel sick on long bus rides.",
+      "vi": "Tôi bị say xe khi đi xe buýt đường dài."
+     },
+     {
+      "en": "The smell made me feel sick.",
+      "vi": "Mùi đó làm tôi buồn nôn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chán ngấy",
+    "definition": "Quá chán hoặc bực vì việc gì lặp đi lặp lại.",
+    "pattern": "be sick of something/doing something",
+    "examples": [
+     {
+      "en": "I'm sick of rice every day.",
+      "vi": "Tôi ngán cơm ngày nào cũng ăn rồi."
+     },
+     {
+      "en": "She's sick and tired of the noise.",
+      "vi": "Cô ấy chán ngấy tiếng ồn rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "sicker"
+   },
+   {
+    "label": "Danh từ",
+    "form": "sickness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get sick",
+    "vi": "bị ốm",
+    "example": "Many kids get sick in the rainy season."
+   },
+   {
+    "en": "feel sick",
+    "vi": "thấy buồn nôn"
+   },
+   {
+    "en": "sick leave",
+    "vi": "nghỉ ốm",
+    "example": "She is on sick leave."
+   },
+   {
+    "en": "call in sick",
+    "vi": "gọi báo ốm xin nghỉ"
+   },
+   {
+    "en": "carsick/seasick",
+    "vi": "say xe/say sóng"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "sick and tired of",
+    "vi": "chán ngấy",
+    "example": "I'm sick and tired of waiting."
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh – Anh, “be sick” còn có nghĩa là nôn ói; “ill” trang trọng hơn cho “ốm”.",
+   "Tiếng lóng giới trẻ: “That's sick!” nghĩa là “đỉnh quá!”."
+  ],
+  "confusables": [
+   {
+    "word": "seek",
+    "note": "tìm kiếm; /siːk/."
+   },
+   {
+    "word": "ill",
+    "note": "ốm; hay đứng sau động từ, trang trọng hơn."
+   }
+  ],
+  "synonyms": [
+   "ill",
+   "unwell"
+  ],
+  "antonyms": [
+   "well",
+   "healthy"
+  ],
+  "related": [
+   "fever",
+   "doctor",
+   "medicine"
+  ]
+ },
+ "sore-throat": {
+  "ipa": {
+   "uk": "/ˌsɔː ˈθrəʊt/",
+   "us": "/ˌsɔːr ˈθroʊt/"
+  },
+  "syllables": "sore throat",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“sore” đọc /sɔː/ giống “saw”; giọng Mỹ có /r/: /sɔːr/.",
+   "“throat” bắt đầu bằng /θr/: lưỡi giữa răng thổi hơi rồi chuyển sang /r/, không đọc “trốt”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đau họng, viêm họng",
+    "definition": "Tình trạng cổ họng đau, rát, nhất là khi nuốt.",
+    "pattern": "have/get a sore throat",
+    "examples": [
+     {
+      "en": "I have a sore throat and a cough.",
+      "vi": "Tôi bị đau họng và ho."
+     },
+     {
+      "en": "Warm lemon tea is good for a sore throat.",
+      "vi": "Trà chanh ấm tốt cho người đau họng."
+     },
+     {
+      "en": "She can't sing today because of her sore throat.",
+      "vi": "Hôm nay cô ấy không hát được vì đau họng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a sore throat",
+    "vi": "bị đau họng"
+   },
+   {
+    "en": "a bad sore throat",
+    "vi": "đau họng nặng",
+    "example": "He's got a bad sore throat."
+   },
+   {
+    "en": "sore throat medicine",
+    "vi": "thuốc đau họng"
+   },
+   {
+    "en": "sore throat and runny nose",
+    "vi": "đau họng và sổ mũi"
+   }
+  ],
+  "usage_notes": [
+   "Luôn có mạo từ “a”: “I have a sore throat”, không nói “I have sore throat”.",
+   "“sore” còn dùng cho chỗ đau nhức khác: sore eyes, sore muscles."
+  ],
+  "related": [
+   "throat",
+   "cough",
+   "fever",
+   "flu",
+   "cold"
+  ]
+ },
+ "sneeze": {
+  "ipa": {
+   "uk": "/sniːz/",
+   "us": "/sniːz/"
+  },
+  "syllables": "sneeze",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Cụm /sn/ đầu đọc liền, không chèn “xơ”. Âm /iː/ dài, kết thúc bằng /z/ rung: XNIIZ.",
+   "Chữ “e” cuối câm; đừng đọc /s/ cuối thành “sneece”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "hắt hơi, hắt xì",
+    "definition": "Đột ngột đẩy không khí ra mạnh qua mũi và miệng.",
+    "examples": [
+     {
+      "en": "Dust makes me sneeze.",
+      "vi": "Bụi làm tôi hắt xì."
+     },
+     {
+      "en": "She sneezed three times in a row.",
+      "vi": "Cô ấy hắt hơi ba cái liền."
+     },
+     {
+      "en": "Turn away when you sneeze.",
+      "vi": "Quay mặt đi khi hắt hơi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái hắt hơi",
+    "definition": "Một lần hắt hơi.",
+    "examples": [
+     {
+      "en": "I heard a loud sneeze behind me.",
+      "vi": "Tôi nghe tiếng hắt xì to phía sau."
+     },
+     {
+      "en": "Coughs and sneezes spread germs.",
+      "vi": "Ho và hắt hơi làm lây lan vi trùng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "sneezed"
+   },
+   {
+    "label": "V-ing",
+    "form": "sneezing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "sneezes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "start sneezing",
+    "vi": "bắt đầu hắt hơi"
+   },
+   {
+    "en": "sneeze into your elbow",
+    "vi": "hắt hơi vào khuỷu tay"
+   }
+  ],
+  "usage_notes": [
+   "Khi ai hắt hơi, người nói tiếng Anh thường nói “Bless you!”, và người kia đáp “Thank you”.",
+   "Tiếng hắt xì trong tiếng Anh viết là “Achoo!”."
+  ],
+  "related": [
+   "cough",
+   "nose",
+   "cold",
+   "flu",
+   "allergy"
+  ]
+ },
+ "see-a-doctor": {
+  "ipa": {
+   "uk": "/ˌsiː ə ˈdɒktə/",
+   "us": "/ˌsiː ə ˈdɑːktər/"
+  },
+  "syllables": "see a doc·tor",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nối âm “see a” thành /siːjə/ “xii-ơ”.",
+   "“doctor” nhấn âm đầu: ĐOK-tơ (Anh) hoặc ĐAAK-tơ (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi khám bác sĩ",
+    "definition": "Đến gặp bác sĩ để được khám bệnh.",
+    "pattern": "see a doctor (about something)",
+    "examples": [
+     {
+      "en": "You should see a doctor about that cough.",
+      "vi": "Bạn nên đi khám bác sĩ về chứng ho đó."
+     },
+     {
+      "en": "If the pain gets worse, see a doctor.",
+      "vi": "Nếu đau hơn thì đi khám bác sĩ nhé."
+     },
+     {
+      "en": "I saw a doctor yesterday.",
+      "vi": "Hôm qua tôi đi khám bác sĩ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "saw a doctor"
+   },
+   {
+    "label": "Hiện tại hoàn thành",
+    "form": "have seen a doctor"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to the doctor",
+    "vi": "đi khám bác sĩ",
+    "example": "I need to go to the doctor."
+   },
+   {
+    "en": "see a dentist",
+    "vi": "đi khám nha sĩ"
+   },
+   {
+    "en": "make an appointment",
+    "vi": "đặt lịch hẹn"
+   }
+  ],
+  "usage_notes": [
+   "“see a doctor” và “go to the doctor('s)” đều phổ biến; đừng nói “meet a doctor” khi đi khám.",
+   "Hay đi với “should”: You should see a doctor."
+  ],
+  "synonyms": [
+   "go to the doctor"
+  ],
+  "related": [
+   "doctor",
+   "appointment",
+   "hospital",
+   "sick",
+   "medicine"
+  ]
+ },
+ "scared": {
+  "ipa": {
+   "uk": "/skeəd/",
+   "us": "/skerd/"
+  },
+  "syllables": "scared",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc một âm tiết: SKEƠD (Anh) / SKERD (Mỹ). Đuôi “-ed” chỉ đọc /d/, không đọc “ét”.",
+   "Cụm /sk/ đầu không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "sợ, sợ hãi",
+    "definition": "Cảm thấy sợ hoặc lo điều xấu sẽ xảy ra.",
+    "pattern": "be scared of + N/V-ing · be scared to + V",
+    "examples": [
+     {
+      "en": "I'm scared of the dark.",
+      "vi": "Tôi sợ bóng tối."
+     },
+     {
+      "en": "Don't be scared. The dog is friendly.",
+      "vi": "Đừng sợ. Con chó hiền lắm."
+     },
+     {
+      "en": "She was scared to fly alone.",
+      "vi": "Cô ấy sợ đi máy bay một mình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "scare"
+   },
+   {
+    "label": "Tính từ",
+    "form": "scary (đáng sợ)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "scared of",
+    "vi": "sợ cái gì",
+    "example": "My brother is scared of spiders."
+   },
+   {
+    "en": "scared to death",
+    "vi": "sợ chết khiếp"
+   },
+   {
+    "en": "get scared",
+    "vi": "bị sợ"
+   },
+   {
+    "en": "really/so scared",
+    "vi": "rất sợ"
+   }
+  ],
+  "usage_notes": [
+   "“scared” là cảm giác của người (I'm scared); “scary” là thứ gây sợ (a scary movie).",
+   "“scared” thân mật hơn “afraid”, và dùng được trước danh từ: a scared child."
+  ],
+  "confusables": [
+   {
+    "word": "scary",
+    "note": "đáng sợ (miêu tả vật, sự việc)."
+   },
+   {
+    "word": "sacred",
+    "note": "linh thiêng; chính tả gần giống."
+   }
+  ],
+  "synonyms": [
+   "afraid",
+   "frightened"
+  ],
+  "antonyms": [
+   "brave"
+  ],
+  "related": [
+   "fear",
+   "scary",
+   "nervous",
+   "worried"
+  ]
+ },
+ "surprised": {
+  "ipa": {
+   "uk": "/səˈpraɪzd/",
+   "us": "/sərˈpraɪzd/"
+  },
+  "syllables": "sur·prised",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: sơ-PRAIZD. Đuôi “-ed” đọc /d/: cụm /zd/ ở cuối.",
+   "Âm đầu “sur-” rất nhẹ /sə/, không đọc “xua”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ngạc nhiên",
+    "definition": "Cảm thấy bất ngờ vì điều gì không ngờ tới.",
+    "pattern": "be surprised at/by + N · be surprised to + V · be surprised (that)…",
+    "examples": [
+     {
+      "en": "I was surprised to see him at the party.",
+      "vi": "Tôi ngạc nhiên khi thấy anh ấy ở bữa tiệc."
+     },
+     {
+      "en": "She looked surprised.",
+      "vi": "Trông cô ấy ngạc nhiên."
+     },
+     {
+      "en": "We were surprised by the good news.",
+      "vi": "Chúng tôi bất ngờ vì tin vui."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ / Động từ",
+    "form": "surprise"
+   },
+   {
+    "label": "Tính từ",
+    "form": "surprising (gây ngạc nhiên)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pleasantly surprised",
+    "vi": "ngạc nhiên thích thú",
+    "example": "I was pleasantly surprised by the food."
+   },
+   {
+    "en": "not surprised",
+    "vi": "không ngạc nhiên"
+   },
+   {
+    "en": "surprised at/by",
+    "vi": "ngạc nhiên về"
+   },
+   {
+    "en": "a surprised look",
+    "vi": "vẻ mặt ngạc nhiên"
+   }
+  ],
+  "usage_notes": [
+   "“surprised” là cảm xúc của người; “surprising” là điều gây ngạc nhiên: The result is surprising.",
+   "Một số người Việt viết sai thành “suprised”; nhớ có chữ “r” sau “u”."
+  ],
+  "synonyms": [
+   "amazed",
+   "shocked"
+  ],
+  "related": [
+   "surprise",
+   "shocked",
+   "excited",
+   "happy"
+  ]
+ },
+ "sleepy": {
+  "ipa": {
+   "uk": "/ˈsliːpi/",
+   "us": "/ˈsliːpi/"
+  },
+  "syllables": "slee·py",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu, /iː/ dài: XLII-pi. Cụm /sl/ đọc liền.",
+   "Đừng đọc thành “slippy” /ɪ/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "buồn ngủ",
+    "definition": "Muốn ngủ, mệt và lờ đờ.",
+    "examples": [
+     {
+      "en": "I feel sleepy after lunch.",
+      "vi": "Ăn trưa xong tôi thấy buồn ngủ."
+     },
+     {
+      "en": "The baby is sleepy. Let's put her to bed.",
+      "vi": "Em bé buồn ngủ rồi. Cho bé đi ngủ thôi."
+     },
+     {
+      "en": "This medicine may make you sleepy.",
+      "vi": "Thuốc này có thể gây buồn ngủ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "yên tĩnh, vắng vẻ",
+    "definition": "(Nơi chốn) yên ả, ít hoạt động.",
+    "examples": [
+     {
+      "en": "We stayed in a sleepy fishing village.",
+      "vi": "Chúng tôi ở một làng chài yên ả."
+     },
+     {
+      "en": "It's a sleepy little town.",
+      "vi": "Đó là một thị trấn nhỏ yên bình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "sleepier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "sleepiest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "sleepiness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "feel sleepy",
+    "vi": "thấy buồn ngủ"
+   },
+   {
+    "en": "get sleepy",
+    "vi": "bắt đầu buồn ngủ"
+   },
+   {
+    "en": "sleepy town/village",
+    "vi": "thị trấn/làng yên ả"
+   }
+  ],
+  "usage_notes": [
+   "“sleepy” là buồn ngủ; “tired” là mệt (có thể không buồn ngủ).",
+   "“asleep” là đang ngủ: The baby is asleep."
+  ],
+  "confusables": [
+   {
+    "word": "asleep",
+    "note": "đang ngủ."
+   },
+   {
+    "word": "tired",
+    "note": "mệt."
+   }
+  ],
+  "antonyms": [
+   "awake"
+  ],
+  "related": [
+   "sleep",
+   "tired",
+   "yawn",
+   "bed"
+  ]
+ },
+ "shy": {
+  "ipa": {
+   "uk": "/ʃaɪ/",
+   "us": "/ʃaɪ/"
+  },
+  "syllables": "shy",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /ʃ/ chu môi như “sh”, khác “s”: SHAI. Không đọc “xai”.",
+   "Nguyên âm đôi /aɪ/ “ai”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nhút nhát, ngại ngùng",
+    "definition": "Ngại nói chuyện hoặc gặp người lạ.",
+    "examples": [
+     {
+      "en": "My son is shy with strangers.",
+      "vi": "Con trai tôi ngại người lạ."
+     },
+     {
+      "en": "Don't be shy. Come and join us.",
+      "vi": "Đừng ngại. Lại đây chơi với bọn mình."
+     },
+     {
+      "en": "She was too shy to ask a question.",
+      "vi": "Cô ấy ngại quá không dám đặt câu hỏi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "e dè, ngại (làm gì)",
+    "definition": "Không muốn làm điều gì vì sợ, e ngại.",
+    "pattern": "be shy about/of + V-ing",
+    "examples": [
+     {
+      "en": "He's not shy about saying what he thinks.",
+      "vi": "Anh ấy không ngại nói ra suy nghĩ của mình."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "né tránh",
+    "definition": "Tránh né điều gì vì sợ hay ngại.",
+    "pattern": "shy away from",
+    "examples": [
+     {
+      "en": "She never shies away from hard work.",
+      "vi": "Cô ấy không bao giờ né việc khó."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "shyer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "shyest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "shyness"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "shyly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "too shy to",
+    "vi": "ngại quá không dám"
+   },
+   {
+    "en": "a shy smile",
+    "vi": "nụ cười bẽn lẽn"
+   },
+   {
+    "en": "shy away from",
+    "vi": "né tránh"
+   },
+   {
+    "en": "camera-shy",
+    "vi": "ngại máy ảnh"
+   }
+  ],
+  "usage_notes": [
+   "“shy” là tính cách nhút nhát; “embarrassed” là cảm giác xấu hổ nhất thời sau một sự việc.",
+   "“Don't be shy!” là câu khuyến khích rất thân thiện."
+  ],
+  "confusables": [
+   {
+    "word": "embarrassed",
+    "note": "xấu hổ, ngượng vì một việc vừa xảy ra."
+   }
+  ],
+  "synonyms": [
+   "timid",
+   "quiet"
+  ],
+  "antonyms": [
+   "confident",
+   "outgoing"
+  ],
+  "related": [
+   "embarrassed",
+   "nervous",
+   "quiet"
+  ]
+ },
+ "stressed": {
+  "ipa": {
+   "uk": "/strest/",
+   "us": "/strest/"
+  },
+  "syllables": "stressed",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chỉ một âm tiết: STREST. Đuôi “-ed” sau /s/ đọc /t/.",
+   "Cụm đầu /str/ đọc liền, không chèn “xơ-tơ-rét”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "căng thẳng, áp lực",
+    "definition": "Lo lắng, mệt mỏi vì quá nhiều việc hoặc vấn đề.",
+    "examples": [
+     {
+      "en": "I'm so stressed about my exams.",
+      "vi": "Tôi rất căng thẳng vì thi cử."
+     },
+     {
+      "en": "She feels stressed at work.",
+      "vi": "Cô ấy thấy áp lực ở chỗ làm."
+     },
+     {
+      "en": "Don't get stressed. We have time.",
+      "vi": "Đừng căng thẳng. Mình còn thời gian mà."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "được nhấn mạnh, mang trọng âm",
+    "definition": "(Âm tiết, từ) được đọc nhấn mạnh.",
+    "examples": [
+     {
+      "en": "In “teacher”, the first syllable is stressed.",
+      "vi": "Trong từ “teacher”, âm tiết đầu mang trọng âm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ / Động từ",
+    "form": "stress"
+   },
+   {
+    "label": "Tính từ",
+    "form": "stressful (gây căng thẳng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "stressed out",
+    "vi": "căng thẳng cực độ",
+    "example": "I'm totally stressed out this week."
+   },
+   {
+    "en": "feel stressed",
+    "vi": "thấy áp lực"
+   },
+   {
+    "en": "stressed about",
+    "vi": "căng thẳng vì"
+   }
+  ],
+  "usage_notes": [
+   "“stressed” là cảm giác của người; “stressful” là việc gây áp lực: a stressful job.",
+   "“stressed out” rất phổ biến trong văn nói."
+  ],
+  "confusables": [
+   {
+    "word": "stressful",
+    "note": "gây căng thẳng (miêu tả công việc, tình huống)."
+   }
+  ],
+  "synonyms": [
+   "anxious",
+   "tense",
+   "under pressure"
+  ],
+  "antonyms": [
+   "relaxed",
+   "calm"
+  ],
+  "related": [
+   "stress",
+   "worried",
+   "nervous",
+   "tired"
+  ]
+ },
+ "serious": {
+  "ipa": {
+   "uk": "/ˈsɪəriəs/",
+   "us": "/ˈsɪriəs/"
+  },
+  "syllables": "se·ri·ous",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: XIA-ri-ơs. “se-” đọc /sɪə/ “xia”, không đọc “xê”.",
+   "Đuôi “-ous” là /əs/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nghiêm trọng",
+    "definition": "Xấu hoặc nguy hiểm ở mức đáng lo.",
+    "examples": [
+     {
+      "en": "It was a serious accident.",
+      "vi": "Đó là một vụ tai nạn nghiêm trọng."
+     },
+     {
+      "en": "Air pollution is a serious problem in big cities.",
+      "vi": "Ô nhiễm không khí là vấn đề nghiêm trọng ở các thành phố lớn."
+     },
+     {
+      "en": "Don't worry, it's nothing serious.",
+      "vi": "Đừng lo, không có gì nghiêm trọng đâu."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nghiêm túc",
+    "definition": "Không đùa; suy nghĩ hoặc làm việc một cách cẩn trọng.",
+    "pattern": "be serious about something",
+    "examples": [
+     {
+      "en": "Are you serious?",
+      "vi": "Bạn nói thật à?"
+     },
+     {
+      "en": "He's serious about learning English.",
+      "vi": "Anh ấy nghiêm túc với việc học tiếng Anh."
+     },
+     {
+      "en": "Why do you look so serious?",
+      "vi": "Sao trông bạn nghiêm trọng thế?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "seriously"
+   },
+   {
+    "label": "Danh từ",
+    "form": "seriousness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "serious problem",
+    "vi": "vấn đề nghiêm trọng"
+   },
+   {
+    "en": "serious injury/illness",
+    "vi": "chấn thương/bệnh nặng"
+   },
+   {
+    "en": "serious about",
+    "vi": "nghiêm túc với"
+   },
+   {
+    "en": "take something seriously",
+    "vi": "coi trọng điều gì",
+    "example": "Take your health seriously."
+   }
+  ],
+  "usage_notes": [
+   "“Are you serious?” / “Seriously?” thể hiện ngạc nhiên, như “Thật á?”.",
+   "Nghĩa “nghiêm trọng” (serious problem) rất hay gặp trên báo chí."
+  ],
+  "synonyms": [
+   "severe",
+   "important"
+  ],
+  "antonyms": [
+   "funny",
+   "minor"
+  ],
+  "related": [
+   "seriously",
+   "important",
+   "careful"
+  ]
+ },
+ "snack": {
+  "ipa": {
+   "uk": "/snæk/",
+   "us": "/snæk/"
+  },
+  "syllables": "snack",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Cụm /sn/ đầu đọc liền; âm /æ/ mở rộng: SNÆK. Không đọc “xơ-nách”.",
+   "Âm /k/ cuối dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồ ăn vặt, bữa ăn nhẹ",
+    "definition": "Một lượng nhỏ thức ăn ăn giữa các bữa chính.",
+    "examples": [
+     {
+      "en": "I always eat a snack after school.",
+      "vi": "Tan học tôi luôn ăn chút gì đó."
+     },
+     {
+      "en": "Don't eat too many snacks before dinner.",
+      "vi": "Đừng ăn vặt nhiều trước bữa tối."
+     },
+     {
+      "en": "Rice paper salad is a popular snack in Saigon.",
+      "vi": "Bánh tráng trộn là món ăn vặt phổ biến ở Sài Gòn."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "ăn vặt",
+    "definition": "Ăn một chút thức ăn giữa các bữa.",
+    "pattern": "snack on something",
+    "examples": [
+     {
+      "en": "I snack on fruit when I work.",
+      "vi": "Tôi ăn hoa quả khi làm việc."
+     },
+     {
+      "en": "Try not to snack late at night.",
+      "vi": "Cố đừng ăn vặt khuya."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "snacks"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "snacked"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a snack",
+    "vi": "ăn nhẹ"
+   },
+   {
+    "en": "healthy snack",
+    "vi": "đồ ăn vặt lành mạnh"
+   },
+   {
+    "en": "snack bar",
+    "vi": "quầy đồ ăn nhanh"
+   },
+   {
+    "en": "street snacks",
+    "vi": "đồ ăn vặt đường phố"
+   },
+   {
+    "en": "snack on",
+    "vi": "ăn vặt cái gì"
+   }
+  ],
+  "usage_notes": [
+   "“snack” đếm được: a snack, some snacks.",
+   "“junk food” là đồ ăn vặt không lành mạnh (snack, nước ngọt…)."
+  ],
+  "related": [
+   "meal",
+   "junk food",
+   "candy",
+   "cookie"
+  ]
+ },
+ "soup": {
+  "ipa": {
+   "uk": "/suːp/",
+   "us": "/suːp/"
+  },
+  "syllables": "soup",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /suːp/ “XUUP” với /uː/ dài, âm /p/ cuối ngậm môi. Không đọc “xúp” ngắn hay “xâu-p”.",
+   "Chữ “ou” ở đây là /uː/, khác “out” /aʊ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "canh, súp",
+    "definition": "Món ăn lỏng nấu từ rau, thịt, cá với nước.",
+    "examples": [
+     {
+      "en": "Vietnamese meals usually have soup.",
+      "vi": "Bữa cơm Việt thường có canh."
+     },
+     {
+      "en": "This chicken soup is delicious.",
+      "vi": "Món súp gà này ngon quá."
+     },
+     {
+      "en": "Eat your soup before it gets cold.",
+      "vi": "Ăn canh đi kẻo nguội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "soups"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bowl of soup",
+    "vi": "một bát canh/súp"
+   },
+   {
+    "en": "chicken/vegetable soup",
+    "vi": "súp gà/rau"
+   },
+   {
+    "en": "sour soup",
+    "vi": "canh chua",
+    "example": "Sour fish soup is a southern dish."
+   },
+   {
+    "en": "noodle soup",
+    "vi": "món nước có sợi"
+   },
+   {
+    "en": "hot soup",
+    "vi": "canh nóng"
+   }
+  ],
+  "usage_notes": [
+   "Ăn súp trong tiếng Anh là “eat soup” (có muỗng), không phải “drink soup”.",
+   "“soup” thường không đếm được: some soup; khi nói nhiều loại thì “soups”."
+  ],
+  "related": [
+   "noodles",
+   "bowl",
+   "spoon",
+   "meal"
+  ]
+ },
+ "seafood": {
+  "ipa": {
+   "uk": "/ˈsiːfuːd/",
+   "us": "/ˈsiːfuːd/"
+  },
+  "syllables": "sea·food",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: XII-fuud. Cả hai âm tiết có nguyên âm dài /iː/ và /uː/.",
+   "Âm /d/ cuối nhẹ nhưng có."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hải sản",
+    "definition": "Cá, tôm, cua, mực… từ biển dùng làm thức ăn.",
+    "examples": [
+     {
+      "en": "Nha Trang is famous for seafood.",
+      "vi": "Nha Trang nổi tiếng về hải sản."
+     },
+     {
+      "en": "I'm allergic to seafood.",
+      "vi": "Tôi bị dị ứng hải sản."
+     },
+     {
+      "en": "Let's have seafood by the beach tonight.",
+      "vi": "Tối nay ăn hải sản ở bờ biển nhé."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fresh seafood",
+    "vi": "hải sản tươi"
+   },
+   {
+    "en": "seafood restaurant",
+    "vi": "nhà hàng hải sản"
+   },
+   {
+    "en": "seafood hotpot",
+    "vi": "lẩu hải sản"
+   },
+   {
+    "en": "allergic to seafood",
+    "vi": "dị ứng hải sản"
+   }
+  ],
+  "usage_notes": [
+   "“seafood” không đếm được: không nói “seafoods” trong văn nói thông thường.",
+   "Hải sản gồm: shrimp/prawn (tôm), crab (cua), squid (mực), clam (nghêu)…"
+  ],
+  "related": [
+   "fish",
+   "shrimp",
+   "crab",
+   "squid",
+   "sea"
+  ]
+ },
+ "salad": {
+  "ipa": {
+   "uk": "/ˈsæləd/",
+   "us": "/ˈsæləd/"
+  },
+  "syllables": "sal·ad",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: XÆ-lơđ. “-ad” đọc nhẹ /əd/, không đọc “xa-lát” nhấn âm cuối như tiếng Việt.",
+   "Âm /æ/ đầu mở rộng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sa lát, rau trộn, nộm, gỏi",
+    "definition": "Món rau sống hoặc rau trộn với nước sốt, đôi khi có thịt, tôm.",
+    "examples": [
+     {
+      "en": "I'll have a chicken salad, please.",
+      "vi": "Cho tôi một đĩa salad gà."
+     },
+     {
+      "en": "Green papaya salad is a popular dish.",
+      "vi": "Gỏi đu đủ là món ăn phổ biến."
+     },
+     {
+      "en": "She makes a salad for lunch every day.",
+      "vi": "Ngày nào cô ấy cũng làm salad cho bữa trưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "salads"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "green salad",
+    "vi": "salad rau xanh"
+   },
+   {
+    "en": "fruit salad",
+    "vi": "salad trái cây"
+   },
+   {
+    "en": "salad dressing",
+    "vi": "nước sốt trộn salad"
+   },
+   {
+    "en": "make a salad",
+    "vi": "làm salad"
+   },
+   {
+    "en": "side salad",
+    "vi": "salad ăn kèm"
+   }
+  ],
+  "usage_notes": [
+   "Nộm, gỏi Việt Nam thường dịch là “salad”: papaya salad (gỏi đu đủ), lotus stem salad (gỏi ngó sen).",
+   "Đừng nhầm với “salary” (tiền lương)."
+  ],
+  "related": [
+   "vegetable",
+   "lettuce",
+   "tomato",
+   "cucumber"
+  ]
+ },
+ "sandwich": {
+  "ipa": {
+   "uk": "/ˈsænwɪtʃ/",
+   "us": "/ˈsænwɪtʃ/"
+  },
+  "syllables": "sand·wich",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: XÆN-uých. Chữ “d” thường không đọc.",
+   "Âm cuối /tʃ/ (“ch”), không đọc “xăng-uých” có /ɡ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bánh mì kẹp, bánh sandwich",
+    "definition": "Hai lát bánh mì kẹp thịt, trứng, rau… ở giữa.",
+    "examples": [
+     {
+      "en": "I had a ham sandwich for lunch.",
+      "vi": "Trưa nay tôi ăn bánh mì kẹp giăm bông."
+     },
+     {
+      "en": "Banh mi is a famous Vietnamese sandwich.",
+      "vi": "Bánh mì là món bánh mì kẹp nổi tiếng của Việt Nam."
+     },
+     {
+      "en": "Can you make me a sandwich?",
+      "vi": "Bạn làm cho tôi cái sandwich được không?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "kẹp giữa, chèn vào giữa",
+    "definition": "Bị đặt hoặc ép ở giữa hai người, hai vật.",
+    "pattern": "be sandwiched between A and B",
+    "examples": [
+     {
+      "en": "I was sandwiched between two big men on the bus.",
+      "vi": "Trên xe buýt tôi bị kẹp giữa hai người đàn ông to lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sandwiches"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ham/cheese/egg sandwich",
+    "vi": "sandwich giăm bông/phô mai/trứng"
+   },
+   {
+    "en": "make a sandwich",
+    "vi": "làm bánh kẹp"
+   },
+   {
+    "en": "club sandwich",
+    "vi": "bánh kẹp nhiều tầng"
+   },
+   {
+    "en": "sandwich shop",
+    "vi": "tiệm bánh mì kẹp"
+   }
+  ],
+  "usage_notes": [
+   "Bánh mì Việt Nam có thể gọi là “banh mi” (đã có trong từ điển tiếng Anh) hoặc “Vietnamese sandwich”.",
+   "Số nhiều thêm “-es”: sandwiches."
+  ],
+  "related": [
+   "bread",
+   "hamburger",
+   "lunch",
+   "snack"
+  ]
+ },
+ "salt": {
+  "ipa": {
+   "uk": "/sɔːlt/",
+   "us": "/sɔːlt/"
+  },
+  "syllables": "salt",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /sɔːlt/: “a” trước “l” đọc /ɔː/ (giống “o” dài), không đọc “xan” hay “xát”.",
+   "Giữ cả /l/ và /t/ ở cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "muối",
+    "definition": "Chất màu trắng có vị mặn, dùng để nêm thức ăn.",
+    "examples": [
+     {
+      "en": "Can you pass the salt, please?",
+      "vi": "Bạn chuyển giúp tôi lọ muối được không?"
+     },
+     {
+      "en": "Add a little salt to the soup.",
+      "vi": "Cho chút muối vào canh."
+     },
+     {
+      "en": "Too much salt is bad for you.",
+      "vi": "Ăn quá nhiều muối không tốt."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "ướp muối, rắc muối",
+    "definition": "Cho muối vào thức ăn hoặc rắc muối lên đường.",
+    "examples": [
+     {
+      "en": "Salt the fish before you fry it.",
+      "vi": "Ướp muối cá trước khi rán."
+     },
+     {
+      "en": "Fishermen salt fish to keep it longer.",
+      "vi": "Ngư dân ướp muối cá để giữ được lâu."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "mặn, có muối",
+    "definition": "Có chứa muối.",
+    "examples": [
+     {
+      "en": "Salt water is good for a sore throat.",
+      "vi": "Nước muối tốt cho người đau họng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "salty"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "salted"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "salt and pepper",
+    "vi": "muối tiêu"
+   },
+   {
+    "en": "a pinch of salt",
+    "vi": "một nhúm muối"
+   },
+   {
+    "en": "sea salt",
+    "vi": "muối biển"
+   },
+   {
+    "en": "salt water",
+    "vi": "nước muối"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "take something with a pinch of salt",
+    "vi": "nghe gì cũng nên dè dặt, đừng tin hết",
+    "example": "Take online reviews with a pinch of salt."
+   }
+  ],
+  "usage_notes": [
+   "“salt” không đếm được: some salt, không nói “a salt”.",
+   "“salty” là mặn: This soup is too salty."
+  ],
+  "related": [
+   "pepper",
+   "sugar",
+   "salty",
+   "sea"
+  ]
+ },
+ "steak": {
+  "ipa": {
+   "uk": "/steɪk/",
+   "us": "/steɪk/"
+  },
+  "syllables": "steak",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /steɪk/ giống hệt “stake”, KHÔNG đọc “stiếk” theo chữ “ea”.",
+   "Cụm phụ âm /st/ đầu: không chèn “x-tê”, đọc liền “s-têik”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bít tết, miếng thịt bò dày",
+    "definition": "Miếng thịt dày (thường là thịt bò) để nướng hoặc áp chảo.",
+    "pattern": "a steak · rare/medium/well-done steak",
+    "examples": [
+     {
+      "en": "He ordered a steak and some fries.",
+      "vi": "Anh ấy gọi một suất bít tết và khoai chiên."
+     },
+     {
+      "en": "How would you like your steak?",
+      "vi": "Anh muốn món bít tết chín thế nào?"
+     },
+     {
+      "en": "We had beef steak for my birthday.",
+      "vi": "Chúng tôi ăn bò bít tết vào sinh nhật tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "miếng cá cắt khoanh dày",
+    "definition": "Lát cá dày cắt ngang thân.",
+    "examples": [
+     {
+      "en": "Grill the salmon steak for ten minutes.",
+      "vi": "Nướng miếng cá hồi trong mười phút."
+     },
+     {
+      "en": "A tuna steak is a healthy dinner.",
+      "vi": "Một miếng cá ngừ là bữa tối lành mạnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "steaks",
+    "ipa": "/steɪks/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rare steak",
+    "vi": "bít tết tái"
+   },
+   {
+    "en": "medium steak",
+    "vi": "bít tết chín vừa"
+   },
+   {
+    "en": "well-done steak",
+    "vi": "bít tết chín kỹ",
+    "example": "I prefer my steak well-done."
+   },
+   {
+    "en": "steak and chips",
+    "vi": "bít tết với khoai tây chiên"
+   },
+   {
+    "en": "steak knife",
+    "vi": "dao ăn bít tết"
+   }
+  ],
+  "usage_notes": [
+   "Người phục vụ hay hỏi “How would you like your steak?”; trả lời: rare (tái), medium (vừa), well-done (chín kỹ).",
+   "Đếm được khi chỉ từng miếng (two steaks), không đếm được khi chỉ món nói chung (I love steak)."
+  ],
+  "confusables": [
+   {
+    "word": "stake",
+    "note": "cái cọc; phần vốn góp; đọc giống hệt steak."
+   },
+   {
+    "word": "stick",
+    "note": "cái que; nguyên âm /ɪ/ ngắn."
+   }
+  ],
+  "related": [
+   "beef",
+   "grill",
+   "meat",
+   "barbecue"
+  ]
+ },
+ "sauce": {
+  "ipa": {
+   "uk": "/sɔːs/",
+   "us": "/sɔːs/"
+  },
+  "syllables": "sauce",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /sɔːs/ với âm /ɔː/ dài, giống “source” trong giọng Anh; không đọc “sau-xơ”.",
+   "Kết thúc bằng /s/ nhẹ, chữ “e” câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nước sốt, nước chấm",
+    "definition": "Chất lỏng sánh ăn kèm hoặc rưới lên món ăn để tăng vị.",
+    "pattern": "in/with + sauce",
+    "examples": [
+     {
+      "en": "Do you want some chili sauce?",
+      "vi": "Bạn có muốn ít tương ớt không?"
+     },
+     {
+      "en": "The fish is cooked in tomato sauce.",
+      "vi": "Cá được nấu với sốt cà chua."
+     },
+     {
+      "en": "Vietnamese food uses a lot of fish sauce.",
+      "vi": "Món Việt dùng rất nhiều nước mắm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sauces",
+    "ipa": "/ˈsɔːsɪz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fish sauce",
+    "vi": "nước mắm",
+    "example": "Dip the spring rolls in fish sauce."
+   },
+   {
+    "en": "soy sauce",
+    "vi": "xì dầu, nước tương"
+   },
+   {
+    "en": "chili sauce",
+    "vi": "tương ớt"
+   },
+   {
+    "en": "tomato sauce",
+    "vi": "sốt cà chua, tương cà"
+   },
+   {
+    "en": "dipping sauce",
+    "vi": "nước chấm"
+   }
+  ],
+  "usage_notes": [
+   "Thường không đếm được (some sauce); dùng “sauces” khi nói nhiều loại sốt khác nhau.",
+   "Nước mắm là “fish sauce”, xì dầu là “soy sauce”, tương cà ở Anh gọi là “ketchup” hoặc “tomato sauce”."
+  ],
+  "confusables": [
+   {
+    "word": "source",
+    "note": "nguồn; giọng Anh đọc gần giống sauce."
+   },
+   {
+    "word": "saucer",
+    "note": "đĩa lót tách."
+   }
+  ],
+  "related": [
+   "ketchup",
+   "soy sauce",
+   "dressing",
+   "gravy"
+  ]
+ },
+ "soft-drink": {
+  "ipa": {
+   "uk": "/ˌsɒft ˈdrɪŋk/",
+   "us": "/ˌsɔːft ˈdrɪŋk/"
+  },
+  "syllables": "soft drink",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /t/ cuối “soft” rất nhẹ khi nối: sof-DRINK.",
+   "“drink” có âm /ŋk/ cuối: lưỡi chạm vòm mềm, không đọc “đrinh”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nước ngọt, nước giải khát có ga",
+    "definition": "Đồ uống lạnh không cồn, thường có ga và đường.",
+    "examples": [
+     {
+      "en": "Kids shouldn't have too many soft drinks.",
+      "vi": "Trẻ em không nên uống quá nhiều nước ngọt."
+     },
+     {
+      "en": "The shop sells snacks and soft drinks.",
+      "vi": "Cửa hàng bán đồ ăn vặt và nước ngọt."
+     },
+     {
+      "en": "Would you like a soft drink or juice?",
+      "vi": "Bạn uống nước ngọt hay nước ép?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "soft drinks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a can of soft drink",
+    "vi": "một lon nước ngọt"
+   },
+   {
+    "en": "sugary soft drinks",
+    "vi": "nước ngọt nhiều đường"
+   },
+   {
+    "en": "diet soft drink",
+    "vi": "nước ngọt ăn kiêng"
+   }
+  ],
+  "usage_notes": [
+   "“soft” ở đây nghĩa là không có cồn, đối lập với rượu bia (alcoholic drinks).",
+   "Văn nói Mỹ hay dùng “soda” hoặc “pop”; Anh hay nói “fizzy drink”."
+  ],
+  "confusables": [
+   {
+    "word": "soft",
+    "note": "mềm; tính từ riêng, nghĩa khác."
+   },
+   {
+    "word": "juice",
+    "note": "nước ép, không có ga."
+   }
+  ],
+  "synonyms": [
+   "soda",
+   "fizzy drink",
+   "pop"
+  ],
+  "related": [
+   "cola",
+   "juice",
+   "lemonade",
+   "water"
+  ]
+ },
+ "stairs": {
+  "ipa": {
+   "uk": "/steəz/",
+   "us": "/sterz/"
+  },
+  "syllables": "stairs",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eə/ (Anh): STEƠZ; giọng Mỹ /sterz/ có /r/.",
+   "Đọc giống hệt “stares” (nhìn chằm chằm). Âm cuối là /z/, không phải /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cầu thang",
+    "definition": "Một dãy bậc để đi lên hoặc xuống giữa các tầng.",
+    "pattern": "go up/down the stairs · take the stairs",
+    "examples": [
+     {
+      "en": "Be careful on the stairs.",
+      "vi": "Cẩn thận khi đi cầu thang."
+     },
+     {
+      "en": "He ran up the stairs.",
+      "vi": "Anh ấy chạy lên cầu thang."
+     },
+     {
+      "en": "Let's take the stairs, not the lift.",
+      "vi": "Đi thang bộ đi, đừng đi thang máy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít (một bậc)",
+    "form": "stair"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go upstairs",
+    "vi": "lên tầng trên"
+   },
+   {
+    "en": "take the stairs",
+    "vi": "đi thang bộ",
+    "example": "The lift is broken, so take the stairs."
+   },
+   {
+    "en": "at the top of the stairs",
+    "vi": "ở đầu cầu thang"
+   },
+   {
+    "en": "fall down the stairs",
+    "vi": "ngã cầu thang"
+   },
+   {
+    "en": "a flight of stairs",
+    "vi": "một đợt cầu thang"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều “stairs” cho cả cầu thang; “a stair” chỉ một bậc.",
+   "“staircase” là cả khối cầu thang (kể cả lan can), hay dùng trong mô tả kiến trúc."
+  ],
+  "confusables": [
+   {
+    "word": "stares",
+    "note": "nhìn chằm chằm (ngôi 3 số ít); đọc giống hệt."
+   },
+   {
+    "word": "steps",
+    "note": "bậc thềm, thường ở ngoài trời."
+   }
+  ],
+  "synonyms": [
+   "staircase",
+   "steps"
+  ],
+  "related": [
+   "upstairs",
+   "downstairs",
+   "lift",
+   "floor"
+  ]
+ },
+ "sofa": {
+  "ipa": {
+   "uk": "/ˈsəʊfə/",
+   "us": "/ˈsoʊfə/"
+  },
+  "syllables": "so·fa",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: XÂU-phơ; âm đầu là nguyên âm đôi /əʊ/, âm sau là /ə/ nhẹ.",
+   "Không đọc “xô-pha” đều hai âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ghế sofa, ghế xô-pha",
+    "definition": "Ghế dài có đệm êm, có lưng tựa và tay vịn, đủ cho hai người trở lên.",
+    "pattern": "on the sofa",
+    "examples": [
+     {
+      "en": "Dad fell asleep on the sofa.",
+      "vi": "Bố ngủ quên trên ghế sofa."
+     },
+     {
+      "en": "We bought a new sofa for the living room.",
+      "vi": "Chúng tôi mua sofa mới cho phòng khách."
+     },
+     {
+      "en": "The cat loves sleeping on the sofa.",
+      "vi": "Con mèo rất thích ngủ trên sofa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sofas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the sofa",
+    "vi": "trên ghế sofa"
+   },
+   {
+    "en": "sofa bed",
+    "vi": "ghế sofa giường",
+    "example": "Guests can sleep on the sofa bed."
+   },
+   {
+    "en": "leather sofa",
+    "vi": "sofa da"
+   },
+   {
+    "en": "corner sofa",
+    "vi": "sofa góc"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “on the sofa” (ngồi, nằm trên sofa).",
+   "Ở Mỹ còn gọi là “couch”; ở Anh “settee” cũng có nghĩa tương tự."
+  ],
+  "confusables": [
+   {
+    "word": "couch",
+    "note": "ghế dài, sofa (hay dùng ở Mỹ)."
+   }
+  ],
+  "synonyms": [
+   "couch",
+   "settee"
+  ],
+  "related": [
+   "armchair",
+   "living room",
+   "cushion",
+   "furniture"
+  ]
+ },
+ "shelf": {
+  "ipa": {
+   "uk": "/ʃelf/",
+   "us": "/ʃelf/"
+  },
+  "syllables": "shelf",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ʃ/ đầu: đẩy môi ra, “sh” giống “s” nặng: SHELF.",
+   "Giữ đủ cụm /lf/ cuối, không bỏ /f/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái kệ, giá (để đồ)",
+    "definition": "Tấm gỗ, kim loại gắn trên tường hoặc trong tủ để đặt đồ.",
+    "pattern": "on the shelf",
+    "examples": [
+     {
+      "en": "Put the books back on the shelf.",
+      "vi": "Để sách lại lên kệ."
+     },
+     {
+      "en": "The top shelf is too high for me.",
+      "vi": "Kệ trên cùng cao quá với tôi."
+     },
+     {
+      "en": "The shop shelves are empty before Tet.",
+      "vi": "Kệ hàng trong cửa hàng trống trơn trước Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shelves",
+    "ipa": "/ʃelvz/"
+   },
+   {
+    "label": "Động từ",
+    "form": "shelve (xếp lên kệ; gác lại)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the shelf",
+    "vi": "trên kệ"
+   },
+   {
+    "en": "bookshelf",
+    "vi": "giá sách"
+   },
+   {
+    "en": "top shelf",
+    "vi": "kệ trên cùng"
+   },
+   {
+    "en": "shelf life",
+    "vi": "hạn sử dụng (thời gian bảo quản)"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "off the shelf",
+    "vi": "làm sẵn, mua được ngay",
+    "example": "We bought off-the-shelf software."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều bất quy tắc: shelf → shelves (đổi f thành v).",
+   "“shelf” thường là một tấm; cả hệ kệ nhiều tầng hay gọi là “shelves” hoặc “shelving unit”."
+  ],
+  "confusables": [
+   {
+    "word": "self",
+    "note": "bản thân /self/; thiếu chữ h."
+   },
+   {
+    "word": "cupboard",
+    "note": "tủ có cửa."
+   }
+  ],
+  "related": [
+   "bookcase",
+   "cupboard",
+   "drawer",
+   "furniture"
+  ]
+ },
+ "soap": {
+  "ipa": {
+   "uk": "/səʊp/",
+   "us": "/soʊp/"
+  },
+  "syllables": "soap",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /əʊ/: XÂUP, không đọc “xốp”.",
+   "Bật nhẹ /p/ cuối; khác “soup” /suːp/ (canh)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xà phòng",
+    "definition": "Chất tẩy rửa dùng với nước để làm sạch tay, người, đồ vật.",
+    "pattern": "a bar of soap",
+    "examples": [
+     {
+      "en": "Wash your hands with soap.",
+      "vi": "Rửa tay bằng xà phòng."
+     },
+     {
+      "en": "There's no soap in the bathroom.",
+      "vi": "Trong phòng tắm hết xà phòng rồi."
+     },
+     {
+      "en": "This soap smells of lemongrass.",
+      "vi": "Xà phòng này có mùi sả."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phim truyền hình dài tập (soap opera)",
+    "definition": "Phim truyền hình dài tập về đời sống gia đình.",
+    "examples": [
+     {
+      "en": "My mum watches a soap every evening.",
+      "vi": "Mẹ tôi xem phim truyền hình mỗi tối."
+     },
+     {
+      "en": "That soap has 500 episodes.",
+      "vi": "Bộ phim dài tập đó có 500 tập."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "soapy"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bar of soap",
+    "vi": "một bánh xà phòng"
+   },
+   {
+    "en": "soap and water",
+    "vi": "xà phòng và nước",
+    "example": "Clean it with soap and water."
+   },
+   {
+    "en": "liquid soap",
+    "vi": "xà phòng nước"
+   },
+   {
+    "en": "soap opera",
+    "vi": "phim truyền hình dài tập"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa xà phòng không đếm được: some soap, a bar of soap.",
+   "Bột giặt là “washing powder/detergent”, không phải soap."
+  ],
+  "confusables": [
+   {
+    "word": "soup",
+    "note": "canh, súp /suːp/."
+   },
+   {
+    "word": "shampoo",
+    "note": "dầu gội."
+   }
+  ],
+  "related": [
+   "shampoo",
+   "towel",
+   "wash",
+   "detergent"
+  ]
+ },
+ "shampoo": {
+  "ipa": {
+   "uk": "/ʃæmˈpuː/",
+   "us": "/ʃæmˈpuː/"
+  },
+  "syllables": "sham·poo",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm sau: shem-PUU, khác cách nói “sam-pu” của tiếng Việt.",
+   "Âm /ʃ/ đầu đẩy môi ra trước."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dầu gội",
+    "definition": "Chất lỏng dùng để gội đầu.",
+    "pattern": "a bottle of shampoo",
+    "examples": [
+     {
+      "en": "This shampoo is good for dry hair.",
+      "vi": "Dầu gội này tốt cho tóc khô."
+     },
+     {
+      "en": "We've run out of shampoo.",
+      "vi": "Nhà mình hết dầu gội rồi."
+     },
+     {
+      "en": "She bought a bottle of shampoo.",
+      "vi": "Cô ấy mua một chai dầu gội."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "gội đầu; giặt (thảm)",
+    "definition": "Gội bằng dầu gội; làm sạch thảm bằng chất tẩy.",
+    "examples": [
+     {
+      "en": "Shampoo your hair twice a week.",
+      "vi": "Gội đầu hai lần một tuần."
+     },
+     {
+      "en": "They shampooed the carpets.",
+      "vi": "Họ giặt thảm bằng chất tẩy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "shampooed"
+   },
+   {
+    "label": "V-ing",
+    "form": "shampooing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bottle of shampoo",
+    "vi": "một chai dầu gội"
+   },
+   {
+    "en": "shampoo and conditioner",
+    "vi": "dầu gội và dầu xả"
+   },
+   {
+    "en": "anti-dandruff shampoo",
+    "vi": "dầu gội trị gàu"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được khi chỉ chất: some shampoo; nói nhiều loại thì dùng “shampoos”.",
+   "Gội đầu thông thường hay nói “wash my hair” hơn là “shampoo my hair”."
+  ],
+  "confusables": [
+   {
+    "word": "conditioner",
+    "note": "dầu xả."
+   },
+   {
+    "word": "soap",
+    "note": "xà phòng."
+   }
+  ],
+  "related": [
+   "conditioner",
+   "soap",
+   "hair",
+   "towel"
+  ]
+ },
+ "stove": {
+  "ipa": {
+   "uk": "/stəʊv/",
+   "us": "/stoʊv/"
+  },
+  "syllables": "stove",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /əʊ/: S-TÂUV, không đọc “x-tốp”.",
+   "Giữ /v/ cuối, không đổi thành /f/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái bếp (để nấu)",
+    "definition": "Thiết bị có lửa hoặc nhiệt để đun nấu.",
+    "pattern": "on the stove",
+    "examples": [
+     {
+      "en": "The soup is on the stove.",
+      "vi": "Nồi canh đang ở trên bếp."
+     },
+     {
+      "en": "Turn off the stove before you leave.",
+      "vi": "Tắt bếp trước khi đi."
+     },
+     {
+      "en": "We cook on a gas stove.",
+      "vi": "Chúng tôi nấu bằng bếp ga."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lò sưởi",
+    "definition": "Thiết bị đốt củi hoặc than để sưởi ấm phòng.",
+    "examples": [
+     {
+      "en": "They sat around the wood stove.",
+      "vi": "Họ ngồi quanh lò sưởi đốt củi."
+     },
+     {
+      "en": "The old stove keeps the room warm.",
+      "vi": "Chiếc lò sưởi cũ giữ ấm căn phòng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stoves"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "gas stove",
+    "vi": "bếp ga"
+   },
+   {
+    "en": "electric stove",
+    "vi": "bếp điện"
+   },
+   {
+    "en": "induction stove",
+    "vi": "bếp từ"
+   },
+   {
+    "en": "on the stove",
+    "vi": "trên bếp"
+   }
+  ],
+  "usage_notes": [
+   "“stove” phổ biến ở Mỹ; Anh – Anh hay dùng “cooker” cho bếp nấu, “hob” cho mặt bếp.",
+   "Nồi đặt “on the stove”, bánh nướng “in the oven”."
+  ],
+  "confusables": [
+   {
+    "word": "cooker",
+    "note": "bếp nấu (Anh); không phải người nấu (cook)."
+   },
+   {
+    "word": "oven",
+    "note": "lò nướng."
+   }
+  ],
+  "synonyms": [
+   "cooker"
+  ],
+  "related": [
+   "oven",
+   "kitchen",
+   "pan",
+   "gas"
+  ]
+ },
+ "sink": {
+  "ipa": {
+   "uk": "/sɪŋk/",
+   "us": "/sɪŋk/"
+  },
+  "syllables": "sink",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn + /ŋk/: XINK, lưỡi chạm vòm mềm ở cuối.",
+   "Phân biệt với “think” /θɪŋk/ (nghĩ): sink bắt đầu bằng /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bồn rửa, chậu rửa",
+    "definition": "Chậu cố định có vòi nước để rửa bát, rửa tay.",
+    "pattern": "in the sink",
+    "examples": [
+     {
+      "en": "The dishes are in the sink.",
+      "vi": "Bát đĩa đang ở trong bồn rửa."
+     },
+     {
+      "en": "Wash your hands at the sink.",
+      "vi": "Rửa tay ở bồn rửa."
+     },
+     {
+      "en": "The kitchen sink is blocked.",
+      "vi": "Bồn rửa bát bị tắc."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chìm, đắm",
+    "definition": "Đi xuống dưới mặt nước hoặc xuống thấp dần.",
+    "pattern": "sink to the bottom",
+    "examples": [
+     {
+      "en": "The boat sank in the storm.",
+      "vi": "Chiếc thuyền chìm trong cơn bão."
+     },
+     {
+      "en": "Stones sink in water.",
+      "vi": "Đá chìm trong nước."
+     },
+     {
+      "en": "The sun is sinking behind the hills.",
+      "vi": "Mặt trời đang lặn sau đồi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "giảm, sụt xuống",
+    "definition": "Giảm về mức độ, số lượng hoặc tinh thần.",
+    "examples": [
+     {
+      "en": "My heart sank when I saw the score.",
+      "vi": "Tim tôi chùng xuống khi thấy điểm."
+     },
+     {
+      "en": "Prices sank last month.",
+      "vi": "Giá cả giảm mạnh tháng trước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "sank"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "sunk"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "sinks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kitchen sink",
+    "vi": "bồn rửa bát"
+   },
+   {
+    "en": "bathroom sink",
+    "vi": "bồn rửa mặt"
+   },
+   {
+    "en": "sink or swim",
+    "vi": "tự bơi hoặc chìm, tự xoay xở"
+   },
+   {
+    "en": "sink in",
+    "vi": "thấm, hiểu ra",
+    "example": "The news took time to sink in."
+   }
+  ],
+  "usage_notes": [
+   "Động từ bất quy tắc: sink – sank – sunk.",
+   "Bồn rửa mặt ở phòng tắm cũng gọi là “basin” (Anh) hoặc “washbasin”."
+  ],
+  "confusables": [
+   {
+    "word": "think",
+    "note": "nghĩ /θɪŋk/."
+   },
+   {
+    "word": "sync",
+    "note": "đồng bộ; đọc giống hệt sink."
+   }
+  ],
+  "antonyms": [
+   "float"
+  ],
+  "related": [
+   "basin",
+   "tap",
+   "kitchen",
+   "dishes"
+  ]
+ },
+ "spoon": {
+  "ipa": {
+   "uk": "/spuːn/",
+   "us": "/spuːn/"
+  },
+  "syllables": "spoon",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /uː/ dài: S-PUUN, không đọc “xpun” ngắn.",
+   "Cụm /sp/ đầu đọc liền, /p/ không bật hơi mạnh sau /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái thìa, cái muỗng",
+    "definition": "Dụng cụ ăn có phần lõm để múc thức ăn, nước.",
+    "pattern": "a spoon of + N",
+    "examples": [
+     {
+      "en": "Eat your soup with a spoon.",
+      "vi": "Ăn canh bằng thìa."
+     },
+     {
+      "en": "Add two spoons of sugar.",
+      "vi": "Cho hai thìa đường."
+     },
+     {
+      "en": "We need more spoons for the guests.",
+      "vi": "Chúng ta cần thêm thìa cho khách."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "múc bằng thìa",
+    "definition": "Lấy thức ăn bằng thìa.",
+    "pattern": "spoon + N + into/over",
+    "examples": [
+     {
+      "en": "Spoon the sauce over the fish.",
+      "vi": "Múc nước sốt rưới lên cá."
+     },
+     {
+      "en": "She spooned rice into the bowl.",
+      "vi": "Cô ấy múc cơm vào bát."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spoons"
+   },
+   {
+    "label": "Danh từ",
+    "form": "spoonful (một thìa đầy)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "teaspoon",
+    "vi": "thìa cà phê"
+   },
+   {
+    "en": "tablespoon",
+    "vi": "thìa canh (thìa to)"
+   },
+   {
+    "en": "soup spoon",
+    "vi": "thìa ăn canh"
+   },
+   {
+    "en": "a spoonful of",
+    "vi": "một thìa đầy",
+    "example": "Take a spoonful of honey."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "born with a silver spoon in your mouth",
+    "vi": "sinh ra trong nhung lụa",
+    "example": "He was born with a silver spoon in his mouth."
+   }
+  ],
+  "usage_notes": [
+   "Trong công thức nấu ăn: teaspoon (tsp) ≈ 5 ml, tablespoon (tbsp) ≈ 15 ml.",
+   "Miền Bắc gọi “thìa”, miền Nam gọi “muỗng”: đều là spoon."
+  ],
+  "confusables": [
+   {
+    "word": "spool",
+    "note": "cuộn chỉ."
+   }
+  ],
+  "related": [
+   "fork",
+   "knife",
+   "chopsticks",
+   "bowl"
+  ]
+ },
+ "shower": {
+  "ipa": {
+   "uk": "/ˈʃaʊə/",
+   "us": "/ˈʃaʊɚ/"
+  },
+  "syllables": "show·er",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /ˈʃaʊə/: SHAO-ơ, “ow” như trong “now”, KHÔNG như “show” /ʃəʊ/.",
+   "Nói nhanh gần như một âm tiết “shaor” (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vòi sen; buồng tắm vòi sen",
+    "definition": "Thiết bị phun nước để tắm đứng.",
+    "pattern": "in the shower",
+    "examples": [
+     {
+      "en": "The shower in my room is broken.",
+      "vi": "Vòi sen trong phòng tôi bị hỏng."
+     },
+     {
+      "en": "He sings in the shower.",
+      "vi": "Anh ấy hát khi tắm."
+     },
+     {
+      "en": "The hotel room has a shower but no bath.",
+      "vi": "Phòng khách sạn có vòi sen nhưng không có bồn tắm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "việc tắm vòi sen",
+    "definition": "Lần tắm dưới vòi sen.",
+    "pattern": "take/have a shower",
+    "examples": [
+     {
+      "en": "I take a shower every morning.",
+      "vi": "Sáng nào tôi cũng tắm."
+     },
+     {
+      "en": "Have a quick shower before dinner.",
+      "vi": "Tắm nhanh trước bữa tối đi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trận mưa rào",
+    "definition": "Cơn mưa ngắn, nhẹ.",
+    "pattern": "rain shower",
+    "examples": [
+     {
+      "en": "There will be showers this afternoon.",
+      "vi": "Chiều nay sẽ có mưa rào."
+     },
+     {
+      "en": "We got caught in a shower.",
+      "vi": "Chúng tôi bị dính mưa rào."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tắm (vòi sen)",
+    "definition": "Tắm dưới vòi sen.",
+    "examples": [
+     {
+      "en": "I shower after the gym.",
+      "vi": "Tôi tắm sau khi tập thể dục."
+     },
+     {
+      "en": "She showered and went to bed.",
+      "vi": "Cô ấy tắm rồi đi ngủ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "showers"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "showered"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take a shower",
+    "vi": "tắm vòi sen"
+   },
+   {
+    "en": "hot shower",
+    "vi": "tắm nước nóng"
+   },
+   {
+    "en": "shower gel",
+    "vi": "sữa tắm"
+   },
+   {
+    "en": "heavy showers",
+    "vi": "mưa rào nặng hạt"
+   },
+   {
+    "en": "baby shower",
+    "vi": "tiệc mừng em bé sắp chào đời"
+   }
+  ],
+  "usage_notes": [
+   "Tắm: Mỹ hay nói “take a shower”, Anh hay nói “have a shower”.",
+   "“shower” trong dự báo thời tiết là mưa rào ngắn, khác “rain” kéo dài."
+  ],
+  "confusables": [
+   {
+    "word": "show",
+    "note": "chương trình, cho xem /ʃəʊ/; nguyên âm khác."
+   },
+   {
+    "word": "bath",
+    "note": "bồn tắm; tắm bồn."
+   }
+  ],
+  "related": [
+   "bath",
+   "bathroom",
+   "towel",
+   "soap",
+   "rain"
+  ]
+ },
+ "skirt": {
+  "ipa": {
+   "uk": "/skɜːt/",
+   "us": "/skɝːt/"
+  },
+  "syllables": "skirt",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɜː/ dài như “ơ” kéo: S-KƠƠT; giọng Mỹ có /r/.",
+   "Cụm /sk/ đầu: /k/ không bật hơi sau /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chân váy",
+    "definition": "Váy mặc từ thắt lưng trở xuống.",
+    "pattern": "wear a skirt",
+    "examples": [
+     {
+      "en": "She's wearing a long black skirt.",
+      "vi": "Cô ấy mặc một chiếc chân váy đen dài."
+     },
+     {
+      "en": "Girls wear blue skirts at my school.",
+      "vi": "Nữ sinh trường tôi mặc chân váy xanh."
+     },
+     {
+      "en": "This skirt is too short.",
+      "vi": "Chân váy này ngắn quá."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đi vòng quanh; né tránh (vấn đề)",
+    "definition": "Đi men theo rìa; hoặc lảng tránh một chủ đề.",
+    "pattern": "skirt (around) + N",
+    "examples": [
+     {
+      "en": "The road skirts the lake.",
+      "vi": "Con đường chạy men theo hồ."
+     },
+     {
+      "en": "He skirted the question.",
+      "vi": "Anh ấy né tránh câu hỏi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "skirts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "long skirt",
+    "vi": "chân váy dài"
+   },
+   {
+    "en": "short skirt",
+    "vi": "váy ngắn"
+   },
+   {
+    "en": "pleated skirt",
+    "vi": "chân váy xếp ly"
+   },
+   {
+    "en": "mini skirt",
+    "vi": "váy ngắn mini"
+   }
+  ],
+  "usage_notes": [
+   "“skirt” chỉ là phần váy dưới; váy liền cả thân là “dress”.",
+   "Tiếng Việt hay gọi chung là “váy”, nên cần phân biệt khi nói tiếng Anh."
+  ],
+  "confusables": [
+   {
+    "word": "dress",
+    "note": "váy liền."
+   },
+   {
+    "word": "shirt",
+    "note": "áo sơ mi; vần giống."
+   }
+  ],
+  "related": [
+   "dress",
+   "blouse",
+   "trousers",
+   "clothes"
+  ]
+ },
+ "shorts": {
+  "ipa": {
+   "uk": "/ʃɔːts/",
+   "us": "/ʃɔːrts/"
+  },
+  "syllables": "shorts",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɔː/ dài: SHOOTS; giọng Mỹ có /r/.",
+   "Giữ cụm /ts/ cuối, đừng đọc thành “sóc”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quần đùi, quần soóc",
+    "definition": "Quần ngắn tới đầu gối hoặc trên đầu gối.",
+    "pattern": "a pair of shorts",
+    "examples": [
+     {
+      "en": "It's hot, so I'm wearing shorts.",
+      "vi": "Trời nóng nên tôi mặc quần đùi."
+     },
+     {
+      "en": "You can't wear shorts in the temple.",
+      "vi": "Không được mặc quần soóc vào chùa."
+     },
+     {
+      "en": "He bought a pair of sports shorts.",
+      "vi": "Anh ấy mua một chiếc quần đùi thể thao."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of shorts",
+    "vi": "một chiếc quần đùi"
+   },
+   {
+    "en": "swimming shorts",
+    "vi": "quần bơi nam"
+   },
+   {
+    "en": "sports shorts",
+    "vi": "quần đùi thể thao"
+   },
+   {
+    "en": "T-shirt and shorts",
+    "vi": "áo phông quần đùi"
+   }
+  ],
+  "usage_notes": [
+   "Luôn ở số nhiều: These shorts are too big.",
+   "Nhiều chùa, đền ở Việt Nam yêu cầu không mặc “shorts” khi vào tham quan."
+  ],
+  "confusables": [
+   {
+    "word": "short",
+    "note": "ngắn, thấp (tính từ)."
+   },
+   {
+    "word": "boxer shorts",
+    "note": "quần đùi nam mặc trong."
+   }
+  ],
+  "related": [
+   "trousers",
+   "jeans",
+   "T-shirt",
+   "skirt"
+  ]
+ },
+ "suit": {
+  "ipa": {
+   "uk": "/suːt/",
+   "us": "/suːt/"
+  },
+  "syllables": "suit",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /suːt/: XUUT, chữ “ui” không đọc “xuy”.",
+   "Dễ nhầm với “sweet” /swiːt/ (ngọt): suit không có âm /w/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bộ com lê, bộ vest",
+    "definition": "Bộ quần áo cùng loại vải gồm áo khoác và quần hoặc váy.",
+    "pattern": "wear a suit",
+    "examples": [
+     {
+      "en": "He wore a dark suit to the wedding.",
+      "vi": "Anh ấy mặc bộ com lê màu tối đến đám cưới."
+     },
+     {
+      "en": "My dad wears a suit to work.",
+      "vi": "Bố tôi mặc vest đi làm."
+     },
+     {
+      "en": "This suit is made in Hoi An.",
+      "vi": "Bộ vest này được may ở Hội An."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "hợp với, phù hợp",
+    "definition": "Hợp với ai về ngoại hình hoặc tiện lợi cho ai.",
+    "pattern": "suit somebody",
+    "examples": [
+     {
+      "en": "That colour really suits you.",
+      "vi": "Màu đó rất hợp với bạn."
+     },
+     {
+      "en": "Does Monday suit you?",
+      "vi": "Thứ Hai có tiện cho bạn không?"
+     },
+     {
+      "en": "This job doesn't suit me.",
+      "vi": "Công việc này không hợp với tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bộ đồ (chuyên dụng); chất (bài)",
+    "definition": "Bộ trang phục cho một hoạt động; hoặc một trong bốn chất của bộ bài.",
+    "pattern": "swimsuit · spacesuit",
+    "examples": [
+     {
+      "en": "Put on your swimming suit.",
+      "vi": "Mặc đồ bơi vào đi."
+     },
+     {
+      "en": "Hearts is my favourite suit.",
+      "vi": "Cơ là chất bài tôi thích nhất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "suits"
+   },
+   {
+    "label": "Tính từ",
+    "form": "suitable (phù hợp)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear a suit",
+    "vi": "mặc com lê"
+   },
+   {
+    "en": "suit and tie",
+    "vi": "com lê và cà vạt"
+   },
+   {
+    "en": "swimsuit",
+    "vi": "đồ bơi"
+   },
+   {
+    "en": "suit yourself",
+    "vi": "tùy bạn (hơi cộc)",
+    "example": "Suit yourself, I'm going home."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "follow suit",
+    "vi": "làm theo người khác",
+    "example": "One shop cut its prices and others followed suit."
+   }
+  ],
+  "usage_notes": [
+   "Động từ “suit” không đi với “to” hay “with”: It suits you, không nói “suits with you”.",
+   "“suit” là hợp về màu, kiểu; “fit” là vừa về kích cỡ."
+  ],
+  "confusables": [
+   {
+    "word": "fit",
+    "note": "vừa (kích cỡ)."
+   },
+   {
+    "word": "sweet",
+    "note": "ngọt /swiːt/."
+   },
+   {
+    "word": "suite",
+    "note": "phòng hạng sang /swiːt/."
+   }
+  ],
+  "related": [
+   "tie",
+   "jacket",
+   "shirt",
+   "uniform"
+  ]
+ },
+ "sock": {
+  "ipa": {
+   "uk": "/sɒk/",
+   "us": "/sɑːk/"
+  },
+  "syllables": "sock",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh /sɒk/ như “xóc” ngắn; giọng Mỹ /sɑːk/ mở miệng rộng hơn.",
+   "Phân biệt với “suck” /sʌk/ (mút): nguyên âm khác."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chiếc tất, chiếc vớ",
+    "definition": "Đồ bằng vải mặc vào bàn chân, bên trong giày.",
+    "pattern": "a pair of socks",
+    "examples": [
+     {
+      "en": "I can't find my other sock.",
+      "vi": "Tôi không tìm thấy chiếc tất còn lại."
+     },
+     {
+      "en": "Wear warm socks in winter.",
+      "vi": "Đi tất ấm vào mùa đông."
+     },
+     {
+      "en": "He bought three pairs of socks.",
+      "vi": "Anh ấy mua ba đôi tất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "socks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of socks",
+    "vi": "một đôi tất"
+   },
+   {
+    "en": "put on your socks",
+    "vi": "đi tất vào"
+   },
+   {
+    "en": "cotton socks",
+    "vi": "tất cotton"
+   },
+   {
+    "en": "odd socks",
+    "vi": "hai chiếc tất không cùng đôi"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "pull your socks up",
+    "vi": "cố gắng hơn, chăm chỉ hơn",
+    "example": "You need to pull your socks up before the exam."
+   }
+  ],
+  "usage_notes": [
+   "Một chiếc là “a sock”, một đôi là “a pair of socks”.",
+   "Miền Bắc gọi “tất”, miền Nam gọi “vớ”: đều là sock."
+  ],
+  "confusables": [
+   {
+    "word": "shock",
+    "note": "cú sốc /ʃɒk/."
+   },
+   {
+    "word": "stocking",
+    "note": "tất dài (của nữ)."
+   }
+  ],
+  "related": [
+   "shoe",
+   "boot",
+   "slipper",
+   "foot"
+  ]
+ },
+ "sandal": {
+  "ipa": {
+   "uk": "/ˈsændl/",
+   "us": "/ˈsændl/"
+  },
+  "syllables": "san·dal",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: XEN-đồl; âm /æ/ mở rộng miệng.",
+   "Âm sau rất nhẹ /dl/, không đọc “xăng-đan” như tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dép quai hậu, xăng đan",
+    "definition": "Giày dép hở, có quai giữ ở bàn chân, đi khi trời nóng.",
+    "pattern": "a pair of sandals",
+    "examples": [
+     {
+      "en": "I wear sandals in summer.",
+      "vi": "Mùa hè tôi đi xăng đan."
+     },
+     {
+      "en": "Take off your sandals at the door.",
+      "vi": "Cởi dép ở cửa nhé."
+     },
+     {
+      "en": "These leather sandals are comfortable.",
+      "vi": "Đôi xăng đan da này rất êm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sandals"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of sandals",
+    "vi": "một đôi xăng đan"
+   },
+   {
+    "en": "leather sandals",
+    "vi": "xăng đan da"
+   },
+   {
+    "en": "wear sandals",
+    "vi": "đi xăng đan"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều: sandals.",
+   "Dép tông (xỏ ngón) là “flip-flops”; dép đi trong nhà là “slippers”."
+  ],
+  "confusables": [
+   {
+    "word": "scandal",
+    "note": "vụ bê bối; chỉ thêm chữ c."
+   },
+   {
+    "word": "flip-flops",
+    "note": "dép tông, dép xỏ ngón."
+   }
+  ],
+  "related": [
+   "slipper",
+   "flip-flops",
+   "shoe",
+   "boot"
+  ]
+ },
+ "scarf": {
+  "ipa": {
+   "uk": "/skɑːf/",
+   "us": "/skɑːrf/"
+  },
+  "syllables": "scarf",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ɑː/ dài: S-KAAF; giọng Mỹ có /r/. Không đọc “x-cáp”.",
+   "Giữ âm /f/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khăn quàng cổ",
+    "definition": "Dải vải quàng quanh cổ cho ấm hoặc để trang trí.",
+    "pattern": "wear a scarf",
+    "examples": [
+     {
+      "en": "Wear a scarf. It's cold in Hanoi.",
+      "vi": "Quàng khăn vào. Hà Nội lạnh đấy."
+     },
+     {
+      "en": "She knitted a scarf for her dad.",
+      "vi": "Cô ấy đan một chiếc khăn len cho bố."
+     },
+     {
+      "en": "This silk scarf is from Ha Dong.",
+      "vi": "Chiếc khăn lụa này từ Hà Đông."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khăn trùm đầu",
+    "definition": "Khăn để trùm hoặc buộc trên đầu.",
+    "examples": [
+     {
+      "en": "She wore a scarf over her hair.",
+      "vi": "Cô ấy trùm khăn lên tóc."
+     },
+     {
+      "en": "Women cover their heads with scarves here.",
+      "vi": "Phụ nữ ở đây trùm đầu bằng khăn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "scarves / scarfs",
+    "ipa": "/skɑːvz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wool scarf",
+    "vi": "khăn len"
+   },
+   {
+    "en": "silk scarf",
+    "vi": "khăn lụa"
+   },
+   {
+    "en": "wear a scarf",
+    "vi": "quàng khăn"
+   },
+   {
+    "en": "knit a scarf",
+    "vi": "đan khăn"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều phổ biến là “scarves” (đổi f thành v); “scarfs” cũng được chấp nhận.",
+   "Khăn tắm, khăn lau là “towel”, không phải scarf."
+  ],
+  "confusables": [
+   {
+    "word": "scar",
+    "note": "vết sẹo."
+   },
+   {
+    "word": "towel",
+    "note": "khăn tắm, khăn lau."
+   }
+  ],
+  "related": [
+   "glove",
+   "hat",
+   "coat",
+   "jacket"
+  ]
+ },
+ "sunglasses": {
+  "ipa": {
+   "uk": "/ˈsʌnɡlɑːsɪz/",
+   "us": "/ˈsʌnɡlæsɪz/"
+  },
+  "syllables": "sun·glass·es",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: XĂN-glaa-xiz; “sun” có /ʌ/ ngắn.",
+   "Âm /n/ cuối “sun” nối liền /g/, không bỏ âm cuối /ɪz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kính râm, kính mát",
+    "definition": "Kính có tròng tối màu để bảo vệ mắt khỏi ánh nắng.",
+    "pattern": "a pair of sunglasses",
+    "examples": [
+     {
+      "en": "Don't forget your sunglasses for the beach.",
+      "vi": "Đừng quên kính râm khi đi biển."
+     },
+     {
+      "en": "He wears sunglasses when he drives.",
+      "vi": "Anh ấy đeo kính râm khi lái xe."
+     },
+     {
+      "en": "I bought new sunglasses in Nha Trang.",
+      "vi": "Tôi mua kính mát mới ở Nha Trang."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of sunglasses",
+    "vi": "một cặp kính râm"
+   },
+   {
+    "en": "wear sunglasses",
+    "vi": "đeo kính râm"
+   },
+   {
+    "en": "polarised sunglasses",
+    "vi": "kính râm phân cực"
+   }
+  ],
+  "usage_notes": [
+   "Luôn ở số nhiều: My sunglasses are in the car.",
+   "Thân mật có thể nói “shades” hoặc “sunnies” (Úc, Anh)."
+  ],
+  "confusables": [
+   {
+    "word": "glasses",
+    "note": "kính mắt thường."
+   }
+  ],
+  "synonyms": [
+   "shades"
+  ],
+  "related": [
+   "glasses",
+   "sun",
+   "hat",
+   "beach"
+  ]
+ },
+ "size": {
+  "ipa": {
+   "uk": "/saɪz/",
+   "us": "/saɪz/"
+  },
+  "syllables": "size",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /aɪ/ + /z/ cuối: XAIZ, không đọc “xai-xơ”.",
+   "Âm cuối là /z/ hữu thanh, rung cổ họng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cỡ, kích cỡ (quần áo, giày)",
+    "definition": "Số đo chuẩn của quần áo, giày dép.",
+    "pattern": "size + số/chữ · in size M",
+    "examples": [
+     {
+      "en": "What size are you?",
+      "vi": "Bạn mặc cỡ nào?"
+     },
+     {
+      "en": "Do you have this in a bigger size?",
+      "vi": "Cái này có cỡ to hơn không?"
+     },
+     {
+      "en": "I wear size 39 shoes.",
+      "vi": "Tôi đi giày cỡ 39."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kích thước, độ lớn",
+    "definition": "Độ to nhỏ của một vật, nơi chốn.",
+    "pattern": "the size of + N · the same size",
+    "examples": [
+     {
+      "en": "The room is a good size.",
+      "vi": "Căn phòng có kích thước vừa phải."
+     },
+     {
+      "en": "They are the same size.",
+      "vi": "Chúng có cùng kích cỡ."
+     },
+     {
+      "en": "Look at the size of that fish!",
+      "vi": "Nhìn con cá to chưa kìa!"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quy mô, số lượng",
+    "definition": "Mức độ lớn của một nhóm, tổ chức, vấn đề.",
+    "pattern": "in size",
+    "examples": [
+     {
+      "en": "What's the size of your class?",
+      "vi": "Lớp bạn có bao nhiêu học sinh?"
+     },
+     {
+      "en": "The company has doubled in size.",
+      "vi": "Công ty đã tăng gấp đôi quy mô."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "phân loại theo cỡ; điều chỉnh kích thước",
+    "definition": "Sắp xếp hoặc làm theo một kích cỡ.",
+    "examples": [
+     {
+      "en": "Size the photo to fit the page.",
+      "vi": "Chỉnh kích thước ảnh cho vừa trang."
+     },
+     {
+      "en": "The eggs are sized by weight.",
+      "vi": "Trứng được phân cỡ theo khối lượng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sizes"
+   },
+   {
+    "label": "Tính từ",
+    "form": "sizeable / sizable (khá lớn)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "small/medium/large size",
+    "vi": "cỡ nhỏ/vừa/lớn"
+   },
+   {
+    "en": "shoe size",
+    "vi": "cỡ giày"
+   },
+   {
+    "en": "the right size",
+    "vi": "đúng cỡ",
+    "example": "These shoes aren't the right size."
+   },
+   {
+    "en": "one size fits all",
+    "vi": "một cỡ dùng chung cho mọi người"
+   },
+   {
+    "en": "family size",
+    "vi": "cỡ gia đình (to)"
+   }
+  ],
+  "usage_notes": [
+   "Hỏi cỡ: “What size are you?” hoặc “What size do you wear?”, không nói “How big is your size?”.",
+   "Cỡ quần áo thường viết S, M, L, XL; cỡ giày ở Việt Nam dùng số châu Âu (38, 39…)."
+  ],
+  "confusables": [
+   {
+    "word": "side",
+    "note": "bên, phía /saɪd/."
+   },
+   {
+    "word": "seize",
+    "note": "nắm lấy /siːz/."
+   }
+  ],
+  "related": [
+   "fit",
+   "small",
+   "large",
+   "measure"
+  ]
+ },
+ "sheep": {
+  "ipa": {
+   "uk": "/ʃiːp/",
+   "us": "/ʃiːp/"
+  },
+  "syllables": "sheep",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài: SHIIP. Phân biệt với “ship” /ʃɪp/ (con tàu) có /ɪ/ ngắn.",
+   "Âm /ʃ/ đầu đẩy môi ra trước."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con cừu",
+    "definition": "Con vật có lông dày, nuôi để lấy len và thịt.",
+    "pattern": "a flock of sheep",
+    "examples": [
+     {
+      "en": "There are many sheep on the hill.",
+      "vi": "Có rất nhiều cừu trên đồi."
+     },
+     {
+      "en": "We saw a sheep farm in Ninh Thuan.",
+      "vi": "Chúng tôi đã xem một trang trại cừu ở Ninh Thuận."
+     },
+     {
+      "en": "Sheep give us wool.",
+      "vi": "Cừu cho chúng ta len."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người a dua, dễ bảo",
+    "definition": "Người làm theo người khác mà không suy nghĩ.",
+    "examples": [
+     {
+      "en": "Don't be a sheep. Think for yourself.",
+      "vi": "Đừng a dua theo người khác. Hãy tự suy nghĩ."
+     },
+     {
+      "en": "They followed him like sheep.",
+      "vi": "Họ đi theo anh ta như bầy cừu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sheep (không đổi)"
+   },
+   {
+    "label": "Con non",
+    "form": "lamb"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a flock of sheep",
+    "vi": "một đàn cừu"
+   },
+   {
+    "en": "sheep farm",
+    "vi": "trang trại cừu"
+   },
+   {
+    "en": "count sheep",
+    "vi": "đếm cừu (để dễ ngủ)",
+    "example": "I count sheep when I can't sleep."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "black sheep",
+    "vi": "con cừu đen, người bị coi là khác biệt, đáng xấu hổ trong nhóm",
+    "example": "He's the black sheep of the family."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều không đổi: one sheep, ten sheep, không nói “sheeps”.",
+   "Thịt cừu non là “lamb”, thịt cừu trưởng thành là “mutton”."
+  ],
+  "confusables": [
+   {
+    "word": "ship",
+    "note": "con tàu /ʃɪp/."
+   },
+   {
+    "word": "goat",
+    "note": "con dê."
+   }
+  ],
+  "related": [
+   "lamb",
+   "wool",
+   "goat",
+   "farm"
+  ]
+ },
+ "sky": {
+  "ipa": {
+   "uk": "/skaɪ/",
+   "us": "/skaɪ/"
+  },
+  "syllables": "sky",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /skaɪ/: s-KAI, âm /s/ ngắn đọc liền, không thành “xờ-cai”.",
+   "Sau /s/, /k/ không bật hơi mạnh, nghe gần “sgai”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bầu trời",
+    "definition": "Khoảng không phía trên mặt đất, nơi có mây, mặt trời, sao.",
+    "pattern": "in the sky",
+    "examples": [
+     {
+      "en": "The sky is blue today.",
+      "vi": "Hôm nay trời xanh."
+     },
+     {
+      "en": "There are no clouds in the sky.",
+      "vi": "Trên trời không có đám mây nào."
+     },
+     {
+      "en": "The sky turned dark before the rain.",
+      "vi": "Trời tối sầm lại trước cơn mưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "skies",
+    "ipa": "/skaɪz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "blue sky",
+    "vi": "trời xanh"
+   },
+   {
+    "en": "clear sky",
+    "vi": "trời quang",
+    "example": "Tonight the sky is clear."
+   },
+   {
+    "en": "night sky",
+    "vi": "bầu trời đêm"
+   },
+   {
+    "en": "in the sky",
+    "vi": "trên bầu trời"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "the sky's the limit",
+    "vi": "không gì là giới hạn",
+    "example": "With hard work, the sky's the limit."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “in the sky”, không nói “on the sky”.",
+   "Số nhiều “skies” hay dùng trong văn miêu tả: sunny skies."
+  ],
+  "confusables": [
+   {
+    "word": "ski",
+    "note": "trượt tuyết /skiː/; khác nguyên âm."
+   }
+  ],
+  "related": [
+   "cloud",
+   "sun",
+   "star",
+   "moon",
+   "air"
+  ]
+ },
+ "sun": {
+  "ipa": {
+   "uk": "/sʌn/",
+   "us": "/sʌn/"
+  },
+  "syllables": "sun",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /sʌn/ như “săn”, giống hệt “son” (con trai).",
+   "Âm /n/ cuối rõ, không đọc thành “săng”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mặt trời",
+    "definition": "Ngôi sao chiếu sáng và sưởi ấm Trái Đất.",
+    "pattern": "the sun",
+    "examples": [
+     {
+      "en": "The sun rises in the east.",
+      "vi": "Mặt trời mọc ở hướng đông."
+     },
+     {
+      "en": "The sun is very hot at noon.",
+      "vi": "Buổi trưa mặt trời rất gắt."
+     },
+     {
+      "en": "We watched the sun go down on the beach.",
+      "vi": "Chúng tôi ngắm mặt trời lặn trên bãi biển."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ánh nắng",
+    "definition": "Ánh sáng và sức nóng của mặt trời.",
+    "pattern": "in the sun",
+    "examples": [
+     {
+      "en": "Don't sit in the sun too long.",
+      "vi": "Đừng ngồi ngoài nắng quá lâu."
+     },
+     {
+      "en": "Let's hang the clothes in the sun.",
+      "vi": "Mình phơi quần áo ngoài nắng đi."
+     },
+     {
+      "en": "The cat is lying in the sun.",
+      "vi": "Con mèo đang nằm sưởi nắng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "phơi nắng, tắm nắng",
+    "definition": "Nằm hoặc ngồi dưới ánh nắng (thường dùng sun oneself).",
+    "pattern": "sun oneself",
+    "examples": [
+     {
+      "en": "Tourists were sunning themselves on the beach.",
+      "vi": "Khách du lịch đang tắm nắng trên bãi biển."
+     },
+     {
+      "en": "The lizard sunned itself on a rock.",
+      "vi": "Con thằn lằn phơi nắng trên tảng đá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "sunny"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "sunned"
+   },
+   {
+    "label": "V-ing",
+    "form": "sunning"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the sun rises/sets",
+    "vi": "mặt trời mọc/lặn"
+   },
+   {
+    "en": "in the sun",
+    "vi": "ngoài nắng"
+   },
+   {
+    "en": "sun cream",
+    "vi": "kem chống nắng",
+    "example": "Put on some sun cream."
+   },
+   {
+    "en": "the midday sun",
+    "vi": "nắng giữa trưa"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng với “the”: the sun.",
+   "Viết hoa “Sun” khi nói về thiên văn, cùng với Earth, Moon."
+  ],
+  "confusables": [
+   {
+    "word": "son",
+    "note": "con trai; đọc giống hệt sun."
+   },
+   {
+    "word": "sung",
+    "note": "quá khứ phân từ của sing /sʌŋ/."
+   }
+  ],
+  "antonyms": [
+   "moon"
+  ],
+  "related": [
+   "sunlight",
+   "sunny",
+   "sunshine",
+   "star",
+   "sky"
+  ]
+ },
+ "star": {
+  "ipa": {
+   "uk": "/stɑː(r)/",
+   "us": "/stɑːr/"
+  },
+  "syllables": "star",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɑː/ dài, miệng mở rộng: STAA; giọng Mỹ có /r/ cuối: STAR.",
+   "Sau /s/, /t/ không bật hơi, nghe gần “sđa”, không đọc “xờ-ta”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngôi sao (trên trời)",
+    "definition": "Điểm sáng nhỏ nhìn thấy trên bầu trời đêm.",
+    "examples": [
+     {
+      "en": "We can see many stars tonight.",
+      "vi": "Đêm nay chúng ta thấy rất nhiều sao."
+     },
+     {
+      "en": "The stars are shining in the sky.",
+      "vi": "Những ngôi sao đang lấp lánh trên trời."
+     },
+     {
+      "en": "In the city, you can't see many stars.",
+      "vi": "Ở thành phố bạn không thấy được nhiều sao."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ngôi sao, người nổi tiếng",
+    "definition": "Diễn viên, ca sĩ, cầu thủ… rất nổi tiếng hoặc giỏi nhất trong nhóm.",
+    "pattern": "film/pop/football star",
+    "examples": [
+     {
+      "en": "She is a big pop star in Korea.",
+      "vi": "Cô ấy là ngôi sao nhạc pop lớn ở Hàn Quốc."
+     },
+     {
+      "en": "He's the star of the football team.",
+      "vi": "Anh ấy là ngôi sao của đội bóng."
+     },
+     {
+      "en": "Many film stars came to the festival.",
+      "vi": "Nhiều ngôi sao điện ảnh đến dự liên hoan."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hình ngôi sao; sao (đánh giá)",
+    "definition": "Hình có năm hoặc sáu cánh; hoặc dấu sao dùng để xếp hạng.",
+    "pattern": "a five-star hotel",
+    "examples": [
+     {
+      "en": "The Vietnamese flag has a yellow star.",
+      "vi": "Quốc kỳ Việt Nam có một ngôi sao vàng."
+     },
+     {
+      "en": "We stayed in a five-star hotel.",
+      "vi": "Chúng tôi ở khách sạn năm sao."
+     },
+     {
+      "en": "Draw a star next to the right answer.",
+      "vi": "Vẽ hình ngôi sao cạnh đáp án đúng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đóng vai chính",
+    "definition": "Đóng vai chính trong phim, kịch; hoặc (phim) có ai đóng chính.",
+    "pattern": "star in + N · N stars + somebody",
+    "examples": [
+     {
+      "en": "She starred in a famous TV series.",
+      "vi": "Cô ấy đóng vai chính trong một bộ phim truyền hình nổi tiếng."
+     },
+     {
+      "en": "The film stars a young Vietnamese actor.",
+      "vi": "Bộ phim có một nam diễn viên trẻ Việt Nam đóng chính."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stars",
+    "ipa": "/stɑːz/"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "starred"
+   },
+   {
+    "label": "V-ing",
+    "form": "starring"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "shooting star",
+    "vi": "sao băng",
+    "example": "Make a wish when you see a shooting star."
+   },
+   {
+    "en": "film star / movie star",
+    "vi": "ngôi sao điện ảnh"
+   },
+   {
+    "en": "five-star hotel",
+    "vi": "khách sạn năm sao"
+   },
+   {
+    "en": "star student",
+    "vi": "học sinh xuất sắc"
+   },
+   {
+    "en": "rock star",
+    "vi": "ngôi sao nhạc rock"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "thank your lucky stars",
+    "vi": "thầm cảm thấy may mắn",
+    "example": "Thank your lucky stars nobody was hurt."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa phổ biến nhất là ngôi sao trên trời và người nổi tiếng; “hình ngôi sao” là nghĩa mở rộng.",
+   "Động từ “star” gấp đôi “r”: starred, starring."
+  ],
+  "confusables": [
+   {
+    "word": "stare",
+    "note": "nhìn chằm chằm /steə/."
+   },
+   {
+    "word": "start",
+    "note": "bắt đầu; thêm /t/ cuối."
+   }
+  ],
+  "related": [
+   "sky",
+   "moon",
+   "sun",
+   "celebrity",
+   "planet"
+  ]
+ },
+ "stone": {
+  "ipa": {
+   "uk": "/stəʊn/",
+   "us": "/stoʊn/"
+  },
+  "syllables": "stone",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /əʊ/ (Anh) hay /oʊ/ (Mỹ): STÂUN, không đọc “x-tôn”.",
+   "Âm /t/ sau /s/ không bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hòn đá, viên đá",
+    "definition": "Mảnh đá nhỏ cầm được.",
+    "pattern": "throw a stone",
+    "examples": [
+     {
+      "en": "The boy threw a stone into the lake.",
+      "vi": "Cậu bé ném một hòn đá xuống hồ."
+     },
+     {
+      "en": "There's a stone in my shoe.",
+      "vi": "Có viên sỏi trong giày tôi."
+     },
+     {
+      "en": "Don't throw stones at the dog.",
+      "vi": "Đừng ném đá vào con chó."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đá (chất liệu xây dựng)",
+    "definition": "Đá dùng để xây nhà, lát đường, làm tượng.",
+    "pattern": "made of stone · stone wall",
+    "examples": [
+     {
+      "en": "The old temple is made of stone.",
+      "vi": "Ngôi đền cổ được xây bằng đá."
+     },
+     {
+      "en": "They have a stone wall around the garden.",
+      "vi": "Họ có bức tường đá quanh vườn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đá quý; hạt (quả)",
+    "definition": "Viên ngọc; hoặc hạt cứng to trong quả như đào, mận.",
+    "pattern": "precious stone",
+    "examples": [
+     {
+      "en": "The ring has a blue stone.",
+      "vi": "Chiếc nhẫn có viên đá màu xanh."
+     },
+     {
+      "en": "Be careful, the plums have stones.",
+      "vi": "Cẩn thận, quả mận có hạt đấy."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đơn vị cân nặng stone (Anh)",
+    "definition": "Đơn vị đo cân nặng người ở Anh, bằng khoảng 6,35 kg.",
+    "examples": [
+     {
+      "en": "He weighs eleven stone.",
+      "vi": "Anh ấy nặng mười một stone."
+     },
+     {
+      "en": "I lost a stone last year.",
+      "vi": "Năm ngoái tôi giảm được khoảng 6 cân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stones"
+   },
+   {
+    "label": "Tính từ",
+    "form": "stony"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "throw a stone",
+    "vi": "ném đá"
+   },
+   {
+    "en": "stone wall",
+    "vi": "tường đá"
+   },
+   {
+    "en": "kidney stone",
+    "vi": "sỏi thận"
+   },
+   {
+    "en": "precious stone",
+    "vi": "đá quý"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "kill two birds with one stone",
+    "vi": "một công đôi việc",
+    "example": "I visited my aunt and saw the museum, killing two birds with one stone."
+   },
+   {
+    "en": "a stone's throw",
+    "vi": "rất gần",
+    "example": "The hotel is a stone's throw from the beach."
+   }
+  ],
+  "usage_notes": [
+   "Chất liệu không đếm được (made of stone); từng hòn thì đếm được (two stones).",
+   "Đơn vị “stone” không thêm -s: eleven stone."
+  ],
+  "confusables": [
+   {
+    "word": "rock",
+    "note": "đá, tảng đá lớn."
+   },
+   {
+    "word": "tone",
+    "note": "giọng, tông."
+   }
+  ],
+  "related": [
+   "rock",
+   "pebble",
+   "sand",
+   "brick"
+  ]
+ },
+ "sand": {
+  "ipa": {
+   "uk": "/sænd/",
+   "us": "/sænd/"
+  },
+  "syllables": "sand",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /æ/ mở rộng miệng: SEN-đ, không đọc “xan”.",
+   "Phân biệt với “send” /send/: “sand” mở miệng rộng hơn nhiều."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cát",
+    "definition": "Những hạt rất nhỏ trên bãi biển hoặc sa mạc.",
+    "pattern": "in the sand · on the sand",
+    "examples": [
+     {
+      "en": "The children are playing in the sand.",
+      "vi": "Bọn trẻ đang chơi trên cát."
+     },
+     {
+      "en": "The sand in Mui Ne is red and white.",
+      "vi": "Cát ở Mũi Né có màu đỏ và trắng."
+     },
+     {
+      "en": "I have sand in my shoes.",
+      "vi": "Giày tôi dính đầy cát."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chà nhám",
+    "definition": "Làm nhẵn bề mặt gỗ bằng giấy nhám.",
+    "examples": [
+     {
+      "en": "Sand the table before you paint it.",
+      "vi": "Chà nhám cái bàn trước khi sơn."
+     },
+     {
+      "en": "He sanded the old door.",
+      "vi": "Anh ấy chà nhám cánh cửa cũ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều (bãi cát)",
+    "form": "sands"
+   },
+   {
+    "label": "Tính từ",
+    "form": "sandy"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "sanded"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sand castle",
+    "vi": "lâu đài cát",
+    "example": "We built a sand castle on the beach."
+   },
+   {
+    "en": "white sand",
+    "vi": "cát trắng"
+   },
+   {
+    "en": "sand dunes",
+    "vi": "đồi cát",
+    "example": "The sand dunes in Mui Ne are beautiful."
+   },
+   {
+    "en": "grain of sand",
+    "vi": "hạt cát"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: some sand, a grain of sand (không nói “a sand”).",
+   "Tính từ “sandy”: bãi biển nhiều cát (a sandy beach)."
+  ],
+  "confusables": [
+   {
+    "word": "send",
+    "note": "gửi /send/; nguyên âm hẹp hơn."
+   },
+   {
+    "word": "sound",
+    "note": "âm thanh /saʊnd/."
+   }
+  ],
+  "related": [
+   "beach",
+   "desert",
+   "stone",
+   "sandy"
+  ]
+ },
+ "sunny": {
+  "ipa": {
+   "uk": "/ˈsʌni/",
+   "us": "/ˈsʌni/"
+  },
+  "syllables": "sun·ny",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm đầu: SĂ-ni. Âm /ʌ/ như “ă”, không đọc “xu-ni”.",
+   "Hai chữ “n” chỉ đọc một âm /n/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "có nắng, nắng ráo",
+    "definition": "(Thời tiết, ngày) có nhiều nắng.",
+    "pattern": "It's sunny · a sunny day",
+    "examples": [
+     {
+      "en": "It's sunny today.",
+      "vi": "Hôm nay trời nắng."
+     },
+     {
+      "en": "Saigon is sunny most of the year.",
+      "vi": "Sài Gòn nắng gần như quanh năm."
+     },
+     {
+      "en": "Let's go to the beach on a sunny day.",
+      "vi": "Mình đi biển vào một ngày nắng nhé."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "vui vẻ, tươi tắn",
+    "definition": "(Tính cách) luôn vui vẻ, lạc quan.",
+    "examples": [
+     {
+      "en": "She has a sunny smile.",
+      "vi": "Cô ấy có nụ cười tươi tắn."
+     },
+     {
+      "en": "He's always in a sunny mood.",
+      "vi": "Anh ấy lúc nào cũng vui vẻ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "sunnier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "sunniest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "sun"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sunny day",
+    "vi": "ngày nắng"
+   },
+   {
+    "en": "sunny weather",
+    "vi": "trời nắng ráo"
+   },
+   {
+    "en": "sunny side up",
+    "vi": "trứng ốp la một mặt",
+    "example": "I like my eggs sunny side up."
+   }
+  ],
+  "usage_notes": [
+   "Nói thời tiết: “It's sunny”, không nói “It's sun”.",
+   "Đổi y thành i khi so sánh: sunnier, sunniest."
+  ],
+  "confusables": [
+   {
+    "word": "Sunday",
+    "note": "Chủ nhật."
+   },
+   {
+    "word": "funny",
+    "note": "buồn cười."
+   }
+  ],
+  "synonyms": [
+   "bright"
+  ],
+  "antonyms": [
+   "cloudy",
+   "rainy"
+  ],
+  "related": [
+   "sun",
+   "sunshine",
+   "weather",
+   "hot"
+  ]
+ },
+ "snow": {
+  "ipa": {
+   "uk": "/snəʊ/",
+   "us": "/snoʊ/"
+  },
+  "syllables": "snow",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /sn/ đọc liền: SNÂU, không chèn “xơ-nô”.",
+   "Đuôi “ow” ở đây đọc /əʊ/ (Anh), /oʊ/ (Mỹ), không phải /aʊ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tuyết",
+    "definition": "Những bông băng trắng nhẹ rơi từ trời khi rất lạnh.",
+    "pattern": "in the snow",
+    "examples": [
+     {
+      "en": "There is snow on the mountain.",
+      "vi": "Trên núi có tuyết."
+     },
+     {
+      "en": "Children love playing in the snow.",
+      "vi": "Trẻ con thích chơi đùa trong tuyết."
+     },
+     {
+      "en": "Snow fell in Sa Pa last winter.",
+      "vi": "Mùa đông năm ngoái Sa Pa có tuyết rơi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "(tuyết) rơi",
+    "definition": "Tuyết rơi từ trên trời xuống (chủ ngữ là it).",
+    "pattern": "It snows · It's snowing",
+    "examples": [
+     {
+      "en": "It's snowing outside!",
+      "vi": "Ngoài trời đang có tuyết rơi!"
+     },
+     {
+      "en": "Does it snow in Vietnam?",
+      "vi": "Ở Việt Nam có tuyết rơi không?"
+     },
+     {
+      "en": "It snowed all night.",
+      "vi": "Tuyết rơi cả đêm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "snowy"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "snowed"
+   },
+   {
+    "label": "V-ing",
+    "form": "snowing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "heavy snow",
+    "vi": "tuyết dày, tuyết rơi nhiều"
+   },
+   {
+    "en": "snow falls",
+    "vi": "tuyết rơi"
+   },
+   {
+    "en": "snowman",
+    "vi": "người tuyết",
+    "example": "Let's build a snowman!"
+   },
+   {
+    "en": "snowball",
+    "vi": "quả cầu tuyết"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: a lot of snow, không nói “snows”.",
+   "Động từ dùng chủ ngữ giả “it”: It's snowing."
+  ],
+  "confusables": [
+   {
+    "word": "snore",
+    "note": "ngáy /snɔː/."
+   },
+   {
+    "word": "ice",
+    "note": "băng."
+   }
+  ],
+  "related": [
+   "ice",
+   "winter",
+   "cold",
+   "snowman",
+   "snowy"
+  ]
+ }
+}

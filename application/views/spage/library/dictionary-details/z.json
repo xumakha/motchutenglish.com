@@ -1,0 +1,175 @@
+{
+ "zero": {
+  "ipa": {
+   "uk": "/ˈzɪərəʊ/",
+   "us": "/ˈzɪroʊ/"
+  },
+  "syllables": "ze·ro",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /z/ đầu rung, không đọc thành “d” hay “gi”: ZEE-roh.",
+   "Nhấn âm tiết đầu; âm cuối là nguyên âm đôi /əʊ/ (Anh) hoặc /oʊ/ (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "số không",
+    "definition": "Số 0, không có số lượng nào.",
+    "examples": [
+     {
+      "en": "Zero plus five is five.",
+      "vi": "Không cộng năm bằng năm."
+     },
+     {
+      "en": "My phone number starts with zero.",
+      "vi": "Số điện thoại của tôi bắt đầu bằng số 0."
+     },
+     {
+      "en": "He got zero on the test.",
+      "vi": "Cậu ấy bị điểm 0 bài kiểm tra."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "độ không (nhiệt độ)",
+    "definition": "Mức 0 trên thang nhiệt độ.",
+    "examples": [
+     {
+      "en": "It's below zero in Sa Pa tonight.",
+      "vi": "Tối nay ở Sa Pa nhiệt độ dưới 0 độ."
+     },
+     {
+      "en": "Water freezes at zero degrees Celsius.",
+      "vi": "Nước đóng băng ở 0 độ C."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zeros / zeroes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "below zero",
+    "vi": "dưới không độ",
+    "example": "The temperature fell below zero."
+   },
+   {
+    "en": "zero waste",
+    "vi": "không rác thải",
+    "example": "Our school has a zero waste day."
+   },
+   {
+    "en": "from zero",
+    "vi": "từ con số 0",
+    "example": "She started her business from zero."
+   }
+  ],
+  "usage_notes": [
+   "Khi đọc số điện thoại, giọng Anh hay đọc số 0 là “oh” /əʊ/; trong thể thao Anh dùng “nil”, quần vợt dùng “love”.",
+   "“Zero” đi với danh từ số nhiều: zero mistakes."
+  ],
+  "synonyms": [
+   "nought",
+   "nil",
+   "nothing"
+  ],
+  "related": [
+   "one",
+   "number",
+   "none"
+  ]
+ },
+ "zebra": {
+  "ipa": {
+   "uk": "/ˈzebrə/",
+   "us": "/ˈziːbrə/"
+  },
+  "syllables": "ze·bra",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Anh – Anh đọc /ˈzebrə/ (ZE-brơ), Anh – Mỹ đọc /ˈziːbrə/ (ZII-brơ); cả hai đều đúng.",
+   "Âm /z/ đầu rung dây thanh, không đọc thành “d” hay “gi”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngựa vằn",
+    "definition": "Loài thú châu Phi giống ngựa, có sọc đen trắng khắp mình.",
+    "examples": [
+     {
+      "en": "A zebra has black and white stripes.",
+      "vi": "Ngựa vằn có sọc đen trắng."
+     },
+     {
+      "en": "We saw two zebras at Saigon Zoo.",
+      "vi": "Chúng tôi thấy hai con ngựa vằn ở Thảo Cầm Viên."
+     },
+     {
+      "en": "Lions often hunt zebras in Africa.",
+      "vi": "Sư tử thường săn ngựa vằn ở châu Phi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vạch kẻ đường cho người đi bộ (zebra crossing)",
+    "definition": "Cách nói tắt của “zebra crossing” trong tiếng Anh – Anh.",
+    "pattern": "zebra crossing",
+    "examples": [
+     {
+      "en": "Always cross the road at the zebra crossing.",
+      "vi": "Luôn sang đường ở vạch kẻ cho người đi bộ."
+     },
+     {
+      "en": "Cars must stop at a zebra crossing.",
+      "vi": "Ô tô phải dừng lại trước vạch qua đường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zebras",
+    "ipa": "/ˈzebrəz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "zebra crossing",
+    "vi": "vạch kẻ đường cho người đi bộ (Anh)",
+    "example": "Wait for the cars to stop at the zebra crossing."
+   },
+   {
+    "en": "a herd of zebras",
+    "vi": "một đàn ngựa vằn"
+   }
+  ],
+  "usage_notes": [
+   "Vạch qua đường: Anh nói “zebra crossing”, Mỹ thường nói “crosswalk”.",
+   "Số nhiều thông dụng là “zebras”."
+  ],
+  "confusables": [
+   {
+    "word": "horse",
+    "note": "con ngựa thường, không có sọc."
+   },
+   {
+    "word": "donkey",
+    "note": "con lừa."
+   }
+  ],
+  "related": [
+   "horse",
+   "giraffe",
+   "lion",
+   "stripe",
+   "safari"
+  ]
+ }
+}

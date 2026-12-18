@@ -1,0 +1,3416 @@
+{
+ "life": {
+  "ipa": {
+   "uk": "/laɪf/",
+   "us": "/laɪf/"
+  },
+  "syllables": "life",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /f/ cuối phải rõ: LAIF, không đọc thành “lai”.",
+   "Số nhiều “lives” đọc /laɪvz/, chữ “f” chuyển thành /v/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cuộc sống, cuộc đời",
+    "definition": "Khoảng thời gian một người sống, hoặc cách người đó sống.",
+    "examples": [
+     {
+      "en": "Life in Ho Chi Minh City is busy.",
+      "vi": "Cuộc sống ở TP.HCM rất bận rộn."
+     },
+     {
+      "en": "He lived in Hue all his life.",
+      "vi": "Ông ấy sống ở Huế cả đời."
+     },
+     {
+      "en": "Thank you for saving my life.",
+      "vi": "Cảm ơn anh đã cứu mạng tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự sống",
+    "definition": "Trạng thái đang sống; sinh vật nói chung.",
+    "examples": [
+     {
+      "en": "Is there life on Mars?",
+      "vi": "Có sự sống trên sao Hỏa không?"
+     },
+     {
+      "en": "The sea is full of life.",
+      "vi": "Biển đầy sự sống."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lives",
+    "ipa": "/laɪvz/"
+   },
+   {
+    "label": "Động từ",
+    "form": "live",
+    "ipa": "/lɪv/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "alive / live"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "daily life",
+    "vi": "cuộc sống hằng ngày",
+    "example": "English is useful in daily life."
+   },
+   {
+    "en": "all my life",
+    "vi": "cả đời tôi",
+    "example": "I've lived here all my life."
+   },
+   {
+    "en": "save someone's life",
+    "vi": "cứu mạng ai",
+    "example": "The doctor saved his life."
+   },
+   {
+    "en": "way of life",
+    "vi": "lối sống",
+    "example": "I love the slow way of life in the countryside."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "that's life",
+    "vi": "đời là thế",
+    "example": "We lost the game, but that's life."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều là “lives” (đổi f thành v), không phải “lifes”.",
+   "“Life” nói chung không có “the”: “Life is beautiful.” Nói về cuộc sống cụ thể thì có thể dùng “the”: “the life of a farmer”."
+  ],
+  "antonyms": [
+   "death"
+  ],
+  "related": [
+   "live",
+   "alive",
+   "lifestyle",
+   "living"
+  ]
+ },
+ "look": {
+  "ipa": {
+   "uk": "/lʊk/",
+   "us": "/lʊk/"
+  },
+  "syllables": "look",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ʊ/ ngắn: /lʊk/, không kéo dài thành “luk” /luːk/; khác “luck” /lʌk/.",
+   "Âm /k/ cuối cần dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nhìn",
+    "definition": "Hướng mắt về phía ai hoặc cái gì.",
+    "pattern": "look at + sb/sth",
+    "examples": [
+     {
+      "en": "Look at the board, please.",
+      "vi": "Các em nhìn lên bảng."
+     },
+     {
+      "en": "Look! It's raining.",
+      "vi": "Nhìn kìa! Trời mưa rồi."
+     },
+     {
+      "en": "She looked at me and smiled.",
+      "vi": "Cô ấy nhìn tôi và mỉm cười."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "trông có vẻ",
+    "definition": "Có vẻ bề ngoài như thế nào.",
+    "pattern": "look + adj · look like + N",
+    "examples": [
+     {
+      "en": "You look tired.",
+      "vi": "Trông bạn mệt quá."
+     },
+     {
+      "en": "This soup looks delicious.",
+      "vi": "Món canh này trông ngon quá."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tìm (look for)",
+    "definition": "Cố gắng tìm ai hoặc cái gì.",
+    "pattern": "look for + sb/sth",
+    "examples": [
+     {
+      "en": "I'm looking for my keys.",
+      "vi": "Tôi đang tìm chìa khóa."
+     },
+     {
+      "en": "Are you looking for a job?",
+      "vi": "Bạn đang tìm việc à?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái nhìn",
+    "definition": "Hành động nhìn.",
+    "examples": [
+     {
+      "en": "Have a look at this photo.",
+      "vi": "Xem bức ảnh này đi."
+     },
+     {
+      "en": "Can I take a look?",
+      "vi": "Cho tôi xem một chút được không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "looked",
+    "ipa": "/lʊkt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "looked",
+    "ipa": "/lʊkt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "looking"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "looks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "look at",
+    "vi": "nhìn vào",
+    "example": "Look at me."
+   },
+   {
+    "en": "look for",
+    "vi": "tìm kiếm",
+    "example": "I'm looking for the bus stop."
+   },
+   {
+    "en": "look after",
+    "vi": "chăm sóc",
+    "example": "She looks after her grandmother."
+   },
+   {
+    "en": "look like",
+    "vi": "trông giống",
+    "example": "You look like your mum."
+   },
+   {
+    "en": "have a look",
+    "vi": "xem qua",
+    "example": "Let me have a look."
+   }
+  ],
+  "usage_notes": [
+   "“Look” cần “at” trước tân ngữ: “look at the picture”, không nói “look the picture”.",
+   "Sau “look” (trông có vẻ) dùng tính từ, không dùng trạng từ: “You look happy”, không nói “look happily”."
+  ],
+  "confusables": [
+   {
+    "word": "see",
+    "note": "thấy (không chủ ý)."
+   },
+   {
+    "word": "watch",
+    "note": "xem thứ đang diễn ra."
+   }
+  ],
+  "related": [
+   "see",
+   "watch",
+   "eye",
+   "glance"
+  ]
+ },
+ "listen": {
+  "ipa": {
+   "uk": "/ˈlɪsən/",
+   "us": "/ˈlɪsən/"
+  },
+  "syllables": "lis·ten",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “t” câm: LIS-ən, không đọc thành “lít-tần”.",
+   "Âm /s/ rõ, âm tiết sau nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nghe, lắng nghe",
+    "definition": "Chú ý để nghe ai hoặc cái gì.",
+    "pattern": "listen to + sb/sth",
+    "examples": [
+     {
+      "en": "Listen to me, please.",
+      "vi": "Hãy nghe tôi nói."
+     },
+     {
+      "en": "I listen to music on the bus.",
+      "vi": "Tôi nghe nhạc trên xe buýt."
+     },
+     {
+      "en": "Listen and repeat.",
+      "vi": "Nghe và nhắc lại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "listened",
+    "ipa": "/ˈlɪsnd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "listened",
+    "ipa": "/ˈlɪsnd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "listening"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "listens"
+   },
+   {
+    "label": "Danh từ",
+    "form": "listener (người nghe)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "listen to music",
+    "vi": "nghe nhạc",
+    "example": "She listens to music every evening."
+   },
+   {
+    "en": "listen carefully",
+    "vi": "nghe kỹ",
+    "example": "Listen carefully to the instructions."
+   },
+   {
+    "en": "listen to the radio",
+    "vi": "nghe đài",
+    "example": "My grandpa listens to the radio."
+   }
+  ],
+  "usage_notes": [
+   "Có tân ngữ thì phải có “to”: “listen to music”, không nói “listen music”.",
+   "“Listen!” đứng một mình dùng để gây chú ý: “Listen! Someone's at the door.”"
+  ],
+  "confusables": [
+   {
+    "word": "hear",
+    "note": "nghe thấy (không chủ ý)."
+   }
+  ],
+  "related": [
+   "hear",
+   "ear",
+   "listener",
+   "sound"
+  ]
+ },
+ "love": {
+  "ipa": {
+   "uk": "/lʌv/",
+   "us": "/lʌv/"
+  },
+  "syllables": "love",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /lʌv/ (giống “lâv”), không đọc theo chữ thành “lốp” hay “lô-vơ”.",
+   "Âm /v/ cuối: răng trên chạm môi dưới, rung."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "yêu, yêu thương",
+    "definition": "Có tình cảm sâu sắc với ai.",
+    "examples": [
+     {
+      "en": "I love my family.",
+      "vi": "Tôi yêu gia đình tôi."
+     },
+     {
+      "en": "He loves her very much.",
+      "vi": "Anh ấy yêu cô ấy rất nhiều."
+     },
+     {
+      "en": "Mum, I love you!",
+      "vi": "Mẹ ơi, con yêu mẹ!"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "rất thích",
+    "definition": "Rất thích một việc, món ăn, hoạt động.",
+    "pattern": "love + N/V-ing/to V",
+    "examples": [
+     {
+      "en": "I love banh mi.",
+      "vi": "Tôi rất thích bánh mì."
+     },
+     {
+      "en": "She loves reading books.",
+      "vi": "Cô ấy rất thích đọc sách."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tình yêu",
+    "definition": "Cảm xúc yêu thương.",
+    "examples": [
+     {
+      "en": "They fell in love in Da Lat.",
+      "vi": "Họ yêu nhau ở Đà Lạt."
+     },
+     {
+      "en": "A mother's love is special.",
+      "vi": "Tình mẹ thật đặc biệt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "loved",
+    "ipa": "/lʌvd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "loved",
+    "ipa": "/lʌvd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "loving"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "loves"
+   },
+   {
+    "label": "Tính từ",
+    "form": "lovely / loving"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fall in love",
+    "vi": "phải lòng, yêu",
+    "example": "They fell in love at university."
+   },
+   {
+    "en": "in love with",
+    "vi": "đang yêu ai",
+    "example": "She is in love with him."
+   },
+   {
+    "en": "love song",
+    "vi": "bài hát tình yêu",
+    "example": "This is my favourite love song."
+   },
+   {
+    "en": "send my love",
+    "vi": "gửi lời hỏi thăm",
+    "example": "Send my love to your parents."
+   }
+  ],
+  "usage_notes": [
+   "“I'd love to” là câu nhận lời mời rất tự nhiên: “Would you like to come?” “I'd love to!”",
+   "Cuối thư, tin nhắn thân mật hay ký “Love, Mai”."
+  ],
+  "antonyms": [
+   "hate"
+  ],
+  "related": [
+   "like",
+   "lovely",
+   "heart",
+   "romance"
+  ]
+ },
+ "leave": {
+  "ipa": {
+   "uk": "/liːv/",
+   "us": "/liːv/"
+  },
+  "syllables": "leave",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài và âm /v/ cuối: LEEV; phân biệt với “live” /lɪv/ (sống) có âm ngắn.",
+   "Quá khứ “left” /left/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "rời đi, khởi hành",
+    "definition": "Đi khỏi một nơi.",
+    "pattern": "leave + nơi chốn (không có from) · leave for + nơi đến",
+    "examples": [
+     {
+      "en": "The train leaves at six.",
+      "vi": "Tàu khởi hành lúc sáu giờ."
+     },
+     {
+      "en": "I leave home at seven every morning.",
+      "vi": "Sáng nào tôi cũng rời nhà lúc bảy giờ."
+     },
+     {
+      "en": "She left Vietnam in 2018.",
+      "vi": "Cô ấy rời Việt Nam năm 2018."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "để lại, bỏ quên",
+    "definition": "Để vật ở đâu đó, cố ý hoặc quên.",
+    "examples": [
+     {
+      "en": "I left my phone in the taxi.",
+      "vi": "Tôi để quên điện thoại trên taxi."
+     },
+     {
+      "en": "Leave your shoes at the door.",
+      "vi": "Để giày ở cửa nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kỳ nghỉ phép",
+    "definition": "Thời gian được nghỉ làm.",
+    "examples": [
+     {
+      "en": "She is on maternity leave.",
+      "vi": "Cô ấy đang nghỉ thai sản."
+     },
+     {
+      "en": "I have five days of leave left.",
+      "vi": "Tôi còn năm ngày phép."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "left",
+    "ipa": "/left/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "left",
+    "ipa": "/left/"
+   },
+   {
+    "label": "V-ing",
+    "form": "leaving"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "leaves"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "leave for",
+    "vi": "đi đến (nơi nào)",
+    "example": "We leave for Da Nang tomorrow."
+   },
+   {
+    "en": "leave a message",
+    "vi": "để lại lời nhắn",
+    "example": "Please leave a message after the beep."
+   },
+   {
+    "en": "leave alone",
+    "vi": "để yên",
+    "example": "Leave me alone!"
+   },
+   {
+    "en": "leave school",
+    "vi": "thôi học, ra trường",
+    "example": "He left school at eighteen."
+   }
+  ],
+  "usage_notes": [
+   "“Leave Hanoi” (rời Hà Nội), “leave for Hanoi” (đi đến Hà Nội): dễ nhầm.",
+   "Không cần “from” sau “leave”: “leave the house”, không nói “leave from the house” (trừ khi nói điểm xuất phát của tàu xe)."
+  ],
+  "confusables": [
+   {
+    "word": "live",
+    "note": "sống; nguyên âm ngắn /ɪ/."
+   },
+   {
+    "word": "forget",
+    "note": "quên; khi để quên đồ ở đâu thì dùng “leave”."
+   }
+  ],
+  "antonyms": [
+   "arrive",
+   "stay"
+  ],
+  "related": [
+   "go",
+   "depart",
+   "exit"
+  ]
+ },
+ "laugh": {
+  "ipa": {
+   "uk": "/lɑːf/",
+   "us": "/læf/"
+  },
+  "syllables": "laugh",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“gh” ở đây đọc là /f/: laugh = /lɑːf/ (Anh), /læf/ (Mỹ). Đừng đọc “lau” hay “láo”.",
+   "Âm /f/ cuối phải rõ: răng trên chạm môi dưới và thổi hơi."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "cười to, bật cười",
+    "definition": "Cười thành tiếng vì thấy vui hoặc buồn cười.",
+    "pattern": "laugh at somebody/something",
+    "examples": [
+     {
+      "en": "We laughed at his funny story.",
+      "vi": "Chúng tôi cười vì câu chuyện hài của anh ấy."
+     },
+     {
+      "en": "The children laughed and played in the yard.",
+      "vi": "Lũ trẻ cười đùa ngoài sân."
+     },
+     {
+      "en": "Don't laugh at your friends.",
+      "vi": "Đừng cười nhạo bạn bè."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng cười, trận cười",
+    "definition": "Âm thanh hoặc lần cười thành tiếng.",
+    "examples": [
+     {
+      "en": "She has a loud laugh.",
+      "vi": "Cô ấy cười rất to."
+     },
+     {
+      "en": "We had a good laugh together.",
+      "vi": "Chúng tôi đã có một trận cười vui vẻ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "laughed",
+    "ipa": "/lɑːft/"
+   },
+   {
+    "label": "V-ing",
+    "form": "laughing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "laughs"
+   },
+   {
+    "label": "Danh từ",
+    "form": "laughter (tiếng cười)",
+    "ipa": "/ˈlɑːftə/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "laugh at",
+    "vi": "cười (vì cái gì); cười nhạo",
+    "example": "Everyone laughed at the joke."
+   },
+   {
+    "en": "laugh out loud",
+    "vi": "cười thành tiếng",
+    "example": "I laughed out loud at the film."
+   },
+   {
+    "en": "make somebody laugh",
+    "vi": "làm ai đó cười",
+    "example": "My dad always makes me laugh."
+   },
+   {
+    "en": "burst out laughing",
+    "vi": "phá lên cười",
+    "example": "We burst out laughing."
+   }
+  ],
+  "usage_notes": [
+   "“laugh at somebody” có thể mang nghĩa xấu là chế giễu, nên cẩn thận khi dùng.",
+   "Quá khứ “laughed” đọc /lɑːft/, đuôi -ed đọc /t/."
+  ],
+  "confusables": [
+   {
+    "word": "smile",
+    "note": "mỉm cười, không thành tiếng."
+   }
+  ],
+  "synonyms": [
+   "giggle",
+   "chuckle"
+  ],
+  "antonyms": [
+   "cry"
+  ],
+  "related": [
+   "smile",
+   "joke",
+   "funny"
+  ]
+ },
+ "lose": {
+  "ipa": {
+   "uk": "/luːz/",
+   "us": "/luːz/"
+  },
+  "syllables": "lose",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /luːz/ với “s” là /z/ và “u” dài. Đừng nhầm với “loose” /luːs/ (lỏng).",
+   "Chữ “o” ở đây đọc /uː/, không đọc “lô”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thua",
+    "definition": "Không thắng trận đấu hoặc cuộc thi.",
+    "examples": [
+     {
+      "en": "We lost the match 1–2.",
+      "vi": "Chúng tôi thua trận 1–2."
+     },
+     {
+      "en": "Don't be sad if you lose.",
+      "vi": "Thua thì đừng buồn nhé."
+     },
+     {
+      "en": "They never lose at home.",
+      "vi": "Họ chưa bao giờ thua trên sân nhà."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm mất, đánh mất",
+    "definition": "Không còn giữ được vật gì, không tìm thấy nó.",
+    "examples": [
+     {
+      "en": "I lost my keys again.",
+      "vi": "Tôi lại làm mất chìa khóa rồi."
+     },
+     {
+      "en": "She lost her phone on the bus.",
+      "vi": "Cô ấy làm mất điện thoại trên xe buýt."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "giảm (cân)",
+    "definition": "Bớt đi cân nặng.",
+    "examples": [
+     {
+      "en": "He lost five kilos.",
+      "vi": "Anh ấy giảm được năm cân."
+     },
+     {
+      "en": "I want to lose weight.",
+      "vi": "Tôi muốn giảm cân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "lost",
+    "ipa": "/lɒst/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "lost",
+    "ipa": "/lɒst/"
+   },
+   {
+    "label": "V-ing",
+    "form": "losing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "loses"
+   },
+   {
+    "label": "Danh từ",
+    "form": "loss (sự mất mát)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lose a game",
+    "vi": "thua một trận",
+    "example": "We lost the game."
+   },
+   {
+    "en": "lose weight",
+    "vi": "giảm cân",
+    "example": "She wants to lose weight."
+   },
+   {
+    "en": "get lost",
+    "vi": "bị lạc",
+    "example": "We got lost in the old town."
+   },
+   {
+    "en": "lose your way",
+    "vi": "lạc đường",
+    "example": "I lost my way in Hanoi."
+   }
+  ],
+  "usage_notes": [
+   "Thua đối thủ dùng “lose to”: We lost to Japan. Không nói “lose Japan”.",
+   "Bất quy tắc: lose → lost → lost."
+  ],
+  "confusables": [
+   {
+    "word": "loose",
+    "note": "lỏng, rộng (tính từ), đọc /luːs/."
+   },
+   {
+    "word": "miss",
+    "note": "nhỡ (xe), nhớ (ai)."
+   }
+  ],
+  "antonyms": [
+   "win",
+   "find"
+  ],
+  "related": [
+   "loser",
+   "lost",
+   "match"
+  ]
+ },
+ "long": {
+  "ipa": {
+   "uk": "/lɒŋ/",
+   "us": "/lɔːŋ/"
+  },
+  "syllables": "long",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh /lɒŋ/ (o ngắn), giọng Mỹ /lɔːŋ/. Cuối là /ŋ/ như “ng”, không có /ɡ/.",
+   "Đừng đọc “loong” kéo dài kiểu tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "dài",
+    "definition": "Có chiều dài lớn về khoảng cách hoặc thời gian.",
+    "examples": [
+     {
+      "en": "She has long black hair.",
+      "vi": "Cô ấy có mái tóc đen dài."
+     },
+     {
+      "en": "The Mekong is a long river.",
+      "vi": "Sông Mê Kông là một con sông dài."
+     },
+     {
+      "en": "It was a long day.",
+      "vi": "Hôm nay là một ngày dài."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "lâu",
+    "definition": "Trong một khoảng thời gian dài.",
+    "pattern": "How long...?",
+    "examples": [
+     {
+      "en": "Did you wait long?",
+      "vi": "Bạn có phải chờ lâu không?"
+     },
+     {
+      "en": "How long have you lived here?",
+      "vi": "Bạn sống ở đây bao lâu rồi?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "mong mỏi",
+    "definition": "Rất muốn điều gì (văn viết).",
+    "pattern": "long to + V · long for + N",
+    "examples": [
+     {
+      "en": "She longed to see her family again.",
+      "vi": "Cô ấy mong được gặp lại gia đình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "longer",
+    "ipa": "/ˈlɒŋɡə/"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "longest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "length (chiều dài)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "long hair",
+    "vi": "tóc dài",
+    "example": "My sister has long hair."
+   },
+   {
+    "en": "a long time",
+    "vi": "một thời gian dài",
+    "example": "I haven't seen you for a long time."
+   },
+   {
+    "en": "long way",
+    "vi": "đường xa",
+    "example": "It's a long way to the airport."
+   },
+   {
+    "en": "as long as",
+    "vi": "miễn là",
+    "example": "You can go as long as you finish your homework."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "long time no see",
+    "vi": "lâu quá không gặp",
+    "example": "Hey, long time no see!"
+   }
+  ],
+  "usage_notes": [
+   "Hỏi bao lâu: “How long...?” Hỏi bao xa: “How far...?”",
+   "So sánh “longer” đọc có /ɡ/: /ˈlɒŋɡə/."
+  ],
+  "confusables": [
+   {
+    "word": "tall",
+    "note": "cao (người, tòa nhà); không dùng long cho chiều cao."
+   }
+  ],
+  "synonyms": [
+   "lengthy"
+  ],
+  "antonyms": [
+   "short"
+  ],
+  "related": [
+   "length",
+   "short",
+   "tall"
+  ]
+ },
+ "low": {
+  "ipa": {
+   "uk": "/ləʊ/",
+   "us": "/loʊ/"
+  },
+  "syllables": "low",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“ow” đọc /əʊ/ (Anh), /oʊ/ (Mỹ): LÂU/LOU, không đọc “lao” như “how”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thấp",
+    "definition": "Gần mặt đất; không cao.",
+    "examples": [
+     {
+      "en": "The table is too low.",
+      "vi": "Cái bàn thấp quá."
+     },
+     {
+      "en": "There's a low wall around the garden.",
+      "vi": "Có một bức tường thấp quanh vườn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thấp (về mức độ)",
+    "definition": "Ít hơn bình thường về giá, nhiệt độ, số lượng.",
+    "examples": [
+     {
+      "en": "Prices are low at this market.",
+      "vi": "Giá ở chợ này rẻ."
+     },
+     {
+      "en": "My phone battery is low.",
+      "vi": "Điện thoại tôi sắp hết pin."
+     },
+     {
+      "en": "Please speak in a low voice.",
+      "vi": "Làm ơn nói nhỏ thôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "lower"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "lowest"
+   },
+   {
+    "label": "Động từ",
+    "form": "lower (hạ xuống)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "low price",
+    "vi": "giá thấp",
+    "example": "They sell good food at low prices."
+   },
+   {
+    "en": "low battery",
+    "vi": "pin yếu",
+    "example": "Low battery! Plug in your phone."
+   },
+   {
+    "en": "low voice",
+    "vi": "giọng nhỏ",
+    "example": "She spoke in a low voice."
+   },
+   {
+    "en": "low temperature",
+    "vi": "nhiệt độ thấp",
+    "example": "Low temperatures are expected in Sa Pa."
+   }
+  ],
+  "usage_notes": [
+   "Người thấp nói “short”, không nói “low”.",
+   "“low” với âm thanh nghĩa là nhỏ hoặc trầm."
+  ],
+  "confusables": [
+   {
+    "word": "law",
+    "note": "luật; phát âm /lɔː/."
+   },
+   {
+    "word": "short",
+    "note": "thấp (người)."
+   }
+  ],
+  "antonyms": [
+   "high"
+  ],
+  "related": [
+   "high",
+   "short",
+   "lower"
+  ]
+ },
+ "late": {
+  "ipa": {
+   "uk": "/leɪt/",
+   "us": "/leɪt/"
+  },
+  "syllables": "late",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm /eɪ/ như “ây”, cuối /t/: LEIT. Đừng đọc “lết” hay “lây”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "muộn, trễ",
+    "definition": "Đến hoặc xảy ra sau thời gian dự định.",
+    "pattern": "be late for + N",
+    "examples": [
+     {
+      "en": "Sorry I'm late.",
+      "vi": "Xin lỗi tôi đến muộn."
+     },
+     {
+      "en": "The train was late again.",
+      "vi": "Tàu lại trễ."
+     },
+     {
+      "en": "Don't be late for school.",
+      "vi": "Đừng đi học muộn nhé."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "muộn",
+    "definition": "Sau giờ bình thường.",
+    "examples": [
+     {
+      "en": "I went to bed late last night.",
+      "vi": "Tối qua tôi đi ngủ muộn."
+     },
+     {
+      "en": "He often works late.",
+      "vi": "Anh ấy hay làm việc muộn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "cuối (giai đoạn)",
+    "definition": "Ở phần cuối của một khoảng thời gian.",
+    "examples": [
+     {
+      "en": "It happened in late 2020.",
+      "vi": "Chuyện đó xảy ra vào cuối năm 2020."
+     },
+     {
+      "en": "in the late afternoon",
+      "vi": "vào cuối buổi chiều"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "later"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "latest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "lately (gần đây)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "late for",
+    "vi": "muộn (giờ gì)",
+    "example": "I was late for work."
+   },
+   {
+    "en": "stay up late",
+    "vi": "thức khuya",
+    "example": "Don't stay up late."
+   },
+   {
+    "en": "too late",
+    "vi": "quá muộn",
+    "example": "It's too late to call him."
+   },
+   {
+    "en": "late at night",
+    "vi": "khuya",
+    "example": "She came home late at night."
+   }
+  ],
+  "usage_notes": [
+   "“late” đã là trạng từ; “lately” nghĩa khác hẳn là “gần đây”.",
+   "Muộn giờ gì dùng “late for”: late for class, late for the meeting."
+  ],
+  "confusables": [
+   {
+    "word": "lately",
+    "note": "gần đây."
+   },
+   {
+    "word": "later",
+    "note": "lát nữa, sau này."
+   }
+  ],
+  "synonyms": [
+   "delayed"
+  ],
+  "antonyms": [
+   "early",
+   "on time"
+  ],
+  "related": [
+   "early",
+   "later",
+   "delay"
+  ]
+ },
+ "loud": {
+  "ipa": {
+   "uk": "/laʊd/",
+   "us": "/laʊd/"
+  },
+  "syllables": "loud",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“ou” đọc /aʊ/ như “ao”, cuối /d/: LAUD. Đừng đọc “lâu” hay bỏ /d/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "to, ầm ĩ",
+    "definition": "Phát ra âm thanh lớn.",
+    "examples": [
+     {
+      "en": "The music is too loud.",
+      "vi": "Nhạc to quá."
+     },
+     {
+      "en": "He has a loud voice.",
+      "vi": "Anh ấy có giọng nói to."
+     },
+     {
+      "en": "We heard a loud bang.",
+      "vi": "Chúng tôi nghe một tiếng nổ lớn."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "to, lớn tiếng",
+    "definition": "Với âm lượng lớn.",
+    "examples": [
+     {
+      "en": "Please read it out loud.",
+      "vi": "Làm ơn đọc to lên."
+     },
+     {
+      "en": "Can you speak a bit louder?",
+      "vi": "Bạn nói to hơn chút được không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "louder"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "loudest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "loudly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "loud music",
+    "vi": "nhạc to",
+    "example": "Our neighbours play loud music at night."
+   },
+   {
+    "en": "loud voice",
+    "vi": "giọng to",
+    "example": "Don't use a loud voice in the hospital."
+   },
+   {
+    "en": "out loud",
+    "vi": "thành tiếng, to lên",
+    "example": "Read the sentence out loud."
+   },
+   {
+    "en": "loud noise",
+    "vi": "tiếng ồn lớn",
+    "example": "A loud noise woke me up."
+   }
+  ],
+  "usage_notes": [
+   "“loud” nói về âm thanh to; “noisy” nói về nơi chốn hoặc người gây ồn.",
+   "Nhờ ai nói to hơn: “Speak up, please” hoặc “Can you speak louder?”"
+  ],
+  "confusables": [
+   {
+    "word": "aloud",
+    "note": "thành tiếng (read aloud)."
+   },
+   {
+    "word": "noisy",
+    "note": "ồn ào."
+   }
+  ],
+  "synonyms": [
+   "noisy"
+  ],
+  "antonyms": [
+   "quiet",
+   "soft"
+  ],
+  "related": [
+   "noise",
+   "noisy",
+   "volume"
+  ]
+ },
+ "light": {
+  "ipa": {
+   "uk": "/laɪt/",
+   "us": "/laɪt/"
+  },
+  "syllables": "light",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“gh” câm: /laɪt/ như “lai-t”. Cuối /t/ phải có. Phân biệt /l/ với /r/: light (ánh sáng) – right (đúng)."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nhạt (màu)",
+    "definition": "Màu pha nhiều trắng, không đậm.",
+    "examples": [
+     {
+      "en": "I want a light blue shirt.",
+      "vi": "Tôi muốn một cái áo xanh nhạt."
+     },
+     {
+      "en": "She has light brown hair.",
+      "vi": "Cô ấy có tóc nâu nhạt."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "sáng",
+    "definition": "Có nhiều ánh sáng.",
+    "examples": [
+     {
+      "en": "It's still light outside.",
+      "vi": "Bên ngoài trời vẫn còn sáng."
+     },
+     {
+      "en": "The room is big and light.",
+      "vi": "Căn phòng rộng và sáng sủa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ánh sáng; đèn",
+    "definition": "Thứ giúp ta nhìn thấy; thiết bị phát sáng.",
+    "examples": [
+     {
+      "en": "Turn on the light, please.",
+      "vi": "Bật đèn lên nhé."
+     },
+     {
+      "en": "Plants need light to grow.",
+      "vi": "Cây cần ánh sáng để lớn."
+     },
+     {
+      "en": "Stop at the red light.",
+      "vi": "Dừng lại khi đèn đỏ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nhẹ",
+    "definition": "Không nặng.",
+    "examples": [
+     {
+      "en": "This bag is very light.",
+      "vi": "Cái túi này rất nhẹ."
+     },
+     {
+      "en": "I had a light lunch.",
+      "vi": "Tôi ăn trưa nhẹ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "lighter"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "lightest"
+   },
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "lights"
+   },
+   {
+    "label": "Động từ",
+    "form": "light (thắp, châm)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "light blue/green",
+    "vi": "xanh nhạt / xanh lá nhạt",
+    "example": "Paint it light green."
+   },
+   {
+    "en": "turn on the light",
+    "vi": "bật đèn",
+    "example": "Turn on the light, it's dark."
+   },
+   {
+    "en": "traffic lights",
+    "vi": "đèn giao thông",
+    "example": "Turn left at the traffic lights."
+   },
+   {
+    "en": "light meal",
+    "vi": "bữa ăn nhẹ",
+    "example": "I'd like a light meal."
+   }
+  ],
+  "usage_notes": [
+   "“light” có nhiều nghĩa: nhạt (màu), sáng, ánh sáng/đèn, nhẹ. Ngữ cảnh quyết định nghĩa.",
+   "Đèn giao thông số nhiều: “traffic lights”."
+  ],
+  "confusables": [
+   {
+    "word": "right",
+    "note": "đúng, bên phải; khác âm đầu /r/."
+   },
+   {
+    "word": "lighter",
+    "note": "bật lửa; nhẹ hơn."
+   }
+  ],
+  "synonyms": [
+   "pale",
+   "bright"
+  ],
+  "antonyms": [
+   "dark",
+   "heavy"
+  ],
+  "related": [
+   "dark",
+   "lamp",
+   "bright",
+   "sun"
+  ]
+ },
+ "line": {
+  "ipa": {
+   "uk": "/laɪn/",
+   "us": "/laɪn/"
+  },
+  "syllables": "line",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm /aɪ/ như “ai”, cuối /n/: LAIN. Chữ “e” cuối câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đường kẻ, đường thẳng",
+    "definition": "Nét dài và mảnh vẽ trên bề mặt.",
+    "examples": [
+     {
+      "en": "Draw a straight line.",
+      "vi": "Vẽ một đường thẳng."
+     },
+     {
+      "en": "Write your name on the line.",
+      "vi": "Viết tên lên dòng kẻ."
+     },
+     {
+      "en": "Don't cross the yellow line.",
+      "vi": "Đừng vượt qua vạch vàng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hàng (người)",
+    "definition": "Nhiều người đứng nối tiếp nhau.",
+    "examples": [
+     {
+      "en": "Please wait in line.",
+      "vi": "Vui lòng xếp hàng."
+     },
+     {
+      "en": "There's a long line at the bank.",
+      "vi": "Ở ngân hàng có hàng dài người chờ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dòng (chữ); đường dây",
+    "definition": "Một dòng trong văn bản; đường dây điện thoại.",
+    "examples": [
+     {
+      "en": "Read the first line.",
+      "vi": "Đọc dòng đầu tiên."
+     },
+     {
+      "en": "The line is busy.",
+      "vi": "Máy đang bận."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "xếp hàng (line up)",
+    "definition": "Đứng thành hàng.",
+    "pattern": "line up",
+    "examples": [
+     {
+      "en": "The students lined up in the yard.",
+      "vi": "Học sinh xếp hàng ngoài sân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lines"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "lined"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "straight line",
+    "vi": "đường thẳng",
+    "example": "Use a ruler to draw a straight line."
+   },
+   {
+    "en": "wait in line",
+    "vi": "xếp hàng chờ",
+    "example": "We waited in line for tickets."
+   },
+   {
+    "en": "line up",
+    "vi": "xếp hàng",
+    "example": "Line up at the door, please."
+   },
+   {
+    "en": "on the line",
+    "vi": "trên dòng kẻ; đang nghe máy",
+    "example": "Is he on the line?"
+   }
+  ],
+  "usage_notes": [
+   "Xếp hàng: Anh – Mỹ dùng “line”, Anh – Anh hay dùng “queue”.",
+   "Học sinh dùng thước để “draw a line” (kẻ đường)."
+  ],
+  "confusables": [
+   {
+    "word": "queue",
+    "note": "hàng người chờ (Anh)."
+   },
+   {
+    "word": "lane",
+    "note": "làn đường."
+   }
+  ],
+  "synonyms": [
+   "row",
+   "queue"
+  ],
+  "related": [
+   "straight",
+   "ruler",
+   "queue",
+   "shape"
+  ]
+ },
+ "later": {
+  "ipa": {
+   "uk": "/ˈleɪtə/",
+   "us": "/ˈleɪtər/"
+  },
+  "syllables": "lat·er",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: LAY-tə. Giọng Mỹ, “t” giữa nghe như /d/ nhẹ: LAY-đơr.",
+   "Khác “letter” /ˈletə/ (lá thư) có “e” ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "lát nữa, sau này",
+    "definition": "Vào một lúc sau.",
+    "examples": [
+     {
+      "en": "See you later!",
+      "vi": "Lát gặp nhé!"
+     },
+     {
+      "en": "I'll call you back later.",
+      "vi": "Lát nữa tôi gọi lại cho bạn."
+     },
+     {
+      "en": "Two years later, they got married.",
+      "vi": "Hai năm sau, họ cưới nhau."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "sau, muộn hơn",
+    "definition": "Xảy ra sau một thời điểm khác.",
+    "examples": [
+     {
+      "en": "Let's take a later bus.",
+      "vi": "Mình đi chuyến xe muộn hơn nhé."
+     },
+     {
+      "en": "We can discuss it at a later date.",
+      "vi": "Chúng ta có thể bàn chuyện đó sau."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "see you later",
+    "vi": "lát gặp",
+    "example": "OK, see you later!"
+   },
+   {
+    "en": "later on",
+    "vi": "sau đó, lát nữa",
+    "example": "I'll do it later on."
+   },
+   {
+    "en": "sooner or later",
+    "vi": "sớm hay muộn",
+    "example": "Sooner or later, you'll learn."
+   },
+   {
+    "en": "no later than",
+    "vi": "không muộn hơn",
+    "example": "Arrive no later than 8 a.m."
+   }
+  ],
+  "usage_notes": [
+   "“later” là so sánh hơn của “late” nhưng hay dùng độc lập với nghĩa “lát nữa”.",
+   "“latter” (cái sau, trong hai cái) khác “later”."
+  ],
+  "confusables": [
+   {
+    "word": "latter",
+    "note": "cái sau (trong hai cái)."
+   },
+   {
+    "word": "letter",
+    "note": "lá thư, chữ cái."
+   }
+  ],
+  "synonyms": [
+   "afterwards"
+  ],
+  "antonyms": [
+   "earlier",
+   "now"
+  ],
+  "related": [
+   "late",
+   "soon",
+   "after"
+  ]
+ },
+ "last-week": {
+  "ipa": {
+   "uk": "/ˌlɑːst ˈwiːk/",
+   "us": "/ˌlæst ˈwiːk/"
+  },
+  "syllables": "last week",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh đọc “last” với /ɑː/ dài (LAAST), giọng Mỹ đọc /æ/ (LÆST).",
+   "Hai âm /t/ và /w/ đứng sát nhau: /t/ cuối “last” thường đọc rất nhẹ, gần như nuốt."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "tuần trước",
+    "definition": "Tuần ngay trước tuần hiện tại.",
+    "examples": [
+     {
+      "en": "I was sick last week.",
+      "vi": "Tuần trước tôi bị ốm."
+     },
+     {
+      "en": "We had a test last week.",
+      "vi": "Tuần trước chúng tôi có bài kiểm tra."
+     },
+     {
+      "en": "Last week, my grandparents visited us.",
+      "vi": "Tuần trước ông bà đến thăm chúng tôi."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "since last week",
+    "vi": "từ tuần trước",
+    "example": "I haven't seen her since last week."
+   },
+   {
+    "en": "the week before last",
+    "vi": "tuần trước nữa",
+    "example": "He left the week before last."
+   },
+   {
+    "en": "last week's meeting",
+    "vi": "cuộc họp tuần trước"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng giới từ: nói “last week”, không nói “in last week” hay “at last week”.",
+   "Thường đi với thì quá khứ đơn: I went, she called…",
+   "Khác với “the last week” (bảy ngày vừa qua tính tới nay)."
+  ],
+  "antonyms": [
+   "next week"
+  ],
+  "related": [
+   "this week",
+   "yesterday",
+   "week"
+  ]
+ },
+ "lip": {
+  "ipa": {
+   "uk": "/lɪp/",
+   "us": "/lɪp/"
+  },
+  "syllables": "lip",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn, kết thúc bằng /p/ ngậm môi, không bật hơi mạnh: LIP, không đọc “líp” kéo dài.",
+   "Phân biệt với “leap” /liːp/ (nhảy) có âm /iː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môi",
+    "definition": "Một trong hai phần mềm bao quanh miệng.",
+    "examples": [
+     {
+      "en": "My lips are dry in winter.",
+      "vi": "Mùa đông môi tôi bị khô."
+     },
+     {
+      "en": "She bit her lip and said nothing.",
+      "vi": "Cô ấy cắn môi và không nói gì."
+     },
+     {
+      "en": "The baby has a cut on his lip.",
+      "vi": "Em bé bị đứt môi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lips"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "upper/lower lip",
+    "vi": "môi trên/môi dưới"
+   },
+   {
+    "en": "dry/chapped lips",
+    "vi": "môi khô/nứt nẻ",
+    "example": "Use lip balm for chapped lips."
+   },
+   {
+    "en": "lipstick",
+    "vi": "son môi",
+    "example": "She's wearing red lipstick."
+   },
+   {
+    "en": "lip balm",
+    "vi": "son dưỡng môi"
+   },
+   {
+    "en": "bite your lip",
+    "vi": "cắn môi (cố nhịn nói)"
+   }
+  ],
+  "usage_notes": [
+   "Nói về cả đôi môi thì dùng số nhiều “lips”: Her lips are red.",
+   "“Read somebody's lips” là đọc khẩu hình miệng."
+  ],
+  "related": [
+   "mouth",
+   "tongue",
+   "tooth",
+   "face",
+   "kiss"
+  ]
+ },
+ "lonely": {
+  "ipa": {
+   "uk": "/ˈləʊnli/",
+   "us": "/ˈloʊnli/"
+  },
+  "syllables": "lone·ly",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: LÂUN-li. Nguyên âm /əʊ/ hoặc /oʊ/; “e” giữa câm.",
+   "Đừng đọc “lon-li” với “o” ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "cô đơn",
+    "definition": "Buồn vì không có ai bên cạnh hay để chia sẻ.",
+    "examples": [
+     {
+      "en": "She feels lonely in the big city.",
+      "vi": "Cô ấy thấy cô đơn ở thành phố lớn."
+     },
+     {
+      "en": "My grandfather is lonely since grandma died.",
+      "vi": "Ông tôi cô đơn từ khi bà mất."
+     },
+     {
+      "en": "I was lonely when I first studied abroad.",
+      "vi": "Lúc mới đi du học tôi rất cô đơn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "hẻo lánh, vắng vẻ",
+    "definition": "(Nơi chốn) xa xôi, ít người qua lại.",
+    "examples": [
+     {
+      "en": "They live on a lonely road in the hills.",
+      "vi": "Họ sống trên một con đường vắng vẻ trên đồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "lonelier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "loneliest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "loneliness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "feel lonely",
+    "vi": "thấy cô đơn"
+   },
+   {
+    "en": "get lonely",
+    "vi": "trở nên cô đơn",
+    "example": "I get lonely at weekends."
+   },
+   {
+    "en": "lonely life",
+    "vi": "cuộc sống cô đơn"
+   }
+  ],
+  "usage_notes": [
+   "“lonely” là cảm xúc buồn; “alone” chỉ là ở một mình (có thể vẫn vui).",
+   "Ví dụ: I live alone, but I'm not lonely."
+  ],
+  "confusables": [
+   {
+    "word": "alone",
+    "note": "một mình (không nhất thiết buồn)."
+   }
+  ],
+  "synonyms": [
+   "alone",
+   "isolated"
+  ],
+  "related": [
+   "sad",
+   "alone",
+   "loneliness"
+  ]
+ },
+ "lazy": {
+  "ipa": {
+   "uk": "/ˈleɪzi/",
+   "us": "/ˈleɪzi/"
+  },
+  "syllables": "la·zy",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: LÂY-zi. Chữ “z” là /z/ rung, không đọc “lây-di”.",
+   "Nguyên âm đôi /eɪ/ ở âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "lười, lười biếng",
+    "definition": "Không muốn làm việc hay cố gắng.",
+    "examples": [
+     {
+      "en": "Don't be lazy. Do your homework.",
+      "vi": "Đừng lười. Làm bài tập đi."
+     },
+     {
+      "en": "My cat is very lazy. It sleeps all day.",
+      "vi": "Con mèo nhà tôi lười lắm, ngủ cả ngày."
+     },
+     {
+      "en": "I'm too lazy to cook tonight.",
+      "vi": "Tối nay tôi lười nấu quá."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thong thả, nhàn nhã",
+    "definition": "(Thời gian) chậm rãi, thư thả, không làm gì nhiều.",
+    "examples": [
+     {
+      "en": "We spent a lazy Sunday at home.",
+      "vi": "Chúng tôi có một ngày Chủ nhật nhàn nhã ở nhà."
+     },
+     {
+      "en": "I love lazy mornings with coffee.",
+      "vi": "Tôi thích những buổi sáng thong thả bên ly cà phê."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "lazier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "laziest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "laziness"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "lazily"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "too lazy to",
+    "vi": "lười không muốn"
+   },
+   {
+    "en": "lazy student",
+    "vi": "học sinh lười"
+   },
+   {
+    "en": "a lazy day/afternoon",
+    "vi": "ngày/buổi chiều nhàn nhã"
+   },
+   {
+    "en": "bone idle",
+    "vi": "lười chảy thây (Anh)"
+   }
+  ],
+  "usage_notes": [
+   "“lazy” nói thẳng có thể hơi nặng; nhẹ hơn: “I'm not in the mood.”",
+   "“too lazy to + V” rất tự nhiên: I'm too lazy to go out."
+  ],
+  "synonyms": [
+   "idle"
+  ],
+  "antonyms": [
+   "hard-working",
+   "active"
+  ],
+  "related": [
+   "tired",
+   "sleepy",
+   "hard-working"
+  ]
+ },
+ "lucky": {
+  "ipa": {
+   "uk": "/ˈlʌki/",
+   "us": "/ˈlʌki/"
+  },
+  "syllables": "luck·y",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: LĂ-ki. Âm /ʌ/ như “ă”, không đọc “lu-ki”.",
+   "Âm /k/ giữa rõ ràng."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "may mắn",
+    "definition": "Gặp điều tốt nhờ vận may.",
+    "pattern": "be lucky to + V · It's lucky (that)…",
+    "examples": [
+     {
+      "en": "You're lucky to have such a good teacher.",
+      "vi": "Bạn thật may mắn khi có thầy giỏi như vậy."
+     },
+     {
+      "en": "We were lucky with the weather.",
+      "vi": "Chúng tôi gặp may vì trời đẹp."
+     },
+     {
+      "en": "It was lucky that nobody was hurt.",
+      "vi": "May mà không ai bị thương."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "mang lại may mắn",
+    "definition": "(Vật, số) được tin là đem lại may mắn.",
+    "examples": [
+     {
+      "en": "Red is a lucky colour in Vietnam.",
+      "vi": "Màu đỏ là màu may mắn ở Việt Nam."
+     },
+     {
+      "en": "Eight is my lucky number.",
+      "vi": "Số tám là con số may mắn của tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "luckier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "luckiest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "luck"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "luckily"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "unlucky"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lucky number/colour",
+    "vi": "con số/màu may mắn"
+   },
+   {
+    "en": "lucky money",
+    "vi": "tiền lì xì",
+    "example": "Kids get lucky money at Tet."
+   },
+   {
+    "en": "get lucky",
+    "vi": "gặp may"
+   },
+   {
+    "en": "lucky to",
+    "vi": "may mắn được"
+   }
+  ],
+  "usage_notes": [
+   "Tiền lì xì thường dịch là “lucky money” (hoặc “red envelope”).",
+   "“Luckily, …” đứng đầu câu nghĩa là “May mắn thay, …”."
+  ],
+  "synonyms": [
+   "fortunate"
+  ],
+  "antonyms": [
+   "unlucky"
+  ],
+  "related": [
+   "luck",
+   "good luck",
+   "happy"
+  ]
+ },
+ "lunch": {
+  "ipa": {
+   "uk": "/lʌntʃ/",
+   "us": "/lʌntʃ/"
+  },
+  "syllables": "lunch",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ʌ/ như “ă” và kết thúc /ntʃ/: LĂNCH. Không đọc “lăn” hay “lâun”.",
+   "Âm cuối /tʃ/ chu môi bật hơi nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bữa trưa",
+    "definition": "Bữa ăn giữa ngày.",
+    "examples": [
+     {
+      "en": "What do you want for lunch?",
+      "vi": "Trưa nay bạn muốn ăn gì?"
+     },
+     {
+      "en": "We have lunch at the school canteen.",
+      "vi": "Chúng tôi ăn trưa ở căng tin trường."
+     },
+     {
+      "en": "Let's have lunch together tomorrow.",
+      "vi": "Mai mình ăn trưa cùng nhau nhé."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "ăn trưa",
+    "definition": "Ăn bữa trưa (thường gặp trong văn viết hoặc công việc).",
+    "examples": [
+     {
+      "en": "We lunched with our clients.",
+      "vi": "Chúng tôi ăn trưa với khách hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lunches"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "lunched"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have lunch",
+    "vi": "ăn trưa"
+   },
+   {
+    "en": "lunch break",
+    "vi": "giờ nghỉ trưa",
+    "example": "My lunch break is one hour."
+   },
+   {
+    "en": "lunch box",
+    "vi": "hộp cơm trưa"
+   },
+   {
+    "en": "packed lunch",
+    "vi": "cơm trưa mang theo"
+   },
+   {
+    "en": "out for lunch",
+    "vi": "đi ăn trưa"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "There's no such thing as a free lunch.",
+    "vi": "Chẳng có gì miễn phí cả."
+   }
+  ],
+  "usage_notes": [
+   "Giống breakfast/dinner: “have lunch”, không cần mạo từ.",
+   "“lunchtime” là giờ ăn trưa."
+  ],
+  "related": [
+   "breakfast",
+   "dinner",
+   "meal",
+   "noon"
+  ]
+ },
+ "lemon": {
+  "ipa": {
+   "uk": "/ˈlemən/",
+   "us": "/ˈlemən/"
+  },
+  "syllables": "lem·on",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: LEM-mơn. Âm sau rất nhẹ /ən/, không đọc “lê-mông”.",
+   "Âm /e/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chanh vàng",
+    "definition": "Quả có vỏ vàng, rất chua, hình bầu dục.",
+    "examples": [
+     {
+      "en": "Add a slice of lemon to your tea.",
+      "vi": "Cho một lát chanh vào trà."
+     },
+     {
+      "en": "Squeeze some lemon juice on the fish.",
+      "vi": "Vắt chút nước chanh lên cá."
+     },
+     {
+      "en": "Lemons are more expensive than limes here.",
+      "vi": "Ở đây chanh vàng đắt hơn chanh xanh."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "màu vàng chanh",
+    "definition": "Có màu vàng nhạt như quả chanh.",
+    "examples": [
+     {
+      "en": "She painted her room lemon yellow.",
+      "vi": "Cô ấy sơn phòng màu vàng chanh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đồ dỏm, hàng lỗi (thân mật, Mỹ)",
+    "definition": "Đồ vật, nhất là xe, mua về bị hỏng hoặc kém chất lượng.",
+    "examples": [
+     {
+      "en": "My used car turned out to be a lemon.",
+      "vi": "Chiếc xe cũ tôi mua hóa ra là đồ dỏm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lemons"
+   },
+   {
+    "label": "Danh từ",
+    "form": "lemonade"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lemon juice",
+    "vi": "nước cốt chanh"
+   },
+   {
+    "en": "a slice of lemon",
+    "vi": "một lát chanh"
+   },
+   {
+    "en": "lemon tea",
+    "vi": "trà chanh"
+   },
+   {
+    "en": "lemongrass",
+    "vi": "sả",
+    "example": "Lemongrass chicken is a Vietnamese dish."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "When life gives you lemons, make lemonade.",
+    "vi": "Biến khó khăn thành cơ hội."
+   }
+  ],
+  "usage_notes": [
+   "Chanh ta (vỏ xanh) ở Việt Nam là “lime”; “lemon” là chanh vàng. Nhưng trong giao tiếp nhiều người Việt vẫn gọi chung là “lemon”.",
+   "“lemongrass” là cây sả, không phải cỏ chanh."
+  ],
+  "confusables": [
+   {
+    "word": "lime",
+    "note": "chanh xanh (chanh ta)."
+   },
+   {
+    "word": "lemonade",
+    "note": "nước chanh pha đường."
+   }
+  ],
+  "related": [
+   "lime",
+   "orange",
+   "fruit",
+   "juice",
+   "sour"
+  ]
+ },
+ "living-room": {
+  "ipa": {
+   "uk": "/ˈlɪvɪŋ ruːm/",
+   "us": "/ˈlɪvɪŋ ruːm/"
+  },
+  "syllables": "liv·ing room",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở “living”: LI-vinh rum. “living” có /ɪ/ ngắn, không đọc “lai-vinh”.",
+   "Âm /ŋ/ cuối “living” nối nhẹ sang /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng khách",
+    "definition": "Phòng chính trong nhà để cả gia đình ngồi chơi, xem tivi, tiếp khách.",
+    "pattern": "in the living room",
+    "examples": [
+     {
+      "en": "We watch TV in the living room.",
+      "vi": "Chúng tôi xem tivi ở phòng khách."
+     },
+     {
+      "en": "The living room has a big sofa.",
+      "vi": "Phòng khách có một chiếc sofa lớn."
+     },
+     {
+      "en": "Grandpa is reading in the living room.",
+      "vi": "Ông đang đọc sách trong phòng khách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "living rooms"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the living room",
+    "vi": "trong phòng khách"
+   },
+   {
+    "en": "living room furniture",
+    "vi": "đồ nội thất phòng khách"
+   },
+   {
+    "en": "a spacious living room",
+    "vi": "phòng khách rộng rãi"
+   }
+  ],
+  "usage_notes": [
+   "Dùng giới từ “in”: in the living room, không nói “at the living room”.",
+   "Anh – Anh còn gọi là “sitting room” hoặc “lounge”."
+  ],
+  "confusables": [
+   {
+    "word": "dining room",
+    "note": "phòng ăn."
+   },
+   {
+    "word": "lounge",
+    "note": "phòng chờ, sảnh; ở Anh cũng là phòng khách."
+   }
+  ],
+  "synonyms": [
+   "sitting room",
+   "lounge"
+  ],
+  "related": [
+   "sofa",
+   "bedroom",
+   "kitchen",
+   "TV"
+  ]
+ },
+ "lock": {
+  "ipa": {
+   "uk": "/lɒk/",
+   "us": "/lɑːk/"
+  },
+  "syllables": "lock",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Giọng Anh /lɒk/ như “lóc” ngắn; giọng Mỹ /lɑːk/ mở miệng rộng hơn.",
+   "Phân biệt với “rock” /rɒk/ (đá): /l/ đầu lưỡi chạm lợi trên."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ổ khóa",
+    "definition": "Thiết bị giữ cửa, hộp, xe đóng chặt, mở bằng chìa hoặc mã.",
+    "pattern": "the lock on + N",
+    "examples": [
+     {
+      "en": "The lock on the door is broken.",
+      "vi": "Ổ khóa cửa bị hỏng."
+     },
+     {
+      "en": "Put a lock on your bike.",
+      "vi": "Khóa xe đạp của bạn lại."
+     },
+     {
+      "en": "The key is still in the lock.",
+      "vi": "Chìa vẫn cắm trong ổ khóa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "khóa",
+    "definition": "Đóng chặt bằng khóa để người khác không mở được.",
+    "pattern": "lock + N · be locked",
+    "examples": [
+     {
+      "en": "Did you lock the front door?",
+      "vi": "Bạn đã khóa cửa trước chưa?"
+     },
+     {
+      "en": "Always lock your motorbike.",
+      "vi": "Luôn khóa xe máy của bạn."
+     },
+     {
+      "en": "My phone is locked.",
+      "vi": "Điện thoại của tôi bị khóa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "kẹt, cố định không cử động",
+    "definition": "Bị giữ chặt, không di chuyển được.",
+    "examples": [
+     {
+      "en": "The wheels locked and the car stopped.",
+      "vi": "Bánh xe bị bó cứng và xe dừng lại."
+     },
+     {
+      "en": "Lock the screen before you leave.",
+      "vi": "Khóa màn hình trước khi rời đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "locked",
+    "ipa": "/lɒkt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "locking"
+   },
+   {
+    "label": "Danh từ",
+    "form": "locker (tủ có khóa)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lock the door",
+    "vi": "khóa cửa"
+   },
+   {
+    "en": "lock yourself out",
+    "vi": "tự khóa mình ở ngoài",
+    "example": "I locked myself out of the house."
+   },
+   {
+    "en": "lock up",
+    "vi": "khóa hết cửa nẻo"
+   },
+   {
+    "en": "combination lock",
+    "vi": "khóa số"
+   },
+   {
+    "en": "under lock and key",
+    "vi": "được khóa cẩn thận"
+   }
+  ],
+  "usage_notes": [
+   "“locked” đọc /lɒkt/ một âm tiết, không đọc “lóc-kẹt”.",
+   "“lock in/out”: khóa ai ở trong hoặc ngoài; lỡ quên chìa: I'm locked out."
+  ],
+  "confusables": [
+   {
+    "word": "key",
+    "note": "chìa khóa."
+   },
+   {
+    "word": "rock",
+    "note": "hòn đá; khác âm đầu."
+   },
+   {
+    "word": "look",
+    "note": "nhìn /lʊk/."
+   }
+  ],
+  "antonyms": [
+   "unlock"
+  ],
+  "related": [
+   "key",
+   "door",
+   "padlock",
+   "locker"
+  ]
+ },
+ "lamp": {
+  "ipa": {
+   "uk": "/læmp/",
+   "us": "/læmp/"
+  },
+  "syllables": "lamp",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /æ/ mở rộng miệng: LEMP, không đọc “lam”.",
+   "Ngậm môi ở cụm /mp/ cuối, bật nhẹ /p/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái đèn (bàn, ngủ)",
+    "definition": "Thiết bị chiếu sáng có thể di chuyển, đặt trên bàn hoặc sàn.",
+    "pattern": "turn on/off the lamp",
+    "examples": [
+     {
+      "en": "Turn on the lamp, please.",
+      "vi": "Bật đèn lên đi."
+     },
+     {
+      "en": "I read with a desk lamp at night.",
+      "vi": "Tôi đọc sách dưới đèn bàn vào buổi tối."
+     },
+     {
+      "en": "There's a lamp next to my bed.",
+      "vi": "Có một cái đèn bên cạnh giường tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đèn (dầu, lồng đèn, đèn đường)",
+    "definition": "Vật phát sáng bằng dầu, nến hoặc điện nói chung.",
+    "pattern": "oil lamp · street lamp",
+    "examples": [
+     {
+      "en": "Hoi An is famous for its silk lamps.",
+      "vi": "Hội An nổi tiếng với đèn lồng lụa."
+     },
+     {
+      "en": "My grandparents used an oil lamp.",
+      "vi": "Ông bà tôi từng dùng đèn dầu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lamps"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "desk lamp",
+    "vi": "đèn bàn"
+   },
+   {
+    "en": "bedside lamp",
+    "vi": "đèn ngủ đầu giường"
+   },
+   {
+    "en": "floor lamp",
+    "vi": "đèn cây (đứng)"
+   },
+   {
+    "en": "street lamp",
+    "vi": "đèn đường"
+   },
+   {
+    "en": "oil lamp",
+    "vi": "đèn dầu"
+   }
+  ],
+  "usage_notes": [
+   "“lamp” là cái đèn (cả thiết bị); “light” là ánh sáng hoặc đèn nói chung; “light bulb” là bóng đèn.",
+   "Đèn lồng Trung thu thường gọi là “lantern”."
+  ],
+  "confusables": [
+   {
+    "word": "lump",
+    "note": "cục, khối /lʌmp/; nguyên âm khác."
+   },
+   {
+    "word": "lantern",
+    "note": "đèn lồng."
+   }
+  ],
+  "related": [
+   "light",
+   "light bulb",
+   "lantern",
+   "torch"
+  ]
+ },
+ "light-bulb": {
+  "ipa": {
+   "uk": "/ˈlaɪt bʌlb/",
+   "us": "/ˈlaɪt bʌlb/"
+  },
+  "syllables": "light bulb",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở “light”: LAIT bălb. Âm /t/ cuối “light” gần như nuốt khi nói nhanh.",
+   "“bulb” có /ʌ/ và cụm /lb/ cuối: BĂLB, không đọc “bun”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bóng đèn",
+    "definition": "Quả bóng thủy tinh lắp vào đèn để phát sáng khi có điện.",
+    "pattern": "change/replace a light bulb",
+    "examples": [
+     {
+      "en": "The light bulb in the kitchen has gone out.",
+      "vi": "Bóng đèn trong bếp bị cháy rồi."
+     },
+     {
+      "en": "Can you change the light bulb?",
+      "vi": "Bạn thay bóng đèn được không?"
+     },
+     {
+      "en": "LED light bulbs save electricity.",
+      "vi": "Bóng đèn LED tiết kiệm điện."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "light bulbs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "change a light bulb",
+    "vi": "thay bóng đèn"
+   },
+   {
+    "en": "LED light bulb",
+    "vi": "bóng đèn LED"
+   },
+   {
+    "en": "the bulb has blown",
+    "vi": "bóng đèn bị cháy",
+    "example": "The bulb has blown again."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "light bulb moment",
+    "vi": "khoảnh khắc lóe lên ý tưởng",
+    "example": "Then I had a light bulb moment."
+   }
+  ],
+  "usage_notes": [
+   "Thường nói gọn là “bulb”.",
+   "Bóng đèn cháy: “the bulb has blown/gone” (Anh) hoặc “burned out” (Mỹ)."
+  ],
+  "confusables": [
+   {
+    "word": "lamp",
+    "note": "cái đèn (cả thiết bị)."
+   },
+   {
+    "word": "bulb",
+    "note": "cũng là củ (hành, tỏi, hoa tulip)."
+   }
+  ],
+  "synonyms": [
+   "bulb"
+  ],
+  "related": [
+   "lamp",
+   "light",
+   "switch",
+   "electricity"
+  ]
+ },
+ "listen-to-music": {
+  "ipa": {
+   "uk": "/ˌlɪsn tə ˈmjuːzɪk/",
+   "us": "/ˌlɪsn tə ˈmjuːzɪk/"
+  },
+  "syllables": "lis·ten to mu·sic",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “t” trong “listen” câm: LI-xn.",
+   "“music” đọc /ˈmjuːzɪk/: MIU-zik, chữ “s” đọc /z/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nghe nhạc",
+    "definition": "Chú ý nghe các bài hát, bản nhạc.",
+    "pattern": "listen to + N",
+    "examples": [
+     {
+      "en": "I listen to music on the bus.",
+      "vi": "Tôi nghe nhạc trên xe buýt."
+     },
+     {
+      "en": "She likes listening to music before bed.",
+      "vi": "Cô ấy thích nghe nhạc trước khi ngủ."
+     },
+     {
+      "en": "He's listening to music with headphones.",
+      "vi": "Anh ấy đang nghe nhạc bằng tai nghe."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "listened to music"
+   },
+   {
+    "label": "V-ing",
+    "form": "listening to music"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "listen to the radio",
+    "vi": "nghe đài"
+   },
+   {
+    "en": "loud music",
+    "vi": "nhạc to"
+   },
+   {
+    "en": "listen to music on your phone",
+    "vi": "nghe nhạc trên điện thoại",
+    "example": "I listen to music on my phone."
+   },
+   {
+    "en": "background music",
+    "vi": "nhạc nền"
+   }
+  ],
+  "usage_notes": [
+   "Phải có “to” trước tân ngữ: listen to music, không nói “listen music”.",
+   "“hear” là nghe thấy (không chủ ý); “listen to” là chủ động lắng nghe."
+  ],
+  "confusables": [
+   {
+    "word": "hear",
+    "note": "nghe thấy."
+   },
+   {
+    "word": "music",
+    "note": "âm nhạc (không đếm được): không nói “a music”."
+   }
+  ],
+  "related": [
+   "music",
+   "song",
+   "headphones",
+   "radio"
+  ]
+ },
+ "lunch-break": {
+  "ipa": {
+   "uk": "/ˈlʌntʃ breɪk/",
+   "us": "/ˈlʌntʃ breɪk/"
+  },
+  "syllables": "lunch break",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở “lunch”: LĂNCH-brêik.",
+   "“break” đọc /breɪk/ giống “brake”, không đọc “brích”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giờ nghỉ trưa",
+    "definition": "Khoảng thời gian nghỉ giữa ngày làm việc hoặc học để ăn trưa.",
+    "pattern": "on/during + lunch break",
+    "examples": [
+     {
+      "en": "I have a one-hour lunch break.",
+      "vi": "Tôi có một tiếng nghỉ trưa."
+     },
+     {
+      "en": "Let's talk during the lunch break.",
+      "vi": "Mình nói chuyện vào giờ nghỉ trưa nhé."
+     },
+     {
+      "en": "Many workers take a nap in their lunch break.",
+      "vi": "Nhiều người lao động chợp mắt vào giờ nghỉ trưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lunch breaks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on my lunch break",
+    "vi": "trong giờ nghỉ trưa của tôi",
+    "example": "I go to the gym on my lunch break."
+   },
+   {
+    "en": "take a lunch break",
+    "vi": "nghỉ trưa"
+   },
+   {
+    "en": "a short lunch break",
+    "vi": "giờ nghỉ trưa ngắn"
+   }
+  ],
+  "usage_notes": [
+   "Giới từ hay dùng: “on my lunch break” (Mỹ) hoặc “in/during my lunch break” (Anh).",
+   "Ở trường học, giờ ra chơi giữa giờ là “break” (Anh) hoặc “recess” (Mỹ)."
+  ],
+  "confusables": [
+   {
+    "word": "break",
+    "note": "giờ nghỉ, giờ ra chơi."
+   },
+   {
+    "word": "lunchtime",
+    "note": "giờ ăn trưa."
+   }
+  ],
+  "synonyms": [
+   "lunch hour",
+   "lunchtime"
+  ],
+  "related": [
+   "lunch",
+   "take a break",
+   "nap",
+   "work"
+  ]
+ },
+ "lie-down": {
+  "ipa": {
+   "uk": "/ˌlaɪ ˈdaʊn/",
+   "us": "/ˌlaɪ ˈdaʊn/"
+  },
+  "syllables": "lie down",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở “down”: lai-ĐAON; cả hai từ đều là nguyên âm đôi /aɪ/ và /aʊ/.",
+   "“lie” đọc /laɪ/, không đọc “li”."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "nằm xuống",
+    "definition": "Chuyển sang tư thế nằm, thường để nghỉ.",
+    "pattern": "lie down on + N",
+    "examples": [
+     {
+      "en": "I feel dizzy. I need to lie down.",
+      "vi": "Tôi chóng mặt. Tôi cần nằm xuống."
+     },
+     {
+      "en": "Lie down on the bed and rest.",
+      "vi": "Nằm xuống giường nghỉ đi."
+     },
+     {
+      "en": "The dog lay down by the door.",
+      "vi": "Con chó nằm xuống cạnh cửa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giấc nghỉ ngắn (a lie-down, Anh)",
+    "definition": "Một lúc nằm nghỉ ngắn.",
+    "pattern": "have a lie-down",
+    "examples": [
+     {
+      "en": "I'm going to have a lie-down.",
+      "vi": "Tôi đi nằm nghỉ một lát."
+     },
+     {
+      "en": "Have a lie-down after lunch.",
+      "vi": "Nằm nghỉ một chút sau bữa trưa đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "lay down"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "lain down"
+   },
+   {
+    "label": "V-ing",
+    "form": "lying down"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lie down on the bed",
+    "vi": "nằm xuống giường"
+   },
+   {
+    "en": "lie down for a while",
+    "vi": "nằm nghỉ một lúc"
+   },
+   {
+    "en": "take something lying down",
+    "vi": "cam chịu, không phản kháng",
+    "example": "I won't take this lying down."
+   }
+  ],
+  "usage_notes": [
+   "Đừng nhầm “lie” (nằm: lie – lay – lain) với “lay” (đặt: lay – laid – laid). Quá khứ của lie down là “lay down”.",
+   "“lie” (nói dối) có quá khứ “lied”, khác hẳn."
+  ],
+  "confusables": [
+   {
+    "word": "lay down",
+    "note": "đặt xuống; cũng là quá khứ của lie down."
+   },
+   {
+    "word": "sit down",
+    "note": "ngồi xuống."
+   }
+  ],
+  "antonyms": [
+   "get up",
+   "stand up"
+  ],
+  "related": [
+   "bed",
+   "rest",
+   "sleep",
+   "sit down"
+  ]
+ },
+ "lion": {
+  "ipa": {
+   "uk": "/ˈlaɪən/",
+   "us": "/ˈlaɪən/"
+  },
+  "syllables": "li·on",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Hai âm tiết: LAI-ơn, trọng âm ở âm đầu; không đọc “li-ông”.",
+   "Âm /l/ đầu, đừng đọc thành /n/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con sư tử",
+    "definition": "Loài thú lớn họ mèo, lông vàng nâu, con đực có bờm, sống ở châu Phi.",
+    "pattern": "a male/female lion",
+    "examples": [
+     {
+      "en": "The lion is called the king of the jungle.",
+      "vi": "Sư tử được gọi là chúa sơn lâm."
+     },
+     {
+      "en": "We saw two lions at the zoo.",
+      "vi": "Chúng tôi thấy hai con sư tử ở sở thú."
+     },
+     {
+      "en": "A lion can sleep 20 hours a day.",
+      "vi": "Sư tử có thể ngủ 20 giờ mỗi ngày."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "con lân (múa lân)",
+    "definition": "Con vật linh thiêng trong múa lân dịp Tết, Trung thu.",
+    "pattern": "lion dance",
+    "examples": [
+     {
+      "en": "Kids love the lion dance at Mid-Autumn.",
+      "vi": "Trẻ em rất thích múa lân dịp Trung thu."
+     },
+     {
+      "en": "The lion danced in front of the shop.",
+      "vi": "Con lân múa trước cửa hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lions"
+   },
+   {
+    "label": "Con cái",
+    "form": "lioness"
+   },
+   {
+    "label": "Con non",
+    "form": "cub"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lion dance",
+    "vi": "múa lân",
+    "example": "There is a lion dance at the opening."
+   },
+   {
+    "en": "a pride of lions",
+    "vi": "một bầy sư tử"
+   },
+   {
+    "en": "roar like a lion",
+    "vi": "gầm như sư tử"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "the lion's share",
+    "vi": "phần lớn nhất, phần hơn",
+    "example": "He took the lion's share of the money."
+   }
+  ],
+  "usage_notes": [
+   "Sư tử cái là “lioness”; sư tử con là “cub”.",
+   "“Múa lân” dịch phổ biến là “lion dance”, dù con lân trong văn hóa Á Đông khác sư tử thật."
+  ],
+  "confusables": [
+   {
+    "word": "line",
+    "note": "đường kẻ /laɪn/; âm gần giống khi nói nhanh."
+   },
+   {
+    "word": "tiger",
+    "note": "con hổ."
+   }
+  ],
+  "related": [
+   "tiger",
+   "cat",
+   "zoo",
+   "Africa"
+  ]
+ },
+ "land": {
+  "ipa": {
+   "uk": "/lænd/",
+   "us": "/lænd/"
+  },
+  "syllables": "land",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /æ/ mở rộng miệng: LEN-đ, không đọc “lan”.",
+   "Cụm /nd/ cuối: chạm lưỡi rồi bật /d/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đất liền",
+    "definition": "Phần bề mặt Trái Đất không bị nước bao phủ.",
+    "pattern": "on land · by land",
+    "examples": [
+     {
+      "en": "After ten days at sea, we saw land.",
+      "vi": "Sau mười ngày lênh đênh trên biển, chúng tôi thấy đất liền."
+     },
+     {
+      "en": "Frogs can live on land and in water.",
+      "vi": "Ếch sống được cả trên cạn lẫn dưới nước."
+     },
+     {
+      "en": "The island is two hours from land.",
+      "vi": "Hòn đảo cách đất liền hai giờ đi tàu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đất, đất đai",
+    "definition": "Mảnh đất dùng để ở, trồng trọt hoặc xây dựng.",
+    "pattern": "a piece of land",
+    "examples": [
+     {
+      "en": "My grandparents own some farm land.",
+      "vi": "Ông bà tôi có một ít đất nông nghiệp."
+     },
+     {
+      "en": "Land in Hanoi is very expensive.",
+      "vi": "Đất ở Hà Nội rất đắt."
+     },
+     {
+      "en": "They bought a piece of land near the river.",
+      "vi": "Họ mua một mảnh đất gần sông."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "hạ cánh",
+    "definition": "(Máy bay, chim…) đáp xuống mặt đất.",
+    "pattern": "land at/in + nơi",
+    "examples": [
+     {
+      "en": "Our plane landed at Noi Bai at 9 p.m.",
+      "vi": "Máy bay của chúng tôi hạ cánh xuống Nội Bài lúc 9 giờ tối."
+     },
+     {
+      "en": "A bird landed on the roof.",
+      "vi": "Một con chim đậu xuống mái nhà."
+     },
+     {
+      "en": "Call me when you land.",
+      "vi": "Hạ cánh rồi thì gọi cho mình nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đất nước, xứ sở",
+    "definition": "Một quốc gia hoặc vùng đất (văn chương).",
+    "pattern": "a land of + N",
+    "examples": [
+     {
+      "en": "They came from a distant land.",
+      "vi": "Họ đến từ một xứ sở xa xôi."
+     },
+     {
+      "en": "Vietnam is a land of beautiful beaches.",
+      "vi": "Việt Nam là đất nước của những bãi biển đẹp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "landed"
+   },
+   {
+    "label": "V-ing",
+    "form": "landing"
+   },
+   {
+    "label": "Danh từ",
+    "form": "landing (sự hạ cánh)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on land",
+    "vi": "trên cạn, trên đất liền"
+   },
+   {
+    "en": "a piece of land",
+    "vi": "một mảnh đất"
+   },
+   {
+    "en": "farm land",
+    "vi": "đất nông nghiệp"
+   },
+   {
+    "en": "land safely",
+    "vi": "hạ cánh an toàn",
+    "example": "The plane landed safely."
+   },
+   {
+    "en": "by land",
+    "vi": "bằng đường bộ"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “đất” không đếm được: a piece of land, không nói “a land”.",
+   "Động từ “land” là ngược nghĩa với “take off” (cất cánh)."
+  ],
+  "confusables": [
+   {
+    "word": "ground",
+    "note": "mặt đất dưới chân."
+   },
+   {
+    "word": "lend",
+    "note": "cho mượn /lend/."
+   }
+  ],
+  "antonyms": [
+   "sea",
+   "take off"
+  ],
+  "related": [
+   "ground",
+   "earth",
+   "island",
+   "country",
+   "landing"
+  ]
+ },
+ "lake": {
+  "ipa": {
+   "uk": "/leɪk/",
+   "us": "/leɪk/"
+  },
+  "syllables": "lake",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /leɪk/: LÊI-k, nguyên âm đôi /eɪ/, không đọc “lếch” hay “lấc”.",
+   "Giữ /k/ cuối nhẹ nhưng rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hồ",
+    "definition": "Vùng nước lớn có đất bao quanh.",
+    "pattern": "Lake + tên · around the lake",
+    "examples": [
+     {
+      "en": "Hoan Kiem Lake is in the centre of Hanoi.",
+      "vi": "Hồ Hoàn Kiếm nằm ở trung tâm Hà Nội."
+     },
+     {
+      "en": "We walked around the lake in the evening.",
+      "vi": "Buổi tối chúng tôi đi dạo quanh hồ."
+     },
+     {
+      "en": "Can we swim in this lake?",
+      "vi": "Mình có được bơi ở hồ này không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lakes",
+    "ipa": "/leɪks/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "around the lake",
+    "vi": "quanh hồ"
+   },
+   {
+    "en": "West Lake",
+    "vi": "Hồ Tây"
+   },
+   {
+    "en": "by the lake",
+    "vi": "bên hồ",
+    "example": "They have a small café by the lake."
+   },
+   {
+    "en": "lake shore",
+    "vi": "bờ hồ"
+   }
+  ],
+  "usage_notes": [
+   "Tên hồ thường viết “Lake + tên” (Lake Ba Be) hoặc “tên + Lake” (Hoan Kiem Lake), không dùng “the”.",
+   "“Pond” là ao, nhỏ hơn “lake” nhiều."
+  ],
+  "confusables": [
+   {
+    "word": "pond",
+    "note": "cái ao (nhỏ)."
+   },
+   {
+    "word": "leak",
+    "note": "rò rỉ /liːk/."
+   }
+  ],
+  "related": [
+   "pond",
+   "river",
+   "sea",
+   "water"
+  ]
+ },
+ "leaf": {
+  "ipa": {
+   "uk": "/liːf/",
+   "us": "/liːf/"
+  },
+  "syllables": "leaf",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /iː/ dài: LIIF, không đọc “líp”.",
+   "Âm /f/ cuối cắn môi dưới thổi hơi, đừng bỏ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lá, lá cây",
+    "definition": "Phần mỏng, dẹt, thường màu xanh mọc trên cành cây.",
+    "examples": [
+     {
+      "en": "The leaves turn yellow in autumn.",
+      "vi": "Lá cây chuyển vàng vào mùa thu."
+     },
+     {
+      "en": "Banh chung is wrapped in dong leaves.",
+      "vi": "Bánh chưng được gói bằng lá dong."
+     },
+     {
+      "en": "A leaf fell on my head.",
+      "vi": "Một chiếc lá rơi trúng đầu tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tờ (giấy), trang",
+    "definition": "Một tờ giấy trong sách.",
+    "examples": [
+     {
+      "en": "He tore a leaf from his notebook.",
+      "vi": "Anh ấy xé một tờ trong vở."
+     },
+     {
+      "en": "This loose leaf fell out of the book.",
+      "vi": "Tờ giấy rời này rơi ra khỏi cuốn sách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "leaves",
+    "ipa": "/liːvz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fallen leaves",
+    "vi": "lá rụng"
+   },
+   {
+    "en": "green leaves",
+    "vi": "lá xanh"
+   },
+   {
+    "en": "tea leaves",
+    "vi": "lá chè",
+    "example": "Pour hot water over the tea leaves."
+   },
+   {
+    "en": "banana leaf",
+    "vi": "lá chuối"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "turn over a new leaf",
+    "vi": "làm lại cuộc đời, sửa đổi",
+    "example": "He promised to turn over a new leaf."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều bất quy tắc: leaf → leaves (không phải “leafs”).",
+   "Đừng nhầm “leaves” (những chiếc lá) với động từ “leaves” (rời đi)."
+  ],
+  "confusables": [
+   {
+    "word": "leave",
+    "note": "rời đi; dạng “leaves” trùng chữ với số nhiều của leaf."
+   },
+   {
+    "word": "live",
+    "note": "sống /lɪv/."
+   }
+  ],
+  "related": [
+   "tree",
+   "branch",
+   "plant",
+   "flower"
+  ]
+ }
+}

@@ -1,0 +1,2368 @@
+{
+ "million": {
+  "ipa": {
+   "uk": "/ˈmɪljən/",
+   "us": "/ˈmɪljən/"
+  },
+  "syllables": "mil·lion",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chỉ có hai âm tiết: MIL-yən; chữ “i” thứ hai đọc như /j/, không đọc thành “mi-li-ân”.",
+   "Âm /l/ phải rõ trước /j/."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "một triệu",
+    "definition": "Số 1.000.000.",
+    "examples": [
+     {
+      "en": "Vietnam has about a hundred million people.",
+      "vi": "Việt Nam có khoảng một trăm triệu dân."
+     },
+     {
+      "en": "This phone costs ten million dong.",
+      "vi": "Cái điện thoại này giá mười triệu đồng."
+     },
+     {
+      "en": "Two million people live in this city.",
+      "vi": "Hai triệu người sống ở thành phố này."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hàng triệu (millions)",
+    "definition": "Số lượng cực kỳ lớn.",
+    "pattern": "millions of + N",
+    "examples": [
+     {
+      "en": "Millions of people use this app.",
+      "vi": "Hàng triệu người dùng ứng dụng này."
+     },
+     {
+      "en": "Thanks a million!",
+      "vi": "Cảm ơn nhiều lắm!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "millions"
+   },
+   {
+    "label": "Số thứ tự",
+    "form": "millionth",
+    "ipa": "/ˈmɪljənθ/"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "millionaire",
+    "ipa": "/ˌmɪljəˈneə/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "millions of",
+    "vi": "hàng triệu",
+    "example": "Millions of fans watched the match."
+   },
+   {
+    "en": "one in a million",
+    "vi": "có một không hai",
+    "example": "My mum is one in a million."
+   },
+   {
+    "en": "thanks a million",
+    "vi": "cảm ơn rất nhiều",
+    "example": "Thanks a million for your help."
+   }
+  ],
+  "usage_notes": [
+   "Như hundred và thousand, sau số cụ thể không thêm “s”: “five million”.",
+   "Khi đổi tiền Việt sang tiếng Anh, chú ý: 1 triệu = one million, 1 tỷ = one billion."
+  ],
+  "related": [
+   "thousand",
+   "billion",
+   "millionaire"
+  ]
+ },
+ "man": {
+  "ipa": {
+   "uk": "/mæn/",
+   "us": "/mæn/"
+  },
+  "syllables": "man",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /æ/ mở miệng rộng, giữa “a” và “e”: /mæn/. Đừng đọc giống “men” /men/ (số nhiều).",
+   "Phân biệt “man” /mæn/ và “men” /men/ rất quan trọng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người đàn ông",
+    "definition": "Người nam trưởng thành.",
+    "examples": [
+     {
+      "en": "A man is waiting outside.",
+      "vi": "Có một người đàn ông đang đợi bên ngoài."
+     },
+     {
+      "en": "He's a kind man.",
+      "vi": "Ông ấy là người tốt bụng."
+     },
+     {
+      "en": "Two men are fixing the road.",
+      "vi": "Hai người đàn ông đang sửa đường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "con người, loài người",
+    "definition": "Con người nói chung (cách dùng cũ, nay hay thay bằng “humans”).",
+    "examples": [
+     {
+      "en": "Man has walked on the moon.",
+      "vi": "Con người đã đặt chân lên mặt trăng."
+     },
+     {
+      "en": "Fire was one of man's first tools.",
+      "vi": "Lửa là một trong những công cụ đầu tiên của loài người."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "men",
+    "ipa": "/men/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "manly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "young man",
+    "vi": "chàng trai trẻ",
+    "example": "He's a polite young man."
+   },
+   {
+    "en": "old man",
+    "vi": "ông cụ",
+    "example": "An old man sells tea on the corner."
+   },
+   {
+    "en": "best man",
+    "vi": "phù rể",
+    "example": "My brother was the best man at my wedding."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều bất quy tắc là “men”, không phải “mans”.",
+   "Với nghĩa “loài người”, văn phong hiện đại thường dùng “people”, “humans” hoặc “humanity”."
+  ],
+  "confusables": [
+   {
+    "word": "men",
+    "note": "số nhiều của man; phát âm khác /men/."
+   }
+  ],
+  "antonyms": [
+   "woman"
+  ],
+  "related": [
+   "woman",
+   "boy",
+   "gentleman",
+   "person"
+  ]
+ },
+ "married": {
+  "ipa": {
+   "uk": "/ˈmærid/",
+   "us": "/ˈmærid/"
+  },
+  "syllables": "mar·ried",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đuôi “-ied” đọc /id/: MAR-id, chỉ hai âm tiết; không đọc thành “mar-ri-ét”.",
+   "Âm /æ/ đầu mở rộng miệng."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đã kết hôn, có gia đình",
+    "definition": "Đã có vợ hoặc chồng.",
+    "pattern": "be/get married (to sb)",
+    "examples": [
+     {
+      "en": "Is your sister married?",
+      "vi": "Chị bạn đã lập gia đình chưa?"
+     },
+     {
+      "en": "They have been married for ten years.",
+      "vi": "Họ đã cưới nhau được mười năm."
+     },
+     {
+      "en": "My brother got married last month.",
+      "vi": "Anh trai tôi mới cưới tháng trước."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get married",
+    "vi": "cưới, kết hôn",
+    "example": "They got married in spring."
+   },
+   {
+    "en": "married to",
+    "vi": "kết hôn với",
+    "example": "She is married to a teacher."
+   },
+   {
+    "en": "married couple",
+    "vi": "cặp vợ chồng",
+    "example": "The flat is perfect for a married couple."
+   },
+   {
+    "en": "happily married",
+    "vi": "hôn nhân hạnh phúc",
+    "example": "My parents are happily married."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “married to”, không dùng “married with”: “She is married to Nam.”",
+   "“Get married” nhấn vào hành động cưới; “be married” nói về tình trạng đã có gia đình."
+  ],
+  "antonyms": [
+   "single",
+   "unmarried"
+  ],
+  "related": [
+   "marry",
+   "marriage",
+   "wedding",
+   "husband",
+   "wife"
+  ]
+ },
+ "marry": {
+  "ipa": {
+   "uk": "/ˈmæri/",
+   "us": "/ˈmæri/"
+  },
+  "syllables": "mar·ry",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /æ/ mở rộng miệng: MA-ri; giọng Mỹ một số vùng đọc gần giống “merry”.",
+   "Nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "cưới, kết hôn với",
+    "definition": "Trở thành vợ hoặc chồng của ai.",
+    "pattern": "marry sb (không có “with”)",
+    "examples": [
+     {
+      "en": "Will you marry me?",
+      "vi": "Em đồng ý lấy anh nhé?"
+     },
+     {
+      "en": "She married her classmate.",
+      "vi": "Cô ấy lấy bạn cùng lớp."
+     },
+     {
+      "en": "They married young.",
+      "vi": "Họ cưới khi còn trẻ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "married"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "married"
+   },
+   {
+    "label": "V-ing",
+    "form": "marrying"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "marries"
+   },
+   {
+    "label": "Danh từ",
+    "form": "marriage",
+    "ipa": "/ˈmærɪdʒ/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "marry young",
+    "vi": "cưới sớm",
+    "example": "My grandparents married young."
+   },
+   {
+    "en": "ask someone to marry you",
+    "vi": "cầu hôn ai",
+    "example": "He asked her to marry him."
+   }
+  ],
+  "usage_notes": [
+   "“Marry” đi thẳng với tân ngữ: “marry someone”, không nói “marry with someone”.",
+   "Trong giao tiếp hằng ngày, “get married (to)” phổ biến hơn “marry”."
+  ],
+  "synonyms": [
+   "wed"
+  ],
+  "antonyms": [
+   "divorce"
+  ],
+  "related": [
+   "married",
+   "marriage",
+   "wedding"
+  ]
+ },
+ "meet": {
+  "ipa": {
+   "uk": "/miːt/",
+   "us": "/miːt/"
+  },
+  "syllables": "meet",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài: MEET; phân biệt với “meat” (thịt, đọc giống hệt) và “mitt” /mɪt/.",
+   "Âm /t/ cuối nhẹ nhưng có."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "gặp",
+    "definition": "Gặp ai, tình cờ hoặc có hẹn trước.",
+    "examples": [
+     {
+      "en": "Let's meet at the café at three.",
+      "vi": "Ba giờ gặp nhau ở quán cà phê nhé."
+     },
+     {
+      "en": "I met my old teacher at the market.",
+      "vi": "Tôi gặp lại cô giáo cũ ở chợ."
+     },
+     {
+      "en": "Where shall we meet?",
+      "vi": "Chúng ta gặp nhau ở đâu?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm quen, gặp lần đầu",
+    "definition": "Gặp và quen biết ai lần đầu.",
+    "examples": [
+     {
+      "en": "Nice to meet you.",
+      "vi": "Rất vui được gặp bạn."
+     },
+     {
+      "en": "I met my wife in Da Lat.",
+      "vi": "Tôi quen vợ tôi ở Đà Lạt."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đáp ứng",
+    "definition": "Đạt được yêu cầu, nhu cầu.",
+    "examples": [
+     {
+      "en": "This flat meets our needs.",
+      "vi": "Căn hộ này đáp ứng nhu cầu của chúng tôi."
+     },
+     {
+      "en": "We must meet the deadline.",
+      "vi": "Chúng ta phải kịp hạn chót."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "met",
+    "ipa": "/met/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "met",
+    "ipa": "/met/"
+   },
+   {
+    "label": "V-ing",
+    "form": "meeting"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "meets"
+   },
+   {
+    "label": "Danh từ",
+    "form": "meeting (cuộc họp)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "meet up",
+    "vi": "gặp mặt (bạn bè)",
+    "example": "Let's meet up this weekend."
+   },
+   {
+    "en": "meet someone for the first time",
+    "vi": "gặp ai lần đầu",
+    "example": "I met her for the first time in 2020."
+   },
+   {
+    "en": "meet the deadline",
+    "vi": "kịp hạn chót",
+    "example": "I worked late to meet the deadline."
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “with” khi “meet” nghĩa là gặp ai: “I met Lan”, không nói “I met with Lan” (trừ khi là họp bàn chính thức, kiểu Mỹ).",
+   "Quá khứ bất quy tắc: meet → met → met."
+  ],
+  "confusables": [
+   {
+    "word": "meat",
+    "note": "thịt; phát âm giống “meet”."
+   }
+  ],
+  "related": [
+   "meeting",
+   "see",
+   "visit",
+   "date"
+  ]
+ },
+ "month": {
+  "ipa": {
+   "uk": "/mʌnθ/",
+   "us": "/mʌnθ/"
+  },
+  "syllables": "month",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“o” đọc /ʌ/ như “ă”, cuối là /nθ/: đặt lưỡi giữa răng sau /n/. Đừng đọc “mon” hay “mân”.",
+   "Số nhiều “months” /mʌnθs/ khó đọc; có thể đọc gần như /mʌns/ cho tự nhiên."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng",
+    "definition": "Một trong mười hai phần của một năm.",
+    "examples": [
+     {
+      "en": "There are twelve months in a year.",
+      "vi": "Một năm có mười hai tháng."
+     },
+     {
+      "en": "My birthday is next month.",
+      "vi": "Sinh nhật tôi vào tháng sau."
+     },
+     {
+      "en": "I pay the rent every month.",
+      "vi": "Tôi trả tiền nhà hằng tháng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "(một) tháng",
+    "definition": "Khoảng thời gian khoảng 30 ngày.",
+    "examples": [
+     {
+      "en": "The baby is six months old.",
+      "vi": "Em bé được sáu tháng tuổi."
+     },
+     {
+      "en": "I've worked here for a month.",
+      "vi": "Tôi làm ở đây được một tháng rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "months",
+    "ipa": "/mʌnθs/"
+   },
+   {
+    "label": "Tính từ/Trạng từ",
+    "form": "monthly (hằng tháng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "next month",
+    "vi": "tháng sau",
+    "example": "We're moving next month."
+   },
+   {
+    "en": "last month",
+    "vi": "tháng trước",
+    "example": "I started a new job last month."
+   },
+   {
+    "en": "every month",
+    "vi": "mỗi tháng",
+    "example": "She visits her parents every month."
+   },
+   {
+    "en": "a month ago",
+    "vi": "một tháng trước",
+    "example": "I met him a month ago."
+   }
+  ],
+  "usage_notes": [
+   "Tên tháng viết hoa: January, February…; dùng “in” với tháng: in May.",
+   "Tháng âm lịch: “lunar month”."
+  ],
+  "confusables": [
+   {
+    "word": "mouth",
+    "note": "cái miệng, đọc /maʊθ/."
+   }
+  ],
+  "related": [
+   "year",
+   "week",
+   "day",
+   "calendar"
+  ]
+ },
+ "morning": {
+  "ipa": {
+   "uk": "/ˈmɔːnɪŋ/",
+   "us": "/ˈmɔːrnɪŋ/"
+  },
+  "syllables": "morn·ing",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: MOR-ning. Cuối /ɪŋ/ như “ing”, không đọc “mo-nin”.",
+   "Giọng Mỹ có /r/ sau /ɔː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "buổi sáng",
+    "definition": "Khoảng thời gian từ sáng sớm đến trưa.",
+    "examples": [
+     {
+      "en": "Good morning, everyone!",
+      "vi": "Chào buổi sáng mọi người!"
+     },
+     {
+      "en": "I drink coffee every morning.",
+      "vi": "Sáng nào tôi cũng uống cà phê."
+     },
+     {
+      "en": "The market is busy in the morning.",
+      "vi": "Buổi sáng chợ rất đông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mornings"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "good morning",
+    "vi": "chào buổi sáng",
+    "example": "Good morning, Mr Nam!"
+   },
+   {
+    "en": "in the morning",
+    "vi": "vào buổi sáng",
+    "example": "I study best in the morning."
+   },
+   {
+    "en": "this morning",
+    "vi": "sáng nay",
+    "example": "I saw her this morning."
+   },
+   {
+    "en": "early morning",
+    "vi": "sáng sớm",
+    "example": "We left in the early morning."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “in the morning”, nhưng “on Monday morning” (khi có ngày cụ thể) và “this/tomorrow morning” (không giới từ).",
+   "“Good morning” chỉ dùng để chào, không dùng để tạm biệt buổi sáng."
+  ],
+  "confusables": [
+   {
+    "word": "mourning",
+    "note": "sự để tang; đọc giống morning."
+   }
+  ],
+  "antonyms": [
+   "evening"
+  ],
+  "related": [
+   "afternoon",
+   "evening",
+   "night",
+   "breakfast"
+  ]
+ },
+ "midnight": {
+  "ipa": {
+   "uk": "/ˈmɪdnaɪt/",
+   "us": "/ˈmɪdnaɪt/"
+  },
+  "syllables": "mid·night",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: MID-night. “gh” câm, cuối /t/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nửa đêm",
+    "definition": "12 giờ đêm.",
+    "examples": [
+     {
+      "en": "We stayed up until midnight.",
+      "vi": "Chúng tôi thức đến nửa đêm."
+     },
+     {
+      "en": "Fireworks start at midnight on New Year's Eve.",
+      "vi": "Pháo hoa bắt đầu lúc nửa đêm giao thừa."
+     },
+     {
+      "en": "The shop closes at midnight.",
+      "vi": "Cửa hàng đóng cửa lúc nửa đêm."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at midnight",
+    "vi": "lúc nửa đêm",
+    "example": "The train arrives at midnight."
+   },
+   {
+    "en": "after midnight",
+    "vi": "sau nửa đêm",
+    "example": "Don't call me after midnight."
+   },
+   {
+    "en": "midnight snack",
+    "vi": "bữa ăn khuya",
+    "example": "I had instant noodles as a midnight snack."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “at midnight”, không cần “the”.",
+   "12 giờ trưa là “noon” hoặc “midday”."
+  ],
+  "confusables": [
+   {
+    "word": "noon",
+    "note": "12 giờ trưa."
+   }
+  ],
+  "antonyms": [
+   "noon",
+   "midday"
+  ],
+  "related": [
+   "night",
+   "noon",
+   "o'clock"
+  ]
+ },
+ "monday": {
+  "ipa": {
+   "uk": "/ˈmʌndeɪ/",
+   "us": "/ˈmʌndeɪ/"
+  },
+  "syllables": "Mon·day",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“o” đọc /ʌ/ như “ă”: MĂN-day, không đọc “môn-đây”.",
+   "Âm cuối có thể đọc /deɪ/ hoặc /di/ đều đúng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thứ Hai",
+    "definition": "Ngày sau Chủ nhật và trước thứ Ba.",
+    "examples": [
+     {
+      "en": "I have English on Monday.",
+      "vi": "Thứ Hai tôi có tiết tiếng Anh."
+     },
+     {
+      "en": "The shop is closed on Mondays.",
+      "vi": "Cửa hàng đóng cửa vào các ngày thứ Hai."
+     },
+     {
+      "en": "See you next Monday!",
+      "vi": "Hẹn gặp thứ Hai tuần sau!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Mondays"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "Mon"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on Monday",
+    "vi": "vào thứ Hai",
+    "example": "We have a test on Monday."
+   },
+   {
+    "en": "on Mondays",
+    "vi": "vào các ngày thứ Hai",
+    "example": "I go to the gym on Mondays."
+   },
+   {
+    "en": "Monday morning",
+    "vi": "sáng thứ Hai",
+    "example": "Monday morning is always busy."
+   },
+   {
+    "en": "next Monday",
+    "vi": "thứ Hai tuần sau",
+    "example": "The course starts next Monday."
+   }
+  ],
+  "usage_notes": [
+   "Thứ trong tuần luôn viết hoa chữ cái đầu: Monday.",
+   "Dùng “on”: on Monday; “on Mondays” là mọi thứ Hai.",
+   "Tiếng Việt đếm từ “thứ Hai”, nhưng nhiều lịch tiếng Anh coi Chủ nhật là ngày đầu tuần."
+  ],
+  "confusables": [
+   {
+    "word": "Sunday",
+    "note": "Chủ nhật; cũng có “-day” và âm /ʌ/."
+   }
+  ],
+  "related": [
+   "tuesday",
+   "sunday",
+   "week",
+   "weekend"
+  ]
+ },
+ "march": {
+  "ipa": {
+   "uk": "/mɑːtʃ/",
+   "us": "/mɑːrtʃ/"
+  },
+  "syllables": "March",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ar” đọc /ɑː/ dài, cuối /tʃ/ như “ch”: MAACH. Đừng đọc “mác” mất âm cuối.",
+   "Giọng Mỹ có /r/ uốn lưỡi: /mɑːrtʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng Ba",
+    "definition": "Tháng thứ ba của năm dương lịch.",
+    "examples": [
+     {
+      "en": "Women's Day is on 8th March.",
+      "vi": "Ngày Quốc tế Phụ nữ là ngày 8 tháng Ba."
+     },
+     {
+      "en": "It often drizzles in Hanoi in March.",
+      "vi": "Tháng Ba Hà Nội thường có mưa phùn."
+     },
+     {
+      "en": "I started this job in March.",
+      "vi": "Tôi bắt đầu công việc này vào tháng Ba."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "diễu hành, đi đều",
+    "definition": "Đi bước đều theo hàng, như bộ đội.",
+    "examples": [
+     {
+      "en": "The soldiers marched past.",
+      "vi": "Các chiến sĩ diễu hành đi qua."
+     },
+     {
+      "en": "Students marched in the parade.",
+      "vi": "Học sinh đi diễu hành."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cuộc tuần hành",
+    "definition": "Cuộc đi bộ của nhiều người để ủng hộ hoặc phản đối điều gì.",
+    "examples": [
+     {
+      "en": "Thousands joined the march for the climate.",
+      "vi": "Hàng nghìn người tham gia tuần hành vì khí hậu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "Mar"
+   },
+   {
+    "label": "Quá khứ (động từ)",
+    "form": "marched"
+   },
+   {
+    "label": "Ngôi 3 số ít (động từ)",
+    "form": "marches"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in March",
+    "vi": "vào tháng Ba",
+    "example": "We have exams in March."
+   },
+   {
+    "en": "8th March",
+    "vi": "ngày 8 tháng Ba",
+    "example": "We give flowers to women on 8th March."
+   },
+   {
+    "en": "march past",
+    "vi": "diễu hành qua",
+    "example": "The band marched past the stage."
+   }
+  ],
+  "usage_notes": [
+   "Tháng Ba viết hoa: March; động từ “march” (diễu hành) viết thường.",
+   "Dùng “in March”, nhưng “on 8th March”."
+  ],
+  "confusables": [
+   {
+    "word": "match",
+    "note": "trận đấu; cuối /tʃ/ nhưng nguyên âm ngắn /æ/."
+   }
+  ],
+  "synonyms": [
+   "parade"
+  ],
+  "related": [
+   "february",
+   "april",
+   "month",
+   "spring"
+  ]
+ },
+ "may": {
+  "ipa": {
+   "uk": "/meɪ/",
+   "us": "/meɪ/"
+  },
+  "syllables": "May",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /meɪ/ như “mây”. Đừng đọc “mai” (/maɪ/ là “my”)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng Năm",
+    "definition": "Tháng thứ năm của năm dương lịch.",
+    "examples": [
+     {
+      "en": "Labour Day is on 1st May.",
+      "vi": "Ngày Quốc tế Lao động là 1 tháng Năm."
+     },
+     {
+      "en": "The rainy season starts in May.",
+      "vi": "Mùa mưa bắt đầu vào tháng Năm."
+     },
+     {
+      "en": "We finish school at the end of May.",
+      "vi": "Chúng tôi kết thúc năm học vào cuối tháng Năm."
+     }
+    ]
+   },
+   {
+    "pos": "modal verb",
+    "vi": "có thể; được phép",
+    "definition": "Khi viết thường, “may” là động từ khuyết thiếu chỉ khả năng hoặc xin phép lịch sự.",
+    "pattern": "may + V nguyên mẫu",
+    "examples": [
+     {
+      "en": "May I come in?",
+      "vi": "Em vào được không ạ?"
+     },
+     {
+      "en": "It may rain this afternoon.",
+      "vi": "Chiều nay trời có thể mưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ (động từ khuyết thiếu)",
+    "form": "might",
+    "ipa": "/maɪt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in May",
+    "vi": "vào tháng Năm",
+    "example": "Lychees are ripe in May."
+   },
+   {
+    "en": "1st May",
+    "vi": "ngày 1 tháng Năm",
+    "example": "We have a day off on 1st May."
+   },
+   {
+    "en": "may I",
+    "vi": "cho phép tôi … được không",
+    "example": "May I ask a question?"
+   }
+  ],
+  "usage_notes": [
+   "Tên tháng viết hoa “May”; động từ khuyết thiếu “may” viết thường.",
+   "“May I…?” lịch sự hơn “Can I…?” khi xin phép."
+  ],
+  "confusables": [
+   {
+    "word": "my",
+    "note": "của tôi, đọc /maɪ/."
+   },
+   {
+    "word": "maybe",
+    "note": "có lẽ (trạng từ)."
+   }
+  ],
+  "related": [
+   "april",
+   "june",
+   "month",
+   "summer"
+  ]
+ },
+ "mouth": {
+  "ipa": {
+   "uk": "/maʊθ/",
+   "us": "/maʊθ/"
+  },
+  "syllables": "mouth",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm cuối /θ/: đặt đầu lưỡi giữa hai hàm răng và thổi hơi. Đừng đọc thành “mao-s” hay “mao-t”.",
+   "Nguyên âm đôi /aʊ/ giống “ao” trong tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "miệng",
+    "definition": "Bộ phận trên mặt dùng để ăn và nói.",
+    "examples": [
+     {
+      "en": "Open your mouth, please.",
+      "vi": "Mở miệng ra nào."
+     },
+     {
+      "en": "Don't talk with your mouth full.",
+      "vi": "Đừng vừa nhai vừa nói."
+     },
+     {
+      "en": "Cover your mouth when you cough.",
+      "vi": "Che miệng khi ho."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cửa (sông, hang)",
+    "definition": "Chỗ mở ra hoặc chỗ sông đổ ra biển.",
+    "examples": [
+     {
+      "en": "The town is at the mouth of the river.",
+      "vi": "Thị trấn nằm ở cửa sông."
+     },
+     {
+      "en": "We stopped at the mouth of the cave.",
+      "vi": "Chúng tôi dừng lại ở cửa hang."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mouths",
+    "ipa": "/maʊðz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "open/close your mouth",
+    "vi": "mở/ngậm miệng"
+   },
+   {
+    "en": "with your mouth full",
+    "vi": "miệng đầy thức ăn"
+   },
+   {
+    "en": "word of mouth",
+    "vi": "truyền miệng",
+    "example": "The restaurant became famous by word of mouth."
+   },
+   {
+    "en": "mouth ulcer",
+    "vi": "nhiệt miệng"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều “mouths” đọc /maʊðz/ với âm /ð/ (rung), khác với số ít.",
+   "“Nhiệt miệng” là “mouth ulcer”, một cụm rất hữu ích khi đi khám."
+  ],
+  "related": [
+   "lip",
+   "tongue",
+   "tooth",
+   "face",
+   "eat"
+  ]
+ },
+ "medicine": {
+  "ipa": {
+   "uk": "/ˈmedsn/",
+   "us": "/ˈmedɪsn/"
+  },
+  "syllables": "med·i·cine",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Giọng Anh thường đọc hai âm tiết /ˈmedsn/ (MED-sn), giọng Mỹ ba âm tiết /ˈmedɪsn/ (MED-i-sn).",
+   "Nhấn âm đầu; “-cine” đọc /sn/, không đọc “xin”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuốc",
+    "definition": "Chất dùng để chữa bệnh, thường uống hoặc tiêm.",
+    "examples": [
+     {
+      "en": "Take this medicine after meals.",
+      "vi": "Uống thuốc này sau bữa ăn."
+     },
+     {
+      "en": "Have you taken your medicine today?",
+      "vi": "Hôm nay bạn uống thuốc chưa?"
+     },
+     {
+      "en": "Keep all medicine away from children.",
+      "vi": "Để thuốc xa tầm tay trẻ em."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "y học, ngành y",
+    "definition": "Khoa học nghiên cứu và chữa trị bệnh.",
+    "examples": [
+     {
+      "en": "She wants to study medicine.",
+      "vi": "Cô ấy muốn học ngành y."
+     },
+     {
+      "en": "Traditional medicine is popular in Vietnam.",
+      "vi": "Y học cổ truyền rất phổ biến ở Việt Nam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "medicines"
+   },
+   {
+    "label": "Tính từ",
+    "form": "medical"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take medicine",
+    "vi": "uống thuốc",
+    "example": "Don't forget to take your medicine."
+   },
+   {
+    "en": "cough medicine",
+    "vi": "thuốc ho"
+   },
+   {
+    "en": "traditional/herbal medicine",
+    "vi": "thuốc nam, y học cổ truyền"
+   },
+   {
+    "en": "study medicine",
+    "vi": "học y"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "the best medicine",
+    "vi": "liều thuốc tốt nhất",
+    "example": "Laughter is the best medicine."
+   }
+  ],
+  "usage_notes": [
+   "Uống thuốc là “take medicine”, không nói “drink medicine”.",
+   "“medicine” thường không đếm được (some medicine); “a pill/tablet” là một viên thuốc."
+  ],
+  "confusables": [
+   {
+    "word": "pill",
+    "note": "viên thuốc."
+   },
+   {
+    "word": "drug",
+    "note": "thuốc (dược phẩm) hoặc ma túy, tùy ngữ cảnh."
+   }
+  ],
+  "related": [
+   "pill",
+   "doctor",
+   "pharmacy",
+   "sick",
+   "medical"
+  ]
+ },
+ "meal": {
+  "ipa": {
+   "uk": "/miːl/",
+   "us": "/miːl/"
+  },
+  "syllables": "meal",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài rồi /l/ cuối: MIIL. Đừng bỏ /l/ thành “mi”.",
+   "Đọc giống “mill” sẽ sai nghĩa: “mill” là /mɪl/ ngắn (cối xay)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bữa ăn",
+    "definition": "Thời điểm ăn hoặc lượng thức ăn ăn trong một lần.",
+    "examples": [
+     {
+      "en": "We eat three meals a day.",
+      "vi": "Chúng tôi ăn ba bữa một ngày."
+     },
+     {
+      "en": "Thank you for the lovely meal.",
+      "vi": "Cảm ơn vì bữa ăn tuyệt vời."
+     },
+     {
+      "en": "Take this medicine after meals.",
+      "vi": "Uống thuốc này sau bữa ăn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "meals"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a meal",
+    "vi": "dùng bữa"
+   },
+   {
+    "en": "cook/make a meal",
+    "vi": "nấu một bữa ăn"
+   },
+   {
+    "en": "a family meal",
+    "vi": "bữa cơm gia đình",
+    "example": "We have a family meal every Sunday."
+   },
+   {
+    "en": "main meal",
+    "vi": "bữa chính"
+   },
+   {
+    "en": "skip a meal",
+    "vi": "bỏ bữa"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "make a meal of something",
+    "vi": "làm to chuyện, làm quá lên (Anh)"
+   }
+  ],
+  "usage_notes": [
+   "“meal” đếm được và cần mạo từ: a meal, three meals.",
+   "Trên thực đơn, “set meal” là suất cơm, món theo set."
+  ],
+  "related": [
+   "breakfast",
+   "lunch",
+   "dinner",
+   "food",
+   "snack"
+  ]
+ },
+ "meat": {
+  "ipa": {
+   "uk": "/miːt/",
+   "us": "/miːt/"
+  },
+  "syllables": "meat",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /iː/ dài: MIIT, đọc giống “meet” (gặp).",
+   "Âm /t/ cuối nhẹ; đừng đọc “mít” ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thịt",
+    "definition": "Phần thịt động vật dùng làm thức ăn.",
+    "examples": [
+     {
+      "en": "I don't eat much meat.",
+      "vi": "Tôi không ăn nhiều thịt."
+     },
+     {
+      "en": "This meat is very tender.",
+      "vi": "Thịt này rất mềm."
+     },
+     {
+      "en": "Vegetarians don't eat meat.",
+      "vi": "Người ăn chay không ăn thịt."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "red meat",
+    "vi": "thịt đỏ (bò, lợn…)"
+   },
+   {
+    "en": "raw meat",
+    "vi": "thịt sống"
+   },
+   {
+    "en": "grilled meat",
+    "vi": "thịt nướng",
+    "example": "Bun cha is noodles with grilled meat."
+   },
+   {
+    "en": "minced meat",
+    "vi": "thịt băm"
+   },
+   {
+    "en": "meat and vegetables",
+    "vi": "thịt và rau"
+   }
+  ],
+  "usage_notes": [
+   "“meat” thường không đếm được: some meat, a piece of meat.",
+   "Tên thịt khác tên con vật: beef (bò), pork (lợn), chicken (gà), lamb (cừu)."
+  ],
+  "confusables": [
+   {
+    "word": "meet",
+    "note": "gặp; đọc giống hệt “meat”."
+   }
+  ],
+  "related": [
+   "beef",
+   "pork",
+   "chicken",
+   "fish",
+   "vegetable"
+  ]
+ },
+ "milk": {
+  "ipa": {
+   "uk": "/mɪlk/",
+   "us": "/mɪlk/"
+  },
+  "syllables": "milk",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn rồi cụm /lk/: MILK. Phải có /l/, đừng đọc “mic” hay “miu”.",
+   "Cong lưỡi chạm lợi cho /l/ rồi bật /k/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sữa",
+    "definition": "Chất lỏng màu trắng từ bò, dê… hoặc từ thực vật, dùng để uống.",
+    "examples": [
+     {
+      "en": "I drink a glass of milk every morning.",
+      "vi": "Sáng nào tôi cũng uống một cốc sữa."
+     },
+     {
+      "en": "Do you take milk in your coffee?",
+      "vi": "Bạn có cho sữa vào cà phê không?"
+     },
+     {
+      "en": "Soy milk is popular in Vietnam.",
+      "vi": "Sữa đậu nành phổ biến ở Việt Nam."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "vắt sữa; bòn rút",
+    "definition": "Vắt sữa con vật; hoặc lợi dụng để kiếm lợi.",
+    "examples": [
+     {
+      "en": "The farmer milks the cows at 5 a.m.",
+      "vi": "Người nông dân vắt sữa bò lúc 5 giờ sáng."
+     },
+     {
+      "en": "They milked the situation for money.",
+      "vi": "Họ lợi dụng tình hình để kiếm tiền."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "milked"
+   },
+   {
+    "label": "Tính từ",
+    "form": "milky"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a glass of milk",
+    "vi": "một cốc sữa"
+   },
+   {
+    "en": "fresh milk",
+    "vi": "sữa tươi"
+   },
+   {
+    "en": "condensed milk",
+    "vi": "sữa đặc",
+    "example": "Vietnamese iced coffee uses condensed milk."
+   },
+   {
+    "en": "milk tea",
+    "vi": "trà sữa"
+   },
+   {
+    "en": "soy milk",
+    "vi": "sữa đậu nành"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "There's no use crying over spilt milk.",
+    "vi": "Việc đã rồi, tiếc cũng vô ích."
+   }
+  ],
+  "usage_notes": [
+   "“milk” không đếm được: some milk, a carton of milk.",
+   "Cà phê sữa đá thường gọi “iced milk coffee” hoặc “ca phe sua da”."
+  ],
+  "related": [
+   "cheese",
+   "butter",
+   "cow",
+   "coffee",
+   "milk tea"
+  ]
+ },
+ "mango": {
+  "ipa": {
+   "uk": "/ˈmæŋɡəʊ/",
+   "us": "/ˈmæŋɡoʊ/"
+  },
+  "syllables": "man·go",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: MÆNG-gâu. Âm /ŋɡ/: “ng” rồi bật /ɡ/.",
+   "Âm cuối /əʊ/ hoặc /oʊ/, không đọc “gô” ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xoài, quả xoài",
+    "definition": "Quả nhiệt đới, ruột vàng, ngọt, có hạt to.",
+    "examples": [
+     {
+      "en": "Mangoes are in season in May.",
+      "vi": "Tháng Năm là mùa xoài."
+     },
+     {
+      "en": "Green mango with salt and chilli is a great snack.",
+      "vi": "Xoài xanh chấm muối ớt là món ăn vặt tuyệt vời."
+     },
+     {
+      "en": "Can I have a mango smoothie?",
+      "vi": "Cho tôi một ly sinh tố xoài."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mangoes / mangos"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ripe mango",
+    "vi": "xoài chín"
+   },
+   {
+    "en": "green mango",
+    "vi": "xoài xanh"
+   },
+   {
+    "en": "mango smoothie",
+    "vi": "sinh tố xoài"
+   },
+   {
+    "en": "mango sticky rice",
+    "vi": "xôi xoài"
+   },
+   {
+    "en": "mango tree",
+    "vi": "cây xoài"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều có hai cách viết: mangoes (phổ biến hơn) hoặc mangos.",
+   "Xoài cát Hòa Lộc có thể giới thiệu là “Hoa Loc mango”, nổi tiếng ở miền Tây."
+  ],
+  "related": [
+   "fruit",
+   "banana",
+   "coconut",
+   "papaya",
+   "smoothie"
+  ]
+ },
+ "mushroom": {
+  "ipa": {
+   "uk": "/ˈmʌʃrʊm/",
+   "us": "/ˈmʌʃruːm/"
+  },
+  "syllables": "mush·room",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: MĂSH-rum. Âm /ʃ/ (“sh”) chu môi, không đọc “mút-rum”.",
+   "Giọng Mỹ thường đọc âm sau với /uː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nấm",
+    "definition": "Loại cây không có lá, hình như chiếc ô nhỏ; nhiều loại ăn được.",
+    "examples": [
+     {
+      "en": "I love mushroom soup.",
+      "vi": "Tôi rất thích súp nấm."
+     },
+     {
+      "en": "Some wild mushrooms are poisonous.",
+      "vi": "Một số loại nấm rừng có độc."
+     },
+     {
+      "en": "Vegetarian hotpot has many kinds of mushrooms.",
+      "vi": "Lẩu chay có nhiều loại nấm."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "mọc lên nhanh như nấm",
+    "definition": "Tăng lên hoặc xuất hiện rất nhanh.",
+    "examples": [
+     {
+      "en": "Coffee shops have mushroomed in the city.",
+      "vi": "Quán cà phê mọc lên như nấm trong thành phố."
+     },
+     {
+      "en": "The number of online shops mushroomed during the pandemic.",
+      "vi": "Số cửa hàng trực tuyến tăng vọt trong đại dịch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mushrooms"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "mushroomed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wild mushrooms",
+    "vi": "nấm rừng"
+   },
+   {
+    "en": "button mushroom",
+    "vi": "nấm mỡ"
+   },
+   {
+    "en": "shiitake mushroom",
+    "vi": "nấm hương"
+   },
+   {
+    "en": "mushroom soup",
+    "vi": "súp nấm"
+   },
+   {
+    "en": "enoki mushroom",
+    "vi": "nấm kim châm"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa động từ “mushroom” (mọc lên như nấm) giống hệt thành ngữ tiếng Việt.",
+   "Đếm được: a mushroom, mushrooms."
+  ],
+  "related": [
+   "vegetable",
+   "soup",
+   "onion",
+   "garlic"
+  ]
+ },
+ "mirror": {
+  "ipa": {
+   "uk": "/ˈmɪrə/",
+   "us": "/ˈmɪrɚ/"
+  },
+  "syllables": "mir·ror",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: MI-rơ, âm /ɪ/ ngắn.",
+   "Giọng Mỹ có /r/ cuối; không đọc “mi-ro”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái gương",
+    "definition": "Mặt kính phản chiếu hình ảnh.",
+    "pattern": "look in the mirror",
+    "examples": [
+     {
+      "en": "She looked at herself in the mirror.",
+      "vi": "Cô ấy nhìn mình trong gương."
+     },
+     {
+      "en": "There's a big mirror in the bathroom.",
+      "vi": "Có một tấm gương lớn trong phòng tắm."
+     },
+     {
+      "en": "Check the mirror before you turn.",
+      "vi": "Nhìn gương chiếu hậu trước khi rẽ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "phản ánh, giống như",
+    "definition": "Thể hiện hoặc lặp lại giống hệt điều gì đó.",
+    "examples": [
+     {
+      "en": "The film mirrors life in the countryside.",
+      "vi": "Bộ phim phản ánh cuộc sống ở nông thôn."
+     },
+     {
+      "en": "His words mirrored my feelings.",
+      "vi": "Lời anh ấy nói giống hệt cảm xúc của tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mirrors"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "mirrored"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "look in the mirror",
+    "vi": "soi gương"
+   },
+   {
+    "en": "rear-view mirror",
+    "vi": "gương chiếu hậu (trong xe)"
+   },
+   {
+    "en": "side mirror",
+    "vi": "gương chiếu hậu bên hông xe"
+   },
+   {
+    "en": "full-length mirror",
+    "vi": "gương soi toàn thân"
+   }
+  ],
+  "usage_notes": [
+   "Soi gương là “look in the mirror”, không nói “look at the mirror” khi ý là ngắm mình.",
+   "Gương xe máy, ô tô là “mirror”: rear-view mirror hoặc wing mirror (Anh)."
+  ],
+  "confusables": [
+   {
+    "word": "glass",
+    "note": "kính, thủy tinh (vật liệu)."
+   }
+  ],
+  "related": [
+   "glass",
+   "reflection",
+   "bathroom"
+  ]
+ },
+ "microwave": {
+  "ipa": {
+   "uk": "/ˈmaɪkrəweɪv/",
+   "us": "/ˈmaɪkrəweɪv/"
+  },
+  "syllables": "mi·cro·wave",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: MAI-crơ-uêiv; “micro” đọc /ˈmaɪkrə/, không đọc “mi-crô”.",
+   "Âm /v/ cuối chạm răng vào môi dưới."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lò vi sóng",
+    "definition": "Lò dùng sóng điện từ để hâm nóng hoặc nấu chín nhanh.",
+    "pattern": "in the microwave",
+    "examples": [
+     {
+      "en": "Heat the rice in the microwave.",
+      "vi": "Hâm cơm bằng lò vi sóng."
+     },
+     {
+      "en": "Don't put metal in the microwave.",
+      "vi": "Đừng cho đồ kim loại vào lò vi sóng."
+     },
+     {
+      "en": "Our office has a microwave.",
+      "vi": "Văn phòng chúng tôi có lò vi sóng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "hâm, nấu bằng lò vi sóng",
+    "definition": "Làm nóng thức ăn bằng lò vi sóng.",
+    "examples": [
+     {
+      "en": "Microwave the milk for one minute.",
+      "vi": "Hâm sữa trong lò vi sóng một phút."
+     },
+     {
+      "en": "I microwaved my lunch.",
+      "vi": "Tôi hâm bữa trưa bằng lò vi sóng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "microwaves"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "microwaved"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "microwave oven",
+    "vi": "lò vi sóng"
+   },
+   {
+    "en": "heat in the microwave",
+    "vi": "hâm trong lò vi sóng"
+   },
+   {
+    "en": "microwave popcorn",
+    "vi": "bỏng ngô nổ bằng lò vi sóng"
+   }
+  ],
+  "usage_notes": [
+   "Tên đầy đủ là “microwave oven”, thường gọi tắt “microwave”.",
+   "Văn nói Anh có khi dùng động từ “nuke” (thân mật) để chỉ hâm bằng lò vi sóng."
+  ],
+  "confusables": [
+   {
+    "word": "oven",
+    "note": "lò nướng thường."
+   }
+  ],
+  "related": [
+   "oven",
+   "stove",
+   "kitchen",
+   "heat"
+  ]
+ },
+ "mug": {
+  "ipa": {
+   "uk": "/mʌɡ/",
+   "us": "/mʌɡ/"
+  },
+  "syllables": "mug",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ʌ/ ngắn: MĂG, kết thúc bằng /g/ hữu thanh nhẹ.",
+   "Không đọc “múc” như tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cốc có quai (cốc vại)",
+    "definition": "Cốc to, thành thẳng, có quai, thường không có đĩa lót.",
+    "pattern": "a mug of + N",
+    "examples": [
+     {
+      "en": "I drink coffee from a big mug.",
+      "vi": "Tôi uống cà phê bằng một chiếc cốc to."
+     },
+     {
+      "en": "She gave me a mug for my birthday.",
+      "vi": "Cô ấy tặng tôi một cái cốc vào sinh nhật."
+     },
+     {
+      "en": "This mug has my name on it.",
+      "vi": "Cái cốc này có in tên tôi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cướp giật (trên đường)",
+    "definition": "Tấn công và cướp tài sản của ai ở nơi công cộng.",
+    "pattern": "be mugged",
+    "examples": [
+     {
+      "en": "He was mugged on his way home.",
+      "vi": "Anh ấy bị cướp trên đường về nhà."
+     },
+     {
+      "en": "Two men tried to mug a tourist.",
+      "vi": "Hai gã đàn ông định cướp của một du khách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mugs"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "mugged"
+   },
+   {
+    "label": "Danh từ",
+    "form": "mugger (kẻ cướp), mugging (vụ cướp)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a mug of coffee",
+    "vi": "một cốc cà phê"
+   },
+   {
+    "en": "coffee mug",
+    "vi": "cốc cà phê"
+   },
+   {
+    "en": "travel mug",
+    "vi": "cốc giữ nhiệt mang theo"
+   },
+   {
+    "en": "get mugged",
+    "vi": "bị cướp giật"
+   }
+  ],
+  "usage_notes": [
+   "“mug” to và chắc hơn “cup”, thường không đi kèm đĩa lót.",
+   "Nghĩa “cướp” thường ở dạng bị động: I was mugged."
+  ],
+  "confusables": [
+   {
+    "word": "cup",
+    "note": "tách nhỏ có đĩa lót."
+   },
+   {
+    "word": "mud",
+    "note": "bùn /mʌd/."
+   }
+  ],
+  "related": [
+   "cup",
+   "glass",
+   "coffee",
+   "tea"
+  ]
+ },
+ "make-the-bed": {
+  "ipa": {
+   "uk": "/ˌmeɪk ðə ˈbed/",
+   "us": "/ˌmeɪk ðə ˈbed/"
+  },
+  "syllables": "make the bed",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“the” đọc /ðə/: đặt lưỡi giữa răng, rung; không đọc “đờ” hay “dơ”.",
+   "Trọng âm ở “bed”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "dọn giường, gấp chăn màn",
+    "definition": "Xếp chăn, gối, ga trải giường ngay ngắn sau khi ngủ dậy.",
+    "pattern": "make + my/your/the + bed",
+    "examples": [
+     {
+      "en": "Make your bed before school.",
+      "vi": "Dọn giường trước khi đi học nhé."
+     },
+     {
+      "en": "I make the bed every morning.",
+      "vi": "Sáng nào tôi cũng dọn giường."
+     },
+     {
+      "en": "Who made the bed? It looks so neat.",
+      "vi": "Ai dọn giường vậy? Gọn gàng quá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "made the bed"
+   },
+   {
+    "label": "V-ing",
+    "form": "making the bed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "make your bed",
+    "vi": "dọn giường của con"
+   },
+   {
+    "en": "change the sheets",
+    "vi": "thay ga trải giường"
+   },
+   {
+    "en": "tidy your room",
+    "vi": "dọn phòng",
+    "example": "Make your bed and tidy your room."
+   }
+  ],
+  "usage_notes": [
+   "Dùng động từ “make”, không dùng “clean” hay “fold”: make the bed.",
+   "Có thể đổi “the” thành tính từ sở hữu: make my bed, make your bed."
+  ],
+  "confusables": [
+   {
+    "word": "go to bed",
+    "note": "đi ngủ."
+   },
+   {
+    "word": "do the housework",
+    "note": "làm việc nhà."
+   }
+  ],
+  "related": [
+   "bed",
+   "housework",
+   "pillow",
+   "blanket"
+  ]
+ },
+ "mouse": {
+  "ipa": {
+   "uk": "/maʊs/",
+   "us": "/maʊs/"
+  },
+  "syllables": "mouse",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /aʊ/ + /s/: MAOS, không đọc “mau”.",
+   "Số nhiều “mice” /maɪs/ đổi hẳn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con chuột nhắt, con chuột",
+    "definition": "Con vật gặm nhấm nhỏ, đuôi dài, hay sống trong nhà.",
+    "pattern": "a mouse · mice",
+    "examples": [
+     {
+      "en": "There's a mouse in the kitchen!",
+      "vi": "Có con chuột trong bếp!"
+     },
+     {
+      "en": "The cat caught a mouse.",
+      "vi": "Con mèo bắt được một con chuột."
+     },
+     {
+      "en": "Mice like to eat rice and corn.",
+      "vi": "Chuột thích ăn gạo và ngô."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "con chuột (máy tính)",
+    "definition": "Thiết bị cầm tay để di chuyển con trỏ trên màn hình.",
+    "pattern": "click the mouse",
+    "examples": [
+     {
+      "en": "Click the left mouse button.",
+      "vi": "Nhấn nút chuột trái."
+     },
+     {
+      "en": "My mouse isn't working.",
+      "vi": "Chuột máy tính của tôi không hoạt động."
+     },
+     {
+      "en": "I bought a wireless mouse.",
+      "vi": "Tôi mua một con chuột không dây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mice",
+    "ipa": "/maɪs/"
+   },
+   {
+    "label": "Số nhiều (chuột máy tính, đôi khi)",
+    "form": "mouses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "computer mouse",
+    "vi": "chuột máy tính"
+   },
+   {
+    "en": "wireless mouse",
+    "vi": "chuột không dây"
+   },
+   {
+    "en": "mouse pad",
+    "vi": "bàn di chuột"
+   },
+   {
+    "en": "cat and mouse",
+    "vi": "trò mèo vờn chuột"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều bất quy tắc: one mouse, two mice.",
+   "“mouse” là chuột nhắt nhỏ; chuột cống to là “rat”."
+  ],
+  "confusables": [
+   {
+    "word": "rat",
+    "note": "chuột cống (to hơn)."
+   },
+   {
+    "word": "mouth",
+    "note": "cái miệng /maʊθ/."
+   }
+  ],
+  "related": [
+   "rat",
+   "cat",
+   "keyboard",
+   "computer"
+  ]
+ },
+ "monkey": {
+  "ipa": {
+   "uk": "/ˈmʌŋki/",
+   "us": "/ˈmʌŋki/"
+  },
+  "syllables": "mon·key",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “o” đọc /ʌ/: MĂNG-ki, không đọc “môn-ky”.",
+   "“on” trước /k/ đọc thành /ʌŋ/; trọng âm ở âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con khỉ",
+    "definition": "Con vật có đuôi dài, hay leo trèo cây, sống ở rừng nhiệt đới.",
+    "pattern": "a monkey",
+    "examples": [
+     {
+      "en": "Monkeys live in the trees.",
+      "vi": "Khỉ sống trên cây."
+     },
+     {
+      "en": "Don't feed the monkeys at the zoo.",
+      "vi": "Đừng cho khỉ ăn ở sở thú."
+     },
+     {
+      "en": "We saw monkeys on Monkey Island in Nha Trang.",
+      "vi": "Chúng tôi xem khỉ ở đảo Khỉ, Nha Trang."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đứa nghịch ngợm (thân mật)",
+    "definition": "Cách gọi trìu mến đứa trẻ hay nghịch.",
+    "pattern": "little/cheeky monkey",
+    "examples": [
+     {
+      "en": "Come here, you little monkey!",
+      "vi": "Lại đây, đồ nhóc nghịch ngợm!"
+     },
+     {
+      "en": "My son is a cheeky monkey.",
+      "vi": "Con trai tôi là một đứa láu lỉnh."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nghịch, táy máy (monkey around)",
+    "definition": "Làm trò hoặc nghịch ngợm linh tinh.",
+    "pattern": "monkey around · monkey with + N",
+    "examples": [
+     {
+      "en": "Stop monkeying around and do your homework.",
+      "vi": "Thôi nghịch linh tinh và làm bài đi."
+     },
+     {
+      "en": "Don't monkey with the TV.",
+      "vi": "Đừng táy máy cái tivi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "monkeys"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Year of the Monkey",
+    "vi": "năm Thân (năm con khỉ)"
+   },
+   {
+    "en": "monkey business",
+    "vi": "trò ma mãnh, việc mờ ám",
+    "example": "No monkey business, please!"
+   },
+   {
+    "en": "cheeky monkey",
+    "vi": "đồ láu lỉnh"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều chỉ thêm “s”: monkeys (không đổi y thành ies vì trước y là nguyên âm).",
+   "Khỉ không đuôi cỡ lớn (vượn, tinh tinh, khỉ đột) là “ape”, không phải monkey."
+  ],
+  "confusables": [
+   {
+    "word": "ape",
+    "note": "vượn, khỉ không đuôi."
+   },
+   {
+    "word": "money",
+    "note": "tiền; chính tả gần giống."
+   }
+  ],
+  "related": [
+   "ape",
+   "gorilla",
+   "banana",
+   "zoo"
+  ]
+ },
+ "moon": {
+  "ipa": {
+   "uk": "/muːn/",
+   "us": "/muːn/"
+  },
+  "syllables": "moon",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /uː/ dài: MUUN, kéo dài hơn “mun”.",
+   "Kết thúc bằng /n/, không đọc “muông”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mặt trăng",
+    "definition": "Thiên thể quay quanh Trái Đất, sáng vào ban đêm.",
+    "pattern": "the moon · full moon",
+    "examples": [
+     {
+      "en": "The moon is very bright tonight.",
+      "vi": "Đêm nay trăng rất sáng."
+     },
+     {
+      "en": "Children carry lanterns under the full moon.",
+      "vi": "Trẻ em rước đèn dưới trăng rằm."
+     },
+     {
+      "en": "People landed on the moon in 1969.",
+      "vi": "Con người đặt chân lên mặt trăng năm 1969."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "moons",
+    "ipa": "/muːnz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "full moon",
+    "vi": "trăng tròn, trăng rằm",
+    "example": "The Mid-Autumn Festival is on the full moon."
+   },
+   {
+    "en": "new moon",
+    "vi": "trăng non"
+   },
+   {
+    "en": "moonlight",
+    "vi": "ánh trăng"
+   },
+   {
+    "en": "moon cake",
+    "vi": "bánh trung thu",
+    "example": "We eat moon cakes in autumn."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "over the moon",
+    "vi": "vui sướng tột độ",
+    "example": "She was over the moon about her exam results."
+   },
+   {
+    "en": "once in a blue moon",
+    "vi": "năm thì mười họa",
+    "example": "He visits us once in a blue moon."
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng với “the”: the moon; “moons” dùng cho vệ tinh của hành tinh khác.",
+   "“Over the moon” là thành ngữ rất phổ biến trong tiếng Anh – Anh."
+  ],
+  "confusables": [
+   {
+    "word": "mood",
+    "note": "tâm trạng; âm cuối /d/."
+   }
+  ],
+  "antonyms": [
+   "sun"
+  ],
+  "related": [
+   "star",
+   "sky",
+   "night",
+   "moonlight"
+  ]
+ },
+ "mountain": {
+  "ipa": {
+   "uk": "/ˈmaʊntən/",
+   "us": "/ˈmaʊntn/"
+  },
+  "syllables": "moun·tain",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm âm tiết đầu: MAO-tần. Âm tiết sau rất nhẹ, không đọc “men-tên”.",
+   "Giọng Mỹ “t” thường bị nuốt (tắc thanh hầu): MAON-n."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "núi, ngọn núi",
+    "definition": "Khối đất đá rất cao, cao hơn đồi.",
+    "pattern": "climb a mountain · in the mountains",
+    "examples": [
+     {
+      "en": "Fansipan is the highest mountain in Vietnam.",
+      "vi": "Fansipan là ngọn núi cao nhất Việt Nam."
+     },
+     {
+      "en": "We climbed the mountain on Sunday.",
+      "vi": "Chúng tôi leo núi hôm Chủ nhật."
+     },
+     {
+      "en": "There is snow on the mountains.",
+      "vi": "Trên núi có tuyết."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "một đống, rất nhiều",
+    "definition": "Một lượng rất lớn (văn nói).",
+    "pattern": "a mountain of + N",
+    "examples": [
+     {
+      "en": "I have a mountain of homework.",
+      "vi": "Tôi có cả núi bài tập về nhà."
+     },
+     {
+      "en": "There's a mountain of dishes in the sink.",
+      "vi": "Có cả đống bát đĩa trong bồn rửa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mountains",
+    "ipa": "/ˈmaʊntənz/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "mountainous (nhiều núi)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "climb a mountain",
+    "vi": "leo núi"
+   },
+   {
+    "en": "in the mountains",
+    "vi": "ở vùng núi",
+    "example": "My cousin lives in the mountains of Ha Giang."
+   },
+   {
+    "en": "mountain range",
+    "vi": "dãy núi"
+   },
+   {
+    "en": "mountain top",
+    "vi": "đỉnh núi"
+   },
+   {
+    "en": "mountain bike",
+    "vi": "xe đạp địa hình"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "make a mountain out of a molehill",
+    "vi": "chuyện bé xé ra to",
+    "example": "Stop making a mountain out of a molehill!"
+   }
+  ],
+  "usage_notes": [
+   "“In the mountains” chỉ sống/đi chơi ở vùng núi; “on the mountain” chỉ ở trên một ngọn núi cụ thể.",
+   "Tên núi dùng “Mount” + tên: Mount Everest, Mount Fuji."
+  ],
+  "confusables": [
+   {
+    "word": "hill",
+    "note": "đồi (thấp hơn núi)."
+   },
+   {
+    "word": "fountain",
+    "note": "đài phun nước."
+   }
+  ],
+  "related": [
+   "hill",
+   "valley",
+   "peak",
+   "climb"
+  ]
+ }
+}

@@ -1,0 +1,842 @@
+{
+ "kid": {
+  "ipa": {
+   "uk": "/kɪd/",
+   "us": "/kɪd/"
+  },
+  "syllables": "kid",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn, âm /d/ cuối nhẹ nhưng có; không đọc thành “kít” hay “kịt”.",
+   "Âm /k/ đầu bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đứa trẻ, nhóc",
+    "definition": "Cách nói thân mật cho trẻ con hoặc con cái.",
+    "examples": [
+     {
+      "en": "The kids are playing in the yard.",
+      "vi": "Bọn trẻ đang chơi ngoài sân."
+     },
+     {
+      "en": "How many kids do you have?",
+      "vi": "Anh có mấy cháu?"
+     },
+     {
+      "en": "When I was a kid, I loved kites.",
+      "vi": "Hồi bé tôi rất thích thả diều."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nói đùa",
+    "definition": "Nói điều không thật để trêu ai.",
+    "pattern": "be kidding · kid sb",
+    "examples": [
+     {
+      "en": "Are you kidding?",
+      "vi": "Bạn đùa à?"
+     },
+     {
+      "en": "I'm just kidding!",
+      "vi": "Mình đùa thôi mà!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kids"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "kidded"
+   },
+   {
+    "label": "V-ing",
+    "form": "kidding"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "just kidding",
+    "vi": "đùa thôi",
+    "example": "You failed? Just kidding!"
+   },
+   {
+    "en": "you're kidding",
+    "vi": "đùa à, thật không",
+    "example": "You won? You're kidding!"
+   },
+   {
+    "en": "little kid",
+    "vi": "đứa bé",
+    "example": "He's just a little kid."
+   }
+  ],
+  "usage_notes": [
+   "“Kid” thân mật, dùng trong giao tiếp hằng ngày; văn viết trang trọng nên dùng “child”.",
+   "“No kidding!” có thể nghĩa là “Thật á?” hoặc “Biết rồi, rõ quá rồi”."
+  ],
+  "synonyms": [
+   "child"
+  ],
+  "antonyms": [
+   "adult"
+  ],
+  "related": [
+   "child",
+   "baby",
+   "teenager"
+  ]
+ },
+ "kiss": {
+  "ipa": {
+   "uk": "/kɪs/",
+   "us": "/kɪs/"
+  },
+  "syllables": "kiss",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn, cuối là /s/ rõ: KIS. Đừng kéo dài thành “kít”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái hôn, nụ hôn",
+    "definition": "Hành động chạm môi lên người khác để thể hiện tình cảm.",
+    "examples": [
+     {
+      "en": "Mum gave me a kiss on the cheek.",
+      "vi": "Mẹ hôn lên má tôi."
+     },
+     {
+      "en": "Give Grandma a kiss.",
+      "vi": "Hôn bà một cái nào."
+     },
+     {
+      "en": "He blew her a kiss.",
+      "vi": "Anh ấy gửi cô ấy một nụ hôn gió."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "hôn",
+    "definition": "Chạm môi lên ai hoặc cái gì.",
+    "examples": [
+     {
+      "en": "She kissed her baby goodnight.",
+      "vi": "Cô ấy hôn con chúc ngủ ngon."
+     },
+     {
+      "en": "They kissed at the wedding.",
+      "vi": "Họ hôn nhau trong lễ cưới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kisses",
+    "ipa": "/ˈkɪsɪz/"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "kissed",
+    "ipa": "/kɪst/"
+   },
+   {
+    "label": "V-ing",
+    "form": "kissing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "kisses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "give somebody a kiss",
+    "vi": "hôn ai",
+    "example": "Give me a kiss!"
+   },
+   {
+    "en": "blow a kiss",
+    "vi": "hôn gió",
+    "example": "The little girl blew a kiss."
+   },
+   {
+    "en": "kiss goodbye",
+    "vi": "hôn tạm biệt",
+    "example": "He kissed his wife goodbye."
+   },
+   {
+    "en": "kiss on the cheek",
+    "vi": "hôn lên má",
+    "example": "She gave him a kiss on the cheek."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thêm -es: kisses. Cuối thư thân mật, người Anh hay viết “x” nghĩa là “kiss”."
+  ],
+  "confusables": [
+   {
+    "word": "hug",
+    "note": "ôm."
+   },
+   {
+    "word": "miss",
+    "note": "nhớ; chỉ khác âm đầu."
+   }
+  ],
+  "related": [
+   "hug",
+   "love",
+   "cheek"
+  ]
+ },
+ "knee": {
+  "ipa": {
+   "uk": "/niː/",
+   "us": "/niː/"
+  },
+  "syllables": "knee",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “k” đầu câm: đọc NII, giống hệt “knee” = “nee”.",
+   "Âm /iː/ dài; số nhiều “knees” đọc /niːz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đầu gối",
+    "definition": "Khớp ở giữa chân, chỗ chân gập lại.",
+    "examples": [
+     {
+      "en": "I fell off my bike and hurt my knee.",
+      "vi": "Tôi ngã xe đạp và bị đau đầu gối."
+     },
+     {
+      "en": "Bend your knees when you lift heavy things.",
+      "vi": "Gập gối khi nhấc đồ nặng."
+     },
+     {
+      "en": "The water came up to my knees.",
+      "vi": "Nước ngập đến đầu gối tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "knees",
+    "ipa": "/niːz/"
+   },
+   {
+    "label": "Động từ",
+    "form": "kneel (quỳ)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "knee injury",
+    "vi": "chấn thương đầu gối",
+    "example": "The player has a knee injury."
+   },
+   {
+    "en": "bend your knees",
+    "vi": "gập gối"
+   },
+   {
+    "en": "on your knees",
+    "vi": "quỳ gối",
+    "example": "He got down on his knees."
+   },
+   {
+    "en": "knee-high",
+    "vi": "cao đến đầu gối"
+   }
+  ],
+  "usage_notes": [
+   "Nhớ không đọc chữ “k” trong các từ bắt đầu bằng “kn”: knee, know, knife, knock.",
+   "Quỳ xuống là “kneel (down)”, quá khứ “knelt”."
+  ],
+  "related": [
+   "leg",
+   "foot",
+   "elbow",
+   "kneel"
+  ]
+ },
+ "kind": {
+  "ipa": {
+   "uk": "/kaɪnd/",
+   "us": "/kaɪnd/"
+  },
+  "syllables": "kind",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /aɪ/: KAIND, không đọc “kin” như chữ viết.",
+   "Giữ âm /d/ cuối, nhất là khi đứng trước nguyên âm: kind of → KAIN-đơv."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "loại, kiểu",
+    "definition": "Một nhóm người hoặc vật có đặc điểm giống nhau.",
+    "pattern": "a kind of + N · what kind of + N · all kinds of + N",
+    "examples": [
+     {
+      "en": "What kind of music do you like?",
+      "vi": "Bạn thích thể loại nhạc nào?"
+     },
+     {
+      "en": "This shop sells all kinds of fruit.",
+      "vi": "Cửa hàng này bán đủ loại trái cây."
+     },
+     {
+      "en": "Pho is a kind of noodle soup.",
+      "vi": "Phở là một loại món nước có bánh."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tốt bụng, tử tế",
+    "definition": "Hay quan tâm và giúp đỡ người khác.",
+    "pattern": "be kind to somebody · It's kind of you to…",
+    "examples": [
+     {
+      "en": "She is kind to everyone.",
+      "vi": "Cô ấy tốt với mọi người."
+     },
+     {
+      "en": "That's very kind of you.",
+      "vi": "Bạn thật tốt bụng."
+     },
+     {
+      "en": "A kind stranger helped me find the way.",
+      "vi": "Một người lạ tốt bụng đã giúp tôi tìm đường."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "hơi, kiểu như (kind of)",
+    "definition": "Dùng trong văn nói, nghĩa là “hơi, khá”.",
+    "pattern": "kind of + adj/V",
+    "examples": [
+     {
+      "en": "I'm kind of tired today.",
+      "vi": "Hôm nay tôi hơi mệt."
+     },
+     {
+      "en": "It's kind of strange.",
+      "vi": "Hơi lạ đấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều (loại)",
+    "form": "kinds"
+   },
+   {
+    "label": "So sánh hơn",
+    "form": "kinder"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "kindest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "kindness"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "kindly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "what kind of",
+    "vi": "loại gì",
+    "example": "What kind of phone do you have?"
+   },
+   {
+    "en": "all kinds of",
+    "vi": "đủ các loại"
+   },
+   {
+    "en": "kind to",
+    "vi": "tốt với ai"
+   },
+   {
+    "en": "kind of",
+    "vi": "hơi, kiểu như"
+   },
+   {
+    "en": "It's kind of you",
+    "vi": "Bạn thật tốt"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “loại” (what kind of…) thực ra gặp nhiều hơn nghĩa “tốt bụng”.",
+   "“kind of” trong văn nói thường đọc lướt thành “kinda”.",
+   "Đáp lời cảm ơn trang trọng: “That's very kind of you.”"
+  ],
+  "synonyms": [
+   "type",
+   "sort",
+   "nice",
+   "generous"
+  ],
+  "antonyms": [
+   "unkind",
+   "mean",
+   "cruel"
+  ],
+  "related": [
+   "kindness",
+   "friendly",
+   "helpful"
+  ]
+ },
+ "kitchen": {
+  "ipa": {
+   "uk": "/ˈkɪtʃɪn/",
+   "us": "/ˈkɪtʃɪn/"
+  },
+  "syllables": "kitch·en",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KI-chin. Chữ “t” câm, “tch” đọc /tʃ/.",
+   "Không nhầm với “chicken” /ˈtʃɪkɪn/: kitchen bắt đầu bằng /k/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà bếp, phòng bếp",
+    "definition": "Phòng để nấu ăn và chuẩn bị đồ ăn.",
+    "pattern": "in the kitchen",
+    "examples": [
+     {
+      "en": "Mum is cooking in the kitchen.",
+      "vi": "Mẹ đang nấu ăn trong bếp."
+     },
+     {
+      "en": "Our kitchen is small but clean.",
+      "vi": "Bếp nhà tôi nhỏ nhưng sạch."
+     },
+     {
+      "en": "We often eat in the kitchen.",
+      "vi": "Chúng tôi thường ăn trong bếp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kitchens"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kitchen table",
+    "vi": "bàn bếp"
+   },
+   {
+    "en": "kitchen sink",
+    "vi": "bồn rửa bát"
+   },
+   {
+    "en": "kitchen knife",
+    "vi": "dao làm bếp"
+   },
+   {
+    "en": "in the kitchen",
+    "vi": "trong bếp",
+    "example": "Help me in the kitchen, please."
+   }
+  ],
+  "usage_notes": [
+   "Không nhầm “kitchen” (bếp) với “chicken” (gà): hai từ có âm đầu khác nhau /k/ và /tʃ/.",
+   "Cái bếp để đun nấu là “cooker” (Anh) hoặc “stove” (Mỹ), không phải kitchen."
+  ],
+  "confusables": [
+   {
+    "word": "chicken",
+    "note": "con gà, thịt gà."
+   },
+   {
+    "word": "cooker",
+    "note": "cái bếp (thiết bị nấu)."
+   }
+  ],
+  "related": [
+   "cook",
+   "stove",
+   "oven",
+   "sink",
+   "fridge"
+  ]
+ },
+ "key": {
+  "ipa": {
+   "uk": "/kiː/",
+   "us": "/kiː/"
+  },
+  "syllables": "key",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /kiː/: KII với /iː/ dài; chữ “ey” không đọc “kây”.",
+   "Âm /k/ bật hơi mạnh."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chìa khóa",
+    "definition": "Vật bằng kim loại dùng để mở hoặc khóa ổ khóa.",
+    "pattern": "the key to/for + N",
+    "examples": [
+     {
+      "en": "I can't find my keys.",
+      "vi": "Tôi không tìm thấy chìa khóa."
+     },
+     {
+      "en": "Don't forget your house key.",
+      "vi": "Đừng quên chìa khóa nhà."
+     },
+     {
+      "en": "He left the key in the door.",
+      "vi": "Anh ấy để quên chìa khóa trên cửa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chìa khóa (bí quyết), yếu tố then chốt",
+    "definition": "Điều quan trọng nhất giúp đạt được kết quả.",
+    "pattern": "the key to + N/V-ing",
+    "examples": [
+     {
+      "en": "Practice is the key to success.",
+      "vi": "Luyện tập là chìa khóa thành công."
+     },
+     {
+      "en": "The key is to start early.",
+      "vi": "Điều quan trọng là bắt đầu sớm."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chủ chốt, quan trọng nhất",
+    "definition": "Rất quan trọng, có vai trò chính.",
+    "pattern": "key + N",
+    "examples": [
+     {
+      "en": "She is a key player in the team.",
+      "vi": "Cô ấy là cầu thủ chủ chốt của đội."
+     },
+     {
+      "en": "This is a key question.",
+      "vi": "Đây là câu hỏi then chốt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phím (đàn, bàn phím); đáp án",
+    "definition": "Nút bấm trên bàn phím, đàn; hoặc bảng đáp án.",
+    "pattern": "press a key",
+    "examples": [
+     {
+      "en": "Press any key to continue.",
+      "vi": "Nhấn phím bất kỳ để tiếp tục."
+     },
+     {
+      "en": "Check your answers with the key.",
+      "vi": "Kiểm tra câu trả lời với đáp án."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "keys"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "car keys",
+    "vi": "chìa khóa xe"
+   },
+   {
+    "en": "a bunch of keys",
+    "vi": "một chùm chìa khóa"
+   },
+   {
+    "en": "the key to success",
+    "vi": "chìa khóa thành công"
+   },
+   {
+    "en": "key point",
+    "vi": "điểm mấu chốt"
+   },
+   {
+    "en": "answer key",
+    "vi": "đáp án"
+   }
+  ],
+  "usage_notes": [
+   "“the key to” + danh từ: the key to the door, the key to learning English (to là giới từ, đi với V-ing).",
+   "Ổ khóa là “lock”, chìa khóa là “key”: không dùng lẫn."
+  ],
+  "confusables": [
+   {
+    "word": "lock",
+    "note": "ổ khóa."
+   },
+   {
+    "word": "quay",
+    "note": "bến cảng; đọc giống hệt key /kiː/."
+   }
+  ],
+  "related": [
+   "lock",
+   "door",
+   "keyboard",
+   "password"
+  ]
+ },
+ "knife": {
+  "ipa": {
+   "uk": "/naɪf/",
+   "us": "/naɪf/"
+  },
+  "syllables": "knife",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “k” câm: đọc NAIF, không đọc “k-naif”.",
+   "Số nhiều “knives” đọc /naɪvz/, /f/ thành /v/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con dao",
+    "definition": "Dụng cụ có lưỡi sắc để cắt, thái.",
+    "pattern": "cut + N + with a knife",
+    "examples": [
+     {
+      "en": "Be careful, the knife is sharp.",
+      "vi": "Cẩn thận, dao sắc đấy."
+     },
+     {
+      "en": "Cut the meat with a knife.",
+      "vi": "Cắt thịt bằng dao."
+     },
+     {
+      "en": "Can I have a knife and fork, please?",
+      "vi": "Cho tôi xin dao và nĩa nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "knives",
+    "ipa": "/naɪvz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "knife and fork",
+    "vi": "dao và nĩa"
+   },
+   {
+    "en": "sharp knife",
+    "vi": "dao sắc"
+   },
+   {
+    "en": "kitchen knife",
+    "vi": "dao làm bếp"
+   },
+   {
+    "en": "bread knife",
+    "vi": "dao cắt bánh mì"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều bất quy tắc: knife → knives.",
+   "Thứ tự quen thuộc là “knife and fork”, không nói “fork and knife”."
+  ],
+  "confusables": [
+   {
+    "word": "night",
+    "note": "ban đêm; cũng bắt đầu bằng âm /n/ nhưng chữ k không xuất hiện."
+   }
+  ],
+  "related": [
+   "fork",
+   "spoon",
+   "chopsticks",
+   "cut"
+  ]
+ },
+ "kitten": {
+  "ipa": {
+   "uk": "/ˈkɪtn/",
+   "us": "/ˈkɪtn/"
+  },
+  "syllables": "kit·ten",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KI-tn; âm sau gần như chỉ còn /tn/, không đọc “ki-ten”.",
+   "Không nhầm với “kitchen” /ˈkɪtʃɪn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mèo con",
+    "definition": "Con mèo còn nhỏ.",
+    "pattern": "a kitten",
+    "examples": [
+     {
+      "en": "Our cat had four kittens.",
+      "vi": "Mèo nhà tôi đẻ bốn con mèo con."
+     },
+     {
+      "en": "The kitten is playing with a ball.",
+      "vi": "Chú mèo con đang chơi với quả bóng."
+     },
+     {
+      "en": "Can I hold the kitten?",
+      "vi": "Tôi bế mèo con được không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kittens"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a cute kitten",
+    "vi": "mèo con dễ thương"
+   },
+   {
+    "en": "a newborn kitten",
+    "vi": "mèo con mới đẻ"
+   },
+   {
+    "en": "adopt a kitten",
+    "vi": "nhận nuôi mèo con",
+    "example": "We adopted a kitten from the shelter."
+   }
+  ],
+  "usage_notes": [
+   "Trẻ em hay gọi thân mật là “kitty”.",
+   "Tương tự, chó con là “puppy”."
+  ],
+  "confusables": [
+   {
+    "word": "kitchen",
+    "note": "nhà bếp."
+   },
+   {
+    "word": "mitten",
+    "note": "bao tay; vần giống."
+   }
+  ],
+  "synonyms": [
+   "kitty"
+  ],
+  "related": [
+   "cat",
+   "puppy",
+   "pet"
+  ]
+ },
+ "kangaroo": {
+  "ipa": {
+   "uk": "/ˌkæŋɡəˈruː/",
+   "us": "/ˌkæŋɡəˈruː/"
+  },
+  "syllables": "kan·ga·roo",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở âm tiết cuối: kang-gơ-RUU, khác thói quen nhấn đầu.",
+   "“kan” có âm mũi /ŋ/ nối sang /ɡ/: KENG-gơ, không đọc “can-ga”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuột túi, kangaroo",
+    "definition": "Loài thú ở Úc nhảy bằng hai chân sau khỏe, con cái có túi để nuôi con.",
+    "examples": [
+     {
+      "en": "Kangaroos live in Australia.",
+      "vi": "Chuột túi sống ở Úc."
+     },
+     {
+      "en": "The baby kangaroo sleeps in its mother's pouch.",
+      "vi": "Chuột túi con ngủ trong túi của mẹ."
+     },
+     {
+      "en": "A kangaroo can jump very far.",
+      "vi": "Chuột túi có thể nhảy rất xa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kangaroos",
+    "ipa": "/ˌkæŋɡəˈruːz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "baby kangaroo",
+    "vi": "chuột túi con"
+   },
+   {
+    "en": "kangaroo's pouch",
+    "vi": "túi của chuột túi"
+   }
+  ],
+  "usage_notes": [
+   "Chuột túi con gọi là “joey”.",
+   "Từ này thường gắn với nước Úc (Australia), cùng với koala."
+  ],
+  "confusables": [
+   {
+    "word": "koala",
+    "note": "gấu túi, cũng có túi nhưng sống trên cây."
+   }
+  ],
+  "related": [
+   "koala",
+   "Australia",
+   "pouch",
+   "jump"
+  ]
+ }
+}

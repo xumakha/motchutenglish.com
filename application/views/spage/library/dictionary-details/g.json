@@ -1,0 +1,3510 @@
+{
+ "goodbye": {
+  "ipa": {
+   "uk": "/ɡʊdˈbaɪ/",
+   "us": "/ɡʊdˈbaɪ/"
+  },
+  "syllables": "good·bye",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn vào “bye”: good-BYE. Âm /d/ cuối “good” thường nối nhẹ, gần như mất.",
+   "“Good” có âm /ʊ/ ngắn, không kéo dài thành “gút” hay “guđ”."
+  ],
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "tạm biệt",
+    "definition": "Lời chào khi chia tay hoặc kết thúc cuộc gọi.",
+    "examples": [
+     {
+      "en": "Goodbye, teacher! See you tomorrow.",
+      "vi": "Chào cô, hẹn gặp cô ngày mai!"
+     },
+     {
+      "en": "She waved goodbye from the bus.",
+      "vi": "Cô ấy vẫy tay tạm biệt từ trên xe buýt."
+     },
+     {
+      "en": "Say goodbye to your friends.",
+      "vi": "Chào tạm biệt các bạn đi con."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lời tạm biệt, sự chia tay",
+    "definition": "Hành động hoặc lời nói khi chia tay ai.",
+    "examples": [
+     {
+      "en": "We said our goodbyes at the airport.",
+      "vi": "Chúng tôi chào tạm biệt nhau ở sân bay."
+     },
+     {
+      "en": "It was a sad goodbye.",
+      "vi": "Đó là một cuộc chia tay buồn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "goodbyes"
+   },
+   {
+    "label": "Biến thể",
+    "form": "good-bye / good-by (Mỹ)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "say goodbye",
+    "vi": "nói lời tạm biệt",
+    "example": "I didn't have time to say goodbye."
+   },
+   {
+    "en": "wave goodbye",
+    "vi": "vẫy tay tạm biệt",
+    "example": "The children waved goodbye to their mum."
+   },
+   {
+    "en": "kiss goodbye",
+    "vi": "hôn tạm biệt",
+    "example": "He kissed his wife goodbye."
+   }
+  ],
+  "usage_notes": [
+   "Trong giao tiếp hằng ngày, người bản ngữ hay nói “Bye”, “Bye-bye” hoặc “See you”; “Goodbye” nghe trang trọng hoặc dứt khoát hơn.",
+   "Không nói “Goodbye you”; chỉ cần “Goodbye” hoặc “Goodbye, + tên”."
+  ],
+  "synonyms": [
+   "bye",
+   "farewell"
+  ],
+  "antonyms": [
+   "hello"
+  ],
+  "related": [
+   "see you later",
+   "take care"
+  ]
+ },
+ "good-morning": {
+  "ipa": {
+   "uk": "/ɡʊd ˈmɔːnɪŋ/",
+   "us": "/ɡʊd ˈmɔːrnɪŋ/"
+  },
+  "syllables": "good mor·ning",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn vào “MOR-”. Giọng Mỹ có âm /r/ rõ trong “morning”, giọng Anh thì không.",
+   "Âm cuối /ŋ/ của “-ning” không đọc bật thành /ŋɡ/ hay “ninh”."
+  ],
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "chào buổi sáng",
+    "definition": "Lời chào dùng vào buổi sáng, thường đến khoảng 12 giờ trưa.",
+    "examples": [
+     {
+      "en": "Good morning, class!",
+      "vi": "Chào buổi sáng cả lớp!"
+     },
+     {
+      "en": "Good morning, Grandma. Did you sleep well?",
+      "vi": "Cháu chào bà ạ. Bà ngủ ngon không ạ?"
+     },
+     {
+      "en": "He says good morning to the guard every day.",
+      "vi": "Ngày nào anh ấy cũng chào bác bảo vệ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Chỉ dùng như lời chào khi gặp, không dùng khi chia tay buổi sáng (lúc đó nói “Have a nice day”).",
+   "Thân mật có thể rút gọn thành “Morning!”."
+  ],
+  "related": [
+   "good afternoon",
+   "good evening",
+   "morning",
+   "hello"
+  ]
+ },
+ "good-afternoon": {
+  "ipa": {
+   "uk": "/ɡʊd ˌɑːftəˈnuːn/",
+   "us": "/ɡʊd ˌæftərˈnuːn/"
+  },
+  "syllables": "good af·ter·noon",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm chính rơi vào “-NOON”: af-ter-NOON, âm /uː/ kéo dài.",
+   "Giọng Anh đọc “af-” là /ɑː/, giọng Mỹ là /æ/."
+  ],
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "chào buổi chiều",
+    "definition": "Lời chào dùng từ khoảng 12 giờ trưa đến 6 giờ chiều.",
+    "examples": [
+     {
+      "en": "Good afternoon, Ms Hoa.",
+      "vi": "Chào cô Hoa ạ (buổi chiều)."
+     },
+     {
+      "en": "Good afternoon. How can I help you?",
+      "vi": "Xin chào quý khách. Tôi có thể giúp gì ạ?"
+     },
+     {
+      "en": "Good afternoon, everyone. Please take your seats.",
+      "vi": "Chào mọi người. Xin mời ngồi."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Lời chào khá trang trọng, hay dùng ở trường, công sở, khách sạn.",
+   "Tiếng Việt chỉ nói “chào”, còn tiếng Anh chọn lời chào theo thời điểm trong ngày."
+  ],
+  "related": [
+   "good morning",
+   "good evening",
+   "afternoon"
+  ]
+ },
+ "good-evening": {
+  "ipa": {
+   "uk": "/ɡʊd ˈiːvnɪŋ/",
+   "us": "/ɡʊd ˈiːvnɪŋ/"
+  },
+  "syllables": "good eve·ning",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“Evening” chỉ có hai âm tiết: /ˈiːv.nɪŋ/, không đọc thành ba âm “i-vơ-ninh”.",
+   "Âm /iː/ đầu kéo dài, âm /v/ phải chạm răng trên vào môi dưới."
+  ],
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "chào buổi tối",
+    "definition": "Lời chào khi gặp ai vào buổi tối, thường sau 6 giờ.",
+    "examples": [
+     {
+      "en": "Good evening, ladies and gentlemen.",
+      "vi": "Xin chào quý vị."
+     },
+     {
+      "en": "Good evening. Do you have a reservation?",
+      "vi": "Chào anh chị. Anh chị đã đặt bàn chưa ạ?"
+     },
+     {
+      "en": "Good evening, Uncle Tuan.",
+      "vi": "Cháu chào chú Tuấn ạ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "“Good evening” là lời chào khi gặp; khi chia tay hoặc đi ngủ thì nói “Good night”.",
+   "Hay dùng trong tình huống trang trọng như nhà hàng, bản tin, sự kiện."
+  ],
+  "confusables": [
+   {
+    "word": "good night",
+    "note": "chúc ngủ ngon, chào khi chia tay buổi tối."
+   }
+  ],
+  "related": [
+   "good night",
+   "good afternoon",
+   "evening"
+  ]
+ },
+ "good-night": {
+  "ipa": {
+   "uk": "/ɡʊd ˈnaɪt/",
+   "us": "/ɡʊd ˈnaɪt/"
+  },
+  "syllables": "good night",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn vào “NIGHT”; âm /t/ cuối nhẹ nhưng không bỏ hẳn.",
+   "“Good” và “night” nối liền, âm /d/ thường gần như nuốt mất."
+  ],
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "chúc ngủ ngon",
+    "definition": "Lời chúc trước khi đi ngủ.",
+    "examples": [
+     {
+      "en": "Good night, Mum. Sleep well.",
+      "vi": "Con chúc mẹ ngủ ngon."
+     },
+     {
+      "en": "Say good night to Grandpa.",
+      "vi": "Chúc ông ngủ ngon đi con."
+     },
+     {
+      "en": "Good night and sweet dreams!",
+      "vi": "Ngủ ngon và mơ đẹp nhé!"
+     }
+    ]
+   },
+   {
+    "pos": "exclamation",
+    "vi": "chào tạm biệt (buổi tối)",
+    "definition": "Lời chào khi chia tay ai vào buổi tối muộn.",
+    "examples": [
+     {
+      "en": "Good night, see you tomorrow.",
+      "vi": "Chào nhé, mai gặp."
+     },
+     {
+      "en": "Thanks for dinner. Good night!",
+      "vi": "Cảm ơn bữa tối. Chào mọi người nhé!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Biến thể",
+    "form": "goodnight"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kiss someone good night",
+    "vi": "hôn chúc ngủ ngon",
+    "example": "She kissed her son good night."
+   },
+   {
+    "en": "say good night",
+    "vi": "chúc ngủ ngon, chào trước khi ngủ",
+    "example": "Go and say good night to Dad."
+   }
+  ],
+  "usage_notes": [
+   "“Good night” không phải lời chào khi gặp nhau buổi tối; khi gặp thì dùng “Good evening”.",
+   "Có thể viết liền “goodnight”, nhất là khi làm tính từ: “a goodnight kiss”."
+  ],
+  "confusables": [
+   {
+    "word": "good evening",
+    "note": "lời chào khi gặp vào buổi tối."
+   }
+  ],
+  "related": [
+   "sleep well",
+   "sweet dreams",
+   "night"
+  ]
+ },
+ "good-luck": {
+  "ipa": {
+   "uk": "/ˌɡʊd ˈlʌk/",
+   "us": "/ˌɡʊd ˈlʌk/"
+  },
+  "syllables": "good luck",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“Luck” đọc /lʌk/ với âm /ʌ/ ngắn như “lấc”, không đọc thành “lúc” /luːk/ (look).",
+   "Âm /k/ cuối phải dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "chúc may mắn",
+    "definition": "Lời chúc ai thành công khi sắp làm việc gì.",
+    "pattern": "good luck with/on + N",
+    "examples": [
+     {
+      "en": "Good luck with your exam!",
+      "vi": "Chúc bạn thi tốt!"
+     },
+     {
+      "en": "Good luck at your new job.",
+      "vi": "Chúc anh may mắn ở công việc mới."
+     },
+     {
+      "en": "We wished him good luck before the match.",
+      "vi": "Chúng tôi chúc cậu ấy may mắn trước trận đấu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wish someone good luck",
+    "vi": "chúc ai may mắn",
+    "example": "Wish me good luck!"
+   },
+   {
+    "en": "best of luck",
+    "vi": "chúc mọi điều may mắn",
+    "example": "Best of luck in the competition."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “good luck with/on + việc”: “Good luck with your interview.”",
+   "Đáp lại bằng “Thanks!” hoặc “Thank you, I'll need it!”."
+  ],
+  "confusables": [
+   {
+    "word": "look",
+    "note": "nhìn; đọc /lʊk/, dễ nhầm với “luck”."
+   }
+  ],
+  "synonyms": [
+   "best of luck"
+  ],
+  "antonyms": [
+   "bad luck"
+  ],
+  "related": [
+   "luck",
+   "lucky"
+  ]
+ },
+ "get-well-soon": {
+  "ipa": {
+   "uk": "/ˌɡet wel ˈsuːn/",
+   "us": "/ˌɡet wel ˈsuːn/"
+  },
+  "syllables": "get well soon",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn vào “SOON” với âm /uː/ kéo dài.",
+   "Âm /t/ của “get” rất nhẹ trước “well”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "mau khỏe nhé",
+    "definition": "Lời chúc người đang bị ốm sớm khỏi bệnh.",
+    "examples": [
+     {
+      "en": "Get well soon, Lan!",
+      "vi": "Lan mau khỏe nhé!"
+     },
+     {
+      "en": "We made a get-well-soon card for our teacher.",
+      "vi": "Chúng em làm thiệp chúc cô mau khỏe."
+     },
+     {
+      "en": "Sorry you're sick. Get well soon.",
+      "vi": "Tiếc là bạn bị ốm. Mau khỏe nhé."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get-well card",
+    "vi": "thiệp chúc mau khỏe",
+    "example": "The class sent him a get-well card."
+   }
+  ],
+  "usage_notes": [
+   "Khi đứng trước danh từ thì viết có gạch nối: “a get-well-soon card”.",
+   "Có thể nói thêm “I hope you feel better soon.”"
+  ],
+  "related": [
+   "sick",
+   "ill",
+   "take care",
+   "feel better"
+  ]
+ },
+ "grandfather": {
+  "ipa": {
+   "uk": "/ˈɡrænfɑːðə/",
+   "us": "/ˈɡrænfɑːðər/"
+  },
+  "syllables": "grand·fa·ther",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “d” trong “grand” thường không đọc: GRAN-fah-thə.",
+   "Âm /ð/ trong “-ther”: lưỡi giữa răng và rung; không đọc thành “đơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ông (nội, ngoại)",
+    "definition": "Bố của bố hoặc bố của mẹ.",
+    "examples": [
+     {
+      "en": "My grandfather is eighty years old.",
+      "vi": "Ông tôi tám mươi tuổi."
+     },
+     {
+      "en": "My grandfather on my mother's side lives in Nam Dinh.",
+      "vi": "Ông ngoại tôi sống ở Nam Định."
+     },
+     {
+      "en": "Grandfather tells us old stories.",
+      "vi": "Ông kể cho chúng tôi nghe chuyện ngày xưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "grandfathers"
+   },
+   {
+    "label": "Cách gọi thân mật",
+    "form": "grandpa / granddad"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "great-grandfather",
+    "vi": "ông cố, cụ ông",
+    "example": "My great-grandfather was a farmer."
+   },
+   {
+    "en": "paternal/maternal grandfather",
+    "vi": "ông nội/ông ngoại",
+    "example": "My maternal grandfather was a teacher."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh không phân biệt ông nội và ông ngoại; muốn rõ dùng “on my father's/mother's side” hoặc “paternal/maternal”.",
+   "Khi gọi trực tiếp, trẻ em thường dùng “Grandpa” hoặc “Granddad”."
+  ],
+  "synonyms": [
+   "grandpa",
+   "granddad"
+  ],
+  "antonyms": [
+   "grandmother"
+  ],
+  "related": [
+   "grandparents",
+   "grandmother",
+   "grandson"
+  ]
+ },
+ "grandparents": {
+  "ipa": {
+   "uk": "/ˈɡrænpeərənts/",
+   "us": "/ˈɡrænperənts/"
+  },
+  "syllables": "grand·par·ents",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “d” thường không đọc: GRAN-pair-ənts.",
+   "Cụm âm cuối /nts/ cần đọc đủ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ông bà",
+    "definition": "Bố mẹ của bố hoặc mẹ mình.",
+    "examples": [
+     {
+      "en": "I visit my grandparents every weekend.",
+      "vi": "Cuối tuần nào tôi cũng về thăm ông bà."
+     },
+     {
+      "en": "My grandparents live in the countryside.",
+      "vi": "Ông bà tôi sống ở quê."
+     },
+     {
+      "en": "She was raised by her grandparents.",
+      "vi": "Cô ấy được ông bà nuôi lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "grandparent"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "visit your grandparents",
+    "vi": "thăm ông bà",
+    "example": "We visit our grandparents at Tet."
+   },
+   {
+    "en": "live with your grandparents",
+    "vi": "sống với ông bà",
+    "example": "He lives with his grandparents."
+   }
+  ],
+  "usage_notes": [
+   "Dùng dạng số nhiều “grandparents” để chỉ ông bà nói chung.",
+   "Tiếng Anh không phân biệt ông bà nội hay ngoại."
+  ],
+  "related": [
+   "grandfather",
+   "grandmother",
+   "parents",
+   "grandchildren"
+  ]
+ },
+ "grandpa": {
+  "ipa": {
+   "uk": "/ˈɡrænpɑː/",
+   "us": "/ˈɡrænpɑː/"
+  },
+  "syllables": "grand·pa",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “d” thường không đọc: GRAN-pah.",
+   "Âm cuối /ɑː/ dài, miệng mở rộng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ông (cách gọi thân mật)",
+    "definition": "Cách gọi thân mật của “grandfather”.",
+    "examples": [
+     {
+      "en": "Grandpa, can you help me?",
+      "vi": "Ông ơi, ông giúp cháu với."
+     },
+     {
+      "en": "My grandpa grows vegetables.",
+      "vi": "Ông tôi trồng rau."
+     },
+     {
+      "en": "We had lunch with Grandpa.",
+      "vi": "Chúng tôi ăn trưa với ông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "grandpas"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa khi dùng như tên gọi: “Grandpa is here.”",
+   "Thân mật hơn “grandfather”; trong văn viết trang trọng nên dùng “grandfather”."
+  ],
+  "synonyms": [
+   "grandfather",
+   "granddad"
+  ],
+  "antonyms": [
+   "grandma"
+  ],
+  "related": [
+   "grandma",
+   "grandparents"
+  ]
+ },
+ "guest": {
+  "ipa": {
+   "uk": "/ɡest/",
+   "us": "/ɡest/"
+  },
+  "syllables": "guest",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “u” câm: đọc /ɡest/ giống “guessed”. Cụm /st/ cuối cần rõ.",
+   "Âm /ɡ/ đầu rung, không đọc thành “ghét” cụt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khách",
+    "definition": "Người được mời đến nhà, đám cưới, sự kiện.",
+    "examples": [
+     {
+      "en": "We have guests for dinner tonight.",
+      "vi": "Tối nay nhà có khách ăn cơm."
+     },
+     {
+      "en": "There were 300 guests at the wedding.",
+      "vi": "Đám cưới có 300 khách."
+     },
+     {
+      "en": "Be my guest!",
+      "vi": "Cứ tự nhiên nhé!"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khách (khách sạn)",
+    "definition": "Người ở khách sạn hoặc nhà nghỉ.",
+    "examples": [
+     {
+      "en": "Hotel guests can use the pool for free.",
+      "vi": "Khách của khách sạn được dùng hồ bơi miễn phí."
+     },
+     {
+      "en": "The guest in room 205 needs towels.",
+      "vi": "Khách phòng 205 cần khăn tắm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "guests"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wedding guest",
+    "vi": "khách dự đám cưới",
+    "example": "Wedding guests usually give money in Vietnam."
+   },
+   {
+    "en": "guest room",
+    "vi": "phòng dành cho khách",
+    "example": "You can sleep in the guest room."
+   },
+   {
+    "en": "be my guest",
+    "vi": "xin cứ tự nhiên",
+    "example": "Can I use your phone? Be my guest."
+   },
+   {
+    "en": "special guest",
+    "vi": "khách mời đặc biệt",
+    "example": "Tonight's special guest is a famous singer."
+   }
+  ],
+  "usage_notes": [
+   "Khách mua hàng là “customer”, khách hàng dịch vụ chuyên nghiệp là “client”; “guest” là khách được mời hoặc khách lưu trú.",
+   "“Be my guest” là câu cho phép lịch sự."
+  ],
+  "confusables": [
+   {
+    "word": "guess",
+    "note": "đoán; phát âm gần giống."
+   },
+   {
+    "word": "customer",
+    "note": "khách mua hàng."
+   }
+  ],
+  "synonyms": [
+   "visitor"
+  ],
+  "antonyms": [
+   "host"
+  ],
+  "related": [
+   "host",
+   "visitor",
+   "customer",
+   "invite"
+  ]
+ },
+ "girlfriend": {
+  "ipa": {
+   "uk": "/ˈɡɜːlfrend/",
+   "us": "/ˈɡɝːlfrend/"
+  },
+  "syllables": "girl·friend",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“Girl” đọc /ɡɜːl/ với âm /ɜː/ dài và âm /l/ cuối; không đọc thành “gơn” hay “gơ”.",
+   "Nhấn âm đầu: GIRL-frend."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bạn gái",
+    "definition": "Người con gái mà mình đang hẹn hò, yêu đương.",
+    "examples": [
+     {
+      "en": "His girlfriend lives in Hanoi.",
+      "vi": "Bạn gái anh ấy sống ở Hà Nội."
+     },
+     {
+      "en": "He bought flowers for his girlfriend.",
+      "vi": "Anh ấy mua hoa tặng bạn gái."
+     },
+     {
+      "en": "He wants his parents to meet his girlfriend.",
+      "vi": "Anh ấy muốn bố mẹ gặp bạn gái mình."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bạn gái (bạn thân là nữ)",
+    "definition": "Trong tiếng Anh Mỹ, phụ nữ có thể gọi bạn thân nữ là “girlfriend”.",
+    "examples": [
+     {
+      "en": "I'm going shopping with my girlfriends.",
+      "vi": "Tôi đi mua sắm với hội bạn gái."
+     },
+     {
+      "en": "She went to the beach with her girlfriends.",
+      "vi": "Cô ấy đi biển cùng hội bạn gái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "girlfriends"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ex-girlfriend",
+    "vi": "bạn gái cũ",
+    "example": "He is still friends with his ex-girlfriend."
+   },
+   {
+    "en": "new girlfriend",
+    "vi": "bạn gái mới",
+    "example": "Have you met his new girlfriend?"
+   }
+  ],
+  "usage_notes": [
+   "Khi đàn ông nói “my girlfriend” thì thường là người yêu; bạn nữ bình thường nên nói “a friend”.",
+   "Phụ nữ gọi bạn thân là “girlfriend” khá phổ biến trong tiếng Anh Mỹ."
+  ],
+  "antonyms": [
+   "boyfriend"
+  ],
+  "related": [
+   "boyfriend",
+   "partner",
+   "couple",
+   "date"
+  ]
+ },
+ "grow-up": {
+  "ipa": {
+   "uk": "/ˌɡrəʊ ˈʌp/",
+   "us": "/ˌɡroʊ ˈʌp/"
+  },
+  "syllables": "grow up",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc nối “grow-up” thành /ɡrəʊwʌp/: âm /w/ nhẹ chen giữa hai nguyên âm.",
+   "Nhấn vào “UP”."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "lớn lên",
+    "definition": "Từ trẻ con trở thành người lớn, hoặc trải qua tuổi thơ ở đâu đó.",
+    "examples": [
+     {
+      "en": "I grew up in a small village.",
+      "vi": "Tôi lớn lên ở một ngôi làng nhỏ."
+     },
+     {
+      "en": "What do you want to be when you grow up?",
+      "vi": "Lớn lên con muốn làm gì?"
+     },
+     {
+      "en": "Children grow up so fast.",
+      "vi": "Trẻ con lớn nhanh quá."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "trưởng thành, chín chắn",
+    "definition": "Cư xử như người lớn (hay dùng để nhắc nhở).",
+    "examples": [
+     {
+      "en": "Grow up and stop crying!",
+      "vi": "Lớn rồi, đừng khóc nữa!"
+     },
+     {
+      "en": "He needs to grow up a bit.",
+      "vi": "Cậu ấy cần chín chắn hơn chút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "grew up",
+    "ipa": "/ɡruː ʌp/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "grown up"
+   },
+   {
+    "label": "V-ing",
+    "form": "growing up"
+   },
+   {
+    "label": "Danh từ",
+    "form": "grown-up (người lớn)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "grow up in",
+    "vi": "lớn lên ở",
+    "example": "She grew up in Nha Trang."
+   },
+   {
+    "en": "when I grow up",
+    "vi": "khi tôi lớn lên",
+    "example": "When I grow up, I want to be a pilot."
+   },
+   {
+    "en": "grow up together",
+    "vi": "lớn lên cùng nhau",
+    "example": "We grew up together in the same street."
+   }
+  ],
+  "usage_notes": [
+   "“Grow up” dùng cho người; cây cối, động vật lớn lên thì thường dùng “grow”.",
+   "Quá khứ bất quy tắc: grow → grew → grown."
+  ],
+  "confusables": [
+   {
+    "word": "grow",
+    "note": "trồng (cây); lớn lên, tăng lên nói chung."
+   }
+  ],
+  "related": [
+   "grown-up",
+   "adult",
+   "childhood",
+   "raise"
+  ]
+ },
+ "go": {
+  "ipa": {
+   "uk": "/ɡəʊ/",
+   "us": "/ɡoʊ/"
+  },
+  "syllables": "go",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /əʊ/ (Anh) hoặc /oʊ/ (Mỹ): trượt từ “ơ” sang “u”, không đọc thành “gô” cụt.",
+   "“Goes” đọc /ɡəʊz/ với âm /z/ cuối; “gone” đọc /ɡɒn/ (Anh), /ɡɔːn/ (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đi",
+    "definition": "Di chuyển từ nơi này đến nơi khác.",
+    "pattern": "go to + nơi chốn · go home · go + V-ing",
+    "examples": [
+     {
+      "en": "I go to school by bike.",
+      "vi": "Tôi đi học bằng xe đạp."
+     },
+     {
+      "en": "Let's go to the beach this weekend.",
+      "vi": "Cuối tuần này đi biển nhé."
+     },
+     {
+      "en": "Where did you go yesterday?",
+      "vi": "Hôm qua bạn đi đâu?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đi làm gì (go + V-ing)",
+    "definition": "Đi để làm một hoạt động, thường là giải trí.",
+    "examples": [
+     {
+      "en": "We go swimming every Sunday.",
+      "vi": "Chủ nhật nào chúng tôi cũng đi bơi."
+     },
+     {
+      "en": "Let's go shopping at Ben Thanh Market.",
+      "vi": "Đi mua sắm ở chợ Bến Thành đi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "trở nên",
+    "definition": "Chuyển sang một trạng thái khác (thường xấu).",
+    "pattern": "go + adj (bad, grey, wrong, crazy)",
+    "examples": [
+     {
+      "en": "The milk has gone bad.",
+      "vi": "Sữa bị hỏng rồi."
+     },
+     {
+      "en": "Her hair is going grey.",
+      "vi": "Tóc bà ấy đang bạc dần."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "went",
+    "ipa": "/went/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "gone",
+    "ipa": "/ɡɒn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "going"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "goes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go home",
+    "vi": "về nhà",
+    "example": "It's late. Let's go home."
+   },
+   {
+    "en": "go to bed",
+    "vi": "đi ngủ",
+    "example": "I go to bed at ten."
+   },
+   {
+    "en": "go out",
+    "vi": "ra ngoài, đi chơi",
+    "example": "Do you want to go out tonight?"
+   },
+   {
+    "en": "go on",
+    "vi": "tiếp tục",
+    "example": "Go on, I'm listening."
+   },
+   {
+    "en": "go wrong",
+    "vi": "trục trặc, hỏng",
+    "example": "Everything went wrong today."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "let's go",
+    "vi": "đi thôi",
+    "example": "Everyone's here. Let's go!"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “to” trước “home”: “go home”, không nói “go to home”.",
+   "“Go + V-ing” cho hoạt động: go fishing, go camping; không nói “go to swim”.",
+   "“Has gone to” là đã đi và chưa về; “has been to” là đã từng đến."
+  ],
+  "antonyms": [
+   "come",
+   "stay"
+  ],
+  "related": [
+   "come",
+   "leave",
+   "travel",
+   "walk"
+  ]
+ },
+ "give": {
+  "ipa": {
+   "uk": "/ɡɪv/",
+   "us": "/ɡɪv/"
+  },
+  "syllables": "give",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn và âm /v/ cuối rõ: GIV, không đọc thành “gai” hay “ghi”.",
+   "Quá khứ “gave” /ɡeɪv/, quá khứ phân từ “given” /ˈɡɪvn/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đưa, cho, tặng",
+    "definition": "Trao cho ai cái gì, tặng ai món quà.",
+    "pattern": "give sb sth · give sth to sb",
+    "examples": [
+     {
+      "en": "Give me the pen, please.",
+      "vi": "Đưa cho tôi cây bút với."
+     },
+     {
+      "en": "My grandma gave me lucky money.",
+      "vi": "Bà cho tôi tiền lì xì."
+     },
+     {
+      "en": "What did you give your mum for her birthday?",
+      "vi": "Bạn tặng mẹ gì nhân sinh nhật?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm, thực hiện (một hành động)",
+    "definition": "Dùng với danh từ chỉ hành động.",
+    "pattern": "give a speech/call/hug/smile",
+    "examples": [
+     {
+      "en": "She gave a speech at the ceremony.",
+      "vi": "Cô ấy phát biểu tại buổi lễ."
+     },
+     {
+      "en": "Give me a call tonight.",
+      "vi": "Tối nay gọi cho tôi nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "gave",
+    "ipa": "/ɡeɪv/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "given",
+    "ipa": "/ˈɡɪvn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "giving"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "gives"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "give up",
+    "vi": "từ bỏ",
+    "example": "Don't give up!"
+   },
+   {
+    "en": "give back",
+    "vi": "trả lại",
+    "example": "Give back my book, please."
+   },
+   {
+    "en": "give someone a hand",
+    "vi": "giúp ai một tay",
+    "example": "Can you give me a hand?"
+   },
+   {
+    "en": "give a present",
+    "vi": "tặng quà",
+    "example": "We give presents at Christmas."
+   },
+   {
+    "en": "give a talk",
+    "vi": "nói chuyện, thuyết trình",
+    "example": "He gave a talk about climate change."
+   }
+  ],
+  "usage_notes": [
+   "Hai cấu trúc tương đương: “give my sister a book” = “give a book to my sister”.",
+   "“Give up” + V-ing: “He gave up smoking.”"
+  ],
+  "antonyms": [
+   "take",
+   "receive"
+  ],
+  "related": [
+   "gift",
+   "present",
+   "offer",
+   "share"
+  ]
+ },
+ "grow": {
+  "ipa": {
+   "uk": "/ɡrəʊ/",
+   "us": "/ɡroʊ/"
+  },
+  "syllables": "grow",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /ɡr/ đọc liền. Âm cuối /əʊ/ (Anh) hay /oʊ/ (Mỹ) là nguyên âm đôi, môi tròn dần; không đọc “grao”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "trồng",
+    "definition": "Gieo và chăm sóc cây để nó lớn.",
+    "examples": [
+     {
+      "en": "My grandpa grows vegetables.",
+      "vi": "Ông tôi trồng rau."
+     },
+     {
+      "en": "Farmers in the Mekong Delta grow rice.",
+      "vi": "Nông dân ở đồng bằng sông Cửu Long trồng lúa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "mọc, lớn lên",
+    "definition": "Cây hoặc người, vật tăng kích thước theo thời gian.",
+    "examples": [
+     {
+      "en": "Children grow very fast.",
+      "vi": "Trẻ con lớn rất nhanh."
+     },
+     {
+      "en": "This tree grows well in the sun.",
+      "vi": "Cây này mọc tốt dưới nắng."
+     },
+     {
+      "en": "I grew up in Hue.",
+      "vi": "Tôi lớn lên ở Huế."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tăng, trở nên",
+    "definition": "Tăng lên về số lượng; dần trở nên (+ tính từ).",
+    "pattern": "grow + tính từ (grow old, grow dark)",
+    "examples": [
+     {
+      "en": "The city is growing quickly.",
+      "vi": "Thành phố đang phát triển nhanh."
+     },
+     {
+      "en": "It's growing dark.",
+      "vi": "Trời đang tối dần."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "grew",
+    "ipa": "/ɡruː/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "grown",
+    "ipa": "/ɡrəʊn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "growing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "grows"
+   },
+   {
+    "label": "Danh từ",
+    "form": "growth (sự phát triển)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "grow up",
+    "vi": "lớn lên, trưởng thành",
+    "example": "What do you want to be when you grow up?"
+   },
+   {
+    "en": "grow vegetables",
+    "vi": "trồng rau",
+    "example": "We grow vegetables in the garden."
+   },
+   {
+    "en": "grow old",
+    "vi": "già đi",
+    "example": "My parents are growing old."
+   },
+   {
+    "en": "grow fast",
+    "vi": "lớn nhanh",
+    "example": "Puppies grow fast."
+   }
+  ],
+  "usage_notes": [
+   "“grow up” chỉ dùng cho người (trưởng thành); cây cối thì chỉ nói “grow”.",
+   "Bất quy tắc: grow → grew → grown."
+  ],
+  "confusables": [
+   {
+    "word": "plant",
+    "note": "trồng (đặt cây giống xuống đất); grow là cả quá trình chăm cho lớn."
+   }
+  ],
+  "synonyms": [
+   "plant",
+   "raise"
+  ],
+  "related": [
+   "plant",
+   "seed",
+   "farm",
+   "growth"
+  ]
+ },
+ "good": {
+  "ipa": {
+   "uk": "/ɡʊd/",
+   "us": "/ɡʊd/"
+  },
+  "syllables": "good",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“oo” ở đây là /ʊ/ ngắn, không phải /uː/ dài: GUD. Âm /d/ cuối nhẹ nhưng phải có."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tốt, hay",
+    "definition": "Có chất lượng cao, đáng hài lòng.",
+    "examples": [
+     {
+      "en": "This is a good book.",
+      "vi": "Đây là một cuốn sách hay."
+     },
+     {
+      "en": "We had a good time in Da Lat.",
+      "vi": "Chúng tôi đã có khoảng thời gian vui ở Đà Lạt."
+     },
+     {
+      "en": "The food here is very good.",
+      "vi": "Đồ ăn ở đây rất ngon."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "giỏi",
+    "definition": "Làm việc gì tốt, có khả năng.",
+    "pattern": "be good at + N/V-ing",
+    "examples": [
+     {
+      "en": "She is good at maths.",
+      "vi": "Cô ấy giỏi toán."
+     },
+     {
+      "en": "He's a good driver.",
+      "vi": "Anh ấy lái xe giỏi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "ngoan, tử tế",
+    "definition": "Cư xử đúng mực, tốt bụng.",
+    "pattern": "be good to somebody",
+    "examples": [
+     {
+      "en": "Be a good boy!",
+      "vi": "Ngoan nào con!"
+     },
+     {
+      "en": "She is good to her parents.",
+      "vi": "Cô ấy rất tốt với bố mẹ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "có lợi",
+    "definition": "Tốt cho sức khỏe hoặc cho ai đó.",
+    "pattern": "be good for + somebody/something",
+    "examples": [
+     {
+      "en": "Vegetables are good for you.",
+      "vi": "Rau tốt cho sức khỏe."
+     },
+     {
+      "en": "Walking is good for your heart.",
+      "vi": "Đi bộ tốt cho tim."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "better",
+    "ipa": "/ˈbetə/"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "best",
+    "ipa": "/best/"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "well"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "good at",
+    "vi": "giỏi về",
+    "example": "I'm not good at singing."
+   },
+   {
+    "en": "good for",
+    "vi": "tốt cho",
+    "example": "Fruit is good for children."
+   },
+   {
+    "en": "good luck",
+    "vi": "chúc may mắn",
+    "example": "Good luck with your exam!"
+   },
+   {
+    "en": "good morning",
+    "vi": "chào buổi sáng",
+    "example": "Good morning, teacher!"
+   }
+  ],
+  "usage_notes": [
+   "“good” là tính từ, “well” là trạng từ: She sings well, không nói “sings good”.",
+   "So sánh bất quy tắc: good → better → best."
+  ],
+  "confusables": [
+   {
+    "word": "well",
+    "note": "trạng từ: tốt, giỏi."
+   },
+   {
+    "word": "goods",
+    "note": "hàng hóa."
+   }
+  ],
+  "synonyms": [
+   "nice",
+   "great",
+   "fine"
+  ],
+  "antonyms": [
+   "bad"
+  ],
+  "related": [
+   "better",
+   "best",
+   "well"
+  ]
+ },
+ "green": {
+  "ipa": {
+   "uk": "/ɡriːn/",
+   "us": "/ɡriːn/"
+  },
+  "syllables": "green",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /ɡr/ đọc liền, “ee” là /iː/ dài: GRIIN. Không đọc “gờ-rin”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu xanh lá",
+    "definition": "Có màu của lá cây, cỏ.",
+    "examples": [
+     {
+      "en": "Rice fields are green in summer.",
+      "vi": "Ruộng lúa xanh mướt vào mùa hè."
+     },
+     {
+      "en": "I have a green bag.",
+      "vi": "Tôi có một cái túi màu xanh lá."
+     },
+     {
+      "en": "The traffic light is green. Go!",
+      "vi": "Đèn xanh rồi. Đi thôi!"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "màu xanh lá",
+    "definition": "Tên của màu này.",
+    "examples": [
+     {
+      "en": "Green is the colour of nature.",
+      "vi": "Xanh lá là màu của thiên nhiên."
+     },
+     {
+      "en": "She is dressed in green.",
+      "vi": "Cô ấy mặc đồ màu xanh lá."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "xanh (thân thiện với môi trường)",
+    "definition": "Bảo vệ môi trường.",
+    "examples": [
+     {
+      "en": "Let's make our city green.",
+      "vi": "Hãy làm cho thành phố của chúng ta xanh hơn."
+     },
+     {
+      "en": "Cycling is a green way to travel.",
+      "vi": "Đạp xe là cách đi lại thân thiện với môi trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "greener"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "greenest"
+   },
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "greens (rau xanh)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "green tea",
+    "vi": "trà xanh",
+    "example": "My grandpa drinks green tea every morning."
+   },
+   {
+    "en": "dark green",
+    "vi": "xanh lá đậm",
+    "example": "The forest is dark green."
+   },
+   {
+    "en": "green light",
+    "vi": "đèn xanh",
+    "example": "Wait for the green light."
+   },
+   {
+    "en": "green vegetables",
+    "vi": "rau xanh",
+    "example": "Eat more green vegetables."
+   }
+  ],
+  "usage_notes": [
+   "“green” cũng là “xanh” của trái cây chưa chín: The mangoes are still green.",
+   "Xanh lá đậm/nhạt: dark green / light green."
+  ],
+  "confusables": [
+   {
+    "word": "blue",
+    "note": "xanh dương (trời, biển)."
+   }
+  ],
+  "related": [
+   "colour",
+   "blue",
+   "leaf",
+   "grass"
+  ]
+ },
+ "grateful": {
+  "ipa": {
+   "uk": "/ˈɡreɪtfl/",
+   "us": "/ˈɡreɪtfl/"
+  },
+  "syllables": "grate·ful",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: GRÂYT-fl. “-ful” đọc rất nhẹ /fl/, không đọc “phun”.",
+   "Âm /t/ trước /f/ thường không bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "biết ơn",
+    "definition": "Cảm thấy cảm kích vì ai đó đã giúp mình.",
+    "pattern": "be grateful to somebody for something",
+    "examples": [
+     {
+      "en": "I'm very grateful for your help.",
+      "vi": "Tôi rất biết ơn sự giúp đỡ của bạn."
+     },
+     {
+      "en": "We are grateful to our teachers.",
+      "vi": "Chúng em biết ơn thầy cô."
+     },
+     {
+      "en": "I'd be grateful if you could reply soon.",
+      "vi": "Tôi rất cảm kích nếu anh có thể trả lời sớm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "gratefully"
+   },
+   {
+    "label": "Danh từ",
+    "form": "gratitude"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "grateful for",
+    "vi": "biết ơn vì điều gì"
+   },
+   {
+    "en": "grateful to",
+    "vi": "biết ơn ai"
+   },
+   {
+    "en": "deeply/truly grateful",
+    "vi": "vô cùng biết ơn"
+   },
+   {
+    "en": "I'd be grateful if…",
+    "vi": "Tôi sẽ rất cảm kích nếu…"
+   }
+  ],
+  "usage_notes": [
+   "Cấu trúc: grateful TO người, FOR việc: I'm grateful to you for your advice.",
+   "“I would be grateful if you could…” là câu lịch sự hay dùng trong email công việc."
+  ],
+  "synonyms": [
+   "thankful",
+   "appreciative"
+  ],
+  "antonyms": [
+   "ungrateful"
+  ],
+  "related": [
+   "thank",
+   "thank you",
+   "gratitude"
+  ]
+ },
+ "garlic": {
+  "ipa": {
+   "uk": "/ˈɡɑːlɪk/",
+   "us": "/ˈɡɑːrlɪk/"
+  },
+  "syllables": "gar·lic",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: GAA-lik. Âm /ɑː/ dài; giọng Mỹ có /r/.",
+   "Âm /k/ cuối rõ; không đọc “ga-lích”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tỏi",
+    "definition": "Củ có nhiều tép, mùi hăng, dùng làm gia vị.",
+    "examples": [
+     {
+      "en": "Fry the garlic until it's golden.",
+      "vi": "Phi tỏi đến khi vàng."
+     },
+     {
+      "en": "I love garlic bread.",
+      "vi": "Tôi thích bánh mì bơ tỏi."
+     },
+     {
+      "en": "Fish sauce with garlic and chilli is delicious.",
+      "vi": "Nước mắm tỏi ớt rất ngon."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a clove of garlic",
+    "vi": "một tép tỏi",
+    "example": "Crush two cloves of garlic."
+   },
+   {
+    "en": "a bulb of garlic",
+    "vi": "một củ tỏi"
+   },
+   {
+    "en": "garlic bread",
+    "vi": "bánh mì bơ tỏi"
+   },
+   {
+    "en": "crushed/minced garlic",
+    "vi": "tỏi đập/băm"
+   },
+   {
+    "en": "fried garlic",
+    "vi": "tỏi phi"
+   }
+  ],
+  "usage_notes": [
+   "“garlic” không đếm được: some garlic; một tép là “a clove of garlic”.",
+   "Hơi thở có mùi tỏi: garlic breath."
+  ],
+  "related": [
+   "onion",
+   "chilli",
+   "pepper",
+   "ginger"
+  ]
+ },
+ "green-tea": {
+  "ipa": {
+   "uk": "/ˌɡriːn ˈtiː/",
+   "us": "/ˌɡriːn ˈtiː/"
+  },
+  "syllables": "green tea",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Cả hai từ đều có /iː/ dài: grIIn tII.",
+   "Cụm /gr/ đầu: không chèn nguyên âm thành “gơ-rin”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trà xanh, chè xanh",
+    "definition": "Trà làm từ lá chè không lên men, nước màu xanh vàng.",
+    "pattern": "a cup/glass of green tea",
+    "examples": [
+     {
+      "en": "My grandpa drinks green tea every morning.",
+      "vi": "Ông tôi uống chè xanh mỗi sáng."
+     },
+     {
+      "en": "Would you like a cup of green tea?",
+      "vi": "Bạn có muốn một tách trà xanh không?"
+     },
+     {
+      "en": "Thai Nguyen is famous for green tea.",
+      "vi": "Thái Nguyên nổi tiếng với chè xanh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vị trà xanh",
+    "definition": "Hương vị trà xanh trong bánh, kem, đồ uống.",
+    "examples": [
+     {
+      "en": "I'd like a green tea ice cream.",
+      "vi": "Cho tôi một cây kem trà xanh."
+     },
+     {
+      "en": "This green tea cake is not too sweet.",
+      "vi": "Bánh trà xanh này không quá ngọt."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a cup of green tea",
+    "vi": "một tách trà xanh"
+   },
+   {
+    "en": "iced green tea",
+    "vi": "trà xanh đá"
+   },
+   {
+    "en": "green tea leaves",
+    "vi": "lá chè xanh"
+   },
+   {
+    "en": "green tea ice cream",
+    "vi": "kem trà xanh"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được khi nói về đồ uống nói chung; khi gọi món có thể nói “two green teas, please”.",
+   "Trà đá vỉa hè thường gọi là “iced tea”; bột trà xanh Nhật là “matcha”."
+  ],
+  "confusables": [
+   {
+    "word": "black tea",
+    "note": "trà đen (hồng trà)."
+   },
+   {
+    "word": "herbal tea",
+    "note": "trà thảo mộc."
+   }
+  ],
+  "related": [
+   "tea",
+   "black tea",
+   "matcha",
+   "teapot"
+  ]
+ },
+ "ginger": {
+  "ipa": {
+   "uk": "/ˈdʒɪndʒə/",
+   "us": "/ˈdʒɪndʒɚ/"
+  },
+  "syllables": "gin·ger",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Hai chữ “g” đều đọc /dʒ/: GIN-giơ, không đọc “ghin-gơ”.",
+   "Trọng âm ở âm đầu; giọng Mỹ có /r/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gừng",
+    "definition": "Củ có vị cay nóng, dùng nấu ăn, làm mứt hoặc pha trà.",
+    "pattern": "a piece/slice of ginger",
+    "examples": [
+     {
+      "en": "Ginger tea is good when you have a cold.",
+      "vi": "Trà gừng tốt khi bạn bị cảm."
+     },
+     {
+      "en": "Mum cooks fish with ginger.",
+      "vi": "Mẹ kho cá với gừng."
+     },
+     {
+      "en": "We eat candied ginger at Tet.",
+      "vi": "Chúng tôi ăn mứt gừng vào dịp Tết."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(tóc) màu hung đỏ; (mèo) lông vàng cam",
+    "definition": "Có màu cam đỏ, dùng cho tóc hoặc lông động vật.",
+    "examples": [
+     {
+      "en": "She has ginger hair and freckles.",
+      "vi": "Cô ấy có mái tóc màu hung đỏ và tàn nhang."
+     },
+     {
+      "en": "Our ginger cat sleeps all day.",
+      "vi": "Con mèo vàng nhà tôi ngủ cả ngày."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ginger tea",
+    "vi": "trà gừng"
+   },
+   {
+    "en": "fresh ginger",
+    "vi": "gừng tươi"
+   },
+   {
+    "en": "candied ginger",
+    "vi": "mứt gừng"
+   },
+   {
+    "en": "ginger cat",
+    "vi": "mèo lông vàng cam",
+    "example": "A ginger cat is sitting on the wall."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “gừng” không đếm được: some ginger, a piece of ginger.",
+   "Nghĩa màu tóc “ginger” phổ biến ở Anh; Mỹ hay nói “red hair”."
+  ],
+  "confusables": [
+   {
+    "word": "garlic",
+    "note": "tỏi."
+   },
+   {
+    "word": "galangal",
+    "note": "củ riềng; trông giống gừng."
+   }
+  ],
+  "related": [
+   "garlic",
+   "spice",
+   "lemongrass",
+   "turmeric"
+  ]
+ },
+ "garage": {
+  "ipa": {
+   "uk": "/ˈɡærɑːʒ/",
+   "us": "/ɡəˈrɑːʒ/"
+  },
+  "syllables": "ga·rage",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm khác nhau: Anh đọc GA-raaj (trọng âm đầu, cũng hay đọc /ˈɡærɪdʒ/), Mỹ đọc gơ-RAAJ (trọng âm sau).",
+   "Âm cuối /ʒ/ giống “gi” nhẹ, rung; không đọc “ga-ra” cụt như tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà để xe, ga-ra",
+    "definition": "Phòng hoặc nhà nhỏ để đỗ ô tô, xe máy.",
+    "pattern": "in the garage",
+    "examples": [
+     {
+      "en": "Dad parks the car in the garage.",
+      "vi": "Bố đỗ ô tô trong ga-ra."
+     },
+     {
+      "en": "Our bikes are in the garage.",
+      "vi": "Xe đạp của chúng tôi ở trong nhà để xe."
+     },
+     {
+      "en": "The house has a garage for two cars.",
+      "vi": "Ngôi nhà có ga-ra cho hai ô tô."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "xưởng sửa xe, gara ô tô",
+    "definition": "Nơi sửa chữa xe cộ; ở Anh còn là trạm xăng.",
+    "examples": [
+     {
+      "en": "My car is at the garage for repairs.",
+      "vi": "Xe tôi đang ở gara để sửa."
+     },
+     {
+      "en": "Take it to the garage near the market.",
+      "vi": "Mang nó tới tiệm sửa xe gần chợ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "garages"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the garage",
+    "vi": "trong nhà để xe"
+   },
+   {
+    "en": "garage door",
+    "vi": "cửa ga-ra"
+   },
+   {
+    "en": "garage sale",
+    "vi": "bán đồ cũ tại nhà",
+    "example": "They're having a garage sale this weekend."
+   },
+   {
+    "en": "double garage",
+    "vi": "ga-ra hai chỗ"
+   }
+  ],
+  "usage_notes": [
+   "Tiệm sửa xe máy ở Việt Nam thường gọi là “motorbike repair shop”; “garage” hay chỉ nơi sửa ô tô.",
+   "Bãi đỗ xe công cộng là “car park” (Anh) hoặc “parking lot” (Mỹ), không phải garage."
+  ],
+  "confusables": [
+   {
+    "word": "car park",
+    "note": "bãi đỗ xe công cộng."
+   }
+  ],
+  "related": [
+   "car",
+   "parking",
+   "driveway",
+   "mechanic"
+  ]
+ },
+ "gate": {
+  "ipa": {
+   "uk": "/ɡeɪt/",
+   "us": "/ɡeɪt/"
+  },
+  "syllables": "gate",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eɪ/: GHÊIT, không đọc “ghét”.",
+   "Âm /t/ cuối nhẹ; giọng Mỹ hay bật hơi ít hơn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cổng",
+    "definition": "Cửa ở hàng rào hoặc tường bao quanh nhà, trường, công viên.",
+    "pattern": "at the gate",
+    "examples": [
+     {
+      "en": "Please close the gate behind you.",
+      "vi": "Làm ơn đóng cổng sau khi vào."
+     },
+     {
+      "en": "I'll wait for you at the school gate.",
+      "vi": "Mình sẽ đợi bạn ở cổng trường."
+     },
+     {
+      "en": "The gate is locked at night.",
+      "vi": "Cổng được khóa vào ban đêm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cửa ra máy bay",
+    "definition": "Cửa ở sân bay nơi hành khách lên máy bay.",
+    "pattern": "Gate + số",
+    "examples": [
+     {
+      "en": "Our flight leaves from Gate 12.",
+      "vi": "Chuyến bay của chúng ta khởi hành ở cửa 12."
+     },
+     {
+      "en": "Please go to the gate now.",
+      "vi": "Mời quý khách đến cửa ra máy bay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "gates"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "school gate",
+    "vi": "cổng trường"
+   },
+   {
+    "en": "front gate",
+    "vi": "cổng trước"
+   },
+   {
+    "en": "open the gate",
+    "vi": "mở cổng"
+   },
+   {
+    "en": "boarding gate",
+    "vi": "cửa lên máy bay",
+    "example": "The boarding gate closes at 9:40."
+   }
+  ],
+  "usage_notes": [
+   "“gate” là cổng ngoài (ở hàng rào, tường bao); cửa vào trong nhà là “door”.",
+   "Ở sân bay, số cửa viết hoa: Gate 5."
+  ],
+  "confusables": [
+   {
+    "word": "door",
+    "note": "cửa ra vào nhà, phòng."
+   },
+   {
+    "word": "get",
+    "note": "lấy, có /ɡet/; nguyên âm ngắn."
+   }
+  ],
+  "related": [
+   "door",
+   "fence",
+   "wall",
+   "airport"
+  ]
+ },
+ "glass": {
+  "ipa": {
+   "uk": "/ɡlɑːs/",
+   "us": "/ɡlæs/"
+  },
+  "syllables": "glass",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh /ɡlɑːs/ (a dài), giọng Mỹ /ɡlæs/ (miệng mở rộng như “e”).",
+   "Cụm /gl/ đầu đọc liền; số nhiều “glasses” có 2 âm tiết /ˈɡlɑːsɪz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái cốc, cái ly (thủy tinh)",
+    "definition": "Đồ uống nước làm bằng thủy tinh, không có quai.",
+    "pattern": "a glass of + N",
+    "examples": [
+     {
+      "en": "Can I have a glass of water?",
+      "vi": "Cho tôi xin một cốc nước."
+     },
+     {
+      "en": "She drank two glasses of milk.",
+      "vi": "Cô ấy uống hai cốc sữa."
+     },
+     {
+      "en": "Be careful, that glass is full.",
+      "vi": "Cẩn thận, cái ly đó đầy đấy."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thủy tinh, kính",
+    "definition": "Vật liệu cứng, trong suốt, dễ vỡ, dùng làm cửa sổ, chai lọ.",
+    "pattern": "made of glass · a piece of glass",
+    "examples": [
+     {
+      "en": "The table is made of glass.",
+      "vi": "Cái bàn làm bằng kính."
+     },
+     {
+      "en": "Mind the broken glass on the floor.",
+      "vi": "Coi chừng mảnh kính vỡ trên sàn."
+     },
+     {
+      "en": "Glass bottles can be recycled.",
+      "vi": "Chai thủy tinh có thể tái chế."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kính đeo mắt (glasses)",
+    "definition": "Dạng số nhiều “glasses” là kính mắt.",
+    "pattern": "wear glasses",
+    "examples": [
+     {
+      "en": "I can't read without my glasses.",
+      "vi": "Tôi không đọc được nếu không có kính."
+     },
+     {
+      "en": "He wears glasses.",
+      "vi": "Anh ấy đeo kính."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "glasses",
+    "ipa": "/ˈɡlɑːsɪz/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "glassy"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a glass of water",
+    "vi": "một cốc nước"
+   },
+   {
+    "en": "wine glass",
+    "vi": "ly rượu vang"
+   },
+   {
+    "en": "broken glass",
+    "vi": "mảnh kính vỡ"
+   },
+   {
+    "en": "raise a glass",
+    "vi": "nâng ly",
+    "example": "Let's raise a glass to the teacher."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “thủy tinh, kính” là vật liệu, không đếm được: some glass, a piece of glass. Nghĩa “cái cốc” đếm được: two glasses.",
+   "Cốc thủy tinh uống nước là “glass”; tách có quai uống trà nóng là “cup”."
+  ],
+  "confusables": [
+   {
+    "word": "grass",
+    "note": "cỏ /ɡrɑːs/; dễ nhầm do l/r."
+   },
+   {
+    "word": "class",
+    "note": "lớp học."
+   }
+  ],
+  "related": [
+   "cup",
+   "mug",
+   "bottle",
+   "window",
+   "mirror"
+  ]
+ },
+ "glove": {
+  "ipa": {
+   "uk": "/ɡlʌv/",
+   "us": "/ɡlʌv/"
+  },
+  "syllables": "glove",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “o” đọc /ʌ/: GLĂV, không đọc “glốp” hay “gloov”.",
+   "Giữ /v/ cuối hữu thanh, không đổi thành /f/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "găng tay",
+    "definition": "Đồ đeo vào bàn tay, có ngón riêng, để giữ ấm hoặc bảo vệ.",
+    "pattern": "a pair of gloves",
+    "examples": [
+     {
+      "en": "Wear gloves when you ride a motorbike.",
+      "vi": "Đeo găng tay khi đi xe máy."
+     },
+     {
+      "en": "I lost one of my gloves.",
+      "vi": "Tôi làm mất một chiếc găng tay."
+     },
+     {
+      "en": "Doctors wear rubber gloves.",
+      "vi": "Bác sĩ đeo găng tay cao su."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "gloves"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of gloves",
+    "vi": "một đôi găng tay"
+   },
+   {
+    "en": "rubber gloves",
+    "vi": "găng tay cao su"
+   },
+   {
+    "en": "boxing gloves",
+    "vi": "găng đấm bốc"
+   },
+   {
+    "en": "wear gloves",
+    "vi": "đeo găng tay"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "fit like a glove",
+    "vi": "vừa khít như in",
+    "example": "This jacket fits like a glove."
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều “gloves”; một đôi là “a pair of gloves”.",
+   "Găng tay không chia ngón (bao tay) là “mittens”."
+  ],
+  "confusables": [
+   {
+    "word": "love",
+    "note": "tình yêu; vần giống."
+   },
+   {
+    "word": "mitten",
+    "note": "bao tay không chia ngón."
+   }
+  ],
+  "related": [
+   "scarf",
+   "hat",
+   "hand",
+   "mitten"
+  ]
+ },
+ "glasses": {
+  "ipa": {
+   "uk": "/ˈɡlɑːsɪz/",
+   "us": "/ˈɡlæsɪz/"
+  },
+  "syllables": "glass·es",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Hai âm tiết: GLAA-xiz (Anh), GLE-xiz (Mỹ); trọng âm ở âm đầu.",
+   "Âm cuối /ɪz/, không đọc “glát”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kính mắt, mắt kính",
+    "definition": "Hai mắt kính gắn trên gọng, đeo để nhìn rõ hơn.",
+    "pattern": "wear glasses · a pair of glasses",
+    "examples": [
+     {
+      "en": "I need glasses to read.",
+      "vi": "Tôi cần đeo kính để đọc."
+     },
+     {
+      "en": "Where are my glasses?",
+      "vi": "Kính của tôi đâu rồi?"
+     },
+     {
+      "en": "She started wearing glasses at ten.",
+      "vi": "Cô ấy bắt đầu đeo kính từ năm mười tuổi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "những cái cốc thủy tinh",
+    "definition": "Số nhiều của “glass” (cái cốc).",
+    "examples": [
+     {
+      "en": "Put the glasses on the table.",
+      "vi": "Đặt mấy cái cốc lên bàn."
+     },
+     {
+      "en": "We need six glasses for the guests.",
+      "vi": "Chúng ta cần sáu cái cốc cho khách."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear glasses",
+    "vi": "đeo kính"
+   },
+   {
+    "en": "a pair of glasses",
+    "vi": "một cặp kính"
+   },
+   {
+    "en": "reading glasses",
+    "vi": "kính đọc sách"
+   },
+   {
+    "en": "put on your glasses",
+    "vi": "đeo kính vào",
+    "example": "Put on your glasses and read this."
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều với nghĩa kính mắt: My glasses are broken. Đếm bằng “a pair of glasses”.",
+   "Kính áp tròng là “contact lenses”; kính râm là “sunglasses”."
+  ],
+  "confusables": [
+   {
+    "word": "grasses",
+    "note": "các loại cỏ; dễ nhầm l/r."
+   },
+   {
+    "word": "spectacles",
+    "note": "kính mắt (trang trọng)."
+   }
+  ],
+  "synonyms": [
+   "spectacles",
+   "specs"
+  ],
+  "related": [
+   "sunglasses",
+   "contact lenses",
+   "eyes",
+   "optician"
+  ]
+ },
+ "get-dressed": {
+  "ipa": {
+   "uk": "/ˌɡet ˈdrest/",
+   "us": "/ˌɡet ˈdrest/"
+  },
+  "syllables": "get dressed",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“dressed” đọc một âm tiết /drest/ (đuôi -ed đọc /t/), không đọc “đrét-sét”.",
+   "Âm /t/ cuối “get” gần như nuốt: ge-DREST."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "mặc quần áo",
+    "definition": "Mặc quần áo vào người (thường vào buổi sáng hoặc trước khi ra ngoài).",
+    "pattern": "get dressed (for + N)",
+    "examples": [
+     {
+      "en": "I get dressed after breakfast.",
+      "vi": "Tôi mặc quần áo sau bữa sáng."
+     },
+     {
+      "en": "Hurry up and get dressed!",
+      "vi": "Nhanh lên, mặc quần áo vào!"
+     },
+     {
+      "en": "She got dressed quickly and left.",
+      "vi": "Cô ấy mặc đồ nhanh rồi đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "got dressed"
+   },
+   {
+    "label": "V-ing",
+    "form": "getting dressed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get dressed up",
+    "vi": "ăn diện, mặc đẹp",
+    "example": "We got dressed up for the party."
+   },
+   {
+    "en": "get dressed for work",
+    "vi": "mặc đồ đi làm"
+   },
+   {
+    "en": "be dressed in",
+    "vi": "mặc (đồ gì)"
+   }
+  ],
+  "usage_notes": [
+   "“get dressed” không có tân ngữ; muốn nói mặc món gì thì dùng “put on”: put on a shirt.",
+   "“get dressed up” là mặc đẹp hơn bình thường cho dịp đặc biệt."
+  ],
+  "confusables": [
+   {
+    "word": "dress up",
+    "note": "ăn diện, hóa trang."
+   },
+   {
+    "word": "put on",
+    "note": "mặc (một món cụ thể)."
+   }
+  ],
+  "antonyms": [
+   "get undressed"
+  ],
+  "related": [
+   "put on",
+   "wear",
+   "clothes",
+   "get ready"
+  ]
+ },
+ "get-up": {
+  "ipa": {
+   "uk": "/ˌɡet ˈʌp/",
+   "us": "/ˌɡet ˈʌp/"
+  },
+  "syllables": "get up",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nối âm: “get up” đọc “ghe-TĂP”; giọng Mỹ /t/ thành âm vỗ: “ghe-đắp”.",
+   "Trọng âm ở “up”."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "dậy, ra khỏi giường",
+    "definition": "Rời giường sau khi ngủ dậy.",
+    "pattern": "get up at + giờ · get up early",
+    "examples": [
+     {
+      "en": "I get up at half past six.",
+      "vi": "Tôi dậy lúc sáu rưỡi."
+     },
+     {
+      "en": "What time do you get up on Sundays?",
+      "vi": "Chủ nhật bạn dậy lúc mấy giờ?"
+     },
+     {
+      "en": "Grandpa gets up very early.",
+      "vi": "Ông dậy rất sớm."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "đứng dậy",
+    "definition": "Đứng lên từ tư thế ngồi hoặc nằm.",
+    "pattern": "get up from + N",
+    "examples": [
+     {
+      "en": "He got up and opened the door.",
+      "vi": "Anh ấy đứng dậy và mở cửa."
+     },
+     {
+      "en": "Please get up when the teacher comes in.",
+      "vi": "Hãy đứng dậy khi thầy cô bước vào."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bộ đồ, cách ăn mặc (getup)",
+    "definition": "Bộ trang phục khác thường, khi viết liền hoặc có gạch nối.",
+    "examples": [
+     {
+      "en": "Look at his strange get-up!",
+      "vi": "Nhìn bộ đồ kỳ quặc của anh ta kìa!"
+     },
+     {
+      "en": "She wore a funny get-up to the party.",
+      "vi": "Cô ấy mặc một bộ đồ buồn cười đến bữa tiệc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "got up"
+   },
+   {
+    "label": "V-ing",
+    "form": "getting up"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "gets up"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get up early",
+    "vi": "dậy sớm",
+    "example": "I get up early to study."
+   },
+   {
+    "en": "get up late",
+    "vi": "dậy muộn"
+   },
+   {
+    "en": "get up and go",
+    "vi": "năng lượng, sự hăng hái"
+   }
+  ],
+  "usage_notes": [
+   "“wake up” là tỉnh giấc, “get up” là ra khỏi giường: I woke up at six but got up at seven.",
+   "Quá khứ là “got up”; nhân đôi t ở V-ing: getting up."
+  ],
+  "confusables": [
+   {
+    "word": "wake up",
+    "note": "tỉnh giấc."
+   },
+   {
+    "word": "stand up",
+    "note": "đứng lên (từ tư thế ngồi)."
+   }
+  ],
+  "antonyms": [
+   "go to bed",
+   "sit down"
+  ],
+  "related": [
+   "wake up",
+   "morning",
+   "alarm clock"
+  ]
+ },
+ "go-to-school": {
+  "ipa": {
+   "uk": "/ˌɡəʊ tə ˈskuːl/",
+   "us": "/ˌɡoʊ tə ˈskuːl/"
+  },
+  "syllables": "go to school",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“to” đọc nhẹ /tə/; trọng âm ở “school”.",
+   "“school” đọc /skuːl/: S-KUUL, chữ “ch” đọc /k/ và giữ /l/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi học",
+    "definition": "Đến trường để học, hoặc đang là học sinh.",
+    "pattern": "go to school by + phương tiện · go to school on foot",
+    "examples": [
+     {
+      "en": "I go to school by bike.",
+      "vi": "Tôi đi học bằng xe đạp."
+     },
+     {
+      "en": "My little brother goes to school at seven.",
+      "vi": "Em trai tôi đi học lúc bảy giờ."
+     },
+     {
+      "en": "She went to school in Hue.",
+      "vi": "Cô ấy từng đi học ở Huế."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "went to school"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "goes to school"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to school by bus",
+    "vi": "đi học bằng xe buýt"
+   },
+   {
+    "en": "walk to school",
+    "vi": "đi bộ đến trường",
+    "example": "I walk to school every day."
+   },
+   {
+    "en": "start school",
+    "vi": "bắt đầu đi học"
+   },
+   {
+    "en": "after school",
+    "vi": "sau giờ học"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “the” khi nói đi học: go to school. “go to the school” là đến trường vì việc khác (họp phụ huynh, giao hàng…).",
+   "Tương tự: go to bed, go to work, go to church; nhưng go home không có “to”."
+  ],
+  "confusables": [
+   {
+    "word": "go to the school",
+    "note": "đến ngôi trường (không phải để học)."
+   },
+   {
+    "word": "go to work",
+    "note": "đi làm."
+   }
+  ],
+  "antonyms": [
+   "leave school"
+  ],
+  "related": [
+   "school",
+   "student",
+   "go to work",
+   "homework"
+  ]
+ },
+ "go-to-work": {
+  "ipa": {
+   "uk": "/ˌɡəʊ tə ˈwɜːk/",
+   "us": "/ˌɡoʊ tə ˈwɝːk/"
+  },
+  "syllables": "go to work",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“work” đọc /wɜːk/ với âm /ɜː/ dài, khác “walk” /wɔːk/ (đi bộ).",
+   "Trọng âm ở “work”; “to” đọc nhẹ /tə/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi làm",
+    "definition": "Đến nơi làm việc; đi làm hằng ngày.",
+    "pattern": "go to work by + phương tiện",
+    "examples": [
+     {
+      "en": "My mum goes to work at eight.",
+      "vi": "Mẹ tôi đi làm lúc tám giờ."
+     },
+     {
+      "en": "I go to work by motorbike.",
+      "vi": "Tôi đi làm bằng xe máy."
+     },
+     {
+      "en": "He didn't go to work today because he was sick.",
+      "vi": "Hôm nay anh ấy không đi làm vì bị ốm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "went to work"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "goes to work"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to work by bus",
+    "vi": "đi làm bằng xe buýt"
+   },
+   {
+    "en": "on the way to work",
+    "vi": "trên đường đi làm",
+    "example": "I buy banh mi on the way to work."
+   },
+   {
+    "en": "start work",
+    "vi": "bắt đầu làm việc"
+   },
+   {
+    "en": "leave for work",
+    "vi": "rời nhà đi làm"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “the” hay “my”: go to work, không nói “go to the work” hoặc “go to my work”.",
+   "“go to work on something” còn có nghĩa là bắt tay vào làm việc gì."
+  ],
+  "confusables": [
+   {
+    "word": "walk to work",
+    "note": "đi bộ đi làm."
+   },
+   {
+    "word": "go to school",
+    "note": "đi học."
+   }
+  ],
+  "antonyms": [
+   "get home"
+  ],
+  "related": [
+   "work",
+   "office",
+   "go to school",
+   "commute"
+  ]
+ },
+ "get-home": {
+  "ipa": {
+   "uk": "/ˌɡet ˈhəʊm/",
+   "us": "/ˌɡet ˈhoʊm/"
+  },
+  "syllables": "get home",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /t/ cuối “get” nuốt nhẹ trước /h/: ghe-HÂUM.",
+   "“home” có nguyên âm đôi /əʊ/ (Anh), /oʊ/ (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "về đến nhà",
+    "definition": "Đến nhà sau khi đi đâu đó.",
+    "pattern": "get home from + nơi · get home safely",
+    "examples": [
+     {
+      "en": "What time did you get home last night?",
+      "vi": "Tối qua mấy giờ bạn về đến nhà?"
+     },
+     {
+      "en": "Text me when you get home.",
+      "vi": "Về đến nhà thì nhắn tin cho tôi nhé."
+     },
+     {
+      "en": "I usually get home at six.",
+      "vi": "Tôi thường về đến nhà lúc sáu giờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "got home"
+   },
+   {
+    "label": "V-ing",
+    "form": "getting home"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get home late",
+    "vi": "về nhà muộn"
+   },
+   {
+    "en": "get home safely",
+    "vi": "về nhà an toàn",
+    "example": "Did you get home safely?"
+   },
+   {
+    "en": "get home from work",
+    "vi": "đi làm về đến nhà"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “to” trước home: get home, không nói “get to home”. Với nơi khác thì dùng “get to”: get to school.",
+   "“get home” nhấn vào lúc đến nơi; “go home” nhấn vào việc rời đi để về."
+  ],
+  "confusables": [
+   {
+    "word": "go home",
+    "note": "về nhà (lên đường về)."
+   },
+   {
+    "word": "arrive home",
+    "note": "về tới nhà (trang trọng hơn)."
+   }
+  ],
+  "synonyms": [
+   "arrive home"
+  ],
+  "antonyms": [
+   "leave home"
+  ],
+  "related": [
+   "home",
+   "go home",
+   "come back"
+  ]
+ },
+ "go-for-a-walk": {
+  "ipa": {
+   "uk": "/ˌɡəʊ fər ə ˈwɔːk/",
+   "us": "/ˌɡoʊ fɚ ə ˈwɑːk/"
+  },
+  "syllables": "go for a walk",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “l” trong “walk” câm: /wɔːk/ UÔOK; không nhầm với “work” /wɜːk/.",
+   "Nối âm “for a” thành “fơ-rơ” (Anh)."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi dạo",
+    "definition": "Đi bộ thong thả để thư giãn hoặc tập thể dục.",
+    "pattern": "go for a walk in/around + nơi",
+    "examples": [
+     {
+      "en": "Let's go for a walk around the lake.",
+      "vi": "Mình đi dạo quanh hồ đi."
+     },
+     {
+      "en": "We go for a walk after dinner.",
+      "vi": "Chúng tôi đi dạo sau bữa tối."
+     },
+     {
+      "en": "Grandpa goes for a walk every morning.",
+      "vi": "Sáng nào ông cũng đi dạo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "went for a walk"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "goes for a walk"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take a walk",
+    "vi": "đi dạo (Mỹ)"
+   },
+   {
+    "en": "a short walk",
+    "vi": "đi bộ một đoạn ngắn"
+   },
+   {
+    "en": "walk the dog",
+    "vi": "dắt chó đi dạo",
+    "example": "I walk the dog every evening."
+   },
+   {
+    "en": "go for a run",
+    "vi": "đi chạy bộ"
+   }
+  ],
+  "usage_notes": [
+   "Cấu trúc “go for a + danh từ” dùng cho hoạt động thư giãn: go for a walk/run/swim/drive.",
+   "Không nói “go to walk” hay “go walking” với nghĩa đi dạo ngắn (go walking thường là đi bộ đường dài)."
+  ],
+  "confusables": [
+   {
+    "word": "work",
+    "note": "làm việc /wɜːk/."
+   },
+   {
+    "word": "go hiking",
+    "note": "đi bộ đường dài, leo núi."
+   }
+  ],
+  "synonyms": [
+   "take a walk",
+   "go for a stroll"
+  ],
+  "related": [
+   "walk",
+   "park",
+   "exercise",
+   "go out"
+  ]
+ },
+ "go-shopping": {
+  "ipa": {
+   "uk": "/ˌɡəʊ ˈʃɒpɪŋ/",
+   "us": "/ˌɡoʊ ˈʃɑːpɪŋ/"
+  },
+  "syllables": "go shop·ping",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“shopping” trọng âm ở âm đầu: SHO-pinh; âm /ʃ/ đẩy môi ra.",
+   "Âm cuối /ŋ/ không đọc thành “n”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi mua sắm",
+    "definition": "Đi đến cửa hàng, chợ, siêu thị để mua đồ.",
+    "pattern": "go shopping for + N · go shopping at/in + nơi",
+    "examples": [
+     {
+      "en": "Let's go shopping this weekend.",
+      "vi": "Cuối tuần này đi mua sắm đi."
+     },
+     {
+      "en": "My mum goes shopping at the market every morning.",
+      "vi": "Sáng nào mẹ tôi cũng đi chợ."
+     },
+     {
+      "en": "We went shopping for Tet clothes.",
+      "vi": "Chúng tôi đi mua quần áo Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "went shopping"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "goes shopping"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go shopping for clothes",
+    "vi": "đi mua quần áo"
+   },
+   {
+    "en": "go food shopping",
+    "vi": "đi chợ, mua thực phẩm"
+   },
+   {
+    "en": "do the shopping",
+    "vi": "đi chợ (mua đồ dùng hằng ngày)",
+    "example": "I do the shopping on Saturdays."
+   },
+   {
+    "en": "shopping mall",
+    "vi": "trung tâm mua sắm"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “to”: go shopping, không nói “go to shopping”. Cấu trúc này dùng cho nhiều hoạt động: go swimming, go fishing.",
+   "“do the shopping” là mua đồ ăn, đồ dùng hằng ngày; “go shopping” có thể là đi chơi mua sắm."
+  ],
+  "confusables": [
+   {
+    "word": "go to the shop",
+    "note": "ra cửa hàng (một nơi cụ thể)."
+   }
+  ],
+  "related": [
+   "shop",
+   "market",
+   "supermarket",
+   "buy"
+  ]
+ },
+ "go-to-bed": {
+  "ipa": {
+   "uk": "/ˌɡəʊ tə ˈbed/",
+   "us": "/ˌɡoʊ tə ˈbed/"
+  },
+  "syllables": "go to bed",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở “bed”; “to” đọc nhẹ /tə/.",
+   "“bed” có /e/ ngắn và /d/ cuối, phân biệt với “bad”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi ngủ",
+    "definition": "Lên giường để ngủ.",
+    "pattern": "go to bed early/late",
+    "examples": [
+     {
+      "en": "I go to bed at ten o'clock.",
+      "vi": "Tôi đi ngủ lúc mười giờ."
+     },
+     {
+      "en": "It's late. Go to bed!",
+      "vi": "Muộn rồi. Đi ngủ đi!"
+     },
+     {
+      "en": "She went to bed early last night.",
+      "vi": "Tối qua cô ấy đi ngủ sớm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "went to bed"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "goes to bed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to bed early",
+    "vi": "đi ngủ sớm"
+   },
+   {
+    "en": "go to bed late",
+    "vi": "đi ngủ muộn"
+   },
+   {
+    "en": "time for bed",
+    "vi": "đến giờ ngủ",
+    "example": "Come on, kids, it's time for bed."
+   },
+   {
+    "en": "put the kids to bed",
+    "vi": "cho bọn trẻ đi ngủ"
+   }
+  ],
+  "usage_notes": [
+   "Không có “the”: go to bed, không nói “go to the bed”.",
+   "“go to bed” là lên giường; “fall asleep” mới là ngủ thiếp đi; “go to sleep” là bắt đầu ngủ."
+  ],
+  "confusables": [
+   {
+    "word": "go to sleep",
+    "note": "bắt đầu ngủ."
+   },
+   {
+    "word": "fall asleep",
+    "note": "ngủ thiếp đi."
+   }
+  ],
+  "synonyms": [
+   "turn in",
+   "hit the sack"
+  ],
+  "antonyms": [
+   "get up"
+  ],
+  "related": [
+   "bed",
+   "sleep",
+   "fall asleep",
+   "bedtime"
+  ]
+ },
+ "get-ready": {
+  "ipa": {
+   "uk": "/ˌɡet ˈredi/",
+   "us": "/ˌɡet ˈredi/"
+  },
+  "syllables": "get read·y",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ready” đọc /ˈredi/: RE-đi, chữ “ea” đọc /e/ ngắn, không đọc “ri-đi”.",
+   "Âm /t/ cuối “get” nuốt nhẹ trước /r/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "chuẩn bị, sửa soạn",
+    "definition": "Làm các việc cần thiết để sẵn sàng cho việc gì.",
+    "pattern": "get ready for + N · get ready to + V",
+    "examples": [
+     {
+      "en": "Get ready, we're leaving in five minutes.",
+      "vi": "Chuẩn bị đi, năm phút nữa mình đi."
+     },
+     {
+      "en": "I get ready for school at six thirty.",
+      "vi": "Tôi chuẩn bị đi học lúc sáu rưỡi."
+     },
+     {
+      "en": "She's getting ready for the party.",
+      "vi": "Cô ấy đang sửa soạn đi dự tiệc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "got ready"
+   },
+   {
+    "label": "V-ing",
+    "form": "getting ready"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get ready for school",
+    "vi": "chuẩn bị đi học"
+   },
+   {
+    "en": "get ready for bed",
+    "vi": "chuẩn bị đi ngủ"
+   },
+   {
+    "en": "get ready to go",
+    "vi": "chuẩn bị đi",
+    "example": "Get ready to go. The taxi is here."
+   },
+   {
+    "en": "get something ready",
+    "vi": "chuẩn bị sẵn thứ gì"
+   }
+  ],
+  "usage_notes": [
+   "“get ready” nhấn vào quá trình chuẩn bị; “be ready” là đã sẵn sàng: Are you ready?",
+   "Theo sau là “for + danh từ” hoặc “to + động từ”."
+  ],
+  "confusables": [
+   {
+    "word": "prepare",
+    "note": "chuẩn bị (trang trọng hơn)."
+   },
+   {
+    "word": "be ready",
+    "note": "sẵn sàng (trạng thái)."
+   }
+  ],
+  "synonyms": [
+   "prepare"
+  ],
+  "related": [
+   "ready",
+   "prepare",
+   "get dressed"
+  ]
+ },
+ "go-out": {
+  "ipa": {
+   "uk": "/ˌɡəʊ ˈaʊt/",
+   "us": "/ˌɡoʊ ˈaʊt/"
+  },
+  "syllables": "go out",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nối âm: “go out” đọc liền “gâu-WAOT”, trọng âm ở “out”.",
+   "“out” có nguyên âm đôi /aʊ/ và /t/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "ra ngoài, đi chơi",
+    "definition": "Rời nhà để đi chơi, ăn uống, giải trí.",
+    "pattern": "go out for + N · go out to + V",
+    "examples": [
+     {
+      "en": "Let's go out for dinner tonight.",
+      "vi": "Tối nay đi ăn ngoài đi."
+     },
+     {
+      "en": "She goes out with her friends on Saturdays.",
+      "vi": "Thứ bảy cô ấy đi chơi với bạn bè."
+     },
+     {
+      "en": "Don't go out in the rain.",
+      "vi": "Đừng ra ngoài lúc trời mưa."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "hẹn hò (với ai)",
+    "definition": "Có quan hệ yêu đương với ai đó.",
+    "pattern": "go out with somebody",
+    "examples": [
+     {
+      "en": "They've been going out for two years.",
+      "vi": "Họ hẹn hò được hai năm rồi."
+     },
+     {
+      "en": "Will you go out with me?",
+      "vi": "Em có muốn hẹn hò với anh không?"
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "(đèn, lửa) tắt",
+    "definition": "Ngừng cháy hoặc ngừng sáng.",
+    "examples": [
+     {
+      "en": "The lights went out during the storm.",
+      "vi": "Đèn tắt phụt trong cơn bão."
+     },
+     {
+      "en": "The fire went out.",
+      "vi": "Ngọn lửa tắt rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "went out"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "gone out"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "goes out"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go out for dinner",
+    "vi": "đi ăn tối ngoài"
+   },
+   {
+    "en": "go out with friends",
+    "vi": "đi chơi với bạn"
+   },
+   {
+    "en": "go out with somebody",
+    "vi": "hẹn hò với ai"
+   },
+   {
+    "en": "go out at night",
+    "vi": "đi chơi tối"
+   }
+  ],
+  "usage_notes": [
+   "“go out with + người” có thể là đi chơi hoặc hẹn hò, tùy ngữ cảnh.",
+   "Đèn tắt do mất điện: “the lights went out”; tự tắt đèn thì dùng “turn off”."
+  ],
+  "confusables": [
+   {
+    "word": "get out",
+    "note": "ra khỏi (xe, phòng); cút ra."
+   },
+   {
+    "word": "go away",
+    "note": "đi khỏi, đi xa."
+   }
+  ],
+  "antonyms": [
+   "stay in"
+  ],
+  "related": [
+   "go home",
+   "hang out",
+   "date",
+   "party"
+  ]
+ },
+ "ground": {
+  "ipa": {
+   "uk": "/ɡraʊnd/",
+   "us": "/ɡraʊnd/"
+  },
+  "syllables": "ground",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /ɡraʊnd/: GRAO-nd, nguyên âm đôi /aʊ/ như trong “how”.",
+   "Cụm /ɡr/ đầu đọc liền, không chèn “gờ-rao”; giữ /nd/ ở cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mặt đất",
+    "definition": "Bề mặt đất dưới chân.",
+    "pattern": "on the ground · fall to the ground",
+    "examples": [
+     {
+      "en": "The ground is wet after the rain.",
+      "vi": "Mặt đất ướt sau cơn mưa."
+     },
+     {
+      "en": "He sat on the ground under a tree.",
+      "vi": "Anh ấy ngồi bệt xuống đất dưới gốc cây."
+     },
+     {
+      "en": "The apple fell to the ground.",
+      "vi": "Quả táo rơi xuống đất."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sân, bãi (dùng cho mục đích riêng)",
+    "definition": "Khu đất dùng cho thể thao, vui chơi…",
+    "pattern": "football ground · playground",
+    "examples": [
+     {
+      "en": "The football ground is full of fans.",
+      "vi": "Sân bóng chật kín cổ động viên."
+     },
+     {
+      "en": "Children play in the school ground.",
+      "vi": "Trẻ con chơi ở sân trường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lý do, căn cứ",
+    "definition": "Lý do để làm hay tin điều gì (thường số nhiều grounds).",
+    "pattern": "on the grounds of / that",
+    "examples": [
+     {
+      "en": "He left on the grounds of poor health.",
+      "vi": "Ông ấy nghỉ việc vì lý do sức khỏe yếu."
+     },
+     {
+      "en": "There are no grounds for worry.",
+      "vi": "Không có lý do gì để lo lắng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cấm túc; cấm bay",
+    "definition": "Phạt không cho trẻ đi chơi; hoặc không cho máy bay cất cánh.",
+    "examples": [
+     {
+      "en": "My parents grounded me for a week.",
+      "vi": "Bố mẹ cấm túc tôi một tuần."
+     },
+     {
+      "en": "All flights were grounded because of the storm.",
+      "vi": "Mọi chuyến bay bị hoãn vì bão."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "grounds"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "grounded"
+   },
+   {
+    "label": "Ghi chú",
+    "form": "ground cũng là quá khứ của grind (xay)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the ground",
+    "vi": "trên mặt đất"
+   },
+   {
+    "en": "ground floor",
+    "vi": "tầng trệt (Anh)",
+    "example": "My flat is on the ground floor."
+   },
+   {
+    "en": "football ground",
+    "vi": "sân bóng"
+   },
+   {
+    "en": "ground coffee",
+    "vi": "cà phê xay"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "stand your ground",
+    "vi": "giữ vững lập trường",
+    "example": "She stood her ground and didn't apologise."
+   }
+  ],
+  "usage_notes": [
+   "“Ground floor” (Anh) = “first floor” (Mỹ) = tầng trệt ở Việt Nam.",
+   "Ngoài trời dùng “ground”; trong nhà dùng “floor” (sàn nhà)."
+  ],
+  "confusables": [
+   {
+    "word": "floor",
+    "note": "sàn nhà, tầng."
+   },
+   {
+    "word": "round",
+    "note": "tròn; thiếu /ɡ/."
+   }
+  ],
+  "antonyms": [
+   "sky"
+  ],
+  "related": [
+   "earth",
+   "land",
+   "soil",
+   "floor",
+   "playground"
+  ]
+ },
+ "garden": {
+  "ipa": {
+   "uk": "/ˈɡɑːdn/",
+   "us": "/ˈɡɑːrdn/"
+  },
+  "syllables": "gar·den",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm đầu: GAA-đần. Âm tiết sau rất nhẹ, không đọc “ga-đen”.",
+   "Giọng Mỹ có /r/: GAR-đần."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khu vườn, vườn",
+    "definition": "Khu đất cạnh nhà trồng hoa, rau, cây.",
+    "pattern": "in the garden",
+    "examples": [
+     {
+      "en": "My grandma grows vegetables in her garden.",
+      "vi": "Bà tôi trồng rau trong vườn."
+     },
+     {
+      "en": "The children are playing in the garden.",
+      "vi": "Bọn trẻ đang chơi ngoài vườn."
+     },
+     {
+      "en": "We have a small garden on the roof.",
+      "vi": "Nhà tôi có một khu vườn nhỏ trên sân thượng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "công viên, vườn (công cộng)",
+    "definition": "Khu vườn lớn mở cửa cho công chúng (thường số nhiều).",
+    "pattern": "botanical gardens",
+    "examples": [
+     {
+      "en": "We visited the botanical gardens.",
+      "vi": "Chúng tôi đến thăm vườn bách thảo."
+     },
+     {
+      "en": "The palace gardens are beautiful.",
+      "vi": "Vườn cung điện rất đẹp."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm vườn",
+    "definition": "Trồng và chăm sóc cây trong vườn.",
+    "examples": [
+     {
+      "en": "My dad gardens every weekend.",
+      "vi": "Bố tôi làm vườn mỗi cuối tuần."
+     },
+     {
+      "en": "She loves gardening.",
+      "vi": "Cô ấy thích làm vườn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "gardens"
+   },
+   {
+    "label": "Danh từ",
+    "form": "gardener (người làm vườn)"
+   },
+   {
+    "label": "V-ing",
+    "form": "gardening"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "vegetable garden",
+    "vi": "vườn rau"
+   },
+   {
+    "en": "flower garden",
+    "vi": "vườn hoa"
+   },
+   {
+    "en": "in the garden",
+    "vi": "trong vườn"
+   },
+   {
+    "en": "botanical garden",
+    "vi": "vườn bách thảo"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "lead somebody up the garden path",
+    "vi": "lừa dối ai",
+    "example": "He led us up the garden path with false promises."
+   }
+  ],
+  "usage_notes": [
+   "Người Mỹ hay gọi vườn sau nhà là “backyard” hoặc “yard”, còn người Anh nói “garden”.",
+   "Làm vườn: “do the gardening” hoặc “garden”."
+  ],
+  "confusables": [
+   {
+    "word": "yard",
+    "note": "sân, vườn (Mỹ)."
+   },
+   {
+    "word": "guardian",
+    "note": "người giám hộ."
+   }
+  ],
+  "related": [
+   "yard",
+   "flower",
+   "plant",
+   "gardener",
+   "park"
+  ]
+ }
+}

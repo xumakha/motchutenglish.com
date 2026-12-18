@@ -1,0 +1,2527 @@
+{
+ "don-t-worry": {
+  "ipa": {
+   "uk": "/ˌdəʊnt ˈwʌri/",
+   "us": "/ˌdoʊnt ˈwɝːi/"
+  },
+  "syllables": "don't wor·ry",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“Worry” đọc /ˈwʌri/ (Anh), không đọc giống “sorry” hay “wo-ri”.",
+   "Âm /t/ cuối “don't” rất nhẹ, gần như mất khi nói nhanh."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đừng lo",
+    "definition": "Câu trấn an ai đó rằng không có gì phải lo lắng.",
+    "pattern": "don't worry about + N/V-ing",
+    "examples": [
+     {
+      "en": "Don't worry, I'll help you.",
+      "vi": "Đừng lo, mình sẽ giúp bạn."
+     },
+     {
+      "en": "Don't worry about the test.",
+      "vi": "Đừng lo về bài kiểm tra."
+     },
+     {
+      "en": "Don't worry, Mum. I'll be home by ten.",
+      "vi": "Mẹ đừng lo, con sẽ về trước 10 giờ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "don't worry about it",
+    "vi": "không sao đâu, đừng bận tâm",
+    "example": "“Sorry I'm late.” “Don't worry about it.”"
+   },
+   {
+    "en": "don't worry too much",
+    "vi": "đừng lo quá",
+    "example": "Don't worry too much. You'll pass."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “worry about”, không nói “worry for” trong đa số trường hợp.",
+   "“Don't worry about it” còn là cách đáp lại lời xin lỗi hoặc cảm ơn."
+  ],
+  "synonyms": [
+   "no problem",
+   "relax"
+  ],
+  "related": [
+   "worry",
+   "it's OK"
+  ]
+ },
+ "drink": {
+  "ipa": {
+   "uk": "/drɪŋk/",
+   "us": "/drɪŋk/"
+  },
+  "syllables": "drink",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /dr/ đọc liền; đuôi /ŋk/ như “inh-k”, không đọc thành “đờ-rinh”.",
+   "Quá khứ “drank” /dræŋk/, quá khứ phân từ “drunk” /drʌŋk/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "uống",
+    "definition": "Đưa chất lỏng vào miệng và nuốt.",
+    "examples": [
+     {
+      "en": "Drink some water.",
+      "vi": "Uống chút nước đi."
+     },
+     {
+      "en": "I drink coffee every morning.",
+      "vi": "Sáng nào tôi cũng uống cà phê."
+     },
+     {
+      "en": "He doesn't drink beer.",
+      "vi": "Anh ấy không uống bia."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đồ uống",
+    "definition": "Chất lỏng để uống; một ly đồ uống.",
+    "examples": [
+     {
+      "en": "Would you like a drink?",
+      "vi": "Bạn uống gì không?"
+     },
+     {
+      "en": "Iced tea is a popular drink in Vietnam.",
+      "vi": "Trà đá là thức uống phổ biến ở Việt Nam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "drank",
+    "ipa": "/dræŋk/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "drunk",
+    "ipa": "/drʌŋk/"
+   },
+   {
+    "label": "V-ing",
+    "form": "drinking"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "drinks"
+   },
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "drinks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "soft drink",
+    "vi": "nước ngọt",
+    "example": "Soft drinks have a lot of sugar."
+   },
+   {
+    "en": "have a drink",
+    "vi": "uống một ly",
+    "example": "Let's have a drink after work."
+   },
+   {
+    "en": "drink water",
+    "vi": "uống nước",
+    "example": "Drink more water when it's hot."
+   }
+  ],
+  "usage_notes": [
+   "“Drink” đứng một mình (không tân ngữ) thường hiểu là uống rượu bia: “He doesn't drink.”",
+   "“Drunk” còn là tính từ “say rượu”."
+  ],
+  "related": [
+   "eat",
+   "water",
+   "thirsty",
+   "beverage"
+  ]
+ },
+ "drop": {
+  "ipa": {
+   "uk": "/drɒp/",
+   "us": "/drɑːp/"
+  },
+  "syllables": "drop",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Cụm /dr/ đọc liền, âm /p/ cuối khép môi: DROP, không đọc thành “đờ-rốp”.",
+   "Giọng Anh âm /ɒ/ tròn môi, giọng Mỹ âm /ɑː/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đánh rơi, làm rơi",
+    "definition": "Để vật gì rơi xuống, thường không cố ý.",
+    "examples": [
+     {
+      "en": "I dropped my phone on the floor.",
+      "vi": "Tôi làm rơi điện thoại xuống sàn."
+     },
+     {
+      "en": "Be careful! Don't drop the eggs.",
+      "vi": "Cẩn thận! Đừng làm rơi trứng."
+     },
+     {
+      "en": "You dropped your wallet.",
+      "vi": "Bạn đánh rơi ví kìa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "giảm, rơi xuống",
+    "definition": "Giảm xuống, hạ xuống.",
+    "examples": [
+     {
+      "en": "The temperature dropped at night.",
+      "vi": "Nhiệt độ giảm vào ban đêm."
+     },
+     {
+      "en": "Prices dropped after Tet.",
+      "vi": "Giá giảm sau Tết."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cho xuống xe, thả (drop off)",
+    "definition": "Chở ai đến nơi rồi để họ xuống.",
+    "examples": [
+     {
+      "en": "Can you drop me at the station?",
+      "vi": "Bạn cho tôi xuống ở ga nhé?"
+     },
+     {
+      "en": "I drop my kids off at school at seven.",
+      "vi": "Tôi đưa con đến trường lúc bảy giờ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giọt",
+    "definition": "Một lượng chất lỏng rất nhỏ.",
+    "examples": [
+     {
+      "en": "A drop of rain fell on my face.",
+      "vi": "Một giọt mưa rơi lên mặt tôi."
+     },
+     {
+      "en": "Add a few drops of lemon juice.",
+      "vi": "Thêm vài giọt nước cốt chanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "dropped",
+    "ipa": "/drɒpt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "dropped",
+    "ipa": "/drɒpt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "dropping"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "drops"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "drop off",
+    "vi": "đưa ai đến, cho xuống xe",
+    "example": "I'll drop you off at home."
+   },
+   {
+    "en": "drop by",
+    "vi": "ghé qua",
+    "example": "Drop by anytime."
+   },
+   {
+    "en": "drop out",
+    "vi": "bỏ học",
+    "example": "He dropped out of university."
+   },
+   {
+    "en": "raindrop",
+    "vi": "giọt mưa",
+    "example": "Raindrops are falling on the roof."
+   }
+  ],
+  "usage_notes": [
+   "Gấp đôi “p” khi thêm đuôi: dropped, dropping.",
+   "“Drop” là làm rơi (có tác nhân); vật tự rơi thì dùng “fall”: “The apple fell from the tree.”"
+  ],
+  "confusables": [
+   {
+    "word": "fall",
+    "note": "rơi, ngã (tự rơi)."
+   }
+  ],
+  "antonyms": [
+   "pick up",
+   "rise"
+  ],
+  "related": [
+   "fall",
+   "pick up",
+   "drip"
+  ]
+ },
+ "dance": {
+  "ipa": {
+   "uk": "/dɑːns/",
+   "us": "/dæns/"
+  },
+  "syllables": "dance",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh đọc /dɑːns/ (a dài), giọng Mỹ /dæns/ (a bẹt). Âm cuối là /s/, chữ “e” câm.",
+   "Đừng đọc thành “đen” hay “đan”: phải có /s/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nhảy, múa",
+    "definition": "Chuyển động cơ thể theo nhạc.",
+    "pattern": "dance to + bài nhạc · dance with somebody",
+    "examples": [
+     {
+      "en": "She dances very well.",
+      "vi": "Cô ấy nhảy rất đẹp."
+     },
+     {
+      "en": "Let's dance together!",
+      "vi": "Cùng nhảy nào!"
+     },
+     {
+      "en": "The kids danced at the school festival.",
+      "vi": "Các bé múa trong lễ hội của trường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "điệu nhảy, điệu múa; buổi khiêu vũ",
+    "definition": "Một kiểu nhảy cụ thể, hoặc một buổi tiệc có nhảy.",
+    "examples": [
+     {
+      "en": "The lion dance is popular at Tet.",
+      "vi": "Múa lân rất phổ biến dịp Tết."
+     },
+     {
+      "en": "Can you teach me this dance?",
+      "vi": "Bạn dạy mình điệu nhảy này được không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "danced",
+    "ipa": "/dɑːnst/"
+   },
+   {
+    "label": "V-ing",
+    "form": "dancing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "dances"
+   },
+   {
+    "label": "Danh từ",
+    "form": "dancer (người nhảy, vũ công)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dance to music",
+    "vi": "nhảy theo nhạc",
+    "example": "We danced to the music."
+   },
+   {
+    "en": "dance class",
+    "vi": "lớp học nhảy",
+    "example": "I go to a dance class on Fridays."
+   },
+   {
+    "en": "lion dance",
+    "vi": "múa lân",
+    "example": "We watched the lion dance."
+   },
+   {
+    "en": "dance with",
+    "vi": "nhảy cùng",
+    "example": "May I dance with you?"
+   }
+  ],
+  "usage_notes": [
+   "“dance” vừa là động từ vừa là danh từ. Người nhảy là “dancer”.",
+   "Nhảy theo nhạc dùng “dance to the music”, không dùng “dance with the music”."
+  ],
+  "confusables": [
+   {
+    "word": "jump",
+    "note": "nhảy (bật lên khỏi mặt đất), không theo nhạc."
+   }
+  ],
+  "related": [
+   "music",
+   "song",
+   "dancer",
+   "sing"
+  ]
+ },
+ "draw": {
+  "ipa": {
+   "uk": "/drɔː/",
+   "us": "/drɑː/"
+  },
+  "syllables": "draw",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /dr/ đọc liền, nghe gần như “chr” có rung. Chữ “w” cuối không đọc: /drɔː/ (Anh), /drɑː/ (Mỹ).",
+   "Đừng đọc thành “đrao”: không có âm /aʊ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trận hòa",
+    "definition": "Trận đấu mà hai bên có điểm bằng nhau.",
+    "examples": [
+     {
+      "en": "The match ended in a draw.",
+      "vi": "Trận đấu kết thúc với tỉ số hòa."
+     },
+     {
+      "en": "It was a 1–1 draw.",
+      "vi": "Đó là trận hòa 1–1."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "vẽ",
+    "definition": "Tạo hình ảnh bằng bút chì, bút mực, phấn.",
+    "examples": [
+     {
+      "en": "My son loves to draw cats.",
+      "vi": "Con trai tôi thích vẽ mèo."
+     },
+     {
+      "en": "Draw a line under the answer.",
+      "vi": "Gạch một đường dưới câu trả lời."
+     },
+     {
+      "en": "She drew a map of her village.",
+      "vi": "Cô ấy vẽ bản đồ ngôi làng của mình."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "hòa (trận đấu)",
+    "definition": "Kết thúc trận đấu với điểm bằng nhau.",
+    "pattern": "draw with somebody",
+    "examples": [
+     {
+      "en": "Vietnam drew with Thailand.",
+      "vi": "Việt Nam hòa với Thái Lan."
+     },
+     {
+      "en": "The two teams drew 2–2.",
+      "vi": "Hai đội hòa 2–2."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "kéo (rèm); rút ra",
+    "definition": "Kéo vật gì sang một bên hoặc ra ngoài.",
+    "examples": [
+     {
+      "en": "Please draw the curtains.",
+      "vi": "Làm ơn kéo rèm lại."
+     },
+     {
+      "en": "He drew some money from the bank.",
+      "vi": "Anh ấy rút một ít tiền ở ngân hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "drew",
+    "ipa": "/druː/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "drawn",
+    "ipa": "/drɔːn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "drawing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "draws"
+   },
+   {
+    "label": "Danh từ",
+    "form": "drawing (bức vẽ)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "end in a draw",
+    "vi": "kết thúc với tỉ số hòa",
+    "example": "The game ended in a draw."
+   },
+   {
+    "en": "draw a picture",
+    "vi": "vẽ một bức tranh",
+    "example": "Draw a picture of your family."
+   },
+   {
+    "en": "draw a line",
+    "vi": "kẻ một đường",
+    "example": "Draw a line from A to B."
+   },
+   {
+    "en": "draw the curtains",
+    "vi": "kéo rèm",
+    "example": "She drew the curtains at night."
+   }
+  ],
+  "usage_notes": [
+   "“draw” là vẽ bằng nét (bút chì, bút mực); vẽ bằng màu nước, sơn thì dùng “paint”.",
+   "Bất quy tắc: draw → drew → drawn.",
+   "Trong thể thao, “draw” (Anh) tương đương “tie” (Mỹ)."
+  ],
+  "confusables": [
+   {
+    "word": "paint",
+    "note": "vẽ bằng sơn, màu nước."
+   },
+   {
+    "word": "drawer",
+    "note": "ngăn kéo; giọng Anh đọc /drɔː/, gần giống draw."
+   }
+  ],
+  "synonyms": [
+   "tie",
+   "sketch"
+  ],
+  "antonyms": [
+   "win",
+   "lose"
+  ],
+  "related": [
+   "picture",
+   "pencil",
+   "match",
+   "score"
+  ]
+ },
+ "drive": {
+  "ipa": {
+   "uk": "/draɪv/",
+   "us": "/draɪv/"
+  },
+  "syllables": "drive",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm cuối /v/: răng trên chạm môi dưới và rung. Đừng đọc thành “đrai” hay “đraip”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "lái xe",
+    "definition": "Điều khiển ô tô, xe buýt, xe tải.",
+    "examples": [
+     {
+      "en": "My dad drives to work.",
+      "vi": "Bố tôi lái xe đi làm."
+     },
+     {
+      "en": "Can you drive a car?",
+      "vi": "Bạn biết lái ô tô không?"
+     },
+     {
+      "en": "Drive slowly near the school.",
+      "vi": "Lái chậm khi đến gần trường học."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chở (ai) bằng xe",
+    "definition": "Đưa ai đến đâu bằng ô tô.",
+    "pattern": "drive somebody to + nơi",
+    "examples": [
+     {
+      "en": "Can you drive me to the airport?",
+      "vi": "Anh chở em ra sân bay được không?"
+     },
+     {
+      "en": "Mum drives us to school.",
+      "vi": "Mẹ chở chúng tôi đến trường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chuyến đi bằng xe",
+    "definition": "Một lần đi bằng ô tô.",
+    "examples": [
+     {
+      "en": "It's a two-hour drive to Ha Long.",
+      "vi": "Từ đây đến Hạ Long mất hai giờ lái xe."
+     },
+     {
+      "en": "Let's go for a drive.",
+      "vi": "Đi một vòng bằng xe nào."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "drove",
+    "ipa": "/drəʊv/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "driven",
+    "ipa": "/ˈdrɪvn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "driving"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "drives"
+   },
+   {
+    "label": "Danh từ",
+    "form": "driver (tài xế)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "drive a car",
+    "vi": "lái ô tô",
+    "example": "She learned to drive a car."
+   },
+   {
+    "en": "driving licence",
+    "vi": "bằng lái xe",
+    "example": "Do you have a driving licence?"
+   },
+   {
+    "en": "drive to work",
+    "vi": "lái xe đi làm",
+    "example": "He drives to work every day."
+   },
+   {
+    "en": "drive carefully",
+    "vi": "lái xe cẩn thận",
+    "example": "Please drive carefully."
+   }
+  ],
+  "usage_notes": [
+   "Xe máy, xe đạp thường dùng “ride”, không dùng “drive”.",
+   "Bất quy tắc: drive → drove → driven."
+  ],
+  "confusables": [
+   {
+    "word": "ride",
+    "note": "đi/lái xe máy, xe đạp, cưỡi ngựa."
+   }
+  ],
+  "related": [
+   "car",
+   "driver",
+   "road",
+   "ride"
+  ]
+ },
+ "dream": {
+  "ipa": {
+   "uk": "/driːm/",
+   "us": "/driːm/"
+  },
+  "syllables": "dream",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Cụm /dr/ đọc liền, “ea” là /iː/ dài, cuối là /m/ ngậm môi: DRIM."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giấc mơ, ước mơ",
+    "definition": "Những hình ảnh thấy khi ngủ; hoặc điều mình rất mong muốn.",
+    "examples": [
+     {
+      "en": "I had a strange dream last night.",
+      "vi": "Đêm qua tôi có một giấc mơ lạ."
+     },
+     {
+      "en": "Her dream is to become a doctor.",
+      "vi": "Ước mơ của cô ấy là trở thành bác sĩ."
+     },
+     {
+      "en": "Never give up on your dreams.",
+      "vi": "Đừng bao giờ từ bỏ ước mơ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "mơ, mơ ước",
+    "definition": "Thấy giấc mơ khi ngủ; mong muốn điều gì.",
+    "pattern": "dream about/of + N/V-ing",
+    "examples": [
+     {
+      "en": "I dreamed about my old school.",
+      "vi": "Tôi mơ thấy trường cũ."
+     },
+     {
+      "en": "He dreams of travelling around the world.",
+      "vi": "Anh ấy mơ được đi vòng quanh thế giới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dreams"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "dreamed / dreamt (Anh)"
+   },
+   {
+    "label": "V-ing",
+    "form": "dreaming"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "dreams"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a dream",
+    "vi": "có giấc mơ",
+    "example": "I had a bad dream."
+   },
+   {
+    "en": "dream job",
+    "vi": "công việc mơ ước",
+    "example": "Teaching is my dream job."
+   },
+   {
+    "en": "dream come true",
+    "vi": "giấc mơ thành hiện thực",
+    "example": "Visiting Japan was a dream come true."
+   },
+   {
+    "en": "sweet dreams",
+    "vi": "ngủ ngon nhé",
+    "example": "Good night, sweet dreams!"
+   }
+  ],
+  "usage_notes": [
+   "Nói “mơ thấy” dùng “dream about”, “mơ ước được” dùng “dream of”: I dream of being a pilot.",
+   "Thường nói “have a dream”, không nói “make a dream”."
+  ],
+  "confusables": [
+   {
+    "word": "nightmare",
+    "note": "ác mộng."
+   }
+  ],
+  "synonyms": [
+   "wish",
+   "hope"
+  ],
+  "antonyms": [
+   "nightmare"
+  ],
+  "related": [
+   "sleep",
+   "wish",
+   "hope",
+   "goal"
+  ]
+ },
+ "difficult": {
+  "ipa": {
+   "uk": "/ˈdɪfɪkəlt/",
+   "us": "/ˈdɪfɪkəlt/"
+  },
+  "syllables": "dif·fi·cult",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: DIF-fi-cult. Hai âm sau nhẹ, đừng nhấn “cult”.",
+   "Cuối từ /lt/: đọc đủ /l/ và /t/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "khó",
+    "definition": "Cần nhiều công sức, kỹ năng để làm hoặc hiểu.",
+    "pattern": "It's difficult to + V",
+    "examples": [
+     {
+      "en": "This exercise is very difficult.",
+      "vi": "Bài tập này rất khó."
+     },
+     {
+      "en": "It's difficult to wake up early.",
+      "vi": "Dậy sớm thật khó."
+     },
+     {
+      "en": "Maths is difficult for me.",
+      "vi": "Toán khó với tôi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "khó tính, khó chiều",
+    "definition": "Khó làm hài lòng.",
+    "examples": [
+     {
+      "en": "My boss is a difficult person.",
+      "vi": "Sếp tôi là người khó tính."
+     },
+     {
+      "en": "Don't be difficult!",
+      "vi": "Đừng làm khó nữa!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "more difficult"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "most difficult"
+   },
+   {
+    "label": "Danh từ",
+    "form": "difficulty (sự khó khăn)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "difficult question",
+    "vi": "câu hỏi khó",
+    "example": "That's a difficult question."
+   },
+   {
+    "en": "difficult time",
+    "vi": "thời gian khó khăn",
+    "example": "We went through a difficult time."
+   },
+   {
+    "en": "find it difficult to",
+    "vi": "thấy khó để",
+    "example": "I find it difficult to speak English."
+   }
+  ],
+  "usage_notes": [
+   "So sánh dùng “more difficult”, không nói “difficulter”.",
+   "“difficult” trang trọng hơn “hard” một chút; nghĩa gần như nhau."
+  ],
+  "confusables": [
+   {
+    "word": "hard",
+    "note": "khó; cứng."
+   }
+  ],
+  "synonyms": [
+   "hard",
+   "tough"
+  ],
+  "antonyms": [
+   "easy",
+   "simple"
+  ],
+  "related": [
+   "difficulty",
+   "problem",
+   "hard"
+  ]
+ },
+ "different": {
+  "ipa": {
+   "uk": "/ˈdɪfrənt/",
+   "us": "/ˈdɪfrənt/"
+  },
+  "syllables": "dif·fer·ent",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: DIF-rənt. Âm giữa thường nuốt đi, nghe như hai âm tiết “dif-rừnt”.",
+   "Cuối /nt/: đừng bỏ /t/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "khác, khác nhau",
+    "definition": "Không giống nhau.",
+    "pattern": "different from + N",
+    "examples": [
+     {
+      "en": "My sister and I are very different.",
+      "vi": "Tôi và em gái rất khác nhau."
+     },
+     {
+      "en": "Northern food is different from southern food.",
+      "vi": "Món ăn miền Bắc khác món miền Nam."
+     },
+     {
+      "en": "Let's try a different way.",
+      "vi": "Thử cách khác xem."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nhiều (loại) khác nhau",
+    "definition": "Nhiều loại riêng biệt.",
+    "examples": [
+     {
+      "en": "The shop sells different kinds of tea.",
+      "vi": "Cửa hàng bán nhiều loại trà khác nhau."
+     },
+     {
+      "en": "People speak different languages.",
+      "vi": "Mọi người nói các ngôn ngữ khác nhau."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "difference (sự khác biệt)"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "differently"
+   },
+   {
+    "label": "Động từ",
+    "form": "differ (khác)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "different from",
+    "vi": "khác với",
+    "example": "This phone is different from mine."
+   },
+   {
+    "en": "completely different",
+    "vi": "hoàn toàn khác",
+    "example": "The two cities are completely different."
+   },
+   {
+    "en": "different kinds",
+    "vi": "nhiều loại khác nhau",
+    "example": "There are different kinds of rice."
+   },
+   {
+    "en": "something different",
+    "vi": "điều gì khác lạ",
+    "example": "Let's eat something different tonight."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “different from” (chuẩn). “different to” (Anh) và “different than” (Mỹ) cũng gặp trong văn nói.",
+   "Đừng nhầm với “difficult” (khó) vì hai từ có phần đầu giống nhau."
+  ],
+  "confusables": [
+   {
+    "word": "difficult",
+    "note": "khó; phần đầu giống different."
+   }
+  ],
+  "synonyms": [
+   "unlike",
+   "various"
+  ],
+  "antonyms": [
+   "same",
+   "similar"
+  ],
+  "related": [
+   "difference",
+   "same",
+   "similar"
+  ]
+ },
+ "dirty": {
+  "ipa": {
+   "uk": "/ˈdɜːti/",
+   "us": "/ˈdɝːti/"
+  },
+  "syllables": "dir·ty",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: DƠ-ti. “ir” đọc /ɜː/ như “ơ” dài.",
+   "Giọng Mỹ, âm /t/ giữa hai nguyên âm thường nghe như /d/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "bẩn",
+    "definition": "Có bụi, đất, vết bẩn.",
+    "examples": [
+     {
+      "en": "Your hands are dirty.",
+      "vi": "Tay con bẩn rồi."
+     },
+     {
+      "en": "Put your dirty clothes in the basket.",
+      "vi": "Bỏ quần áo bẩn vào giỏ."
+     },
+     {
+      "en": "The river is very dirty.",
+      "vi": "Dòng sông rất bẩn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tục tĩu, không đứng đắn",
+    "definition": "Bậy bạ, thô tục.",
+    "examples": [
+     {
+      "en": "Don't tell dirty jokes.",
+      "vi": "Đừng kể chuyện cười tục."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "dirtier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "dirtiest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "dirt (đất, bụi bẩn)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dirty clothes",
+    "vi": "quần áo bẩn",
+    "example": "Wash your dirty clothes."
+   },
+   {
+    "en": "dirty dishes",
+    "vi": "bát đĩa bẩn",
+    "example": "There are dirty dishes in the sink."
+   },
+   {
+    "en": "get dirty",
+    "vi": "bị bẩn",
+    "example": "The kids got dirty playing outside."
+   }
+  ],
+  "usage_notes": [
+   "So sánh đổi y thành i: dirtier, dirtiest.",
+   "“get dirty” là bị bẩn (quá trình), “be dirty” là đang bẩn."
+  ],
+  "confusables": [
+   {
+    "word": "dusty",
+    "note": "bám bụi."
+   },
+   {
+    "word": "thirty",
+    "note": "ba mươi; vần giống dirty."
+   }
+  ],
+  "synonyms": [
+   "filthy",
+   "messy"
+  ],
+  "antonyms": [
+   "clean"
+  ],
+  "related": [
+   "clean",
+   "dirt",
+   "dust"
+  ]
+ },
+ "dangerous": {
+  "ipa": {
+   "uk": "/ˈdeɪndʒərəs/",
+   "us": "/ˈdeɪndʒərəs/"
+  },
+  "syllables": "dan·ger·ous",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: DAIN-jə-rəs. “a” đọc /eɪ/ như “ây”, “g” đọc /dʒ/.",
+   "Đừng đọc “đan-gơ-rớt”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nguy hiểm",
+    "definition": "Có thể gây hại hoặc chết người.",
+    "pattern": "It's dangerous to + V",
+    "examples": [
+     {
+      "en": "Riding without a helmet is dangerous.",
+      "vi": "Đi xe không đội mũ bảo hiểm rất nguy hiểm."
+     },
+     {
+      "en": "This road is dangerous at night.",
+      "vi": "Con đường này nguy hiểm vào ban đêm."
+     },
+     {
+      "en": "Tigers are dangerous animals.",
+      "vi": "Hổ là loài vật nguy hiểm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "more dangerous"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "most dangerous"
+   },
+   {
+    "label": "Danh từ",
+    "form": "danger (mối nguy hiểm)"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "dangerously"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dangerous driving",
+    "vi": "lái xe nguy hiểm",
+    "example": "Dangerous driving causes accidents."
+   },
+   {
+    "en": "dangerous animal",
+    "vi": "con vật nguy hiểm",
+    "example": "Snakes can be dangerous animals."
+   },
+   {
+    "en": "extremely dangerous",
+    "vi": "cực kỳ nguy hiểm",
+    "example": "It's extremely dangerous to swim in a storm."
+   }
+  ],
+  "usage_notes": [
+   "So sánh dùng “more dangerous”.",
+   "“danger” là danh từ: in danger (đang gặp nguy hiểm)."
+  ],
+  "confusables": [
+   {
+    "word": "danger",
+    "note": "danh từ: mối nguy hiểm."
+   }
+  ],
+  "synonyms": [
+   "risky",
+   "unsafe"
+  ],
+  "antonyms": [
+   "safe"
+  ],
+  "related": [
+   "danger",
+   "safe",
+   "risk"
+  ]
+ },
+ "dry": {
+  "ipa": {
+   "uk": "/draɪ/",
+   "us": "/draɪ/"
+  },
+  "syllables": "dry",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /dr/ đọc liền, “y” đọc /aɪ/: DRAI. Không đọc “đờ-rai”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "khô, khô ráo",
+    "definition": "Không có nước, không ẩm.",
+    "examples": [
+     {
+      "en": "Are the clothes dry yet?",
+      "vi": "Quần áo khô chưa?"
+     },
+     {
+      "en": "My skin is dry in winter.",
+      "vi": "Da tôi bị khô vào mùa đông."
+     },
+     {
+      "en": "Keep the rice in a dry place.",
+      "vi": "Để gạo ở nơi khô ráo."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "khô hạn, ít mưa",
+    "definition": "Có ít hoặc không có mưa.",
+    "examples": [
+     {
+      "en": "The dry season is hot and sunny.",
+      "vi": "Mùa khô nóng và nắng."
+     },
+     {
+      "en": "It's been a very dry year.",
+      "vi": "Năm nay rất ít mưa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm khô, phơi, lau khô",
+    "definition": "Làm cho hết nước.",
+    "examples": [
+     {
+      "en": "Dry your hair before bed.",
+      "vi": "Sấy khô tóc trước khi ngủ."
+     },
+     {
+      "en": "Mum dries the clothes in the sun.",
+      "vi": "Mẹ phơi quần áo ngoài nắng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "drier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "driest"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "dried"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "dries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dry season",
+    "vi": "mùa khô",
+    "example": "Visit the Mekong Delta in the dry season."
+   },
+   {
+    "en": "dry skin",
+    "vi": "da khô",
+    "example": "Use cream for dry skin."
+   },
+   {
+    "en": "dry clothes",
+    "vi": "quần áo khô; phơi đồ",
+    "example": "Put on some dry clothes."
+   },
+   {
+    "en": "dried fruit",
+    "vi": "trái cây sấy",
+    "example": "We eat dried fruit at Tet."
+   }
+  ],
+  "usage_notes": [
+   "Chia động từ đổi y thành i: dries, dried; V-ing giữ y: drying.",
+   "“dry” với đồ uống có cồn nghĩa là không ngọt: dry wine."
+  ],
+  "confusables": [
+   {
+    "word": "try",
+    "note": "thử; khác âm đầu."
+   }
+  ],
+  "antonyms": [
+   "wet"
+  ],
+  "related": [
+   "wet",
+   "dryer",
+   "sun"
+  ]
+ },
+ "deep": {
+  "ipa": {
+   "uk": "/diːp/",
+   "us": "/diːp/"
+  },
+  "syllables": "deep",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“ee” là /iː/ dài, cuối /p/: DIIP. Đừng đọc “đíp” cụt; kéo dài nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "sâu",
+    "definition": "Có khoảng cách lớn từ trên xuống dưới hoặc từ ngoài vào trong.",
+    "examples": [
+     {
+      "en": "The lake is very deep.",
+      "vi": "Hồ rất sâu."
+     },
+     {
+      "en": "Don't swim in deep water.",
+      "vi": "Đừng bơi ở chỗ nước sâu."
+     },
+     {
+      "en": "How deep is the pool?",
+      "vi": "Bể bơi sâu bao nhiêu?"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "sâu sắc; trầm (giọng)",
+    "definition": "Mạnh mẽ, sâu sắc (cảm xúc); trầm (âm thanh).",
+    "examples": [
+     {
+      "en": "He has a deep voice.",
+      "vi": "Anh ấy có giọng trầm."
+     },
+     {
+      "en": "Take a deep breath.",
+      "vi": "Hít một hơi thật sâu."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "sâu",
+    "definition": "Xuống sâu, vào sâu.",
+    "examples": [
+     {
+      "en": "They walked deep into the forest.",
+      "vi": "Họ đi sâu vào rừng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "deeper"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "deepest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "depth (độ sâu)"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "deeply"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "deep water",
+    "vi": "nước sâu",
+    "example": "Kids should stay out of deep water."
+   },
+   {
+    "en": "deep breath",
+    "vi": "hơi thở sâu",
+    "example": "Take a deep breath and relax."
+   },
+   {
+    "en": "deep voice",
+    "vi": "giọng trầm",
+    "example": "My dad has a deep voice."
+   },
+   {
+    "en": "deep sleep",
+    "vi": "giấc ngủ sâu",
+    "example": "She fell into a deep sleep."
+   }
+  ],
+  "usage_notes": [
+   "Hỏi độ sâu: “How deep is it?” – “It's 3 metres deep.”",
+   "“deeply” thường dùng cho cảm xúc: I'm deeply sorry."
+  ],
+  "confusables": [
+   {
+    "word": "dip",
+    "note": "nhúng; i ngắn."
+   },
+   {
+    "word": "depth",
+    "note": "độ sâu."
+   }
+  ],
+  "antonyms": [
+   "shallow"
+  ],
+  "related": [
+   "shallow",
+   "depth",
+   "sea"
+  ]
+ },
+ "dark": {
+  "ipa": {
+   "uk": "/dɑːk/",
+   "us": "/dɑːrk/"
+  },
+  "syllables": "dark",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ar” đọc /ɑː/ dài, cuối /k/: DAAK (Anh), DAARK (Mỹ, có /r/). Đừng đọc “đác” ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đậm (màu)",
+    "definition": "Gần với màu đen.",
+    "examples": [
+     {
+      "en": "He's wearing a dark blue jacket.",
+      "vi": "Anh ấy mặc áo khoác xanh đậm."
+     },
+     {
+      "en": "She has dark brown eyes.",
+      "vi": "Cô ấy có đôi mắt nâu đậm."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tối",
+    "definition": "Ít hoặc không có ánh sáng.",
+    "examples": [
+     {
+      "en": "It gets dark at six.",
+      "vi": "Trời tối lúc sáu giờ."
+     },
+     {
+      "en": "The room is too dark.",
+      "vi": "Phòng tối quá."
+     },
+     {
+      "en": "Don't walk alone in the dark.",
+      "vi": "Đừng đi một mình trong bóng tối."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bóng tối",
+    "definition": "Nơi hoặc lúc không có ánh sáng.",
+    "examples": [
+     {
+      "en": "My son is afraid of the dark.",
+      "vi": "Con trai tôi sợ bóng tối."
+     },
+     {
+      "en": "Come home before dark.",
+      "vi": "Về nhà trước khi trời tối nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "darker"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "darkest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "darkness (bóng tối)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get dark",
+    "vi": "trời tối",
+    "example": "It gets dark early in winter."
+   },
+   {
+    "en": "dark hair",
+    "vi": "tóc sẫm màu",
+    "example": "She has long dark hair."
+   },
+   {
+    "en": "afraid of the dark",
+    "vi": "sợ bóng tối",
+    "example": "Many kids are afraid of the dark."
+   },
+   {
+    "en": "before dark",
+    "vi": "trước khi trời tối",
+    "example": "Let's get home before dark."
+   }
+  ],
+  "usage_notes": [
+   "Trước tên màu, “dark” nghĩa là đậm: dark green, dark red.",
+   "“dark skin” là da ngăm; tóc màu sẫm là “dark hair”."
+  ],
+  "confusables": [
+   {
+    "word": "dirty",
+    "note": "bẩn (không phải tối)."
+   }
+  ],
+  "synonyms": [
+   "dim"
+  ],
+  "antonyms": [
+   "light",
+   "bright"
+  ],
+  "related": [
+   "light",
+   "night",
+   "black"
+  ]
+ },
+ "december": {
+  "ipa": {
+   "uk": "/dɪˈsembə/",
+   "us": "/dɪˈsembər/"
+  },
+  "syllables": "De·cem·ber",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: đi-XEM-bơ. Chữ “c” ở đây đọc /s/, không đọc /k/.",
+   "Âm đầu “De-” đọc nhẹ /dɪ/, không đọc “đê”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng Mười Hai",
+    "definition": "Tháng cuối cùng trong năm, sau tháng Mười Một.",
+    "pattern": "in December · on December + ngày",
+    "examples": [
+     {
+      "en": "Christmas is on December 25th.",
+      "vi": "Giáng sinh vào ngày 25 tháng Mười Hai."
+     },
+     {
+      "en": "Hanoi is cold and dry in December.",
+      "vi": "Hà Nội lạnh và khô vào tháng Mười Hai."
+     },
+     {
+      "en": "We have a long holiday in late December.",
+      "vi": "Chúng tôi có kỳ nghỉ dài vào cuối tháng Mười Hai."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in December",
+    "vi": "vào tháng Mười Hai",
+    "example": "My cousin is getting married in December."
+   },
+   {
+    "en": "the end of December",
+    "vi": "cuối tháng Mười Hai",
+    "example": "The project ends at the end of December."
+   },
+   {
+    "en": "early December",
+    "vi": "đầu tháng Mười Hai"
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết hoa. Viết tắt: Dec.",
+   "Tháng Mười Hai dương lịch khác tháng Chạp âm lịch; tháng Chạp thường gọi là “the twelfth lunar month”."
+  ],
+  "related": [
+   "November",
+   "January",
+   "month",
+   "winter",
+   "Christmas"
+  ]
+ },
+ "disease": {
+  "ipa": {
+   "uk": "/dɪˈziːz/",
+   "us": "/dɪˈziːz/"
+  },
+  "syllables": "dis·ease",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: đi-ZIIZ. Cả hai chữ “s” đều đọc /z/ rung.",
+   "Đừng đọc “đi-xi-xơ”; “ease” là /iːz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bệnh, bệnh tật",
+    "definition": "Tình trạng ốm có tên gọi cụ thể, thường do vi khuẩn, vi-rút hoặc lối sống.",
+    "examples": [
+     {
+      "en": "Heart disease is common in older people.",
+      "vi": "Bệnh tim phổ biến ở người lớn tuổi."
+     },
+     {
+      "en": "Wash your hands to prevent disease.",
+      "vi": "Rửa tay để phòng bệnh."
+     },
+     {
+      "en": "Dengue is a dangerous disease.",
+      "vi": "Sốt xuất huyết là một căn bệnh nguy hiểm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "diseases"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "heart/lung disease",
+    "vi": "bệnh tim/phổi"
+   },
+   {
+    "en": "infectious disease",
+    "vi": "bệnh truyền nhiễm"
+   },
+   {
+    "en": "catch a disease",
+    "vi": "mắc bệnh"
+   },
+   {
+    "en": "prevent/spread disease",
+    "vi": "phòng/lây bệnh",
+    "example": "Mosquitoes spread disease."
+   },
+   {
+    "en": "rare disease",
+    "vi": "bệnh hiếm"
+   }
+  ],
+  "usage_notes": [
+   "“disease” thường dùng cho bệnh cụ thể, nghiêm trọng; “illness” là trạng thái ốm nói chung; “sick” là tính từ.",
+   "Không nói “I have a disease” để chỉ cảm cúm thông thường; nói “I'm sick” hoặc “I have a cold”."
+  ],
+  "confusables": [
+   {
+    "word": "illness",
+    "note": "sự ốm đau nói chung."
+   },
+   {
+    "word": "decease",
+    "note": "sự qua đời (trang trọng); dễ nhầm chính tả."
+   }
+  ],
+  "synonyms": [
+   "illness",
+   "sickness"
+  ],
+  "related": [
+   "sick",
+   "medicine",
+   "doctor",
+   "health"
+  ]
+ },
+ "dinner": {
+  "ipa": {
+   "uk": "/ˈdɪnə/",
+   "us": "/ˈdɪnər/"
+  },
+  "syllables": "din·ner",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: ĐIN-nơ, /ɪ/ ngắn. Giọng Mỹ có /r/ cuối.",
+   "Đừng nhầm với “diner” /ˈdaɪnə/ (quán ăn bình dân/ thực khách)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bữa tối",
+    "definition": "Bữa ăn chính vào buổi tối.",
+    "examples": [
+     {
+      "en": "We have dinner at seven.",
+      "vi": "Chúng tôi ăn tối lúc bảy giờ."
+     },
+     {
+      "en": "Mum is cooking dinner.",
+      "vi": "Mẹ đang nấu bữa tối."
+     },
+     {
+      "en": "What's for dinner tonight?",
+      "vi": "Tối nay ăn gì?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bữa tiệc, bữa ăn trang trọng",
+    "definition": "Bữa ăn lớn để mời khách hay kỷ niệm.",
+    "examples": [
+     {
+      "en": "The company held a dinner for its staff.",
+      "vi": "Công ty tổ chức tiệc tối cho nhân viên."
+     },
+     {
+      "en": "They invited us to dinner.",
+      "vi": "Họ mời chúng tôi đi ăn tối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dinners"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have dinner",
+    "vi": "ăn tối"
+   },
+   {
+    "en": "cook/make dinner",
+    "vi": "nấu bữa tối"
+   },
+   {
+    "en": "go out for dinner",
+    "vi": "đi ăn tối ở ngoài",
+    "example": "Let's go out for dinner."
+   },
+   {
+    "en": "family dinner",
+    "vi": "bữa tối gia đình"
+   },
+   {
+    "en": "dinner party",
+    "vi": "tiệc tối tại nhà"
+   }
+  ],
+  "usage_notes": [
+   "Ở một số vùng nước Anh, “dinner” có thể chỉ bữa trưa và “tea” là bữa tối; nhưng tiếng Anh chuẩn quốc tế dùng “dinner” cho bữa tối.",
+   "“supper” là bữa tối nhẹ hoặc bữa ăn khuya."
+  ],
+  "confusables": [
+   {
+    "word": "diner",
+    "note": "quán ăn bình dân (Mỹ); người ăn tối."
+   }
+  ],
+  "synonyms": [
+   "supper"
+  ],
+  "related": [
+   "breakfast",
+   "lunch",
+   "meal",
+   "evening"
+  ]
+ },
+ "dessert": {
+  "ipa": {
+   "uk": "/dɪˈzɜːt/",
+   "us": "/dɪˈzɝːt/"
+  },
+  "syllables": "des·sert",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: đi-ZƠƠT. Chữ “ss” đọc /z/.",
+   "Dễ nhầm với desert (sa mạc) /ˈdezət/ trọng âm đầu. Mẹo: dessert có hai chữ s, như muốn ăn thêm món tráng miệng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "món tráng miệng",
+    "definition": "Món ngọt ăn sau bữa chính như kem, bánh, trái cây, chè.",
+    "pattern": "for dessert",
+    "examples": [
+     {
+      "en": "What's for dessert?",
+      "vi": "Món tráng miệng là gì vậy?"
+     },
+     {
+      "en": "We had fruit for dessert.",
+      "vi": "Chúng tôi ăn trái cây tráng miệng."
+     },
+     {
+      "en": "Che is a popular Vietnamese dessert.",
+      "vi": "Chè là món tráng miệng phổ biến của Việt Nam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "desserts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "for dessert",
+    "vi": "để tráng miệng",
+    "example": "Let's have ice cream for dessert."
+   },
+   {
+    "en": "dessert menu",
+    "vi": "thực đơn tráng miệng"
+   },
+   {
+    "en": "dessert spoon",
+    "vi": "thìa ăn tráng miệng"
+   },
+   {
+    "en": "skip dessert",
+    "vi": "bỏ món tráng miệng"
+   }
+  ],
+  "usage_notes": [
+   "Nói “for dessert” (dùng làm món tráng miệng), không nói “in dessert”.",
+   "Anh – Anh thân mật hay dùng “pudding” hoặc “afters” với nghĩa tương tự."
+  ],
+  "confusables": [
+   {
+    "word": "desert",
+    "note": "sa mạc /ˈdezət/; một chữ s, trọng âm đầu."
+   },
+   {
+    "word": "sweet",
+    "note": "kẹo; ở Anh “sweet” cũng có thể là món tráng miệng."
+   }
+  ],
+  "synonyms": [
+   "pudding",
+   "sweet"
+  ],
+  "related": [
+   "cake",
+   "ice cream",
+   "starter",
+   "main course"
+  ]
+ },
+ "door": {
+  "ipa": {
+   "uk": "/dɔː/",
+   "us": "/dɔːr/"
+  },
+  "syllables": "door",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /dɔː/ với âm /ɔː/ dài: ĐOO; giọng Mỹ có /r/ cuối. Không đọc “đô-ơ” hai âm.",
+   "Chữ “oo” trong door đọc /ɔː/, khác “food” /uː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cửa, cửa ra vào",
+    "definition": "Tấm mở ra đóng vào để đi vào nhà, phòng, xe.",
+    "pattern": "open/close/lock the door",
+    "examples": [
+     {
+      "en": "Please close the door.",
+      "vi": "Làm ơn đóng cửa lại."
+     },
+     {
+      "en": "Someone is knocking on the door.",
+      "vi": "Có ai đó đang gõ cửa."
+     },
+     {
+      "en": "Lock the door before you go out.",
+      "vi": "Khóa cửa trước khi ra ngoài."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nhà (tính theo dãy)",
+    "definition": "Dùng để chỉ một nhà trong dãy nhà.",
+    "pattern": "next door · two doors away",
+    "examples": [
+     {
+      "en": "She lives two doors down.",
+      "vi": "Cô ấy sống cách đây hai nhà."
+     },
+     {
+      "en": "Our neighbour next door is very kind.",
+      "vi": "Người hàng xóm sát vách rất tốt bụng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "doors"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "open the door",
+    "vi": "mở cửa"
+   },
+   {
+    "en": "knock on the door",
+    "vi": "gõ cửa",
+    "example": "Knock on the door before you come in."
+   },
+   {
+    "en": "front door",
+    "vi": "cửa trước"
+   },
+   {
+    "en": "next door",
+    "vi": "nhà bên cạnh"
+   },
+   {
+    "en": "answer the door",
+    "vi": "ra mở cửa (khi có người gõ)"
+   }
+  ],
+  "usage_notes": [
+   "“door” là cửa ra vào, còn “window” là cửa sổ, “gate” là cổng.",
+   "“at the door” là đứng ở cửa; “next door” là nhà ngay bên cạnh."
+  ],
+  "confusables": [
+   {
+    "word": "gate",
+    "note": "cổng (ngoài sân, hàng rào)."
+   },
+   {
+    "word": "dour",
+    "note": "nghiêm khắc, khó đăm đăm; hiếm dùng."
+   }
+  ],
+  "related": [
+   "window",
+   "gate",
+   "key",
+   "lock",
+   "doorbell"
+  ]
+ },
+ "downstairs": {
+  "ipa": {
+   "uk": "/ˌdaʊnˈsteəz/",
+   "us": "/ˌdaʊnˈsterz/"
+  },
+  "syllables": "down·stairs",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở âm sau: đaon-STEƠZ.",
+   "Nguyên âm đôi /aʊ/ trong “down”, âm cuối /z/."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "xuống lầu, ở dưới nhà",
+    "definition": "Xuống hoặc ở tầng dưới trong một ngôi nhà.",
+    "pattern": "go/come downstairs",
+    "examples": [
+     {
+      "en": "Breakfast is ready. Come downstairs!",
+      "vi": "Bữa sáng xong rồi. Xuống nhà đi!"
+     },
+     {
+      "en": "The kitchen is downstairs.",
+      "vi": "Bếp ở tầng dưới."
+     },
+     {
+      "en": "Grandma sleeps downstairs.",
+      "vi": "Bà ngủ ở tầng dưới."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(ở) tầng dưới",
+    "definition": "Nằm ở tầng dưới.",
+    "pattern": "downstairs + N",
+    "examples": [
+     {
+      "en": "Use the downstairs toilet.",
+      "vi": "Dùng nhà vệ sinh tầng dưới đi."
+     },
+     {
+      "en": "The downstairs rooms are cooler.",
+      "vi": "Các phòng tầng dưới mát hơn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tầng dưới",
+    "definition": "Phần tầng dưới của ngôi nhà.",
+    "examples": [
+     {
+      "en": "The downstairs was flooded after the storm.",
+      "vi": "Tầng dưới bị ngập sau cơn bão."
+     },
+     {
+      "en": "We're cleaning the downstairs today.",
+      "vi": "Hôm nay chúng tôi dọn tầng dưới."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "come downstairs",
+    "vi": "xuống nhà",
+    "example": "Come downstairs for dinner."
+   },
+   {
+    "en": "go downstairs",
+    "vi": "đi xuống lầu"
+   },
+   {
+    "en": "downstairs neighbour",
+    "vi": "hàng xóm tầng dưới"
+   }
+  ],
+  "usage_notes": [
+   "Là trạng từ nên không dùng “to”: go downstairs.",
+   "Trong nhà ống Việt Nam, “downstairs” thường là tầng trệt."
+  ],
+  "confusables": [
+   {
+    "word": "upstairs",
+    "note": "trên lầu."
+   }
+  ],
+  "antonyms": [
+   "upstairs"
+  ],
+  "related": [
+   "stairs",
+   "floor",
+   "upstairs",
+   "ground floor"
+  ]
+ },
+ "drawer": {
+  "ipa": {
+   "uk": "/drɔː/",
+   "us": "/drɔːr/"
+  },
+  "syllables": "drawer",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nghĩa “ngăn kéo” đọc một âm tiết /drɔː/ (Anh), /drɔːr/ (Mỹ): ĐROO.",
+   "Nghĩa “người vẽ” đọc hai âm tiết /ˈdrɔːə/, ít gặp."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngăn kéo",
+    "definition": "Hộp có thể kéo ra đẩy vào trong bàn, tủ.",
+    "pattern": "in the drawer",
+    "examples": [
+     {
+      "en": "My passport is in the top drawer.",
+      "vi": "Hộ chiếu của tôi ở ngăn kéo trên cùng."
+     },
+     {
+      "en": "Open the drawer and take a pen.",
+      "vi": "Mở ngăn kéo lấy một cây bút."
+     },
+     {
+      "en": "She keeps her socks in this drawer.",
+      "vi": "Cô ấy cất tất trong ngăn kéo này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "drawers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "top drawer",
+    "vi": "ngăn kéo trên cùng"
+   },
+   {
+    "en": "desk drawer",
+    "vi": "ngăn kéo bàn"
+   },
+   {
+    "en": "chest of drawers",
+    "vi": "tủ nhiều ngăn kéo",
+    "example": "My clothes are in the chest of drawers."
+   },
+   {
+    "en": "open/close a drawer",
+    "vi": "mở/đóng ngăn kéo"
+   }
+  ],
+  "usage_notes": [
+   "Đồ để “in the drawer” (bên trong ngăn kéo), không nói “on the drawer”.",
+   "“chest of drawers” là tủ thấp gồm nhiều ngăn kéo để quần áo."
+  ],
+  "confusables": [
+   {
+    "word": "draw",
+    "note": "vẽ; kéo."
+   },
+   {
+    "word": "drawing",
+    "note": "bức vẽ."
+   }
+  ],
+  "related": [
+   "desk",
+   "cupboard",
+   "shelf",
+   "wardrobe"
+  ]
+ },
+ "dress": {
+  "ipa": {
+   "uk": "/dres/",
+   "us": "/dres/"
+  },
+  "syllables": "dress",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /dr/ đọc liền: ĐRES, không chèn âm thành “đơ-rét”.",
+   "Âm /e/ ngắn và kết thúc bằng /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "váy liền, đầm",
+    "definition": "Trang phục nữ gồm áo và váy liền một mảnh.",
+    "pattern": "wear a dress",
+    "examples": [
+     {
+      "en": "She's wearing a red dress.",
+      "vi": "Cô ấy đang mặc một chiếc váy đỏ."
+     },
+     {
+      "en": "I bought a new dress for the wedding.",
+      "vi": "Tôi mua một chiếc đầm mới để đi đám cưới."
+     },
+     {
+      "en": "That dress looks lovely on you.",
+      "vi": "Chiếc váy đó hợp với bạn lắm."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "mặc quần áo (cho ai)",
+    "definition": "Mặc quần áo cho mình hoặc người khác.",
+    "pattern": "dress (somebody) · get dressed",
+    "examples": [
+     {
+      "en": "Mum dressed the baby in warm clothes.",
+      "vi": "Mẹ mặc đồ ấm cho em bé."
+     },
+     {
+      "en": "She dresses very well.",
+      "vi": "Cô ấy ăn mặc rất đẹp."
+     },
+     {
+      "en": "Hurry up and get dressed!",
+      "vi": "Nhanh lên, mặc quần áo vào!"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trang phục, cách ăn mặc",
+    "definition": "Kiểu trang phục nói chung (không đếm được).",
+    "pattern": "traditional/casual dress",
+    "examples": [
+     {
+      "en": "The ao dai is the traditional dress of Vietnam.",
+      "vi": "Áo dài là trang phục truyền thống của Việt Nam."
+     },
+     {
+      "en": "The party has no dress code.",
+      "vi": "Bữa tiệc không có quy định trang phục."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dresses"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "dressed",
+    "ipa": "/drest/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "dressed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wedding dress",
+    "vi": "váy cưới"
+   },
+   {
+    "en": "get dressed",
+    "vi": "mặc quần áo"
+   },
+   {
+    "en": "dress up",
+    "vi": "ăn diện, hóa trang",
+    "example": "The kids dressed up as superheroes."
+   },
+   {
+    "en": "dress code",
+    "vi": "quy định trang phục"
+   },
+   {
+    "en": "be dressed in",
+    "vi": "mặc (màu, đồ gì)"
+   }
+  ],
+  "usage_notes": [
+   "“dress” (danh từ) là váy liền; chân váy là “skirt”.",
+   "Mặc quần áo: “get dressed” (không có tân ngữ); “put on” + món đồ; “wear” chỉ trạng thái đang mặc."
+  ],
+  "confusables": [
+   {
+    "word": "skirt",
+    "note": "chân váy."
+   },
+   {
+    "word": "address",
+    "note": "địa chỉ; chứa chữ dress."
+   }
+  ],
+  "antonyms": [
+   "undress"
+  ],
+  "related": [
+   "skirt",
+   "clothes",
+   "gown",
+   "ao dai"
+  ]
+ },
+ "do-homework": {
+  "ipa": {
+   "uk": "/ˌduː ˈhəʊmwɜːk/",
+   "us": "/ˌduː ˈhoʊmwɝːk/"
+  },
+  "syllables": "do home·work",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“homework” trọng âm ở âm đầu: HÂUM-wơơk.",
+   "“work” có âm /ɜː/ dài, khác “walk”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "làm bài tập về nhà",
+    "definition": "Làm bài tập giáo viên giao để làm ở nhà.",
+    "pattern": "do + my/your + homework",
+    "examples": [
+     {
+      "en": "I do my homework after dinner.",
+      "vi": "Tôi làm bài tập sau bữa tối."
+     },
+     {
+      "en": "Have you done your homework yet?",
+      "vi": "Con đã làm bài tập chưa?"
+     },
+     {
+      "en": "She's doing her English homework.",
+      "vi": "Cô ấy đang làm bài tập tiếng Anh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "did (my) homework"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "done (my) homework"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do your homework",
+    "vi": "làm bài tập của con"
+   },
+   {
+    "en": "finish your homework",
+    "vi": "làm xong bài tập"
+   },
+   {
+    "en": "hand in homework",
+    "vi": "nộp bài tập",
+    "example": "Please hand in your homework on Friday."
+   },
+   {
+    "en": "a lot of homework",
+    "vi": "nhiều bài tập"
+   }
+  ],
+  "usage_notes": [
+   "Động từ đi kèm là “do”, không phải “make”: do homework.",
+   "“homework” không đếm được: a lot of homework, không nói “homeworks” hay “a homework”."
+  ],
+  "confusables": [
+   {
+    "word": "housework",
+    "note": "việc nhà."
+   },
+   {
+    "word": "assignment",
+    "note": "bài tập lớn, bài được giao (đếm được)."
+   }
+  ],
+  "related": [
+   "homework",
+   "study",
+   "exercise",
+   "go to school"
+  ]
+ },
+ "day-off": {
+  "ipa": {
+   "uk": "/ˌdeɪ ˈɒf/",
+   "us": "/ˌdeɪ ˈɔːf/"
+  },
+  "syllables": "day off",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nối âm: “day off” đọc liền “đêi-YOF”, trọng âm ở “off”.",
+   "“off” kết thúc bằng /f/ rõ; đừng đọc “óp”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngày nghỉ",
+    "definition": "Ngày không phải đi làm hoặc đi học.",
+    "pattern": "take a day off · have a day off",
+    "examples": [
+     {
+      "en": "Tomorrow is my day off.",
+      "vi": "Mai là ngày nghỉ của tôi."
+     },
+     {
+      "en": "I took a day off to visit my grandma.",
+      "vi": "Tôi xin nghỉ một ngày để thăm bà."
+     },
+     {
+      "en": "What do you do on your day off?",
+      "vi": "Ngày nghỉ bạn thường làm gì?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "days off"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take a day off",
+    "vi": "xin nghỉ một ngày"
+   },
+   {
+    "en": "on my day off",
+    "vi": "vào ngày nghỉ của tôi",
+    "example": "I sleep late on my day off."
+   },
+   {
+    "en": "a day off work/school",
+    "vi": "một ngày nghỉ làm/học"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều là “days off”, không phải “day offs”.",
+   "“day off” là ngày nghỉ của riêng một người; ngày lễ chung là “public holiday” hoặc “bank holiday” (Anh)."
+  ],
+  "confusables": [
+   {
+    "word": "holiday",
+    "note": "kỳ nghỉ, ngày lễ."
+   },
+   {
+    "word": "weekend",
+    "note": "cuối tuần."
+   }
+  ],
+  "antonyms": [
+   "working day"
+  ],
+  "related": [
+   "holiday",
+   "weekend",
+   "leave",
+   "vacation"
+  ]
+ },
+ "deer": {
+  "ipa": {
+   "uk": "/dɪə(r)/",
+   "us": "/dɪr/"
+  },
+  "syllables": "deer",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /dɪə/ giống hệt “dear” (thân mến).",
+   "Giọng Mỹ có /r/ cuối rõ: DIR; giọng Anh không đọc /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con hươu, con nai",
+    "definition": "Loài thú ăn cỏ, chạy nhanh, con đực thường có sừng nhánh.",
+    "examples": [
+     {
+      "en": "We saw a deer in the forest.",
+      "vi": "Chúng tôi thấy một con nai trong rừng."
+     },
+     {
+      "en": "Deer eat grass and leaves.",
+      "vi": "Hươu nai ăn cỏ và lá cây."
+     },
+     {
+      "en": "There are many deer in this national park.",
+      "vi": "Có rất nhiều hươu trong vườn quốc gia này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "deer (không đổi)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a herd of deer",
+    "vi": "một đàn hươu"
+   },
+   {
+    "en": "deer antlers",
+    "vi": "sừng hươu",
+    "example": "Deer antlers fall off every year."
+   },
+   {
+    "en": "sika deer",
+    "vi": "hươu sao"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều giữ nguyên: one deer, two deer (không nói “deers”).",
+   "Hươu cái là “doe”, hươu đực là “stag” hoặc “buck”, con non là “fawn”."
+  ],
+  "confusables": [
+   {
+    "word": "dear",
+    "note": "thân mến; đọc giống hệt deer."
+   },
+   {
+    "word": "reindeer",
+    "note": "tuần lộc, kéo xe ông già Noel."
+   }
+  ],
+  "related": [
+   "reindeer",
+   "antler",
+   "forest",
+   "horse"
+  ]
+ }
+}

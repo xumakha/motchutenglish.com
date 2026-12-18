@@ -1,0 +1,124 @@
+{
+ "quiet": {
+  "ipa": {
+   "uk": "/ˈkwaɪət/",
+   "us": "/ˈkwaɪət/"
+  },
+  "syllables": "qui·et",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Hai âm tiết: KWAI-ət. Đừng nhầm với “quite” /kwaɪt/ (khá) chỉ có một âm tiết."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "trầm tính, ít nói",
+    "definition": "Không nói nhiều, tính cách nhẹ nhàng.",
+    "examples": [
+     {
+      "en": "She's a quiet girl.",
+      "vi": "Cô ấy là một cô gái ít nói."
+     },
+     {
+      "en": "My brother is quiet but kind.",
+      "vi": "Anh tôi trầm tính nhưng tốt bụng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "yên tĩnh, im lặng",
+    "definition": "Ít tiếng ồn; ít người qua lại.",
+    "examples": [
+     {
+      "en": "Be quiet, the baby is sleeping.",
+      "vi": "Im lặng nào, em bé đang ngủ."
+     },
+     {
+      "en": "We live on a quiet street.",
+      "vi": "Chúng tôi sống trên một con phố yên tĩnh."
+     },
+     {
+      "en": "The library is very quiet.",
+      "vi": "Thư viện rất yên tĩnh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự yên tĩnh",
+    "definition": "Sự yên lặng.",
+    "examples": [
+     {
+      "en": "I need some peace and quiet.",
+      "vi": "Tôi cần chút yên tĩnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "quieter"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "quietest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "quietly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "be quiet",
+    "vi": "giữ im lặng",
+    "example": "Please be quiet in class."
+   },
+   {
+    "en": "quiet place",
+    "vi": "nơi yên tĩnh",
+    "example": "Let's find a quiet place to talk."
+   },
+   {
+    "en": "peace and quiet",
+    "vi": "sự yên bình",
+    "example": "I go to the countryside for peace and quiet."
+   },
+   {
+    "en": "keep quiet",
+    "vi": "giữ im lặng, giữ kín",
+    "example": "Keep quiet about the surprise."
+   }
+  ],
+  "usage_notes": [
+   "Ba từ dễ nhầm: quiet (yên tĩnh), quite (khá), quit (bỏ, nghỉ).",
+   "“quiet” tả người là ít nói, không có nghĩa xấu."
+  ],
+  "confusables": [
+   {
+    "word": "quite",
+    "note": "khá, khá là."
+   },
+   {
+    "word": "quit",
+    "note": "từ bỏ, nghỉ việc."
+   }
+  ],
+  "synonyms": [
+   "silent",
+   "calm",
+   "shy"
+  ],
+  "antonyms": [
+   "loud",
+   "noisy"
+  ],
+  "related": [
+   "silent",
+   "calm",
+   "noise"
+  ]
+ }
+}

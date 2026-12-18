@@ -1,0 +1,1624 @@
+{
+ "aunt": {
+  "ipa": {
+   "uk": "/ɑːnt/",
+   "us": "/ænt/"
+  },
+  "syllables": "aunt",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Giọng Anh – Anh đọc /ɑːnt/ với âm /ɑː/ dài, giống \"aren't\"; giọng Anh – Mỹ thường đọc /ænt/, nghe giống hệt \"ant\" (con kiến).",
+   "Từ có một âm tiết, chữ \"u\" không phát âm thành âm riêng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cô, dì, bác gái, thím, mợ",
+    "definition": "Chị hoặc em gái của bố hoặc mẹ; cũng dùng cho vợ của chú, bác, cậu.",
+    "pattern": "Aunt + tên (Aunt Mary) · my/your aunt",
+    "examples": [
+     {
+      "en": "My aunt lives in Da Nang.",
+      "vi": "Dì tôi sống ở Đà Nẵng."
+     },
+     {
+      "en": "We visited Aunt Lan at Tet.",
+      "vi": "Chúng tôi đến thăm cô Lan vào dịp Tết."
+     },
+     {
+      "en": "She is my favourite aunt.",
+      "vi": "Cô ấy là người cô mà tôi quý nhất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "aunts",
+    "ipa": "/ɑːnts/"
+   },
+   {
+    "label": "Cách gọi thân mật",
+    "form": "auntie / aunty",
+    "ipa": "/ˈɑːnti/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "great-aunt",
+    "vi": "bà cô, bà dì (cô/dì của bố mẹ)",
+    "example": "My great-aunt is ninety years old."
+   },
+   {
+    "en": "aunt and uncle",
+    "vi": "cô chú, dì dượng",
+    "example": "I stayed with my aunt and uncle last summer."
+   },
+   {
+    "en": "on my mother's side",
+    "vi": "bên ngoại",
+    "example": "She's my aunt on my mother's side."
+   }
+  ],
+  "idioms": [],
+  "usage_notes": [
+   "Tiếng Anh không phân biệt cô/dì/bác gái/thím/mợ như tiếng Việt: tất cả đều là \"aunt\". Muốn rõ hơn thì nói \"my father's sister\" hoặc \"my aunt on my mother's side\".",
+   "Khi đi kèm tên riêng, viết hoa: Aunt Mary. Trẻ em thường gọi \"Auntie\"."
+  ],
+  "confusables": [
+   {
+    "word": "ant",
+    "note": "con kiến; giọng Mỹ đọc giống \"aunt\"."
+   },
+   {
+    "word": "uncle",
+    "note": "chú, bác trai, cậu, dượng: từ tương ứng phía nam."
+   }
+  ],
+  "synonyms": [
+   "auntie"
+  ],
+  "antonyms": [],
+  "related": [
+   "uncle",
+   "niece",
+   "nephew",
+   "cousin",
+   "grandmother"
+  ]
+ },
+ "adult": {
+  "ipa": {
+   "uk": "/ˈædʌlt/",
+   "us": "/əˈdʌlt/"
+  },
+  "syllables": "a·dult",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Giọng Anh thường nhấn âm đầu: AD-ult; giọng Mỹ hay nhấn âm sau: ə-DULT. Cả hai đều đúng.",
+   "Cụm cuối /lt/ cần đọc đủ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người lớn",
+    "definition": "Người đã trưởng thành, thường từ 18 tuổi trở lên.",
+    "examples": [
+     {
+      "en": "Tickets are 100,000 dong for adults.",
+      "vi": "Vé người lớn giá 100.000 đồng."
+     },
+     {
+      "en": "Children must be with an adult.",
+      "vi": "Trẻ em phải đi cùng người lớn."
+     },
+     {
+      "en": "Now that you're an adult, you must decide.",
+      "vi": "Giờ con đã lớn rồi, con phải tự quyết định."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "trưởng thành, dành cho người lớn",
+    "definition": "Đã lớn hoàn toàn; hoặc dành riêng cho người lớn.",
+    "examples": [
+     {
+      "en": "An adult elephant is very heavy.",
+      "vi": "Một con voi trưởng thành rất nặng."
+     },
+     {
+      "en": "She has two adult children.",
+      "vi": "Bà ấy có hai người con đã trưởng thành."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "adults"
+   },
+   {
+    "label": "Danh từ",
+    "form": "adulthood (tuổi trưởng thành)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "young adult",
+    "vi": "thanh niên",
+    "example": "The book is for young adults."
+   },
+   {
+    "en": "adult ticket",
+    "vi": "vé người lớn",
+    "example": "Two adult tickets and one child ticket, please."
+   },
+   {
+    "en": "adult education",
+    "vi": "giáo dục người lớn",
+    "example": "She teaches in adult education."
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa trong vé, biển báo: “adult” và “child”.",
+   "Cụm “adult content/film” mang nghĩa nội dung người lớn, nên cẩn thận khi dùng."
+  ],
+  "synonyms": [
+   "grown-up"
+  ],
+  "antonyms": [
+   "child",
+   "kid"
+  ],
+  "related": [
+   "teenager",
+   "grown-up",
+   "mature"
+  ]
+ },
+ "age": {
+  "ipa": {
+   "uk": "/eɪdʒ/",
+   "us": "/eɪdʒ/"
+  },
+  "syllables": "age",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /eɪdʒ/ (AYJ): nguyên âm đôi /eɪ/ và âm cuối /dʒ/ như “gi” bật; không đọc thành “ây” hay “ết”.",
+   "Âm cuối cần rõ để không nhầm với “a” hoặc “aid”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tuổi",
+    "definition": "Số năm một người hoặc vật đã sống, tồn tại.",
+    "pattern": "at the age of + số · the same age",
+    "examples": [
+     {
+      "en": "What's your age?",
+      "vi": "Bạn bao nhiêu tuổi?"
+     },
+     {
+      "en": "He started school at the age of six.",
+      "vi": "Cậu ấy đi học lúc sáu tuổi."
+     },
+     {
+      "en": "We are the same age.",
+      "vi": "Chúng tôi bằng tuổi nhau."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thời đại",
+    "definition": "Một giai đoạn dài trong lịch sử.",
+    "examples": [
+     {
+      "en": "We live in the digital age.",
+      "vi": "Chúng ta sống trong thời đại số."
+     },
+     {
+      "en": "The Stone Age was a long time ago.",
+      "vi": "Thời kỳ đồ đá đã cách đây rất lâu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "rất lâu (ages)",
+    "definition": "Khoảng thời gian rất dài (thân mật).",
+    "examples": [
+     {
+      "en": "I haven't seen you for ages!",
+      "vi": "Lâu lắm rồi không gặp bạn!"
+     },
+     {
+      "en": "We waited ages for the bus.",
+      "vi": "Chúng tôi đợi xe buýt mãi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ages"
+   },
+   {
+    "label": "Động từ",
+    "form": "age (già đi)"
+   },
+   {
+    "label": "Tính từ",
+    "form": "aged"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at the age of",
+    "vi": "ở tuổi",
+    "example": "She learned to swim at the age of five."
+   },
+   {
+    "en": "the same age",
+    "vi": "cùng tuổi",
+    "example": "My cousin and I are the same age."
+   },
+   {
+    "en": "for ages",
+    "vi": "rất lâu",
+    "example": "I've known her for ages."
+   },
+   {
+    "en": "old age",
+    "vi": "tuổi già",
+    "example": "He lived happily in his old age."
+   }
+  ],
+  "usage_notes": [
+   "Hỏi tuổi tự nhiên hơn là “How old are you?”; “What's your age?” nghe như điền form.",
+   "Hỏi tuổi người lớn có thể bị xem là bất lịch sự ở các nước nói tiếng Anh."
+  ],
+  "related": [
+   "old",
+   "young",
+   "birthday",
+   "year"
+  ]
+ },
+ "ask": {
+  "ipa": {
+   "uk": "/ɑːsk/",
+   "us": "/æsk/"
+  },
+  "syllables": "ask",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm cuối /sk/ phải đọc đủ: ASK, không đọc thành “át” hay “ách”.",
+   "Giọng Anh âm /ɑː/ dài, giọng Mỹ âm /æ/. Quá khứ “asked” đọc /ɑːskt/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "hỏi",
+    "definition": "Đặt câu hỏi để biết thông tin.",
+    "pattern": "ask sb sth · ask about sth",
+    "examples": [
+     {
+      "en": "Can I ask a question?",
+      "vi": "Em hỏi một câu được không ạ?"
+     },
+     {
+      "en": "Ask your teacher.",
+      "vi": "Hỏi cô giáo đi."
+     },
+     {
+      "en": "She asked me where I lived.",
+      "vi": "Cô ấy hỏi tôi sống ở đâu."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nhờ, yêu cầu, xin",
+    "definition": "Đề nghị ai làm gì hoặc xin cái gì.",
+    "pattern": "ask sb to V · ask for sth",
+    "examples": [
+     {
+      "en": "I asked him to help me.",
+      "vi": "Tôi nhờ anh ấy giúp."
+     },
+     {
+      "en": "He asked for a glass of water.",
+      "vi": "Anh ấy xin một cốc nước."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "mời",
+    "definition": "Mời ai đi đâu.",
+    "examples": [
+     {
+      "en": "He asked her out to dinner.",
+      "vi": "Anh ấy mời cô ấy đi ăn tối."
+     },
+     {
+      "en": "They asked us to their wedding.",
+      "vi": "Họ mời chúng tôi dự đám cưới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "asked",
+    "ipa": "/ɑːskt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "asked",
+    "ipa": "/ɑːskt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "asking"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "asks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ask a question",
+    "vi": "đặt câu hỏi",
+    "example": "Raise your hand to ask a question."
+   },
+   {
+    "en": "ask for help",
+    "vi": "nhờ giúp đỡ",
+    "example": "Don't be afraid to ask for help."
+   },
+   {
+    "en": "ask for directions",
+    "vi": "hỏi đường",
+    "example": "We asked for directions to the hotel."
+   },
+   {
+    "en": "ask someone out",
+    "vi": "rủ ai đi chơi, hẹn hò",
+    "example": "He finally asked her out."
+   }
+  ],
+  "usage_notes": [
+   "“Ask for” là xin/đòi cái gì; “ask” + người + to V là nhờ ai làm gì.",
+   "Không nói “ask to him”; đúng là “ask him”."
+  ],
+  "antonyms": [
+   "answer",
+   "reply"
+  ],
+  "related": [
+   "question",
+   "answer",
+   "request"
+  ]
+ },
+ "arrive": {
+  "ipa": {
+   "uk": "/əˈraɪv/",
+   "us": "/əˈraɪv/"
+  },
+  "syllables": "ar·rive",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: ə-RAIV. Âm /v/ cuối phải rõ, không đọc thành “ơ-rai”.",
+   "Âm đầu /ə/ rất nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đến nơi",
+    "definition": "Đến được nơi mình muốn đến.",
+    "pattern": "arrive in + thành phố/quốc gia · arrive at + địa điểm nhỏ",
+    "examples": [
+     {
+      "en": "We arrived in Hanoi at noon.",
+      "vi": "Chúng tôi đến Hà Nội lúc trưa."
+     },
+     {
+      "en": "The bus arrives at the station at five.",
+      "vi": "Xe buýt đến bến lúc năm giờ."
+     },
+     {
+      "en": "Call me when you arrive.",
+      "vi": "Đến nơi thì gọi cho tôi nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "arrived",
+    "ipa": "/əˈraɪvd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "arrived",
+    "ipa": "/əˈraɪvd/"
+   },
+   {
+    "label": "V-ing",
+    "form": "arriving"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "arrives"
+   },
+   {
+    "label": "Danh từ",
+    "form": "arrival (sự đến)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "arrive at",
+    "vi": "đến (địa điểm cụ thể)",
+    "example": "We arrived at the airport early."
+   },
+   {
+    "en": "arrive in",
+    "vi": "đến (thành phố, quốc gia)",
+    "example": "She arrived in Japan last week."
+   },
+   {
+    "en": "arrive on time",
+    "vi": "đến đúng giờ",
+    "example": "Please arrive on time."
+   },
+   {
+    "en": "arrive late",
+    "vi": "đến muộn",
+    "example": "He always arrives late."
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “arrive to”: nói “arrive in Hanoi”, “arrive at school”.",
+   "Với “home”, “here”, “there” không dùng giới từ: “arrive home”."
+  ],
+  "synonyms": [
+   "reach",
+   "get to"
+  ],
+  "antonyms": [
+   "leave",
+   "depart"
+  ],
+  "related": [
+   "arrival",
+   "come",
+   "reach"
+  ]
+ },
+ "afternoon": {
+  "ipa": {
+   "uk": "/ˌɑːftəˈnuːn/",
+   "us": "/ˌæftərˈnuːn/"
+  },
+  "syllables": "af·ter·noon",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm chính ở âm tiết cuối: af-ter-NOON. Người Việt hay nhấn sai vào “af”.",
+   "“oo” là /uː/ dài; giọng Anh đọc “a” dài /ɑː/, giọng Mỹ đọc /æ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "buổi chiều",
+    "definition": "Khoảng thời gian từ trưa đến chiều tối.",
+    "examples": [
+     {
+      "en": "Good afternoon, class!",
+      "vi": "Chào các em buổi chiều!"
+     },
+     {
+      "en": "I take a nap in the afternoon.",
+      "vi": "Tôi ngủ trưa vào buổi chiều."
+     },
+     {
+      "en": "We have English on Friday afternoon.",
+      "vi": "Chúng tôi học tiếng Anh vào chiều thứ Sáu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "afternoons"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the afternoon",
+    "vi": "vào buổi chiều",
+    "example": "I play football in the afternoon."
+   },
+   {
+    "en": "this afternoon",
+    "vi": "chiều nay",
+    "example": "Are you free this afternoon?"
+   },
+   {
+    "en": "good afternoon",
+    "vi": "chào buổi chiều",
+    "example": "Good afternoon, sir."
+   },
+   {
+    "en": "late afternoon",
+    "vi": "chiều muộn",
+    "example": "It often rains in the late afternoon."
+   }
+  ],
+  "usage_notes": [
+   "“in the afternoon” nhưng “on Sunday afternoon” và “this/tomorrow afternoon” (không giới từ).",
+   "“afternoon” thường tính từ khoảng 12 giờ trưa đến 5–6 giờ chiều."
+  ],
+  "confusables": [
+   {
+    "word": "evening",
+    "note": "buổi tối."
+   }
+  ],
+  "related": [
+   "morning",
+   "evening",
+   "noon",
+   "lunch"
+  ]
+ },
+ "april": {
+  "ipa": {
+   "uk": "/ˈeɪprəl/",
+   "us": "/ˈeɪprəl/"
+  },
+  "syllables": "A·pril",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: AY-prəl. “A” đọc /eɪ/ như “ây”, không đọc “a-pờ-rin”.",
+   "Cuối /rəl/ nhẹ, kết thúc bằng /l/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng Tư",
+    "definition": "Tháng thứ tư của năm dương lịch.",
+    "examples": [
+     {
+      "en": "Vietnam's Reunification Day is on 30th April.",
+      "vi": "Ngày Thống nhất của Việt Nam là 30 tháng Tư."
+     },
+     {
+      "en": "The weather gets hot in April.",
+      "vi": "Tháng Tư trời bắt đầu nóng."
+     },
+     {
+      "en": "Her baby was born in April.",
+      "vi": "Em bé của cô ấy sinh vào tháng Tư."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "Apr"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in April",
+    "vi": "vào tháng Tư",
+    "example": "We'll go to the beach in April."
+   },
+   {
+    "en": "April Fool's Day",
+    "vi": "ngày Cá tháng Tư",
+    "example": "Don't believe him, it's April Fool's Day!"
+   },
+   {
+    "en": "mid-April",
+    "vi": "giữa tháng Tư",
+    "example": "The exam is in mid-April."
+   }
+  ],
+  "usage_notes": [
+   "Ngày 1/4 là “April Fool's Day”, ngày nói đùa vô hại.",
+   "Tên tháng viết hoa."
+  ],
+  "confusables": [
+   {
+    "word": "apple",
+    "note": "quả táo; phần đầu viết gần giống."
+   }
+  ],
+  "related": [
+   "march",
+   "may",
+   "month",
+   "spring"
+  ]
+ },
+ "august": {
+  "ipa": {
+   "uk": "/ˈɔːɡəst/",
+   "us": "/ˈɔːɡəst/"
+  },
+  "syllables": "Au·gust",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu “AU-”; “au” đọc /ɔː/ (giống “o” dài), không đọc “au” như tiếng Việt.",
+   "Âm cuối /st/ phải đọc đủ cả /s/ và /t/: AU-gơst, không nuốt thành “ơt”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tháng Tám",
+    "definition": "Tháng thứ tám trong năm, sau tháng Bảy và trước tháng Chín.",
+    "pattern": "in August · on August 15th",
+    "examples": [
+     {
+      "en": "My birthday is in August.",
+      "vi": "Sinh nhật tôi vào tháng Tám."
+     },
+     {
+      "en": "It often rains a lot in August.",
+      "vi": "Tháng Tám thường mưa nhiều."
+     },
+     {
+      "en": "School starts again in late August.",
+      "vi": "Trường học lại vào cuối tháng Tám."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in August",
+    "vi": "vào tháng Tám",
+    "example": "We went to Sa Pa in August."
+   },
+   {
+    "en": "early/late August",
+    "vi": "đầu/cuối tháng Tám",
+    "example": "The results come out in early August."
+   },
+   {
+    "en": "last/next August",
+    "vi": "tháng Tám năm ngoái/năm sau"
+   }
+  ],
+  "usage_notes": [
+   "Tên tháng luôn viết hoa: August, không viết “august”.",
+   "Dùng “in” với tháng (in August) nhưng “on” với ngày cụ thể (on August 2nd).",
+   "Viết tắt: Aug."
+  ],
+  "confusables": [
+   {
+    "word": "august",
+    "note": "viết thường, là tính từ hiếm gặp nghĩa “uy nghiêm”, đọc /ɔːˈɡʌst/ nhấn âm sau."
+   }
+  ],
+  "related": [
+   "July",
+   "September",
+   "month",
+   "summer"
+  ]
+ },
+ "autumn": {
+  "ipa": {
+   "uk": "/ˈɔːtəm/",
+   "us": "/ˈɔːtəm/"
+  },
+  "syllables": "au·tumn",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ “n” cuối câm: đọc O-tầm, không đọc “o-tum-n”.",
+   "“au” đọc /ɔː/ dài; nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mùa thu",
+    "definition": "Mùa giữa mùa hè và mùa đông, khi trời mát và lá rụng.",
+    "examples": [
+     {
+      "en": "Hanoi is beautiful in autumn.",
+      "vi": "Hà Nội đẹp vào mùa thu."
+     },
+     {
+      "en": "The leaves turn yellow in autumn.",
+      "vi": "Lá chuyển vàng vào mùa thu."
+     },
+     {
+      "en": "Mid-Autumn Festival is a holiday for children.",
+      "vi": "Tết Trung thu là ngày hội của trẻ em."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "autumns"
+   },
+   {
+    "label": "Tính từ",
+    "form": "autumnal",
+    "ipa": "/ɔːˈtʌmnəl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in (the) autumn",
+    "vi": "vào mùa thu",
+    "example": "We got married in the autumn."
+   },
+   {
+    "en": "autumn leaves",
+    "vi": "lá mùa thu"
+   },
+   {
+    "en": "Mid-Autumn Festival",
+    "vi": "Tết Trung thu",
+    "example": "Kids carry lanterns at the Mid-Autumn Festival."
+   },
+   {
+    "en": "early/late autumn",
+    "vi": "đầu/cuối thu"
+   }
+  ],
+  "usage_notes": [
+   "Người Mỹ thường nói “fall” thay cho “autumn”; người Anh dùng “autumn”.",
+   "Trong tính từ “autumnal” thì chữ “n” lại được đọc."
+  ],
+  "synonyms": [
+   "fall"
+  ],
+  "antonyms": [
+   "spring"
+  ],
+  "related": [
+   "summer",
+   "winter",
+   "season",
+   "leaf"
+  ]
+ },
+ "arm": {
+  "ipa": {
+   "uk": "/ɑːm/",
+   "us": "/ɑːrm/"
+  },
+  "syllables": "arm",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /ɑː/ dài, mở miệng rộng: AAM. Giọng Mỹ có /r/: “arm”.",
+   "Âm /m/ cuối phải ngậm môi lại, đừng bỏ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cánh tay",
+    "definition": "Phần cơ thể từ vai đến bàn tay.",
+    "examples": [
+     {
+      "en": "She broke her arm last year.",
+      "vi": "Năm ngoái cô ấy bị gãy tay."
+     },
+     {
+      "en": "He carried the baby in his arms.",
+      "vi": "Anh ấy bế em bé trên tay."
+     },
+     {
+      "en": "Stretch your arms above your head.",
+      "vi": "Duỗi hai tay lên quá đầu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tay (ghế), ống tay áo",
+    "definition": "Phần của đồ vật giống hoặc dành cho cánh tay.",
+    "examples": [
+     {
+      "en": "He sat on the arm of the sofa.",
+      "vi": "Anh ấy ngồi lên tay ghế sofa."
+     },
+     {
+      "en": "The arms of this shirt are too long.",
+      "vi": "Tay áo sơ mi này dài quá."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vũ khí (số nhiều: arms)",
+    "definition": "Vũ khí, súng đạn; luôn dùng ở dạng số nhiều.",
+    "examples": [
+     {
+      "en": "The country stopped selling arms.",
+      "vi": "Nước đó đã ngừng bán vũ khí."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "trang bị vũ khí",
+    "definition": "Cung cấp vũ khí; thường gặp ở dạng “armed” (có vũ trang).",
+    "pattern": "be armed with something",
+    "examples": [
+     {
+      "en": "The robbers were armed with knives.",
+      "vi": "Bọn cướp có mang dao."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "arms"
+   },
+   {
+    "label": "Tính từ",
+    "form": "armed"
+   },
+   {
+    "label": "Danh từ (quân đội)",
+    "form": "army"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "broken arm",
+    "vi": "tay bị gãy"
+   },
+   {
+    "en": "arm in arm",
+    "vi": "khoác tay nhau",
+    "example": "They walked arm in arm."
+   },
+   {
+    "en": "fold your arms",
+    "vi": "khoanh tay",
+    "example": "He folded his arms and waited."
+   },
+   {
+    "en": "in somebody's arms",
+    "vi": "trong vòng tay ai"
+   }
+  ],
+  "usage_notes": [
+   "“arm” là cả cánh tay, “hand” là bàn tay. Gãy tay thường là “break your arm”.",
+   "“Arms” với nghĩa vũ khí xuất hiện trong tin tức, ví dụ “arms race” (chạy đua vũ trang)."
+  ],
+  "related": [
+   "hand",
+   "elbow",
+   "shoulder",
+   "finger",
+   "body"
+  ]
+ },
+ "accident": {
+  "ipa": {
+   "uk": "/ˈæksɪdənt/",
+   "us": "/ˈæksɪdənt/"
+  },
+  "syllables": "ac·ci·dent",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: ÆK-xi-đơnt. “cc” đọc /ks/, không đọc “ác-xi-đen” với /k/ mất.",
+   "Âm cuối /nt/ nhẹ, đừng bỏ /t/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tai nạn",
+    "definition": "Sự việc bất ngờ gây thương tích hoặc thiệt hại.",
+    "examples": [
+     {
+      "en": "There was a car accident on the bridge.",
+      "vi": "Có một vụ tai nạn ô tô trên cầu."
+     },
+     {
+      "en": "He broke his leg in a motorbike accident.",
+      "vi": "Anh ấy gãy chân trong một vụ tai nạn xe máy."
+     },
+     {
+      "en": "Always wear a helmet to avoid accidents.",
+      "vi": "Luôn đội mũ bảo hiểm để tránh tai nạn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự tình cờ, sơ suất",
+    "definition": "Việc xảy ra không cố ý hoặc ngẫu nhiên.",
+    "pattern": "by accident",
+    "examples": [
+     {
+      "en": "Sorry, it was an accident.",
+      "vi": "Xin lỗi, tôi không cố ý."
+     },
+     {
+      "en": "We met by accident at the market.",
+      "vi": "Chúng tôi tình cờ gặp nhau ở chợ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "accidents"
+   },
+   {
+    "label": "Tính từ",
+    "form": "accidental"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "accidentally"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "traffic/car accident",
+    "vi": "tai nạn giao thông/ô tô"
+   },
+   {
+    "en": "have an accident",
+    "vi": "bị tai nạn",
+    "example": "She had an accident on her way home."
+   },
+   {
+    "en": "by accident",
+    "vi": "tình cờ, vô tình",
+    "example": "I deleted the file by accident."
+   },
+   {
+    "en": "serious accident",
+    "vi": "tai nạn nghiêm trọng"
+   }
+  ],
+  "usage_notes": [
+   "“by accident” = vô tình, không cố ý; trái nghĩa là “on purpose”.",
+   "“Bị tai nạn” thường nói “have an accident” hoặc “be in an accident”."
+  ],
+  "related": [
+   "emergency",
+   "injury",
+   "hospital",
+   "crash"
+  ]
+ },
+ "appointment": {
+  "ipa": {
+   "uk": "/əˈpɔɪntmənt/",
+   "us": "/əˈpɔɪntmənt/"
+  },
+  "syllables": "ap·point·ment",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: ơ-POINT-mơnt. Âm “a” đầu rất nhẹ /ə/.",
+   "/t/ trong “point” trước /m/ thường đọc rất nhẹ hoặc nuốt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cuộc hẹn, lịch hẹn",
+    "definition": "Thời gian đã sắp xếp để gặp ai, nhất là bác sĩ, nha sĩ hay công việc.",
+    "examples": [
+     {
+      "en": "I have a dentist appointment at 3 p.m.",
+      "vi": "Tôi có hẹn nha sĩ lúc 3 giờ chiều."
+     },
+     {
+      "en": "Can I make an appointment for Monday?",
+      "vi": "Tôi đặt lịch hẹn vào thứ Hai được không?"
+     },
+     {
+      "en": "Sorry, I have to cancel my appointment.",
+      "vi": "Xin lỗi, tôi phải hủy lịch hẹn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự bổ nhiệm",
+    "definition": "Việc chọn ai vào một chức vụ.",
+    "examples": [
+     {
+      "en": "Everyone welcomed her appointment as director.",
+      "vi": "Mọi người hoan nghênh việc bổ nhiệm cô ấy làm giám đốc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "appointments"
+   },
+   {
+    "label": "Động từ",
+    "form": "appoint"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "make/book an appointment",
+    "vi": "đặt lịch hẹn",
+    "example": "I booked an appointment online."
+   },
+   {
+    "en": "cancel an appointment",
+    "vi": "hủy hẹn"
+   },
+   {
+    "en": "doctor's/dentist appointment",
+    "vi": "lịch hẹn bác sĩ/nha sĩ"
+   },
+   {
+    "en": "by appointment",
+    "vi": "theo lịch hẹn",
+    "example": "Visits are by appointment only."
+   },
+   {
+    "en": "miss an appointment",
+    "vi": "lỡ hẹn"
+   }
+  ],
+  "usage_notes": [
+   "“appointment” là cuộc hẹn công việc, khám bệnh; hẹn hò yêu đương là “date”.",
+   "Hẹn đi chơi với bạn bè thường nói “make plans” hoặc “meet up”."
+  ],
+  "confusables": [
+   {
+    "word": "date",
+    "note": "buổi hẹn hò."
+   },
+   {
+    "word": "meeting",
+    "note": "cuộc họp."
+   }
+  ],
+  "related": [
+   "see a doctor",
+   "schedule",
+   "meeting",
+   "doctor"
+  ]
+ },
+ "apartment": {
+  "ipa": {
+   "uk": "/əˈpɑːtmənt/",
+   "us": "/əˈpɑːrtmənt/"
+  },
+  "syllables": "a·part·ment",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: ơ-PAAT-mơnt; âm đầu là /ə/ nhẹ.",
+   "Âm /t/ giữa từ gần như nuốt khi nói nhanh: ơ-PAA-mơnt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "căn hộ (chung cư)",
+    "definition": "Một nhóm phòng để ở trong một tòa nhà nhiều tầng.",
+    "pattern": "an apartment on the + số thứ tự + floor",
+    "examples": [
+     {
+      "en": "We live in an apartment on the tenth floor.",
+      "vi": "Chúng tôi sống trong căn hộ ở tầng mười."
+     },
+     {
+      "en": "The apartment has two bedrooms.",
+      "vi": "Căn hộ có hai phòng ngủ."
+     },
+     {
+      "en": "Apartments in Hanoi are expensive.",
+      "vi": "Căn hộ ở Hà Nội đắt đỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "apartments"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "apartment building",
+    "vi": "tòa chung cư",
+    "example": "They built a new apartment building near the park."
+   },
+   {
+    "en": "rent an apartment",
+    "vi": "thuê căn hộ"
+   },
+   {
+    "en": "studio apartment",
+    "vi": "căn hộ studio (một phòng)"
+   },
+   {
+    "en": "two-bedroom apartment",
+    "vi": "căn hộ hai phòng ngủ"
+   }
+  ],
+  "usage_notes": [
+   "“apartment” phổ biến ở Mỹ; Anh – Anh thường nói “flat”.",
+   "“Chung cư” như cả tòa nhà là “apartment building/block”; một căn trong đó là “apartment”."
+  ],
+  "confusables": [
+   {
+    "word": "department",
+    "note": "phòng ban, khoa; chỉ khác vài chữ cái."
+   },
+   {
+    "word": "flat",
+    "note": "căn hộ (Anh – Anh); cũng là tính từ “phẳng”."
+   }
+  ],
+  "synonyms": [
+   "flat"
+  ],
+  "related": [
+   "house",
+   "building",
+   "rent",
+   "condo"
+  ]
+ },
+ "address": {
+  "ipa": {
+   "uk": "/əˈdres/",
+   "us": "/ˈædres/"
+  },
+  "syllables": "ad·dress",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Danh từ: Anh đọc ơ-ĐRES (trọng âm sau), Mỹ thường đọc Æ-đres (trọng âm đầu). Động từ đọc /əˈdres/ ở cả hai giọng.",
+   "Cụm /dr/ đọc liền như “đr”, không thành “đơ-res”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "địa chỉ",
+    "definition": "Số nhà, tên đường, nơi chốn để tìm hoặc gửi thư; hoặc địa chỉ email, website.",
+    "pattern": "home/email address",
+    "examples": [
+     {
+      "en": "What's your address?",
+      "vi": "Địa chỉ của bạn là gì?"
+     },
+     {
+      "en": "Write your name and address here.",
+      "vi": "Viết tên và địa chỉ của bạn ở đây."
+     },
+     {
+      "en": "I changed my email address.",
+      "vi": "Tôi đã đổi địa chỉ email."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "giải quyết (vấn đề)",
+    "definition": "Bắt tay xử lý một vấn đề.",
+    "pattern": "address a problem/issue",
+    "examples": [
+     {
+      "en": "We need to address this problem now.",
+      "vi": "Chúng ta cần giải quyết vấn đề này ngay."
+     },
+     {
+      "en": "The plan addresses traffic jams in the city.",
+      "vi": "Kế hoạch giải quyết nạn tắc đường trong thành phố."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nói với, phát biểu trước; xưng hô",
+    "definition": "Nói chuyện trực tiếp với ai; gọi ai bằng danh xưng.",
+    "pattern": "address somebody as + N",
+    "examples": [
+     {
+      "en": "The headteacher addressed the whole school.",
+      "vi": "Thầy hiệu trưởng phát biểu trước toàn trường."
+     },
+     {
+      "en": "How should I address your father?",
+      "vi": "Tôi nên xưng hô với bố bạn thế nào?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bài phát biểu",
+    "definition": "Bài nói chính thức trước đám đông.",
+    "examples": [
+     {
+      "en": "The president gave an address on TV.",
+      "vi": "Tổng thống có bài phát biểu trên truyền hình."
+     },
+     {
+      "en": "Her opening address was short.",
+      "vi": "Bài phát biểu khai mạc của bà ấy ngắn gọn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "addresses"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "addressed",
+    "ipa": "/əˈdrest/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "home address",
+    "vi": "địa chỉ nhà"
+   },
+   {
+    "en": "email address",
+    "vi": "địa chỉ email",
+    "example": "Please give me your email address."
+   },
+   {
+    "en": "change of address",
+    "vi": "thay đổi địa chỉ"
+   },
+   {
+    "en": "address an issue",
+    "vi": "giải quyết vấn đề"
+   }
+  ],
+  "usage_notes": [
+   "Chính tả: hai chữ “d” và hai chữ “s” (address); người học hay viết thiếu thành “adress”.",
+   "Nói địa chỉ dùng giới từ: live at + số nhà (at 25 Le Loi Street), live on + tên phố (Mỹ) / in + tên phố (Anh)."
+  ],
+  "confusables": [
+   {
+    "word": "dress",
+    "note": "váy; nằm trong chữ address."
+   },
+   {
+    "word": "adress",
+    "note": "viết sai chính tả, không có từ này."
+   }
+  ],
+  "related": [
+   "street",
+   "postcode",
+   "email",
+   "location"
+  ]
+ },
+ "alarm-clock": {
+  "ipa": {
+   "uk": "/əˈlɑːm klɒk/",
+   "us": "/əˈlɑːrm klɑːk/"
+  },
+  "syllables": "a·larm clock",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“alarm” trọng âm ở âm thứ hai: ơ-LAAM; âm đầu /ə/ rất nhẹ.",
+   "“clock” có cụm /kl/ đầu, không đọc “cơ-lóc”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồng hồ báo thức",
+    "definition": "Đồng hồ có chuông reo vào giờ đã đặt để đánh thức người ngủ.",
+    "pattern": "set the alarm clock for + giờ",
+    "examples": [
+     {
+      "en": "I set my alarm clock for six.",
+      "vi": "Tôi đặt đồng hồ báo thức lúc sáu giờ."
+     },
+     {
+      "en": "My alarm clock didn't ring this morning.",
+      "vi": "Sáng nay đồng hồ báo thức của tôi không reo."
+     },
+     {
+      "en": "Turn off the alarm clock, please.",
+      "vi": "Tắt đồng hồ báo thức đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "alarm clocks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "set the alarm",
+    "vi": "đặt báo thức",
+    "example": "Don't forget to set the alarm."
+   },
+   {
+    "en": "the alarm goes off",
+    "vi": "chuông báo thức reo"
+   },
+   {
+    "en": "turn off the alarm",
+    "vi": "tắt báo thức"
+   },
+   {
+    "en": "snooze button",
+    "vi": "nút báo lại"
+   }
+  ],
+  "usage_notes": [
+   "Hay gọi tắt là “alarm”; báo thức trên điện thoại cũng gọi là “alarm”.",
+   "Chuông reo dùng “go off” hoặc “ring”: My alarm went off at five."
+  ],
+  "confusables": [
+   {
+    "word": "alarm",
+    "note": "còn có nghĩa là chuông báo động, sự hoảng hốt."
+   }
+  ],
+  "synonyms": [
+   "alarm"
+  ],
+  "related": [
+   "clock",
+   "wake up",
+   "get up",
+   "watch"
+  ]
+ },
+ "ant": {
+  "ipa": {
+   "uk": "/ænt/",
+   "us": "/ænt/"
+  },
+  "syllables": "ant",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /æ/ mở rộng miệng: “en-t”, nghe gần “e” hơn “a”.",
+   "Phát âm rõ /t/ cuối; giọng Mỹ đọc giống hệt “aunt”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con kiến",
+    "definition": "Loài côn trùng nhỏ sống thành đàn đông đúc.",
+    "examples": [
+     {
+      "en": "There are ants in the sugar jar.",
+      "vi": "Có kiến trong lọ đường."
+     },
+     {
+      "en": "Ants work very hard together.",
+      "vi": "Kiến làm việc chăm chỉ cùng nhau."
+     },
+     {
+      "en": "A red ant bit my foot.",
+      "vi": "Một con kiến lửa cắn vào chân tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ants",
+    "ipa": "/ænts/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "red ant",
+    "vi": "kiến đỏ, kiến lửa"
+   },
+   {
+    "en": "ant colony",
+    "vi": "đàn kiến, tổ kiến"
+   },
+   {
+    "en": "ant hill",
+    "vi": "ụ kiến, tổ kiến đất"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "have ants in your pants",
+    "vi": "ngồi không yên, bồn chồn",
+    "example": "Sit still! You've got ants in your pants."
+   }
+  ],
+  "usage_notes": [
+   "Tổ kiến: “ants' nest” hoặc “anthill”.",
+   "Đừng nhầm với “aunt” khi viết, dù giọng Mỹ đọc giống nhau."
+  ],
+  "confusables": [
+   {
+    "word": "aunt",
+    "note": "cô, dì; giọng Mỹ đọc giống ant."
+   },
+   {
+    "word": "and",
+    "note": "và; cuối là /d/."
+   }
+  ],
+  "related": [
+   "insect",
+   "bee",
+   "termite"
+  ]
+ },
+ "air": {
+  "ipa": {
+   "uk": "/eə(r)/",
+   "us": "/er/"
+  },
+  "syllables": "air",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /eə/ (Anh): E-ơ; Mỹ /er/: ER. Giống hệt “heir”, gần “hair” nhưng không có /h/.",
+   "Không đọc theo chữ thành “a-i”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "không khí",
+    "definition": "Hỗn hợp khí quanh Trái Đất mà ta hít thở.",
+    "pattern": "fresh air",
+    "examples": [
+     {
+      "en": "The air in the countryside is fresh.",
+      "vi": "Không khí ở nông thôn trong lành."
+     },
+     {
+      "en": "Open the window to let some air in.",
+      "vi": "Mở cửa sổ cho thoáng khí đi."
+     },
+     {
+      "en": "Air pollution is bad in big cities.",
+      "vi": "Ô nhiễm không khí rất tệ ở các thành phố lớn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bầu trời, trên không",
+    "definition": "Khoảng không phía trên mặt đất.",
+    "pattern": "in/into the air",
+    "examples": [
+     {
+      "en": "He threw the ball into the air.",
+      "vi": "Cậu ấy ném quả bóng lên không."
+     },
+     {
+      "en": "Birds fly through the air.",
+      "vi": "Chim bay trong không trung."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đường hàng không",
+    "definition": "Việc đi lại bằng máy bay.",
+    "pattern": "by air",
+    "examples": [
+     {
+      "en": "It's faster to travel by air.",
+      "vi": "Đi máy bay thì nhanh hơn."
+     },
+     {
+      "en": "We sent the package by air.",
+      "vi": "Chúng tôi gửi bưu kiện bằng đường hàng không."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "phát sóng; phơi cho thoáng",
+    "definition": "Phát chương trình trên TV, radio; hoặc làm cho phòng, quần áo thoáng khí.",
+    "examples": [
+     {
+      "en": "The show airs every Sunday.",
+      "vi": "Chương trình phát sóng mỗi Chủ nhật."
+     },
+     {
+      "en": "Air the room before guests arrive.",
+      "vi": "Làm thoáng căn phòng trước khi khách đến."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "aired"
+   },
+   {
+    "label": "Tính từ",
+    "form": "airy (thoáng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fresh air",
+    "vi": "không khí trong lành"
+   },
+   {
+    "en": "air pollution",
+    "vi": "ô nhiễm không khí"
+   },
+   {
+    "en": "by air",
+    "vi": "bằng máy bay"
+   },
+   {
+    "en": "air conditioner",
+    "vi": "máy điều hòa",
+    "example": "Turn on the air conditioner, it's hot."
+   },
+   {
+    "en": "in the open air",
+    "vi": "ngoài trời"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "on air",
+    "vi": "đang phát sóng trực tiếp",
+    "example": "We're on air in five minutes."
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: fresh air, không nói “a fresh air”.",
+   "Từ ghép hay gặp: air-con (máy lạnh), airport, airline."
+  ],
+  "confusables": [
+   {
+    "word": "heir",
+    "note": "người thừa kế; đọc giống hệt air."
+   },
+   {
+    "word": "hair",
+    "note": "tóc; có /h/ ở đầu."
+   }
+  ],
+  "related": [
+   "oxygen",
+   "wind",
+   "sky",
+   "atmosphere"
+  ]
+ }
+}

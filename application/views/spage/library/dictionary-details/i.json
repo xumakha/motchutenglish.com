@@ -1,0 +1,318 @@
+{
+ "i-m-fine": {
+  "ipa": {
+   "uk": "/aɪm ˈfaɪn/",
+   "us": "/aɪm ˈfaɪn/"
+  },
+  "syllables": "I'm fine",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“I'm” đọc gọn /aɪm/, không tách thành “I am”. Âm /m/ nối liền sang “fine”.",
+   "Âm cuối /n/ của “fine” phải rõ, không đọc thành “phai”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "tôi khỏe, tôi ổn",
+    "definition": "Câu đáp khi người khác hỏi thăm sức khỏe.",
+    "examples": [
+     {
+      "en": "“How are you?” “I'm fine, thank you.”",
+      "vi": "“Bạn khỏe không?” “Mình khỏe, cảm ơn bạn.”"
+     },
+     {
+      "en": "I'm fine. And you?",
+      "vi": "Con khỏe ạ. Còn cô thì sao ạ?"
+     }
+    ]
+   },
+   {
+    "pos": "phrase",
+    "vi": "tôi không sao",
+    "definition": "Câu nói để trấn an rằng mình không bị đau hay gặp vấn đề.",
+    "examples": [
+     {
+      "en": "Don't worry, I'm fine.",
+      "vi": "Đừng lo, mình không sao."
+     },
+     {
+      "en": "I fell off my bike, but I'm fine.",
+      "vi": "Con bị ngã xe đạp nhưng không sao ạ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Ngoài “I'm fine”, có thể đáp “I'm good”, “Not bad”, “Pretty good” cho tự nhiên hơn.",
+   "Nên hỏi lại “And you?” hoặc “How about you?” để lịch sự."
+  ],
+  "synonyms": [
+   "I'm OK",
+   "I'm good"
+  ],
+  "related": [
+   "how are you",
+   "fine"
+  ]
+ },
+ "ill": {
+  "ipa": {
+   "uk": "/ɪl/",
+   "us": "/ɪl/"
+  },
+  "syllables": "ill",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /ɪl/ ngắn: “IL”, với /l/ cuối cong lưỡi chạm lợi. Đừng đọc “in”.",
+   "Âm /ɪ/ ngắn, không kéo thành “iiil”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ốm, không khỏe",
+    "definition": "Bị bệnh, không khỏe (thường đứng sau động từ).",
+    "pattern": "be/feel/become ill",
+    "examples": [
+     {
+      "en": "She was ill for two weeks.",
+      "vi": "Cô ấy bị ốm hai tuần."
+     },
+     {
+      "en": "He became seriously ill last year.",
+      "vi": "Năm ngoái ông ấy ốm nặng."
+     },
+     {
+      "en": "I feel ill. Can I go home?",
+      "vi": "Em thấy không khỏe. Em về được không ạ?"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "xấu, có hại",
+    "definition": "Xấu, không tốt (đứng trước danh từ, trang trọng).",
+    "examples": [
+     {
+      "en": "Smoking has ill effects on health.",
+      "vi": "Hút thuốc có tác hại tới sức khỏe."
+     },
+     {
+      "en": "I bear him no ill will.",
+      "vi": "Tôi không có ác ý gì với anh ấy."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "tệ, kém",
+    "definition": "Một cách xấu, không đủ (trang trọng).",
+    "examples": [
+     {
+      "en": "We can ill afford another mistake.",
+      "vi": "Chúng ta khó mà chấp nhận thêm một lỗi nữa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "worse"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "worst"
+   },
+   {
+    "label": "Danh từ",
+    "form": "illness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "seriously ill",
+    "vi": "ốm nặng"
+   },
+   {
+    "en": "fall ill",
+    "vi": "đổ bệnh",
+    "example": "He fell ill after the trip."
+   },
+   {
+    "en": "mentally ill",
+    "vi": "mắc bệnh tâm thần"
+   },
+   {
+    "en": "ill health",
+    "vi": "sức khỏe kém"
+   }
+  ],
+  "usage_notes": [
+   "“ill” thường đứng sau động từ (She is ill); trước danh từ dùng “sick”: a sick child, không nói “an ill child” (dù vẫn gặp).",
+   "So sánh của “ill” là “worse/worst”, không phải “iller”."
+  ],
+  "confusables": [
+   {
+    "word": "sick",
+    "note": "ốm (dùng được trước danh từ); Anh – Anh còn nghĩa là nôn."
+   }
+  ],
+  "synonyms": [
+   "sick",
+   "unwell"
+  ],
+  "antonyms": [
+   "well",
+   "healthy"
+  ],
+  "related": [
+   "illness",
+   "disease",
+   "doctor"
+  ]
+ },
+ "ice-cream": {
+  "ipa": {
+   "uk": "/ˌaɪs ˈkriːm/",
+   "us": "/ˈaɪs kriːm/"
+  },
+  "syllables": "ice cream",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“ice” /aɪs/ “AIS”, “cream” /kriːm/ với /iː/ dài. Không đọc “ai-xơ-cờ-rim”.",
+   "Giọng Anh thường nhấn “CREAM”, giọng Mỹ hay nhấn “ICE”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kem",
+    "definition": "Món tráng miệng lạnh làm từ sữa, đường, đông đá.",
+    "examples": [
+     {
+      "en": "Kids love ice cream in summer.",
+      "vi": "Trẻ con thích ăn kem vào mùa hè."
+     },
+     {
+      "en": "I'd like two scoops of coconut ice cream.",
+      "vi": "Cho tôi hai viên kem dừa."
+     },
+     {
+      "en": "Let's go out for ice cream.",
+      "vi": "Đi ăn kem đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ice creams"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "chocolate/vanilla ice cream",
+    "vi": "kem sô-cô-la/va-ni"
+   },
+   {
+    "en": "a scoop of ice cream",
+    "vi": "một viên kem"
+   },
+   {
+    "en": "ice cream cone",
+    "vi": "kem ốc quế"
+   },
+   {
+    "en": "ice cream shop",
+    "vi": "tiệm kem"
+   }
+  ],
+  "usage_notes": [
+   "Nói chung về món kem thì không đếm được: I love ice cream. Một cây/cốc kem: an ice cream.",
+   "Viết thành hai từ “ice cream”, không có gạch nối (trừ khi làm tính từ: ice-cream shop)."
+  ],
+  "related": [
+   "cake",
+   "chocolate",
+   "dessert",
+   "milk",
+   "summer"
+  ]
+ },
+ "island": {
+  "ipa": {
+   "uk": "/ˈaɪlənd/",
+   "us": "/ˈaɪlənd/"
+  },
+  "syllables": "is·land",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “s” câm: đọc AI-lần, không đọc “ai-x-len”.",
+   "Trọng âm âm tiết đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đảo, hòn đảo",
+    "definition": "Vùng đất có nước bao quanh.",
+    "pattern": "on an island",
+    "examples": [
+     {
+      "en": "Phu Quoc is the biggest island in Vietnam.",
+      "vi": "Phú Quốc là hòn đảo lớn nhất Việt Nam."
+     },
+     {
+      "en": "We took a boat to the island.",
+      "vi": "Chúng tôi đi thuyền ra đảo."
+     },
+     {
+      "en": "Japan is a country of islands.",
+      "vi": "Nhật Bản là đất nước của những hòn đảo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "islands",
+    "ipa": "/ˈaɪləndz/"
+   },
+   {
+    "label": "Danh từ",
+    "form": "islander (người dân đảo)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the island",
+    "vi": "trên đảo"
+   },
+   {
+    "en": "desert island",
+    "vi": "đảo hoang",
+    "example": "What would you take to a desert island?"
+   },
+   {
+    "en": "traffic island",
+    "vi": "đảo giao thông"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “on the island”, không nói “in the island”.",
+   "“Isle” cũng là đảo, dùng trong tên riêng (the Isle of Man), cũng có “s” câm."
+  ],
+  "confusables": [
+   {
+    "word": "Ireland",
+    "note": "nước Ai-len; âm đầu giống nhưng khác nghĩa."
+   }
+  ],
+  "related": [
+   "sea",
+   "beach",
+   "ocean",
+   "boat"
+  ]
+ }
+}

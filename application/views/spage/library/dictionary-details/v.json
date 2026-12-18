@@ -1,0 +1,301 @@
+{
+ "visit": {
+  "ipa": {
+   "uk": "/ˈvɪzɪt/",
+   "us": "/ˈvɪzɪt/"
+  },
+  "syllables": "vis·it",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: VIS-it. Chữ “s” đọc /z/, không đọc /s/.",
+   "Âm /v/ đầu phải có răng trên chạm môi dưới, không đọc thành “bi”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thăm, tham quan",
+    "definition": "Đến gặp ai hoặc đến một nơi trong một thời gian ngắn.",
+    "examples": [
+     {
+      "en": "We visit our grandparents every Tet.",
+      "vi": "Chúng tôi về thăm ông bà mỗi dịp Tết."
+     },
+     {
+      "en": "Many tourists visit Hoi An.",
+      "vi": "Nhiều du khách đến thăm Hội An."
+     },
+     {
+      "en": "Come and visit us soon!",
+      "vi": "Sớm ghé thăm chúng tôi nhé!"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chuyến thăm",
+    "definition": "Một lần đến thăm ai hoặc nơi nào.",
+    "pattern": "a visit to + nơi",
+    "examples": [
+     {
+      "en": "This is my first visit to Hanoi.",
+      "vi": "Đây là lần đầu tôi đến Hà Nội."
+     },
+     {
+      "en": "We paid a visit to our teacher.",
+      "vi": "Chúng tôi đến thăm thầy giáo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "visited"
+   },
+   {
+    "label": "V-ing",
+    "form": "visiting"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "visits"
+   },
+   {
+    "label": "Danh từ",
+    "form": "visitor (khách, du khách)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "visit a friend",
+    "vi": "thăm bạn",
+    "example": "I visited a friend in hospital."
+   },
+   {
+    "en": "pay a visit",
+    "vi": "đến thăm",
+    "example": "Let's pay a visit to Grandma."
+   },
+   {
+    "en": "first visit",
+    "vi": "lần đầu đến",
+    "example": "Is this your first visit?"
+   },
+   {
+    "en": "visit a museum",
+    "vi": "tham quan bảo tàng",
+    "example": "We visited a museum in Hue."
+   }
+  ],
+  "usage_notes": [
+   "Động từ “visit” không cần giới từ: visit Hanoi, không nói “visit to Hanoi”. Danh từ mới dùng “a visit to”.",
+   "Không gấp đôi “t”: visited, visiting."
+  ],
+  "confusables": [
+   {
+    "word": "visitor",
+    "note": "khách đến thăm."
+   }
+  ],
+  "synonyms": [
+   "see",
+   "call on"
+  ],
+  "related": [
+   "guest",
+   "trip",
+   "tourist"
+  ]
+ },
+ "voice": {
+  "ipa": {
+   "uk": "/vɔɪs/",
+   "us": "/vɔɪs/"
+  },
+  "syllables": "voice",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /v/ rung (răng trên chạm môi dưới), khác /w/. Nguyên âm đôi /ɔɪ/: VOI-x.",
+   "Âm cuối là /s/ (không rung), chữ “e” câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giọng nói, giọng",
+    "definition": "Âm thanh phát ra khi người ta nói hoặc hát.",
+    "examples": [
+     {
+      "en": "She has a beautiful voice.",
+      "vi": "Cô ấy có giọng hát rất hay."
+     },
+     {
+      "en": "Please lower your voice in the library.",
+      "vi": "Làm ơn nói nhỏ trong thư viện."
+     },
+     {
+      "en": "I lost my voice after the concert.",
+      "vi": "Tôi bị mất giọng sau buổi hòa nhạc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng nói, ý kiến",
+    "definition": "Quyền hoặc khả năng bày tỏ ý kiến.",
+    "examples": [
+     {
+      "en": "Students should have a voice in school rules.",
+      "vi": "Học sinh nên có tiếng nói trong nội quy trường."
+     },
+     {
+      "en": "Every member has a voice.",
+      "vi": "Mỗi thành viên đều có quyền lên tiếng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "bày tỏ, nói lên",
+    "definition": "Nói ra ý kiến, cảm xúc.",
+    "pattern": "voice an opinion/concern",
+    "examples": [
+     {
+      "en": "Many parents voiced their concerns.",
+      "vi": "Nhiều phụ huynh bày tỏ lo ngại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "voices"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "voiced"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "raise/lower your voice",
+    "vi": "nói to lên/nói nhỏ lại",
+    "example": "Don't raise your voice at me."
+   },
+   {
+    "en": "lose your voice",
+    "vi": "mất giọng"
+   },
+   {
+    "en": "in a low/loud voice",
+    "vi": "bằng giọng nhỏ/to",
+    "example": "He spoke in a low voice."
+   },
+   {
+    "en": "voice message",
+    "vi": "tin nhắn thoại",
+    "example": "I sent you a voice message."
+   }
+  ],
+  "usage_notes": [
+   "“Giọng” khi hát hay nói đều là “voice”; còn “giọng địa phương” là “accent”.",
+   "“Raise your voice” thường mang nghĩa lớn tiếng, quát."
+  ],
+  "confusables": [
+   {
+    "word": "accent",
+    "note": "giọng vùng miền, giọng nước ngoài."
+   },
+   {
+    "word": "noise",
+    "note": "tiếng ồn."
+   }
+  ],
+  "related": [
+   "speak",
+   "sing",
+   "sound",
+   "throat"
+  ]
+ },
+ "vegetable": {
+  "ipa": {
+   "uk": "/ˈvedʒtəbl/",
+   "us": "/ˈvedʒtəbl/"
+  },
+  "syllables": "veg·e·ta·ble",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Thường đọc ba âm tiết: VEJ-tơ-bl (chữ “e” thứ hai câm). Đừng đọc bốn âm “ve-giê-ta-bồ”.",
+   "Âm /v/ đầu rung, khác /w/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rau, rau củ",
+    "definition": "Cây hoặc phần của cây (lá, củ, quả) dùng làm thức ăn.",
+    "examples": [
+     {
+      "en": "Eat more vegetables.",
+      "vi": "Hãy ăn nhiều rau hơn."
+     },
+     {
+      "en": "My grandma grows vegetables in the garden.",
+      "vi": "Bà tôi trồng rau trong vườn."
+     },
+     {
+      "en": "Carrots are my favourite vegetable.",
+      "vi": "Cà rốt là loại rau củ tôi thích nhất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vegetables"
+   },
+   {
+    "label": "Viết tắt thân mật",
+    "form": "veggies / veg"
+   },
+   {
+    "label": "Tính từ/Danh từ",
+    "form": "vegetarian (người ăn chay)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fresh vegetables",
+    "vi": "rau tươi"
+   },
+   {
+    "en": "green vegetables",
+    "vi": "rau xanh"
+   },
+   {
+    "en": "vegetable soup",
+    "vi": "canh rau"
+   },
+   {
+    "en": "grow vegetables",
+    "vi": "trồng rau"
+   },
+   {
+    "en": "fruit and vegetables",
+    "vi": "rau quả"
+   }
+  ],
+  "usage_notes": [
+   "“vegetable” đếm được: a vegetable, vegetables.",
+   "Người Anh hay gọi tắt “veg”, người Mỹ là “veggies”."
+  ],
+  "related": [
+   "fruit",
+   "carrot",
+   "cabbage",
+   "salad",
+   "vegetarian"
+  ]
+ }
+}
