@@ -1,0 +1,52 @@
+/* /mau-chu-viet-tieng-anh: bảng mẫu chữ trên 4 dòng kẻ + công cụ tạo trang luyện chép. */
+.library-content .hw-chart { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.library-content .hw-chart > li { margin: 0; padding: 4px 6px; border: 1.5px solid #dbe3f0; border-radius: 12px; background: white; }
+.library-content .hw-chart svg, .library-content .hw-figure svg { display: block; width: 100%; height: auto; }
+.library-content .hw-figure { padding: var(--space-sm); border: 1.5px solid #dbe3f0; border-radius: 12px; background: white; }
+.library-content .hw-figure .g-label { fill: #4b5b7c; }
+.library-content svg text { fill: var(--ink, #152448); }
+.library-content svg .g-top, .library-content svg .g-low { stroke: #9fb6d8; stroke-width: 1.5; }
+.library-content svg .g-mid { stroke: #9fb6d8; stroke-width: 1.5; stroke-dasharray: 8 7; }
+.library-content svg .g-base { stroke: #3d66b0; stroke-width: 2.2; }
+.library-content svg .g-margin { stroke: #f2a7a7; stroke-width: 1.5; }
+.library-content td.hw-letter { font-size: 1.35rem; text-align: center; width: 3.2em; }
+
+/* Công cụ */
+.library-content .hw-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--space-md); margin-block: var(--space-md); }
+.library-content .hw-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.library-content .hw-wide { grid-column: 1 / -1; }
+.library-content .hw-field > label { font-weight: 850; }
+.library-content .hw-form :is(textarea, input[type="number"], select) {
+    width: 100%; max-width: 100%; padding: 10px 12px; border: 1px solid #a8bad5; border-radius: 10px; background: white; color: inherit; font: inherit;
+}
+.library-content .hw-form textarea { resize: vertical; min-height: 3.2em; font-size: 1.05rem; }
+.library-content .hw-checks { justify-content: center; }
+.library-content .hw-checks label { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.library-content .hw-checks input { width: 18px; height: 18px; flex: none; }
+.library-content .hw-wide:has(> button) { flex-direction: row; flex-wrap: wrap; align-items: center; gap: var(--space-md); }
+.library-content .hw-sheet { padding: 18px 16px; border: 1.5px solid #c9d5e8; border-radius: 6px; background: white; box-shadow: 0 6px 18px rgba(20, 41, 87, .08); }
+.library-content .hw-sheet svg.hw-row { display: block; width: 100%; height: auto; margin: 0 0 4px; }
+.library-content .hw-sheet .hw-trace { fill: #c5ccd8; }
+.library-content .hw-sheet .hw-trace.hw-dots { fill: none; stroke: #8391a8; stroke-linecap: round; stroke-linejoin: round; }
+.library-content .hw-head { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 12px; font-size: .95rem; }
+.library-content .hw-head span { flex: 1 1 160px; padding-bottom: 4px; border-bottom: 1px solid #8391a8; }
+.library-content .hw-head span:first-child { flex-basis: 260px; }
+.library-content .hw-foot { margin: 10px 0 0; font-size: .75rem; color: var(--muted); text-align: right; }
+
+@page { size: A4 portrait; margin: 12mm; }
+
+@media print {
+    /* Chỉ in trang luyện chép khi bấm nút "In trang luyện chép" (html.print-hw). */
+    html.print-hw body { zoom: 1 !important; background: white !important; }
+    html.print-hw body::before, html.print-hw body::after { display: none !important; }
+    html.print-hw body *:not(:has(#hw-sheet), #hw-sheet, #hw-sheet *) { display: none !important; }
+    html.print-hw body :has(#hw-sheet) {
+        display: block !important; position: static !important; width: auto !important; max-width: none !important;
+        margin: 0 !important; padding: 0 !important; border: 0 !important; box-shadow: none !important; background: none !important;
+    }
+    html.print-hw .library-content .hw-sheet { padding: 0; border: 0; box-shadow: none; }
+    html.print-hw .library-content .hw-sheet svg.hw-row { break-inside: avoid; page-break-inside: avoid; margin-bottom: 2mm; }
+    html.print-hw .library-content .hw-sheet .hw-trace:not(.hw-dots) { fill: #bcc3cf; }
+    html.print-hw .library-content .hw-head { break-after: avoid; }
+    .library-content svg line { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

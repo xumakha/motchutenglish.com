@@ -1,0 +1,198 @@
+/* Lái Xe Tiếng Anh (game 3D) */
+.drive-game { --dv-ink: #142957; --dv-blue: #2864dc; --dv-orange: #f5823b; --dv-sun: #f9d64b; --dv-sun-soft: #fff5cb; --dv-sky: #eaf2ff; --dv-green: #1f9d55; --dv-red: #d64545; --dv-muted: #5b6b88;
+    color: var(--dv-ink); scroll-margin-top: 80px; }
+.drive-game h2 { margin: 0 0 12px; font-family: "Baloo 2", system-ui, sans-serif; font-size: clamp(1.3rem, 2.6vw, 1.7rem); }
+.drive-game p { margin: 0; }
+.drive-game button { font: inherit; color: inherit; }
+.library-content .drive-game :where(ul, ol) { margin: 0; }
+.library-content .drive-game li + li { margin-top: 0; }
+
+/* Nút chung */
+.drive-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 46px; padding: 8px 20px; border: 2px solid var(--dv-ink); border-radius: 999px;
+    background: var(--dv-blue); color: #fff !important; font: 800 1.05rem/1.1 "Baloo 2", system-ui, sans-serif !important; cursor: pointer; box-shadow: 3px 3px 0 var(--dv-ink); transition: transform .12s, box-shadow .12s; }
+.drive-btn:hover:not(:disabled) { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--dv-ink); }
+.drive-btn:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--dv-ink); }
+.drive-btn:disabled { opacity: .45; cursor: default; }
+.drive-btn.ghost { background: #fff; color: var(--dv-ink) !important; }
+.drive-btn.small { min-height: 38px; padding: 4px 14px; font-size: .92rem !important; box-shadow: 2px 2px 0 var(--dv-ink); }
+.drive-btn.big { min-height: 54px; padding: 10px 28px; font-size: 1.25rem !important; background: var(--dv-orange); }
+.drive-game :is(button, [tabindex]):focus-visible { outline: 3px solid var(--dv-blue); outline-offset: 2px; }
+.drive-link { padding: 6px; border: 0; background: none; color: var(--dv-blue) !important; font-weight: 800; text-decoration: underline; cursor: pointer; }
+.drive-speak { display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 2px solid var(--dv-ink); border-radius: 12px; background: #fff; font-size: 1.05rem; line-height: 1; cursor: pointer; box-shadow: 2px 2px 0 var(--dv-ink); vertical-align: middle; flex: none; }
+.drive-speak.small { width: 32px; height: 32px; border-width: 1.5px; border-radius: 10px; font-size: .9rem; box-shadow: 1.5px 1.5px 0 var(--dv-ink); }
+.drive-speak:hover { background: var(--dv-sun-soft); }
+
+/* Màn mở đầu */
+.drive-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 18px; align-items: start; }
+.drive-intro-main { display: grid; gap: 12px; justify-items: start; padding: 18px; border: 2px solid var(--dv-ink); border-radius: 18px; box-shadow: 4px 4px 0 var(--dv-ink);
+    background: linear-gradient(160deg, #fff7d6 0%, #ffe6c9 100%); }
+.drive-intro-lead { font-size: 1.08rem; font-weight: 700; line-height: 1.5; }
+.drive-progress { color: var(--dv-muted); font-weight: 800; }
+.drive-nogl { padding: 10px 12px; border: 2px dashed var(--dv-red); border-radius: 12px; background: #fff; font-weight: 700; }
+.drive-levels { display: grid; gap: 8px; padding: 0; list-style: none; }
+.drive-level { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 58px; padding: 8px 14px; border: 2px solid var(--dv-ink); border-radius: 14px; background: #fff;
+    text-align: start; cursor: pointer; box-shadow: 3px 3px 0 var(--dv-ink); transition: transform .12s, box-shadow .12s, background-color .15s; }
+.drive-level:hover:not(.locked) { background: var(--dv-sun-soft); transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--dv-ink); }
+.drive-level.locked { background: #f1f3f8; box-shadow: none; border-style: dashed; cursor: not-allowed; color: #7c879c; }
+.drive-level.shake { animation: drive-shake .35s; }
+.drive-level-icon { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 12px; background: var(--dv-sky); font-size: 1.35rem; }
+.drive-level-text { display: grid; gap: 1px; min-width: 0; }
+.drive-level-name { font: 800 1.02rem/1.25 "Baloo 2", system-ui, sans-serif; }
+.drive-level-stars { color: var(--dv-orange); letter-spacing: 2px; font-size: .95rem; }
+.drive-level-stars .off, .drive-result-stars .off { color: #d5dbe6; }
+.drive-rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 18px; margin-top: 16px !important; padding: 12px 14px !important; list-style: none;
+    border: 1.5px dashed #b8c4da; border-radius: 14px; font-size: .95rem; line-height: 1.5; }
+.drive-rules li { display: block; }
+.drive-rules li > span:first-child { margin-right: 4px; }
+
+/* Thẻ học */
+.drive-screen[data-screen="cards"] { display: grid; justify-items: center; gap: 12px; text-align: center; }
+.drive-kicker { color: var(--dv-muted); font-weight: 800; font-size: .9rem; text-transform: uppercase; letter-spacing: .05em; }
+.drive-cards-title { font: 800 1.35rem/1.2 "Baloo 2", system-ui, sans-serif; }
+.drive-card { display: grid; gap: 8px; width: min(100%, 520px); padding: 22px 18px; border: 2px solid var(--dv-ink); border-radius: 20px; background: var(--dv-sky); box-shadow: 5px 5px 0 var(--dv-ink); }
+.drive-card-icon { font-size: 2.6rem; line-height: 1.1; }
+.drive-card-en { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; font: 800 clamp(1.4rem, 4.6vw, 2rem)/1.2 "Baloo 2", system-ui, sans-serif; color: var(--dv-blue); }
+.drive-card-vi { font-size: 1.15rem; font-weight: 800; }
+.drive-card-tip { color: #34466b; line-height: 1.5; }
+.drive-card-count { color: var(--dv-muted); font-weight: 700; font-size: .9rem; min-height: 1.2em; }
+.drive-card-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.drive-quiz { display: grid; gap: 10px; width: min(100%, 560px); }
+.drive-quiz-label { color: var(--dv-muted); font-weight: 800; }
+.drive-quiz-q { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; padding: 14px; border: 2px solid var(--dv-ink); border-radius: 16px; background: var(--dv-sky);
+    font: 800 clamp(1.25rem, 4vw, 1.7rem)/1.25 "Baloo 2", system-ui, sans-serif; color: var(--dv-blue); box-shadow: 3px 3px 0 var(--dv-ink); }
+.drive-quiz-options { display: grid; gap: 8px; padding: 0 !important; list-style: none; }
+.drive-option { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 50px; padding: 8px 12px; border: 2px solid var(--dv-ink); border-radius: 14px; background: #fff; text-align: start; font-weight: 700 !important; cursor: pointer; box-shadow: 2px 3px 0 var(--dv-ink); }
+.drive-option:hover:not(:disabled) { background: var(--dv-sun-soft); }
+.drive-option-key { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border: 2px solid var(--dv-ink); border-radius: 50%; background: var(--dv-sun); font-weight: 900; }
+.drive-option.right { border-color: var(--dv-green); background: #e3f8ec; box-shadow: 2px 3px 0 var(--dv-green); }
+.drive-option.wrong { border-color: var(--dv-red); background: #fdeaea; box-shadow: 2px 3px 0 var(--dv-red); animation: drive-shake .35s; }
+.drive-quiz-feedback { min-height: 1.4em; font-weight: 700; line-height: 1.45; }
+.drive-quiz-feedback.ok { color: var(--dv-green); }
+.drive-quiz-feedback.bad { color: #a32626; }
+
+/* Màn chơi */
+.drive-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 14px; align-items: start; }
+.drive-stage { position: relative; min-width: 0; overflow: hidden; border: 2px solid var(--dv-ink); border-radius: 18px; background: #fff; box-shadow: 4px 4px 0 var(--dv-ink); }
+.drive-view { position: relative; aspect-ratio: 16 / 9.4; overflow: hidden; background: #bfe6ff; touch-action: manipulation; }
+.drive-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.drive-hud { position: absolute; top: 10px; left: 10px; right: 10px; display: flex; gap: 8px; align-items: flex-start; pointer-events: none; }
+.drive-chip { padding: 4px 12px; border: 2px solid var(--dv-ink); border-radius: 999px; background: rgba(255, 255, 255, .94); font: 800 .92rem/1.3 "Baloo 2", system-ui, sans-serif; box-shadow: 2px 2px 0 var(--dv-ink); }
+.drive-chip:first-child { background: var(--dv-sun); }
+.drive-tool { margin-left: auto; display: grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 2px solid var(--dv-ink); border-radius: 12px; background: #fff; font-size: 1.1rem; cursor: pointer; pointer-events: auto; box-shadow: 2px 2px 0 var(--dv-ink); }
+.drive-signal { position: absolute; top: 56px; left: 50%; transform: translateX(-50%); padding: 6px 14px; border: 2px solid var(--dv-ink); border-radius: 999px; background: #fff; font: 800 1rem/1.2 "Baloo 2", system-ui, sans-serif; white-space: nowrap; box-shadow: 2px 2px 0 var(--dv-ink); pointer-events: none; }
+.drive-toast { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 24px); padding: 8px 16px; border: 2px solid var(--dv-ink); border-radius: 14px; background: var(--dv-sun-soft); font-weight: 800; text-align: center; box-shadow: 3px 3px 0 var(--dv-ink); pointer-events: none; animation: drive-pop .25s ease-out; }
+.drive-tags { position: absolute; inset: 0; pointer-events: none; }
+.drive-tag { position: absolute; transform: translate(-50%, -100%); display: grid; place-items: center; min-width: 40px; height: 40px; padding: 0 6px; border: 2.5px solid var(--dv-ink); border-radius: 50% 50% 50% 8px;
+    background: var(--dv-sun); font: 900 1.25rem/1 "Baloo 2", system-ui, sans-serif; color: var(--dv-ink); box-shadow: 2px 2px 0 var(--dv-ink); }
+.drive-tag.pick { pointer-events: auto; cursor: pointer; border-radius: 14px 14px 14px 4px; animation: drive-bob 1.4s ease-in-out infinite; }
+.drive-tag.pick:hover { background: #fff; transform: translate(-50%, -100%) scale(1.1); }
+.drive-tag.pick.wrong { background: #fdeaea; border-color: var(--dv-red); color: var(--dv-red); animation: none; }
+.drive-tag.pick.right { background: var(--dv-green); color: #fff; animation: none; transform: translate(-50%, -100%) scale(1.25); }
+.drive-tag.exit { min-width: 34px; height: 34px; font-size: 1.05rem; background: #fff; border-radius: 50%; opacity: .9; }
+.drive-tag.exit.next { background: var(--dv-orange); color: #fff; opacity: 1; transform: translate(-50%, -100%) scale(1.15); }
+.drive-tag.exit.past { opacity: .45; }
+.drive-overlay { position: absolute; inset: 0; display: grid; place-items: center; padding: 12px; background: rgba(20, 41, 87, .42); z-index: 3; }
+.drive-overlay.soft { background: rgba(191, 230, 255, .85); }
+.drive-loading { padding: 10px 18px; border: 2px solid var(--dv-ink); border-radius: 14px; background: #fff; font: 800 1.1rem "Baloo 2", system-ui, sans-serif; box-shadow: 3px 3px 0 var(--dv-ink); }
+.drive-dialog { display: grid; gap: 6px; justify-items: center; width: min(100%, 480px); max-height: 100%; overflow: auto; padding: 12px 16px; border: 2px solid var(--dv-ink); border-radius: 18px; background: #fff; text-align: center; box-shadow: 4px 4px 0 var(--dv-ink); animation: drive-pop .25s ease-out; }
+.drive-dialog-title { font: 800 1.3rem/1.2 "Baloo 2", system-ui, sans-serif; color: var(--dv-red); }
+.drive-dialog-body { display: grid; gap: 5px; line-height: 1.4; }
+.drive-dialog-phrase { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; padding: 6px 12px; border-radius: 12px; background: var(--dv-sky); font: 800 1.25rem/1.25 "Baloo 2", system-ui, sans-serif; color: var(--dv-blue); }
+.drive-dialog-vi { font-weight: 800; }
+.drive-dialog-tips { display: grid; gap: 4px; padding: 0 !important; list-style: none; text-align: start; font-size: .92rem; color: #34466b; }
+.drive-dialog-tips li { padding: 6px 10px; border-radius: 10px; background: var(--dv-sun-soft); }
+
+.drive-bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 14px; align-items: center; padding: 10px 12px; border-top: 2px solid var(--dv-ink); background: linear-gradient(180deg, #fffaf0, #fff1cf); }
+.drive-now { min-width: 0; }
+.drive-now-label { color: var(--dv-muted); font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; }
+.drive-now-en { display: flex; align-items: center; gap: 8px; font: 800 clamp(1.1rem, 2.4vw, 1.4rem)/1.2 "Baloo 2", system-ui, sans-serif; color: var(--dv-blue); }
+.drive-now-vi { font-weight: 700; font-size: .95rem; }
+.drive-controls { display: flex; justify-content: flex-end; }
+.drive-pad { display: flex; gap: 8px; }
+.drive-key { display: grid; justify-items: center; align-content: center; gap: 1px; width: 74px; height: 64px; padding: 4px; border: 2px solid var(--dv-ink); border-radius: 14px; background: #fff;
+    cursor: pointer; box-shadow: 0 4px 0 var(--dv-ink); transition: transform .08s, box-shadow .08s, background-color .15s; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.drive-key > span { font-size: 1.5rem; line-height: 1; }
+.drive-key small { font: 800 .74rem/1.1 "Baloo 2", system-ui, sans-serif; white-space: nowrap; }
+.drive-key:hover { background: var(--dv-sun-soft); }
+.drive-key:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--dv-ink); }
+.drive-key.chosen { background: var(--dv-blue); color: #fff; }
+.drive-key.na { opacity: .35; }
+.drive-key.stop { background: #ffe1e1; }
+.drive-key.stop.chosen { background: var(--dv-red); color: #fff; }
+.drive-key.wide { width: 128px; }
+.drive-key.exit.chosen, .drive-key.go { background: var(--dv-orange); color: #fff; }
+.drive-key.go { width: 170px; animation: drive-pulse 1.4s ease-in-out infinite; }
+.drive-pick-hint { max-width: 300px; font-weight: 700; line-height: 1.35; text-align: end; }
+
+.drive-panel { display: grid; gap: 12px; padding: 14px; border: 2px solid var(--dv-ink); border-radius: 18px; background: #fff; box-shadow: 4px 4px 0 var(--dv-ink); }
+.drive-passenger { display: flex; gap: 10px; align-items: flex-start; }
+.drive-avatar { display: grid; place-items: center; flex: none; width: 52px; height: 52px; border: 2px solid var(--dv-ink); border-radius: 50%; background: var(--dv-sun); font-size: 1.8rem; }
+.drive-passenger-text { display: grid; gap: 3px; min-width: 0; }
+.drive-pname { font: 800 1.02rem/1.2 "Baloo 2", system-ui, sans-serif; }
+.drive-request { position: relative; padding: 8px 10px; border: 1.5px solid var(--dv-ink); border-radius: 4px 14px 14px 14px; background: var(--dv-sky); font-weight: 700; line-height: 1.4; }
+.drive-request .drive-speak { margin-left: 4px; }
+.drive-request-vi { color: #34466b; font-size: .92rem; }
+.drive-steps { display: grid; gap: 6px; padding: 0 !important; list-style: none; counter-reset: none; }
+.drive-steps li { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border: 1.5px solid #d5dbe6; border-radius: 12px; background: #fff; transition: background-color .2s, border-color .2s; }
+.drive-steps li.current { border-color: var(--dv-ink); background: var(--dv-sun-soft); box-shadow: 2px 2px 0 var(--dv-ink); }
+.drive-steps li.done { opacity: .6; }
+.drive-steps li.done .drive-step-n { background: var(--dv-green); color: #fff; }
+.drive-step-n { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border: 1.5px solid var(--dv-ink); border-radius: 50%; background: #fff; font-weight: 900; font-size: .9rem; }
+.drive-step-text { display: grid; flex: 1; min-width: 0; font-weight: 800; line-height: 1.3; }
+.drive-step-vi { display: none; color: #34466b; font-weight: 600; font-size: .88rem; }
+.drive-game.show-vi .drive-step-vi { display: block; }
+.drive-place { padding: 6px 10px; border-radius: 12px; background: #f1f6ff; font-weight: 700; font-size: .92rem; }
+.drive-place .subtle { color: var(--dv-muted); font-weight: 600; }
+.drive-panel-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.drive-keys-hint { color: var(--dv-muted); font-size: .8rem; }
+
+/* Kết quả */
+.drive-screen[data-screen="result"] { display: grid; justify-items: center; gap: 10px; text-align: center; }
+.drive-result-stars { font-size: 3rem; line-height: 1; letter-spacing: 6px; color: var(--dv-orange); text-shadow: 2px 2px 0 var(--dv-ink); }
+.drive-result-title { font: 800 1.6rem/1.2 "Baloo 2", system-ui, sans-serif; }
+.drive-result-detail { color: #34466b; font-weight: 600; }
+.drive-result-review { width: min(100%, 600px); padding: 12px 14px; border: 2px solid var(--dv-ink); border-radius: 16px; background: var(--dv-sky); text-align: start; }
+.drive-result-review.warn { background: var(--dv-sun-soft); }
+.drive-result-sub { margin-bottom: 6px !important; font-weight: 800; }
+.drive-phrase-list { display: grid; gap: 6px; padding: 0 !important; list-style: none; }
+.drive-phrase-list li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-weight: 800; }
+.drive-phrase-list .vi { flex-basis: 100%; color: #34466b; font-weight: 600; font-size: .9rem; }
+
+.drive-confetti { position: absolute; top: -12px; width: 10px; height: 14px; border-radius: 2px; z-index: 2; pointer-events: none; animation: drive-fall 2.2s ease-in forwards; }
+
+/* Toàn màn hình */
+.drive-stage:fullscreen { display: flex; flex-direction: column; border: 0; border-radius: 0; box-shadow: none; }
+.drive-stage:fullscreen .drive-view { flex: 1; aspect-ratio: auto; }
+
+@keyframes drive-shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+@keyframes drive-pop { from { transform: translateX(-50%) scale(.9); opacity: 0; } }
+.drive-dialog { animation-name: drive-pop-center; }
+@keyframes drive-pop-center { from { transform: scale(.92); opacity: 0; } }
+@keyframes drive-bob { 0%, 100% { margin-top: 0; } 50% { margin-top: -6px; } }
+@keyframes drive-pulse { 0%, 100% { box-shadow: 0 4px 0 var(--dv-ink); } 50% { box-shadow: 0 4px 0 var(--dv-ink), 0 0 0 6px rgba(245, 130, 59, .35); } }
+@keyframes drive-fall { to { transform: translate(var(--dx), 420px) rotate(var(--rot)); opacity: 0; } }
+
+@media (max-width: 960px) {
+    .drive-layout { grid-template-columns: minmax(0, 1fr); }
+    .drive-panel { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 720px) {
+    .drive-intro { grid-template-columns: minmax(0, 1fr); }
+    .drive-rules { grid-template-columns: minmax(0, 1fr); }
+    .drive-view { aspect-ratio: 1 / 1; }
+    .drive-bar { grid-template-columns: minmax(0, 1fr); padding: 8px; }
+    .drive-controls { justify-content: center; }
+    .drive-pad { width: 100%; justify-content: center; gap: 6px; }
+    .drive-key { flex: 1; width: auto; min-width: 0; height: 62px; }
+    .drive-key.wide, .drive-key.go { flex: 1; width: auto; }
+    .drive-pick-hint { max-width: none; text-align: center; }
+    .drive-chip { font-size: .82rem; padding: 3px 9px; }
+    .drive-signal { top: 50px; font-size: .9rem; }
+    .drive-tag { min-width: 34px; height: 34px; font-size: 1.05rem; }
+    .drive-keys-hint { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .drive-game *, .drive-game *::before, .drive-game *::after { animation: none !important; transition: none !important; }
+}
+.drive-tag.pick { height: auto; min-height: 40px; padding: 3px 8px; gap: 1px; }
+.drive-tag small { font: 800 .62rem/1.05 "Baloo 2", system-ui, sans-serif; text-transform: uppercase; letter-spacing: .02em; white-space: nowrap; }

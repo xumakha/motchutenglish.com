@@ -237,3 +237,148 @@
 .library-content ol:has(> li > span.align-center.rounded.muted:first-child) { list-style: none; padding-inline-start: 0; display: grid; gap: var(--space-sm); }
 .library-content ol:has(> li > span.align-center.rounded.muted:first-child) > li { display: flex; align-items: center; gap: var(--space-sm); margin: 0; padding: 10px 14px; }
 .library-content ol > li > span.align-center.rounded.muted:first-child { display: inline-grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 50%; }
+.library-content .dictionary-entries li:has(> .speak-word) { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 10px; }
+.library-content .dictionary-entries .speak-word { width: 30px; height: 30px; }
+.library-content .dictionary-entries .dictionary-text { padding-top: 3px; line-height: 1.45; }
+.library-content .dictionary-entries .speak-word svg { width: 15px; height: 15px; }
+/* Từ điển Việt → Anh */
+.library-content .vi-en-answer { font-size: 1.08rem; line-height: 1.7; }
+.library-content .vi-en-answer .speak-word { width: 30px; height: 30px; }
+.library-content .vi-en-answer .speak-word svg { width: 15px; height: 15px; }
+/* Trang chi tiết từ /tu-dien/<từ> */
+.library-content .word-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.library-content .word-head h1 { margin-bottom: 0; }
+.library-content .word-syllables { color: var(--muted, #5b6680); font-size: 1.05rem; }
+.library-content .word-level { padding: 3px 10px; border-radius: 999px; background: var(--soft-blue, #e8f0ff); color: var(--deep-blue); font-size: .82rem; font-weight: 700; }
+.library-content .word-meaning { font-size: 1.12rem; }
+.library-content .word-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 6px; }
+.library-content .word-nav a { padding: 6px 12px; border: 1px solid #dbe3f0; border-radius: 999px; background: #fff; font-size: .9rem; font-weight: 600; text-decoration: none; }
+.library-content .word-nav a:hover { border-color: var(--blue); }
+.library-content .word-section { scroll-margin-top: 90px; }
+.library-content .word-ipa { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.library-content .word-ipa li { margin: 0; padding: 8px 14px; border: 1px solid #dbe3f0; border-radius: 14px; background: #fff; }
+.library-content .word-accent { color: var(--muted, #5b6680); font-size: .85rem; }
+.library-content .word-ipa-text { font-size: 1.1rem; font-weight: 600; }
+.library-content .word-listen { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.library-content .word-listen .speak-word:nth-of-type(2) { margin-left: 10px; }
+.library-content .word-sense { padding: 4px 0 8px; }
+.library-content .word-pos { color: var(--muted, #5b6680); font-weight: 400; font-size: .9em; }
+.library-content .word-pattern { font-size: .95rem; }
+.library-content .word-examples, .library-content .word-phrases { list-style: none; padding: 0; display: grid; gap: 10px; }
+.library-content .word-examples li, .library-content .word-phrases li { display: flex; gap: 10px; align-items: flex-start; margin: 0; padding: 10px 14px; border: 1px solid #dbe3f0; border-radius: 14px; background: #fff; }
+.library-content .word-examples li > span, .library-content .word-phrases li > span { display: grid; gap: 2px; padding-top: 4px; min-width: 0; }
+.library-content .word-examples .speak-word, .library-content .word-phrases .speak-word { width: 30px; height: 30px; }
+.library-content .word-examples .speak-word svg, .library-content .word-phrases .speak-word svg { width: 15px; height: 15px; }
+.library-content .word-phrases li > span { display: block; }
+.library-content .word-phrases .subtle { display: block; margin-top: 2px; }
+.library-content .word-forms td, .library-content .word-forms th { text-align: left; }
+.library-content .word-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.library-content .word-chips > a, .library-content .word-chips > span[lang] { padding: 4px 11px; border-radius: 999px; background: var(--soft-blue, #e8f0ff); font-size: .92rem; text-decoration: none; }
+.library-content .word-chips-label { font-weight: 700; }
+.library-interaction .interaction-title { margin: 0 0 8px; font: 800 1.5rem/1.12 "Baloo 2", system-ui, sans-serif; letter-spacing: -.025em; }
+.library-content .ui-heading { margin: 0 0 10px; font: 800 25px/1.12 "Baloo 2", system-ui, sans-serif; letter-spacing: -.025em; }
+/* Hàng heading + nút (loa, ☆) đặt ngoài thẻ heading */
+.library-content .heading-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); }
+.library-content .heading-row > :is(h1, h2, h3, h4) { margin: 0; min-width: 0; }
+.library-content .heading-actions { display: inline-flex; align-items: center; gap: 6px; }
+.library-content .heading-actions > .save-word { margin-inline-start: 0; }
+.library-content :where(h1, h2, h3, h4, p, ul, ol, dl, blockquote, figure, nav, section) + .heading-row,
+.library-content .heading-row + :where(h2, h3, h4, p, ul, ol, dl, blockquote, figure, nav, section, div, table) { margin-top: var(--space-md); }
+.library-content .heading-row > h1 + .heading-actions > .save-word { width: 42px; height: 42px; font-size: 24px; }
+.library-content .vi-en-block :is(table, .table-scroll, ul) + :is(h3, p) { margin-top: var(--space-lg, 24px); }
+/* Trang động từ / phrasal verb (dựng bởi tools/seo/rebuild/render_verbs.py) */
+.library-content .verb-forms { margin: 0; }
+.library-content .verb-forms > div { margin: 0; padding: 12px 14px; }
+.library-content .verb-forms dt { margin-bottom: 4px; }
+.library-content .verb-forms dd { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 1.1rem; }
+.library-content .verb-forms dd .subtle { font-weight: 500; font-size: .95rem; }
+.library-content .verb-examples { list-style: none; padding: 0; display: grid; gap: 10px; }
+.library-content .verb-examples li { display: flex; gap: 12px; align-items: flex-start; margin: 0; padding: 12px 14px; }
+.library-content .verb-examples li p { margin: 0; line-height: 1.6; }
+.library-content .verb-collocations li { display: flex; gap: 10px; align-items: center; margin: 0; padding: 10px 12px; }
+.library-content .verb-collocations li > span { display: grid; }
+.library-content .verb-collocations .speak-word, .library-content .verb-examples .speak-word, .library-content .verb-senses .speak-word { width: 30px; height: 30px; }
+.library-content .verb-collocations .speak-word svg, .library-content .verb-examples .speak-word svg, .library-content .verb-senses .speak-word svg { width: 15px; height: 15px; }
+.library-content .verb-mistake { padding: 14px 16px; }
+.library-content .verb-mistake p { margin: 4px 0; }
+.library-content .verb-quiz { display: grid; gap: 10px; }
+.library-content .verb-quiz li details { margin-top: 4px; }
+.library-content .verb-quiz summary { cursor: pointer; color: var(--deep-blue); font-weight: 700; font-size: .92rem; }
+.library-content .verb-senses { list-style: none; padding: 0; display: grid; gap: 12px; }
+.library-content .verb-senses li { margin: 0; padding: 14px 16px; }
+.library-content .verb-senses .wrap { align-items: flex-start; flex-wrap: nowrap; }
+.library-content .verb-senses .wrap p { margin: 0; }
+.library-content .verb-forms dd .speak-word { width: 28px; height: 28px; }
+.library-content .verb-forms dd .speak-word svg { width: 14px; height: 14px; }
+.catalog-shell .library-content :is(.verb-forms, .verb-examples, .verb-senses) > .rounded + .rounded { margin-top: 0; }
+.catalog-shell .library-content .verb-quiz details { padding: 0; border: 0; background: none; border-radius: 0; }
+.catalog-shell .library-content .verb-quiz details[open] > summary { margin-bottom: 2px; }
+.library-content .print-verbs { width: 100%; font-size: .92rem; border-collapse: collapse; }
+.library-content .print-verbs td, .library-content .print-verbs th { padding: 3px 8px; text-align: left; border-bottom: 1px solid var(--line); }
+@media print {
+    .library-content .print-verbs { font-size: 9pt; line-height: 1.3; }
+}
+
+/* Trang game: tiêu đề gọn, game ngay bên dưới */
+.library-content > .game-head { display: grid; gap: 4px; margin: 0; }
+.library-content > .game-head h1 { margin: 0; font-size: clamp(1.6rem, 3.4vw, 2.3rem); line-height: 1.15; }
+.library-content > .game-head p { margin: 0; }
+
+/* Nút "Xem tất cả trò chơi" cuối trang game */
+.library-content .more-games-cta { margin: 14px 0 0; text-align: center; }
+.library-content .more-games-btn {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 12px 28px;
+    border: 2px solid var(--ink, #142957); border-radius: 999px; background: #ffd43b; color: var(--ink, #142957);
+    font: 800 1.08rem/1.2 "Baloo 2", system-ui, sans-serif; text-decoration: none; box-shadow: 3px 4px 0 var(--ink, #142957);
+    transition: transform .12s, box-shadow .12s;
+}
+.library-content .more-games-btn:hover { transform: translate(-1px, -2px); box-shadow: 4px 6px 0 var(--ink, #142957); background: #ffc800; }
+@media (max-width: 560px) { .library-content .more-games-btn { width: 100%; justify-content: center; } }
+
+/* Hỏi đáp dạng <dl>: câu trả lời thẳng hàng với câu hỏi (bỏ lề trái mặc định của dd) */
+.library-content dl:not([class]) dd { margin: 4px 0 0; }
+
+/* Danh sách từ trên trang chủ đề /tu-vung/<chủ đề> (tools/seo/rebuild/flatten_vocab.py) */
+.library-content .vocab-list { gap: 14px; }
+.library-content .vocab-list > li {
+    position: relative; display: grid; align-content: start; gap: 6px; padding: 14px 16px 14px 18px;
+    border: 2px solid var(--ink, #152448); border-radius: 18px; background: #fff; box-shadow: 3px 4px 0 var(--ink, #152448);
+    transition: transform .12s, box-shadow .12s; overflow: hidden;
+}
+.library-content .vocab-list > li::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 6px; background: var(--vtone, #1473ec); }
+.library-content .vocab-list > li:nth-child(6n+2) { --vtone: #ffc93c; }
+.library-content .vocab-list > li:nth-child(6n+3) { --vtone: #2fbf71; }
+.library-content .vocab-list > li:nth-child(6n+4) { --vtone: #ff7aa8; }
+.library-content .vocab-list > li:nth-child(6n+5) { --vtone: #9b6bff; }
+.library-content .vocab-list > li:nth-child(6n) { --vtone: #ff8a3d; }
+.library-content .vocab-list > li:hover { transform: translateY(-2px); box-shadow: 4px 6px 0 var(--ink, #152448); }
+.library-content .vocab-list .heading-row { flex-wrap: nowrap; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.library-content .vocab-list h3.wrap { display: grid; gap: 2px; margin: 0; font-size: 1.3rem; line-height: 1.25; }
+.library-content .vocab-list h3.wrap > a { color: var(--deep-blue, #104eae); text-decoration: none; overflow-wrap: anywhere; }
+.library-content .vocab-list h3.wrap > a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.library-content .vocab-list h3.wrap > span { margin: 0; color: #5a6478; font-size: .85rem; font-weight: 600; letter-spacing: 0; }
+.library-content .vocab-list h3.wrap > span::before { content: "/"; }
+.library-content .vocab-list h3.wrap > span::after { content: "/"; }
+.library-content .vocab-list .heading-actions { flex: none; }
+.library-content .vocab-list > li > p { margin: 0; color: var(--ink, #152448); font-weight: 700; line-height: 1.45; }
+@media (max-width: 640px) { .library-content .vocab-list { grid-template-columns: 1fr; gap: 10px; } }
+
+/* Trang chủ đề từ vựng: "Chủ đề liên quan" có hình như ở /tu-vung */
+.library-content ul.topic-links { gap: 12px; }
+.library-content ul.grid.topic-links > li.rounded.white { margin: 0; min-height: 0; padding: 0; background: none; border: 0; box-shadow: none; }
+.library-content ul.grid.topic-links > li.rounded.white > a {
+    display: flex; align-items: center; gap: 12px; min-height: 60px; height: 100%; box-sizing: border-box; padding: 10px 14px;
+    border: 2px solid var(--ink, #152448); border-radius: 16px; background: #fff; box-shadow: 2px 3px 0 var(--ink, #152448);
+    color: var(--ink, #152448); font-weight: 800; text-decoration: none; transition: transform .12s, box-shadow .12s;
+}
+.library-content ul.grid.topic-links > li.rounded.white > a:hover { transform: translateY(-2px); box-shadow: 3px 5px 0 var(--ink, #152448); background: #fffbe8; }
+.library-content ul.grid.topic-links > li.rounded.white > a > img[src$=".svg"] {
+    flex: none; width: 44px; max-height: 44px; height: 44px; padding: 7px; box-sizing: border-box; border-radius: 12px; background: #e1efff;
+}
+.library-content ul.grid.topic-links > li.rounded.white:nth-child(4n+2) > a > img[src$=".svg"] { background: #fff4c7; }
+.library-content ul.grid.topic-links > li.rounded.white:nth-child(4n+3) > a > img[src$=".svg"] { background: #e3f7ec; }
+.library-content ul.grid.topic-links > li.rounded.white:nth-child(4n) > a > img[src$=".svg"] { background: #ffe8f0; }
+@media (max-width: 640px) {
+    .library-content ul.topic-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .library-content ul.grid.topic-links > li.rounded.white > a { flex-direction: column; justify-content: center; gap: 6px; min-height: 96px; padding: 10px 8px; text-align: center; font-size: .92rem; line-height: 1.3; }
+}

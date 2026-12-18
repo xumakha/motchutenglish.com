@@ -11,5 +11,6 @@ if (is_string($path) && preg_match('#^/assets/spage/(?:library/|games/)?[a-z0-9.
     && is_file(__DIR__.$path)) {
     return false;
 }
+if ($path === '/assets/audio/words/index.json' && is_file(__DIR__.$path)) return false;
 if (in_array($path, $static, true)) return false;
 require __DIR__.'/index.php';

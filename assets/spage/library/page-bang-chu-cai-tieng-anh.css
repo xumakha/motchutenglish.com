@@ -1,0 +1,32 @@
+/* /bang-chu-cai-tieng-anh: bảng chữ cái để in (A4). */
+.library-content .abc-chart { padding: var(--space-md); border: 2px solid var(--ink, #152448); border-radius: 16px; background: white; }
+.library-content .abc-chart .abc-title { margin: 0 0 var(--space-md); text-align: center; font-size: 1.15rem; }
+.library-content .abc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.library-content .abc-grid > li { display: flex; flex-direction: column; align-items: center; margin: 0; padding: 8px 4px; border: 1.5px solid #dbe3f0; border-radius: 12px; text-align: center; line-height: 1.25; break-inside: avoid; }
+.library-content .abc-grid > li:nth-child(4n+1) { background: #fff4d9; }
+.library-content .abc-grid > li:nth-child(4n+2) { background: var(--soft-blue, #e8f0ff); }
+.library-content .abc-grid > li:nth-child(4n+3) { background: #f0eaff; }
+.library-content .abc-grid > li:nth-child(4n) { background: #eaf8ee; }
+.library-content .abc-big { font-size: 2.1rem; font-weight: 900; color: var(--deep-blue, #1f3f8f); letter-spacing: .04em; }
+.library-content .abc-ipa { font-size: .8rem; color: var(--muted); }
+.library-content .abc-word { margin-top: 4px; font-weight: 800; }
+.library-content .abc-vi { font-size: .78rem; color: var(--muted); }
+.library-content .abc-foot { margin: var(--space-sm) 0 0; text-align: center; }
+
+@page { size: A4 portrait; margin: 10mm; }
+
+@media print {
+    /* Chỉ in bảng chữ cái khi bấm nút "In bảng chữ cái" (html.print-abc). */
+    html.print-abc body { zoom: 1 !important; background: white !important; }
+    html.print-abc body::before, html.print-abc body::after { display: none !important; }
+    html.print-abc body *:not(:has(#abc-chart-print), #abc-chart-print, #abc-chart-print *) { display: none !important; }
+    html.print-abc body :has(#abc-chart-print) {
+        display: block !important; position: static !important; width: auto !important; max-width: none !important;
+        margin: 0 !important; padding: 0 !important; border: 0 !important; box-shadow: none !important; background: none !important;
+    }
+    html.print-abc .library-content .abc-chart { border: 1.5px solid #000; padding: 6mm; }
+    html.print-abc .library-content .abc-grid { grid-template-columns: repeat(5, 1fr); gap: 3mm; }
+    html.print-abc .library-content .abc-grid > li { padding: 2.5mm 1mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    html.print-abc .library-content .abc-big { font-size: 26pt; }
+}
+.library-content td.abc-letter { font-size: 1.3rem; white-space: nowrap; }

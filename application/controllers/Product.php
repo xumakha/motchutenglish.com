@@ -51,9 +51,16 @@ final class Product {
             return ['feedback'=>Assessment::grade($e,Study::response($e,$d['response']??null,mce_decode($item['presented_order']))),'firstScorePreserved'=>true];
         }
         if($route==='guest/claim') { Study::claimGuest(mce_uid(),mce_key($d['attemptId']??''));return ['redirect'=>'/hoc/luot/'.$d['attemptId']]; }
+        if($route==='profile/level') {
+            // Lưu cấp độ từ bài kiểm tra trình độ (diagnostic test) vào hồ sơ.
+            $uid=mce_uid();mce_limit('level-test',30);$map=['Pre-A1'=>'beginner','A1'=>'A1','A2'=>'A2','B1'=>'B1','B2'=>'B2','C1'=>'C1'];$level=(string)($d['level']??'');
+            if(!isset($map[$level]))throw new ProductError(422,'Cấp độ không hợp lệ.');
+            mce_profile($uid);mce_query('UPDATE mce_profiles SET self_level=? WHERE user_id=?',[$map[$level],$uid]);mce_event('level-test:'.$uid.':'.time(),'placement_completed',$level,$uid);
+            return ['saved'=>true,'level'=>$level];
+        }
         if($route==='profile') {
             $uid=mce_uid();$p=mce_profile($uid);$goal=$d['goal']??'foundation';$level=$d['selfLevel']??'beginner';$minutes=(int)($d['minutes']??10);$tz=(string)($d['timezone']??'Asia/Ho_Chi_Minh');$limit=(int)($d['reviewLimit']??20);
-            $fields=[];foreach(['goal'=>in_array($goal,['foundation','communication','work','toeic'],true),'selfLevel'=>in_array($level,['beginner','A1','A2','B1'],true),'minutes'=>in_array($minutes,[5,10,15,20],true),'timezone'=>in_array($tz,DateTimeZone::listIdentifiers(),true),'reviewLimit'=>$limit>=1&&$limit<=100] as $name=>$valid)if(!$valid)$fields[$name]='Chọn giá trị hợp lệ cho mục này.';
+            $fields=[];foreach(['goal'=>in_array($goal,['foundation','communication','work','toeic'],true),'selfLevel'=>in_array($level,['beginner','A1','A2','B1','B2','C1'],true),'minutes'=>in_array($minutes,[5,10,15,20],true),'timezone'=>in_array($tz,DateTimeZone::listIdentifiers(),true),'reviewLimit'=>$limit>=1&&$limit<=100] as $name=>$valid)if(!$valid)$fields[$name]='Chọn giá trị hợp lệ cho mục này.';
             if($fields)throw new ProductError(422,'Mục tiêu, thời gian hoặc múi giờ không hợp lệ.',$fields);
             mce_transaction(function()use($uid,$p,$goal,$level,$minutes,$tz,$limit,$d){
                 $p=Motivation::lock($uid);
@@ -428,11 +435,30 @@ final class Product {
         if($type==='health'){try{db()->query('SELECT 1');http_response_code(200);echo 'ok';}catch(Throwable $e){http_response_code(503);echo 'unavailable';}exit;}
         if($type==='robots.txt'){header('Content-Type: text/plain');echo "User-agent: *\nDisallow: /admin\nDisallow: /api/\nSitemap: ".Identity::publicBase()."/sitemap.xml\n";exit;}
         header('Content-Type: application/xml; charset=utf-8');
-        $urls = array_merge(
-            ['/', '/dieu-khoan', '/bao-mat'],
-            array_keys(Home::spagePages()),
-            array_map(static fn(string $letter): string => '/tu-dien/chu/'.$letter, range('a', 'z'))
-        );
-        echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';foreach($urls as $u)echo '<url><loc>'.h(Identity::publicBase().$u).'</loc></url>';echo '</urlset>';exit;
+        $base = Identity::publicBase();
+        $groups = Home::sitemapGroups();
+        echo '<?xml version="1.0" encoding="UTF-8"?>'."\n";
+        if ($type === 'sitemap.xml') {
+            echo '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'."\n";
+            foreach ($groups as $group => $urls) {
+                if (!$urls) continue;
+                $dates = array_filter($urls);
+                echo '<sitemap><loc>'.h($base.'/sitemap-'.$group.'.xml').'</loc>'.($dates ? '<lastmod>'.h(max($dates)).'</lastmod>' : '').'</sitemap>'."\n";
+            }
+            echo '</sitemapindex>';
+            exit;
+        }
+        $group = substr($type, strlen('sitemap-'), -strlen('.xml'));
+        if (!isset($groups[$group]) || !$groups[$group]) {
+            http_response_code(404);
+            echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>';
+            exit;
+        }
+        echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'."\n";
+        foreach ($groups[$group] as $path => $lastmod) {
+            echo '<url><loc>'.h($base.$path).'</loc>'.($lastmod ? '<lastmod>'.h($lastmod).'</lastmod>' : '').'</url>'."\n";
+        }
+        echo '</urlset>';
+        exit;
     }
 }

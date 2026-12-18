@@ -32,12 +32,15 @@
     },
     {
       "title": "Bài tập: chọn từ và dịch",
-      "html": "<h4>Điền few, a few, little hoặc a little</h4>\n<ol>\n<li>I need ___ help with this box. It's heavy.</li>\n<li>The film was boring, so ___ people stayed until the end.</li>\n<li>We have ___ days off next week. Let's go to Đà Lạt!</li>\n<li>Hurry up! There's ___ time left.</li>\n<li>Add ___ salt to the soup, not too much.</li>\n<li>She was ___ nervous before the interview.</li>\n</ol>\n<h4>Dịch sang tiếng Anh</h4>\n<ol>\n<li>Mình có vài câu hỏi.</li>\n<li>Anh ấy hầu như không có kinh nghiệm.</li>\n</ol>\n<details><summary>Xem đáp án</summary><p>1. a little · 2. few · 3. a few · 4. little · 5. a little · 6. a little<br/>Dịch: I have a few questions. · He has little experience. (hoặc: He doesn't have much experience.)</p></details>"
+      "html": "<h3>Điền few, a few, little hoặc a little</h3>\n<ol>\n<li>I need ___ help with this box. It's heavy.</li>\n<li>The film was boring, so ___ people stayed until the end.</li>\n<li>We have ___ days off next week. Let's go to Đà Lạt!</li>\n<li>Hurry up! There's ___ time left.</li>\n<li>Add ___ salt to the soup, not too much.</li>\n<li>She was ___ nervous before the interview.</li>\n</ol>\n<h3>Dịch sang tiếng Anh</h3>\n<ol>\n<li>Mình có vài câu hỏi.</li>\n<li>Anh ấy hầu như không có kinh nghiệm.</li>\n</ol>\n<details><summary>Xem đáp án</summary><p>1. a little · 2. few · 3. a few · 4. little · 5. a little · 6. a little<br/>Dịch: I have a few questions. · He has little experience. (hoặc: He doesn't have much experience.)</p></details>"
     },
     {
       "title": "Ghi nhớ nhanh",
       "html": "<ul>\n<li><strong>few / a few</strong> + danh từ đếm được số nhiều; <strong>little / a little</strong> + danh từ không đếm được.</li>\n<li>Có <strong>a</strong>: còn một ít, tích cực. Không có <strong>a</strong>: rất ít, nghe như thiếu.</li>\n<li><strong>quite a few</strong> là khá nhiều; <strong>a little</strong> + tính từ là “hơi”.</li>\n<li>Khi nói, thay few/little bằng <em>not many / not much</em> cho tự nhiên.</li>\n</ul>"
     }
   ],
-  "cta": {"href": "/bai-tap-tieng-anh/some-any", "label": "Làm bài tập lượng từ có đáp án"}
+  "cta": {
+    "href": "/bai-tap-tieng-anh/some-any",
+    "label": "Làm bài tập lượng từ có đáp án"
+  }
 }

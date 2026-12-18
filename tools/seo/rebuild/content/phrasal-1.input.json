@@ -1,0 +1,1011 @@
+{
+ "break-down": {
+  "phrase": "break down",
+  "base": "break",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "hỏng, chết máy",
+   "òa khóc, suy sụp",
+   "chia nhỏ ra"
+  ],
+  "separable": true
+ },
+ "break-into": {
+  "phrase": "break into",
+  "base": "break",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "đột nhập (để trộm)"
+  ],
+  "separable": false
+ },
+ "break-out": {
+  "phrase": "break out",
+  "base": "break",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "bùng phát, bùng nổ",
+   "nổi (mụn, mẩn)"
+  ],
+  "separable": null
+ },
+ "break-up": {
+  "phrase": "break up",
+  "base": "break",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "chia tay (người yêu)",
+   "can ra, giải tán"
+  ],
+  "separable": true
+ },
+ "bring-about": {
+  "phrase": "bring about",
+  "base": "bring",
+  "level": "B2",
+  "synonym": "cause",
+  "senses": [
+   "gây ra, đem lại (sự thay đổi)"
+  ],
+  "separable": false
+ },
+ "bring-along": {
+  "phrase": "bring along",
+  "base": "bring",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "mang theo, dẫn theo"
+  ],
+  "separable": true
+ },
+ "bring-back": {
+  "phrase": "bring back",
+  "base": "bring",
+  "level": "A2",
+  "synonym": "return",
+  "senses": [
+   "mang về, mang trả lại",
+   "gợi lại (kỷ niệm)"
+  ],
+  "separable": true
+ },
+ "bring-down": {
+  "phrase": "bring down",
+  "base": "bring",
+  "level": "B2",
+  "synonym": "reduce",
+  "senses": [
+   "giảm, hạ (giá, nhiệt độ)",
+   "làm (ai) buồn, chán nản"
+  ],
+  "separable": true
+ },
+ "bring-forward": {
+  "phrase": "bring forward",
+  "base": "bring",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "dời lên sớm hơn (lịch hẹn, cuộc họp)"
+  ],
+  "separable": true
+ },
+ "bring-in": {
+  "phrase": "bring in",
+  "base": "bring",
+  "level": "B1",
+  "synonym": "introduce",
+  "senses": [
+   "mang vào",
+   "mang lại (tiền, khách)",
+   "đưa ra (luật, quy định mới)"
+  ],
+  "separable": true
+ },
+ "bring-out": {
+  "phrase": "bring out",
+  "base": "bring",
+  "level": "B1",
+  "synonym": "release",
+  "senses": [
+   "tung ra, phát hành (sản phẩm)",
+   "làm nổi bật, khơi dậy (điều tốt)"
+  ],
+  "separable": true
+ },
+ "bring-together": {
+  "phrase": "bring together",
+  "base": "bring",
+  "level": "B1",
+  "synonym": "unite",
+  "senses": [
+   "gắn kết, tập hợp (mọi người)"
+  ],
+  "separable": true
+ },
+ "bring-up": {
+  "phrase": "bring up",
+  "base": "bring",
+  "level": "B1",
+  "synonym": "raise",
+  "senses": [
+   "nuôi dạy (con cái)",
+   "nêu ra, nhắc đến (chuyện gì)"
+  ],
+  "separable": true
+ },
+ "call-back": {
+  "phrase": "call back",
+  "base": "call",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "gọi lại"
+  ],
+  "separable": true
+ },
+ "call-off": {
+  "phrase": "call off",
+  "base": "call",
+  "level": "B1",
+  "synonym": "cancel",
+  "senses": [
+   "hủy bỏ"
+  ],
+  "separable": true
+ },
+ "call-up": {
+  "phrase": "call up",
+  "base": "call",
+  "level": "B1",
+  "synonym": "phone",
+  "senses": [
+   "gọi điện cho"
+  ],
+  "separable": true
+ },
+ "carry-on": {
+  "phrase": "carry on",
+  "base": "carry",
+  "level": "B1",
+  "synonym": "continue",
+  "senses": [
+   "tiếp tục",
+   "tiếp tục (việc gì)"
+  ],
+  "separable": null
+ },
+ "carry-out": {
+  "phrase": "carry out",
+  "base": "carry",
+  "level": "B1",
+  "synonym": "conduct",
+  "senses": [
+   "thực hiện, tiến hành"
+  ],
+  "separable": true
+ },
+ "check-in": {
+  "phrase": "check in",
+  "base": "check",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "làm thủ tục nhận phòng",
+   "làm thủ tục lên máy bay"
+  ],
+  "separable": true
+ },
+ "check-out": {
+  "phrase": "check out",
+  "base": "check",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "trả phòng",
+   "xem thử, tìm hiểu"
+  ],
+  "separable": true
+ },
+ "come-across": {
+  "phrase": "come across",
+  "base": "come",
+  "level": "B1",
+  "synonym": "find",
+  "senses": [
+   "tình cờ thấy, tình cờ gặp",
+   "tạo ấn tượng (là)"
+  ],
+  "separable": false
+ },
+ "come-along": {
+  "phrase": "come along",
+  "base": "come",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "đi cùng",
+   "tiến triển, tiến bộ"
+  ],
+  "separable": null
+ },
+ "come-around": {
+  "phrase": "come around",
+  "base": "come",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "đổi ý, rồi cũng đồng ý",
+   "tỉnh lại (sau khi ngất)"
+  ],
+  "separable": null
+ },
+ "come-back": {
+  "phrase": "come back",
+  "base": "come",
+  "level": "A2",
+  "synonym": "return",
+  "senses": [
+   "trở lại, quay về",
+   "nhớ ra"
+  ],
+  "separable": null
+ },
+ "come-by": {
+  "phrase": "come by",
+  "base": "come",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "ghé qua",
+   "kiếm được (thứ khó tìm)"
+  ],
+  "separable": false
+ },
+ "come-down-with": {
+  "phrase": "come down with",
+  "base": "come",
+  "level": "B2",
+  "synonym": "catch",
+  "senses": [
+   "bị (ốm, cảm)"
+  ],
+  "separable": false
+ },
+ "come-down": {
+  "phrase": "come down",
+  "base": "come",
+  "level": "B1",
+  "synonym": "fall",
+  "senses": [
+   "giảm (giá)",
+   "đi xuống"
+  ],
+  "separable": null
+ },
+ "come-in": {
+  "phrase": "come in",
+  "base": "come",
+  "level": "A2",
+  "synonym": "enter",
+  "senses": [
+   "vào (phòng, nhà)",
+   "về đích (thứ mấy)"
+  ],
+  "separable": null
+ },
+ "come-off": {
+  "phrase": "come off",
+  "base": "come",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "bung ra, rơi ra"
+  ],
+  "separable": null
+ },
+ "come-on": {
+  "phrase": "come on",
+  "base": "come",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "nhanh lên, cố lên",
+   "bật sáng, bật lên (đèn, máy)"
+  ],
+  "separable": null
+ },
+ "come-out": {
+  "phrase": "come out",
+  "base": "come",
+  "level": "B1",
+  "synonym": "appear",
+  "senses": [
+   "ra mắt, được phát hành",
+   "lộ ra (sự thật)",
+   "ló ra (mặt trời)"
+  ],
+  "separable": null
+ },
+ "come-over": {
+  "phrase": "come over",
+  "base": "come",
+  "level": "A2",
+  "synonym": "visit",
+  "senses": [
+   "ghé qua chơi"
+  ],
+  "separable": null
+ },
+ "come-up-with": {
+  "phrase": "come up with",
+  "base": "come",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "nghĩ ra (ý tưởng, cách)"
+  ],
+  "separable": false
+ },
+ "come-up": {
+  "phrase": "come up",
+  "base": "come",
+  "level": "B1",
+  "synonym": "arise",
+  "senses": [
+   "được nhắc đến",
+   "có việc đột xuất",
+   "sắp đến"
+  ],
+  "separable": null
+ },
+ "cut-down-on": {
+  "phrase": "cut down on",
+  "base": "cut",
+  "level": "B1",
+  "synonym": "reduce",
+  "senses": [
+   "cắt giảm, bớt"
+  ],
+  "separable": false
+ },
+ "cut-off": {
+  "phrase": "cut off",
+  "base": "cut",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "cắt (điện, nước)",
+   "ngắt (cuộc gọi, lời nói)"
+  ],
+  "separable": true
+ },
+ "cut-out": {
+  "phrase": "cut out",
+  "base": "cut",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "cắt ra (bằng kéo)",
+   "bỏ hẳn (món ăn, thói quen)"
+  ],
+  "separable": true
+ },
+ "fall-apart": {
+  "phrase": "fall apart",
+  "base": "fall",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "rã ra, bung ra",
+   "đổ vỡ, sụp đổ"
+  ],
+  "separable": null
+ },
+ "fall-behind": {
+  "phrase": "fall behind",
+  "base": "fall",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "tụt lại phía sau",
+   "chậm trễ (công việc, tiền)"
+  ],
+  "separable": null
+ },
+ "fall-down": {
+  "phrase": "fall down",
+  "base": "fall",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "ngã xuống, té",
+   "đổ sập"
+  ],
+  "separable": null
+ },
+ "fall-for": {
+  "phrase": "fall for",
+  "base": "fall",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "phải lòng",
+   "mắc lừa, tin (lời lừa)"
+  ],
+  "separable": false
+ },
+ "fall-out": {
+  "phrase": "fall out",
+  "base": "fall",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "cãi nhau, bất hòa",
+   "rụng (răng, tóc)"
+  ],
+  "separable": null
+ },
+ "fill-in": {
+  "phrase": "fill in",
+  "base": "fill",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "điền vào (giấy tờ, chỗ trống)",
+   "làm thay (ai đó)"
+  ],
+  "separable": true
+ },
+ "fill-out": {
+  "phrase": "fill out",
+  "base": "fill",
+  "level": "B1",
+  "synonym": "complete",
+  "senses": [
+   "điền (đơn, phiếu)"
+  ],
+  "separable": true
+ },
+ "fill-up": {
+  "phrase": "fill up",
+  "base": "fill",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "đổ đầy",
+   "kín chỗ, đông kín"
+  ],
+  "separable": true
+ },
+ "find-out": {
+  "phrase": "find out",
+  "base": "find",
+  "level": "A2",
+  "synonym": "discover",
+  "senses": [
+   "phát hiện ra, biết được",
+   "tìm hiểu (thông tin)"
+  ],
+  "separable": true
+ },
+ "get-across": {
+  "phrase": "get across",
+  "base": "get",
+  "level": "B2",
+  "synonym": "convey",
+  "senses": [
+   "truyền đạt, làm người khác hiểu"
+  ],
+  "separable": true
+ },
+ "get-ahead": {
+  "phrase": "get ahead",
+  "base": "get",
+  "level": "B2",
+  "synonym": "succeed",
+  "senses": [
+   "tiến lên, thành công (trong công việc)"
+  ],
+  "separable": null
+ },
+ "get-along": {
+  "phrase": "get along",
+  "base": "get",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "hòa thuận, hợp nhau",
+   "tiến triển, xoay xở"
+  ],
+  "separable": null
+ },
+ "get-away-with": {
+  "phrase": "get away with",
+  "base": "get",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "làm sai mà không bị phát hiện, bị phạt"
+  ],
+  "separable": false
+ },
+ "get-away": {
+  "phrase": "get away",
+  "base": "get",
+  "level": "B1",
+  "synonym": "escape",
+  "senses": [
+   "trốn thoát",
+   "đi nghỉ, đi xa cho thoải mái"
+  ],
+  "separable": null
+ },
+ "get-back-to": {
+  "phrase": "get back to",
+  "base": "get",
+  "level": "B1",
+  "synonym": "reply",
+  "senses": [
+   "trả lời, liên lạc lại sau",
+   "quay lại (việc đang làm)"
+  ],
+  "separable": false
+ },
+ "get-back": {
+  "phrase": "get back",
+  "base": "get",
+  "level": "A2",
+  "synonym": "return",
+  "senses": [
+   "trở về",
+   "lấy lại"
+  ],
+  "separable": true
+ },
+ "get-by": {
+  "phrase": "get by",
+  "base": "get",
+  "level": "B1",
+  "synonym": "manage",
+  "senses": [
+   "xoay xở được",
+   "sống tạm đủ (với ít tiền)"
+  ],
+  "separable": null
+ },
+ "get-down": {
+  "phrase": "get down",
+  "base": "get",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "xuống (từ chỗ cao)",
+   "làm buồn, làm chán nản",
+   "ghi lại, chép lại"
+  ],
+  "separable": true
+ },
+ "get-in": {
+  "phrase": "get in",
+  "base": "get",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "lên (ô tô, taxi)",
+   "về đến nhà, đến nơi"
+  ],
+  "separable": false
+ },
+ "get-into": {
+  "phrase": "get into",
+  "base": "get",
+  "level": "B1",
+  "synonym": "enter",
+  "senses": [
+   "lên, vào (ô tô)",
+   "đỗ vào (trường)",
+   "bắt đầu thích, mê (việc gì)"
+  ],
+  "separable": false
+ },
+ "get-off": {
+  "phrase": "get off",
+  "base": "get",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "xuống (xe buýt, tàu, máy bay)",
+   "tan làm, được nghỉ"
+  ],
+  "separable": false
+ },
+ "get-on-with": {
+  "phrase": "get on with",
+  "base": "get",
+  "level": "B1",
+  "synonym": "continue",
+  "senses": [
+   "tiếp tục làm (việc gì)",
+   "hòa hợp với ai"
+  ],
+  "separable": false
+ },
+ "get-on": {
+  "phrase": "get on",
+  "base": "get",
+  "level": "A2",
+  "synonym": "board",
+  "senses": [
+   "lên (xe buýt, tàu, máy bay)",
+   "tiến triển, xoay xở"
+  ],
+  "separable": false
+ },
+ "get-out-of": {
+  "phrase": "get out of",
+  "base": "get",
+  "level": "B1",
+  "synonym": "exit",
+  "senses": [
+   "ra khỏi, xuống (xe, phòng)",
+   "trốn, tránh (việc phải làm)"
+  ],
+  "separable": false
+ },
+ "get-out": {
+  "phrase": "get out",
+  "base": "get",
+  "level": "A2",
+  "synonym": "leave",
+  "senses": [
+   "ra ngoài, thoát ra",
+   "lộ ra (tin, bí mật)",
+   "ra ngoài chơi, giao lưu"
+  ],
+  "separable": null
+ },
+ "get-over": {
+  "phrase": "get over",
+  "base": "get",
+  "level": "B1",
+  "synonym": "recover",
+  "senses": [
+   "khỏi (bệnh)",
+   "nguôi ngoai, vượt qua (nỗi buồn)"
+  ],
+  "separable": false
+ },
+ "get-through": {
+  "phrase": "get through",
+  "base": "get",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "vượt qua (giai đoạn khó, kỳ thi)",
+   "gọi điện được, liên lạc được",
+   "làm xong (nhiều việc)"
+  ],
+  "separable": false
+ },
+ "get-together": {
+  "phrase": "get together",
+  "base": "get",
+  "level": "A2",
+  "synonym": "meet",
+  "senses": [
+   "tụ tập, họp mặt"
+  ],
+  "separable": null
+ },
+ "get-up": {
+  "phrase": "get up",
+  "base": "get",
+  "level": "A2",
+  "synonym": "rise",
+  "senses": [
+   "thức dậy, ra khỏi giường",
+   "đứng dậy"
+  ],
+  "separable": null
+ },
+ "give-away": {
+  "phrase": "give away",
+  "base": "give",
+  "level": "B1",
+  "synonym": "reveal",
+  "senses": [
+   "cho, tặng (không lấy tiền)",
+   "để lộ (bí mật)"
+  ],
+  "separable": true
+ },
+ "give-back": {
+  "phrase": "give back",
+  "base": "give",
+  "level": "A2",
+  "synonym": "return",
+  "senses": [
+   "trả lại"
+  ],
+  "separable": true
+ },
+ "give-in": {
+  "phrase": "give in",
+  "base": "give",
+  "level": "B1",
+  "synonym": "surrender",
+  "senses": [
+   "chịu thua, nhượng bộ",
+   "nộp (bài, giấy tờ)"
+  ],
+  "separable": true
+ },
+ "give-off": {
+  "phrase": "give off",
+  "base": "give",
+  "level": "B2",
+  "synonym": "emit",
+  "senses": [
+   "tỏa ra (mùi, khói, nhiệt, ánh sáng)"
+  ],
+  "separable": false
+ },
+ "give-out": {
+  "phrase": "give out",
+  "base": "give",
+  "level": "B1",
+  "synonym": "distribute",
+  "senses": [
+   "phát (cho nhiều người)",
+   "(máy móc, sức lực) hỏng, cạn"
+  ],
+  "separable": true
+ },
+ "give-up": {
+  "phrase": "give up",
+  "base": "give",
+  "level": "A2",
+  "synonym": "quit",
+  "senses": [
+   "từ bỏ, bỏ cuộc",
+   "bỏ (một thói quen)",
+   "nhường (chỗ ngồi)"
+  ],
+  "separable": true
+ },
+ "go-ahead": {
+  "phrase": "go ahead",
+  "base": "go",
+  "level": "B1",
+  "synonym": "proceed",
+  "senses": [
+   "cứ làm đi (cho phép)",
+   "vẫn diễn ra như dự định"
+  ],
+  "separable": null
+ },
+ "go-along-with": {
+  "phrase": "go along with",
+  "base": "go",
+  "level": "B2",
+  "synonym": "agree",
+  "senses": [
+   "đồng ý, làm theo"
+  ],
+  "separable": false
+ },
+ "go-around": {
+  "phrase": "go around",
+  "base": "go",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "đủ chia cho mọi người",
+   "lan truyền (bệnh, tin đồn)"
+  ],
+  "separable": null
+ },
+ "go-away": {
+  "phrase": "go away",
+  "base": "go",
+  "level": "A2",
+  "synonym": "leave",
+  "senses": [
+   "đi chỗ khác",
+   "đi xa, đi nghỉ",
+   "hết, biến mất"
+  ],
+  "separable": null
+ },
+ "go-back": {
+  "phrase": "go back",
+  "base": "go",
+  "level": "A2",
+  "synonym": "return",
+  "senses": [
+   "quay lại, trở về",
+   "quay lại (lấy đồ quên)"
+  ],
+  "separable": null
+ },
+ "go-by": {
+  "phrase": "go by",
+  "base": "go",
+  "level": "B1",
+  "synonym": "pass",
+  "senses": [
+   "trôi qua (thời gian)",
+   "đi ngang qua"
+  ],
+  "separable": null
+ },
+ "go-down": {
+  "phrase": "go down",
+  "base": "go",
+  "level": "A2",
+  "synonym": "fall",
+  "senses": [
+   "giảm",
+   "lặn (mặt trời)"
+  ],
+  "separable": null
+ },
+ "go-for": {
+  "phrase": "go for",
+  "base": "go",
+  "level": "B1",
+  "synonym": "choose",
+  "senses": [
+   "chọn",
+   "cố giành, cứ thử"
+  ],
+  "separable": false
+ },
+ "go-into": {
+  "phrase": "go into",
+  "base": "go",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "nói chi tiết, đi sâu vào",
+   "theo (một nghề)"
+  ],
+  "separable": false
+ },
+ "go-off": {
+  "phrase": "go off",
+  "base": "go",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "reo, kêu (chuông báo)",
+   "bị hỏng, bị ôi (thức ăn)"
+  ],
+  "separable": null
+ },
+ "go-on": {
+  "phrase": "go on",
+  "base": "go",
+  "level": "A2",
+  "synonym": "continue",
+  "senses": [
+   "tiếp tục",
+   "xảy ra"
+  ],
+  "separable": null
+ },
+ "go-out-with": {
+  "phrase": "go out with",
+  "base": "go",
+  "level": "B1",
+  "synonym": "date",
+  "senses": [
+   "hẹn hò với",
+   "đi chơi với"
+  ],
+  "separable": false
+ },
+ "go-out": {
+  "phrase": "go out",
+  "base": "go",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "ra ngoài, đi chơi",
+   "tắt (đèn, lửa)"
+  ],
+  "separable": null
+ },
+ "go-over": {
+  "phrase": "go over",
+  "base": "go",
+  "level": "B1",
+  "synonym": "review",
+  "senses": [
+   "xem lại, ôn lại",
+   "sang (nhà ai)"
+  ],
+  "separable": false
+ },
+ "go-through": {
+  "phrase": "go through",
+  "base": "go",
+  "level": "B1",
+  "synonym": "experience",
+  "senses": [
+   "trải qua (khó khăn)",
+   "lục tìm, xem kỹ"
+  ],
+  "separable": false
+ },
+ "go-up": {
+  "phrase": "go up",
+  "base": "go",
+  "level": "A2",
+  "synonym": "rise",
+  "senses": [
+   "tăng (giá, nhiệt độ)",
+   "đi lên"
+  ],
+  "separable": null
+ },
+ "go-without": {
+  "phrase": "go without",
+  "base": "go",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "nhịn, chịu thiếu (cái gì)"
+  ],
+  "separable": false
+ },
+ "grow-out-of": {
+  "phrase": "grow out of",
+  "base": "grow",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "lớn lên mặc không vừa",
+   "bỏ được (khi lớn lên)"
+  ],
+  "separable": false
+ },
+ "grow-up": {
+  "phrase": "grow up",
+  "base": "grow",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "lớn lên, trưởng thành",
+   "cư xử chín chắn hơn"
+  ],
+  "separable": null
+ },
+ "hang-on": {
+  "phrase": "hang on",
+  "base": "hang",
+  "level": "B1",
+  "synonym": "wait",
+  "senses": [
+   "chờ một chút",
+   "bám chặt"
+  ],
+  "separable": null
+ },
+ "hang-out": {
+  "phrase": "hang out",
+  "base": "hang",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "đi chơi, tụ tập"
+  ],
+  "separable": null
+ }
+}

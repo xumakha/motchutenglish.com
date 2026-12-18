@@ -1,0 +1,785 @@
+{
+ "arise": {
+  "base": "arise",
+  "v2": "arose",
+  "v3": "arisen",
+  "ing": "arising",
+  "s3": "arises",
+  "vi": "nảy sinh, phát sinh",
+  "group": "ABC"
+ },
+ "awake": {
+  "base": "awake",
+  "v2": "awoke",
+  "v3": "awoken",
+  "ing": "awaking",
+  "s3": "awakes",
+  "vi": "thức dậy, đánh thức",
+  "group": "ABC"
+ },
+ "babysit": {
+  "base": "babysit",
+  "v2": "babysat",
+  "v3": "babysat",
+  "ing": "babysiting",
+  "s3": "babysits",
+  "vi": "trông trẻ",
+  "group": "ABB"
+ },
+ "be": {
+  "base": "be",
+  "v2": "was / were",
+  "v3": "been",
+  "ing": "being",
+  "s3": "is",
+  "vi": "thì, là, ở",
+  "group": "ABC"
+ },
+ "bear": {
+  "base": "bear",
+  "v2": "bore",
+  "v3": "born / borne",
+  "ing": "bearing",
+  "s3": "bears",
+  "vi": "chịu đựng, mang, sinh ra",
+  "group": "ABC"
+ },
+ "beat": {
+  "base": "beat",
+  "v2": "beat",
+  "v3": "beaten",
+  "ing": "beating",
+  "s3": "beats",
+  "vi": "thắng, đánh bại, đánh (trứng)",
+  "group": "ABC"
+ },
+ "become": {
+  "base": "become",
+  "v2": "became",
+  "v3": "become",
+  "ing": "becoming",
+  "s3": "becomes",
+  "vi": "trở thành, trở nên",
+  "group": "ABA"
+ },
+ "begin": {
+  "base": "begin",
+  "v2": "began",
+  "v3": "begun",
+  "ing": "beginning",
+  "s3": "begins",
+  "vi": "bắt đầu",
+  "group": "ABC"
+ },
+ "bend": {
+  "base": "bend",
+  "v2": "bent",
+  "v3": "bent",
+  "ing": "bending",
+  "s3": "bends",
+  "vi": "uốn cong, cúi xuống",
+  "group": "ABB"
+ },
+ "bet": {
+  "base": "bet",
+  "v2": "bet",
+  "v3": "bet",
+  "ing": "betting",
+  "s3": "bets",
+  "vi": "cá cược, dám chắc",
+  "group": "AAA"
+ },
+ "bind": {
+  "base": "bind",
+  "v2": "bound",
+  "v3": "bound",
+  "ing": "binding",
+  "s3": "binds",
+  "vi": "buộc, ràng buộc, đóng (sách)",
+  "group": "ABB"
+ },
+ "bite": {
+  "base": "bite",
+  "v2": "bit",
+  "v3": "bitten",
+  "ing": "biting",
+  "s3": "bites",
+  "vi": "cắn, đốt (côn trùng)",
+  "group": "ABC"
+ },
+ "bleed": {
+  "base": "bleed",
+  "v2": "bled",
+  "v3": "bled",
+  "ing": "bleeding",
+  "s3": "bleeds",
+  "vi": "chảy máu",
+  "group": "ABB"
+ },
+ "blow": {
+  "base": "blow",
+  "v2": "blew",
+  "v3": "blown",
+  "ing": "blowing",
+  "s3": "blows",
+  "vi": "thổi",
+  "group": "ABC"
+ },
+ "break": {
+  "base": "break",
+  "v2": "broke",
+  "v3": "broken",
+  "ing": "breaking",
+  "s3": "breaks",
+  "vi": "làm vỡ, làm gãy, phá vỡ",
+  "group": "ABC"
+ },
+ "breed": {
+  "base": "breed",
+  "v2": "bred",
+  "v3": "bred",
+  "ing": "breeding",
+  "s3": "breeds",
+  "vi": "nuôi, gây giống, sinh sản",
+  "group": "ABB"
+ },
+ "bring": {
+  "base": "bring",
+  "v2": "brought",
+  "v3": "brought",
+  "ing": "bringing",
+  "s3": "brings",
+  "vi": "mang, đem đến",
+  "group": "ABB"
+ },
+ "broadcast": {
+  "base": "broadcast",
+  "v2": "broadcast",
+  "v3": "broadcast",
+  "ing": "broadcasting",
+  "s3": "broadcasts",
+  "vi": "phát sóng, truyền hình",
+  "group": "AAA"
+ },
+ "build": {
+  "base": "build",
+  "v2": "built",
+  "v3": "built",
+  "ing": "building",
+  "s3": "builds",
+  "vi": "xây, xây dựng",
+  "group": "ABB"
+ },
+ "burn": {
+  "base": "burn",
+  "v2": "burned / burnt",
+  "v3": "burned / burnt",
+  "ing": "burning",
+  "s3": "burns",
+  "vi": "đốt, cháy, làm bỏng",
+  "group": "ABB"
+ },
+ "burst": {
+  "base": "burst",
+  "v2": "burst",
+  "v3": "burst",
+  "ing": "bursting",
+  "s3": "bursts",
+  "vi": "nổ, vỡ, bật (khóc, cười)",
+  "group": "AAA"
+ },
+ "buy": {
+  "base": "buy",
+  "v2": "bought",
+  "v3": "bought",
+  "ing": "buying",
+  "s3": "buys",
+  "vi": "mua",
+  "group": "ABB"
+ },
+ "cast": {
+  "base": "cast",
+  "v2": "cast",
+  "v3": "cast",
+  "ing": "casting",
+  "s3": "casts",
+  "vi": "ném, chọn vai, đổ (bóng)",
+  "group": "AAA"
+ },
+ "catch": {
+  "base": "catch",
+  "v2": "caught",
+  "v3": "caught",
+  "ing": "catching",
+  "s3": "catches",
+  "vi": "bắt, bắt kịp, bị (cảm)",
+  "group": "ABB"
+ },
+ "choose": {
+  "base": "choose",
+  "v2": "chose",
+  "v3": "chosen",
+  "ing": "choosing",
+  "s3": "chooses",
+  "vi": "chọn, lựa chọn",
+  "group": "ABC"
+ },
+ "cling": {
+  "base": "cling",
+  "v2": "clung",
+  "v3": "clung",
+  "ing": "clinging",
+  "s3": "clings",
+  "vi": "bám chặt, níu lấy",
+  "group": "ABB"
+ },
+ "come": {
+  "base": "come",
+  "v2": "came",
+  "v3": "come",
+  "ing": "coming",
+  "s3": "comes",
+  "vi": "đến, tới",
+  "group": "ABA"
+ },
+ "cost": {
+  "base": "cost",
+  "v2": "cost",
+  "v3": "cost",
+  "ing": "costing",
+  "s3": "costs",
+  "vi": "tốn, có giá",
+  "group": "AAA"
+ },
+ "creep": {
+  "base": "creep",
+  "v2": "crept",
+  "v3": "crept",
+  "ing": "creeping",
+  "s3": "creeps",
+  "vi": "bò, rón rén",
+  "group": "ABB"
+ },
+ "cut": {
+  "base": "cut",
+  "v2": "cut",
+  "v3": "cut",
+  "ing": "cutting",
+  "s3": "cuts",
+  "vi": "cắt, giảm",
+  "group": "AAA"
+ },
+ "deal": {
+  "base": "deal",
+  "v2": "dealt",
+  "v3": "dealt",
+  "ing": "dealing",
+  "s3": "deals",
+  "vi": "giải quyết, xử lý, chia (bài)",
+  "group": "ABB"
+ },
+ "dig": {
+  "base": "dig",
+  "v2": "dug",
+  "v3": "dug",
+  "ing": "digging",
+  "s3": "digs",
+  "vi": "đào",
+  "group": "ABB"
+ },
+ "dive": {
+  "base": "dive",
+  "v2": "dived / dove",
+  "v3": "dived",
+  "ing": "diving",
+  "s3": "dives",
+  "vi": "lặn, nhảy xuống nước",
+  "group": "ABB"
+ },
+ "do": {
+  "base": "do",
+  "v2": "did",
+  "v3": "done",
+  "ing": "doing",
+  "s3": "does",
+  "vi": "làm",
+  "group": "ABC"
+ },
+ "draw": {
+  "base": "draw",
+  "v2": "drew",
+  "v3": "drawn",
+  "ing": "drawing",
+  "s3": "draws",
+  "vi": "vẽ, kéo, rút (tiền)",
+  "group": "ABC"
+ },
+ "dream": {
+  "base": "dream",
+  "v2": "dreamed / dreamt",
+  "v3": "dreamed / dreamt",
+  "ing": "dreaming",
+  "s3": "dreams",
+  "vi": "mơ, mơ ước",
+  "group": "ABB"
+ },
+ "drink": {
+  "base": "drink",
+  "v2": "drank",
+  "v3": "drunk",
+  "ing": "drinking",
+  "s3": "drinks",
+  "vi": "uống",
+  "group": "ABC"
+ },
+ "drive": {
+  "base": "drive",
+  "v2": "drove",
+  "v3": "driven",
+  "ing": "driving",
+  "s3": "drives",
+  "vi": "lái xe, chở",
+  "group": "ABC"
+ },
+ "eat": {
+  "base": "eat",
+  "v2": "ate",
+  "v3": "eaten",
+  "ing": "eating",
+  "s3": "eats",
+  "vi": "ăn",
+  "group": "ABC"
+ },
+ "fall": {
+  "base": "fall",
+  "v2": "fell",
+  "v3": "fallen",
+  "ing": "falling",
+  "s3": "falls",
+  "vi": "ngã, rơi, giảm",
+  "group": "ABC"
+ },
+ "feed": {
+  "base": "feed",
+  "v2": "fed",
+  "v3": "fed",
+  "ing": "feeding",
+  "s3": "feeds",
+  "vi": "cho ăn, nuôi",
+  "group": "ABB"
+ },
+ "feel": {
+  "base": "feel",
+  "v2": "felt",
+  "v3": "felt",
+  "ing": "feeling",
+  "s3": "feels",
+  "vi": "cảm thấy, sờ",
+  "group": "ABB"
+ },
+ "fight": {
+  "base": "fight",
+  "v2": "fought",
+  "v3": "fought",
+  "ing": "fighting",
+  "s3": "fights",
+  "vi": "cãi nhau, chiến đấu, đấu tranh",
+  "group": "ABB"
+ },
+ "find": {
+  "base": "find",
+  "v2": "found",
+  "v3": "found",
+  "ing": "finding",
+  "s3": "finds",
+  "vi": "tìm thấy, thấy rằng",
+  "group": "ABB"
+ },
+ "fit": {
+  "base": "fit",
+  "v2": "fit / fitted",
+  "v3": "fit / fitted",
+  "ing": "fitting",
+  "s3": "fits",
+  "vi": "vừa (cỡ), lắp vào",
+  "group": "AAA"
+ },
+ "flee": {
+  "base": "flee",
+  "v2": "fled",
+  "v3": "fled",
+  "ing": "fleeing",
+  "s3": "flees",
+  "vi": "chạy trốn, bỏ chạy",
+  "group": "ABB"
+ },
+ "fling": {
+  "base": "fling",
+  "v2": "flung",
+  "v3": "flung",
+  "ing": "flinging",
+  "s3": "flings",
+  "vi": "ném mạnh, quăng",
+  "group": "ABB"
+ },
+ "fly": {
+  "base": "fly",
+  "v2": "flew",
+  "v3": "flown",
+  "ing": "flying",
+  "s3": "flies",
+  "vi": "bay, đi máy bay",
+  "group": "ABC"
+ },
+ "forbid": {
+  "base": "forbid",
+  "v2": "forbade",
+  "v3": "forbidden",
+  "ing": "forbiding",
+  "s3": "forbids",
+  "vi": "cấm",
+  "group": "ABC"
+ },
+ "forecast": {
+  "base": "forecast",
+  "v2": "forecast",
+  "v3": "forecast",
+  "ing": "forecasting",
+  "s3": "forecasts",
+  "vi": "dự báo",
+  "group": "AAA"
+ },
+ "forget": {
+  "base": "forget",
+  "v2": "forgot",
+  "v3": "forgotten",
+  "ing": "forgetting",
+  "s3": "forgets",
+  "vi": "quên",
+  "group": "ABC"
+ },
+ "forgive": {
+  "base": "forgive",
+  "v2": "forgave",
+  "v3": "forgiven",
+  "ing": "forgiving",
+  "s3": "forgives",
+  "vi": "tha thứ",
+  "group": "ABC"
+ },
+ "freeze": {
+  "base": "freeze",
+  "v2": "froze",
+  "v3": "frozen",
+  "ing": "freezing",
+  "s3": "freezes",
+  "vi": "đóng băng, đông lạnh, bị đơ",
+  "group": "ABC"
+ },
+ "get": {
+  "base": "get",
+  "v2": "got",
+  "v3": "got / gotten",
+  "ing": "getting",
+  "s3": "gets",
+  "vi": "nhận được, lấy, trở nên, đến",
+  "group": "ABB"
+ },
+ "give": {
+  "base": "give",
+  "v2": "gave",
+  "v3": "given",
+  "ing": "giving",
+  "s3": "gives",
+  "vi": "cho, đưa, tặng",
+  "group": "ABC"
+ },
+ "go": {
+  "base": "go",
+  "v2": "went",
+  "v3": "gone",
+  "ing": "going",
+  "s3": "goes",
+  "vi": "đi",
+  "group": "ABC"
+ },
+ "grind": {
+  "base": "grind",
+  "v2": "ground",
+  "v3": "ground",
+  "ing": "grinding",
+  "s3": "grinds",
+  "vi": "xay, nghiền",
+  "group": "ABB"
+ },
+ "grow": {
+  "base": "grow",
+  "v2": "grew",
+  "v3": "grown",
+  "ing": "growing",
+  "s3": "grows",
+  "vi": "lớn lên, trồng, tăng",
+  "group": "ABC"
+ },
+ "hang": {
+  "base": "hang",
+  "v2": "hung",
+  "v3": "hung",
+  "ing": "hanging",
+  "s3": "hangs",
+  "vi": "treo, móc",
+  "group": "ABB"
+ },
+ "have": {
+  "base": "have",
+  "v2": "had",
+  "v3": "had",
+  "ing": "having",
+  "s3": "has",
+  "vi": "có, ăn, uống",
+  "group": "ABB"
+ },
+ "hear": {
+  "base": "hear",
+  "v2": "heard",
+  "v3": "heard",
+  "ing": "hearing",
+  "s3": "hears",
+  "vi": "nghe, nghe thấy",
+  "group": "ABB"
+ },
+ "hide": {
+  "base": "hide",
+  "v2": "hid",
+  "v3": "hidden",
+  "ing": "hiding",
+  "s3": "hides",
+  "vi": "trốn, giấu",
+  "group": "ABC"
+ },
+ "hit": {
+  "base": "hit",
+  "v2": "hit",
+  "v3": "hit",
+  "ing": "hitting",
+  "s3": "hits",
+  "vi": "đánh, đụng, va vào",
+  "group": "AAA"
+ },
+ "hold": {
+  "base": "hold",
+  "v2": "held",
+  "v3": "held",
+  "ing": "holding",
+  "s3": "holds",
+  "vi": "cầm, giữ, tổ chức",
+  "group": "ABB"
+ },
+ "hurt": {
+  "base": "hurt",
+  "v2": "hurt",
+  "v3": "hurt",
+  "ing": "hurting",
+  "s3": "hurts",
+  "vi": "làm đau, bị đau",
+  "group": "AAA"
+ },
+ "keep": {
+  "base": "keep",
+  "v2": "kept",
+  "v3": "kept",
+  "ing": "keeping",
+  "s3": "keeps",
+  "vi": "giữ, tiếp tục",
+  "group": "ABB"
+ },
+ "kneel": {
+  "base": "kneel",
+  "v2": "knelt",
+  "v3": "knelt",
+  "ing": "kneeling",
+  "s3": "kneels",
+  "vi": "quỳ, quỳ gối",
+  "group": "ABB"
+ },
+ "know": {
+  "base": "know",
+  "v2": "knew",
+  "v3": "known",
+  "ing": "knowing",
+  "s3": "knows",
+  "vi": "biết, quen biết",
+  "group": "ABC"
+ },
+ "lay": {
+  "base": "lay",
+  "v2": "laid",
+  "v3": "laid",
+  "ing": "laying",
+  "s3": "lays",
+  "vi": "đặt, để, bày, đẻ (trứng)",
+  "group": "ABB"
+ },
+ "lead": {
+  "base": "lead",
+  "v2": "led",
+  "v3": "led",
+  "ing": "leading",
+  "s3": "leads",
+  "vi": "dẫn, dẫn dắt, lãnh đạo",
+  "group": "ABB"
+ },
+ "lean": {
+  "base": "lean",
+  "v2": "leaned / leant",
+  "v3": "leaned / leant",
+  "ing": "leaning",
+  "s3": "leans",
+  "vi": "dựa, tựa, nghiêng",
+  "group": "ABB"
+ },
+ "leap": {
+  "base": "leap",
+  "v2": "leaped / leapt",
+  "v3": "leaped / leapt",
+  "ing": "leaping",
+  "s3": "leaps",
+  "vi": "nhảy, nhảy vọt",
+  "group": "ABB"
+ },
+ "learn": {
+  "base": "learn",
+  "v2": "learned / learnt",
+  "v3": "learned / learnt",
+  "ing": "learning",
+  "s3": "learns",
+  "vi": "học, biết được",
+  "group": "ABB"
+ },
+ "leave": {
+  "base": "leave",
+  "v2": "left",
+  "v3": "left",
+  "ing": "leaving",
+  "s3": "leaves",
+  "vi": "rời đi, để lại",
+  "group": "ABB"
+ },
+ "lend": {
+  "base": "lend",
+  "v2": "lent",
+  "v3": "lent",
+  "ing": "lending",
+  "s3": "lends",
+  "vi": "cho mượn, cho vay",
+  "group": "ABB"
+ },
+ "let": {
+  "base": "let",
+  "v2": "let",
+  "v3": "let",
+  "ing": "letting",
+  "s3": "lets",
+  "vi": "để, cho phép",
+  "group": "AAA"
+ },
+ "lie": {
+  "base": "lie",
+  "v2": "lay",
+  "v3": "lain",
+  "ing": "lying",
+  "s3": "lies",
+  "vi": "nằm",
+  "group": "ABC"
+ },
+ "light": {
+  "base": "light",
+  "v2": "lit",
+  "v3": "lit",
+  "ing": "lighting",
+  "s3": "lights",
+  "vi": "thắp, đốt, chiếu sáng",
+  "group": "ABB"
+ },
+ "lose": {
+  "base": "lose",
+  "v2": "lost",
+  "v3": "lost",
+  "ing": "losing",
+  "s3": "loses",
+  "vi": "mất, đánh mất, thua",
+  "group": "ABB"
+ },
+ "make": {
+  "base": "make",
+  "v2": "made",
+  "v3": "made",
+  "ing": "making",
+  "s3": "makes",
+  "vi": "làm, chế tạo, khiến",
+  "group": "ABB"
+ },
+ "mean": {
+  "base": "mean",
+  "v2": "meant",
+  "v3": "meant",
+  "ing": "meaning",
+  "s3": "means",
+  "vi": "có nghĩa là, ý muốn nói",
+  "group": "ABB"
+ },
+ "meet": {
+  "base": "meet",
+  "v2": "met",
+  "v3": "met",
+  "ing": "meeting",
+  "s3": "meets",
+  "vi": "gặp, gặp gỡ",
+  "group": "ABB"
+ },
+ "mislead": {
+  "base": "mislead",
+  "v2": "misled",
+  "v3": "misled",
+  "ing": "misleading",
+  "s3": "misleads",
+  "vi": "làm hiểu sai, đánh lừa",
+  "group": "ABB"
+ },
+ "mistake": {
+  "base": "mistake",
+  "v2": "mistook",
+  "v3": "mistaken",
+  "ing": "mistaking",
+  "s3": "mistakes",
+  "vi": "nhầm, nhầm lẫn",
+  "group": "ABC"
+ },
+ "misunderstand": {
+  "base": "misunderstand",
+  "v2": "misunderstood",
+  "v3": "misunderstood",
+  "ing": "misunderstanding",
+  "s3": "misunderstands",
+  "vi": "hiểu lầm, hiểu sai",
+  "group": "ABB"
+ },
+ "outgrow": {
+  "base": "outgrow",
+  "v2": "outgrew",
+  "v3": "outgrown",
+  "ing": "outgrowing",
+  "s3": "outgrows",
+  "vi": "lớn vượt, lớn quá (không còn vừa)",
+  "group": "ABC"
+ },
+ "overcome": {
+  "base": "overcome",
+  "v2": "overcame",
+  "v3": "overcome",
+  "ing": "overcoming",
+  "s3": "overcomes",
+  "vi": "vượt qua, khắc phục",
+  "group": "ABA"
+ }
+}

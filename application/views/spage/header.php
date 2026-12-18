@@ -3,7 +3,7 @@ declare(strict_types=1);
 $data = json_decode(file_get_contents(__DIR__.'/home-content.json'), true, flags: JSON_THROW_ON_ERROR);
 $sourceLink = [Home::class, 'spageLink'];
 $groups = [4 => 'Từ vựng', 8 => 'Ngữ pháp & mẫu câu', 15 => 'Chơi & luyện', 17 => 'Về Một Chút English'];
-$shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-choi-hoc-tieng-anh'=>'Ôn tập vui','/#titles'=>'Danh hiệu','/tu-vung'=>'Từ vựng','/#faq'=>'Hỏi đáp'];
+$shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-choi-hoc-tieng-anh'=>'Ôn tập vui','/tu-vung'=>'Từ vựng','/#faq'=>'Hỏi đáp'];
 ?>
 <!doctype html>
 <html lang="vi">
@@ -61,6 +61,7 @@ $shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-cho
     <script src="<?= h($asset('/assets/spage/menu.js')) ?>" defer></script>
     <script src="<?= h($asset('/assets/spage/roadmap-timer.js')) ?>" defer></script>
     <script src="<?= h($asset('/assets/spage/speech.js')) ?>" defer></script>
+    <script src="<?= h($asset('/assets/spage/dialog.js')) ?>" defer></script>
     <?php if ($currentPath === '/'): ?>
         <script src="<?= h($asset('/assets/spage/home.js')) ?>" defer></script>
     <?php elseif ($currentPath !== '/login'): ?>
@@ -85,6 +86,14 @@ $shortcuts = ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-cho
         <link rel="stylesheet" href="<?= h($asset('/assets/spage/roadmap.css')) ?>">
         <script src="<?= h($asset('/assets/spage/roadmap.js')) ?>" defer></script>
     <?php endif; ?>
+    <?php
+    // Trang tĩnh có công cụ riêng: assets/spage/library/page-<đường-dẫn, "/" thành "__">.css|js tự được nạp nếu có.
+    $pageAssetName = 'page-'.str_replace('/', '__', trim($currentPath, '/'));
+    foreach (['css', 'js'] as $pageAssetType):
+        if ($currentPath !== '/' && is_file(dirname(APP_PATH).'/assets/spage/library/'.$pageAssetName.'.'.$pageAssetType)):
+            $pageAssetUrl = $asset('/assets/spage/library/'.$pageAssetName.'.'.$pageAssetType); ?>
+        <?php if ($pageAssetType === 'css'): ?><link rel="stylesheet" href="<?= h($pageAssetUrl) ?>"><?php else: ?><script src="<?= h($pageAssetUrl) ?>" defer></script><?php endif; ?>
+    <?php endif; endforeach; ?>
     <?= Home::seasonAssets($asset) ?>
     <?php if (current_user()): ?>
         <?php if ($currentPath !== '/login'): ?><meta name="csrf-token" content="<?= h($_SESSION['csrf']) ?>"><?php endif; ?>

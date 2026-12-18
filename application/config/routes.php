@@ -11,7 +11,7 @@ $libraryPattern = '#^((?:'.implode('|', array_map(
 
 return [
     '#^api/v1/(.+)$#' => [Product::class, 'api'],
-    '#^(sitemap\.xml|robots\.txt|theme\.css|health)$#' => [Product::class, 'sitemap'],
+    '#^(sitemap\.xml|sitemap-[a-z-]+\.xml|robots\.txt|theme\.css|health)$#' => [Product::class, 'sitemap'],
     '#^media/([0-9]+)$#' => [Product::class, 'media'],
     '#^du-lieu/(export|content-export|template-lesson|template-import|template-exercises|template-csv|template-paths|template-units|template-articles|template-vocabulary_sets)$#' => [Product::class, 'download'],
     '#^du-lieu/export-file/([a-f0-9]{32})$#' => [Product::class, 'exportFile'],
@@ -20,6 +20,8 @@ return [
     '#^(lo-trinh|courses|kien-thuc|listening|placement|kiem-tra-dau-vao|toeic)(?:/([a-z0-9-]+)(?:/[a-z0-9-]+)*)?$#' => [Home::class, 'redirectOldPublicPage'],
     '#^(privacy|terms)$#' => [Home::class, 'redirectOldPublicPage'],
     '#^tu-vung/(chu-de)/([a-z0-9-]+)$#' => [Home::class, 'redirectOldPublicPage'],
+    '#^(tu-dien-viet-anh(?:/[a-z0-9-]+)?)$#' => [Home::class, 'library'],
+    '#^(luyen-noi-tieng-anh|luyen-cong-thuc|tin-tuc(?:/[a-z0-9-]+)?)$#' => [Home::class, 'library'],
     $libraryPattern => [Home::class, 'library'],
     // Khu vực tài khoản: mọi trang cá nhân nằm dưới /tai-khoan. URL cũ chuyển hướng 301.
     '#^tai-khoan(?:/(hom-nay|on-tap|so-tu-vung|tien-do|goc-trang-tri|muc-tieu|cai-dat|bao-mat|bai-hoc))?$#' => [Product::class, 'account'],

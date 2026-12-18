@@ -119,7 +119,19 @@ if (translation) {
     translation.hidden = false;
 }
 
-// Nút loa cạnh mỗi từ vựng (trang /tu-vung/*): bấm để nghe phát âm.
+// Nút (loa, ☆) không được nằm trong thẻ heading: đặt vào .heading-actions cạnh heading, trong cùng một hàng.
+const headingActions = (heading) => {
+    if (heading.parentElement?.classList.contains('heading-row')) return heading.parentElement.querySelector(':scope > .heading-actions');
+    const row = document.createElement('div');
+    row.className = 'heading-row';
+    const actions = document.createElement('span');
+    actions.className = 'heading-actions';
+    heading.replaceWith(row);
+    row.append(heading, actions);
+    return actions;
+};
+
+// Nút loa cạnh mỗi từ vựng (trang /tu-vung/*, danh sách từ điển /tu-dien): bấm để nghe phát âm.
 if (window.mceSpeech?.supported) {
     const svgNs = 'http://www.w3.org/2000/svg';
     const speakerIcon = () => {
@@ -134,7 +146,7 @@ if (window.mceSpeech?.supported) {
         }
         return svg;
     };
-    document.querySelectorAll('.library-content h3 > a[lang="en"], .library-content h3 > span[lang="en"]').forEach((link) => {
+    document.querySelectorAll('.library-content h3 > a[lang="en"], .library-content h3 > span[lang="en"], .library-content .dictionary-entries > li > a[lang="en"]').forEach((link) => {
         const word = link.textContent.trim();
         if (!word) return;
         const button = document.createElement('button');
@@ -151,6 +163,27 @@ if (window.mceSpeech?.supported) {
             document.querySelectorAll('.speak-word.is-speaking').forEach((other) => other.classList.remove('is-speaking'));
             button.classList.add('is-speaking');
         });
-        link.after(button);
+        const item = link.parentElement;
+        if (item.tagName === 'LI') {
+            const text = document.createElement('span');
+            text.className = 'dictionary-text';
+            text.append(...item.childNodes);
+            item.append(button, text);
+        } else if (item.matches('h1, h2, h3, h4, h5, h6')) headingActions(item).append(button);
+        else link.after(button);
     });
 }
+
+// Nút loa đặt sẵn trong nội dung trang: <button type="button" data-say="hello">🔊</button>
+document.addEventListener('click', (event) => {
+    const button = event.target.closest?.('.library-content [data-say]');
+    if (!button || !window.mceSpeech?.supported) return;
+    event.preventDefault();
+    window.mceSpeech.speak(button.dataset.say, { rate: Number(button.dataset.rate) || 0.9, onend: () => button.classList.remove('is-speaking') });
+    document.querySelectorAll('[data-say].is-speaking').forEach((other) => other.classList.remove('is-speaking'));
+    button.classList.add('is-speaking');
+});
+document.addEventListener('pointerdown', (event) => {
+    const button = event.target.closest?.('.library-content [data-say]');
+    if (button) window.mceSpeech?.prepare?.(button.dataset.say);
+}, { passive: true });

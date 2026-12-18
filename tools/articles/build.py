@@ -169,20 +169,20 @@ def article_page(a: dict, articles: list[dict]) -> str:
         f'<h1 class="bold">{html.escape(a["title"])}</h1><p class="subtle">{html.escape(a["description"])}</p>'
         f'<p class="align-center small bold"><time datetime="{a["published"]}">{a["date"]}</time></p>'
         f'<div class="grid"><div>{toc(a, "details")}<div class="rounded panel bordered white"><div>{body}</div></div>'
-        f'<p class="rounded muted small subtle"><span>{emoji("💡", "/assets/spage/library/1f4a1.svg")}</span><span>'
+        f'<p class="rounded muted small subtle"><span>{emoji("💡", "/assets/spage/1f4a1.svg")}</span><span>'
         f'Thấy chỗ nào chưa đúng hoặc muốn có thêm ví dụ? <a class="bold" href="/lien-he">Nhắn cho Một Chút English</a> nhé.</span></p>'
         f'<section class="align-center rounded center"><span>{emoji("✨", "/assets/spage/library/2728.svg")}</span><div class="align-center">'
-        f'<h2 class="bold" id="share-h">Chia sẻ bài này {emoji("💌", "/assets/spage/library/1f48c.svg")}</h2>'
+        f'<p class="bold ui-heading" id="share-h">Chia sẻ bài này {emoji("💌", "/assets/spage/library/1f48c.svg")}</p>'
         f'<p class="small subtle">Gửi cho bạn bè, người thân cùng biết nhé.</p></div><div class="align-center"><span>'
         f'<a class="align-center rounded bold" href="https://www.facebook.com/sharer/sharer.php?u={share}&amp;hashtag=%23MotChutEnglish">'
-        f'<span>Chia sẻ lên Facebook</span></a></span></div></section></div>{toc(a, "nav")}</div>'
+        f'<span>Chia sẻ lên Facebook</span></a></span></div></section></div></div>'
         + (f'<section><h2 class="bold" id="more-articles-h">{emoji("📚", "/assets/spage/library/1f4da.svg")} Đọc tiếp về {name.lower()}</h2>'
            f'<ul class="grid cols-2">{"".join(card(b) for b in related)}</ul></section>' if related else '')
         + '</article>\n' + FEEDBACK
     )
 
 
-FEEDBACK = ('<section class="rounded panel bordered"><h2 class="bold" id="page-feedback-heading">Nội dung này có hữu ích với bạn không?</h2>'
+FEEDBACK = ('<section class="rounded panel bordered"><p class="bold ui-heading" id="page-feedback-heading">Nội dung này có hữu ích với bạn không?</p>'
             '<p class="small subtle">Nội dung được biên soạn với sự hỗ trợ của AI và được kiểm tra lại, nhưng vẫn có thể có sai sót. '
             'Nếu bạn thấy chỗ nào chưa đúng, vui lòng <a href="/lien-he">báo cho chúng mình</a> để chúng mình sửa sớm nhất.</p></section>')
 
@@ -199,7 +199,7 @@ def listing(path: str, articles: list[dict]) -> str:
     nav = ''.join(
         f'<li><a class="align-center panel small bold{"" if k == current else " bordered white subtle"}" '
         f'href="/bai-viet{"/chu-de/" + k if k else ""}">{emoji(c, i)} {n}</a></li>' for k, c, i, n in tabs)
-    out = (f'<div><p>{emoji(char, icon)}</p><h1 class="bold">{title}</h1><p class="subtle">{lead}</p></div>\n'
+    out = (f'<div><h1 class="bold">{title}</h1><p class="subtle">{lead}</p></div>\n'
            f'<nav class="overflow"><ul>{nav}</ul></nav>\n')
     if not articles:
         return out + ('<div class="align-center rounded panel center"><span>' + emoji('📝', '/assets/spage/library/1f4dd.svg') +

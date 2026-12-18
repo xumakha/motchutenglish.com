@@ -1,0 +1,10 @@
+/* Bảng 12 thì trên /ngu-phap-tieng-anh/cac-thi: giữ cột đủ rộng, trên điện thoại cuộn ngang. */
+.library-content #cong-thuc-12-thi table { min-width: 860px; }
+.library-content #bang-12-thi table { min-width: 620px; }
+.library-content #cong-thuc-12-thi td:nth-child(2) { white-space: nowrap; font-family: inherit; }
+.library-content #cong-thuc-12-thi td:last-child { white-space: nowrap; }
+.library-content :is(#cong-thuc-12-thi, #bang-12-thi) td > .small.subtle { display: block; font-weight: 500; }
+@media (max-width: 639px) {
+    .library-content :is(#cong-thuc-12-thi, #bang-12-thi) .overflow { overflow-x: auto; }
+    .library-content :is(#cong-thuc-12-thi, #bang-12-thi) table { display: table; }
+}

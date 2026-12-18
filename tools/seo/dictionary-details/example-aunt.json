@@ -1,0 +1,45 @@
+{
+  "aunt": {
+    "ipa": { "uk": "/ɑːnt/", "us": "/ænt/" },
+    "syllables": "aunt",
+    "level": "A1",
+    "pronunciation_tips": [
+      "Giọng Anh – Anh đọc /ɑːnt/ với âm /ɑː/ dài, giống \"aren't\"; giọng Anh – Mỹ thường đọc /ænt/, nghe giống hệt \"ant\" (con kiến).",
+      "Từ có một âm tiết, chữ \"u\" không phát âm thành âm riêng."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "vi": "cô, dì, bác gái, thím, mợ",
+        "definition": "Chị hoặc em gái của bố hoặc mẹ; cũng dùng cho vợ của chú, bác, cậu.",
+        "pattern": "Aunt + tên (Aunt Mary) · my/your aunt",
+        "examples": [
+          { "en": "My aunt lives in Da Nang.", "vi": "Dì tôi sống ở Đà Nẵng." },
+          { "en": "We visited Aunt Lan at Tet.", "vi": "Chúng tôi đến thăm cô Lan vào dịp Tết." },
+          { "en": "She is my favourite aunt.", "vi": "Cô ấy là người cô mà tôi quý nhất." }
+        ]
+      }
+    ],
+    "forms": [
+      { "label": "Số nhiều", "form": "aunts", "ipa": "/ɑːnts/" },
+      { "label": "Cách gọi thân mật", "form": "auntie / aunty", "ipa": "/ˈɑːnti/" }
+    ],
+    "collocations": [
+      { "en": "great-aunt", "vi": "bà cô, bà dì (cô/dì của bố mẹ)", "example": "My great-aunt is ninety years old." },
+      { "en": "aunt and uncle", "vi": "cô chú, dì dượng", "example": "I stayed with my aunt and uncle last summer." },
+      { "en": "on my mother's side", "vi": "bên ngoại", "example": "She's my aunt on my mother's side." }
+    ],
+    "idioms": [],
+    "usage_notes": [
+      "Tiếng Anh không phân biệt cô/dì/bác gái/thím/mợ như tiếng Việt: tất cả đều là \"aunt\". Muốn rõ hơn thì nói \"my father's sister\" hoặc \"my aunt on my mother's side\".",
+      "Khi đi kèm tên riêng, viết hoa: Aunt Mary. Trẻ em thường gọi \"Auntie\"."
+    ],
+    "confusables": [
+      { "word": "ant", "note": "con kiến; giọng Mỹ đọc giống \"aunt\"." },
+      { "word": "uncle", "note": "chú, bác trai, cậu, dượng: từ tương ứng phía nam." }
+    ],
+    "synonyms": ["auntie"],
+    "antonyms": [],
+    "related": ["uncle", "niece", "nephew", "cousin", "grandmother"]
+  }
+}

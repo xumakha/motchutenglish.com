@@ -1,0 +1,4373 @@
+{
+ "like": {
+  "ipa": {
+   "base": "/laɪk/",
+   "past": "/laɪkt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "My grandmother liked the silk scarf we bought in Hội An.",
+    "vi": "Bà tôi thích chiếc khăn lụa chúng tôi mua ở Hội An."
+   },
+   {
+    "form": "perfect",
+    "en": "Over two thousand people have liked her cooking video.",
+    "vi": "Hơn hai nghìn người đã thích video nấu ăn của cô ấy."
+   },
+   {
+    "form": "ing",
+    "en": "Tuấn is slowly liking his new job at the bank.",
+    "vi": "Tuấn đang dần thích công việc mới ở ngân hàng."
+   }
+  ],
+  "tip": "Like thường đi với V-ing khi nói sở thích lâu dài (I like swimming), còn would like + to V dùng để nói lịch sự điều mình muốn ngay lúc này (I would like to order).",
+  "collocations": [
+   {
+    "en": "like a post",
+    "vi": "thích (bấm like) một bài đăng"
+   },
+   {
+    "en": "would like to",
+    "vi": "muốn (lịch sự)"
+   },
+   {
+    "en": "like very much",
+    "vi": "rất thích"
+   },
+   {
+    "en": "if you like",
+    "vi": "nếu bạn muốn"
+   }
+  ],
+  "mistake": {
+   "wrong": "I very like durian.",
+   "right": "I like durian very much.",
+   "why": "Không đặt very trước like; trạng từ very much đứng cuối câu, hoặc dùng really like."
+  }
+ },
+ "listen": {
+  "ipa": {
+   "base": "/ˈlɪsn/",
+   "past": "/ˈlɪsnd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We listened to the rain on the tin roof all night.",
+    "vi": "Chúng tôi nghe tiếng mưa trên mái tôn suốt đêm."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you listened to the voice message from Mai?",
+    "vi": "Bạn đã nghe tin nhắn thoại của Mai chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Listening carefully helps you catch the teacher's key points.",
+    "vi": "Lắng nghe cẩn thận giúp bạn nắm được ý chính của thầy cô."
+   }
+  ],
+  "tip": "Listen luôn cần to trước tân ngữ (listen to music); nếu không có tân ngữ thì đứng một mình (Please listen!). Chữ t trong listen là âm câm.",
+  "collocations": [
+   {
+    "en": "listen to music",
+    "vi": "nghe nhạc"
+   },
+   {
+    "en": "listen carefully",
+    "vi": "nghe kỹ"
+   },
+   {
+    "en": "listen to advice",
+    "vi": "nghe lời khuyên"
+   },
+   {
+    "en": "listen to a podcast",
+    "vi": "nghe podcast"
+   }
+  ],
+  "mistake": {
+   "wrong": "I listen music every morning.",
+   "right": "I listen to music every morning.",
+   "why": "Listen là nội động từ, phải có giới từ to trước vật/người được nghe."
+  }
+ },
+ "live": {
+  "ipa": {
+   "base": "/lɪv/",
+   "past": "/lɪvd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Her parents lived in Đà Lạt for ten years.",
+    "vi": "Bố mẹ cô ấy đã sống ở Đà Lạt mười năm."
+   },
+   {
+    "form": "perfect",
+    "en": "Kevin has lived in Hanoi since 2019.",
+    "vi": "Kevin đã sống ở Hà Nội từ năm 2019."
+   },
+   {
+    "form": "ing",
+    "en": "Living near the market makes shopping very easy.",
+    "vi": "Sống gần chợ khiến việc mua sắm rất tiện."
+   }
+  ],
+  "tip": "Động từ live đọc là /lɪv/ (i ngắn), khác với tính từ live /laɪv/ (trực tiếp, sống động) như live music. Nói nơi ở dùng live in + thành phố/nước, live at + số nhà.",
+  "collocations": [
+   {
+    "en": "live alone",
+    "vi": "sống một mình"
+   },
+   {
+    "en": "live with your parents",
+    "vi": "sống cùng bố mẹ"
+   },
+   {
+    "en": "live abroad",
+    "vi": "sống ở nước ngoài"
+   },
+   {
+    "en": "live a happy life",
+    "vi": "sống một cuộc đời hạnh phúc"
+   }
+  ],
+  "mistake": {
+   "wrong": "I am live in Cần Thơ.",
+   "right": "I live in Cần Thơ.",
+   "why": "Không dùng am với động từ thường ở thì hiện tại đơn; chỉ cần I live."
+  }
+ },
+ "look": {
+  "ipa": {
+   "base": "/lʊk/",
+   "past": "/lʊkt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "She looked out of the window at the busy street.",
+    "vi": "Cô ấy nhìn ra cửa sổ xuống con phố đông đúc."
+   },
+   {
+    "form": "perfect",
+    "en": "I have looked everywhere for my motorbike key.",
+    "vi": "Tôi đã tìm khắp nơi chiếc chìa khóa xe máy."
+   },
+   {
+    "form": "ing",
+    "en": "Are you looking for a cheaper hotel near the beach?",
+    "vi": "Bạn đang tìm khách sạn rẻ hơn gần biển à?"
+   }
+  ],
+  "tip": "Look at là nhìn vào, look for là tìm kiếm, look after là chăm sóc. Khi mang nghĩa trông có vẻ, look đi với tính từ chứ không phải trạng từ (You look tired).",
+  "collocations": [
+   {
+    "en": "look at a photo",
+    "vi": "nhìn một bức ảnh"
+   },
+   {
+    "en": "look for a job",
+    "vi": "tìm việc"
+   },
+   {
+    "en": "look after a baby",
+    "vi": "trông em bé"
+   },
+   {
+    "en": "look forward to",
+    "vi": "mong chờ"
+   }
+  ],
+  "mistake": {
+   "wrong": "You look tiredly today.",
+   "right": "You look tired today.",
+   "why": "Look nghĩa là trông có vẻ là động từ nối, nên theo sau là tính từ tired, không phải trạng từ."
+  }
+ },
+ "love": {
+  "ipa": {
+   "base": "/lʌv/",
+   "past": "/lʌvd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "As a child, Hùng loved flying kites by the river.",
+    "vi": "Hồi nhỏ, Hùng rất thích thả diều bên bờ sông."
+   },
+   {
+    "form": "perfect",
+    "en": "I have always loved the smell of fresh bread.",
+    "vi": "Tôi luôn rất thích mùi bánh mì mới ra lò."
+   },
+   {
+    "form": "ing",
+    "en": "The kids are loving their summer camp in Nha Trang.",
+    "vi": "Bọn trẻ đang cực kỳ thích trại hè ở Nha Trang."
+   }
+  ],
+  "tip": "Love có thể đi với V-ing hoặc to V (love reading / love to read); would love to + V dùng để nhận lời mời rất nhiệt tình.",
+  "collocations": [
+   {
+    "en": "fall in love",
+    "vi": "phải lòng, yêu"
+   },
+   {
+    "en": "would love to",
+    "vi": "rất muốn"
+   },
+   {
+    "en": "love each other",
+    "vi": "yêu nhau"
+   },
+   {
+    "en": "love dearly",
+    "vi": "yêu tha thiết"
+   }
+  ],
+  "mistake": {
+   "wrong": "I would love go to your party.",
+   "right": "I would love to go to your party.",
+   "why": "Sau would love phải có to trước động từ nguyên mẫu."
+  }
+ },
+ "manage": {
+  "ipa": {
+   "base": "/ˈmænɪdʒ/",
+   "past": "/ˈmænɪdʒd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Despite the traffic, we managed to catch the last bus.",
+    "vi": "Dù kẹt xe, chúng tôi vẫn kịp bắt chuyến xe buýt cuối."
+   },
+   {
+    "form": "perfect",
+    "en": "Ms Lan has managed this coffee shop for five years.",
+    "vi": "Chị Lan đã quản lý quán cà phê này năm năm."
+   },
+   {
+    "form": "ing",
+    "en": "Managing a team of twenty people is not easy.",
+    "vi": "Quản lý một nhóm hai mươi người không hề dễ."
+   }
+  ],
+  "tip": "Manage to + V nghĩa là xoay xở làm được việc gì khó (đã thành công), gần với succeed in + V-ing. Phần -age đọc là /ɪdʒ/, không đọc như age.",
+  "collocations": [
+   {
+    "en": "manage a company",
+    "vi": "quản lý công ty"
+   },
+   {
+    "en": "manage time",
+    "vi": "quản lý thời gian"
+   },
+   {
+    "en": "manage to finish",
+    "vi": "xoay xở hoàn thành được"
+   },
+   {
+    "en": "manage money",
+    "vi": "quản lý tiền bạc"
+   }
+  ],
+  "mistake": {
+   "wrong": "She managed finishing the report on time.",
+   "right": "She managed to finish the report on time.",
+   "why": "Manage đi với to V, không đi với V-ing."
+  }
+ },
+ "marry": {
+  "ipa": {
+   "base": "/ˈmæri/",
+   "past": "/ˈmærid/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "My cousin married her university classmate last spring.",
+    "vi": "Chị họ tôi cưới bạn học đại học vào mùa xuân năm ngoái."
+   },
+   {
+    "form": "perfect",
+    "en": "They have been married for twenty-five years.",
+    "vi": "Họ đã kết hôn được hai mươi lăm năm."
+   },
+   {
+    "form": "ing",
+    "en": "Is Minh really marrying a girl from Huế?",
+    "vi": "Minh thật sự sắp cưới một cô gái Huế à?"
+   }
+  ],
+  "tip": "Marry someone không cần giới từ (marry Lan); còn khi dùng be/get married thì phải có to (get married to Lan). Đổi y thành i khi thêm -ed: married.",
+  "collocations": [
+   {
+    "en": "get married",
+    "vi": "lấy vợ/lấy chồng"
+   },
+   {
+    "en": "be married to",
+    "vi": "đã kết hôn với"
+   },
+   {
+    "en": "marry young",
+    "vi": "cưới sớm"
+   },
+   {
+    "en": "newly married couple",
+    "vi": "cặp vợ chồng mới cưới"
+   }
+  ],
+  "mistake": {
+   "wrong": "He married with a nurse.",
+   "right": "He married a nurse.",
+   "why": "Marry là ngoại động từ, không dùng with; nếu muốn có giới từ thì nói got married to a nurse."
+  }
+ },
+ "measure": {
+  "ipa": {
+   "base": "/ˈmeʒə(r)/",
+   "past": "/ˈmeʒəd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The tailor measured my shoulders before cutting the fabric.",
+    "vi": "Thợ may đo vai tôi trước khi cắt vải."
+   },
+   {
+    "form": "perfect",
+    "en": "Has the nurse measured the baby's temperature yet?",
+    "vi": "Y tá đã đo nhiệt độ cho em bé chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Dad is measuring the window for new curtains.",
+    "vi": "Bố đang đo cửa sổ để may rèm mới."
+   }
+  ],
+  "tip": "Measure vừa là đo (measure the room) vừa có thể nói kích thước của vật: The table measures two metres. Âm su đọc là /ʒ/ giống trong pleasure.",
+  "collocations": [
+   {
+    "en": "measure the length",
+    "vi": "đo chiều dài"
+   },
+   {
+    "en": "measure blood pressure",
+    "vi": "đo huyết áp"
+   },
+   {
+    "en": "measure success",
+    "vi": "đánh giá thành công"
+   },
+   {
+    "en": "tape measure",
+    "vi": "thước dây"
+   }
+  ],
+  "mistake": {
+   "wrong": "This room is measured five metres wide.",
+   "right": "This room measures five metres wide.",
+   "why": "Khi nói kích thước của vật, measure dùng ở dạng chủ động, không dùng bị động."
+  }
+ },
+ "mention": {
+  "ipa": {
+   "base": "/ˈmenʃn/",
+   "past": "/ˈmenʃnd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Linh mentioned a new noodle shop near her office.",
+    "vi": "Linh có nhắc đến một quán phở mới gần văn phòng cô ấy."
+   },
+   {
+    "form": "perfect",
+    "en": "Your name has been mentioned in the school newsletter.",
+    "vi": "Tên bạn đã được nhắc đến trong bản tin của trường."
+   },
+   {
+    "form": "ing",
+    "en": "Thanks for mentioning the deadline; I almost forgot.",
+    "vi": "Cảm ơn đã nhắc hạn chót, suýt nữa tôi quên."
+   }
+  ],
+  "tip": "Mention là ngoại động từ nên theo sau trực tiếp là điều được nhắc, không dùng about. Câu Don't mention it là cách đáp lại lời cảm ơn: Không có gì.",
+  "collocations": [
+   {
+    "en": "mention a name",
+    "vi": "nhắc tên"
+   },
+   {
+    "en": "briefly mention",
+    "vi": "nhắc qua"
+   },
+   {
+    "en": "not to mention",
+    "vi": "chưa kể đến"
+   },
+   {
+    "en": "don't mention it",
+    "vi": "không có gì đâu"
+   }
+  ],
+  "mistake": {
+   "wrong": "He mentioned about the problem in the meeting.",
+   "right": "He mentioned the problem in the meeting.",
+   "why": "Mention không đi với about; tân ngữ đứng ngay sau động từ."
+  }
+ },
+ "miss": {
+  "ipa": {
+   "base": "/mɪs/",
+   "past": "/mɪst/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "I overslept and missed the 7 a.m. train to Hải Phòng.",
+    "vi": "Tôi ngủ quên và lỡ chuyến tàu 7 giờ sáng đi Hải Phòng."
+   },
+   {
+    "form": "perfect",
+    "en": "We have really missed you since you moved to Canada.",
+    "vi": "Chúng mình nhớ bạn lắm từ khi bạn chuyển sang Canada."
+   },
+   {
+    "form": "ing",
+    "en": "One sock is missing from the washing machine again.",
+    "vi": "Lại mất một chiếc tất trong máy giặt rồi."
+   }
+  ],
+  "tip": "Miss có hai nghĩa chính: nhớ ai/cái gì (miss my family) và lỡ, trượt (miss the bus). Sau miss dùng V-ing: I miss eating my mum's food.",
+  "collocations": [
+   {
+    "en": "miss the bus",
+    "vi": "lỡ xe buýt"
+   },
+   {
+    "en": "miss a class",
+    "vi": "nghỉ một buổi học"
+   },
+   {
+    "en": "miss home",
+    "vi": "nhớ nhà"
+   },
+   {
+    "en": "miss a chance",
+    "vi": "bỏ lỡ cơ hội"
+   }
+  ],
+  "mistake": {
+   "wrong": "I miss to play football with my friends.",
+   "right": "I miss playing football with my friends.",
+   "why": "Miss theo sau là V-ing, không dùng to V."
+  }
+ },
+ "mix": {
+  "ipa": {
+   "base": "/mɪks/",
+   "past": "/mɪkst/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Grandma mixed sugar and lime juice for a cold drink.",
+    "vi": "Bà pha đường với nước cốt chanh làm đồ uống mát."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you mixed the cement for the new wall?",
+    "vi": "Anh đã trộn xi măng để xây bức tường mới chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Mixing English and Vietnamese in one sentence confuses beginners.",
+    "vi": "Trộn tiếng Anh với tiếng Việt trong một câu dễ làm người mới học rối."
+   }
+  ],
+  "tip": "Mix A with B (trộn A với B) hoặc mix A and B. Mix up nghĩa là nhầm lẫn: I always mix up their names.",
+  "collocations": [
+   {
+    "en": "mix with water",
+    "vi": "pha với nước"
+   },
+   {
+    "en": "mix up",
+    "vi": "nhầm lẫn"
+   },
+   {
+    "en": "mixed feelings",
+    "vi": "cảm xúc lẫn lộn"
+   },
+   {
+    "en": "mix well",
+    "vi": "trộn đều"
+   }
+  ],
+  "mistake": {
+   "wrong": "I always mix the twins.",
+   "right": "I always mix up the twins.",
+   "why": "Muốn nói nhầm lẫn hai người thì phải dùng cụm mix up, mix đơn thuần là trộn."
+  }
+ },
+ "move": {
+  "ipa": {
+   "base": "/muːv/",
+   "past": "/muːvd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Our family moved to Bình Dương when I was nine.",
+    "vi": "Gia đình tôi chuyển đến Bình Dương khi tôi chín tuổi."
+   },
+   {
+    "form": "perfect",
+    "en": "Someone has moved my chair to the other room.",
+    "vi": "Ai đó đã chuyển ghế của tôi sang phòng khác."
+   },
+   {
+    "form": "ing",
+    "en": "Please stay seated while the bus is moving.",
+    "vi": "Vui lòng ngồi yên khi xe buýt đang chạy."
+   }
+  ],
+  "tip": "Chuyển nhà là move house (Anh-Anh) hoặc move to + nơi mới; dọn vào là move in, dọn đi là move out. Nghĩa bóng: be moved là cảm động.",
+  "collocations": [
+   {
+    "en": "move house",
+    "vi": "chuyển nhà"
+   },
+   {
+    "en": "move in",
+    "vi": "dọn vào ở"
+   },
+   {
+    "en": "move on",
+    "vi": "bước tiếp, cho qua"
+   },
+   {
+    "en": "deeply moved",
+    "vi": "vô cùng cảm động"
+   }
+  ],
+  "mistake": {
+   "wrong": "We moved at a new apartment last month.",
+   "right": "We moved to a new apartment last month.",
+   "why": "Chuyển đến nơi nào dùng move to (hoặc move into), không dùng at."
+  }
+ },
+ "need": {
+  "ipa": {
+   "base": "/niːd/",
+   "past": "/ˈniːdɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We needed an umbrella, but nobody had brought one.",
+    "vi": "Chúng tôi cần ô nhưng không ai mang theo."
+   },
+   {
+    "form": "perfect",
+    "en": "Volunteers have always been needed during the flood season.",
+    "vi": "Mùa lũ lúc nào cũng cần tình nguyện viên."
+   },
+   {
+    "form": "ing",
+    "en": "Needing money for school, Phong took a part-time job.",
+    "vi": "Cần tiền đi học, Phong nhận một công việc bán thời gian."
+   }
+  ],
+  "tip": "Need + to V khi người làm (I need to sleep); need + V-ing hoặc need to be + V3 khi vật cần được làm (The car needs washing).",
+  "collocations": [
+   {
+    "en": "need help",
+    "vi": "cần giúp đỡ"
+   },
+   {
+    "en": "need a break",
+    "vi": "cần nghỉ ngơi"
+   },
+   {
+    "en": "badly need",
+    "vi": "rất cần"
+   },
+   {
+    "en": "no need to",
+    "vi": "không cần phải"
+   }
+  ],
+  "mistake": {
+   "wrong": "You don't need worry about me.",
+   "right": "You don't need to worry about me.",
+   "why": "Need dùng như động từ thường thì phải có to trước động từ theo sau."
+  }
+ },
+ "notice": {
+  "ipa": {
+   "base": "/ˈnəʊtɪs/",
+   "past": "/ˈnəʊtɪst/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Hà noticed a small crack in her phone screen.",
+    "vi": "Hà để ý thấy một vết nứt nhỏ trên màn hình điện thoại."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you noticed how quiet the street is today?",
+    "vi": "Bạn có để ý hôm nay con phố yên tĩnh thế nào không?"
+   },
+   {
+    "form": "ing",
+    "en": "Without noticing the red light, he kept driving.",
+    "vi": "Không để ý đèn đỏ, anh ấy cứ thế lái tiếp."
+   }
+  ],
+  "tip": "Notice somebody do/doing something: dùng V nguyên mẫu khi thấy cả hành động, V-ing khi thấy hành động đang diễn ra. Danh từ notice còn nghĩa là thông báo.",
+  "collocations": [
+   {
+    "en": "notice a change",
+    "vi": "nhận thấy sự thay đổi"
+   },
+   {
+    "en": "notice a mistake",
+    "vi": "phát hiện lỗi"
+   },
+   {
+    "en": "hardly notice",
+    "vi": "hầu như không để ý"
+   },
+   {
+    "en": "fail to notice",
+    "vi": "không nhận ra"
+   }
+  ],
+  "mistake": {
+   "wrong": "I noticed him to leave early.",
+   "right": "I noticed him leave early.",
+   "why": "Sau notice + tân ngữ dùng V nguyên mẫu không to hoặc V-ing."
+  }
+ },
+ "obey": {
+  "ipa": {
+   "base": "/əˈbeɪ/",
+   "past": "/əˈbeɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The puppy obeyed and sat down quietly.",
+    "vi": "Chú chó con vâng lời và ngồi xuống im lặng."
+   },
+   {
+    "form": "perfect",
+    "en": "The new safety rules have not been obeyed on site.",
+    "vi": "Các quy định an toàn mới chưa được tuân thủ ở công trường."
+   },
+   {
+    "form": "ing",
+    "en": "Obeying traffic laws keeps everyone on the road safe.",
+    "vi": "Tuân thủ luật giao thông giúp mọi người trên đường an toàn."
+   }
+  ],
+  "tip": "Obey đi thẳng với tân ngữ: obey the rules, obey your parents. Trọng âm rơi vào âm tiết thứ hai: o-BEY.",
+  "collocations": [
+   {
+    "en": "obey the law",
+    "vi": "tuân thủ pháp luật"
+   },
+   {
+    "en": "obey orders",
+    "vi": "tuân lệnh"
+   },
+   {
+    "en": "obey your parents",
+    "vi": "vâng lời bố mẹ"
+   },
+   {
+    "en": "obey the rules",
+    "vi": "tuân theo quy định"
+   }
+  ],
+  "mistake": {
+   "wrong": "Children should obey to their teachers.",
+   "right": "Children should obey their teachers.",
+   "why": "Obey là ngoại động từ, không cần giới từ to."
+  }
+ },
+ "offer": {
+  "ipa": {
+   "base": "/ˈɒfə(r)/",
+   "past": "/ˈɒfəd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "A stranger offered to carry my heavy suitcase.",
+    "vi": "Một người lạ đề nghị xách giúp chiếc vali nặng của tôi."
+   },
+   {
+    "form": "perfect",
+    "en": "Quân has been offered a scholarship in Australia.",
+    "vi": "Quân đã được trao học bổng ở Úc."
+   },
+   {
+    "form": "ing",
+    "en": "The shop is offering free delivery this weekend.",
+    "vi": "Cửa hàng đang miễn phí giao hàng cuối tuần này."
+   }
+  ],
+  "tip": "Offer somebody something (offer her a job) hoặc offer to + V khi tự mình đề nghị làm gì. Không dùng offer + somebody + to V.",
+  "collocations": [
+   {
+    "en": "offer a job",
+    "vi": "mời làm việc"
+   },
+   {
+    "en": "offer help",
+    "vi": "đề nghị giúp đỡ"
+   },
+   {
+    "en": "offer a discount",
+    "vi": "giảm giá"
+   },
+   {
+    "en": "offer an apology",
+    "vi": "xin lỗi"
+   }
+  ],
+  "mistake": {
+   "wrong": "He offered me to drive home.",
+   "right": "He offered to drive me home.",
+   "why": "Offer to + V nói người nói tự đề nghị làm; không dùng cấu trúc offer + người + to V."
+  }
+ },
+ "open": {
+  "ipa": {
+   "base": "/ˈəʊpən/",
+   "past": "/ˈəʊpənd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Thảo opened the gift and laughed out loud.",
+    "vi": "Thảo mở quà ra và bật cười."
+   },
+   {
+    "form": "perfect",
+    "en": "A new metro station has opened near our school.",
+    "vi": "Một ga tàu điện mới đã mở gần trường chúng tôi."
+   },
+   {
+    "form": "ing",
+    "en": "The opening of the bridge was delayed by heavy rain.",
+    "vi": "Lễ thông xe cây cầu bị hoãn vì mưa lớn."
+   }
+  ],
+  "tip": "Open vừa là động từ vừa là tính từ: The shop opens at 8 (hành động mở) khác The shop is open now (trạng thái đang mở). Thêm -ed không gấp đôi n vì trọng âm ở âm đầu.",
+  "collocations": [
+   {
+    "en": "open a bank account",
+    "vi": "mở tài khoản ngân hàng"
+   },
+   {
+    "en": "open the door",
+    "vi": "mở cửa"
+   },
+   {
+    "en": "open a file",
+    "vi": "mở tệp"
+   },
+   {
+    "en": "open early",
+    "vi": "mở cửa sớm"
+   }
+  ],
+  "mistake": {
+   "wrong": "The pharmacy is opened until 10 p.m.",
+   "right": "The pharmacy is open until 10 p.m.",
+   "why": "Diễn tả trạng thái đang mở cửa dùng tính từ open, không dùng opened."
+  }
+ },
+ "order": {
+  "ipa": {
+   "base": "/ˈɔːdə(r)/",
+   "past": "/ˈɔːdəd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We ordered two bowls of bún chả and iced tea.",
+    "vi": "Chúng tôi gọi hai suất bún chả và trà đá."
+   },
+   {
+    "form": "perfect",
+    "en": "I have ordered a new charger online.",
+    "vi": "Tôi đã đặt mua một cái sạc mới trên mạng."
+   },
+   {
+    "form": "ing",
+    "en": "Ordering food through an app saves a lot of time.",
+    "vi": "Đặt đồ ăn qua ứng dụng tiết kiệm nhiều thời gian."
+   }
+  ],
+  "tip": "Order có nghĩa gọi món/đặt hàng (order a pizza) và ra lệnh (order somebody to do something). Không nói order for khi gọi món.",
+  "collocations": [
+   {
+    "en": "order food",
+    "vi": "gọi đồ ăn"
+   },
+   {
+    "en": "order online",
+    "vi": "đặt hàng trực tuyến"
+   },
+   {
+    "en": "order a taxi",
+    "vi": "gọi taxi"
+   },
+   {
+    "en": "order somebody to leave",
+    "vi": "ra lệnh cho ai rời đi"
+   }
+  ],
+  "mistake": {
+   "wrong": "Can I order for a coffee, please?",
+   "right": "Can I order a coffee, please?",
+   "why": "Khi gọi món, order đi thẳng với tên món, không cần for."
+  }
+ },
+ "own": {
+  "ipa": {
+   "base": "/əʊn/",
+   "past": "/əʊnd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "My uncle owned a small pho restaurant in Nam Định.",
+    "vi": "Chú tôi từng sở hữu một quán phở nhỏ ở Nam Định."
+   },
+   {
+    "form": "perfect",
+    "en": "This land has been owned by our family for generations.",
+    "vi": "Mảnh đất này thuộc sở hữu gia đình tôi qua nhiều thế hệ."
+   },
+   {
+    "form": "ing",
+    "en": "Owning a car in the city centre is expensive.",
+    "vi": "Có ô tô ở trung tâm thành phố rất tốn kém."
+   }
+  ],
+  "tip": "Own là động từ chỉ trạng thái nên thường không dùng thì tiếp diễn. Tính từ own dùng sau tính từ sở hữu: my own room (phòng riêng của tôi).",
+  "collocations": [
+   {
+    "en": "own a house",
+    "vi": "sở hữu nhà"
+   },
+   {
+    "en": "own a business",
+    "vi": "làm chủ doanh nghiệp"
+   },
+   {
+    "en": "privately owned",
+    "vi": "thuộc sở hữu tư nhân"
+   },
+   {
+    "en": "on your own",
+    "vi": "một mình, tự lực"
+   }
+  ],
+  "mistake": {
+   "wrong": "She is owning two apartments in District 7.",
+   "right": "She owns two apartments in District 7.",
+   "why": "Own là động từ trạng thái, dùng thì hiện tại đơn chứ không dùng tiếp diễn."
+  }
+ },
+ "paint": {
+  "ipa": {
+   "base": "/peɪnt/",
+   "past": "/ˈpeɪntɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We painted the kitchen light green before Tết.",
+    "vi": "Chúng tôi sơn bếp màu xanh lá nhạt trước Tết."
+   },
+   {
+    "form": "perfect",
+    "en": "This picture of Hạ Long Bay was painted by my aunt.",
+    "vi": "Bức tranh vịnh Hạ Long này do cô tôi vẽ."
+   },
+   {
+    "form": "ing",
+    "en": "Painting with watercolours helps me relax after work.",
+    "vi": "Vẽ màu nước giúp tôi thư giãn sau giờ làm."
+   }
+  ],
+  "tip": "Paint dùng cho vẽ bằng màu, sơn; còn vẽ bằng bút chì, nét (không tô màu) là draw. Sơn tường màu gì: paint the wall + màu (paint it blue).",
+  "collocations": [
+   {
+    "en": "paint a wall",
+    "vi": "sơn tường"
+   },
+   {
+    "en": "paint a portrait",
+    "vi": "vẽ chân dung"
+   },
+   {
+    "en": "paint your nails",
+    "vi": "sơn móng tay"
+   },
+   {
+    "en": "freshly painted",
+    "vi": "mới sơn"
+   }
+  ],
+  "mistake": {
+   "wrong": "He painted the door with blue colour.",
+   "right": "He painted the door blue.",
+   "why": "Nói sơn màu gì chỉ cần đặt tên màu ngay sau tân ngữ, không cần with ... colour."
+  }
+ },
+ "park": {
+  "ipa": {
+   "base": "/pɑːk/",
+   "past": "/pɑːkt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "I parked my scooter in front of the pharmacy.",
+    "vi": "Tôi đỗ xe máy trước hiệu thuốc."
+   },
+   {
+    "form": "perfect",
+    "en": "Someone has parked across our gate again.",
+    "vi": "Lại có người đỗ xe chắn cổng nhà mình rồi."
+   },
+   {
+    "form": "ing",
+    "en": "Parking is free on Sundays at this mall.",
+    "vi": "Gửi xe miễn phí vào Chủ nhật ở trung tâm thương mại này."
+   }
+  ],
+  "tip": "Park vừa là danh từ công viên vừa là động từ đỗ xe. Dạng V-ing parking thường làm danh từ: parking lot, no parking.",
+  "collocations": [
+   {
+    "en": "park the car",
+    "vi": "đỗ ô tô"
+   },
+   {
+    "en": "parking lot",
+    "vi": "bãi đỗ xe"
+   },
+   {
+    "en": "no parking",
+    "vi": "cấm đỗ xe"
+   },
+   {
+    "en": "park illegally",
+    "vi": "đỗ xe trái phép"
+   }
+  ],
+  "mistake": {
+   "wrong": "Where can I park the car at here?",
+   "right": "Where can I park the car here?",
+   "why": "Here là trạng từ chỉ nơi chốn, không dùng giới từ at trước nó."
+  }
+ },
+ "pass": {
+  "ipa": {
+   "base": "/pɑːs/",
+   "past": "/pɑːst/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Vy passed her driving test on the first try.",
+    "vi": "Vy thi đỗ bằng lái ngay lần đầu."
+   },
+   {
+    "form": "perfect",
+    "en": "Three hours have passed and the rain hasn't stopped.",
+    "vi": "Ba tiếng đã trôi qua mà mưa vẫn chưa tạnh."
+   },
+   {
+    "form": "ing",
+    "en": "Could you stop passing notes in class?",
+    "vi": "Em có thể thôi chuyền giấy trong lớp được không?"
+   }
+  ],
+  "tip": "Passed (V2 của pass) và past (quá khứ, đi qua) phát âm giống nhau /pɑːst/ nhưng khác loại từ: Time has passed / He walked past the shop.",
+  "collocations": [
+   {
+    "en": "pass an exam",
+    "vi": "thi đỗ"
+   },
+   {
+    "en": "pass the salt",
+    "vi": "đưa giúp lọ muối"
+   },
+   {
+    "en": "pass the ball",
+    "vi": "chuyền bóng"
+   },
+   {
+    "en": "pass away",
+    "vi": "qua đời"
+   }
+  ],
+  "mistake": {
+   "wrong": "I hope I will pass over the exam.",
+   "right": "I hope I will pass the exam.",
+   "why": "Thi đỗ chỉ cần pass + kỳ thi; pass over mang nghĩa bỏ qua, lướt qua."
+  }
+ },
+ "pick": {
+  "ipa": {
+   "base": "/pɪk/",
+   "past": "/pɪkt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The children picked mangoes in their grandfather's garden.",
+    "vi": "Bọn trẻ hái xoài trong vườn của ông."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you picked a colour for the wedding invitations?",
+    "vi": "Bạn đã chọn màu cho thiệp cưới chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "I'm picking Mum up from the airport at six.",
+    "vi": "Tôi sẽ đón mẹ ở sân bay lúc sáu giờ."
+   }
+  ],
+  "tip": "Pick up có nhiều nghĩa: nhặt lên, đón ai, học lỏm được (pick up some Korean). Với đại từ, đặt giữa: pick her up, không nói pick up her.",
+  "collocations": [
+   {
+    "en": "pick fruit",
+    "vi": "hái quả"
+   },
+   {
+    "en": "pick up the phone",
+    "vi": "nghe máy"
+   },
+   {
+    "en": "pick somebody up",
+    "vi": "đón ai"
+   },
+   {
+    "en": "pick a winner",
+    "vi": "chọn người thắng"
+   }
+  ],
+  "mistake": {
+   "wrong": "Can you pick up me at the station?",
+   "right": "Can you pick me up at the station?",
+   "why": "Với cụm động từ tách được như pick up, đại từ tân ngữ phải đứng giữa pick và up."
+  }
+ },
+ "plan": {
+  "ipa": {
+   "base": "/plæn/",
+   "past": "/plænd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We planned a weekend trip to Mộc Châu.",
+    "vi": "Chúng tôi lên kế hoạch đi Mộc Châu cuối tuần."
+   },
+   {
+    "form": "perfect",
+    "en": "Everything has been planned for the class reunion.",
+    "vi": "Mọi thứ đã được lên kế hoạch cho buổi họp lớp."
+   },
+   {
+    "form": "ing",
+    "en": "Are you planning to study abroad next year?",
+    "vi": "Bạn có dự định đi du học năm sau không?"
+   }
+  ],
+  "tip": "Plan to + V (dự định làm gì) hoặc plan on + V-ing. Nhớ gấp đôi n khi thêm đuôi: planned, planning.",
+  "collocations": [
+   {
+    "en": "plan a trip",
+    "vi": "lên kế hoạch chuyến đi"
+   },
+   {
+    "en": "plan ahead",
+    "vi": "lên kế hoạch trước"
+   },
+   {
+    "en": "plan carefully",
+    "vi": "lên kế hoạch kỹ lưỡng"
+   },
+   {
+    "en": "plan a party",
+    "vi": "chuẩn bị một bữa tiệc"
+   }
+  ],
+  "mistake": {
+   "wrong": "We are planing to open a bakery.",
+   "right": "We are planning to open a bakery.",
+   "why": "Plan kết thúc bằng một nguyên âm + một phụ âm, nên gấp đôi n trước -ing."
+  }
+ },
+ "plant": {
+  "ipa": {
+   "base": "/plɑːnt/",
+   "past": "/ˈplɑːntɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Grandpa planted this jackfruit tree thirty years ago.",
+    "vi": "Ông trồng cây mít này ba mươi năm trước."
+   },
+   {
+    "form": "perfect",
+    "en": "Over a thousand trees have been planted along the river.",
+    "vi": "Hơn một nghìn cây xanh đã được trồng dọc bờ sông."
+   },
+   {
+    "form": "ing",
+    "en": "The students are planting vegetables in the school garden.",
+    "vi": "Học sinh đang trồng rau trong vườn trường."
+   }
+  ],
+  "tip": "Plant vừa là danh từ (cây, nhà máy) vừa là động từ trồng. Đừng nhầm plant /plɑːnt/ với plan /plæn/ khi nghe: plant có âm t cuối.",
+  "collocations": [
+   {
+    "en": "plant trees",
+    "vi": "trồng cây"
+   },
+   {
+    "en": "plant seeds",
+    "vi": "gieo hạt"
+   },
+   {
+    "en": "plant rice",
+    "vi": "cấy lúa"
+   },
+   {
+    "en": "plant flowers",
+    "vi": "trồng hoa"
+   }
+  ],
+  "mistake": {
+   "wrong": "My father grows up roses in the garden.",
+   "right": "My father plants roses in the garden.",
+   "why": "Grow up là lớn lên (người); trồng cây dùng plant hoặc grow (không có up)."
+  }
+ },
+ "play": {
+  "ipa": {
+   "base": "/pleɪ/",
+   "past": "/pleɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We played badminton in the park after dinner.",
+    "vi": "Chúng tôi chơi cầu lông ở công viên sau bữa tối."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you ever played the đàn bầu?",
+    "vi": "Bạn đã bao giờ chơi đàn bầu chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "My little brother is playing games instead of studying.",
+    "vi": "Em trai tôi đang chơi game thay vì học bài."
+   }
+  ],
+  "tip": "Play + môn thể thao không có the (play football), nhưng play + the + nhạc cụ (play the piano). Play a role là đóng vai trò.",
+  "collocations": [
+   {
+    "en": "play football",
+    "vi": "đá bóng"
+   },
+   {
+    "en": "play the guitar",
+    "vi": "chơi đàn ghi-ta"
+   },
+   {
+    "en": "play a role",
+    "vi": "đóng vai trò"
+   },
+   {
+    "en": "play a joke on",
+    "vi": "trêu chọc ai"
+   }
+  ],
+  "mistake": {
+   "wrong": "She plays piano and the tennis very well.",
+   "right": "She plays the piano and tennis very well.",
+   "why": "Nhạc cụ cần the, môn thể thao thì không."
+  }
+ },
+ "post": {
+  "ipa": {
+   "base": "/pəʊst/",
+   "past": "/ˈpəʊstɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Trang posted a photo of her new kitten on Instagram.",
+    "vi": "Trang đăng ảnh chú mèo con mới lên Instagram."
+   },
+   {
+    "form": "perfect",
+    "en": "The exam results have been posted on the school website.",
+    "vi": "Kết quả thi đã được đăng trên trang web của trường."
+   },
+   {
+    "form": "ing",
+    "en": "Stop posting rude comments about other people.",
+    "vi": "Đừng đăng bình luận thô lỗ về người khác nữa."
+   }
+  ],
+  "tip": "Trong Anh-Anh, post a letter là gửi thư (Anh-Mỹ dùng mail). Keep somebody posted nghĩa là thường xuyên cập nhật tin cho ai.",
+  "collocations": [
+   {
+    "en": "post a letter",
+    "vi": "gửi thư"
+   },
+   {
+    "en": "post online",
+    "vi": "đăng lên mạng"
+   },
+   {
+    "en": "post a comment",
+    "vi": "đăng bình luận"
+   },
+   {
+    "en": "keep me posted",
+    "vi": "báo tin cho tôi nhé"
+   }
+  ],
+  "mistake": {
+   "wrong": "He posted on Facebook a video yesterday.",
+   "right": "He posted a video on Facebook yesterday.",
+   "why": "Tân ngữ (a video) nên đứng ngay sau động từ, cụm nơi chốn đặt sau."
+  }
+ },
+ "practise": {
+  "ipa": {
+   "base": "/ˈpræktɪs/",
+   "past": "/ˈpræktɪst/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Nam practised his speech in front of the mirror.",
+    "vi": "Nam tập bài phát biểu trước gương."
+   },
+   {
+    "form": "perfect",
+    "en": "I have practised the guitar every day this month.",
+    "vi": "Tháng này ngày nào tôi cũng tập đàn ghi-ta."
+   },
+   {
+    "form": "ing",
+    "en": "Practising speaking with friends builds your confidence.",
+    "vi": "Luyện nói với bạn bè giúp bạn tự tin hơn."
+   }
+  ],
+  "tip": "Anh-Anh: practise là động từ, practice là danh từ; Anh-Mỹ dùng practice cho cả hai. Sau practise dùng V-ing: practise speaking.",
+  "collocations": [
+   {
+    "en": "practise speaking",
+    "vi": "luyện nói"
+   },
+   {
+    "en": "practise the piano",
+    "vi": "tập đàn piano"
+   },
+   {
+    "en": "practise regularly",
+    "vi": "luyện tập đều đặn"
+   },
+   {
+    "en": "practise yoga",
+    "vi": "tập yoga"
+   }
+  ],
+  "mistake": {
+   "wrong": "You should practise to speak English every day.",
+   "right": "You should practise speaking English every day.",
+   "why": "Practise đi với V-ing, không đi với to V."
+  }
+ },
+ "prefer": {
+  "ipa": {
+   "base": "/prɪˈfɜː(r)/",
+   "past": "/prɪˈfɜːd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "As a student, I preferred studying in the library.",
+    "vi": "Hồi đi học, tôi thích học ở thư viện hơn."
+   },
+   {
+    "form": "perfect",
+    "en": "Hiền has always preferred tea to coffee.",
+    "vi": "Hiền xưa nay vẫn thích trà hơn cà phê."
+   },
+   {
+    "form": "ing",
+    "en": "He kept preferring the window seat on every flight.",
+    "vi": "Chuyến bay nào anh ấy cũng thích ngồi ghế cạnh cửa sổ hơn."
+   }
+  ],
+  "tip": "Prefer A to B (thích A hơn B), không dùng than. Trọng âm ở âm tiết sau nên gấp đôi r: preferred, preferring.",
+  "collocations": [
+   {
+    "en": "prefer tea to coffee",
+    "vi": "thích trà hơn cà phê"
+   },
+   {
+    "en": "would prefer to",
+    "vi": "muốn ... hơn"
+   },
+   {
+    "en": "strongly prefer",
+    "vi": "rất thích hơn"
+   },
+   {
+    "en": "preferred method",
+    "vi": "phương pháp được ưa chuộng"
+   }
+  ],
+  "mistake": {
+   "wrong": "I prefer cats than dogs.",
+   "right": "I prefer cats to dogs.",
+   "why": "Cấu trúc so sánh với prefer dùng to, không dùng than."
+  }
+ },
+ "prepare": {
+  "ipa": {
+   "base": "/prɪˈpeə(r)/",
+   "past": "/prɪˈpeəd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Mum prepared bánh chưng for the whole family.",
+    "vi": "Mẹ chuẩn bị bánh chưng cho cả nhà."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you prepared your slides for tomorrow's meeting?",
+    "vi": "Bạn đã chuẩn bị slide cho buổi họp ngày mai chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Students are busy preparing for the entrance exam.",
+    "vi": "Học sinh đang bận ôn luyện cho kỳ thi tuyển sinh."
+   }
+  ],
+  "tip": "Prepare something là làm/chuẩn bị chính thứ đó (prepare dinner), còn prepare for something là chuẩn bị để đối mặt với nó (prepare for an exam).",
+  "collocations": [
+   {
+    "en": "prepare a meal",
+    "vi": "nấu một bữa ăn"
+   },
+   {
+    "en": "prepare for an exam",
+    "vi": "ôn thi"
+   },
+   {
+    "en": "be prepared to",
+    "vi": "sẵn sàng làm gì"
+   },
+   {
+    "en": "prepare a report",
+    "vi": "soạn báo cáo"
+   }
+  ],
+  "mistake": {
+   "wrong": "I am preparing the IELTS test next month.",
+   "right": "I am preparing for the IELTS test next month.",
+   "why": "Chuẩn bị để thi thì cần for; prepare the test nghĩa là soạn đề thi."
+  }
+ },
+ "print": {
+  "ipa": {
+   "base": "/prɪnt/",
+   "past": "/ˈprɪntɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "I printed my boarding pass at the hotel reception.",
+    "vi": "Tôi in thẻ lên máy bay ở quầy lễ tân khách sạn."
+   },
+   {
+    "form": "perfect",
+    "en": "Five hundred copies of the menu have been printed.",
+    "vi": "Năm trăm bản thực đơn đã được in."
+   },
+   {
+    "form": "ing",
+    "en": "The printer stopped printing halfway through my essay.",
+    "vi": "Máy in ngừng in giữa chừng bài luận của tôi."
+   }
+  ],
+  "tip": "Print out nhấn mạnh in ra từ máy tính (print out the file). Print còn nghĩa là viết chữ in rời từng chữ: Please print your name.",
+  "collocations": [
+   {
+    "en": "print a document",
+    "vi": "in tài liệu"
+   },
+   {
+    "en": "print in colour",
+    "vi": "in màu"
+   },
+   {
+    "en": "print out",
+    "vi": "in ra"
+   },
+   {
+    "en": "printed on both sides",
+    "vi": "in hai mặt"
+   }
+  ],
+  "mistake": {
+   "wrong": "Can you print for me this file?",
+   "right": "Can you print this file for me?",
+   "why": "Tân ngữ trực tiếp đứng ngay sau print, cụm for me đặt cuối."
+  }
+ },
+ "produce": {
+  "ipa": {
+   "base": "/prəˈdjuːs/",
+   "past": "/prəˈdjuːst/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The factory produced ten thousand bicycles last year.",
+    "vi": "Nhà máy sản xuất mười nghìn chiếc xe đạp năm ngoái."
+   },
+   {
+    "form": "perfect",
+    "en": "Most of this coffee is produced in Đắk Lắk.",
+    "vi": "Phần lớn cà phê này được sản xuất ở Đắk Lắk."
+   },
+   {
+    "form": "ing",
+    "en": "Burning plastic is producing toxic smoke in the area.",
+    "vi": "Đốt nhựa đang tạo ra khói độc trong khu vực."
+   }
+  ],
+  "tip": "Động từ produce nhấn âm thứ hai pro-DUCE, còn danh từ produce (nông sản) nhấn âm đầu PRO-duce. Danh từ sản phẩm là product.",
+  "collocations": [
+   {
+    "en": "produce goods",
+    "vi": "sản xuất hàng hóa"
+   },
+   {
+    "en": "produce results",
+    "vi": "mang lại kết quả"
+   },
+   {
+    "en": "produce a film",
+    "vi": "sản xuất phim"
+   },
+   {
+    "en": "locally produced",
+    "vi": "sản xuất tại địa phương"
+   }
+  ],
+  "mistake": {
+   "wrong": "This company products electric scooters.",
+   "right": "This company produces electric scooters.",
+   "why": "Product là danh từ; động từ sản xuất là produce."
+  }
+ },
+ "promise": {
+  "ipa": {
+   "base": "/ˈprɒmɪs/",
+   "past": "/ˈprɒmɪst/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Dad promised to take us to Phú Quốc this summer.",
+    "vi": "Bố hứa mùa hè này đưa chúng tôi đi Phú Quốc."
+   },
+   {
+    "form": "perfect",
+    "en": "We have been promised a pay rise since January.",
+    "vi": "Chúng tôi được hứa tăng lương từ tháng Một."
+   },
+   {
+    "form": "ing",
+    "en": "This young singer looks very promising.",
+    "vi": "Ca sĩ trẻ này trông rất có triển vọng."
+   }
+  ],
+  "tip": "Promise to + V hoặc promise (that) + mệnh đề. Tính từ promising nghĩa là đầy hứa hẹn, có triển vọng.",
+  "collocations": [
+   {
+    "en": "make a promise",
+    "vi": "hứa"
+   },
+   {
+    "en": "keep a promise",
+    "vi": "giữ lời hứa"
+   },
+   {
+    "en": "break a promise",
+    "vi": "thất hứa"
+   },
+   {
+    "en": "promise faithfully",
+    "vi": "hứa chắc chắn"
+   }
+  ],
+  "mistake": {
+   "wrong": "She promised coming back early.",
+   "right": "She promised to come back early.",
+   "why": "Promise đi với to V (hoặc mệnh đề that), không đi với V-ing."
+  }
+ },
+ "protect": {
+  "ipa": {
+   "base": "/prəˈtekt/",
+   "past": "/prəˈtektɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The thick walls protected the villagers from the storm.",
+    "vi": "Những bức tường dày đã che chở dân làng khỏi cơn bão."
+   },
+   {
+    "form": "perfect",
+    "en": "This forest has been protected by law since 2002.",
+    "vi": "Khu rừng này được pháp luật bảo vệ từ năm 2002."
+   },
+   {
+    "form": "ing",
+    "en": "Wearing a helmet is the best way of protecting your head.",
+    "vi": "Đội mũ bảo hiểm là cách tốt nhất để bảo vệ đầu."
+   }
+  ],
+  "tip": "Protect somebody/something from/against something: bảo vệ ai khỏi điều gì. Không dùng protect ... of.",
+  "collocations": [
+   {
+    "en": "protect the environment",
+    "vi": "bảo vệ môi trường"
+   },
+   {
+    "en": "protect your skin",
+    "vi": "bảo vệ làn da"
+   },
+   {
+    "en": "protect children",
+    "vi": "bảo vệ trẻ em"
+   },
+   {
+    "en": "protected area",
+    "vi": "khu bảo tồn"
+   }
+  ],
+  "mistake": {
+   "wrong": "Sunscreen protects your skin of the sun.",
+   "right": "Sunscreen protects your skin from the sun.",
+   "why": "Protect đi với from hoặc against, không dùng of."
+  }
+ },
+ "provide": {
+  "ipa": {
+   "base": "/prəˈvaɪd/",
+   "past": "/prəˈvaɪdɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The hotel provided free towels and bottled water.",
+    "vi": "Khách sạn cung cấp khăn tắm và nước đóng chai miễn phí."
+   },
+   {
+    "form": "perfect",
+    "en": "Lunch has been provided for all volunteers.",
+    "vi": "Bữa trưa đã được chuẩn bị sẵn cho tất cả tình nguyện viên."
+   },
+   {
+    "form": "ing",
+    "en": "The charity is providing books to mountain schools.",
+    "vi": "Tổ chức từ thiện đang cung cấp sách cho các trường vùng cao."
+   }
+  ],
+  "tip": "Hai cấu trúc: provide somebody with something hoặc provide something for/to somebody. Không nói provide somebody something.",
+  "collocations": [
+   {
+    "en": "provide information",
+    "vi": "cung cấp thông tin"
+   },
+   {
+    "en": "provide support",
+    "vi": "hỗ trợ"
+   },
+   {
+    "en": "provide a service",
+    "vi": "cung cấp dịch vụ"
+   },
+   {
+    "en": "provide evidence",
+    "vi": "đưa ra bằng chứng"
+   }
+  ],
+  "mistake": {
+   "wrong": "The school provides students free books.",
+   "right": "The school provides students with free books.",
+   "why": "Khi người nhận đứng ngay sau provide, phải có with trước vật được cung cấp."
+  }
+ },
+ "pull": {
+  "ipa": {
+   "base": "/pʊl/",
+   "past": "/pʊld/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The fishermen pulled the heavy net onto the boat.",
+    "vi": "Ngư dân kéo tấm lưới nặng lên thuyền."
+   },
+   {
+    "form": "perfect",
+    "en": "The dentist has pulled out two of my teeth.",
+    "vi": "Nha sĩ đã nhổ hai cái răng của tôi."
+   },
+   {
+    "form": "ing",
+    "en": "Stop pulling your sister's hair!",
+    "vi": "Đừng giật tóc em gái nữa!"
+   }
+  ],
+  "tip": "Pull (kéo về phía mình) ngược nghĩa với push (đẩy ra). Pull over là tấp xe vào lề, pull somebody's leg là trêu ai.",
+  "collocations": [
+   {
+    "en": "pull the door",
+    "vi": "kéo cửa"
+   },
+   {
+    "en": "pull over",
+    "vi": "tấp xe vào lề"
+   },
+   {
+    "en": "pull out a tooth",
+    "vi": "nhổ răng"
+   },
+   {
+    "en": "pull somebody's leg",
+    "vi": "trêu đùa ai"
+   }
+  ],
+  "mistake": {
+   "wrong": "The police told him to pull out his car on the motorway.",
+   "right": "The police told him to pull over on the motorway.",
+   "why": "Tấp xe vào lề là pull over; pull out là cho xe rời chỗ đỗ hoặc rút ra."
+  }
+ },
+ "push": {
+  "ipa": {
+   "base": "/pʊʃ/",
+   "past": "/pʊʃt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We pushed the broken motorbike to the repair shop.",
+    "vi": "Chúng tôi dắt chiếc xe máy hỏng đến tiệm sửa."
+   },
+   {
+    "form": "perfect",
+    "en": "The meeting has been pushed back to Friday.",
+    "vi": "Cuộc họp đã bị lùi sang thứ Sáu."
+   },
+   {
+    "form": "ing",
+    "en": "Keep pushing the green button until the machine starts.",
+    "vi": "Cứ nhấn nút xanh cho đến khi máy chạy."
+   }
+  ],
+  "tip": "Push vừa là đẩy vừa là ấn nút (push the button). Push somebody to do something nghĩa là thúc ép ai làm gì.",
+  "collocations": [
+   {
+    "en": "push a button",
+    "vi": "ấn nút"
+   },
+   {
+    "en": "push a trolley",
+    "vi": "đẩy xe đẩy hàng"
+   },
+   {
+    "en": "push back a meeting",
+    "vi": "lùi cuộc họp"
+   },
+   {
+    "en": "push yourself",
+    "vi": "ép bản thân cố gắng"
+   }
+  ],
+  "mistake": {
+   "wrong": "His parents pushed him study medicine.",
+   "right": "His parents pushed him to study medicine.",
+   "why": "Cấu trúc push somebody to + V cần có to."
+  }
+ },
+ "rain": {
+  "ipa": {
+   "base": "/reɪn/",
+   "past": "/reɪnd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "It rained heavily in Saigon yesterday afternoon.",
+    "vi": "Chiều qua Sài Gòn mưa rất to."
+   },
+   {
+    "form": "perfect",
+    "en": "It has rained every day since we arrived in Huế.",
+    "vi": "Từ khi chúng tôi đến Huế, ngày nào trời cũng mưa."
+   },
+   {
+    "form": "ing",
+    "en": "Take a raincoat; it's raining quite hard.",
+    "vi": "Mang áo mưa đi, trời đang mưa khá to."
+   }
+  ],
+  "tip": "Khi nói trời mưa, luôn dùng chủ ngữ giả it: It rains / It is raining. Mưa to là rain heavily, không nói rain strongly.",
+  "collocations": [
+   {
+    "en": "rain heavily",
+    "vi": "mưa to"
+   },
+   {
+    "en": "start to rain",
+    "vi": "bắt đầu mưa"
+   },
+   {
+    "en": "rain stops",
+    "vi": "mưa tạnh"
+   },
+   {
+    "en": "rain all day",
+    "vi": "mưa cả ngày"
+   }
+  ],
+  "mistake": {
+   "wrong": "Yesterday was rain all day.",
+   "right": "It rained all day yesterday.",
+   "why": "Rain là động từ và cần chủ ngữ it; không dùng was + rain."
+  }
+ },
+ "reach": {
+  "ipa": {
+   "base": "/riːtʃ/",
+   "past": "/riːtʃt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We reached Sa Pa just before sunset.",
+    "vi": "Chúng tôi đến Sa Pa ngay trước lúc hoàng hôn."
+   },
+   {
+    "form": "perfect",
+    "en": "The two companies have finally reached an agreement.",
+    "vi": "Hai công ty cuối cùng đã đạt được thỏa thuận."
+   },
+   {
+    "form": "ing",
+    "en": "She was reaching for the top shelf when she slipped.",
+    "vi": "Cô ấy đang với lên kệ trên cùng thì trượt chân."
+   }
+  ],
+  "tip": "Reach + nơi chốn không cần giới từ (reach the station), khác với arrive at/in và get to. Reach for something là với tay lấy.",
+  "collocations": [
+   {
+    "en": "reach a goal",
+    "vi": "đạt mục tiêu"
+   },
+   {
+    "en": "reach an agreement",
+    "vi": "đạt được thỏa thuận"
+   },
+   {
+    "en": "reach for",
+    "vi": "với lấy"
+   },
+   {
+    "en": "reach somebody by phone",
+    "vi": "liên lạc được với ai qua điện thoại"
+   }
+  ],
+  "mistake": {
+   "wrong": "We reached to the hotel at midnight.",
+   "right": "We reached the hotel at midnight.",
+   "why": "Reach là ngoại động từ, đi thẳng với nơi đến, không dùng to."
+  }
+ },
+ "receive": {
+  "ipa": {
+   "base": "/rɪˈsiːv/",
+   "past": "/rɪˈsiːvd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Ngân received a postcard from her pen pal in Japan.",
+    "vi": "Ngân nhận được bưu thiếp từ người bạn qua thư ở Nhật."
+   },
+   {
+    "form": "perfect",
+    "en": "Your application has been received and is being checked.",
+    "vi": "Hồ sơ của bạn đã được tiếp nhận và đang được xem xét."
+   },
+   {
+    "form": "ing",
+    "en": "I'm not receiving any messages on my new SIM.",
+    "vi": "Tôi không nhận được tin nhắn nào trên sim mới."
+   }
+  ],
+  "tip": "Nhớ quy tắc chính tả e trước i sau c: receive, không viết recieve. Receive trang trọng hơn get.",
+  "collocations": [
+   {
+    "en": "receive a letter",
+    "vi": "nhận thư"
+   },
+   {
+    "en": "receive an award",
+    "vi": "nhận giải thưởng"
+   },
+   {
+    "en": "receive treatment",
+    "vi": "được điều trị"
+   },
+   {
+    "en": "warmly received",
+    "vi": "được đón nhận nồng nhiệt"
+   }
+  ],
+  "mistake": {
+   "wrong": "I have recieved your email.",
+   "right": "I have received your email.",
+   "why": "Sau c viết ei chứ không phải ie: receive, receipt, ceiling."
+  }
+ },
+ "recommend": {
+  "ipa": {
+   "base": "/ˌrekəˈmend/",
+   "past": "/ˌrekəˈmendɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The waiter recommended the grilled squid, and it was great.",
+    "vi": "Người phục vụ gợi ý món mực nướng, và nó rất ngon."
+   },
+   {
+    "form": "perfect",
+    "en": "This book has been recommended by many English teachers.",
+    "vi": "Cuốn sách này được nhiều giáo viên tiếng Anh giới thiệu."
+   },
+   {
+    "form": "ing",
+    "en": "Thanks for recommending that dentist; she was very gentle.",
+    "vi": "Cảm ơn đã giới thiệu nha sĩ đó, cô ấy rất nhẹ tay."
+   }
+  ],
+  "tip": "Recommend + V-ing hoặc recommend (that) somebody (should) do something. Không dùng recommend somebody to do trong văn phong chuẩn. Viết một c, hai m.",
+  "collocations": [
+   {
+    "en": "highly recommend",
+    "vi": "rất khuyên dùng"
+   },
+   {
+    "en": "recommend a restaurant",
+    "vi": "giới thiệu nhà hàng"
+   },
+   {
+    "en": "recommended dose",
+    "vi": "liều khuyến nghị"
+   },
+   {
+    "en": "recommend a book",
+    "vi": "giới thiệu sách"
+   }
+  ],
+  "mistake": {
+   "wrong": "Can you recommend me a good hotel?",
+   "right": "Can you recommend a good hotel to me?",
+   "why": "Theo cách dùng chuẩn, người nhận lời giới thiệu đi sau to/for, không đặt ngay sau recommend."
+  }
+ },
+ "record": {
+  "ipa": {
+   "base": "/rɪˈkɔːd/",
+   "past": "/rɪˈkɔːdɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The band recorded their first album in a tiny studio.",
+    "vi": "Ban nhạc thu âm album đầu tiên trong một phòng thu nhỏ xíu."
+   },
+   {
+    "form": "perfect",
+    "en": "All calls have been recorded for quality checks.",
+    "vi": "Tất cả cuộc gọi đã được ghi âm để kiểm tra chất lượng."
+   },
+   {
+    "form": "ing",
+    "en": "Is the camera still recording?",
+    "vi": "Máy quay vẫn đang ghi hình à?"
+   }
+  ],
+  "tip": "Động từ record nhấn âm thứ hai re-CORD, còn danh từ record (kỷ lục, hồ sơ) nhấn âm đầu RE-cord.",
+  "collocations": [
+   {
+    "en": "record a song",
+    "vi": "thu âm bài hát"
+   },
+   {
+    "en": "record a video",
+    "vi": "quay video"
+   },
+   {
+    "en": "record the details",
+    "vi": "ghi lại chi tiết"
+   },
+   {
+    "en": "break a record",
+    "vi": "phá kỷ lục"
+   }
+  ],
+  "mistake": {
+   "wrong": "This conversation is recording for training purposes.",
+   "right": "This conversation is being recorded for training purposes.",
+   "why": "Cuộc trò chuyện bị ghi âm nên phải dùng bị động tiếp diễn is being recorded."
+  }
+ },
+ "relax": {
+  "ipa": {
+   "base": "/rɪˈlæks/",
+   "past": "/rɪˈlækst/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "After the exam, we relaxed at a café by West Lake.",
+    "vi": "Sau kỳ thi, chúng tôi thư giãn ở quán cà phê bên Hồ Tây."
+   },
+   {
+    "form": "perfect",
+    "en": "The school has relaxed its rules on uniforms.",
+    "vi": "Nhà trường đã nới lỏng quy định về đồng phục."
+   },
+   {
+    "form": "ing",
+    "en": "A warm bath is a relaxing way to end the day.",
+    "vi": "Tắm nước ấm là cách thư giãn để kết thúc ngày."
+   }
+  ],
+  "tip": "Relaxed là cảm giác của người (I feel relaxed), relaxing là tính chất của sự việc (a relaxing holiday).",
+  "collocations": [
+   {
+    "en": "relax at home",
+    "vi": "thư giãn ở nhà"
+   },
+   {
+    "en": "relax your muscles",
+    "vi": "thả lỏng cơ"
+   },
+   {
+    "en": "relax the rules",
+    "vi": "nới lỏng quy định"
+   },
+   {
+    "en": "just relax",
+    "vi": "cứ bình tĩnh"
+   }
+  ],
+  "mistake": {
+   "wrong": "I feel very relaxing on the beach.",
+   "right": "I feel very relaxed on the beach.",
+   "why": "Diễn tả cảm giác của người thì dùng tính từ đuôi -ed."
+  }
+ },
+ "remember": {
+  "ipa": {
+   "base": "/rɪˈmembə(r)/",
+   "past": "/rɪˈmembəd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Luckily, I remembered to lock the front door.",
+    "vi": "May là tôi nhớ khóa cửa trước."
+   },
+   {
+    "form": "perfect",
+    "en": "He will be remembered as a kind teacher.",
+    "vi": "Ông ấy sẽ được nhớ đến như một người thầy tốt bụng."
+   },
+   {
+    "form": "ing",
+    "en": "I remember meeting you at Linh's wedding.",
+    "vi": "Tôi nhớ đã gặp bạn ở đám cưới của Linh."
+   }
+  ],
+  "tip": "Remember to V là nhớ để làm việc sắp tới; remember V-ing là nhớ lại việc đã làm. Nhắc người khác nhớ thì dùng remind, không phải remember.",
+  "collocations": [
+   {
+    "en": "remember a name",
+    "vi": "nhớ tên"
+   },
+   {
+    "en": "remember clearly",
+    "vi": "nhớ rõ"
+   },
+   {
+    "en": "remember to call",
+    "vi": "nhớ gọi điện"
+   },
+   {
+    "en": "as far as I remember",
+    "vi": "theo như tôi nhớ"
+   }
+  ],
+  "mistake": {
+   "wrong": "Please remember me to bring the charger.",
+   "right": "Please remind me to bring the charger.",
+   "why": "Nhắc ai làm gì là remind somebody to do something; remember là tự mình nhớ."
+  }
+ },
+ "rent": {
+  "ipa": {
+   "base": "/rent/",
+   "past": "/ˈrentɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We rented bicycles to ride around Hoàn Kiếm Lake.",
+    "vi": "Chúng tôi thuê xe đạp để đạp quanh hồ Hoàn Kiếm."
+   },
+   {
+    "form": "perfect",
+    "en": "The upstairs room has been rented to a student.",
+    "vi": "Phòng trên lầu đã được cho một sinh viên thuê."
+   },
+   {
+    "form": "ing",
+    "en": "Renting an apartment in the city centre costs a lot.",
+    "vi": "Thuê căn hộ ở trung tâm thành phố rất tốn kém."
+   }
+  ],
+  "tip": "Rent something from somebody là thuê, rent something (out) to somebody là cho thuê. Anh-Anh hay dùng hire cho thuê ngắn hạn như xe, đồ dùng.",
+  "collocations": [
+   {
+    "en": "rent a flat",
+    "vi": "thuê căn hộ"
+   },
+   {
+    "en": "rent a car",
+    "vi": "thuê ô tô"
+   },
+   {
+    "en": "rent out a room",
+    "vi": "cho thuê phòng"
+   },
+   {
+    "en": "pay the rent",
+    "vi": "trả tiền thuê nhà"
+   }
+  ],
+  "mistake": {
+   "wrong": "My aunt rents her house for tourists.",
+   "right": "My aunt rents out her house to tourists.",
+   "why": "Cho ai thuê dùng rent (out) to somebody, không dùng for."
+  }
+ },
+ "repair": {
+  "ipa": {
+   "base": "/rɪˈpeə(r)/",
+   "past": "/rɪˈpeəd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "A neighbour repaired our leaking roof for free.",
+    "vi": "Một người hàng xóm sửa mái nhà dột cho chúng tôi miễn phí."
+   },
+   {
+    "form": "perfect",
+    "en": "Has your laptop been repaired yet?",
+    "vi": "Máy tính xách tay của bạn đã được sửa chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Uncle Tư makes a living by repairing old radios.",
+    "vi": "Chú Tư kiếm sống bằng nghề sửa đài cũ."
+   }
+  ],
+  "tip": "Repair trang trọng hơn fix; khi thuê người sửa thì dùng cấu trúc have/get something repaired.",
+  "collocations": [
+   {
+    "en": "repair a bike",
+    "vi": "sửa xe đạp"
+   },
+   {
+    "en": "repair the damage",
+    "vi": "khắc phục thiệt hại"
+   },
+   {
+    "en": "repair shop",
+    "vi": "tiệm sửa chữa"
+   },
+   {
+    "en": "beyond repair",
+    "vi": "hỏng không thể sửa"
+   }
+  ],
+  "mistake": {
+   "wrong": "I repaired my phone at the shop yesterday.",
+   "right": "I had my phone repaired at the shop yesterday.",
+   "why": "Nếu người khác sửa giúp, dùng have something repaired thay vì nói như tự mình sửa."
+  }
+ },
+ "repeat": {
+  "ipa": {
+   "base": "/rɪˈpiːt/",
+   "past": "/rɪˈpiːtɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The teacher repeated the new word three times.",
+    "vi": "Cô giáo nhắc lại từ mới ba lần."
+   },
+   {
+    "form": "perfect",
+    "en": "This mistake has been repeated in every test.",
+    "vi": "Lỗi này bị lặp lại trong mọi bài kiểm tra."
+   },
+   {
+    "form": "ing",
+    "en": "Stop repeating the same joke; it isn't funny anymore.",
+    "vi": "Đừng kể đi kể lại câu đùa đó nữa, hết buồn cười rồi."
+   }
+  ],
+  "tip": "Repeat đã mang nghĩa lại nên không cần again. Khi không nghe rõ, lịch sự hỏi: Could you repeat that, please?",
+  "collocations": [
+   {
+    "en": "repeat after me",
+    "vi": "nhắc lại theo tôi"
+   },
+   {
+    "en": "repeat a question",
+    "vi": "nhắc lại câu hỏi"
+   },
+   {
+    "en": "repeat a year",
+    "vi": "lưu ban"
+   },
+   {
+    "en": "history repeats itself",
+    "vi": "lịch sử lặp lại"
+   }
+  ],
+  "mistake": {
+   "wrong": "Can you repeat again, please?",
+   "right": "Can you repeat that, please?",
+   "why": "Repeat đã có nghĩa là làm lại, thêm again là thừa."
+  }
+ },
+ "reply": {
+  "ipa": {
+   "base": "/rɪˈplaɪ/",
+   "past": "/rɪˈplaɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Khoa replied to my message after midnight.",
+    "vi": "Khoa trả lời tin nhắn của tôi sau nửa đêm."
+   },
+   {
+    "form": "perfect",
+    "en": "The company still hasn't replied to my complaint.",
+    "vi": "Công ty vẫn chưa hồi âm khiếu nại của tôi."
+   },
+   {
+    "form": "ing",
+    "en": "Thank you for replying so quickly.",
+    "vi": "Cảm ơn bạn đã trả lời nhanh như vậy."
+   }
+  ],
+  "tip": "Reply to + email/tin nhắn/người (bắt buộc có to), còn answer thì không cần giới từ. Đổi y thành i: replied, replies.",
+  "collocations": [
+   {
+    "en": "reply to an email",
+    "vi": "trả lời email"
+   },
+   {
+    "en": "reply quickly",
+    "vi": "trả lời nhanh"
+   },
+   {
+    "en": "reply in writing",
+    "vi": "trả lời bằng văn bản"
+   },
+   {
+    "en": "reply all",
+    "vi": "trả lời tất cả"
+   }
+  ],
+  "mistake": {
+   "wrong": "Please reply my email soon.",
+   "right": "Please reply to my email soon.",
+   "why": "Reply cần giới từ to trước tân ngữ."
+  }
+ },
+ "report": {
+  "ipa": {
+   "base": "/rɪˈpɔːt/",
+   "past": "/rɪˈpɔːtɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Mai reported the stolen wallet to the police.",
+    "vi": "Mai trình báo việc mất ví với công an."
+   },
+   {
+    "form": "perfect",
+    "en": "No injuries have been reported after the earthquake.",
+    "vi": "Chưa có thông tin về người bị thương sau trận động đất."
+   },
+   {
+    "form": "ing",
+    "en": "Journalists are reporting live from the flooded area.",
+    "vi": "Các phóng viên đang đưa tin trực tiếp từ vùng lũ."
+   }
+  ],
+  "tip": "Report something to somebody (báo cái gì cho ai); report to somebody còn nghĩa là chịu sự quản lý của ai. Cấu trúc bị động: It is reported that ...",
+  "collocations": [
+   {
+    "en": "report a crime",
+    "vi": "trình báo tội phạm"
+   },
+   {
+    "en": "report the news",
+    "vi": "đưa tin"
+   },
+   {
+    "en": "report back",
+    "vi": "báo cáo lại"
+   },
+   {
+    "en": "report to the manager",
+    "vi": "báo cáo cho quản lý"
+   }
+  ],
+  "mistake": {
+   "wrong": "He reported me about the problem.",
+   "right": "He reported the problem to me.",
+   "why": "Report đi với vật được báo làm tân ngữ và to + người nhận."
+  }
+ },
+ "rescue": {
+  "ipa": {
+   "base": "/ˈreskjuː/",
+   "past": "/ˈreskjuːd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Firefighters rescued an old man from the burning house.",
+    "vi": "Lính cứu hỏa cứu một cụ ông khỏi căn nhà đang cháy."
+   },
+   {
+    "form": "perfect",
+    "en": "Twelve fishermen have been rescued off the coast of Quảng Ngãi.",
+    "vi": "Mười hai ngư dân đã được cứu ngoài khơi Quảng Ngãi."
+   },
+   {
+    "form": "ing",
+    "en": "She spends weekends rescuing stray cats.",
+    "vi": "Cô ấy dành cuối tuần để giải cứu mèo hoang."
+   }
+  ],
+  "tip": "Rescue somebody from something/somewhere: cứu ai khỏi nguy hiểm. Rescue nhấn mạnh tình huống khẩn cấp, trong khi save dùng rộng hơn.",
+  "collocations": [
+   {
+    "en": "rescue a child",
+    "vi": "cứu một đứa trẻ"
+   },
+   {
+    "en": "rescue team",
+    "vi": "đội cứu hộ"
+   },
+   {
+    "en": "come to the rescue",
+    "vi": "đến ứng cứu"
+   },
+   {
+    "en": "rescue from drowning",
+    "vi": "cứu khỏi chết đuối"
+   }
+  ],
+  "mistake": {
+   "wrong": "The soldiers rescued the villagers out the flood.",
+   "right": "The soldiers rescued the villagers from the flood.",
+   "why": "Cứu khỏi điều gì dùng giới từ from."
+  }
+ },
+ "return": {
+  "ipa": {
+   "base": "/rɪˈtɜːn/",
+   "past": "/rɪˈtɜːnd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Hưng returned to his hometown after ten years abroad.",
+    "vi": "Hưng trở về quê sau mười năm ở nước ngoài."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you returned the books to the library?",
+    "vi": "Bạn đã trả sách cho thư viện chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Returning home late, I found the gate locked.",
+    "vi": "Về nhà muộn, tôi thấy cổng đã khóa."
+   }
+  ],
+  "tip": "Return đã mang nghĩa quay lại nên không đi với back. Return home không cần to vì home là trạng từ.",
+  "collocations": [
+   {
+    "en": "return home",
+    "vi": "trở về nhà"
+   },
+   {
+    "en": "return a call",
+    "vi": "gọi lại"
+   },
+   {
+    "en": "return a favour",
+    "vi": "đáp lại ân huệ"
+   },
+   {
+    "en": "return ticket",
+    "vi": "vé khứ hồi"
+   }
+  ],
+  "mistake": {
+   "wrong": "I will return back the money tomorrow.",
+   "right": "I will return the money tomorrow.",
+   "why": "Return đã có nghĩa trả lại, thêm back là thừa (hoặc nói give back)."
+  }
+ },
+ "rush": {
+  "ipa": {
+   "base": "/rʌʃ/",
+   "past": "/rʌʃt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Lan rushed out of the house without breakfast.",
+    "vi": "Lan vội vã ra khỏi nhà mà không ăn sáng."
+   },
+   {
+    "form": "perfect",
+    "en": "The injured driver has been rushed to hospital.",
+    "vi": "Tài xế bị thương đã được đưa gấp vào bệnh viện."
+   },
+   {
+    "form": "ing",
+    "en": "There's no need to rush; the film starts at nine.",
+    "vi": "Không cần vội đâu, phim chín giờ mới chiếu."
+   }
+  ],
+  "tip": "Rush to do something hoặc rush into something (làm vội vàng không suy nghĩ). Rush hour là giờ cao điểm.",
+  "collocations": [
+   {
+    "en": "rush hour",
+    "vi": "giờ cao điểm"
+   },
+   {
+    "en": "rush to hospital",
+    "vi": "đưa gấp vào viện"
+   },
+   {
+    "en": "rush into a decision",
+    "vi": "quyết định vội vàng"
+   },
+   {
+    "en": "in a rush",
+    "vi": "đang vội"
+   }
+  ],
+  "mistake": {
+   "wrong": "Don't rush to marry with him.",
+   "right": "Don't rush into marrying him.",
+   "why": "Vội vàng quyết định việc lớn dùng rush into + V-ing; marry không đi với with."
+  }
+ },
+ "save": {
+  "ipa": {
+   "base": "/seɪv/",
+   "past": "/seɪvd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Hoa saved enough money to buy a new laptop.",
+    "vi": "Hoa đã tiết kiệm đủ tiền mua máy tính mới."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you saved the file before closing it?",
+    "vi": "Bạn đã lưu tệp trước khi đóng chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Cycling to work is saving me a lot on petrol.",
+    "vi": "Đạp xe đi làm giúp tôi tiết kiệm được nhiều tiền xăng."
+   }
+  ],
+  "tip": "Save có ba nghĩa phổ biến: tiết kiệm (save money), cứu (save a life), lưu (save a file). Save up for something là để dành tiền mua gì.",
+  "collocations": [
+   {
+    "en": "save money",
+    "vi": "tiết kiệm tiền"
+   },
+   {
+    "en": "save time",
+    "vi": "tiết kiệm thời gian"
+   },
+   {
+    "en": "save a life",
+    "vi": "cứu một mạng người"
+   },
+   {
+    "en": "save up for",
+    "vi": "để dành tiền cho"
+   }
+  ],
+  "mistake": {
+   "wrong": "I'm saving money for buy a motorbike.",
+   "right": "I'm saving money to buy a motorbike.",
+   "why": "Chỉ mục đích dùng to + V; nếu dùng for thì phải là danh từ (for a motorbike)."
+  }
+ },
+ "search": {
+  "ipa": {
+   "base": "/sɜːtʃ/",
+   "past": "/sɜːtʃt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Police searched the forest for the missing hiker.",
+    "vi": "Cảnh sát lục soát khu rừng để tìm người leo núi mất tích."
+   },
+   {
+    "form": "perfect",
+    "en": "Our bags have been searched twice at the airport.",
+    "vi": "Túi của chúng tôi đã bị kiểm tra hai lần ở sân bay."
+   },
+   {
+    "form": "ing",
+    "en": "I'm searching online for cheap flights to Đà Nẵng.",
+    "vi": "Tôi đang tìm vé máy bay rẻ đi Đà Nẵng trên mạng."
+   }
+  ],
+  "tip": "Search a place (lục soát một nơi) khác search for something (tìm cái gì). Search the house for the key: lục khắp nhà tìm chìa khóa.",
+  "collocations": [
+   {
+    "en": "search for information",
+    "vi": "tìm thông tin"
+   },
+   {
+    "en": "search the internet",
+    "vi": "tìm trên mạng"
+   },
+   {
+    "en": "search the area",
+    "vi": "lục soát khu vực"
+   },
+   {
+    "en": "search engine",
+    "vi": "công cụ tìm kiếm"
+   }
+  ],
+  "mistake": {
+   "wrong": "I searched my glasses everywhere.",
+   "right": "I searched everywhere for my glasses.",
+   "why": "Đồ vật cần tìm phải đi sau for; search + tân ngữ nghĩa là lục soát nơi đó."
+  }
+ },
+ "seem": {
+  "ipa": {
+   "base": "/siːm/",
+   "past": "/siːmd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The new neighbours seemed friendly at first.",
+    "vi": "Lúc đầu hàng xóm mới có vẻ thân thiện."
+   },
+   {
+    "form": "perfect",
+    "en": "Things have seemed calmer since the manager left.",
+    "vi": "Mọi chuyện có vẻ êm hơn từ khi quản lý nghỉ việc."
+   },
+   {
+    "form": "ing",
+    "en": "The problem, seemingly simple, took us all day.",
+    "vi": "Vấn đề tưởng chừng đơn giản lại khiến chúng tôi mất cả ngày."
+   }
+  ],
+  "tip": "Seem + tính từ (seem tired) hoặc seem to + V (seem to know). Seem hầu như không dùng ở thì tiếp diễn; thay vào đó hay gặp trạng từ seemingly.",
+  "collocations": [
+   {
+    "en": "seem happy",
+    "vi": "có vẻ vui"
+   },
+   {
+    "en": "seem to know",
+    "vi": "dường như biết"
+   },
+   {
+    "en": "it seems that",
+    "vi": "có vẻ như là"
+   },
+   {
+    "en": "seem like a good idea",
+    "vi": "có vẻ là ý hay"
+   }
+  ],
+  "mistake": {
+   "wrong": "He seems be busy today.",
+   "right": "He seems to be busy today.",
+   "why": "Sau seem phải có to trước động từ nguyên mẫu."
+  }
+ },
+ "serve": {
+  "ipa": {
+   "base": "/sɜːv/",
+   "past": "/sɜːvd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The restaurant served fresh seafood caught that morning.",
+    "vi": "Nhà hàng phục vụ hải sản tươi đánh bắt ngay sáng hôm đó."
+   },
+   {
+    "form": "perfect",
+    "en": "Breakfast is served from six to ten.",
+    "vi": "Bữa sáng được phục vụ từ sáu đến mười giờ."
+   },
+   {
+    "form": "ing",
+    "en": "Is anyone serving this table yet?",
+    "vi": "Đã có ai phục vụ bàn này chưa?"
+   }
+  ],
+  "tip": "Serve somebody (phục vụ ai) hoặc serve food (dọn món). Serve còn dùng trong thể thao (giao bóng) và nghĩa phục vụ trong quân đội: serve in the army.",
+  "collocations": [
+   {
+    "en": "serve customers",
+    "vi": "phục vụ khách hàng"
+   },
+   {
+    "en": "serve dinner",
+    "vi": "dọn bữa tối"
+   },
+   {
+    "en": "serve hot",
+    "vi": "dùng nóng"
+   },
+   {
+    "en": "first come, first served",
+    "vi": "ai đến trước được phục vụ trước"
+   }
+  ],
+  "mistake": {
+   "wrong": "The waiter served for us very politely.",
+   "right": "The waiter served us very politely.",
+   "why": "Serve đi thẳng với người được phục vụ, không cần for."
+  }
+ },
+ "share": {
+  "ipa": {
+   "base": "/ʃeə(r)/",
+   "past": "/ʃeəd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "My sister and I shared a bedroom until I was twelve.",
+    "vi": "Tôi và chị gái ở chung phòng đến khi tôi mười hai tuổi."
+   },
+   {
+    "form": "perfect",
+    "en": "The video has been shared over ten thousand times.",
+    "vi": "Video đã được chia sẻ hơn mười nghìn lần."
+   },
+   {
+    "form": "ing",
+    "en": "Thanks for sharing your notes with me.",
+    "vi": "Cảm ơn bạn đã chia sẻ vở ghi với mình."
+   }
+  ],
+  "tip": "Share something with somebody (chia sẻ với ai), share something between/among nhiều người (chia ra).",
+  "collocations": [
+   {
+    "en": "share a room",
+    "vi": "ở chung phòng"
+   },
+   {
+    "en": "share an idea",
+    "vi": "chia sẻ ý tưởng"
+   },
+   {
+    "en": "share the cost",
+    "vi": "chia tiền"
+   },
+   {
+    "en": "share a link",
+    "vi": "chia sẻ đường link"
+   }
+  ],
+  "mistake": {
+   "wrong": "She shared me her lunch.",
+   "right": "She shared her lunch with me.",
+   "why": "Người được chia sẻ phải đi sau with, không đứng ngay sau share."
+  }
+ },
+ "shop": {
+  "ipa": {
+   "base": "/ʃɒp/",
+   "past": "/ʃɒpt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We shopped at Bến Thành Market for souvenirs.",
+    "vi": "Chúng tôi mua quà lưu niệm ở chợ Bến Thành."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you ever shopped on a livestream sale?",
+    "vi": "Bạn đã bao giờ mua hàng qua livestream chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Mum goes shopping every Saturday morning.",
+    "vi": "Mẹ đi chợ mỗi sáng thứ Bảy."
+   }
+  ],
+  "tip": "Shop for something là đi mua thứ gì. Go shopping không có giới từ to; gấp đôi p khi thêm đuôi: shopped, shopping.",
+  "collocations": [
+   {
+    "en": "go shopping",
+    "vi": "đi mua sắm"
+   },
+   {
+    "en": "shop online",
+    "vi": "mua sắm trực tuyến"
+   },
+   {
+    "en": "shop for clothes",
+    "vi": "mua quần áo"
+   },
+   {
+    "en": "shop around",
+    "vi": "so sánh giá ở nhiều nơi"
+   }
+  ],
+  "mistake": {
+   "wrong": "Let's go to shopping this afternoon.",
+   "right": "Let's go shopping this afternoon.",
+   "why": "Cấu trúc go + V-ing chỉ hoạt động không dùng to."
+  }
+ },
+ "shout": {
+  "ipa": {
+   "base": "/ʃaʊt/",
+   "past": "/ˈʃaʊtɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The coach shouted instructions from the side of the pitch.",
+    "vi": "Huấn luyện viên hét chỉ đạo từ đường biên sân."
+   },
+   {
+    "form": "perfect",
+    "en": "I have never shouted at my students.",
+    "vi": "Tôi chưa bao giờ quát học sinh."
+   },
+   {
+    "form": "ing",
+    "en": "Why are the neighbours shouting so late at night?",
+    "vi": "Sao hàng xóm lại la hét khuya thế?"
+   }
+  ],
+  "tip": "Shout at somebody là quát mắng (giận dữ), còn shout to somebody là gọi to cho người ở xa nghe thấy.",
+  "collocations": [
+   {
+    "en": "shout at somebody",
+    "vi": "quát ai"
+   },
+   {
+    "en": "shout for help",
+    "vi": "kêu cứu"
+   },
+   {
+    "en": "shout loudly",
+    "vi": "hét to"
+   },
+   {
+    "en": "shout out",
+    "vi": "nói to lên"
+   }
+  ],
+  "mistake": {
+   "wrong": "He shouted me because I was late.",
+   "right": "He shouted at me because I was late.",
+   "why": "Quát ai phải có giới từ at."
+  }
+ },
+ "sign": {
+  "ipa": {
+   "base": "/saɪn/",
+   "past": "/saɪnd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Phương signed the rental contract on Monday.",
+    "vi": "Phương ký hợp đồng thuê nhà vào thứ Hai."
+   },
+   {
+    "form": "perfect",
+    "en": "The singer has signed hundreds of autographs today.",
+    "vi": "Hôm nay ca sĩ đã ký hàng trăm chữ ký tặng fan."
+   },
+   {
+    "form": "ing",
+    "en": "By signing here, you agree to the terms.",
+    "vi": "Khi ký vào đây, bạn đồng ý với các điều khoản."
+   }
+  ],
+  "tip": "Chữ g trong sign là âm câm /saɪn/, nhưng lại được đọc trong signature /ˈsɪɡnətʃə/. Sign up for là đăng ký tham gia.",
+  "collocations": [
+   {
+    "en": "sign a contract",
+    "vi": "ký hợp đồng"
+   },
+   {
+    "en": "sign your name",
+    "vi": "ký tên"
+   },
+   {
+    "en": "sign up for a course",
+    "vi": "đăng ký khóa học"
+   },
+   {
+    "en": "sign in",
+    "vi": "đăng nhập"
+   }
+  ],
+  "mistake": {
+   "wrong": "Please sign your signature at the bottom.",
+   "right": "Please sign at the bottom.",
+   "why": "Sign đã có nghĩa ký tên, thêm your signature là lặp ý; có thể nói sign your name."
+  }
+ },
+ "smile": {
+  "ipa": {
+   "base": "/smaɪl/",
+   "past": "/smaɪld/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The old lady smiled when she saw her grandson.",
+    "vi": "Bà cụ mỉm cười khi thấy cháu trai."
+   },
+   {
+    "form": "perfect",
+    "en": "He hasn't smiled once since the match ended.",
+    "vi": "Anh ấy chưa cười lần nào từ khi trận đấu kết thúc."
+   },
+   {
+    "form": "ing",
+    "en": "Everyone in the photo is smiling except me.",
+    "vi": "Ai trong ảnh cũng đang cười trừ tôi."
+   }
+  ],
+  "tip": "Smile at somebody là cười với ai. Smile là mỉm cười không thành tiếng, còn laugh là cười thành tiếng.",
+  "collocations": [
+   {
+    "en": "smile at somebody",
+    "vi": "mỉm cười với ai"
+   },
+   {
+    "en": "smile brightly",
+    "vi": "cười rạng rỡ"
+   },
+   {
+    "en": "smile politely",
+    "vi": "cười lịch sự"
+   },
+   {
+    "en": "keep smiling",
+    "vi": "luôn mỉm cười"
+   }
+  ],
+  "mistake": {
+   "wrong": "The baby smiled to me.",
+   "right": "The baby smiled at me.",
+   "why": "Cười với ai dùng smile at, không dùng to."
+  }
+ },
+ "snow": {
+  "ipa": {
+   "base": "/snəʊ/",
+   "past": "/snəʊd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "It snowed on Mẫu Sơn mountain last winter.",
+    "vi": "Mùa đông năm ngoái tuyết rơi trên núi Mẫu Sơn."
+   },
+   {
+    "form": "perfect",
+    "en": "It has snowed all night, so the roads are closed.",
+    "vi": "Tuyết rơi suốt đêm nên đường bị đóng."
+   },
+   {
+    "form": "ing",
+    "en": "Look outside, it's snowing!",
+    "vi": "Nhìn ra ngoài kìa, tuyết đang rơi!"
+   }
+  ],
+  "tip": "Giống rain, snow dùng chủ ngữ giả it: It snows / It is snowing. Be snowed in là bị kẹt vì tuyết.",
+  "collocations": [
+   {
+    "en": "snow heavily",
+    "vi": "tuyết rơi dày"
+   },
+   {
+    "en": "start snowing",
+    "vi": "bắt đầu có tuyết"
+   },
+   {
+    "en": "snowed in",
+    "vi": "bị tuyết vây kín"
+   },
+   {
+    "en": "snowed under with work",
+    "vi": "ngập đầu trong công việc"
+   }
+  ],
+  "mistake": {
+   "wrong": "Tonight snow will fall a lot.",
+   "right": "It will snow a lot tonight.",
+   "why": "Cách tự nhiên là dùng it + động từ snow, không lấy danh từ snow làm chủ ngữ."
+  }
+ },
+ "solve": {
+  "ipa": {
+   "base": "/sɒlv/",
+   "past": "/sɒlvd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Tâm solved the math puzzle in five minutes.",
+    "vi": "Tâm giải câu đố toán trong năm phút."
+   },
+   {
+    "form": "perfect",
+    "en": "The water problem in our street has finally been solved.",
+    "vi": "Vấn đề nước ở phố tôi cuối cùng đã được giải quyết."
+   },
+   {
+    "form": "ing",
+    "en": "We are still solving issues with the new app.",
+    "vi": "Chúng tôi vẫn đang xử lý các lỗi của ứng dụng mới."
+   }
+  ],
+  "tip": "Solve đi thẳng với vấn đề hoặc bài toán (solve a problem). Danh từ là solution: the solution to a problem.",
+  "collocations": [
+   {
+    "en": "solve a problem",
+    "vi": "giải quyết vấn đề"
+   },
+   {
+    "en": "solve a mystery",
+    "vi": "giải mã bí ẩn"
+   },
+   {
+    "en": "solve an equation",
+    "vi": "giải phương trình"
+   },
+   {
+    "en": "solve a crime",
+    "vi": "phá án"
+   }
+  ],
+  "mistake": {
+   "wrong": "We need to solve out this problem.",
+   "right": "We need to solve this problem.",
+   "why": "Solve không đi với out; có thể dùng sort out hoặc work out nếu muốn cụm động từ."
+  }
+ },
+ "start": {
+  "ipa": {
+   "base": "/stɑːt/",
+   "past": "/ˈstɑːtɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The concert started thirty minutes late.",
+    "vi": "Buổi hòa nhạc bắt đầu muộn ba mươi phút."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you started your new job yet?",
+    "vi": "Bạn đã bắt đầu công việc mới chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "My old car has trouble starting on cold mornings.",
+    "vi": "Chiếc xe cũ của tôi khó nổ máy vào những sáng lạnh."
+   }
+  ],
+  "tip": "Start + to V hoặc V-ing đều được (start to rain / start raining). Start còn nghĩa là khởi động máy: start the engine.",
+  "collocations": [
+   {
+    "en": "start a business",
+    "vi": "khởi nghiệp"
+   },
+   {
+    "en": "start the engine",
+    "vi": "nổ máy"
+   },
+   {
+    "en": "start from scratch",
+    "vi": "bắt đầu từ con số không"
+   },
+   {
+    "en": "start early",
+    "vi": "bắt đầu sớm"
+   }
+  ],
+  "mistake": {
+   "wrong": "I started learn English when I was six.",
+   "right": "I started learning English when I was six.",
+   "why": "Sau start phải là V-ing hoặc to V, không dùng động từ nguyên mẫu trần."
+  }
+ },
+ "stay": {
+  "ipa": {
+   "base": "/steɪ/",
+   "past": "/steɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We stayed at a homestay in Ninh Bình for three nights.",
+    "vi": "Chúng tôi ở homestay tại Ninh Bình ba đêm."
+   },
+   {
+    "form": "perfect",
+    "en": "Prices have stayed the same since last year.",
+    "vi": "Giá cả vẫn giữ nguyên từ năm ngoái."
+   },
+   {
+    "form": "ing",
+    "en": "I'm staying with my cousin until I find a flat.",
+    "vi": "Tôi đang ở nhờ nhà anh họ cho đến khi tìm được căn hộ."
+   }
+  ],
+  "tip": "Stay at + khách sạn, stay with + người, stay in + thành phố. Stay + tính từ nghĩa là giữ nguyên trạng thái (stay calm).",
+  "collocations": [
+   {
+    "en": "stay at a hotel",
+    "vi": "ở khách sạn"
+   },
+   {
+    "en": "stay up late",
+    "vi": "thức khuya"
+   },
+   {
+    "en": "stay calm",
+    "vi": "giữ bình tĩnh"
+   },
+   {
+    "en": "stay in touch",
+    "vi": "giữ liên lạc"
+   }
+  ],
+  "mistake": {
+   "wrong": "Last night I stayed late to watch football.",
+   "right": "Last night I stayed up late to watch football.",
+   "why": "Thức khuya là stay up late; stay late là ở lại muộn (ví dụ ở công ty)."
+  }
+ },
+ "stop": {
+  "ipa": {
+   "base": "/stɒp/",
+   "past": "/stɒpt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The bus stopped suddenly and everyone fell forward.",
+    "vi": "Xe buýt dừng đột ngột và mọi người chúi về phía trước."
+   },
+   {
+    "form": "perfect",
+    "en": "My father has stopped smoking for good.",
+    "vi": "Bố tôi đã bỏ thuốc lá hẳn."
+   },
+   {
+    "form": "ing",
+    "en": "There's no stopping her once she starts talking.",
+    "vi": "Một khi cô ấy bắt đầu nói thì không ai cản được."
+   }
+  ],
+  "tip": "Stop V-ing là ngừng hẳn việc đang làm; stop to V là dừng lại để làm việc khác. Gấp đôi p: stopped, stopping.",
+  "collocations": [
+   {
+    "en": "stop smoking",
+    "vi": "bỏ thuốc lá"
+   },
+   {
+    "en": "stop for a break",
+    "vi": "dừng lại nghỉ"
+   },
+   {
+    "en": "stop somebody from",
+    "vi": "ngăn ai làm gì"
+   },
+   {
+    "en": "bus stop",
+    "vi": "điểm dừng xe buýt"
+   }
+  ],
+  "mistake": {
+   "wrong": "He stopped to smoke because of his health.",
+   "right": "He stopped smoking because of his health.",
+   "why": "Bỏ hẳn thói quen dùng stop + V-ing; stop to smoke là dừng lại để hút thuốc."
+  }
+ },
+ "study": {
+  "ipa": {
+   "base": "/ˈstʌdi/",
+   "past": "/ˈstʌdid/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Ngọc studied law at a university in Huế.",
+    "vi": "Ngọc học luật ở một trường đại học tại Huế."
+   },
+   {
+    "form": "perfect",
+    "en": "I have studied Korean for six months.",
+    "vi": "Tôi đã học tiếng Hàn được sáu tháng."
+   },
+   {
+    "form": "ing",
+    "en": "Studying late at night makes me sleepy in class.",
+    "vi": "Học khuya khiến tôi buồn ngủ trên lớp."
+   }
+  ],
+  "tip": "Study là học có chủ đích, nghiên cứu (study medicine), còn learn nhấn mạnh việc tiếp thu được kỹ năng (learn to swim). Đổi y thành i: studied, nhưng giữ y trong studying.",
+  "collocations": [
+   {
+    "en": "study hard",
+    "vi": "học chăm chỉ"
+   },
+   {
+    "en": "study abroad",
+    "vi": "du học"
+   },
+   {
+    "en": "study for an exam",
+    "vi": "ôn thi"
+   },
+   {
+    "en": "study a map",
+    "vi": "xem kỹ bản đồ"
+   }
+  ],
+  "mistake": {
+   "wrong": "My son is studing for his exams.",
+   "right": "My son is studying for his exams.",
+   "why": "Khi thêm -ing, giữ nguyên y: studying, không bỏ y."
+  }
+ },
+ "suggest": {
+  "ipa": {
+   "base": "/səˈdʒest/",
+   "past": "/səˈdʒestɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Duy suggested eating bánh xèo for dinner.",
+    "vi": "Duy gợi ý ăn bánh xèo cho bữa tối."
+   },
+   {
+    "form": "perfect",
+    "en": "Several changes have been suggested by the students.",
+    "vi": "Học sinh đã đề xuất một số thay đổi."
+   },
+   {
+    "form": "ing",
+    "en": "Are you suggesting that I was wrong?",
+    "vi": "Ý bạn là tôi đã sai à?"
+   }
+  ],
+  "tip": "Suggest + V-ing hoặc suggest (that) somebody (should) do something. Không dùng suggest somebody to do something.",
+  "collocations": [
+   {
+    "en": "suggest an idea",
+    "vi": "đưa ra ý tưởng"
+   },
+   {
+    "en": "strongly suggest",
+    "vi": "rất khuyên"
+   },
+   {
+    "en": "suggest a solution",
+    "vi": "đề xuất giải pháp"
+   },
+   {
+    "en": "as the name suggests",
+    "vi": "như tên gọi cho thấy"
+   }
+  ],
+  "mistake": {
+   "wrong": "She suggested me to take a taxi.",
+   "right": "She suggested that I take a taxi.",
+   "why": "Suggest không đi với cấu trúc người + to V; dùng mệnh đề that hoặc V-ing."
+  }
+ },
+ "surprise": {
+  "ipa": {
+   "base": "/səˈpraɪz/",
+   "past": "/səˈpraɪzd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Her friends surprised her with a cake at midnight.",
+    "vi": "Bạn bè làm cô ấy bất ngờ với chiếc bánh lúc nửa đêm."
+   },
+   {
+    "form": "perfect",
+    "en": "I was surprised by how cheap the tickets were.",
+    "vi": "Tôi bất ngờ vì vé rẻ đến thế."
+   },
+   {
+    "form": "ing",
+    "en": "It's surprising that nobody noticed the mistake.",
+    "vi": "Thật ngạc nhiên là không ai nhận ra lỗi đó."
+   }
+  ],
+  "tip": "Be surprised at/by something (người cảm thấy ngạc nhiên), còn surprising mô tả sự việc gây bất ngờ. Chú ý chính tả có r sau u: surprise.",
+  "collocations": [
+   {
+    "en": "pleasantly surprised",
+    "vi": "bất ngờ thú vị"
+   },
+   {
+    "en": "surprise party",
+    "vi": "tiệc bất ngờ"
+   },
+   {
+    "en": "surprisingly good",
+    "vi": "tốt bất ngờ"
+   },
+   {
+    "en": "take by surprise",
+    "vi": "làm ai bất ngờ"
+   }
+  ],
+  "mistake": {
+   "wrong": "I was very surprising when I heard the news.",
+   "right": "I was very surprised when I heard the news.",
+   "why": "Cảm xúc của người dùng tính từ đuôi -ed."
+  }
+ },
+ "talk": {
+  "ipa": {
+   "base": "/tɔːk/",
+   "past": "/tɔːkt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We talked about our childhood until late at night.",
+    "vi": "Chúng tôi trò chuyện về thời thơ ấu đến khuya."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you talked to your boss about the holiday?",
+    "vi": "Bạn đã nói chuyện với sếp về kỳ nghỉ chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Please stop talking during the film.",
+    "vi": "Làm ơn đừng nói chuyện trong lúc xem phim."
+   }
+  ],
+  "tip": "Talk to/with somebody about something. Talk nhấn vào cuộc trò chuyện, còn say nhấn vào nội dung lời nói và tell cần người nghe làm tân ngữ.",
+  "collocations": [
+   {
+    "en": "talk about",
+    "vi": "nói về"
+   },
+   {
+    "en": "talk to a friend",
+    "vi": "nói chuyện với bạn"
+   },
+   {
+    "en": "talk nonsense",
+    "vi": "nói nhảm"
+   },
+   {
+    "en": "talk somebody into",
+    "vi": "thuyết phục ai làm gì"
+   }
+  ],
+  "mistake": {
+   "wrong": "I want to talk you something important.",
+   "right": "I want to tell you something important.",
+   "why": "Talk không có tân ngữ người trực tiếp; nói cho ai biết điều gì dùng tell."
+  }
+ },
+ "taste": {
+  "ipa": {
+   "base": "/teɪst/",
+   "past": "/ˈteɪstɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The chef tasted the soup and added more fish sauce.",
+    "vi": "Đầu bếp nếm canh rồi thêm nước mắm."
+   },
+   {
+    "form": "perfect",
+    "en": "I have never tasted durian ice cream before.",
+    "vi": "Tôi chưa từng nếm kem sầu riêng."
+   },
+   {
+    "form": "ing",
+    "en": "We spent the afternoon tasting different kinds of tea.",
+    "vi": "Chúng tôi dành cả buổi chiều nếm thử các loại trà."
+   }
+  ],
+  "tip": "Taste + tính từ khi nói về vị (It tastes sweet), taste like + danh từ khi so sánh (It tastes like coconut). Nghĩa có vị thì không dùng tiếp diễn.",
+  "collocations": [
+   {
+    "en": "taste good",
+    "vi": "có vị ngon"
+   },
+   {
+    "en": "taste like chicken",
+    "vi": "có vị giống thịt gà"
+   },
+   {
+    "en": "taste the food",
+    "vi": "nếm thức ăn"
+   },
+   {
+    "en": "taste bitter",
+    "vi": "có vị đắng"
+   }
+  ],
+  "mistake": {
+   "wrong": "This soup is tasting very well.",
+   "right": "This soup tastes very good.",
+   "why": "Taste nghĩa có vị là động từ nối: dùng hiện tại đơn và theo sau là tính từ good."
+  }
+ },
+ "thank": {
+  "ipa": {
+   "base": "/θæŋk/",
+   "past": "/θæŋkt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The patient thanked the nurses with a box of cakes.",
+    "vi": "Bệnh nhân cảm ơn các y tá bằng một hộp bánh."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you thanked Grandma for the birthday money?",
+    "vi": "Cháu đã cảm ơn bà về tiền mừng sinh nhật chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Thanking each guest by name took the bride ten minutes.",
+    "vi": "Cô dâu mất mười phút để cảm ơn từng vị khách."
+   }
+  ],
+  "tip": "Thank somebody for something/V-ing. Âm th đọc là /θ/, đặt đầu lưỡi giữa hai răng, không đọc là /t/ hay /th/ tiếng Việt.",
+  "collocations": [
+   {
+    "en": "thank you for",
+    "vi": "cảm ơn vì"
+   },
+   {
+    "en": "thank somebody warmly",
+    "vi": "cảm ơn ai nồng nhiệt"
+   },
+   {
+    "en": "thank goodness",
+    "vi": "ơn trời"
+   },
+   {
+    "en": "thanks to",
+    "vi": "nhờ có"
+   }
+  ],
+  "mistake": {
+   "wrong": "Thank you for help me.",
+   "right": "Thank you for helping me.",
+   "why": "Sau giới từ for, động từ phải ở dạng V-ing."
+  }
+ },
+ "tidy": {
+  "ipa": {
+   "base": "/ˈtaɪdi/",
+   "past": "/ˈtaɪdid/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The kids tidied their toys before the guests arrived.",
+    "vi": "Bọn trẻ dọn đồ chơi trước khi khách đến."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you tidied your desk? It's a mess.",
+    "vi": "Con đã dọn bàn học chưa? Bừa bộn quá."
+   },
+   {
+    "form": "ing",
+    "en": "I spent Sunday tidying up the garage.",
+    "vi": "Tôi dành Chủ nhật để dọn dẹp nhà để xe."
+   }
+  ],
+  "tip": "Tidy up là cụm phổ biến nhất (tidy up your room). Đổi y thành i khi thêm -ed (tidied) nhưng giữ y khi thêm -ing (tidying).",
+  "collocations": [
+   {
+    "en": "tidy up a room",
+    "vi": "dọn phòng"
+   },
+   {
+    "en": "tidy your desk",
+    "vi": "sắp xếp bàn làm việc"
+   },
+   {
+    "en": "tidy away",
+    "vi": "cất gọn"
+   },
+   {
+    "en": "neat and tidy",
+    "vi": "ngăn nắp gọn gàng"
+   }
+  ],
+  "mistake": {
+   "wrong": "I tidyed my bedroom this morning.",
+   "right": "I tidied my bedroom this morning.",
+   "why": "Động từ tận cùng phụ âm + y thì đổi y thành i rồi thêm -ed."
+  }
+ },
+ "touch": {
+  "ipa": {
+   "base": "/tʌtʃ/",
+   "past": "/tʌtʃt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "She gently touched the baby's tiny hand.",
+    "vi": "Cô ấy khẽ chạm vào bàn tay bé xíu của em bé."
+   },
+   {
+    "form": "perfect",
+    "en": "We were deeply touched by your kind letter.",
+    "vi": "Chúng tôi rất cảm động trước lá thư tử tế của bạn."
+   },
+   {
+    "form": "ing",
+    "en": "Please don't keep touching the paintings.",
+    "vi": "Xin đừng sờ vào các bức tranh."
+   }
+  ],
+  "tip": "Touch đi thẳng với tân ngữ, không cần on. Be touched nghĩa là cảm động; keep in touch là giữ liên lạc.",
+  "collocations": [
+   {
+    "en": "keep in touch",
+    "vi": "giữ liên lạc"
+   },
+   {
+    "en": "touch the screen",
+    "vi": "chạm màn hình"
+   },
+   {
+    "en": "deeply touched",
+    "vi": "vô cùng cảm động"
+   },
+   {
+    "en": "touch wood",
+    "vi": "cầu may, gõ gỗ"
+   }
+  ],
+  "mistake": {
+   "wrong": "Don't touch on the hot pan!",
+   "right": "Don't touch the hot pan!",
+   "why": "Touch là ngoại động từ; touch on lại có nghĩa là đề cập qua một chủ đề."
+  }
+ },
+ "train": {
+  "ipa": {
+   "base": "/treɪn/",
+   "past": "/treɪnd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The coach trained the young team every evening.",
+    "vi": "Huấn luyện viên tập luyện cho đội trẻ mỗi tối."
+   },
+   {
+    "form": "perfect",
+    "en": "All new staff have been trained in first aid.",
+    "vi": "Tất cả nhân viên mới đã được đào tạo sơ cứu."
+   },
+   {
+    "form": "ing",
+    "en": "Hải is training hard for the Hanoi marathon.",
+    "vi": "Hải đang tập luyện chăm chỉ cho giải marathon Hà Nội."
+   }
+  ],
+  "tip": "Train somebody to do something (đào tạo ai làm gì), train for something (tập luyện cho sự kiện). Train as a nurse là học để trở thành y tá.",
+  "collocations": [
+   {
+    "en": "train staff",
+    "vi": "đào tạo nhân viên"
+   },
+   {
+    "en": "train for a race",
+    "vi": "tập cho cuộc đua"
+   },
+   {
+    "en": "train as a teacher",
+    "vi": "học để làm giáo viên"
+   },
+   {
+    "en": "well trained",
+    "vi": "được huấn luyện tốt"
+   }
+  ],
+  "mistake": {
+   "wrong": "She is training to a marathon.",
+   "right": "She is training for a marathon.",
+   "why": "Tập luyện cho cuộc thi nào dùng train for."
+  }
+ },
+ "travel": {
+  "ipa": {
+   "base": "/ˈtrævl/",
+   "past": "/ˈtrævld/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Last summer we traveled from Hanoi to Saigon by train.",
+    "vi": "Hè năm ngoái chúng tôi đi tàu từ Hà Nội vào Sài Gòn."
+   },
+   {
+    "form": "perfect",
+    "en": "My grandparents have traveled to twelve countries.",
+    "vi": "Ông bà tôi đã du lịch mười hai nước."
+   },
+   {
+    "form": "ing",
+    "en": "Traveling alone teaches you to be independent.",
+    "vi": "Đi du lịch một mình dạy bạn tính tự lập."
+   }
+  ],
+  "tip": "Anh-Mỹ viết traveled, traveling (một l); Anh-Anh viết travelled, travelling (hai l). Travel là động từ hoặc danh từ không đếm được; chuyến đi cụ thể dùng trip.",
+  "collocations": [
+   {
+    "en": "travel abroad",
+    "vi": "đi nước ngoài"
+   },
+   {
+    "en": "travel by bus",
+    "vi": "đi bằng xe buýt"
+   },
+   {
+    "en": "travel light",
+    "vi": "đi du lịch gọn nhẹ"
+   },
+   {
+    "en": "travel agency",
+    "vi": "công ty du lịch"
+   }
+  ],
+  "mistake": {
+   "wrong": "We had a nice travel to Đà Lạt.",
+   "right": "We had a nice trip to Đà Lạt.",
+   "why": "Một chuyến đi cụ thể là a trip; travel không dùng với a."
+  }
+ },
+ "try": {
+  "ipa": {
+   "base": "/traɪ/",
+   "past": "/traɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "I tried phở cuốn for the first time in Hanoi.",
+    "vi": "Tôi ăn thử phở cuốn lần đầu ở Hà Nội."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you tried turning the router off and on?",
+    "vi": "Bạn đã thử tắt rồi bật lại bộ phát wifi chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "She's trying hard to save for a house.",
+    "vi": "Cô ấy đang cố gắng tiết kiệm để mua nhà."
+   }
+  ],
+  "tip": "Try to V là cố gắng làm gì (có thể khó), try V-ing là thử làm xem có hiệu quả không. Try on là mặc thử quần áo.",
+  "collocations": [
+   {
+    "en": "try your best",
+    "vi": "cố gắng hết sức"
+   },
+   {
+    "en": "try on a dress",
+    "vi": "mặc thử váy"
+   },
+   {
+    "en": "try new food",
+    "vi": "ăn thử món mới"
+   },
+   {
+    "en": "try again",
+    "vi": "thử lại"
+   }
+  ],
+  "mistake": {
+   "wrong": "Can I try this shirt?",
+   "right": "Can I try this shirt on?",
+   "why": "Mặc thử quần áo cần cụm try on."
+  }
+ },
+ "turn": {
+  "ipa": {
+   "base": "/tɜːn/",
+   "past": "/tɜːnd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The taxi turned left at the roundabout.",
+    "vi": "Chiếc taxi rẽ trái ở vòng xuyến."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you turned off the gas cooker?",
+    "vi": "Bạn đã tắt bếp ga chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "The leaves are turning yellow in the park.",
+    "vi": "Lá cây trong công viên đang chuyển sang vàng."
+   }
+  ],
+  "tip": "Turn on/off là bật/tắt, turn up/down là vặn to/nhỏ. Turn + tính từ nghĩa là trở nên, chuyển thành (turn red).",
+  "collocations": [
+   {
+    "en": "turn left",
+    "vi": "rẽ trái"
+   },
+   {
+    "en": "turn on the light",
+    "vi": "bật đèn"
+   },
+   {
+    "en": "turn down an offer",
+    "vi": "từ chối lời đề nghị"
+   },
+   {
+    "en": "turn thirty",
+    "vi": "bước sang tuổi ba mươi"
+   }
+  ],
+  "mistake": {
+   "wrong": "Please open the air conditioner.",
+   "right": "Please turn on the air conditioner.",
+   "why": "Bật thiết bị điện dùng turn on (hoặc switch on), open chỉ là mở cửa, mở nắp."
+  }
+ },
+ "type": {
+  "ipa": {
+   "base": "/taɪp/",
+   "past": "/taɪpt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "I typed my password wrong three times.",
+    "vi": "Tôi gõ sai mật khẩu ba lần."
+   },
+   {
+    "form": "perfect",
+    "en": "All the forms have been typed and printed.",
+    "vi": "Tất cả biểu mẫu đã được đánh máy và in ra."
+   },
+   {
+    "form": "ing",
+    "en": "He is typing with only two fingers.",
+    "vi": "Anh ấy đang gõ phím chỉ bằng hai ngón tay."
+   }
+  ],
+  "tip": "Type in/into là gõ vào ô (type your name into the box). Type cũng là danh từ: loại, kiểu (What type of music?).",
+  "collocations": [
+   {
+    "en": "type a message",
+    "vi": "gõ tin nhắn"
+   },
+   {
+    "en": "type fast",
+    "vi": "gõ nhanh"
+   },
+   {
+    "en": "type in a password",
+    "vi": "nhập mật khẩu"
+   },
+   {
+    "en": "typing error",
+    "vi": "lỗi đánh máy"
+   }
+  ],
+  "mistake": {
+   "wrong": "Type your email on the box below.",
+   "right": "Type your email into the box below.",
+   "why": "Gõ vào ô nhập liệu dùng into hoặc in, không dùng on."
+  }
+ },
+ "use": {
+  "ipa": {
+   "base": "/juːz/",
+   "past": "/juːzd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We used Google Maps to find the hidden café.",
+    "vi": "Chúng tôi dùng Google Maps để tìm quán cà phê trong hẻm."
+   },
+   {
+    "form": "perfect",
+    "en": "This old bridge is no longer used by cars.",
+    "vi": "Cây cầu cũ này không còn được ô tô sử dụng."
+   },
+   {
+    "form": "ing",
+    "en": "Using your phone while driving is dangerous.",
+    "vi": "Dùng điện thoại khi lái xe rất nguy hiểm."
+   }
+  ],
+  "tip": "Động từ use đọc /juːz/, danh từ use đọc /juːs/. Used to + V (từng làm) đọc /juːst/, khác hẳn be used to + V-ing (quen với).",
+  "collocations": [
+   {
+    "en": "use a computer",
+    "vi": "dùng máy tính"
+   },
+   {
+    "en": "use up",
+    "vi": "dùng hết"
+   },
+   {
+    "en": "easy to use",
+    "vi": "dễ sử dụng"
+   },
+   {
+    "en": "used to live",
+    "vi": "đã từng sống"
+   }
+  ],
+  "mistake": {
+   "wrong": "I am used to get up early.",
+   "right": "I am used to getting up early.",
+   "why": "Be used to (quen với) đi với V-ing, vì to ở đây là giới từ."
+  }
+ },
+ "visit": {
+  "ipa": {
+   "base": "/ˈvɪzɪt/",
+   "past": "/ˈvɪzɪtɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We visited our grandparents in Bến Tre during Tết.",
+    "vi": "Chúng tôi về thăm ông bà ở Bến Tre dịp Tết."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you ever visited the Imperial City in Huế?",
+    "vi": "Bạn đã bao giờ đến thăm Đại Nội Huế chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "My aunt from Melbourne is visiting us next week.",
+    "vi": "Tuần sau dì tôi từ Melbourne sẽ đến thăm nhà."
+   }
+  ],
+  "tip": "Visit đi thẳng với người hoặc nơi chốn, không cần to. Trọng âm ở âm đầu VIS-it nên không gấp đôi t: visited, visiting.",
+  "collocations": [
+   {
+    "en": "visit a museum",
+    "vi": "tham quan bảo tàng"
+   },
+   {
+    "en": "visit a friend",
+    "vi": "thăm bạn"
+   },
+   {
+    "en": "visit a website",
+    "vi": "truy cập trang web"
+   },
+   {
+    "en": "visit the doctor",
+    "vi": "đi khám bác sĩ"
+   }
+  ],
+  "mistake": {
+   "wrong": "Last year I visited to Thailand.",
+   "right": "Last year I visited Thailand.",
+   "why": "Visit là ngoại động từ, không dùng to trước nơi đến."
+  }
+ },
+ "vote": {
+  "ipa": {
+   "base": "/vəʊt/",
+   "past": "/ˈvəʊtɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Our class voted for Bảo as class monitor.",
+    "vi": "Lớp tôi bầu Bảo làm lớp trưởng."
+   },
+   {
+    "form": "perfect",
+    "en": "She has been voted the best singer of the year.",
+    "vi": "Cô ấy được bình chọn là ca sĩ xuất sắc nhất năm."
+   },
+   {
+    "form": "ing",
+    "en": "Voting closes at nine o'clock tonight.",
+    "vi": "Cổng bình chọn đóng lúc chín giờ tối nay."
+   }
+  ],
+  "tip": "Vote for somebody/something là bỏ phiếu ủng hộ, vote against là bỏ phiếu phản đối. Vote on something là bỏ phiếu về một vấn đề.",
+  "collocations": [
+   {
+    "en": "vote for",
+    "vi": "bỏ phiếu cho"
+   },
+   {
+    "en": "vote against",
+    "vi": "bỏ phiếu chống"
+   },
+   {
+    "en": "vote online",
+    "vi": "bình chọn trực tuyến"
+   },
+   {
+    "en": "right to vote",
+    "vi": "quyền bầu cử"
+   }
+  ],
+  "mistake": {
+   "wrong": "Please vote to my video in the contest.",
+   "right": "Please vote for my video in the contest.",
+   "why": "Bình chọn cho ai/cái gì dùng vote for."
+  }
+ },
+ "wait": {
+  "ipa": {
+   "base": "/weɪt/",
+   "past": "/ˈweɪtɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We waited for the ferry for almost an hour.",
+    "vi": "Chúng tôi chờ phà gần một tiếng."
+   },
+   {
+    "form": "perfect",
+    "en": "I've waited all year for this holiday.",
+    "vi": "Tôi đã chờ kỳ nghỉ này cả năm."
+   },
+   {
+    "form": "ing",
+    "en": "Sorry for keeping you waiting.",
+    "vi": "Xin lỗi đã để bạn phải chờ."
+   }
+  ],
+  "tip": "Wait for somebody/something (chờ ai/cái gì) và wait for somebody to do something. Can't wait to + V nghĩa là rất háo hức.",
+  "collocations": [
+   {
+    "en": "wait for a bus",
+    "vi": "chờ xe buýt"
+   },
+   {
+    "en": "wait in line",
+    "vi": "xếp hàng chờ"
+   },
+   {
+    "en": "can't wait to",
+    "vi": "rất mong được"
+   },
+   {
+    "en": "wait a minute",
+    "vi": "đợi một chút"
+   }
+  ],
+  "mistake": {
+   "wrong": "I'm waiting my sister outside the school.",
+   "right": "I'm waiting for my sister outside the school.",
+   "why": "Chờ ai cần giới từ for."
+  }
+ },
+ "walk": {
+  "ipa": {
+   "base": "/wɔːk/",
+   "past": "/wɔːkt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We walked along the beach in Quy Nhơn at sunrise.",
+    "vi": "Chúng tôi đi dạo dọc bãi biển Quy Nhơn lúc bình minh."
+   },
+   {
+    "form": "perfect",
+    "en": "Has anyone walked the dog today?",
+    "vi": "Hôm nay đã có ai dắt chó đi dạo chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Walking thirty minutes a day is good for your heart.",
+    "vi": "Đi bộ ba mươi phút mỗi ngày tốt cho tim."
+   }
+  ],
+  "tip": "Chữ l trong walk là âm câm /wɔːk/. Đi bộ đến đâu là walk to, đi bộ không dùng by foot mà là on foot.",
+  "collocations": [
+   {
+    "en": "walk the dog",
+    "vi": "dắt chó đi dạo"
+   },
+   {
+    "en": "walk to school",
+    "vi": "đi bộ đến trường"
+   },
+   {
+    "en": "go for a walk",
+    "vi": "đi dạo"
+   },
+   {
+    "en": "walk home",
+    "vi": "đi bộ về nhà"
+   }
+  ],
+  "mistake": {
+   "wrong": "I go to work by walk.",
+   "right": "I walk to work.",
+   "why": "Không nói by walk; dùng walk to work hoặc go to work on foot."
+  }
+ },
+ "want": {
+  "ipa": {
+   "base": "/wɒnt/",
+   "past": "/ˈwɒntɪd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "As a child, Long wanted to be a pilot.",
+    "vi": "Hồi nhỏ, Long muốn làm phi công."
+   },
+   {
+    "form": "perfect",
+    "en": "I have always wanted to see the rice terraces in Mù Cang Chải.",
+    "vi": "Tôi luôn muốn được ngắm ruộng bậc thang ở Mù Cang Chải."
+   },
+   {
+    "form": "ing",
+    "en": "Wanting a quiet evening, she switched off her phone.",
+    "vi": "Muốn có một buổi tối yên tĩnh, cô ấy tắt điện thoại."
+   }
+  ],
+  "tip": "Want to + V và want somebody to + V. Không dùng want that + mệnh đề. Trong hội thoại thân mật, want to thường nói nhanh thành wanna.",
+  "collocations": [
+   {
+    "en": "want to know",
+    "vi": "muốn biết"
+   },
+   {
+    "en": "want somebody to help",
+    "vi": "muốn ai giúp"
+   },
+   {
+    "en": "really want",
+    "vi": "rất muốn"
+   },
+   {
+    "en": "wanted poster",
+    "vi": "áp phích truy nã"
+   }
+  ],
+  "mistake": {
+   "wrong": "My parents want that I study medicine.",
+   "right": "My parents want me to study medicine.",
+   "why": "Want không đi với mệnh đề that; dùng want + người + to V."
+  }
+ },
+ "warn": {
+  "ipa": {
+   "base": "/wɔːn/",
+   "past": "/wɔːnd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The guide warned us about pickpockets in the market.",
+    "vi": "Hướng dẫn viên cảnh báo chúng tôi về móc túi ở chợ."
+   },
+   {
+    "form": "perfect",
+    "en": "Residents have been warned to stay indoors during the storm.",
+    "vi": "Người dân đã được cảnh báo ở trong nhà khi có bão."
+   },
+   {
+    "form": "ing",
+    "en": "A sign is warning drivers of falling rocks.",
+    "vi": "Một biển báo đang cảnh báo tài xế về đá lở."
+   }
+  ],
+  "tip": "Warn somebody about/of something, warn somebody (not) to do something. Chữ r trong warn không phát âm trong giọng Anh-Anh: /wɔːn/, đọc giống worn.",
+  "collocations": [
+   {
+    "en": "warn somebody about",
+    "vi": "cảnh báo ai về"
+   },
+   {
+    "en": "warn not to",
+    "vi": "dặn không được"
+   },
+   {
+    "en": "be warned",
+    "vi": "được cảnh báo"
+   },
+   {
+    "en": "warning sign",
+    "vi": "biển cảnh báo"
+   }
+  ],
+  "mistake": {
+   "wrong": "The doctor warned him don't drink alcohol.",
+   "right": "The doctor warned him not to drink alcohol.",
+   "why": "Cảnh báo ai đừng làm gì dùng warn somebody not to + V."
+  }
+ },
+ "wash": {
+  "ipa": {
+   "base": "/wɒʃ/",
+   "past": "/wɒʃt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "I washed the dishes while Tú cleaned the table.",
+    "vi": "Tôi rửa bát trong lúc Tú lau bàn."
+   },
+   {
+    "form": "perfect",
+    "en": "Has the school uniform been washed for Monday?",
+    "vi": "Đồng phục đi học đã được giặt cho thứ Hai chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Washing your hands often helps prevent flu.",
+    "vi": "Rửa tay thường xuyên giúp phòng cúm."
+   }
+  ],
+  "tip": "Wash dùng cho cả rửa và giặt (wash your face, wash clothes). Wash up (Anh-Anh) là rửa bát; do the washing là giặt đồ.",
+  "collocations": [
+   {
+    "en": "wash your hands",
+    "vi": "rửa tay"
+   },
+   {
+    "en": "wash the dishes",
+    "vi": "rửa bát"
+   },
+   {
+    "en": "wash clothes",
+    "vi": "giặt quần áo"
+   },
+   {
+    "en": "washing machine",
+    "vi": "máy giặt"
+   }
+  ],
+  "mistake": {
+   "wrong": "I need to wash my hair by shampoo.",
+   "right": "I need to wash my hair with shampoo.",
+   "why": "Dùng dụng cụ, chất gì để làm thì đi với with, không dùng by."
+  }
+ },
+ "watch": {
+  "ipa": {
+   "base": "/wɒtʃ/",
+   "past": "/wɒtʃt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "We watched the fireworks from the rooftop on New Year's Eve.",
+    "vi": "Đêm giao thừa chúng tôi xem pháo hoa từ sân thượng."
+   },
+   {
+    "form": "perfect",
+    "en": "I have watched this cartoon at least ten times.",
+    "vi": "Tôi đã xem bộ phim hoạt hình này ít nhất mười lần."
+   },
+   {
+    "form": "ing",
+    "en": "Someone is watching us from across the street.",
+    "vi": "Có ai đó đang theo dõi chúng ta từ bên kia đường."
+   }
+  ],
+  "tip": "Watch là xem có chủ đích, thứ đang chuyển động (watch TV, watch a match); see là nhìn thấy nói chung, và đi xem phim ở rạp thường nói see a film.",
+  "collocations": [
+   {
+    "en": "watch TV",
+    "vi": "xem ti vi"
+   },
+   {
+    "en": "watch a match",
+    "vi": "xem trận đấu"
+   },
+   {
+    "en": "watch out",
+    "vi": "coi chừng"
+   },
+   {
+    "en": "watch your step",
+    "vi": "cẩn thận bước chân"
+   }
+  ],
+  "mistake": {
+   "wrong": "I watched him to cross the road.",
+   "right": "I watched him cross the road.",
+   "why": "Watch + tân ngữ + V nguyên mẫu không to (hoặc V-ing)."
+  }
+ },
+ "wave": {
+  "ipa": {
+   "base": "/weɪv/",
+   "past": "/weɪvd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "The little girl waved goodbye from the train window.",
+    "vi": "Cô bé vẫy tay chào tạm biệt từ cửa sổ tàu."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you waved to Grandpa on the video call?",
+    "vi": "Con đã vẫy tay chào ông qua cuộc gọi video chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "Fans were waving flags all along the street.",
+    "vi": "Người hâm mộ vẫy cờ khắp con phố."
+   }
+  ],
+  "tip": "Wave at/to somebody là vẫy tay với ai; wave goodbye là vẫy tay chào tạm biệt. Danh từ wave còn là con sóng.",
+  "collocations": [
+   {
+    "en": "wave goodbye",
+    "vi": "vẫy tay tạm biệt"
+   },
+   {
+    "en": "wave a flag",
+    "vi": "vẫy cờ"
+   },
+   {
+    "en": "wave at somebody",
+    "vi": "vẫy tay với ai"
+   },
+   {
+    "en": "wave down a taxi",
+    "vi": "vẫy taxi"
+   }
+  ],
+  "mistake": {
+   "wrong": "She waved her hand with me.",
+   "right": "She waved at me.",
+   "why": "Vẫy tay với ai dùng wave at/to; không cần nói her hand và không dùng with."
+  }
+ },
+ "wish": {
+  "ipa": {
+   "base": "/wɪʃ/",
+   "past": "/wɪʃt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Everyone wished Mrs Hạnh a happy retirement.",
+    "vi": "Mọi người chúc cô Hạnh nghỉ hưu vui vẻ."
+   },
+   {
+    "form": "perfect",
+    "en": "I have often wished I could speak French.",
+    "vi": "Tôi thường ước mình nói được tiếng Pháp."
+   },
+   {
+    "form": "ing",
+    "en": "We're wishing you a speedy recovery.",
+    "vi": "Chúng tôi chúc bạn mau bình phục."
+   }
+  ],
+  "tip": "Wish + mệnh đề lùi thì để nói điều trái thực tế (I wish I were taller). Wish somebody something là chúc ai điều gì (wish you luck).",
+  "collocations": [
+   {
+    "en": "wish somebody luck",
+    "vi": "chúc ai may mắn"
+   },
+   {
+    "en": "make a wish",
+    "vi": "ước một điều"
+   },
+   {
+    "en": "best wishes",
+    "vi": "những lời chúc tốt đẹp"
+   },
+   {
+    "en": "wish for",
+    "vi": "mong ước điều gì"
+   }
+  ],
+  "mistake": {
+   "wrong": "I wish I can fly.",
+   "right": "I wish I could fly.",
+   "why": "Câu ước trái với hiện tại phải lùi thì: can thành could."
+  }
+ },
+ "wonder": {
+  "ipa": {
+   "base": "/ˈwʌndə(r)/",
+   "past": "/ˈwʌndəd/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "I wondered why the shop was closed on a Tuesday.",
+    "vi": "Tôi thắc mắc sao cửa hàng lại đóng vào thứ Ba."
+   },
+   {
+    "form": "perfect",
+    "en": "Have you ever wondered how bees make honey?",
+    "vi": "Bạn đã bao giờ tự hỏi ong làm mật thế nào chưa?"
+   },
+   {
+    "form": "ing",
+    "en": "I was wondering if you could lend me your notes.",
+    "vi": "Không biết bạn có thể cho mình mượn vở ghi không."
+   }
+  ],
+  "tip": "Wonder + từ để hỏi/if + mệnh đề ở trật tự câu khẳng định. I was wondering if... là cách đề nghị rất lịch sự. No wonder nghĩa là chẳng trách.",
+  "collocations": [
+   {
+    "en": "wonder why",
+    "vi": "tự hỏi tại sao"
+   },
+   {
+    "en": "wonder if",
+    "vi": "không biết liệu"
+   },
+   {
+    "en": "no wonder",
+    "vi": "chẳng trách"
+   },
+   {
+    "en": "wonder aloud",
+    "vi": "nói thành tiếng điều mình thắc mắc"
+   }
+  ],
+  "mistake": {
+   "wrong": "I wonder where is the post office.",
+   "right": "I wonder where the post office is.",
+   "why": "Sau wonder là câu hỏi gián tiếp, không đảo động từ lên trước chủ ngữ."
+  }
+ },
+ "work": {
+  "ipa": {
+   "base": "/wɜːk/",
+   "past": "/wɜːkt/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Trung worked as a tour guide in Hội An for two years.",
+    "vi": "Trung làm hướng dẫn viên ở Hội An hai năm."
+   },
+   {
+    "form": "perfect",
+    "en": "The lift hasn't worked since last Friday.",
+    "vi": "Thang máy không chạy từ thứ Sáu tuần trước."
+   },
+   {
+    "form": "ing",
+    "en": "Working from home saves me two hours of traffic.",
+    "vi": "Làm việc tại nhà giúp tôi tránh hai tiếng kẹt xe."
+   }
+  ],
+  "tip": "Work as + nghề nghiệp, work for + công ty, work on + dự án. Với máy móc, work nghĩa là hoạt động: My phone doesn't work.",
+  "collocations": [
+   {
+    "en": "work hard",
+    "vi": "làm việc chăm chỉ"
+   },
+   {
+    "en": "work overtime",
+    "vi": "làm thêm giờ"
+   },
+   {
+    "en": "work out",
+    "vi": "tập thể dục; tìm ra"
+   },
+   {
+    "en": "work from home",
+    "vi": "làm việc tại nhà"
+   }
+  ],
+  "mistake": {
+   "wrong": "My mother works like a nurse.",
+   "right": "My mother works as a nurse.",
+   "why": "Nói nghề nghiệp dùng work as; work like nghĩa là làm việc giống như."
+  }
+ },
+ "worry": {
+  "ipa": {
+   "base": "/ˈwʌri/",
+   "past": "/ˈwʌrid/"
+  },
+  "examples": [
+   {
+    "form": "past",
+    "en": "Mum worried when I didn't answer my phone.",
+    "vi": "Mẹ lo lắng khi tôi không nghe máy."
+   },
+   {
+    "form": "perfect",
+    "en": "I have been worried about my grandfather's health.",
+    "vi": "Tôi đã lo cho sức khỏe của ông."
+   },
+   {
+    "form": "ing",
+    "en": "Stop worrying; everything will be fine.",
+    "vi": "Đừng lo nữa, mọi chuyện sẽ ổn thôi."
+   }
+  ],
+  "tip": "Worry about somebody/something. Be worried nhấn trạng thái lo, còn worrying là tính từ mô tả điều gây lo lắng (worrying news).",
+  "collocations": [
+   {
+    "en": "worry about money",
+    "vi": "lo về tiền bạc"
+   },
+   {
+    "en": "don't worry",
+    "vi": "đừng lo"
+   },
+   {
+    "en": "worried sick",
+    "vi": "lo phát ốm"
+   },
+   {
+    "en": "nothing to worry about",
+    "vi": "không có gì phải lo"
+   }
+  ],
+  "mistake": {
+   "wrong": "Don't worry for me, I'm OK.",
+   "right": "Don't worry about me, I'm OK.",
+   "why": "Lo lắng cho ai dùng worry about, không dùng for."
+  }
+ }
+}

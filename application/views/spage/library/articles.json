@@ -1,228 +1,228 @@
 {
   "/bai-viet": [
     {
-      "path": "/bai-viet/cau-dieu-kien-loai-1",
-      "title": "Câu điều kiện loại 1: nói về chuyện có thể xảy ra thật",
-      "description": "Dùng câu điều kiện loại 1 để dự đoán, hứa hẹn, cảnh báo và mặc cả. Có công thức, các biến thể với can, unless, câu mệnh lệnh, lỗi hay gặp và bài dịch.",
+      "path": "/bai-viet/cach-dung-gioi-tu-in-on-at-chi-thoi-gian",
+      "title": "In, on, at chỉ thời gian: hẹn giờ, hẹn ngày không lo sai",
+      "description": "Chọn in, on, at chỉ thời gian bằng hình ảnh đồng hồ, tờ lịch và cuốn lịch. Có các trường hợp đặc biệt, khi nào không dùng giới từ, lỗi hay gặp và bài tập.",
       "published": "2026-12-18T07:30:00+00:00",
       "category": "ngu-phap",
-      "level": "A2",
+      "level": "A1",
       "minutes": 5
-    },
-    {
-      "path": "/bai-viet/cach-tu-hoc-giao-tiep-tieng-anh-tai-nha",
-      "title": "Luyện nói tiếng Anh một mình ở nhà: 6 cách không cần bạn tập cùng",
-      "description": "Sáu cách tự luyện nói tiếng Anh ở nhà khi không có ai nói cùng, kèm câu mẫu cho từng cách, một tuần luyện mẫu và các lỗi khiến việc tự học dễ bỏ dở.",
-      "published": "2026-12-17T00:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/phan-biet-cac-trang-tu-chi-tan-suat",
-      "title": "Always, often hay never: nói “bao lâu một lần” cho tự nhiên",
-      "description": "Xếp always, usually, often, sometimes, never theo mức độ, đặt đúng chỗ trong câu, hỏi và trả lời với How often, kèm bài dịch nhỏ có đáp án.",
-      "published": "2026-12-16T04:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-du-lich-va-san-bay",
-      "title": "Từ vựng tiếng Anh cho chuyến bay đầu tiên, từ quầy check-in đến khách sạn",
-      "description": "Học từ vựng du lịch theo đúng thứ tự một chuyến đi: làm thủ tục, qua an ninh, lên máy bay, nhập cảnh, nhận phòng, kèm câu mẫu, lỗi hay gặp và bài dịch.",
-      "published": "2026-12-14T21:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/cach-dung-mao-tu-a-an-the",
-      "title": "A, an hay the? Ba câu hỏi nhỏ giúp bạn chọn đúng mạo từ",
-      "description": "Chọn a, an, the hay không dùng mạo từ bằng ba câu hỏi đơn giản, nghe âm để chọn a hoặc an, tránh lỗi quen tay của người Việt và làm quiz có đáp án.",
-      "published": "2026-12-14T01:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 7
-    },
-    {
-      "path": "/bai-viet/cach-viet-email-tieng-anh-thuong-mai-co-ban",
-      "title": "Email tiếng Anh công việc cho người mới: bố cục, câu mẫu và lỗi hay gặp",
-      "description": "Mổ xẻ một email hỏi báo giá thật ngắn để nắm bố cục email công việc, học câu mẫu cho từng phần, cách viết lịch sự mà không cứng nhắc và tránh lỗi người Việt hay mắc.",
-      "published": "2026-12-13T05:30:00+00:00",
-      "category": "viet",
-      "level": "B1",
-      "minutes": 8
-    },
-    {
-      "path": "/bai-viet/phan-biet-sit-seat-va-set",
-      "title": "Sit, seat và set: tự ngồi, xếp chỗ cho ai và đặt thứ gì xuống",
-      "description": "Phân biệt sit, seat và set qua một buổi tiệc cưới: từ loại, có cần tân ngữ hay không, dạng quá khứ, các cụm hay dùng, lỗi phổ biến và bài tập có đáp án.",
-      "published": "2026-12-11T22:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "B1",
-      "minutes": 6
     },
     {
       "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-ky-nghi-he",
       "title": "Đoạn văn tiếng Anh về kỳ nghỉ hè: kể chuyến đi bằng quá khứ đơn",
       "description": "Đọc một đoạn văn mẫu về chuyến đi biển, tách dàn ý 5 bước, học động từ quá khứ và cụm từ kể chuyện để tự viết đoạn văn về kỳ nghỉ hè của bạn.",
-      "published": "2026-12-11T02:30:00+00:00",
+      "published": "2026-12-17T00:30:00+00:00",
       "category": "viet",
       "level": "A2",
       "minutes": 8
     },
     {
-      "path": "/bai-viet/phan-biet-borrow-va-lend",
-      "title": "Borrow và lend: ai đưa, ai nhận khi “mượn” và “cho mượn”",
-      "description": "Phân biệt borrow và lend bằng hướng của món đồ, nắm cấu trúc với from và to, cách hỏi mượn lịch sự, các từ dễ lẫn như use, rent và bài tập có đáp án.",
-      "published": "2026-12-10T06:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
       "path": "/bai-viet/cach-phan-biet-this-that-these-those",
       "title": "This, that, these, those: chỉ đồ vật gần, xa, một hay nhiều",
       "description": "Dùng đúng this, that, these, those khi chỉ đồ vật, giới thiệu người, nghe điện thoại và nói về thời gian, kèm lỗi hay gặp và bài tập có đáp án.",
-      "published": "2026-12-08T23:30:00+00:00",
+      "published": "2026-12-16T04:30:00+00:00",
       "category": "ngu-phap",
       "level": "A1",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/cach-dung-used-to-be-used-to-get-used-to",
-      "title": "Used to, be used to, get used to: đã từng, đã quen và đang quen dần",
-      "description": "Phân biệt used to, be used to và get used to qua câu chuyện chuyển nhà: thói quen cũ, điều đã quen, quá trình làm quen. Có bảng, lỗi hay gặp và bài dịch.",
-      "published": "2026-12-08T03:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "B1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-o-san-bay",
-      "title": "Bay chuyến quốc tế đầu tiên: tiếng Anh từ quầy check-in tới băng chuyền",
-      "description": "Đi theo đúng hành trình một chuyến bay: câu nhân viên hay hỏi, câu bạn cần đáp ở check-in, an ninh, nhập cảnh, trên máy bay và khi mất hành lý.",
-      "published": "2026-12-07T07:30:00+00:00",
+      "path": "/bai-viet/luyen-nghe-tieng-anh-moi-ngay-15-phut-lam-gi-de-tien-bo",
+      "title": "15 phút nghe tiếng Anh mỗi ngày: chia nhỏ thế nào cho có tác dụng",
+      "description": "Một cách chia 15 phút nghe tiếng Anh thành 4 chặng rõ ràng, lịch 7 ngày luân phiên, tiêu chí chọn bài nghe vừa sức và các lỗi khiến nghe mãi không lên.",
+      "published": "2026-12-14T21:30:00+00:00",
       "category": "giao-tiep",
       "level": "A2",
-      "minutes": 8
-    },
-    {
-      "path": "/bai-viet/phan-biet-cau-truc-prefer-would-rather-va-would-prefer",
-      "title": "Prefer, would prefer và would rather: ba cách nói “thích hơn”",
-      "description": "Phân biệt prefer, would prefer và would rather qua tình huống chọn món: đi với to V hay V nguyên mẫu, dùng than hay to, và cách nói muốn người khác làm gì.",
-      "published": "2026-12-06T00:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "B1",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/bang-chu-cai-tieng-anh",
-      "title": "Đọc 26 chữ cái tiếng Anh theo nhóm âm, đánh vần tên mình không vấp",
-      "description": "Đọc đúng 26 chữ cái tiếng Anh bằng cách chia theo nhóm âm giống nhau, kèm phiên âm, các cặp chữ hay nhầm, mẫu câu đánh vần qua điện thoại và bài luyện.",
-      "published": "2026-12-05T04:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-do-dung-hoc-tap",
-      "title": "Đồ dùng học tập tiếng Anh: soạn cặp cùng bé, học luôn tên từng món",
-      "description": "Học tên bút, thước, tẩy, kéo, vở bằng tiếng Anh qua cảnh soạn cặp tối trước ngày đi học, kèm câu nói trong lớp, hội thoại ngắn và trò chơi nhỏ.",
-      "published": "2026-12-03T21:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/cach-doc-ngay-thang-nam-va-so-dem-trong-tieng-anh",
-      "title": "Nói ngày sinh nhật bằng tiếng Anh: thứ, ngày, tháng, năm",
-      "description": "Nói và viết ngày tháng năm bằng tiếng Anh qua câu hỏi sinh nhật: số thứ tự, tên thứ và tháng, cách đọc năm, giới từ on/in, kèm bài luyện có đáp án.",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/phan-biet-cau-truc-so-sanh-cang-cang-trong-tieng-anh",
-      "title": "“Càng… càng…” trong tiếng Anh: so sánh kép nói sao cho tự nhiên",
-      "description": "Nói “càng… càng…” bằng tiếng Anh với tính từ, trạng từ, danh từ và động từ, phân biệt với “ngày càng”, tránh lỗi trật tự từ và làm quiz có đáp án.",
-      "published": "2026-12-02T05:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "B1",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-dong-vat-bien",
-      "title": "Động vật biển tiếng Anh: một ngày dạo thủy cung và chợ hải sản",
-      "description": "Gọi tên cá mập, cá heo, sứa, bạch tuộc, cua, tôm bằng tiếng Anh qua chuyến đi thủy cung, kèm phát âm, cách nói số nhiều, hội thoại và câu đố.",
-      "published": "2026-11-30T22:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/phan-biet-see-look-va-watch",
-      "title": "See, look hay watch: ba kiểu “nhìn” trong tiếng Anh",
-      "description": "Phân biệt see, look và watch qua một buổi tối xem bóng đá: nhìn thấy, nhìn vào hay theo dõi, khi nào cần at, các nghĩa mở rộng và quiz có đáp án.",
-      "published": "2026-11-30T02:30:00+00:00",
+      "path": "/bai-viet/phan-biet-listen-va-hear-chuan-xac",
+      "title": "Listen hay hear: “nghe thấy” khác “lắng nghe” thế nào",
+      "description": "Phân biệt listen và hear qua chuyện thường ngày: nghe có chủ ý hay tự lọt vào tai, khi nào cần to, các cụm hay dùng, lỗi hay gặp và quiz có đáp án.",
+      "published": "2026-12-14T01:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/phan-biet-make-va-do",
-      "title": "Make hay do: khi nào “làm ra”, khi nào “làm việc”",
-      "description": "Phân biệt make và do theo một nguyên tắc dễ nhớ: tạo ra cái mới hay thực hiện một việc. Kèm cụm từ theo tình huống, cặp dễ nhầm, lỗi hay gặp và bài dịch.",
-      "published": "2026-11-29T06:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-mon-hoc-o-truong",
-      "title": "Các môn học bằng tiếng Anh: đọc thời khóa biểu cho bạn nước ngoài nghe",
-      "description": "Gọi tên Toán, Ngữ văn, Vật lý, Thể dục, Tin học bằng tiếng Anh qua một thời khóa biểu thật, kèm câu nói về môn yêu thích, hội thoại mẫu và trò chơi đoán môn.",
-      "published": "2026-11-27T23:30:00+00:00",
+      "path": "/bai-viet/hoc-tu-vung-tieng-anh-bang-so-do-tu-duy",
+      "title": "Vẽ sơ đồ tư duy để học từ vựng: thử ngay với chủ đề nhà bếp",
+      "description": "Cách dùng sơ đồ tư duy để nhớ từ vựng tiếng Anh theo cụm: vẽ từng bước với chủ đề nhà bếp, tránh lỗi hay gặp, kế hoạch một tuần và câu hỏi thường gặp.",
+      "published": "2026-12-13T05:30:00+00:00",
       "category": "tu-vung",
-      "level": "A1",
+      "level": "A2",
       "minutes": 5
     },
     {
       "path": "/bai-viet/cach-dung-too-va-enough",
       "title": "Too và enough: nói “quá” và “đủ” sao cho đúng",
       "description": "Hiểu too và enough qua tình huống quen thuộc: vị trí trong câu, cách nối với to V và for somebody, đổi câu qua lại và mini quiz có đáp án.",
-      "published": "2026-11-27T03:30:00+00:00",
+      "published": "2026-12-11T22:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
       "minutes": 4
     },
     {
-      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-hoi-duong",
-      "title": "Lạc giữa phố lạ: hỏi đường và chỉ đường bằng tiếng Anh cho trôi chảy",
-      "description": "Cách bắt chuyện với người lạ, nghe hiểu lời chỉ đường, kiểm tra lại cho chắc và tự chỉ đường cho khách nước ngoài ở phố cổ. Có hội thoại và bài tập.",
-      "published": "2026-11-26T07:30:00+00:00",
+      "path": "/bai-viet/cach-gioi-thieu-ban-than-bang-tieng-anh",
+      "title": "Giới thiệu bản thân bằng tiếng Anh: mẫu ngắn, phỏng vấn",
+      "description": "Giới thiệu bản thân bằng tiếng Anh: nói tên, tuổi, nơi ở, việc học hoặc công việc, sở thích. Mẫu cho lớp 6, phỏng vấn, CV, câu lạc bộ, có dịch.",
+      "published": "2026-12-11T02:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 13
+    },
+    {
+      "path": "/bai-viet/cach-tu-hoc-giao-tiep-tieng-anh-tai-nha",
+      "title": "Luyện nói tiếng Anh một mình ở nhà: 6 cách không cần bạn tập cùng",
+      "description": "Sáu cách tự luyện nói tiếng Anh ở nhà khi không có ai nói cùng, kèm câu mẫu cho từng cách, một tuần luyện mẫu và các lỗi khiến việc tự học dễ bỏ dở.",
+      "published": "2026-12-10T06:30:00+00:00",
       "category": "giao-tiep",
       "level": "A2",
       "minutes": 6
     },
     {
-      "path": "/bai-viet/cach-hoc-cac-thi-trong-tieng-anh-khong-bi-roi",
-      "title": "Học các thì tiếng Anh bằng hai câu hỏi, không cần thuộc 12 công thức",
-      "description": "Hiểu các thì tiếng Anh bằng hai câu hỏi: chuyện xảy ra lúc nào và đang ở trạng thái gì. Có bảng tóm tắt, lộ trình học, lỗi hay gặp và bài tập.",
-      "published": "2026-11-25T00:30:00+00:00",
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-mon-an-viet-nam",
+      "title": "Kể về món Việt bằng tiếng Anh: gọi tên, tả vị và mời bạn ăn thử",
+      "description": "Cách gọi tên món ăn Việt bằng tiếng Anh, tả nguyên liệu và hương vị, giới thiệu món cho bạn nước ngoài bằng mẫu câu đơn giản, kèm lỗi hay gặp và bài dịch.",
+      "published": "2026-12-08T23:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A1",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/phan-biet-remember-va-remind",
+      "title": "Remember hay remind: tự mình nhớ hay nhắc người khác nhớ",
+      "description": "Phân biệt remember và remind qua ví dụ đời thường: ai là người nhớ, cấu trúc remind sb to V, remind sb of, remember to V và remember V-ing, kèm bài tập.",
+      "published": "2026-12-08T03:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "B1",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/phan-biet-so-sanh-hon-va-so-sanh-nhat-trong-tieng-anh",
+      "title": "So sánh hơn và so sánh nhất: từ “cao hơn” đến “cao nhất nhà”",
+      "description": "Biết khi nào dùng so sánh hơn, khi nào dùng so sánh nhất, cách thêm -er, -est hay more, most, các dạng bất quy tắc, lỗi hay gặp và bài tập có đáp án.",
+      "published": "2026-12-07T07:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/phan-biet-cau-truc-too-so-such-va-as",
+      "title": "Too, so, such và as: bốn cách nói “quá”, “đến nỗi” và “bằng”",
+      "description": "Đặt too, so, such và as cạnh nhau trong cùng một tình huống để thấy khác biệt, nắm vị trí trong câu, cách viết lại câu và làm quiz có đáp án.",
+      "published": "2026-12-06T00:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "B1",
       "minutes": 7
+    },
+    {
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-mon-the-thao",
+      "title": "Tên các môn thể thao bằng tiếng Anh và cách nói “chơi” cho đúng",
+      "description": "Gọi tên các môn thể thao quen thuộc bằng tiếng Anh, biết khi nào dùng play, go hay do, kèm dụng cụ, địa điểm, hội thoại mẫu và bài dịch có đáp án.",
+      "published": "2026-12-05T04:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A1",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-du-lich-va-san-bay",
+      "title": "Từ vựng tiếng Anh cho chuyến bay đầu tiên, từ quầy check-in đến khách sạn",
+      "description": "Học từ vựng du lịch theo đúng thứ tự một chuyến đi: làm thủ tục, qua an ninh, lên máy bay, nhập cảnh, nhận phòng, kèm câu mẫu, lỗi hay gặp và bài dịch.",
+      "published": "2026-12-03T21:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A2",
+      "minutes": 5
     },
     {
       "path": "/bai-viet/phan-biet-say-tell-speak-talk",
       "title": "Say, tell, speak, talk: bốn cách “nói” và lúc nào dùng cách nào",
       "description": "Phân biệt say, tell, speak và talk qua một buổi họp phụ huynh: ai đi sau động từ, các cụm cố định như tell a lie, speak English và bài tập có đáp án.",
-      "published": "2026-11-24T04:30:00+00:00",
+      "published": "2026-12-03T01:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/phan-biet-few-a-few-little-va-a-little",
+      "title": "Few, a few, little, a little: chỉ khác một chữ “a” mà đổi cả ý",
+      "description": "Hiểu few, a few, little, a little qua hai câu hỏi: đếm được hay không, người nói thấy đủ hay thiếu. Có bảng tóm tắt, cụm hay gặp, lỗi sai và bài tập.",
+      "published": "2026-12-02T05:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/hoc-tieng-anh-tu-con-so-0-lo-trinh-3-thang",
+      "title": "Mất gốc tiếng Anh: kế hoạch 12 tuần đầu, mỗi ngày 30 phút",
+      "description": "Kế hoạch 12 tuần cho người học lại tiếng Anh từ đầu: mỗi giai đoạn học gì, cuối giai đoạn làm được gì, một buổi 30 phút trông ra sao và lỗi hay gặp.",
+      "published": "2026-11-30T22:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A1",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/meo-vuot-qua-noi-so-noi-tieng-anh",
+      "title": "Sợ nói tiếng Anh? Bắt đầu từ những câu thật nhỏ, nói từng chút một",
+      "description": "Hiểu vì sao bạn “đứng hình” khi phải nói tiếng Anh, học các câu giúp câu giờ và làm theo kế hoạch 4 tuần để mở miệng nói tự nhiên hơn.",
+      "published": "2026-11-30T02:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/cach-hoc-tu-vung-tieng-anh-nho-lau-bang-on-tap-ngat-quang",
+      "title": "Học xong là quên? Ôn từ vựng giãn cách để nhớ được nhiều tháng",
+      "description": "Vì sao học dồn một lần lại nhanh quên, cách ôn từ vựng tiếng Anh theo lịch giãn cách 1, 3, 7, 14, 30 ngày, kèm checklist hằng ngày và bài luyện dịch.",
+      "published": "2026-11-29T06:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A2",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-do-dung-hoc-tap",
+      "title": "Đồ dùng học tập tiếng Anh: soạn cặp cùng bé, học luôn tên từng món",
+      "description": "Học tên bút, thước, tẩy, kéo, vở bằng tiếng Anh qua cảnh soạn cặp tối trước ngày đi học, kèm câu nói trong lớp, hội thoại ngắn và trò chơi nhỏ.",
+      "published": "2026-11-27T23:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A1",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/phan-biet-many-much-a-lot-of-va-lots-of",
+      "title": "Many, much hay a lot of: nói “nhiều” mà không lo sai",
+      "description": "Chọn many, much, a lot of hay lots of theo danh từ đếm được và loại câu, hỏi với how many và how much, tránh lỗi quen thuộc và luyện với quiz có đáp án.",
+      "published": "2026-11-27T03:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/phan-biet-cau-truc-stop-to-v-va-stop-ving",
+      "title": "Stop doing hay stop to do: dừng việc gì hay dừng để làm gì",
+      "description": "Hiểu stop + V-ing và stop + to V qua tình huống đời thường, thêm stop somebody from doing, các bẫy hay gặp và bài dịch nhỏ có đáp án.",
+      "published": "2026-11-26T07:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "B1",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-hoi-duong",
+      "title": "Lạc giữa phố lạ: hỏi đường và chỉ đường bằng tiếng Anh cho trôi chảy",
+      "description": "Cách bắt chuyện với người lạ, nghe hiểu lời chỉ đường, kiểm tra lại cho chắc và tự chỉ đường cho khách nước ngoài ở phố cổ. Có hội thoại và bài tập.",
+      "published": "2026-11-25T00:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-bo-phan-tren-co-the",
+      "title": "Bộ phận cơ thể tiếng Anh: học theo bài tập thể dục buổi sáng",
+      "description": "Học tên các bộ phận cơ thể từ đầu đến chân qua bài khởi động buổi sáng: phiên âm, chữ câm, số nhiều bất quy tắc, câu nói khi bị đau và trò Simon says.",
+      "published": "2026-11-24T04:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A1",
       "minutes": 5
     },
     {
@@ -235,91 +235,145 @@
       "minutes": 5
     },
     {
-      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-di-kham-benh-tai-benh-vien",
-      "title": "Ốm khi ở nước ngoài: cách tả triệu chứng với bác sĩ bằng tiếng Anh",
-      "description": "Từ lúc gọi đặt lịch, khai thông tin ở quầy, tả cơn đau với bác sĩ tới lúc mua thuốc. Có câu hỏi bác sĩ hay dùng, hội thoại mẫu và bài nhập vai.",
+      "path": "/bai-viet/phan-biet-another-other-va-others",
+      "title": "Another, other, others, the other: chọn đúng “cái khác” trong một phút",
+      "description": "Phân biệt another, other, others, the other và the others bằng hai câu hỏi: số ít hay số nhiều, còn lại hết hay chưa. Có bảng, lỗi hay gặp và bài tập.",
       "published": "2026-11-22T01:30:00+00:00",
-      "category": "giao-tiep",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/phan-biet-cac-trang-tu-chi-tan-suat",
+      "title": "Always, often hay never: nói “bao lâu một lần” cho tự nhiên",
+      "description": "Xếp always, usually, often, sometimes, never theo mức độ, đặt đúng chỗ trong câu, hỏi và trả lời với How often, kèm bài dịch nhỏ có đáp án.",
+      "published": "2026-11-21T05:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/phan-biet-borrow-va-lend",
+      "title": "Borrow và lend: ai đưa, ai nhận khi “mượn” và “cho mượn”",
+      "description": "Phân biệt borrow và lend bằng hướng của món đồ, nắm cấu trúc với from và to, cách hỏi mượn lịch sự, các từ dễ lẫn như use, rent và bài tập có đáp án.",
+      "published": "2026-11-19T22:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/cach-dung-mao-tu-a-an-the",
+      "title": "A, an hay the? Ba câu hỏi nhỏ giúp bạn chọn đúng mạo từ",
+      "description": "Chọn a, an, the hay không dùng mạo từ bằng ba câu hỏi đơn giản, nghe âm để chọn a hoặc an, tránh lỗi quen tay của người Việt và làm quiz có đáp án.",
+      "published": "2026-11-19T02:30:00+00:00",
+      "category": "ngu-phap",
       "level": "A2",
       "minutes": 7
+    },
+    {
+      "path": "/bai-viet/cach-dung-used-to-be-used-to-get-used-to",
+      "title": "Used to, be used to, get used to: đã từng, đã quen và đang quen dần",
+      "description": "Phân biệt used to, be used to và get used to qua câu chuyện chuyển nhà: thói quen cũ, điều đã quen, quá trình làm quen. Có bảng, lỗi hay gặp và bài dịch.",
+      "published": "2026-11-18T06:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "B1",
+      "minutes": 5
     },
     {
       "path": "/bai-viet/cau-giao-tieng-anh-khi-di-mua-sam",
       "title": "Đi mua sắm bằng tiếng Anh: từ lúc bước vào đến khi đổi trả hàng",
       "description": "Câu tiếng Anh khi đi mua sắm theo từng bước: xem hàng, thử đồ, hỏi giá, trả tiền và đổi trả. Có câu cho cả khách lẫn người bán, hội thoại mẫu và bài nhập vai.",
-      "published": "2026-11-21T05:30:00+00:00",
+      "published": "2026-11-16T23:30:00+00:00",
       "category": "giao-tiep",
       "level": "A2",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-thoi-tiet",
-      "title": "Nói chuyện thời tiết bằng tiếng Anh: nắng, mưa, nồm và bão",
-      "description": "Từ vựng thời tiết tiếng Anh gắn với khí hậu Việt Nam: biến danh từ thành tính từ, hỏi và tả thời tiết, nói nhiệt độ, tránh lỗi hay gặp và bài dịch có đáp án.",
-      "published": "2026-11-19T22:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/phan-biet-it-takes-va-spend",
-      "title": "It takes hay spend: nói “mất bao lâu” và “bỏ ra bao nhiêu”",
-      "description": "Dùng it takes và spend cho đúng: ai làm chủ ngữ, đi với to V hay V-ing, hỏi How long, đổi câu qua lại giữa hai cấu trúc và tránh lỗi hay gặp.",
-      "published": "2026-11-19T02:30:00+00:00",
+      "path": "/bai-viet/phan-biet-see-look-va-watch",
+      "title": "See, look hay watch: ba kiểu “nhìn” trong tiếng Anh",
+      "description": "Phân biệt see, look và watch qua một buổi tối xem bóng đá: nhìn thấy, nhìn vào hay theo dõi, khi nào cần at, các nghĩa mở rộng và quiz có đáp án.",
+      "published": "2026-11-16T03:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-mon-the-thao",
-      "title": "Tên các môn thể thao bằng tiếng Anh và cách nói “chơi” cho đúng",
-      "description": "Gọi tên các môn thể thao quen thuộc bằng tiếng Anh, biết khi nào dùng play, go hay do, kèm dụng cụ, địa điểm, hội thoại mẫu và bài dịch có đáp án.",
-      "published": "2026-11-18T06:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/phan-biet-cau-truc-stop-to-v-va-stop-ving",
-      "title": "Stop doing hay stop to do: dừng việc gì hay dừng để làm gì",
-      "description": "Hiểu stop + V-ing và stop + to V qua tình huống đời thường, thêm stop somebody from doing, các bẫy hay gặp và bài dịch nhỏ có đáp án.",
-      "published": "2026-11-16T23:30:00+00:00",
+      "path": "/bai-viet/phan-biet-qua-khu-don-va-qua-khu-hoan-thanh",
+      "title": "Quá khứ đơn hay quá khứ hoàn thành: việc nào xảy ra trước?",
+      "description": "Phân biệt quá khứ đơn và quá khứ hoàn thành bằng trục thời gian, biết khi nào bắt buộc dùng had + V3, khi nào không cần, kèm lỗi hay gặp và bài tập.",
+      "published": "2026-11-15T07:30:00+00:00",
       "category": "ngu-phap",
       "level": "B1",
       "minutes": 6
     },
     {
-      "path": "/bai-viet/cach-doc-cac-so-lon-phan-so-va-so-thap-phan",
-      "title": "Đọc số lớn, phân số và số thập phân tiếng Anh không bị líu lưỡi",
-      "description": "Đọc trôi chảy giá tiền, dân số, phân số trong công thức nấu ăn và số thập phân như 37.5: quy tắc gọn trong một bảng, bẫy dấu chấm phẩy và bài luyện có đáp án.",
-      "published": "2026-11-16T03:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tong-hop-tu-vung-tieng-anh-ve-mau-sac",
-      "title": "Màu sắc trong tiếng Anh: từ màu cơ bản đến đậm, nhạt, pha trộn",
-      "description": "Gọi tên màu sắc bằng tiếng Anh, tách đúng “xanh dương” và “xanh lá”, tả màu đậm nhạt, đặt màu đúng chỗ trong câu và tự kiểm tra với bài dịch có đáp án.",
-      "published": "2026-11-15T07:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/meo-vuot-qua-noi-so-noi-tieng-anh",
-      "title": "Sợ nói tiếng Anh? Bắt đầu từ những câu thật nhỏ, nói từng chút một",
-      "description": "Hiểu vì sao bạn “đứng hình” khi phải nói tiếng Anh, học các câu giúp câu giờ và làm theo kế hoạch 4 tuần để mở miệng nói tự nhiên hơn.",
+      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-di-nha-hang",
+      "title": "Ăn nhà hàng bằng tiếng Anh: từ cuộc gọi đặt bàn tới lúc thanh toán",
+      "description": "Đặt bàn, gọi món, dặn không cay, báo món sai, xin hóa đơn và chia tiền. Câu cho cả thực khách lẫn phục vụ, kèm hội thoại và bài nhập vai.",
       "published": "2026-11-14T00:30:00+00:00",
       "category": "giao-tiep",
       "level": "A2",
       "minutes": 7
     },
     {
-      "path": "/bai-viet/phan-biet-listen-va-hear-chuan-xac",
-      "title": "Listen hay hear: “nghe thấy” khác “lắng nghe” thế nào",
-      "description": "Phân biệt listen và hear qua chuyện thường ngày: nghe có chủ ý hay tự lọt vào tai, khi nào cần to, các cụm hay dùng, lỗi hay gặp và quiz có đáp án.",
+      "path": "/bai-viet/phan-biet-cau-truc-so-sanh-cang-cang-trong-tieng-anh",
+      "title": "“Càng… càng…” trong tiếng Anh: so sánh kép nói sao cho tự nhiên",
+      "description": "Nói “càng… càng…” bằng tiếng Anh với tính từ, trạng từ, danh từ và động từ, phân biệt với “ngày càng”, tránh lỗi trật tự từ và làm quiz có đáp án.",
       "published": "2026-11-13T04:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "B1",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/cach-hoc-tu-vung-tieng-anh-qua-phim-anh",
+      "title": "Xem phim mà vẫn không nhớ từ nào? Cách biến mỗi tập phim thành bài học",
+      "description": "Kế hoạch học từ vựng qua phim cho người trình độ A2: chọn phim vừa sức, ba lượt xem một tập, ghi chép theo câu, lịch ôn một tuần và các lỗi cần tránh.",
+      "published": "2026-11-11T21:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/cach-viet-email-tieng-anh-thuong-mai-co-ban",
+      "title": "Email tiếng Anh công việc cho người mới: bố cục, câu mẫu và lỗi hay gặp",
+      "description": "Mổ xẻ một email hỏi báo giá thật ngắn để nắm bố cục email công việc, học câu mẫu cho từng phần, cách viết lịch sự mà không cứng nhắc và tránh lỗi người Việt hay mắc.",
+      "published": "2026-11-11T01:30:00+00:00",
+      "category": "viet",
+      "level": "B1",
+      "minutes": 8
+    },
+    {
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-bien-bao-giao-thong",
+      "title": "Biển báo giao thông tiếng Anh: nhìn màu và hình là đoán được nghĩa",
+      "description": "Đọc hiểu biển báo tiếng Anh theo màu và hình dạng: biển cấm, biển cảnh báo, biển hiệu lệnh, biển chỉ dẫn, khác biệt Anh và Mỹ, hội thoại khi đi xe và câu đố.",
+      "published": "2026-11-10T05:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/cach-giu-thoi-quen-hoc-tieng-anh-moi-ngay",
+      "title": "Học tiếng Anh mỗi ngày mà không bỏ ngang: kế hoạch 10 phút cho người bận",
+      "description": "Vì sao hứng khởi thứ Hai thường tắt vào thứ Năm, cách gắn tiếng Anh vào thói quen sẵn có, kế hoạch bốn tuần dạng checklist và cụm từ về sự kiên trì.",
+      "published": "2026-11-08T22:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/cach-doc-cac-so-lon-phan-so-va-so-thap-phan",
+      "title": "Đọc số lớn, phân số và số thập phân tiếng Anh không bị líu lưỡi",
+      "description": "Đọc trôi chảy giá tiền, dân số, phân số trong công thức nấu ăn và số thập phân như 37.5: quy tắc gọn trong một bảng, bẫy dấu chấm phẩy và bài luyện có đáp án.",
+      "published": "2026-11-08T02:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A2",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/phan-biet-by-va-with",
+      "title": "By hay with: “bằng cách nào” khác “bằng cái gì” ra sao",
+      "description": "Phân biệt by và with khi cùng dịch là “bằng”: phương tiện, cách làm, người thực hiện, dụng cụ, bộ phận cơ thể. Có bảng so sánh, lỗi sai và bài tập.",
+      "published": "2026-11-07T06:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
       "minutes": 5
@@ -328,223 +382,34 @@
       "path": "/bai-viet/cach-luyen-shadowing-cho-nguoi-moi-bat-dau",
       "title": "Shadowing cho người mới: nói đuổi theo băng qua 5 bước nhỏ",
       "description": "Cách luyện shadowing cho người mới: chọn đoạn nghe, đánh dấu nhấn và nối âm, nói theo có chữ rồi không chữ. Có đoạn mẫu, lịch 2 tuần và lỗi hay gặp.",
-      "published": "2026-11-11T21:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-uoc-mo-nghe-nghiep",
-      "title": "Viết đoạn văn tiếng Anh về nghề mơ ước: lý do, kế hoạch và đoạn mẫu",
-      "description": "Viết đoạn văn tiếng Anh về nghề mơ ước theo bốn câu hỏi: nghề gì, vì sao, công việc ra sao, bạn sẽ làm gì. Có hai đoạn mẫu, cụm từ, lỗi hay gặp và bài dịch.",
-      "published": "2026-11-11T01:30:00+00:00",
-      "category": "viet",
-      "level": "A2",
-      "minutes": 8
-    },
-    {
-      "path": "/bai-viet/phan-biet-by-va-with",
-      "title": "By hay with: “bằng cách nào” khác “bằng cái gì” ra sao",
-      "description": "Phân biệt by và with khi cùng dịch là “bằng”: phương tiện, cách làm, người thực hiện, dụng cụ, bộ phận cơ thể. Có bảng so sánh, lỗi sai và bài tập.",
-      "published": "2026-11-10T05:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-bo-phan-tren-co-the",
-      "title": "Bộ phận cơ thể tiếng Anh: học theo bài tập thể dục buổi sáng",
-      "description": "Học tên các bộ phận cơ thể từ đầu đến chân qua bài khởi động buổi sáng: phiên âm, chữ câm, số nhiều bất quy tắc, câu nói khi bị đau và trò Simon says.",
-      "published": "2026-11-08T22:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/phan-biet-so-sanh-hon-va-so-sanh-nhat-trong-tieng-anh",
-      "title": "So sánh hơn và so sánh nhất: từ “cao hơn” đến “cao nhất nhà”",
-      "description": "Biết khi nào dùng so sánh hơn, khi nào dùng so sánh nhất, cách thêm -er, -est hay more, most, các dạng bất quy tắc, lỗi hay gặp và bài tập có đáp án.",
-      "published": "2026-11-08T02:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/hoc-tu-vung-tieng-anh-bang-so-do-tu-duy",
-      "title": "Vẽ sơ đồ tư duy để học từ vựng: thử ngay với chủ đề nhà bếp",
-      "description": "Cách dùng sơ đồ tư duy để nhớ từ vựng tiếng Anh theo cụm: vẽ từng bước với chủ đề nhà bếp, tránh lỗi hay gặp, kế hoạch một tuần và câu hỏi thường gặp.",
-      "published": "2026-11-07T06:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-bien-bao-giao-thong",
-      "title": "Biển báo giao thông tiếng Anh: nhìn màu và hình là đoán được nghĩa",
-      "description": "Đọc hiểu biển báo tiếng Anh theo màu và hình dạng: biển cấm, biển cảnh báo, biển hiệu lệnh, biển chỉ dẫn, khác biệt Anh và Mỹ, hội thoại khi đi xe và câu đố.",
       "published": "2026-11-05T23:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/cach-hoc-tu-vung-tieng-anh-nho-lau-bang-on-tap-ngat-quang",
-      "title": "Học xong là quên? Ôn từ vựng giãn cách để nhớ được nhiều tháng",
-      "description": "Vì sao học dồn một lần lại nhanh quên, cách ôn từ vựng tiếng Anh theo lịch giãn cách 1, 3, 7, 14, 30 ngày, kèm checklist hằng ngày và bài luyện dịch.",
-      "published": "2026-11-05T03:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-so-thich-ca-nhan",
-      "title": "Viết về sở thích bằng tiếng Anh: đoạn mẫu, cụm từ và lỗi cần tránh",
-      "description": "Đọc đoạn mẫu về trồng cây ban công, học cách nói like/enjoy + V-ing, kể bạn bắt đầu thế nào và vì sao thích, rồi tự viết đoạn văn về sở thích của bạn.",
-      "published": "2026-11-04T07:30:00+00:00",
-      "category": "viet",
-      "level": "A2",
-      "minutes": 7
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-phong-trong-nha",
-      "title": "Các phòng trong nhà bằng tiếng Anh: dẫn bạn đi một vòng nhà ống",
-      "description": "Gọi tên phòng khách, bếp, phòng ngủ, ban công, sân thượng và đồ đạc từng phòng bằng tiếng Anh, kèm cách nói tầng, câu giới thiệu nhà và trò đoán phòng.",
-      "published": "2026-11-03T00:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/cach-gioi-thieu-ban-than-bang-tieng-anh",
-      "title": "Giới thiệu bản thân bằng tiếng Anh: ba phiên bản cho ba hoàn cảnh",
-      "description": "Ba cách giới thiệu bản thân bằng tiếng Anh: làm quen nhanh, trong lớp học và khi phỏng vấn. Có đoạn mẫu, cách đáp khi được hỏi lại, lỗi hay gặp và bài dịch.",
-      "published": "2026-11-02T04:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-mon-an-viet-nam",
-      "title": "Kể về món Việt bằng tiếng Anh: gọi tên, tả vị và mời bạn ăn thử",
-      "description": "Cách gọi tên món ăn Việt bằng tiếng Anh, tả nguyên liệu và hương vị, giới thiệu món cho bạn nước ngoài bằng mẫu câu đơn giản, kèm lỗi hay gặp và bài dịch.",
-      "published": "2026-10-31T21:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-gia-dinh",
-      "title": "Giới thiệu gia đình bằng tiếng Anh: từ bố mẹ đến cô dì chú bác",
-      "description": "Từ vựng tiếng Anh về gia đình qua một buổi họp mặt ngày Tết: người trong nhà, họ hàng, nhà chồng nhà vợ, cách xưng hô, lỗi hay gặp và bài dịch có đáp án.",
-      "published": "2026-10-31T01:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/cach-hoc-tu-vung-tieng-anh-qua-phim-anh",
-      "title": "Xem phim mà vẫn không nhớ từ nào? Cách biến mỗi tập phim thành bài học",
-      "description": "Kế hoạch học từ vựng qua phim cho người trình độ A2: chọn phim vừa sức, ba lượt xem một tập, ghi chép theo câu, lịch ôn một tuần và các lỗi cần tránh.",
-      "published": "2026-10-30T05:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/phan-biet-many-much-a-lot-of-va-lots-of",
-      "title": "Many, much hay a lot of: nói “nhiều” mà không lo sai",
-      "description": "Chọn many, much, a lot of hay lots of theo danh từ đếm được và loại câu, hỏi với how many và how much, tránh lỗi quen thuộc và luyện với quiz có đáp án.",
-      "published": "2026-10-28T22:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/luyen-nghe-tieng-anh-moi-ngay-15-phut-lam-gi-de-tien-bo",
-      "title": "15 phút nghe tiếng Anh mỗi ngày: chia nhỏ thế nào cho có tác dụng",
-      "description": "Một cách chia 15 phút nghe tiếng Anh thành 4 chặng rõ ràng, lịch 7 ngày luân phiên, tiêu chí chọn bài nghe vừa sức và các lỗi khiến nghe mãi không lên.",
-      "published": "2026-10-28T02:30:00+00:00",
       "category": "giao-tiep",
       "level": "A2",
       "minutes": 5
-    },
-    {
-      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-lam-viec-van-phong",
-      "title": "Một ngày ở công ty nước ngoài: tiếng Anh từ lúc vào ca tới lúc về",
-      "description": "Đi theo một ngày làm việc thật: chào đồng nghiệp, nhờ việc, họp, nhắn tin, xin về sớm. Kèm câu cho cả hai vai và các lỗi người Việt hay mắc.",
-      "published": "2026-10-27T06:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "B1",
-      "minutes": 7
-    },
-    {
-      "path": "/bai-viet/hoc-tieng-anh-tu-con-so-0-lo-trinh-3-thang",
-      "title": "Mất gốc tiếng Anh: kế hoạch 12 tuần đầu, mỗi ngày 30 phút",
-      "description": "Kế hoạch 12 tuần cho người học lại tiếng Anh từ đầu: mỗi giai đoạn học gì, cuối giai đoạn làm được gì, một buổi 30 phút trông ra sao và lỗi hay gặp.",
-      "published": "2026-10-25T23:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A1",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-gia-dinh",
-      "title": "Viết đoạn văn tiếng Anh về gia đình cho người mới bắt đầu",
-      "description": "Từ một đoạn văn mẫu 90 chữ, bạn học cách giới thiệu từng người trong nhà, dùng he/she và my/his/her đúng, tránh lỗi quen thuộc và tự viết bài của mình.",
-      "published": "2026-10-25T03:30:00+00:00",
-      "category": "viet",
-      "level": "A1",
-      "minutes": 7
-    },
-    {
-      "path": "/bai-viet/cach-giu-thoi-quen-hoc-tieng-anh-moi-ngay",
-      "title": "Học tiếng Anh mỗi ngày mà không bỏ ngang: kế hoạch 10 phút cho người bận",
-      "description": "Vì sao hứng khởi thứ Hai thường tắt vào thứ Năm, cách gắn tiếng Anh vào thói quen sẵn có, kế hoạch bốn tuần dạng checklist và cụm từ về sự kiên trì.",
-      "published": "2026-10-24T07:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/phan-biet-few-a-few-little-va-a-little",
-      "title": "Few, a few, little, a little: chỉ khác một chữ “a” mà đổi cả ý",
-      "description": "Hiểu few, a few, little, a little qua hai câu hỏi: đếm được hay không, người nói thấy đủ hay thiếu. Có bảng tóm tắt, cụm hay gặp, lỗi sai và bài tập.",
-      "published": "2026-10-23T00:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 6
     },
     {
       "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-di-xe-bus",
       "title": "Đi xe buýt, tàu điện ở nước ngoài: nói gì từ trạm chờ tới lúc xuống",
       "description": "Hỏi tuyến, mua vé, quẹt thẻ, hỏi trạm và đổi tuyến khi đi xe buýt hay tàu điện. Có câu cho cả hành khách lẫn tài xế, lỗi hay gặp và bài dịch.",
-      "published": "2026-10-22T04:30:00+00:00",
+      "published": "2026-11-05T03:30:00+00:00",
       "category": "giao-tiep",
       "level": "A2",
       "minutes": 6
     },
     {
-      "path": "/bai-viet/phan-biet-cau-truc-too-so-such-va-as",
-      "title": "Too, so, such và as: bốn cách nói “quá”, “đến nỗi” và “bằng”",
-      "description": "Đặt too, so, such và as cạnh nhau trong cùng một tình huống để thấy khác biệt, nắm vị trí trong câu, cách viết lại câu và làm quiz có đáp án.",
-      "published": "2026-10-20T21:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "B1",
-      "minutes": 7
-    },
-    {
-      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-di-nha-hang",
-      "title": "Ăn nhà hàng bằng tiếng Anh: từ cuộc gọi đặt bàn tới lúc thanh toán",
-      "description": "Đặt bàn, gọi món, dặn không cay, báo món sai, xin hóa đơn và chia tiền. Câu cho cả thực khách lẫn phục vụ, kèm hội thoại và bài nhập vai.",
-      "published": "2026-10-20T01:30:00+00:00",
+      "path": "/bai-viet/nhung-am-tieng-anh-nguoi-viet-hay-phat-am-sai-va-cach-sua",
+      "title": "Bốn nhóm âm người Việt hay đọc sai và cách tự sửa tại nhà",
+      "description": "Nhận ra lỗi bỏ âm cuối, đọc th thành t hay đ, lẫn s với sh, ship với sheep. Có cặp từ để luyện, bài nghe phân biệt và lịch luyện 10 phút mỗi ngày.",
+      "published": "2026-11-04T07:30:00+00:00",
       "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 7
+      "level": "A1",
+      "minutes": 5
     },
     {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-con-vat",
-      "title": "Tên con vật bằng tiếng Anh: một chuyến đi từ nhà ra biển",
-      "description": "Học tên các con vật quen thuộc bằng tiếng Anh theo hành trình trong nhà, ngoài đồng, trong rừng và dưới biển, kèm số nhiều đặc biệt, mẫu câu và bài dịch.",
-      "published": "2026-10-19T05:30:00+00:00",
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-thoi-tiet",
+      "title": "Nói chuyện thời tiết bằng tiếng Anh: nắng, mưa, nồm và bão",
+      "description": "Từ vựng thời tiết tiếng Anh gắn với khí hậu Việt Nam: biến danh từ thành tính từ, hỏi và tả thời tiết, nói nhiệt độ, tránh lỗi hay gặp và bài dịch có đáp án.",
+      "published": "2026-11-03T00:30:00+00:00",
       "category": "tu-vung",
       "level": "A1",
       "minutes": 5
@@ -553,44 +418,116 @@
       "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-ngay-tet-nguyen-dan",
       "title": "Viết về Tết Nguyên Đán bằng tiếng Anh: đoạn mẫu, dàn ý và lỗi hay gặp",
       "description": "Viết đoạn văn tiếng Anh về Tết theo dòng thời gian trước Tết, đêm giao thừa và mùng Một, kèm từ vựng, cách giải thích phong tục và bài dịch có đáp án.",
-      "published": "2026-10-17T22:30:00+00:00",
+      "published": "2026-11-02T04:30:00+00:00",
       "category": "viet",
       "level": "A2",
       "minutes": 8
     },
     {
-      "path": "/bai-viet/phan-biet-remember-va-remind",
-      "title": "Remember hay remind: tự mình nhớ hay nhắc người khác nhớ",
-      "description": "Phân biệt remember và remind qua ví dụ đời thường: ai là người nhớ, cấu trúc remind sb to V, remind sb of, remember to V và remember V-ing, kèm bài tập.",
-      "published": "2026-10-17T02:30:00+00:00",
+      "path": "/bai-viet/cach-hoc-cac-thi-trong-tieng-anh-khong-bi-roi",
+      "title": "Học các thì tiếng Anh bằng hai câu hỏi, không cần thuộc 12 công thức",
+      "description": "Hiểu các thì tiếng Anh bằng hai câu hỏi: chuyện xảy ra lúc nào và đang ở trạng thái gì. Có bảng tóm tắt, lộ trình học, lỗi hay gặp và bài tập.",
+      "published": "2026-10-31T21:30:00+00:00",
       "category": "ngu-phap",
-      "level": "B1",
+      "level": "A2",
+      "minutes": 7
+    },
+    {
+      "path": "/bai-viet/phan-biet-make-va-do",
+      "title": "Make hay do: khi nào “làm ra”, khi nào “làm việc”",
+      "description": "Phân biệt make và do theo một nguyên tắc dễ nhớ: tạo ra cái mới hay thực hiện một việc. Kèm cụm từ theo tình huống, cặp dễ nhầm, lỗi hay gặp và bài dịch.",
+      "published": "2026-10-31T01:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/cach-dung-gioi-tu-in-on-at-chi-thoi-gian",
-      "title": "In, on, at chỉ thời gian: hẹn giờ, hẹn ngày không lo sai",
-      "description": "Chọn in, on, at chỉ thời gian bằng hình ảnh đồng hồ, tờ lịch và cuốn lịch. Có các trường hợp đặc biệt, khi nào không dùng giới từ, lỗi hay gặp và bài tập.",
-      "published": "2026-10-16T06:30:00+00:00",
+      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-o-san-bay",
+      "title": "Bay chuyến quốc tế đầu tiên: tiếng Anh từ quầy check-in tới băng chuyền",
+      "description": "Đi theo đúng hành trình một chuyến bay: câu nhân viên hay hỏi, câu bạn cần đáp ở check-in, an ninh, nhập cảnh, trên máy bay và khi mất hành lý.",
+      "published": "2026-10-30T05:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 8
+    },
+    {
+      "path": "/bai-viet/phan-biet-it-takes-va-spend",
+      "title": "It takes hay spend: nói “mất bao lâu” và “bỏ ra bao nhiêu”",
+      "description": "Dùng it takes và spend cho đúng: ai làm chủ ngữ, đi với to V hay V-ing, hỏi How long, đổi câu qua lại giữa hai cấu trúc và tránh lỗi hay gặp.",
+      "published": "2026-10-28T22:30:00+00:00",
       "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-lam-viec-van-phong",
+      "title": "Một ngày ở công ty nước ngoài: tiếng Anh từ lúc vào ca tới lúc về",
+      "description": "Đi theo một ngày làm việc thật: chào đồng nghiệp, nhờ việc, họp, nhắn tin, xin về sớm. Kèm câu cho cả hai vai và các lỗi người Việt hay mắc.",
+      "published": "2026-10-28T02:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "B1",
+      "minutes": 7
+    },
+    {
+      "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-uoc-mo-nghe-nghiep",
+      "title": "Viết đoạn văn tiếng Anh về nghề mơ ước: lý do, kế hoạch và đoạn mẫu",
+      "description": "Viết đoạn văn tiếng Anh về nghề mơ ước theo bốn câu hỏi: nghề gì, vì sao, công việc ra sao, bạn sẽ làm gì. Có hai đoạn mẫu, cụm từ, lỗi hay gặp và bài dịch.",
+      "published": "2026-10-27T06:30:00+00:00",
+      "category": "viet",
+      "level": "A2",
+      "minutes": 8
+    },
+    {
+      "path": "/bai-viet/phan-biet-sit-seat-va-set",
+      "title": "Sit, seat và set: tự ngồi, xếp chỗ cho ai và đặt thứ gì xuống",
+      "description": "Phân biệt sit, seat và set qua một buổi tiệc cưới: từ loại, có cần tân ngữ hay không, dạng quá khứ, các cụm hay dùng, lỗi phổ biến và bài tập có đáp án.",
+      "published": "2026-10-25T23:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "B1",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/cach-doc-ngay-thang-nam-va-so-dem-trong-tieng-anh",
+      "title": "Nói ngày sinh nhật bằng tiếng Anh: thứ, ngày, tháng, năm",
+      "description": "Nói và viết ngày tháng năm bằng tiếng Anh qua câu hỏi sinh nhật: số thứ tự, tên thứ và tháng, cách đọc năm, giới từ on/in, kèm bài luyện có đáp án.",
+      "published": "2026-10-25T03:30:00+00:00",
+      "category": "tu-vung",
       "level": "A1",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/phan-biet-another-other-va-others",
-      "title": "Another, other, others, the other: chọn đúng “cái khác” trong một phút",
-      "description": "Phân biệt another, other, others, the other và the others bằng hai câu hỏi: số ít hay số nhiều, còn lại hết hay chưa. Có bảng, lỗi hay gặp và bài tập.",
-      "published": "2026-10-14T23:30:00+00:00",
-      "category": "ngu-phap",
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-phong-trong-nha",
+      "title": "Các phòng trong nhà bằng tiếng Anh: dẫn bạn đi một vòng nhà ống",
+      "description": "Gọi tên phòng khách, bếp, phòng ngủ, ban công, sân thượng và đồ đạc từng phòng bằng tiếng Anh, kèm cách nói tầng, câu giới thiệu nhà và trò đoán phòng.",
+      "published": "2026-10-24T07:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A1",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-so-thich-ca-nhan",
+      "title": "Viết về sở thích bằng tiếng Anh: đoạn mẫu, cụm từ và lỗi cần tránh",
+      "description": "Đọc đoạn mẫu về trồng cây ban công, học cách nói like/enjoy + V-ing, kể bạn bắt đầu thế nào và vì sao thích, rồi tự viết đoạn văn về sở thích của bạn.",
+      "published": "2026-10-23T00:30:00+00:00",
+      "category": "viet",
       "level": "A2",
+      "minutes": 7
+    },
+    {
+      "path": "/bai-viet/phan-biet-cau-truc-prefer-would-rather-va-would-prefer",
+      "title": "Prefer, would prefer và would rather: ba cách nói “thích hơn”",
+      "description": "Phân biệt prefer, would prefer và would rather qua tình huống chọn món: đi với to V hay V nguyên mẫu, dùng than hay to, và cách nói muốn người khác làm gì.",
+      "published": "2026-10-22T04:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "B1",
       "minutes": 6
     },
     {
-      "path": "/bai-viet/nhung-am-tieng-anh-nguoi-viet-hay-phat-am-sai-va-cach-sua",
-      "title": "Bốn nhóm âm người Việt hay đọc sai và cách tự sửa tại nhà",
-      "description": "Nhận ra lỗi bỏ âm cuối, đọc th thành t hay đ, lẫn s với sh, ship với sheep. Có cặp từ để luyện, bài nghe phân biệt và lịch luyện 10 phút mỗi ngày.",
-      "published": "2026-10-14T03:30:00+00:00",
-      "category": "giao-tiep",
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-mon-hoc-o-truong",
+      "title": "Các môn học bằng tiếng Anh: đọc thời khóa biểu cho bạn nước ngoài nghe",
+      "description": "Gọi tên Toán, Ngữ văn, Vật lý, Thể dục, Tin học bằng tiếng Anh qua một thời khóa biểu thật, kèm câu nói về môn yêu thích, hội thoại mẫu và trò chơi đoán môn.",
+      "published": "2026-10-20T21:30:00+00:00",
+      "category": "tu-vung",
       "level": "A1",
       "minutes": 5
     },
@@ -598,81 +535,36 @@
       "path": "/bai-viet/bang-mau-sac-tieng-anh-ten-goi-phan-loai",
       "title": "Tả màu sắc tiếng Anh tinh tế hơn: đậm, nhạt, “hơi hơi” và các sắc độ",
       "description": "Vượt qua red, blue, green: học tên các sắc độ như navy, beige, mint, cách nói đậm nhạt, đuôi -ish, thứ tự tính từ khi tả đồ vật, khác biệt Anh Mỹ và câu đố màu.",
-      "published": "2026-10-13T07:30:00+00:00",
+      "published": "2026-10-20T01:30:00+00:00",
       "category": "tu-vung",
       "level": "A2",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/phan-biet-qua-khu-don-va-qua-khu-hoan-thanh",
-      "title": "Quá khứ đơn hay quá khứ hoàn thành: việc nào xảy ra trước?",
-      "description": "Phân biệt quá khứ đơn và quá khứ hoàn thành bằng trục thời gian, biết khi nào bắt buộc dùng had + V3, khi nào không cần, kèm lỗi hay gặp và bài tập.",
-      "published": "2026-10-12T00:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "B1",
-      "minutes": 6
+      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-di-kham-benh-tai-benh-vien",
+      "title": "Ốm khi ở nước ngoài: cách tả triệu chứng với bác sĩ bằng tiếng Anh",
+      "description": "Từ lúc gọi đặt lịch, khai thông tin ở quầy, tả cơn đau với bác sĩ tới lúc mua thuốc. Có câu hỏi bác sĩ hay dùng, hội thoại mẫu và bài nhập vai.",
+      "published": "2026-10-19T05:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 7
     }
   ],
   "/bai-viet/chu-de/tu-vung": [
     {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-du-lich-va-san-bay",
-      "title": "Từ vựng tiếng Anh cho chuyến bay đầu tiên, từ quầy check-in đến khách sạn",
-      "description": "Học từ vựng du lịch theo đúng thứ tự một chuyến đi: làm thủ tục, qua an ninh, lên máy bay, nhập cảnh, nhận phòng, kèm câu mẫu, lỗi hay gặp và bài dịch.",
-      "published": "2026-12-14T21:30:00+00:00",
+      "path": "/bai-viet/hoc-tu-vung-tieng-anh-bang-so-do-tu-duy",
+      "title": "Vẽ sơ đồ tư duy để học từ vựng: thử ngay với chủ đề nhà bếp",
+      "description": "Cách dùng sơ đồ tư duy để nhớ từ vựng tiếng Anh theo cụm: vẽ từng bước với chủ đề nhà bếp, tránh lỗi hay gặp, kế hoạch một tuần và câu hỏi thường gặp.",
+      "published": "2026-12-13T05:30:00+00:00",
       "category": "tu-vung",
       "level": "A2",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/bang-chu-cai-tieng-anh",
-      "title": "Đọc 26 chữ cái tiếng Anh theo nhóm âm, đánh vần tên mình không vấp",
-      "description": "Đọc đúng 26 chữ cái tiếng Anh bằng cách chia theo nhóm âm giống nhau, kèm phiên âm, các cặp chữ hay nhầm, mẫu câu đánh vần qua điện thoại và bài luyện.",
-      "published": "2026-12-05T04:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-do-dung-hoc-tap",
-      "title": "Đồ dùng học tập tiếng Anh: soạn cặp cùng bé, học luôn tên từng món",
-      "description": "Học tên bút, thước, tẩy, kéo, vở bằng tiếng Anh qua cảnh soạn cặp tối trước ngày đi học, kèm câu nói trong lớp, hội thoại ngắn và trò chơi nhỏ.",
-      "published": "2026-12-03T21:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/cach-doc-ngay-thang-nam-va-so-dem-trong-tieng-anh",
-      "title": "Nói ngày sinh nhật bằng tiếng Anh: thứ, ngày, tháng, năm",
-      "description": "Nói và viết ngày tháng năm bằng tiếng Anh qua câu hỏi sinh nhật: số thứ tự, tên thứ và tháng, cách đọc năm, giới từ on/in, kèm bài luyện có đáp án.",
-      "published": "2026-12-03T01:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-dong-vat-bien",
-      "title": "Động vật biển tiếng Anh: một ngày dạo thủy cung và chợ hải sản",
-      "description": "Gọi tên cá mập, cá heo, sứa, bạch tuộc, cua, tôm bằng tiếng Anh qua chuyến đi thủy cung, kèm phát âm, cách nói số nhiều, hội thoại và câu đố.",
-      "published": "2026-11-30T22:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-mon-hoc-o-truong",
-      "title": "Các môn học bằng tiếng Anh: đọc thời khóa biểu cho bạn nước ngoài nghe",
-      "description": "Gọi tên Toán, Ngữ văn, Vật lý, Thể dục, Tin học bằng tiếng Anh qua một thời khóa biểu thật, kèm câu nói về môn yêu thích, hội thoại mẫu và trò chơi đoán môn.",
-      "published": "2026-11-27T23:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-thoi-tiet",
-      "title": "Nói chuyện thời tiết bằng tiếng Anh: nắng, mưa, nồm và bão",
-      "description": "Từ vựng thời tiết tiếng Anh gắn với khí hậu Việt Nam: biến danh từ thành tính từ, hỏi và tả thời tiết, nói nhiệt độ, tránh lỗi hay gặp và bài dịch có đáp án.",
-      "published": "2026-11-19T22:30:00+00:00",
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-mon-an-viet-nam",
+      "title": "Kể về món Việt bằng tiếng Anh: gọi tên, tả vị và mời bạn ăn thử",
+      "description": "Cách gọi tên món ăn Việt bằng tiếng Anh, tả nguyên liệu và hương vị, giới thiệu món cho bạn nước ngoài bằng mẫu câu đơn giản, kèm lỗi hay gặp và bài dịch.",
+      "published": "2026-12-08T23:30:00+00:00",
       "category": "tu-vung",
       "level": "A1",
       "minutes": 5
@@ -681,88 +573,43 @@
       "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-mon-the-thao",
       "title": "Tên các môn thể thao bằng tiếng Anh và cách nói “chơi” cho đúng",
       "description": "Gọi tên các môn thể thao quen thuộc bằng tiếng Anh, biết khi nào dùng play, go hay do, kèm dụng cụ, địa điểm, hội thoại mẫu và bài dịch có đáp án.",
-      "published": "2026-11-18T06:30:00+00:00",
+      "published": "2026-12-05T04:30:00+00:00",
       "category": "tu-vung",
       "level": "A1",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/cach-doc-cac-so-lon-phan-so-va-so-thap-phan",
-      "title": "Đọc số lớn, phân số và số thập phân tiếng Anh không bị líu lưỡi",
-      "description": "Đọc trôi chảy giá tiền, dân số, phân số trong công thức nấu ăn và số thập phân như 37.5: quy tắc gọn trong một bảng, bẫy dấu chấm phẩy và bài luyện có đáp án.",
-      "published": "2026-11-16T03:30:00+00:00",
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-du-lich-va-san-bay",
+      "title": "Từ vựng tiếng Anh cho chuyến bay đầu tiên, từ quầy check-in đến khách sạn",
+      "description": "Học từ vựng du lịch theo đúng thứ tự một chuyến đi: làm thủ tục, qua an ninh, lên máy bay, nhập cảnh, nhận phòng, kèm câu mẫu, lỗi hay gặp và bài dịch.",
+      "published": "2026-12-03T21:30:00+00:00",
       "category": "tu-vung",
       "level": "A2",
       "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tong-hop-tu-vung-tieng-anh-ve-mau-sac",
-      "title": "Màu sắc trong tiếng Anh: từ màu cơ bản đến đậm, nhạt, pha trộn",
-      "description": "Gọi tên màu sắc bằng tiếng Anh, tách đúng “xanh dương” và “xanh lá”, tả màu đậm nhạt, đặt màu đúng chỗ trong câu và tự kiểm tra với bài dịch có đáp án.",
-      "published": "2026-11-15T07:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-bo-phan-tren-co-the",
-      "title": "Bộ phận cơ thể tiếng Anh: học theo bài tập thể dục buổi sáng",
-      "description": "Học tên các bộ phận cơ thể từ đầu đến chân qua bài khởi động buổi sáng: phiên âm, chữ câm, số nhiều bất quy tắc, câu nói khi bị đau và trò Simon says.",
-      "published": "2026-11-08T22:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/hoc-tu-vung-tieng-anh-bang-so-do-tu-duy",
-      "title": "Vẽ sơ đồ tư duy để học từ vựng: thử ngay với chủ đề nhà bếp",
-      "description": "Cách dùng sơ đồ tư duy để nhớ từ vựng tiếng Anh theo cụm: vẽ từng bước với chủ đề nhà bếp, tránh lỗi hay gặp, kế hoạch một tuần và câu hỏi thường gặp.",
-      "published": "2026-11-07T06:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-bien-bao-giao-thong",
-      "title": "Biển báo giao thông tiếng Anh: nhìn màu và hình là đoán được nghĩa",
-      "description": "Đọc hiểu biển báo tiếng Anh theo màu và hình dạng: biển cấm, biển cảnh báo, biển hiệu lệnh, biển chỉ dẫn, khác biệt Anh và Mỹ, hội thoại khi đi xe và câu đố.",
-      "published": "2026-11-05T23:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A2",
-      "minutes": 6
     },
     {
       "path": "/bai-viet/cach-hoc-tu-vung-tieng-anh-nho-lau-bang-on-tap-ngat-quang",
       "title": "Học xong là quên? Ôn từ vựng giãn cách để nhớ được nhiều tháng",
       "description": "Vì sao học dồn một lần lại nhanh quên, cách ôn từ vựng tiếng Anh theo lịch giãn cách 1, 3, 7, 14, 30 ngày, kèm checklist hằng ngày và bài luyện dịch.",
-      "published": "2026-11-05T03:30:00+00:00",
+      "published": "2026-11-29T06:30:00+00:00",
       "category": "tu-vung",
       "level": "A2",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-phong-trong-nha",
-      "title": "Các phòng trong nhà bằng tiếng Anh: dẫn bạn đi một vòng nhà ống",
-      "description": "Gọi tên phòng khách, bếp, phòng ngủ, ban công, sân thượng và đồ đạc từng phòng bằng tiếng Anh, kèm cách nói tầng, câu giới thiệu nhà và trò đoán phòng.",
-      "published": "2026-11-03T00:30:00+00:00",
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-do-dung-hoc-tap",
+      "title": "Đồ dùng học tập tiếng Anh: soạn cặp cùng bé, học luôn tên từng món",
+      "description": "Học tên bút, thước, tẩy, kéo, vở bằng tiếng Anh qua cảnh soạn cặp tối trước ngày đi học, kèm câu nói trong lớp, hội thoại ngắn và trò chơi nhỏ.",
+      "published": "2026-11-27T23:30:00+00:00",
       "category": "tu-vung",
       "level": "A1",
-      "minutes": 5
+      "minutes": 6
     },
     {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-mon-an-viet-nam",
-      "title": "Kể về món Việt bằng tiếng Anh: gọi tên, tả vị và mời bạn ăn thử",
-      "description": "Cách gọi tên món ăn Việt bằng tiếng Anh, tả nguyên liệu và hương vị, giới thiệu món cho bạn nước ngoài bằng mẫu câu đơn giản, kèm lỗi hay gặp và bài dịch.",
-      "published": "2026-10-31T21:30:00+00:00",
-      "category": "tu-vung",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-gia-dinh",
-      "title": "Giới thiệu gia đình bằng tiếng Anh: từ bố mẹ đến cô dì chú bác",
-      "description": "Từ vựng tiếng Anh về gia đình qua một buổi họp mặt ngày Tết: người trong nhà, họ hàng, nhà chồng nhà vợ, cách xưng hô, lỗi hay gặp và bài dịch có đáp án.",
-      "published": "2026-10-31T01:30:00+00:00",
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-bo-phan-tren-co-the",
+      "title": "Bộ phận cơ thể tiếng Anh: học theo bài tập thể dục buổi sáng",
+      "description": "Học tên các bộ phận cơ thể từ đầu đến chân qua bài khởi động buổi sáng: phiên âm, chữ câm, số nhiều bất quy tắc, câu nói khi bị đau và trò Simon says.",
+      "published": "2026-11-24T04:30:00+00:00",
       "category": "tu-vung",
       "level": "A1",
       "minutes": 5
@@ -771,16 +618,61 @@
       "path": "/bai-viet/cach-hoc-tu-vung-tieng-anh-qua-phim-anh",
       "title": "Xem phim mà vẫn không nhớ từ nào? Cách biến mỗi tập phim thành bài học",
       "description": "Kế hoạch học từ vựng qua phim cho người trình độ A2: chọn phim vừa sức, ba lượt xem một tập, ghi chép theo câu, lịch ôn một tuần và các lỗi cần tránh.",
-      "published": "2026-10-30T05:30:00+00:00",
+      "published": "2026-11-11T21:30:00+00:00",
       "category": "tu-vung",
       "level": "A2",
       "minutes": 6
     },
     {
-      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-con-vat",
-      "title": "Tên con vật bằng tiếng Anh: một chuyến đi từ nhà ra biển",
-      "description": "Học tên các con vật quen thuộc bằng tiếng Anh theo hành trình trong nhà, ngoài đồng, trong rừng và dưới biển, kèm số nhiều đặc biệt, mẫu câu và bài dịch.",
-      "published": "2026-10-19T05:30:00+00:00",
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-bien-bao-giao-thong",
+      "title": "Biển báo giao thông tiếng Anh: nhìn màu và hình là đoán được nghĩa",
+      "description": "Đọc hiểu biển báo tiếng Anh theo màu và hình dạng: biển cấm, biển cảnh báo, biển hiệu lệnh, biển chỉ dẫn, khác biệt Anh và Mỹ, hội thoại khi đi xe và câu đố.",
+      "published": "2026-11-10T05:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/cach-doc-cac-so-lon-phan-so-va-so-thap-phan",
+      "title": "Đọc số lớn, phân số và số thập phân tiếng Anh không bị líu lưỡi",
+      "description": "Đọc trôi chảy giá tiền, dân số, phân số trong công thức nấu ăn và số thập phân như 37.5: quy tắc gọn trong một bảng, bẫy dấu chấm phẩy và bài luyện có đáp án.",
+      "published": "2026-11-08T02:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A2",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-thoi-tiet",
+      "title": "Nói chuyện thời tiết bằng tiếng Anh: nắng, mưa, nồm và bão",
+      "description": "Từ vựng thời tiết tiếng Anh gắn với khí hậu Việt Nam: biến danh từ thành tính từ, hỏi và tả thời tiết, nói nhiệt độ, tránh lỗi hay gặp và bài dịch có đáp án.",
+      "published": "2026-11-03T00:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A1",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/cach-doc-ngay-thang-nam-va-so-dem-trong-tieng-anh",
+      "title": "Nói ngày sinh nhật bằng tiếng Anh: thứ, ngày, tháng, năm",
+      "description": "Nói và viết ngày tháng năm bằng tiếng Anh qua câu hỏi sinh nhật: số thứ tự, tên thứ và tháng, cách đọc năm, giới từ on/in, kèm bài luyện có đáp án.",
+      "published": "2026-10-25T03:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A1",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-phong-trong-nha",
+      "title": "Các phòng trong nhà bằng tiếng Anh: dẫn bạn đi một vòng nhà ống",
+      "description": "Gọi tên phòng khách, bếp, phòng ngủ, ban công, sân thượng và đồ đạc từng phòng bằng tiếng Anh, kèm cách nói tầng, câu giới thiệu nhà và trò đoán phòng.",
+      "published": "2026-10-24T07:30:00+00:00",
+      "category": "tu-vung",
+      "level": "A1",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/tu-vung-tieng-anh-ve-cac-mon-hoc-o-truong",
+      "title": "Các môn học bằng tiếng Anh: đọc thời khóa biểu cho bạn nước ngoài nghe",
+      "description": "Gọi tên Toán, Ngữ văn, Vật lý, Thể dục, Tin học bằng tiếng Anh qua một thời khóa biểu thật, kèm câu nói về môn yêu thích, hội thoại mẫu và trò chơi đoán môn.",
+      "published": "2026-10-20T21:30:00+00:00",
       "category": "tu-vung",
       "level": "A1",
       "minutes": 5
@@ -789,7 +681,7 @@
       "path": "/bai-viet/bang-mau-sac-tieng-anh-ten-goi-phan-loai",
       "title": "Tả màu sắc tiếng Anh tinh tế hơn: đậm, nhạt, “hơi hơi” và các sắc độ",
       "description": "Vượt qua red, blue, green: học tên các sắc độ như navy, beige, mint, cách nói đậm nhạt, đuôi -ish, thứ tự tính từ khi tả đồ vật, khác biệt Anh Mỹ và câu đố màu.",
-      "published": "2026-10-13T07:30:00+00:00",
+      "published": "2026-10-20T01:30:00+00:00",
       "category": "tu-vung",
       "level": "A2",
       "minutes": 5
@@ -797,100 +689,28 @@
   ],
   "/bai-viet/chu-de/ngu-phap": [
     {
-      "path": "/bai-viet/cau-dieu-kien-loai-1",
-      "title": "Câu điều kiện loại 1: nói về chuyện có thể xảy ra thật",
-      "description": "Dùng câu điều kiện loại 1 để dự đoán, hứa hẹn, cảnh báo và mặc cả. Có công thức, các biến thể với can, unless, câu mệnh lệnh, lỗi hay gặp và bài dịch.",
+      "path": "/bai-viet/cach-dung-gioi-tu-in-on-at-chi-thoi-gian",
+      "title": "In, on, at chỉ thời gian: hẹn giờ, hẹn ngày không lo sai",
+      "description": "Chọn in, on, at chỉ thời gian bằng hình ảnh đồng hồ, tờ lịch và cuốn lịch. Có các trường hợp đặc biệt, khi nào không dùng giới từ, lỗi hay gặp và bài tập.",
       "published": "2026-12-18T07:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/phan-biet-cac-trang-tu-chi-tan-suat",
-      "title": "Always, often hay never: nói “bao lâu một lần” cho tự nhiên",
-      "description": "Xếp always, usually, often, sometimes, never theo mức độ, đặt đúng chỗ trong câu, hỏi và trả lời với How often, kèm bài dịch nhỏ có đáp án.",
-      "published": "2026-12-16T04:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/cach-dung-mao-tu-a-an-the",
-      "title": "A, an hay the? Ba câu hỏi nhỏ giúp bạn chọn đúng mạo từ",
-      "description": "Chọn a, an, the hay không dùng mạo từ bằng ba câu hỏi đơn giản, nghe âm để chọn a hoặc an, tránh lỗi quen tay của người Việt và làm quiz có đáp án.",
-      "published": "2026-12-14T01:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 7
-    },
-    {
-      "path": "/bai-viet/phan-biet-sit-seat-va-set",
-      "title": "Sit, seat và set: tự ngồi, xếp chỗ cho ai và đặt thứ gì xuống",
-      "description": "Phân biệt sit, seat và set qua một buổi tiệc cưới: từ loại, có cần tân ngữ hay không, dạng quá khứ, các cụm hay dùng, lỗi phổ biến và bài tập có đáp án.",
-      "published": "2026-12-11T22:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "B1",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/phan-biet-borrow-va-lend",
-      "title": "Borrow và lend: ai đưa, ai nhận khi “mượn” và “cho mượn”",
-      "description": "Phân biệt borrow và lend bằng hướng của món đồ, nắm cấu trúc với from và to, cách hỏi mượn lịch sự, các từ dễ lẫn như use, rent và bài tập có đáp án.",
-      "published": "2026-12-10T06:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/cach-phan-biet-this-that-these-those",
-      "title": "This, that, these, those: chỉ đồ vật gần, xa, một hay nhiều",
-      "description": "Dùng đúng this, that, these, those khi chỉ đồ vật, giới thiệu người, nghe điện thoại và nói về thời gian, kèm lỗi hay gặp và bài tập có đáp án.",
-      "published": "2026-12-08T23:30:00+00:00",
       "category": "ngu-phap",
       "level": "A1",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/cach-dung-used-to-be-used-to-get-used-to",
-      "title": "Used to, be used to, get used to: đã từng, đã quen và đang quen dần",
-      "description": "Phân biệt used to, be used to và get used to qua câu chuyện chuyển nhà: thói quen cũ, điều đã quen, quá trình làm quen. Có bảng, lỗi hay gặp và bài dịch.",
-      "published": "2026-12-08T03:30:00+00:00",
+      "path": "/bai-viet/cach-phan-biet-this-that-these-those",
+      "title": "This, that, these, those: chỉ đồ vật gần, xa, một hay nhiều",
+      "description": "Dùng đúng this, that, these, those khi chỉ đồ vật, giới thiệu người, nghe điện thoại và nói về thời gian, kèm lỗi hay gặp và bài tập có đáp án.",
+      "published": "2026-12-16T04:30:00+00:00",
       "category": "ngu-phap",
-      "level": "B1",
+      "level": "A1",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/phan-biet-cau-truc-prefer-would-rather-va-would-prefer",
-      "title": "Prefer, would prefer và would rather: ba cách nói “thích hơn”",
-      "description": "Phân biệt prefer, would prefer và would rather qua tình huống chọn món: đi với to V hay V nguyên mẫu, dùng than hay to, và cách nói muốn người khác làm gì.",
-      "published": "2026-12-06T00:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "B1",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/phan-biet-cau-truc-so-sanh-cang-cang-trong-tieng-anh",
-      "title": "“Càng… càng…” trong tiếng Anh: so sánh kép nói sao cho tự nhiên",
-      "description": "Nói “càng… càng…” bằng tiếng Anh với tính từ, trạng từ, danh từ và động từ, phân biệt với “ngày càng”, tránh lỗi trật tự từ và làm quiz có đáp án.",
-      "published": "2026-12-02T05:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "B1",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/phan-biet-see-look-va-watch",
-      "title": "See, look hay watch: ba kiểu “nhìn” trong tiếng Anh",
-      "description": "Phân biệt see, look và watch qua một buổi tối xem bóng đá: nhìn thấy, nhìn vào hay theo dõi, khi nào cần at, các nghĩa mở rộng và quiz có đáp án.",
-      "published": "2026-11-30T02:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/phan-biet-make-va-do",
-      "title": "Make hay do: khi nào “làm ra”, khi nào “làm việc”",
-      "description": "Phân biệt make và do theo một nguyên tắc dễ nhớ: tạo ra cái mới hay thực hiện một việc. Kèm cụm từ theo tình huống, cặp dễ nhầm, lỗi hay gặp và bài dịch.",
-      "published": "2026-11-29T06:30:00+00:00",
+      "path": "/bai-viet/phan-biet-listen-va-hear-chuan-xac",
+      "title": "Listen hay hear: “nghe thấy” khác “lắng nghe” thế nào",
+      "description": "Phân biệt listen và hear qua chuyện thường ngày: nghe có chủ ý hay tự lọt vào tai, khi nào cần to, các cụm hay dùng, lỗi hay gặp và quiz có đáp án.",
+      "published": "2026-12-14T01:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
       "minutes": 5
@@ -899,28 +719,73 @@
       "path": "/bai-viet/cach-dung-too-va-enough",
       "title": "Too và enough: nói “quá” và “đủ” sao cho đúng",
       "description": "Hiểu too và enough qua tình huống quen thuộc: vị trí trong câu, cách nối với to V và for somebody, đổi câu qua lại và mini quiz có đáp án.",
-      "published": "2026-11-27T03:30:00+00:00",
+      "published": "2026-12-11T22:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
       "minutes": 4
     },
     {
-      "path": "/bai-viet/cach-hoc-cac-thi-trong-tieng-anh-khong-bi-roi",
-      "title": "Học các thì tiếng Anh bằng hai câu hỏi, không cần thuộc 12 công thức",
-      "description": "Hiểu các thì tiếng Anh bằng hai câu hỏi: chuyện xảy ra lúc nào và đang ở trạng thái gì. Có bảng tóm tắt, lộ trình học, lỗi hay gặp và bài tập.",
-      "published": "2026-11-25T00:30:00+00:00",
+      "path": "/bai-viet/phan-biet-remember-va-remind",
+      "title": "Remember hay remind: tự mình nhớ hay nhắc người khác nhớ",
+      "description": "Phân biệt remember và remind qua ví dụ đời thường: ai là người nhớ, cấu trúc remind sb to V, remind sb of, remember to V và remember V-ing, kèm bài tập.",
+      "published": "2026-12-08T03:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "B1",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/phan-biet-so-sanh-hon-va-so-sanh-nhat-trong-tieng-anh",
+      "title": "So sánh hơn và so sánh nhất: từ “cao hơn” đến “cao nhất nhà”",
+      "description": "Biết khi nào dùng so sánh hơn, khi nào dùng so sánh nhất, cách thêm -er, -est hay more, most, các dạng bất quy tắc, lỗi hay gặp và bài tập có đáp án.",
+      "published": "2026-12-07T07:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/phan-biet-cau-truc-too-so-such-va-as",
+      "title": "Too, so, such và as: bốn cách nói “quá”, “đến nỗi” và “bằng”",
+      "description": "Đặt too, so, such và as cạnh nhau trong cùng một tình huống để thấy khác biệt, nắm vị trí trong câu, cách viết lại câu và làm quiz có đáp án.",
+      "published": "2026-12-06T00:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "B1",
       "minutes": 7
     },
     {
       "path": "/bai-viet/phan-biet-say-tell-speak-talk",
       "title": "Say, tell, speak, talk: bốn cách “nói” và lúc nào dùng cách nào",
       "description": "Phân biệt say, tell, speak và talk qua một buổi họp phụ huynh: ai đi sau động từ, các cụm cố định như tell a lie, speak English và bài tập có đáp án.",
-      "published": "2026-11-24T04:30:00+00:00",
+      "published": "2026-12-03T01:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
       "minutes": 5
+    },
+    {
+      "path": "/bai-viet/phan-biet-few-a-few-little-va-a-little",
+      "title": "Few, a few, little, a little: chỉ khác một chữ “a” mà đổi cả ý",
+      "description": "Hiểu few, a few, little, a little qua hai câu hỏi: đếm được hay không, người nói thấy đủ hay thiếu. Có bảng tóm tắt, cụm hay gặp, lỗi sai và bài tập.",
+      "published": "2026-12-02T05:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/phan-biet-many-much-a-lot-of-va-lots-of",
+      "title": "Many, much hay a lot of: nói “nhiều” mà không lo sai",
+      "description": "Chọn many, much, a lot of hay lots of theo danh từ đếm được và loại câu, hỏi với how many và how much, tránh lỗi quen thuộc và luyện với quiz có đáp án.",
+      "published": "2026-11-27T03:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/phan-biet-cau-truc-stop-to-v-va-stop-ving",
+      "title": "Stop doing hay stop to do: dừng việc gì hay dừng để làm gì",
+      "description": "Hiểu stop + V-ing và stop + to V qua tình huống đời thường, thêm stop somebody from doing, các bẫy hay gặp và bài dịch nhỏ có đáp án.",
+      "published": "2026-11-26T07:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "B1",
+      "minutes": 6
     },
     {
       "path": "/bai-viet/phan-biet-either-or-va-neither-nor",
@@ -932,109 +797,127 @@
       "minutes": 5
     },
     {
-      "path": "/bai-viet/phan-biet-it-takes-va-spend",
-      "title": "It takes hay spend: nói “mất bao lâu” và “bỏ ra bao nhiêu”",
-      "description": "Dùng it takes và spend cho đúng: ai làm chủ ngữ, đi với to V hay V-ing, hỏi How long, đổi câu qua lại giữa hai cấu trúc và tránh lỗi hay gặp.",
+      "path": "/bai-viet/phan-biet-another-other-va-others",
+      "title": "Another, other, others, the other: chọn đúng “cái khác” trong một phút",
+      "description": "Phân biệt another, other, others, the other và the others bằng hai câu hỏi: số ít hay số nhiều, còn lại hết hay chưa. Có bảng, lỗi hay gặp và bài tập.",
+      "published": "2026-11-22T01:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/phan-biet-cac-trang-tu-chi-tan-suat",
+      "title": "Always, often hay never: nói “bao lâu một lần” cho tự nhiên",
+      "description": "Xếp always, usually, often, sometimes, never theo mức độ, đặt đúng chỗ trong câu, hỏi và trả lời với How often, kèm bài dịch nhỏ có đáp án.",
+      "published": "2026-11-21T05:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/phan-biet-borrow-va-lend",
+      "title": "Borrow và lend: ai đưa, ai nhận khi “mượn” và “cho mượn”",
+      "description": "Phân biệt borrow và lend bằng hướng của món đồ, nắm cấu trúc với from và to, cách hỏi mượn lịch sự, các từ dễ lẫn như use, rent và bài tập có đáp án.",
+      "published": "2026-11-19T22:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/cach-dung-mao-tu-a-an-the",
+      "title": "A, an hay the? Ba câu hỏi nhỏ giúp bạn chọn đúng mạo từ",
+      "description": "Chọn a, an, the hay không dùng mạo từ bằng ba câu hỏi đơn giản, nghe âm để chọn a hoặc an, tránh lỗi quen tay của người Việt và làm quiz có đáp án.",
       "published": "2026-11-19T02:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 7
+    },
+    {
+      "path": "/bai-viet/cach-dung-used-to-be-used-to-get-used-to",
+      "title": "Used to, be used to, get used to: đã từng, đã quen và đang quen dần",
+      "description": "Phân biệt used to, be used to và get used to qua câu chuyện chuyển nhà: thói quen cũ, điều đã quen, quá trình làm quen. Có bảng, lỗi hay gặp và bài dịch.",
+      "published": "2026-11-18T06:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "B1",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/phan-biet-see-look-va-watch",
+      "title": "See, look hay watch: ba kiểu “nhìn” trong tiếng Anh",
+      "description": "Phân biệt see, look và watch qua một buổi tối xem bóng đá: nhìn thấy, nhìn vào hay theo dõi, khi nào cần at, các nghĩa mở rộng và quiz có đáp án.",
+      "published": "2026-11-16T03:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/phan-biet-cau-truc-stop-to-v-va-stop-ving",
-      "title": "Stop doing hay stop to do: dừng việc gì hay dừng để làm gì",
-      "description": "Hiểu stop + V-ing và stop + to V qua tình huống đời thường, thêm stop somebody from doing, các bẫy hay gặp và bài dịch nhỏ có đáp án.",
-      "published": "2026-11-16T23:30:00+00:00",
+      "path": "/bai-viet/phan-biet-qua-khu-don-va-qua-khu-hoan-thanh",
+      "title": "Quá khứ đơn hay quá khứ hoàn thành: việc nào xảy ra trước?",
+      "description": "Phân biệt quá khứ đơn và quá khứ hoàn thành bằng trục thời gian, biết khi nào bắt buộc dùng had + V3, khi nào không cần, kèm lỗi hay gặp và bài tập.",
+      "published": "2026-11-15T07:30:00+00:00",
       "category": "ngu-phap",
       "level": "B1",
       "minutes": 6
     },
     {
-      "path": "/bai-viet/phan-biet-listen-va-hear-chuan-xac",
-      "title": "Listen hay hear: “nghe thấy” khác “lắng nghe” thế nào",
-      "description": "Phân biệt listen và hear qua chuyện thường ngày: nghe có chủ ý hay tự lọt vào tai, khi nào cần to, các cụm hay dùng, lỗi hay gặp và quiz có đáp án.",
+      "path": "/bai-viet/phan-biet-cau-truc-so-sanh-cang-cang-trong-tieng-anh",
+      "title": "“Càng… càng…” trong tiếng Anh: so sánh kép nói sao cho tự nhiên",
+      "description": "Nói “càng… càng…” bằng tiếng Anh với tính từ, trạng từ, danh từ và động từ, phân biệt với “ngày càng”, tránh lỗi trật tự từ và làm quiz có đáp án.",
       "published": "2026-11-13T04:30:00+00:00",
       "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 5
+      "level": "B1",
+      "minutes": 6
     },
     {
       "path": "/bai-viet/phan-biet-by-va-with",
       "title": "By hay with: “bằng cách nào” khác “bằng cái gì” ra sao",
       "description": "Phân biệt by và with khi cùng dịch là “bằng”: phương tiện, cách làm, người thực hiện, dụng cụ, bộ phận cơ thể. Có bảng so sánh, lỗi sai và bài tập.",
-      "published": "2026-11-10T05:30:00+00:00",
+      "published": "2026-11-07T06:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/phan-biet-so-sanh-hon-va-so-sanh-nhat-trong-tieng-anh",
-      "title": "So sánh hơn và so sánh nhất: từ “cao hơn” đến “cao nhất nhà”",
-      "description": "Biết khi nào dùng so sánh hơn, khi nào dùng so sánh nhất, cách thêm -er, -est hay more, most, các dạng bất quy tắc, lỗi hay gặp và bài tập có đáp án.",
-      "published": "2026-11-08T02:30:00+00:00",
+      "path": "/bai-viet/cach-hoc-cac-thi-trong-tieng-anh-khong-bi-roi",
+      "title": "Học các thì tiếng Anh bằng hai câu hỏi, không cần thuộc 12 công thức",
+      "description": "Hiểu các thì tiếng Anh bằng hai câu hỏi: chuyện xảy ra lúc nào và đang ở trạng thái gì. Có bảng tóm tắt, lộ trình học, lỗi hay gặp và bài tập.",
+      "published": "2026-10-31T21:30:00+00:00",
+      "category": "ngu-phap",
+      "level": "A2",
+      "minutes": 7
+    },
+    {
+      "path": "/bai-viet/phan-biet-make-va-do",
+      "title": "Make hay do: khi nào “làm ra”, khi nào “làm việc”",
+      "description": "Phân biệt make và do theo một nguyên tắc dễ nhớ: tạo ra cái mới hay thực hiện một việc. Kèm cụm từ theo tình huống, cặp dễ nhầm, lỗi hay gặp và bài dịch.",
+      "published": "2026-10-31T01:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/phan-biet-many-much-a-lot-of-va-lots-of",
-      "title": "Many, much hay a lot of: nói “nhiều” mà không lo sai",
-      "description": "Chọn many, much, a lot of hay lots of theo danh từ đếm được và loại câu, hỏi với how many và how much, tránh lỗi quen thuộc và luyện với quiz có đáp án.",
+      "path": "/bai-viet/phan-biet-it-takes-va-spend",
+      "title": "It takes hay spend: nói “mất bao lâu” và “bỏ ra bao nhiêu”",
+      "description": "Dùng it takes và spend cho đúng: ai làm chủ ngữ, đi với to V hay V-ing, hỏi How long, đổi câu qua lại giữa hai cấu trúc và tránh lỗi hay gặp.",
       "published": "2026-10-28T22:30:00+00:00",
       "category": "ngu-phap",
       "level": "A2",
       "minutes": 5
     },
     {
-      "path": "/bai-viet/phan-biet-few-a-few-little-va-a-little",
-      "title": "Few, a few, little, a little: chỉ khác một chữ “a” mà đổi cả ý",
-      "description": "Hiểu few, a few, little, a little qua hai câu hỏi: đếm được hay không, người nói thấy đủ hay thiếu. Có bảng tóm tắt, cụm hay gặp, lỗi sai và bài tập.",
-      "published": "2026-10-23T00:30:00+00:00",
+      "path": "/bai-viet/phan-biet-sit-seat-va-set",
+      "title": "Sit, seat và set: tự ngồi, xếp chỗ cho ai và đặt thứ gì xuống",
+      "description": "Phân biệt sit, seat và set qua một buổi tiệc cưới: từ loại, có cần tân ngữ hay không, dạng quá khứ, các cụm hay dùng, lỗi phổ biến và bài tập có đáp án.",
+      "published": "2026-10-25T23:30:00+00:00",
       "category": "ngu-phap",
-      "level": "A2",
+      "level": "B1",
       "minutes": 6
     },
     {
-      "path": "/bai-viet/phan-biet-cau-truc-too-so-such-va-as",
-      "title": "Too, so, such và as: bốn cách nói “quá”, “đến nỗi” và “bằng”",
-      "description": "Đặt too, so, such và as cạnh nhau trong cùng một tình huống để thấy khác biệt, nắm vị trí trong câu, cách viết lại câu và làm quiz có đáp án.",
-      "published": "2026-10-20T21:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "B1",
-      "minutes": 7
-    },
-    {
-      "path": "/bai-viet/phan-biet-remember-va-remind",
-      "title": "Remember hay remind: tự mình nhớ hay nhắc người khác nhớ",
-      "description": "Phân biệt remember và remind qua ví dụ đời thường: ai là người nhớ, cấu trúc remind sb to V, remind sb of, remember to V và remember V-ing, kèm bài tập.",
-      "published": "2026-10-17T02:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "B1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/cach-dung-gioi-tu-in-on-at-chi-thoi-gian",
-      "title": "In, on, at chỉ thời gian: hẹn giờ, hẹn ngày không lo sai",
-      "description": "Chọn in, on, at chỉ thời gian bằng hình ảnh đồng hồ, tờ lịch và cuốn lịch. Có các trường hợp đặc biệt, khi nào không dùng giới từ, lỗi hay gặp và bài tập.",
-      "published": "2026-10-16T06:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A1",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/phan-biet-another-other-va-others",
-      "title": "Another, other, others, the other: chọn đúng “cái khác” trong một phút",
-      "description": "Phân biệt another, other, others, the other và the others bằng hai câu hỏi: số ít hay số nhiều, còn lại hết hay chưa. Có bảng, lỗi hay gặp và bài tập.",
-      "published": "2026-10-14T23:30:00+00:00",
-      "category": "ngu-phap",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/phan-biet-qua-khu-don-va-qua-khu-hoan-thanh",
-      "title": "Quá khứ đơn hay quá khứ hoàn thành: việc nào xảy ra trước?",
-      "description": "Phân biệt quá khứ đơn và quá khứ hoàn thành bằng trục thời gian, biết khi nào bắt buộc dùng had + V3, khi nào không cần, kèm lỗi hay gặp và bài tập.",
-      "published": "2026-10-12T00:30:00+00:00",
+      "path": "/bai-viet/phan-biet-cau-truc-prefer-would-rather-va-would-prefer",
+      "title": "Prefer, would prefer và would rather: ba cách nói “thích hơn”",
+      "description": "Phân biệt prefer, would prefer và would rather qua tình huống chọn món: đi với to V hay V nguyên mẫu, dùng than hay to, và cách nói muốn người khác làm gì.",
+      "published": "2026-10-22T04:30:00+00:00",
       "category": "ngu-phap",
       "level": "B1",
       "minutes": 6
@@ -1042,156 +925,165 @@
   ],
   "/bai-viet/chu-de/giao-tiep": [
     {
-      "path": "/bai-viet/cach-tu-hoc-giao-tiep-tieng-anh-tai-nha",
-      "title": "Luyện nói tiếng Anh một mình ở nhà: 6 cách không cần bạn tập cùng",
-      "description": "Sáu cách tự luyện nói tiếng Anh ở nhà khi không có ai nói cùng, kèm câu mẫu cho từng cách, một tuần luyện mẫu và các lỗi khiến việc tự học dễ bỏ dở.",
-      "published": "2026-12-17T00:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-o-san-bay",
-      "title": "Bay chuyến quốc tế đầu tiên: tiếng Anh từ quầy check-in tới băng chuyền",
-      "description": "Đi theo đúng hành trình một chuyến bay: câu nhân viên hay hỏi, câu bạn cần đáp ở check-in, an ninh, nhập cảnh, trên máy bay và khi mất hành lý.",
-      "published": "2026-12-07T07:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 8
-    },
-    {
-      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-hoi-duong",
-      "title": "Lạc giữa phố lạ: hỏi đường và chỉ đường bằng tiếng Anh cho trôi chảy",
-      "description": "Cách bắt chuyện với người lạ, nghe hiểu lời chỉ đường, kiểm tra lại cho chắc và tự chỉ đường cho khách nước ngoài ở phố cổ. Có hội thoại và bài tập.",
-      "published": "2026-11-26T07:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 6
-    },
-    {
-      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-di-kham-benh-tai-benh-vien",
-      "title": "Ốm khi ở nước ngoài: cách tả triệu chứng với bác sĩ bằng tiếng Anh",
-      "description": "Từ lúc gọi đặt lịch, khai thông tin ở quầy, tả cơn đau với bác sĩ tới lúc mua thuốc. Có câu hỏi bác sĩ hay dùng, hội thoại mẫu và bài nhập vai.",
-      "published": "2026-11-22T01:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 7
-    },
-    {
-      "path": "/bai-viet/cau-giao-tieng-anh-khi-di-mua-sam",
-      "title": "Đi mua sắm bằng tiếng Anh: từ lúc bước vào đến khi đổi trả hàng",
-      "description": "Câu tiếng Anh khi đi mua sắm theo từng bước: xem hàng, thử đồ, hỏi giá, trả tiền và đổi trả. Có câu cho cả khách lẫn người bán, hội thoại mẫu và bài nhập vai.",
-      "published": "2026-11-21T05:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/meo-vuot-qua-noi-so-noi-tieng-anh",
-      "title": "Sợ nói tiếng Anh? Bắt đầu từ những câu thật nhỏ, nói từng chút một",
-      "description": "Hiểu vì sao bạn “đứng hình” khi phải nói tiếng Anh, học các câu giúp câu giờ và làm theo kế hoạch 4 tuần để mở miệng nói tự nhiên hơn.",
-      "published": "2026-11-14T00:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 7
-    },
-    {
-      "path": "/bai-viet/cach-luyen-shadowing-cho-nguoi-moi-bat-dau",
-      "title": "Shadowing cho người mới: nói đuổi theo băng qua 5 bước nhỏ",
-      "description": "Cách luyện shadowing cho người mới: chọn đoạn nghe, đánh dấu nhấn và nối âm, nói theo có chữ rồi không chữ. Có đoạn mẫu, lịch 2 tuần và lỗi hay gặp.",
-      "published": "2026-11-11T21:30:00+00:00",
+      "path": "/bai-viet/luyen-nghe-tieng-anh-moi-ngay-15-phut-lam-gi-de-tien-bo",
+      "title": "15 phút nghe tiếng Anh mỗi ngày: chia nhỏ thế nào cho có tác dụng",
+      "description": "Một cách chia 15 phút nghe tiếng Anh thành 4 chặng rõ ràng, lịch 7 ngày luân phiên, tiêu chí chọn bài nghe vừa sức và các lỗi khiến nghe mãi không lên.",
+      "published": "2026-12-14T21:30:00+00:00",
       "category": "giao-tiep",
       "level": "A2",
       "minutes": 5
     },
     {
       "path": "/bai-viet/cach-gioi-thieu-ban-than-bang-tieng-anh",
-      "title": "Giới thiệu bản thân bằng tiếng Anh: ba phiên bản cho ba hoàn cảnh",
-      "description": "Ba cách giới thiệu bản thân bằng tiếng Anh: làm quen nhanh, trong lớp học và khi phỏng vấn. Có đoạn mẫu, cách đáp khi được hỏi lại, lỗi hay gặp và bài dịch.",
-      "published": "2026-11-02T04:30:00+00:00",
+      "title": "Giới thiệu bản thân bằng tiếng Anh: mẫu ngắn, phỏng vấn",
+      "description": "Giới thiệu bản thân bằng tiếng Anh: nói tên, tuổi, nơi ở, việc học hoặc công việc, sở thích. Mẫu cho lớp 6, phỏng vấn, CV, câu lạc bộ, có dịch.",
+      "published": "2026-12-11T02:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 13
+    },
+    {
+      "path": "/bai-viet/cach-tu-hoc-giao-tiep-tieng-anh-tai-nha",
+      "title": "Luyện nói tiếng Anh một mình ở nhà: 6 cách không cần bạn tập cùng",
+      "description": "Sáu cách tự luyện nói tiếng Anh ở nhà khi không có ai nói cùng, kèm câu mẫu cho từng cách, một tuần luyện mẫu và các lỗi khiến việc tự học dễ bỏ dở.",
+      "published": "2026-12-10T06:30:00+00:00",
       "category": "giao-tiep",
       "level": "A2",
       "minutes": 6
-    },
-    {
-      "path": "/bai-viet/luyen-nghe-tieng-anh-moi-ngay-15-phut-lam-gi-de-tien-bo",
-      "title": "15 phút nghe tiếng Anh mỗi ngày: chia nhỏ thế nào cho có tác dụng",
-      "description": "Một cách chia 15 phút nghe tiếng Anh thành 4 chặng rõ ràng, lịch 7 ngày luân phiên, tiêu chí chọn bài nghe vừa sức và các lỗi khiến nghe mãi không lên.",
-      "published": "2026-10-28T02:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "A2",
-      "minutes": 5
-    },
-    {
-      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-lam-viec-van-phong",
-      "title": "Một ngày ở công ty nước ngoài: tiếng Anh từ lúc vào ca tới lúc về",
-      "description": "Đi theo một ngày làm việc thật: chào đồng nghiệp, nhờ việc, họp, nhắn tin, xin về sớm. Kèm câu cho cả hai vai và các lỗi người Việt hay mắc.",
-      "published": "2026-10-27T06:30:00+00:00",
-      "category": "giao-tiep",
-      "level": "B1",
-      "minutes": 7
     },
     {
       "path": "/bai-viet/hoc-tieng-anh-tu-con-so-0-lo-trinh-3-thang",
       "title": "Mất gốc tiếng Anh: kế hoạch 12 tuần đầu, mỗi ngày 30 phút",
       "description": "Kế hoạch 12 tuần cho người học lại tiếng Anh từ đầu: mỗi giai đoạn học gì, cuối giai đoạn làm được gì, một buổi 30 phút trông ra sao và lỗi hay gặp.",
-      "published": "2026-10-25T23:30:00+00:00",
+      "published": "2026-11-30T22:30:00+00:00",
       "category": "giao-tiep",
       "level": "A1",
       "minutes": 6
     },
     {
-      "path": "/bai-viet/cach-giu-thoi-quen-hoc-tieng-anh-moi-ngay",
-      "title": "Học tiếng Anh mỗi ngày mà không bỏ ngang: kế hoạch 10 phút cho người bận",
-      "description": "Vì sao hứng khởi thứ Hai thường tắt vào thứ Năm, cách gắn tiếng Anh vào thói quen sẵn có, kế hoạch bốn tuần dạng checklist và cụm từ về sự kiên trì.",
-      "published": "2026-10-24T07:30:00+00:00",
+      "path": "/bai-viet/meo-vuot-qua-noi-so-noi-tieng-anh",
+      "title": "Sợ nói tiếng Anh? Bắt đầu từ những câu thật nhỏ, nói từng chút một",
+      "description": "Hiểu vì sao bạn “đứng hình” khi phải nói tiếng Anh, học các câu giúp câu giờ và làm theo kế hoạch 4 tuần để mở miệng nói tự nhiên hơn.",
+      "published": "2026-11-30T02:30:00+00:00",
       "category": "giao-tiep",
       "level": "A2",
       "minutes": 6
     },
     {
-      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-di-xe-bus",
-      "title": "Đi xe buýt, tàu điện ở nước ngoài: nói gì từ trạm chờ tới lúc xuống",
-      "description": "Hỏi tuyến, mua vé, quẹt thẻ, hỏi trạm và đổi tuyến khi đi xe buýt hay tàu điện. Có câu cho cả hành khách lẫn tài xế, lỗi hay gặp và bài dịch.",
-      "published": "2026-10-22T04:30:00+00:00",
+      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-hoi-duong",
+      "title": "Lạc giữa phố lạ: hỏi đường và chỉ đường bằng tiếng Anh cho trôi chảy",
+      "description": "Cách bắt chuyện với người lạ, nghe hiểu lời chỉ đường, kiểm tra lại cho chắc và tự chỉ đường cho khách nước ngoài ở phố cổ. Có hội thoại và bài tập.",
+      "published": "2026-11-25T00:30:00+00:00",
       "category": "giao-tiep",
       "level": "A2",
       "minutes": 6
+    },
+    {
+      "path": "/bai-viet/cau-giao-tieng-anh-khi-di-mua-sam",
+      "title": "Đi mua sắm bằng tiếng Anh: từ lúc bước vào đến khi đổi trả hàng",
+      "description": "Câu tiếng Anh khi đi mua sắm theo từng bước: xem hàng, thử đồ, hỏi giá, trả tiền và đổi trả. Có câu cho cả khách lẫn người bán, hội thoại mẫu và bài nhập vai.",
+      "published": "2026-11-16T23:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 5
     },
     {
       "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-di-nha-hang",
       "title": "Ăn nhà hàng bằng tiếng Anh: từ cuộc gọi đặt bàn tới lúc thanh toán",
       "description": "Đặt bàn, gọi món, dặn không cay, báo món sai, xin hóa đơn và chia tiền. Câu cho cả thực khách lẫn phục vụ, kèm hội thoại và bài nhập vai.",
-      "published": "2026-10-20T01:30:00+00:00",
+      "published": "2026-11-14T00:30:00+00:00",
       "category": "giao-tiep",
       "level": "A2",
       "minutes": 7
     },
     {
+      "path": "/bai-viet/cach-giu-thoi-quen-hoc-tieng-anh-moi-ngay",
+      "title": "Học tiếng Anh mỗi ngày mà không bỏ ngang: kế hoạch 10 phút cho người bận",
+      "description": "Vì sao hứng khởi thứ Hai thường tắt vào thứ Năm, cách gắn tiếng Anh vào thói quen sẵn có, kế hoạch bốn tuần dạng checklist và cụm từ về sự kiên trì.",
+      "published": "2026-11-08T22:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
+      "path": "/bai-viet/cach-luyen-shadowing-cho-nguoi-moi-bat-dau",
+      "title": "Shadowing cho người mới: nói đuổi theo băng qua 5 bước nhỏ",
+      "description": "Cách luyện shadowing cho người mới: chọn đoạn nghe, đánh dấu nhấn và nối âm, nói theo có chữ rồi không chữ. Có đoạn mẫu, lịch 2 tuần và lỗi hay gặp.",
+      "published": "2026-11-05T23:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 5
+    },
+    {
+      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-di-xe-bus",
+      "title": "Đi xe buýt, tàu điện ở nước ngoài: nói gì từ trạm chờ tới lúc xuống",
+      "description": "Hỏi tuyến, mua vé, quẹt thẻ, hỏi trạm và đổi tuyến khi đi xe buýt hay tàu điện. Có câu cho cả hành khách lẫn tài xế, lỗi hay gặp và bài dịch.",
+      "published": "2026-11-05T03:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 6
+    },
+    {
       "path": "/bai-viet/nhung-am-tieng-anh-nguoi-viet-hay-phat-am-sai-va-cach-sua",
       "title": "Bốn nhóm âm người Việt hay đọc sai và cách tự sửa tại nhà",
       "description": "Nhận ra lỗi bỏ âm cuối, đọc th thành t hay đ, lẫn s với sh, ship với sheep. Có cặp từ để luyện, bài nghe phân biệt và lịch luyện 10 phút mỗi ngày.",
-      "published": "2026-10-14T03:30:00+00:00",
+      "published": "2026-11-04T07:30:00+00:00",
       "category": "giao-tiep",
       "level": "A1",
       "minutes": 5
+    },
+    {
+      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-o-san-bay",
+      "title": "Bay chuyến quốc tế đầu tiên: tiếng Anh từ quầy check-in tới băng chuyền",
+      "description": "Đi theo đúng hành trình một chuyến bay: câu nhân viên hay hỏi, câu bạn cần đáp ở check-in, an ninh, nhập cảnh, trên máy bay và khi mất hành lý.",
+      "published": "2026-10-30T05:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 8
+    },
+    {
+      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-lam-viec-van-phong",
+      "title": "Một ngày ở công ty nước ngoài: tiếng Anh từ lúc vào ca tới lúc về",
+      "description": "Đi theo một ngày làm việc thật: chào đồng nghiệp, nhờ việc, họp, nhắn tin, xin về sớm. Kèm câu cho cả hai vai và các lỗi người Việt hay mắc.",
+      "published": "2026-10-28T02:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "B1",
+      "minutes": 7
+    },
+    {
+      "path": "/bai-viet/mau-cau-tieng-anh-giao-tiep-khi-di-kham-benh-tai-benh-vien",
+      "title": "Ốm khi ở nước ngoài: cách tả triệu chứng với bác sĩ bằng tiếng Anh",
+      "description": "Từ lúc gọi đặt lịch, khai thông tin ở quầy, tả cơn đau với bác sĩ tới lúc mua thuốc. Có câu hỏi bác sĩ hay dùng, hội thoại mẫu và bài nhập vai.",
+      "published": "2026-10-19T05:30:00+00:00",
+      "category": "giao-tiep",
+      "level": "A2",
+      "minutes": 7
     }
   ],
   "/bai-viet/chu-de/viet": [
     {
+      "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-ky-nghi-he",
+      "title": "Đoạn văn tiếng Anh về kỳ nghỉ hè: kể chuyến đi bằng quá khứ đơn",
+      "description": "Đọc một đoạn văn mẫu về chuyến đi biển, tách dàn ý 5 bước, học động từ quá khứ và cụm từ kể chuyện để tự viết đoạn văn về kỳ nghỉ hè của bạn.",
+      "published": "2026-12-17T00:30:00+00:00",
+      "category": "viet",
+      "level": "A2",
+      "minutes": 8
+    },
+    {
       "path": "/bai-viet/cach-viet-email-tieng-anh-thuong-mai-co-ban",
       "title": "Email tiếng Anh công việc cho người mới: bố cục, câu mẫu và lỗi hay gặp",
       "description": "Mổ xẻ một email hỏi báo giá thật ngắn để nắm bố cục email công việc, học câu mẫu cho từng phần, cách viết lịch sự mà không cứng nhắc và tránh lỗi người Việt hay mắc.",
-      "published": "2026-12-13T05:30:00+00:00",
+      "published": "2026-11-11T01:30:00+00:00",
       "category": "viet",
       "level": "B1",
       "minutes": 8
     },
     {
-      "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-ky-nghi-he",
-      "title": "Đoạn văn tiếng Anh về kỳ nghỉ hè: kể chuyến đi bằng quá khứ đơn",
-      "description": "Đọc một đoạn văn mẫu về chuyến đi biển, tách dàn ý 5 bước, học động từ quá khứ và cụm từ kể chuyện để tự viết đoạn văn về kỳ nghỉ hè của bạn.",
-      "published": "2026-12-11T02:30:00+00:00",
+      "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-ngay-tet-nguyen-dan",
+      "title": "Viết về Tết Nguyên Đán bằng tiếng Anh: đoạn mẫu, dàn ý và lỗi hay gặp",
+      "description": "Viết đoạn văn tiếng Anh về Tết theo dòng thời gian trước Tết, đêm giao thừa và mùng Một, kèm từ vựng, cách giải thích phong tục và bài dịch có đáp án.",
+      "published": "2026-11-02T04:30:00+00:00",
       "category": "viet",
       "level": "A2",
       "minutes": 8
@@ -1200,7 +1092,7 @@
       "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-uoc-mo-nghe-nghiep",
       "title": "Viết đoạn văn tiếng Anh về nghề mơ ước: lý do, kế hoạch và đoạn mẫu",
       "description": "Viết đoạn văn tiếng Anh về nghề mơ ước theo bốn câu hỏi: nghề gì, vì sao, công việc ra sao, bạn sẽ làm gì. Có hai đoạn mẫu, cụm từ, lỗi hay gặp và bài dịch.",
-      "published": "2026-11-11T01:30:00+00:00",
+      "published": "2026-10-27T06:30:00+00:00",
       "category": "viet",
       "level": "A2",
       "minutes": 8
@@ -1209,28 +1101,10 @@
       "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-so-thich-ca-nhan",
       "title": "Viết về sở thích bằng tiếng Anh: đoạn mẫu, cụm từ và lỗi cần tránh",
       "description": "Đọc đoạn mẫu về trồng cây ban công, học cách nói like/enjoy + V-ing, kể bạn bắt đầu thế nào và vì sao thích, rồi tự viết đoạn văn về sở thích của bạn.",
-      "published": "2026-11-04T07:30:00+00:00",
+      "published": "2026-10-23T00:30:00+00:00",
       "category": "viet",
       "level": "A2",
       "minutes": 7
-    },
-    {
-      "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-gia-dinh",
-      "title": "Viết đoạn văn tiếng Anh về gia đình cho người mới bắt đầu",
-      "description": "Từ một đoạn văn mẫu 90 chữ, bạn học cách giới thiệu từng người trong nhà, dùng he/she và my/his/her đúng, tránh lỗi quen thuộc và tự viết bài của mình.",
-      "published": "2026-10-25T03:30:00+00:00",
-      "category": "viet",
-      "level": "A1",
-      "minutes": 7
-    },
-    {
-      "path": "/bai-viet/cach-viet-doan-van-tieng-anh-ve-ngay-tet-nguyen-dan",
-      "title": "Viết về Tết Nguyên Đán bằng tiếng Anh: đoạn mẫu, dàn ý và lỗi hay gặp",
-      "description": "Viết đoạn văn tiếng Anh về Tết theo dòng thời gian trước Tết, đêm giao thừa và mùng Một, kèm từ vựng, cách giải thích phong tục và bài dịch có đáp án.",
-      "published": "2026-10-17T22:30:00+00:00",
-      "category": "viet",
-      "level": "A2",
-      "minutes": 8
     }
   ],
   "/bai-viet/chu-de/doc-hieu": []

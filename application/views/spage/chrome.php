@@ -3,7 +3,7 @@
 $shellData ??= json_decode(file_get_contents(__DIR__.'/home-content.json'), true, flags: JSON_THROW_ON_ERROR);
 $sourceLink ??= [Home::class, 'spageLink'];
 $groups ??= [4 => 'Từ vựng', 8 => 'Ngữ pháp & mẫu câu', 15 => 'Chơi & luyện', 17 => 'Về Một Chút English'];
-$shortcuts ??= ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-choi-hoc-tieng-anh'=>'Ôn tập vui','/#titles'=>'Danh hiệu','/tu-vung'=>'Từ vựng','/#faq'=>'Hỏi đáp'];
+$shortcuts ??= ['/#features'=>'Tính năng','/#exercises'=>'Kiểu bài','/tro-choi-hoc-tieng-anh'=>'Ôn tập vui','/tu-vung'=>'Từ vựng','/#faq'=>'Hỏi đáp'];
 $currentPath ??= '/';
 $chromeUser = current_user();
 $chromeName = $chromeUser ? trim((string) $chromeUser['name']) : '';
@@ -35,7 +35,7 @@ $loginHref = '/login'.(in_array($currentPath, ['/', '/login', '/register', '/log
     </header>
     <dialog id="library-menu" class="library-menu" aria-labelledby="library-menu-title">
         <div class="menu-heading">
-            <h2 id="library-menu-title">Menu</h2>
+            <p id="library-menu-title" class="menu-title">Menu</p>
             <form method="dialog">
                 <button class="menu-toggle" type="submit" aria-label="Đóng menu" autofocus>×</button>
             </form>

@@ -74,6 +74,7 @@
 .catalog-shell .catalog-footer a { color: white; text-decoration: none; }
 .catalog-shell .catalog-footer a:hover { text-decoration: underline; }
 .catalog-shell .library-content h1 { font-size: clamp(2rem, 4.4vw, 3.25rem); text-wrap: balance; }
+@media (min-width: 900px) { .catalog-shell .library-content h1 { text-wrap: wrap; max-width: none; } }
 .catalog-shell .library-content .panel { border-width: 2px; }
 .catalog-shell .dictionary-entries li { border: 1px solid var(--ink); }
 .catalog-shell .library-menu nav a[aria-current] { background: var(--sun-soft); color: var(--ink); }
@@ -307,25 +308,7 @@
 .catalog-shell .library-content ol:has(> li.panel > p:first-child > span.align-center.small:first-child) > li.panel { margin: 0; padding: 12px 16px; }
 .catalog-shell .library-content ol > li.panel > p:first-child > span.align-center.small:first-child { display: none; }
 
-/* Pagination: light pills instead of chunky cards. */
-.catalog-shell :is(nav[aria-label^="Phân trang"], .library-content nav:has(> a[href*="trang="])) { gap: var(--space-sm); }
-.catalog-shell :is(nav[aria-label^="Phân trang"], .library-content nav:has(> a[href*="trang="])) > a {
-    min-height: 36px;
-    margin: 0;
-    padding: 6px 16px;
-    border: 1px solid #cfd5e2;
-    border-radius: 999px;
-    background: white;
-    box-shadow: none;
-    font-size: .875rem;
-    font-weight: 700;
-    text-decoration: none;
-}
-.catalog-shell :is(nav[aria-label^="Phân trang"], .library-content nav:has(> a[href*="trang="])) > a:hover {
-    border-color: var(--ink);
-    background: var(--sun-soft);
-    box-shadow: none;
-}
+/* Phân trang: xem .pager trong home.css */
 
 /* Breathing room: block siblings inside an article never touch.
    The base rule (library.css) skips div, so "div + nav" and "div + ul" ended up at 0px. */
@@ -883,8 +866,11 @@ main.catalog-login:has(.auth-panel), .app-shell .shell > main:has(.auth-panel) {
 
 /* Thu nhỏ toàn giao diện để màn hình hiển thị được nhiều nội dung hơn */
 body.redesign { zoom: .88; }
+/* Phần tử phủ kín màn hình (menu trượt) phải bù zoom, nếu không chỉ cao ~88–90% màn hình. */
+body.redesign .library-menu { height: calc(100dvh / .88); }
 @media (max-width: 760px) {
     body.redesign { zoom: .9; }
+    body.redesign .library-menu { height: calc(100dvh / .9); }
     /* iOS tự phóng to khi ô nhập < 16px: bù lại phần zoom */
     body.redesign :is(input, select, textarea) { font-size: max(1em, 17.8px); }
 }
@@ -981,3 +967,21 @@ body.redesign { zoom: .88; }
 /* Hide leftover buttons/links that point to the old spage.vn site. */
 .library-content a[href*="spage.vn"] { display: none !important; }
 .library-content p:has(> a[href*="spage.vn"]:only-child) { display: none; }
+
+/* Ôn tập vui: thanh nhóm trò chơi + thẻ "sắp có" */
+.catalog-shell .library-content .arcade-cats ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.catalog-shell .library-content .arcade-cats a {
+    display: inline-flex; align-items: center; min-height: 40px; padding: 6px 14px; border: 2px solid var(--ink); border-radius: 999px;
+    background: #fff; color: var(--ink); font-weight: 800; font-size: .9rem; text-decoration: none; box-shadow: 0 2px 0 var(--ink);
+}
+.catalog-shell .library-content .arcade-cats a:hover { background: #fff4c2; }
+.catalog-shell .library-content .arcade-tile.is-soon > div {
+    display: flex; flex-direction: column; align-items: center; gap: 8px; height: 100%; padding: 22px 12px 16px; text-align: center;
+    border: 2px dashed #b8c4d8; border-radius: 18px; background: #f7f9fc; color: #6a7a96;
+}
+.catalog-shell .library-content .arcade-soon { margin-top: auto; padding: 4px 12px; border-radius: 999px; background: #e9eef6; color: #50607c; font-weight: 800; font-size: .85rem; }
+@media (max-width: 640px) {
+    .catalog-shell .library-content .arcade-cats ul { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+    .catalog-shell .library-content .arcade-cats a { white-space: nowrap; }
+}
+@media (min-width: 900px) { .catalog-shell .library-content .arcade-featured { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); } }

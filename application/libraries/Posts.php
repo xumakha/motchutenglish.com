@@ -540,7 +540,7 @@ final class Posts
         foreach (self::CATEGORIES as $key => [$name, $c, $i]) {
             $tabs .= '<li><a class="align-center panel small bold'.($key === $current ? '' : ' bordered white subtle').'" href="/bai-viet/chu-de/'.$key.'">'.self::emoji($c, $i).' '.h($name).'</a></li>';
         }
-        $html = '<div><p>'.self::emoji($char, $icon).'</p><h1 class="bold">'.h($title).'</h1><p class="subtle">'.h($lead).'</p></div>'."\n"
+        $html = '<div><h1 class="bold">'.h($title).'</h1><p class="subtle">'.h($lead).'</p></div>'."\n"
             .'<nav class="overflow"><ul>'.$tabs.'</ul></nav>'."\n";
         $slice = array_slice($items, ($pageNumber - 1) * self::PER_PAGE, self::PER_PAGE);
         if ($slice === []) {
@@ -559,11 +559,7 @@ final class Posts
             $html .= '<ul class="grid cols-2 cols-3">'.implode('', array_map([self::class, 'card'], $slice)).'</ul>'."\n";
         }
         if ($pages > 1) {
-            $html .= '<nav class="align-center">';
-            if ($pageNumber > 1) $html .= '<a class="align-center panel bordered white small bold" href="'.h($path.($pageNumber > 2 ? '?trang='.($pageNumber - 1) : '')).'"> Trước</a>';
-            $html .= '<span class="small bold subtle">Trang '.$pageNumber.'/'.$pages.'</span>';
-            if ($pageNumber < $pages) $html .= '<a class="align-center panel bordered white small bold" href="'.h($path.'?trang='.($pageNumber + 1)).'">Sau </a>';
-            $html .= '</nav>'."\n";
+            $html .= pagination_html($pageNumber, $pages, static fn(int $n): string => $path.($n > 1 ? '?trang='.$n : ''), 'Phân trang bài viết')."\n";
         }
         return ['title' => $title.($pageNumber > 1 ? ' – Trang '.$pageNumber : ''), 'description' => $lead ?: $title, 'html' => $html.self::feedback()];
     }

@@ -1,0 +1,848 @@
+{
+ "accept": {
+  "base": "accept",
+  "v2": "accepted",
+  "v3": "accepted",
+  "ing": "accepting",
+  "s3": "accepts",
+  "vi": "chấp nhận, nhận lời",
+  "ed": "ɪd"
+ },
+ "add": {
+  "base": "add",
+  "v2": "added",
+  "v3": "added",
+  "ing": "adding",
+  "s3": "adds",
+  "vi": "thêm, cộng",
+  "ed": "ɪd"
+ },
+ "admire": {
+  "base": "admire",
+  "v2": "admired",
+  "v3": "admired",
+  "ing": "admiring",
+  "s3": "admires",
+  "vi": "ngưỡng mộ, chiêm ngưỡng",
+  "ed": "d"
+ },
+ "admit": {
+  "base": "admit",
+  "v2": "admitted",
+  "v3": "admitted",
+  "ing": "admitting",
+  "s3": "admits",
+  "vi": "thừa nhận; cho vào",
+  "ed": "ɪd"
+ },
+ "agree": {
+  "base": "agree",
+  "v2": "agreed",
+  "v3": "agreed",
+  "ing": "agreeing",
+  "s3": "agrees",
+  "vi": "đồng ý, tán thành",
+  "ed": "d"
+ },
+ "allow": {
+  "base": "allow",
+  "v2": "allowed",
+  "v3": "allowed",
+  "ing": "allowing",
+  "s3": "allows",
+  "vi": "cho phép",
+  "ed": "d"
+ },
+ "answer": {
+  "base": "answer",
+  "v2": "answered",
+  "v3": "answered",
+  "ing": "answering",
+  "s3": "answers",
+  "vi": "trả lời; nghe (điện thoại)",
+  "ed": "d"
+ },
+ "apologize": {
+  "base": "apologize",
+  "v2": "apologized",
+  "v3": "apologized",
+  "ing": "apologizing",
+  "s3": "apologizes",
+  "vi": "xin lỗi",
+  "ed": "d"
+ },
+ "appear": {
+  "base": "appear",
+  "v2": "appeared",
+  "v3": "appeared",
+  "ing": "appearing",
+  "s3": "appears",
+  "vi": "xuất hiện; có vẻ",
+  "ed": "d"
+ },
+ "apply": {
+  "base": "apply",
+  "v2": "applied",
+  "v3": "applied",
+  "ing": "applying",
+  "s3": "applies",
+  "vi": "nộp đơn; áp dụng; bôi",
+  "ed": "d"
+ },
+ "arrange": {
+  "base": "arrange",
+  "v2": "arranged",
+  "v3": "arranged",
+  "ing": "arranging",
+  "s3": "arranges",
+  "vi": "sắp xếp, bố trí",
+  "ed": "d"
+ },
+ "arrive": {
+  "base": "arrive",
+  "v2": "arrived",
+  "v3": "arrived",
+  "ing": "arriving",
+  "s3": "arrives",
+  "vi": "đến, tới nơi",
+  "ed": "d"
+ },
+ "ask": {
+  "base": "ask",
+  "v2": "asked",
+  "v3": "asked",
+  "ing": "asking",
+  "s3": "asks",
+  "vi": "hỏi; nhờ, yêu cầu",
+  "ed": "t"
+ },
+ "attend": {
+  "base": "attend",
+  "v2": "attended",
+  "v3": "attended",
+  "ing": "attending",
+  "s3": "attends",
+  "vi": "tham dự, theo học",
+  "ed": "ɪd"
+ },
+ "avoid": {
+  "base": "avoid",
+  "v2": "avoided",
+  "v3": "avoided",
+  "ing": "avoiding",
+  "s3": "avoids",
+  "vi": "tránh, né",
+  "ed": "ɪd"
+ },
+ "bake": {
+  "base": "bake",
+  "v2": "baked",
+  "v3": "baked",
+  "ing": "baking",
+  "s3": "bakes",
+  "vi": "nướng (bánh)",
+  "ed": "t"
+ },
+ "believe": {
+  "base": "believe",
+  "v2": "believed",
+  "v3": "believed",
+  "ing": "believing",
+  "s3": "believes",
+  "vi": "tin, tin tưởng",
+  "ed": "d"
+ },
+ "belong": {
+  "base": "belong",
+  "v2": "belonged",
+  "v3": "belonged",
+  "ing": "belonging",
+  "s3": "belongs",
+  "vi": "thuộc về",
+  "ed": "d"
+ },
+ "boil": {
+  "base": "boil",
+  "v2": "boiled",
+  "v3": "boiled",
+  "ing": "boiling",
+  "s3": "boils",
+  "vi": "đun sôi, luộc",
+  "ed": "d"
+ },
+ "book": {
+  "base": "book",
+  "v2": "booked",
+  "v3": "booked",
+  "ing": "booking",
+  "s3": "books",
+  "vi": "đặt (chỗ, vé, phòng)",
+  "ed": "t"
+ },
+ "borrow": {
+  "base": "borrow",
+  "v2": "borrowed",
+  "v3": "borrowed",
+  "ing": "borrowing",
+  "s3": "borrows",
+  "vi": "mượn, vay",
+  "ed": "d"
+ },
+ "brush": {
+  "base": "brush",
+  "v2": "brushed",
+  "v3": "brushed",
+  "ing": "brushing",
+  "s3": "brushes",
+  "vi": "chải, đánh (răng)",
+  "ed": "t"
+ },
+ "call": {
+  "base": "call",
+  "v2": "called",
+  "v3": "called",
+  "ing": "calling",
+  "s3": "calls",
+  "vi": "gọi (điện); gọi là",
+  "ed": "d"
+ },
+ "carry": {
+  "base": "carry",
+  "v2": "carried",
+  "v3": "carried",
+  "ing": "carrying",
+  "s3": "carries",
+  "vi": "mang, xách, chở",
+  "ed": "d"
+ },
+ "celebrate": {
+  "base": "celebrate",
+  "v2": "celebrated",
+  "v3": "celebrated",
+  "ing": "celebrating",
+  "s3": "celebrates",
+  "vi": "tổ chức ăn mừng, kỷ niệm",
+  "ed": "ɪd"
+ },
+ "change": {
+  "base": "change",
+  "v2": "changed",
+  "v3": "changed",
+  "ing": "changing",
+  "s3": "changes",
+  "vi": "thay đổi; thay, đổi",
+  "ed": "d"
+ },
+ "chat": {
+  "base": "chat",
+  "v2": "chatted",
+  "v3": "chatted",
+  "ing": "chatting",
+  "s3": "chats",
+  "vi": "trò chuyện, tán gẫu",
+  "ed": "ɪd"
+ },
+ "check": {
+  "base": "check",
+  "v2": "checked",
+  "v3": "checked",
+  "ing": "checking",
+  "s3": "checks",
+  "vi": "kiểm tra",
+  "ed": "t"
+ },
+ "clap": {
+  "base": "clap",
+  "v2": "clapped",
+  "v3": "clapped",
+  "ing": "clapping",
+  "s3": "claps",
+  "vi": "vỗ tay",
+  "ed": "t"
+ },
+ "clean": {
+  "base": "clean",
+  "v2": "cleaned",
+  "v3": "cleaned",
+  "ing": "cleaning",
+  "s3": "cleans",
+  "vi": "lau chùi, dọn dẹp",
+  "ed": "d"
+ },
+ "climb": {
+  "base": "climb",
+  "v2": "climbed",
+  "v3": "climbed",
+  "ing": "climbing",
+  "s3": "climbs",
+  "vi": "leo, trèo",
+  "ed": "d"
+ },
+ "close": {
+  "base": "close",
+  "v2": "closed",
+  "v3": "closed",
+  "ing": "closing",
+  "s3": "closes",
+  "vi": "đóng, đóng cửa",
+  "ed": "d"
+ },
+ "collect": {
+  "base": "collect",
+  "v2": "collected",
+  "v3": "collected",
+  "ing": "collecting",
+  "s3": "collects",
+  "vi": "sưu tầm, thu gom; đón",
+  "ed": "ɪd"
+ },
+ "compare": {
+  "base": "compare",
+  "v2": "compared",
+  "v3": "compared",
+  "ing": "comparing",
+  "s3": "compares",
+  "vi": "so sánh",
+  "ed": "d"
+ },
+ "complain": {
+  "base": "complain",
+  "v2": "complained",
+  "v3": "complained",
+  "ing": "complaining",
+  "s3": "complains",
+  "vi": "phàn nàn, than phiền",
+  "ed": "d"
+ },
+ "complete": {
+  "base": "complete",
+  "v2": "completed",
+  "v3": "completed",
+  "ing": "completing",
+  "s3": "completes",
+  "vi": "hoàn thành",
+  "ed": "ɪd"
+ },
+ "connect": {
+  "base": "connect",
+  "v2": "connected",
+  "v3": "connected",
+  "ing": "connecting",
+  "s3": "connects",
+  "vi": "kết nối, nối",
+  "ed": "ɪd"
+ },
+ "contain": {
+  "base": "contain",
+  "v2": "contained",
+  "v3": "contained",
+  "ing": "containing",
+  "s3": "contains",
+  "vi": "chứa, bao gồm; kiềm chế, khống chế",
+  "ed": "d"
+ },
+ "continue": {
+  "base": "continue",
+  "v2": "continued",
+  "v3": "continued",
+  "ing": "continuing",
+  "s3": "continues",
+  "vi": "tiếp tục",
+  "ed": "d"
+ },
+ "control": {
+  "base": "control",
+  "v2": "controlled",
+  "v3": "controlled",
+  "ing": "controlling",
+  "s3": "controls",
+  "vi": "kiểm soát, điều khiển",
+  "ed": "d"
+ },
+ "cook": {
+  "base": "cook",
+  "v2": "cooked",
+  "v3": "cooked",
+  "ing": "cooking",
+  "s3": "cooks",
+  "vi": "nấu ăn",
+  "ed": "t"
+ },
+ "copy": {
+  "base": "copy",
+  "v2": "copied",
+  "v3": "copied",
+  "ing": "copying",
+  "s3": "copies",
+  "vi": "sao chép, chép lại",
+  "ed": "d"
+ },
+ "count": {
+  "base": "count",
+  "v2": "counted",
+  "v3": "counted",
+  "ing": "counting",
+  "s3": "counts",
+  "vi": "đếm; tính",
+  "ed": "ɪd"
+ },
+ "cover": {
+  "base": "cover",
+  "v2": "covered",
+  "v3": "covered",
+  "ing": "covering",
+  "s3": "covers",
+  "vi": "che, phủ, bao bọc",
+  "ed": "d"
+ },
+ "crash": {
+  "base": "crash",
+  "v2": "crashed",
+  "v3": "crashed",
+  "ing": "crashing",
+  "s3": "crashes",
+  "vi": "đâm, va; bị treo (máy)",
+  "ed": "t"
+ },
+ "cross": {
+  "base": "cross",
+  "v2": "crossed",
+  "v3": "crossed",
+  "ing": "crossing",
+  "s3": "crosses",
+  "vi": "băng qua, đi qua",
+  "ed": "t"
+ },
+ "cry": {
+  "base": "cry",
+  "v2": "cried",
+  "v3": "cried",
+  "ing": "crying",
+  "s3": "cries",
+  "vi": "khóc; kêu la",
+  "ed": "d"
+ },
+ "dance": {
+  "base": "dance",
+  "v2": "danced",
+  "v3": "danced",
+  "ing": "dancing",
+  "s3": "dances",
+  "vi": "nhảy, múa",
+  "ed": "t"
+ },
+ "decide": {
+  "base": "decide",
+  "v2": "decided",
+  "v3": "decided",
+  "ing": "deciding",
+  "s3": "decides",
+  "vi": "quyết định",
+  "ed": "ɪd"
+ },
+ "deliver": {
+  "base": "deliver",
+  "v2": "delivered",
+  "v3": "delivered",
+  "ing": "delivering",
+  "s3": "delivers",
+  "vi": "giao (hàng), chuyển",
+  "ed": "d"
+ },
+ "depend": {
+  "base": "depend",
+  "v2": "depended",
+  "v3": "depended",
+  "ing": "depending",
+  "s3": "depends",
+  "vi": "phụ thuộc; dựa vào",
+  "ed": "ɪd"
+ },
+ "describe": {
+  "base": "describe",
+  "v2": "described",
+  "v3": "described",
+  "ing": "describing",
+  "s3": "describes",
+  "vi": "miêu tả, mô tả",
+  "ed": "d"
+ },
+ "design": {
+  "base": "design",
+  "v2": "designed",
+  "v3": "designed",
+  "ing": "designing",
+  "s3": "designs",
+  "vi": "thiết kế",
+  "ed": "d"
+ },
+ "destroy": {
+  "base": "destroy",
+  "v2": "destroyed",
+  "v3": "destroyed",
+  "ing": "destroying",
+  "s3": "destroys",
+  "vi": "phá hủy, tàn phá",
+  "ed": "d"
+ },
+ "develop": {
+  "base": "develop",
+  "v2": "developed",
+  "v3": "developed",
+  "ing": "developing",
+  "s3": "develops",
+  "vi": "phát triển",
+  "ed": "t"
+ },
+ "die": {
+  "base": "die",
+  "v2": "died",
+  "v3": "died",
+  "ing": "dying",
+  "s3": "dies",
+  "vi": "chết; tắt, hết (pin)",
+  "ed": "d"
+ },
+ "disagree": {
+  "base": "disagree",
+  "v2": "disagreed",
+  "v3": "disagreed",
+  "ing": "disagreeing",
+  "s3": "disagrees",
+  "vi": "không đồng ý, bất đồng",
+  "ed": "d"
+ },
+ "discover": {
+  "base": "discover",
+  "v2": "discovered",
+  "v3": "discovered",
+  "ing": "discovering",
+  "s3": "discovers",
+  "vi": "khám phá, phát hiện",
+  "ed": "d"
+ },
+ "dislike": {
+  "base": "dislike",
+  "v2": "disliked",
+  "v3": "disliked",
+  "ing": "disliking",
+  "s3": "dislikes",
+  "vi": "không thích",
+  "ed": "t"
+ },
+ "download": {
+  "base": "download",
+  "v2": "downloaded",
+  "v3": "downloaded",
+  "ing": "downloading",
+  "s3": "downloads",
+  "vi": "tải xuống",
+  "ed": "ɪd"
+ },
+ "drop": {
+  "base": "drop",
+  "v2": "dropped",
+  "v3": "dropped",
+  "ing": "dropping",
+  "s3": "drops",
+  "vi": "làm rơi, đánh rơi; giảm",
+  "ed": "t"
+ },
+ "earn": {
+  "base": "earn",
+  "v2": "earned",
+  "v3": "earned",
+  "ing": "earning",
+  "s3": "earns",
+  "vi": "kiếm (tiền); giành được",
+  "ed": "d"
+ },
+ "end": {
+  "base": "end",
+  "v2": "ended",
+  "v3": "ended",
+  "ing": "ending",
+  "s3": "ends",
+  "vi": "kết thúc",
+  "ed": "ɪd"
+ },
+ "enjoy": {
+  "base": "enjoy",
+  "v2": "enjoyed",
+  "v3": "enjoyed",
+  "ing": "enjoying",
+  "s3": "enjoys",
+  "vi": "thích, tận hưởng",
+  "ed": "d"
+ },
+ "enter": {
+  "base": "enter",
+  "v2": "entered",
+  "v3": "entered",
+  "ing": "entering",
+  "s3": "enters",
+  "vi": "đi vào; nhập (dữ liệu)",
+  "ed": "d"
+ },
+ "escape": {
+  "base": "escape",
+  "v2": "escaped",
+  "v3": "escaped",
+  "ing": "escaping",
+  "s3": "escapes",
+  "vi": "trốn thoát, thoát khỏi",
+  "ed": "t"
+ },
+ "explain": {
+  "base": "explain",
+  "v2": "explained",
+  "v3": "explained",
+  "ing": "explaining",
+  "s3": "explains",
+  "vi": "giải thích",
+  "ed": "d"
+ },
+ "fail": {
+  "base": "fail",
+  "v2": "failed",
+  "v3": "failed",
+  "ing": "failing",
+  "s3": "fails",
+  "vi": "trượt, thất bại; không làm được",
+  "ed": "d"
+ },
+ "fill": {
+  "base": "fill",
+  "v2": "filled",
+  "v3": "filled",
+  "ing": "filling",
+  "s3": "fills",
+  "vi": "làm đầy, đổ đầy",
+  "ed": "d"
+ },
+ "finish": {
+  "base": "finish",
+  "v2": "finished",
+  "v3": "finished",
+  "ing": "finishing",
+  "s3": "finishes",
+  "vi": "hoàn thành, làm xong",
+  "ed": "t"
+ },
+ "fix": {
+  "base": "fix",
+  "v2": "fixed",
+  "v3": "fixed",
+  "ing": "fixing",
+  "s3": "fixes",
+  "vi": "sửa chữa; ấn định",
+  "ed": "t"
+ },
+ "follow": {
+  "base": "follow",
+  "v2": "followed",
+  "v3": "followed",
+  "ing": "following",
+  "s3": "follows",
+  "vi": "đi theo; làm theo",
+  "ed": "d"
+ },
+ "fry": {
+  "base": "fry",
+  "v2": "fried",
+  "v3": "fried",
+  "ing": "frying",
+  "s3": "fries",
+  "vi": "chiên, rán",
+  "ed": "d"
+ },
+ "guess": {
+  "base": "guess",
+  "v2": "guessed",
+  "v3": "guessed",
+  "ing": "guessing",
+  "s3": "guesses",
+  "vi": "đoán",
+  "ed": "t"
+ },
+ "happen": {
+  "base": "happen",
+  "v2": "happened",
+  "v3": "happened",
+  "ing": "happening",
+  "s3": "happens",
+  "vi": "xảy ra",
+  "ed": "d"
+ },
+ "hate": {
+  "base": "hate",
+  "v2": "hated",
+  "v3": "hated",
+  "ing": "hating",
+  "s3": "hates",
+  "vi": "ghét",
+  "ed": "ɪd"
+ },
+ "help": {
+  "base": "help",
+  "v2": "helped",
+  "v3": "helped",
+  "ing": "helping",
+  "s3": "helps",
+  "vi": "giúp, giúp đỡ",
+  "ed": "t"
+ },
+ "hope": {
+  "base": "hope",
+  "v2": "hoped",
+  "v3": "hoped",
+  "ing": "hoping",
+  "s3": "hopes",
+  "vi": "hy vọng, mong",
+  "ed": "t"
+ },
+ "hug": {
+  "base": "hug",
+  "v2": "hugged",
+  "v3": "hugged",
+  "ing": "hugging",
+  "s3": "hugs",
+  "vi": "ôm",
+  "ed": "d"
+ },
+ "hunt": {
+  "base": "hunt",
+  "v2": "hunted",
+  "v3": "hunted",
+  "ing": "hunting",
+  "s3": "hunts",
+  "vi": "săn; lùng tìm",
+  "ed": "ɪd"
+ },
+ "hurry": {
+  "base": "hurry",
+  "v2": "hurried",
+  "v3": "hurried",
+  "ing": "hurrying",
+  "s3": "hurries",
+  "vi": "vội vàng, khẩn trương",
+  "ed": "d"
+ },
+ "imagine": {
+  "base": "imagine",
+  "v2": "imagined",
+  "v3": "imagined",
+  "ing": "imagining",
+  "s3": "imagines",
+  "vi": "tưởng tượng; nghĩ rằng",
+  "ed": "d"
+ },
+ "improve": {
+  "base": "improve",
+  "v2": "improved",
+  "v3": "improved",
+  "ing": "improving",
+  "s3": "improves",
+  "vi": "cải thiện, tiến bộ",
+  "ed": "d"
+ },
+ "include": {
+  "base": "include",
+  "v2": "included",
+  "v3": "included",
+  "ing": "including",
+  "s3": "includes",
+  "vi": "bao gồm, gồm có",
+  "ed": "ɪd"
+ },
+ "introduce": {
+  "base": "introduce",
+  "v2": "introduced",
+  "v3": "introduced",
+  "ing": "introducing",
+  "s3": "introduces",
+  "vi": "giới thiệu",
+  "ed": "t"
+ },
+ "invite": {
+  "base": "invite",
+  "v2": "invited",
+  "v3": "invited",
+  "ing": "inviting",
+  "s3": "invites",
+  "vi": "mời",
+  "ed": "ɪd"
+ },
+ "join": {
+  "base": "join",
+  "v2": "joined",
+  "v3": "joined",
+  "ing": "joining",
+  "s3": "joins",
+  "vi": "tham gia, gia nhập",
+  "ed": "d"
+ },
+ "jump": {
+  "base": "jump",
+  "v2": "jumped",
+  "v3": "jumped",
+  "ing": "jumping",
+  "s3": "jumps",
+  "vi": "nhảy; tăng vọt",
+  "ed": "t"
+ },
+ "kick": {
+  "base": "kick",
+  "v2": "kicked",
+  "v3": "kicked",
+  "ing": "kicking",
+  "s3": "kicks",
+  "vi": "đá",
+  "ed": "t"
+ },
+ "kiss": {
+  "base": "kiss",
+  "v2": "kissed",
+  "v3": "kissed",
+  "ing": "kissing",
+  "s3": "kisses",
+  "vi": "hôn",
+  "ed": "t"
+ },
+ "knock": {
+  "base": "knock",
+  "v2": "knocked",
+  "v3": "knocked",
+  "ing": "knocking",
+  "s3": "knocks",
+  "vi": "gõ (cửa); va, làm đổ",
+  "ed": "t"
+ },
+ "land": {
+  "base": "land",
+  "v2": "landed",
+  "v3": "landed",
+  "ing": "landing",
+  "s3": "lands",
+  "vi": "hạ cánh; đáp xuống",
+  "ed": "ɪd"
+ },
+ "last": {
+  "base": "last",
+  "v2": "lasted",
+  "v3": "lasted",
+  "ing": "lasting",
+  "s3": "lasts",
+  "vi": "kéo dài; bền",
+  "ed": "ɪd"
+ },
+ "laugh": {
+  "base": "laugh",
+  "v2": "laughed",
+  "v3": "laughed",
+  "ing": "laughing",
+  "s3": "laughs",
+  "vi": "cười (thành tiếng)",
+  "ed": "t"
+ }
+}

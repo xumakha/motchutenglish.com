@@ -1,0 +1,999 @@
+{
+ "hang-up": {
+  "phrase": "hang up",
+  "base": "hang",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "cúp máy (điện thoại)",
+   "treo lên"
+  ],
+  "separable": true
+ },
+ "hold-back": {
+  "phrase": "hold back",
+  "base": "hold",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "kìm lại (nước mắt, cảm xúc)",
+   "cản trở, kìm hãm"
+  ],
+  "separable": true
+ },
+ "hold-on": {
+  "phrase": "hold on",
+  "base": "hold",
+  "level": "B1",
+  "synonym": "wait",
+  "senses": [
+   "chờ một chút",
+   "bám chặt, giữ chặt"
+  ],
+  "separable": null
+ },
+ "hold-up": {
+  "phrase": "hold up",
+  "base": "hold",
+  "level": "B1",
+  "synonym": "delay",
+  "senses": [
+   "làm chậm trễ",
+   "giơ lên"
+  ],
+  "separable": true
+ },
+ "keep-on": {
+  "phrase": "keep on",
+  "base": "keep",
+  "level": "B1",
+  "synonym": "continue",
+  "senses": [
+   "cứ tiếp tục",
+   "cứ mãi (gây khó chịu)"
+  ],
+  "separable": null
+ },
+ "keep-up-with": {
+  "phrase": "keep up with",
+  "base": "keep",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "theo kịp (ai, cái gì)",
+   "cập nhật (tin tức)"
+  ],
+  "separable": false
+ },
+ "keep-up": {
+  "phrase": "keep up",
+  "base": "keep",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "duy trì, giữ vững",
+   "theo kịp"
+  ],
+  "separable": true
+ },
+ "look-after": {
+  "phrase": "look after",
+  "base": "look",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "chăm sóc, trông nom",
+   "giữ gìn (đồ vật)"
+  ],
+  "separable": false
+ },
+ "look-around": {
+  "phrase": "look around",
+  "base": "look",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "nhìn quanh",
+   "đi xem một vòng"
+  ],
+  "separable": null
+ },
+ "look-back": {
+  "phrase": "look back",
+  "base": "look",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "nhìn lại (quá khứ)",
+   "ngoái lại, quay đầu nhìn"
+  ],
+  "separable": null
+ },
+ "look-down-on": {
+  "phrase": "look down on",
+  "base": "look",
+  "level": "B2",
+  "synonym": "despise",
+  "senses": [
+   "coi thường"
+  ],
+  "separable": false
+ },
+ "look-for": {
+  "phrase": "look for",
+  "base": "look",
+  "level": "A2",
+  "synonym": "seek",
+  "senses": [
+   "tìm (đồ, người)",
+   "tìm (việc, nhà)"
+  ],
+  "separable": false
+ },
+ "look-forward-to": {
+  "phrase": "look forward to",
+  "base": "look",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "mong chờ, háo hức đợi",
+   "mong nhận được (thư, tin)"
+  ],
+  "separable": false
+ },
+ "look-into": {
+  "phrase": "look into",
+  "base": "look",
+  "level": "B2",
+  "synonym": "investigate",
+  "senses": [
+   "xem xét, điều tra"
+  ],
+  "separable": false
+ },
+ "look-out-for": {
+  "phrase": "look out for",
+  "base": "look",
+  "level": "B1",
+  "synonym": "watch",
+  "senses": [
+   "để ý, chú ý tìm",
+   "che chở, quan tâm (ai)"
+  ],
+  "separable": false
+ },
+ "look-out": {
+  "phrase": "look out",
+  "base": "look",
+  "level": "A2",
+  "synonym": "beware",
+  "senses": [
+   "cẩn thận! coi chừng!"
+  ],
+  "separable": null
+ },
+ "look-over": {
+  "phrase": "look over",
+  "base": "look",
+  "level": "B1",
+  "synonym": "check",
+  "senses": [
+   "xem qua, kiểm tra nhanh"
+  ],
+  "separable": true
+ },
+ "look-through": {
+  "phrase": "look through",
+  "base": "look",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "lật xem, xem lướt",
+   "lục tìm (trong giấy tờ, vở)"
+  ],
+  "separable": false
+ },
+ "look-up-to": {
+  "phrase": "look up to",
+  "base": "look",
+  "level": "B1",
+  "synonym": "admire",
+  "senses": [
+   "kính trọng, ngưỡng mộ"
+  ],
+  "separable": false
+ },
+ "look-up": {
+  "phrase": "look up",
+  "base": "look",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "tra (từ điển, thông tin)",
+   "ngước lên",
+   "khá lên, tốt lên"
+  ],
+  "separable": true
+ },
+ "make-up-for": {
+  "phrase": "make up for",
+  "base": "make",
+  "level": "B1",
+  "synonym": "compensate",
+  "senses": [
+   "bù đắp, đền bù"
+  ],
+  "separable": false
+ },
+ "make-up": {
+  "phrase": "make up",
+  "base": "make",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "bịa ra",
+   "làm lành",
+   "chiếm, tạo thành"
+  ],
+  "separable": true
+ },
+ "pay-back": {
+  "phrase": "pay back",
+  "base": "pay",
+  "level": "B1",
+  "synonym": "repay",
+  "senses": [
+   "trả lại (tiền đã vay)"
+  ],
+  "separable": true
+ },
+ "pay-off": {
+  "phrase": "pay off",
+  "base": "pay",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "trả hết (nợ)",
+   "được đền đáp, có kết quả"
+  ],
+  "separable": true
+ },
+ "pick-on": {
+  "phrase": "pick on",
+  "base": "pick",
+  "level": "B1",
+  "synonym": "bully",
+  "senses": [
+   "bắt nạt, trêu chọc"
+  ],
+  "separable": false
+ },
+ "pick-out": {
+  "phrase": "pick out",
+  "base": "pick",
+  "level": "B1",
+  "synonym": "choose",
+  "senses": [
+   "chọn ra",
+   "nhận ra (giữa đám đông)"
+  ],
+  "separable": true
+ },
+ "pick-up": {
+  "phrase": "pick up",
+  "base": "pick",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "nhặt lên, cầm lên",
+   "đón (ai đó)",
+   "học được (một cách tự nhiên)"
+  ],
+  "separable": true
+ },
+ "put-aside": {
+  "phrase": "put aside",
+  "base": "put",
+  "level": "B1",
+  "synonym": "save",
+  "senses": [
+   "để dành (tiền, thời gian)",
+   "gác lại (chuyện bất đồng)"
+  ],
+  "separable": true
+ },
+ "put-away": {
+  "phrase": "put away",
+  "base": "put",
+  "level": "A2",
+  "synonym": "save",
+  "senses": [
+   "cất đi, dọn vào chỗ cũ",
+   "để dành (tiền)"
+  ],
+  "separable": true
+ },
+ "put-back": {
+  "phrase": "put back",
+  "base": "put",
+  "level": "A2",
+  "synonym": "replace",
+  "senses": [
+   "đặt lại chỗ cũ",
+   "lùi lại (thời gian, lịch)"
+  ],
+  "separable": true
+ },
+ "put-down": {
+  "phrase": "put down",
+  "base": "put",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "đặt xuống",
+   "ghi lại, viết xuống",
+   "chê bai, hạ thấp (ai)"
+  ],
+  "separable": true
+ },
+ "put-forward": {
+  "phrase": "put forward",
+  "base": "put",
+  "level": "B2",
+  "synonym": "propose",
+  "senses": [
+   "đưa ra, đề xuất (ý kiến)"
+  ],
+  "separable": true
+ },
+ "put-in": {
+  "phrase": "put in",
+  "base": "put",
+  "level": "B1",
+  "synonym": "install",
+  "senses": [
+   "bỏ ra (công sức, thời gian)",
+   "lắp đặt"
+  ],
+  "separable": true
+ },
+ "put-off": {
+  "phrase": "put off",
+  "base": "put",
+  "level": "B1",
+  "synonym": "postpone",
+  "senses": [
+   "hoãn lại, trì hoãn",
+   "làm mất hứng, làm ngán"
+  ],
+  "separable": true
+ },
+ "put-on": {
+  "phrase": "put on",
+  "base": "put",
+  "level": "A2",
+  "synonym": "wear",
+  "senses": [
+   "mặc vào, đeo vào, đội vào",
+   "tăng (cân)",
+   "bật (nhạc, đèn, máy)"
+  ],
+  "separable": true
+ },
+ "put-out": {
+  "phrase": "put out",
+  "base": "put",
+  "level": "B1",
+  "synonym": "extinguish",
+  "senses": [
+   "dập tắt (lửa, thuốc lá)",
+   "đem ra ngoài, bày ra"
+  ],
+  "separable": true
+ },
+ "put-through": {
+  "phrase": "put through",
+  "base": "put",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "nối máy (điện thoại)",
+   "bắt (ai) chịu đựng (điều khó khăn)"
+  ],
+  "separable": true
+ },
+ "put-together": {
+  "phrase": "put together",
+  "base": "put",
+  "level": "B1",
+  "synonym": "assemble",
+  "senses": [
+   "lắp ráp",
+   "soạn, chuẩn bị (từ nhiều phần)"
+  ],
+  "separable": true
+ },
+ "put-up-with": {
+  "phrase": "put up with",
+  "base": "put",
+  "level": "B1",
+  "synonym": "tolerate",
+  "senses": [
+   "chịu đựng, cam chịu"
+  ],
+  "separable": false
+ },
+ "put-up": {
+  "phrase": "put up",
+  "base": "put",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "treo lên, dựng lên",
+   "cho (ai) ở nhờ",
+   "tăng (giá)"
+  ],
+  "separable": true
+ },
+ "run-away": {
+  "phrase": "run away",
+  "base": "run",
+  "level": "B1",
+  "synonym": "escape",
+  "senses": [
+   "bỏ chạy",
+   "bỏ nhà đi"
+  ],
+  "separable": null
+ },
+ "run-into": {
+  "phrase": "run into",
+  "base": "run",
+  "level": "B1",
+  "synonym": "meet",
+  "senses": [
+   "tình cờ gặp",
+   "gặp phải (khó khăn)"
+  ],
+  "separable": false
+ },
+ "run-out-of": {
+  "phrase": "run out of",
+  "base": "run",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "hết, cạn (thứ gì đó)",
+   "hết (thời gian, kiên nhẫn)"
+  ],
+  "separable": false
+ },
+ "set-about": {
+  "phrase": "set about",
+  "base": "set",
+  "level": "B2",
+  "synonym": "start",
+  "senses": [
+   "bắt tay vào làm"
+  ],
+  "separable": false
+ },
+ "set-aside": {
+  "phrase": "set aside",
+  "base": "set",
+  "level": "B1",
+  "synonym": "reserve",
+  "senses": [
+   "dành riêng (tiền, thời gian)"
+  ],
+  "separable": true
+ },
+ "set-back": {
+  "phrase": "set back",
+  "base": "set",
+  "level": "B2",
+  "synonym": "delay",
+  "senses": [
+   "làm chậm lại, cản trở",
+   "tốn (của ai) bao nhiêu tiền"
+  ],
+  "separable": true
+ },
+ "set-in": {
+  "phrase": "set in",
+  "base": "set",
+  "level": "B2",
+  "synonym": "begin",
+  "senses": [
+   "(thời tiết, điều xấu) bắt đầu kéo dài"
+  ],
+  "separable": null
+ },
+ "set-off": {
+  "phrase": "set off",
+  "base": "set",
+  "level": "B1",
+  "synonym": "leave",
+  "senses": [
+   "khởi hành, lên đường",
+   "làm (chuông báo động) kêu"
+  ],
+  "separable": true
+ },
+ "set-out": {
+  "phrase": "set out",
+  "base": "set",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "lên đường (cho chuyến đi dài)",
+   "bắt tay vào làm (với mục tiêu)"
+  ],
+  "separable": null
+ },
+ "set-up": {
+  "phrase": "set up",
+  "base": "set",
+  "level": "B1",
+  "synonym": "establish",
+  "senses": [
+   "thành lập, mở (công ty, cửa hàng)",
+   "lắp đặt, cài đặt",
+   "sắp xếp, chuẩn bị"
+  ],
+  "separable": true
+ },
+ "show-around": {
+  "phrase": "show around",
+  "base": "show",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "dẫn (ai) đi tham quan"
+  ],
+  "separable": true
+ },
+ "show-off": {
+  "phrase": "show off",
+  "base": "show",
+  "level": "B1",
+  "synonym": "boast",
+  "senses": [
+   "khoe khoang, khoe"
+  ],
+  "separable": true
+ },
+ "show-up": {
+  "phrase": "show up",
+  "base": "show",
+  "level": "B1",
+  "synonym": "arrive",
+  "senses": [
+   "đến, có mặt"
+  ],
+  "separable": null
+ },
+ "sit-down": {
+  "phrase": "sit down",
+  "base": "sit",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "ngồi xuống"
+  ],
+  "separable": null
+ },
+ "stand-by": {
+  "phrase": "stand by",
+  "base": "stand",
+  "level": "B2",
+  "synonym": "support",
+  "senses": [
+   "ủng hộ, ở bên (ai)",
+   "sẵn sàng chờ lệnh"
+  ],
+  "separable": false
+ },
+ "stand-for": {
+  "phrase": "stand for",
+  "base": "stand",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "là viết tắt của",
+   "chịu đựng, chấp nhận"
+  ],
+  "separable": false
+ },
+ "stand-out": {
+  "phrase": "stand out",
+  "base": "stand",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "nổi bật"
+  ],
+  "separable": null
+ },
+ "stand-up-for": {
+  "phrase": "stand up for",
+  "base": "stand",
+  "level": "B2",
+  "synonym": "defend",
+  "senses": [
+   "bênh vực, bảo vệ"
+  ],
+  "separable": false
+ },
+ "stand-up": {
+  "phrase": "stand up",
+  "base": "stand",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "đứng dậy",
+   "cho (ai) leo cây"
+  ],
+  "separable": true
+ },
+ "take-after": {
+  "phrase": "take after",
+  "base": "take",
+  "level": "B1",
+  "synonym": "resemble",
+  "senses": [
+   "giống (bố mẹ, người lớn trong nhà)"
+  ],
+  "separable": false
+ },
+ "take-apart": {
+  "phrase": "take apart",
+  "base": "take",
+  "level": "B1",
+  "synonym": "dismantle",
+  "senses": [
+   "tháo rời ra"
+  ],
+  "separable": true
+ },
+ "take-away": {
+  "phrase": "take away",
+  "base": "take",
+  "level": "A2",
+  "synonym": "remove",
+  "senses": [
+   "mang đi, lấy đi",
+   "trừ (phép tính)"
+  ],
+  "separable": true
+ },
+ "take-back": {
+  "phrase": "take back",
+  "base": "take",
+  "level": "B1",
+  "synonym": "return",
+  "senses": [
+   "mang trả lại (đồ đã mua, đã mượn)",
+   "rút lại (lời đã nói)"
+  ],
+  "separable": true
+ },
+ "take-down": {
+  "phrase": "take down",
+  "base": "take",
+  "level": "B1",
+  "synonym": "record",
+  "senses": [
+   "ghi lại, chép lại",
+   "tháo xuống, gỡ xuống"
+  ],
+  "separable": true
+ },
+ "take-in": {
+  "phrase": "take in",
+  "base": "take",
+  "level": "B2",
+  "synonym": "understand",
+  "senses": [
+   "hiểu, tiếp thu (thông tin)",
+   "cho ở nhờ, nhận nuôi",
+   "lừa, đánh lừa"
+  ],
+  "separable": true
+ },
+ "take-off": {
+  "phrase": "take off",
+  "base": "take",
+  "level": "A2",
+  "synonym": "remove",
+  "senses": [
+   "cởi (quần áo, giày, mũ)",
+   "(máy bay) cất cánh",
+   "nghỉ (làm) một thời gian"
+  ],
+  "separable": true
+ },
+ "take-on": {
+  "phrase": "take on",
+  "base": "take",
+  "level": "B2",
+  "synonym": "accept",
+  "senses": [
+   "nhận (thêm việc, trách nhiệm)",
+   "tuyển (nhân viên)"
+  ],
+  "separable": true
+ },
+ "take-out": {
+  "phrase": "take out",
+  "base": "take",
+  "level": "A2",
+  "synonym": "remove",
+  "senses": [
+   "lấy ra",
+   "đem (rác) đi đổ",
+   "dẫn (ai) đi chơi, đi ăn"
+  ],
+  "separable": true
+ },
+ "take-over": {
+  "phrase": "take over",
+  "base": "take",
+  "level": "B1",
+  "synonym": "control",
+  "senses": [
+   "tiếp quản, nắm quyền điều hành",
+   "làm thay, thay ca"
+  ],
+  "separable": true
+ },
+ "take-to": {
+  "phrase": "take to",
+  "base": "take",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "bắt đầu thích (ai, việc gì) nhanh",
+   "bắt đầu có thói quen"
+  ],
+  "separable": false
+ },
+ "take-up": {
+  "phrase": "take up",
+  "base": "take",
+  "level": "B1",
+  "synonym": "start",
+  "senses": [
+   "bắt đầu (một sở thích, môn thể thao)",
+   "chiếm (chỗ, thời gian)"
+  ],
+  "separable": true
+ },
+ "throw-away": {
+  "phrase": "throw away",
+  "base": "throw",
+  "level": "A2",
+  "synonym": "discard",
+  "senses": [
+   "vứt đi, bỏ đi",
+   "bỏ lỡ, phí hoài (cơ hội)"
+  ],
+  "separable": true
+ },
+ "throw-out": {
+  "phrase": "throw out",
+  "base": "throw",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "vứt bỏ",
+   "đuổi ra ngoài"
+  ],
+  "separable": true
+ },
+ "throw-up": {
+  "phrase": "throw up",
+  "base": "throw",
+  "level": "B1",
+  "synonym": "vomit",
+  "senses": [
+   "nôn, ói"
+  ],
+  "separable": null
+ },
+ "try-on": {
+  "phrase": "try on",
+  "base": "try",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "mặc thử, đi thử"
+  ],
+  "separable": true
+ },
+ "try-out": {
+  "phrase": "try out",
+  "base": "try",
+  "level": "B1",
+  "synonym": "test",
+  "senses": [
+   "dùng thử, thử nghiệm",
+   "thi tuyển (vào đội)"
+  ],
+  "separable": true
+ },
+ "turn-around": {
+  "phrase": "turn around",
+  "base": "turn",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "quay lại, quay người lại",
+   "làm (tình hình) khá lên"
+  ],
+  "separable": true
+ },
+ "turn-away": {
+  "phrase": "turn away",
+  "base": "turn",
+  "level": "B2",
+  "synonym": "refuse",
+  "senses": [
+   "không cho vào, từ chối tiếp",
+   "quay mặt đi"
+  ],
+  "separable": true
+ },
+ "turn-back": {
+  "phrase": "turn back",
+  "base": "turn",
+  "level": "B1",
+  "synonym": "return",
+  "senses": [
+   "quay lại, quay về (giữa đường)"
+  ],
+  "separable": null
+ },
+ "turn-down": {
+  "phrase": "turn down",
+  "base": "turn",
+  "level": "B1",
+  "synonym": "refuse",
+  "senses": [
+   "vặn nhỏ (âm lượng, nhiệt độ)",
+   "từ chối (lời mời, đề nghị)"
+  ],
+  "separable": true
+ },
+ "turn-in": {
+  "phrase": "turn in",
+  "base": "turn",
+  "level": "B1",
+  "synonym": "submit",
+  "senses": [
+   "nộp (bài, giấy tờ)",
+   "đi ngủ"
+  ],
+  "separable": true
+ },
+ "turn-into": {
+  "phrase": "turn into",
+  "base": "turn",
+  "level": "B1",
+  "synonym": "become",
+  "senses": [
+   "biến thành, trở thành",
+   "biến (cái gì) thành (cái khác)"
+  ],
+  "separable": true
+ },
+ "turn-off": {
+  "phrase": "turn off",
+  "base": "turn",
+  "level": "A2",
+  "synonym": "switch",
+  "senses": [
+   "tắt (đèn, máy, vòi nước)",
+   "rẽ khỏi (đường chính)"
+  ],
+  "separable": true
+ },
+ "turn-on": {
+  "phrase": "turn on",
+  "base": "turn",
+  "level": "A2",
+  "synonym": "switch",
+  "senses": [
+   "bật (đèn, máy, vòi nước)"
+  ],
+  "separable": true
+ },
+ "turn-out": {
+  "phrase": "turn out",
+  "base": "turn",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "hóa ra, thì ra",
+   "tắt (đèn)"
+  ],
+  "separable": true
+ },
+ "turn-over": {
+  "phrase": "turn over",
+  "base": "turn",
+  "level": "B1",
+  "synonym": "flip",
+  "senses": [
+   "lật (trang, mặt kia)",
+   "trở mình (khi nằm)"
+  ],
+  "separable": true
+ },
+ "turn-to": {
+  "phrase": "turn to",
+  "base": "turn",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "tìm đến (ai) để nhờ giúp",
+   "lật đến (trang nào)"
+  ],
+  "separable": false
+ },
+ "turn-up": {
+  "phrase": "turn up",
+  "base": "turn",
+  "level": "A2",
+  "synonym": "arrive",
+  "senses": [
+   "vặn to (âm lượng, nhiệt độ)",
+   "xuất hiện, đến (thường bất ngờ)"
+  ],
+  "separable": true
+ },
+ "wake-up": {
+  "phrase": "wake up",
+  "base": "wake",
+  "level": "A2",
+  "synonym": null,
+  "senses": [
+   "thức dậy",
+   "đánh thức (ai đó)"
+  ],
+  "separable": true
+ },
+ "wear-off": {
+  "phrase": "wear off",
+  "base": "wear",
+  "level": "B2",
+  "synonym": null,
+  "senses": [
+   "hết tác dụng, nhạt dần"
+  ],
+  "separable": null
+ },
+ "wear-out": {
+  "phrase": "wear out",
+  "base": "wear",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "mòn, sờn (vì dùng nhiều)",
+   "làm mệt lử"
+  ],
+  "separable": true
+ },
+ "work-out": {
+  "phrase": "work out",
+  "base": "work",
+  "level": "B1",
+  "synonym": null,
+  "senses": [
+   "tập thể dục",
+   "tìm ra, giải được",
+   "diễn ra tốt đẹp"
+  ],
+  "separable": true
+ }
+}

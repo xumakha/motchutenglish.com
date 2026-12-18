@@ -1,0 +1,3674 @@
+{
+ "hang-up": {
+  "summary": "Hang up gợi hình ảnh đặt ống nghe trở lại giá treo, nên vừa có nghĩa kết thúc cuộc gọi vừa có nghĩa treo đồ lên móc.",
+  "senses": [
+   {
+    "vi": "cúp máy, ngắt cuộc gọi",
+    "example": {
+     "en": "Sorry, I have to hang up now, my bus is here.",
+     "vi": "Xin lỗi, mình phải cúp máy đây, xe buýt tới rồi."
+    }
+   },
+   {
+    "vi": "treo (áo, khăn...) lên móc",
+    "example": {
+     "en": "Hang your raincoat up by the door, Minh.",
+     "vi": "Minh, treo áo mưa lên cạnh cửa nhé."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "hang up (không tân ngữ); hang up on sb; hang sth up",
+  "note": "Khi cúp máy ngang lúc người kia đang nói, dùng hang up on sb, mang sắc thái bực bội hoặc bất lịch sự.",
+  "similar": [
+   {
+    "en": "end the call",
+    "vi": "kết thúc cuộc gọi"
+   },
+   {
+    "en": "put the phone down",
+    "vi": "đặt máy xuống"
+   }
+  ],
+  "opposite": {
+   "en": "pick up",
+   "vi": "nhấc máy"
+  },
+  "mistake": {
+   "wrong": "She hung up me in the middle of the sentence.",
+   "right": "She hung up on me in the middle of the sentence.",
+   "why": "Muốn nói cúp máy ngang với ai thì phải có on trước người đó."
+  }
+ },
+ "hold-back": {
+  "summary": "Hold back là giữ lại phía sau, không để thứ gì đó (cảm xúc, người, sự tiến bộ) tiến lên phía trước.",
+  "senses": [
+   {
+    "vi": "kìm nén (nước mắt, cảm xúc, lời nói)",
+    "example": {
+     "en": "Lan held back her tears during the farewell speech.",
+     "vi": "Lan cố kìm nước mắt suốt bài phát biểu chia tay."
+    }
+   },
+   {
+    "vi": "cản trở, kìm hãm sự phát triển",
+    "example": {
+     "en": "Poor internet is holding our village school back.",
+     "vi": "Mạng chập chờn đang kìm hãm ngôi trường làng của chúng tôi."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "hold back + N; hold sth/sb back; hold back from + V-ing",
+  "note": "Hold back from doing sth nghĩa là ngần ngại, kiềm chế không làm gì. Với đại từ phải đặt giữa: hold it back.",
+  "similar": [
+   {
+    "en": "restrain",
+    "vi": "kiềm chế"
+   },
+   {
+    "en": "suppress",
+    "vi": "đè nén"
+   }
+  ],
+  "opposite": {
+   "en": "let out",
+   "vi": "bộc lộ, trút ra"
+  },
+  "mistake": {
+   "wrong": "He couldn't hold back them.",
+   "right": "He couldn't hold them back.",
+   "why": "Tân ngữ là đại từ thì phải nằm giữa hold và back."
+  }
+ },
+ "hold-on": {
+  "summary": "Hold on là giữ nguyên tư thế: hoặc giữ máy chờ, hoặc nắm chặt không buông.",
+  "senses": [
+   {
+    "vi": "chờ một chút, khoan đã",
+    "example": {
+     "en": "Hold on, I'll check if the manager is in.",
+     "vi": "Chờ chút nhé, để tôi xem quản lý có ở đây không."
+    }
+   },
+   {
+    "vi": "bám chặt, giữ chặt",
+    "example": {
+     "en": "Hold on tight, the boat is turning!",
+     "vi": "Bám chặt vào, thuyền đang rẽ đấy!"
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "hold on (không tân ngữ); hold on to/onto + N",
+  "note": "Thường dùng trong văn nói, nhất là khi gọi điện. Muốn nói bám vào vật gì thì thêm to hoặc onto: hold on to the rail.",
+  "similar": [
+   {
+    "en": "wait",
+    "vi": "chờ"
+   },
+   {
+    "en": "hang on",
+    "vi": "đợi chút, bám chặt"
+   }
+  ],
+  "opposite": {
+   "en": "let go",
+   "vi": "buông ra"
+  },
+  "mistake": {
+   "wrong": "Hold on the handle, please.",
+   "right": "Hold on to the handle, please.",
+   "why": "Khi có vật để bám, cần giới từ to hoặc onto sau hold on."
+  }
+ },
+ "hold-up": {
+  "summary": "Hold up có hai hình ảnh: giơ vật gì lên cao, và giữ ai lại khiến họ bị chậm.",
+  "senses": [
+   {
+    "vi": "làm chậm trễ, làm kẹt lại",
+    "example": {
+     "en": "Sorry I'm late, an accident held us up on the bridge.",
+     "vi": "Xin lỗi tôi đến muộn, một vụ tai nạn làm chúng tôi kẹt trên cầu."
+    }
+   },
+   {
+    "vi": "giơ lên",
+    "example": {
+     "en": "The teacher held up a photo of an old Hanoi tram.",
+     "vi": "Cô giáo giơ lên tấm ảnh chiếc tàu điện Hà Nội xưa."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "hold up + N; hold sth/sb up; be held up (bị động)",
+  "note": "Nghĩa làm chậm hay dùng ở bị động: I was held up in traffic. Danh từ hold-up còn có nghĩa vụ cướp có vũ khí.",
+  "similar": [
+   {
+    "en": "delay",
+    "vi": "làm chậm trễ"
+   },
+   {
+    "en": "raise",
+    "vi": "giơ lên"
+   }
+  ],
+  "opposite": {
+   "en": "speed up",
+   "vi": "đẩy nhanh"
+  },
+  "mistake": {
+   "wrong": "I was hold up by the rain.",
+   "right": "I was held up by the rain.",
+   "why": "Bị động cần quá khứ phân từ held, không dùng nguyên mẫu hold."
+  }
+ },
+ "keep-on": {
+  "summary": "Keep on nhấn mạnh việc cứ tiếp tục làm, không dừng lại, đôi khi lặp đi lặp lại đến mức gây phiền.",
+  "senses": [
+   {
+    "vi": "cứ tiếp tục (làm gì)",
+    "example": {
+     "en": "Keep on practising and your accent will improve.",
+     "vi": "Cứ luyện tập tiếp đi, giọng của bạn sẽ khá lên."
+    }
+   },
+   {
+    "vi": "cứ mãi, lặp đi lặp lại (gây khó chịu)",
+    "example": {
+     "en": "My neighbour's dog keeps on barking at midnight.",
+     "vi": "Con chó nhà hàng xóm cứ sủa mãi lúc nửa đêm."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "keep on + V-ing; keep on at sb (Anh–Anh: cằn nhằn ai)",
+  "note": "Sau keep on luôn là V-ing, không dùng to V. Keep on at sb là cách nói thân mật kiểu Anh, nghĩa là cằn nhằn ai mãi.",
+  "similar": [
+   {
+    "en": "continue",
+    "vi": "tiếp tục"
+   },
+   {
+    "en": "carry on",
+    "vi": "tiếp tục"
+   },
+   {
+    "en": "go on",
+    "vi": "cứ tiếp"
+   }
+  ],
+  "opposite": {
+   "en": "give up",
+   "vi": "bỏ cuộc"
+  },
+  "mistake": {
+   "wrong": "She kept on to ask the same question.",
+   "right": "She kept on asking the same question.",
+   "why": "Keep on đi với động từ dạng V-ing."
+  }
+ },
+ "keep-up-with": {
+  "summary": "Keep up with là giữ ngang tốc độ với người hoặc thứ đang tiến lên phía trước, không để bị bỏ lại.",
+  "senses": [
+   {
+    "vi": "theo kịp (ai, cái gì)",
+    "example": {
+     "en": "Grandpa walks so fast that I can't keep up with him.",
+     "vi": "Ông đi nhanh đến mức tôi không theo kịp."
+    }
+   },
+   {
+    "vi": "cập nhật, nắm bắt (tin tức, xu hướng)",
+    "example": {
+     "en": "Huy reads tech blogs to keep up with new phones.",
+     "vi": "Huy đọc blog công nghệ để cập nhật các mẫu điện thoại mới."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "keep up with + N/sb",
+  "note": "Tân ngữ luôn đứng sau with. Thành ngữ keep up with the Joneses chỉ việc chạy đua mua sắm để bằng hàng xóm.",
+  "similar": [
+   {
+    "en": "catch up with",
+    "vi": "đuổi kịp"
+   },
+   {
+    "en": "stay up to date with",
+    "vi": "cập nhật"
+   }
+  ],
+  "opposite": {
+   "en": "fall behind",
+   "vi": "tụt lại phía sau"
+  },
+  "mistake": {
+   "wrong": "I can't keep up him.",
+   "right": "I can't keep up with him.",
+   "why": "Muốn nói theo kịp ai thì phải có with trước người đó."
+  }
+ },
+ "keep-up": {
+  "summary": "Keep up là giữ cho thứ gì đó ở mức cao, không để nó rơi xuống hay chững lại.",
+  "senses": [
+   {
+    "vi": "duy trì, giữ vững (phong độ, nỗ lực)",
+    "example": {
+     "en": "Your grades are great, keep up the good work!",
+     "vi": "Điểm của em rất tốt, cứ giữ vững phong độ nhé!"
+    }
+   },
+   {
+    "vi": "theo kịp (tốc độ, nhịp)",
+    "example": {
+     "en": "The class moved quickly, but Mai managed to keep up.",
+     "vi": "Lớp học nhanh nhưng Mai vẫn theo kịp."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "keep up + N; keep sth up; keep up (không tân ngữ)",
+  "note": "Câu khen quen thuộc: Keep it up! Khi muốn nói theo kịp ai cụ thể thì dùng keep up with sb.",
+  "similar": [
+   {
+    "en": "maintain",
+    "vi": "duy trì"
+   },
+   {
+    "en": "sustain",
+    "vi": "giữ vững"
+   }
+  ],
+  "opposite": {
+   "en": "let slip",
+   "vi": "để tuột, để sa sút"
+  },
+  "mistake": {
+   "wrong": "Keep up it, you're doing well!",
+   "right": "Keep it up, you're doing well!",
+   "why": "Đại từ it phải đặt giữa keep và up."
+  }
+ },
+ "look-after": {
+  "summary": "Look after là để mắt và lo cho ai hoặc cái gì, giống như đi theo sau để trông chừng.",
+  "senses": [
+   {
+    "vi": "chăm sóc, trông nom (người, con vật)",
+    "example": {
+     "en": "Could you look after my cat while I'm in Da Lat?",
+     "vi": "Bạn trông giúp con mèo của mình khi mình ở Đà Lạt nhé?"
+    }
+   },
+   {
+    "vi": "giữ gìn, bảo quản (đồ vật)",
+    "example": {
+     "en": "He looks after his old motorbike very carefully.",
+     "vi": "Anh ấy giữ gìn chiếc xe máy cũ rất cẩn thận."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "look after + sb/sth; look after yourself",
+  "note": "Phổ biến trong tiếng Anh–Anh; người Mỹ hay dùng take care of. Câu chào Look after yourself nghĩa là giữ gìn sức khỏe nhé.",
+  "similar": [
+   {
+    "en": "take care of",
+    "vi": "chăm sóc"
+   },
+   {
+    "en": "care for",
+    "vi": "chăm lo"
+   }
+  ],
+  "opposite": {
+   "en": "neglect",
+   "vi": "bỏ bê"
+  },
+  "mistake": {
+   "wrong": "She looks her little brother after.",
+   "right": "She looks after her little brother.",
+   "why": "Look after không tách được, tân ngữ luôn đứng sau after."
+  }
+ },
+ "look-around": {
+  "summary": "Look around là đưa mắt hoặc đi một vòng quanh chỗ mình đang đứng để quan sát.",
+  "senses": [
+   {
+    "vi": "nhìn quanh",
+    "example": {
+     "en": "She looked around nervously before opening the letter.",
+     "vi": "Cô ấy lo lắng nhìn quanh trước khi mở lá thư."
+    }
+   },
+   {
+    "vi": "đi xem một vòng (cửa hàng, nơi chốn)",
+    "example": {
+     "en": "We're just looking around, thanks.",
+     "vi": "Chúng tôi chỉ xem qua thôi, cảm ơn."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "look around; look around + nơi chốn (the shop, the city)",
+  "note": "Anh–Anh hay dùng look round. Câu We're just looking around rất hữu ích khi nhân viên cửa hàng hỏi bạn cần gì.",
+  "similar": [
+   {
+    "en": "look round",
+    "vi": "nhìn quanh (Anh–Anh)"
+   },
+   {
+    "en": "browse",
+    "vi": "xem lướt"
+   }
+  ],
+  "opposite": null,
+  "mistake": null
+ },
+ "look-back": {
+  "summary": "Look back là quay mắt về phía sau, theo nghĩa đen (ngoái lại) hoặc nghĩa bóng (nhớ về quá khứ).",
+  "senses": [
+   {
+    "vi": "nhìn lại, hồi tưởng (quá khứ)",
+    "example": {
+     "en": "Looking back, I wish I had studied harder at school.",
+     "vi": "Nhìn lại, tôi ước mình đã học chăm hơn hồi đi học."
+    }
+   },
+   {
+    "vi": "ngoái lại, quay đầu nhìn",
+    "example": {
+     "en": "The boy waved and didn't look back.",
+     "vi": "Cậu bé vẫy tay rồi đi thẳng, không ngoái lại."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "look back; look back on/at + N (kỷ niệm, thời gian)",
+  "note": "Khi nhắc đến một quãng thời gian cụ thể, dùng look back on: look back on my childhood. Never look back còn có nghĩa là thành công liên tục từ đó.",
+  "similar": [
+   {
+    "en": "reflect on",
+    "vi": "suy ngẫm về"
+   },
+   {
+    "en": "recall",
+    "vi": "nhớ lại"
+   }
+  ],
+  "opposite": {
+   "en": "look ahead",
+   "vi": "nhìn về phía trước"
+  },
+  "mistake": {
+   "wrong": "I often look back my student days.",
+   "right": "I often look back on my student days.",
+   "why": "Cần giới từ on (hoặc at) trước khoảng thời gian được nhớ lại."
+  }
+ },
+ "look-down-on": {
+  "summary": "Look down on là nhìn xuống từ trên cao, nghĩa bóng là tự cho mình hơn người và coi thường họ.",
+  "senses": [
+   {
+    "vi": "coi thường, khinh",
+    "example": {
+     "en": "Don't look down on people who do manual jobs.",
+     "vi": "Đừng coi thường những người làm nghề lao động chân tay."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "look down on + sb/sth",
+  "note": "Mang sắc thái tiêu cực. Đừng nhầm với look down (nhìn xuống theo nghĩa đen).",
+  "similar": [
+   {
+    "en": "despise",
+    "vi": "khinh miệt"
+   },
+   {
+    "en": "belittle",
+    "vi": "xem nhẹ"
+   }
+  ],
+  "opposite": {
+   "en": "look up to",
+   "vi": "kính trọng"
+  },
+  "mistake": {
+   "wrong": "They look down him because he is poor.",
+   "right": "They look down on him because he is poor.",
+   "why": "Thiếu giới từ on thì câu thành nhìn xuống chứ không phải coi thường."
+  }
+ },
+ "look-for": {
+  "summary": "Look for là đưa mắt đi tìm một thứ mình chưa thấy hoặc chưa có.",
+  "senses": [
+   {
+    "vi": "tìm (đồ vật, người)",
+    "example": {
+     "en": "I'm looking for my glasses, have you seen them?",
+     "vi": "Mình đang tìm kính, bạn có thấy không?"
+    }
+   },
+   {
+    "vi": "tìm kiếm (việc làm, nhà ở...)",
+    "example": {
+     "en": "Tuan is looking for a room near his university.",
+     "vi": "Tuấn đang tìm phòng trọ gần trường đại học."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "look for + sb/sth",
+  "note": "Look for chỉ quá trình tìm; kết quả tìm thấy là find. Câu I'm looking for... rất hay dùng khi hỏi đường hoặc mua sắm.",
+  "similar": [
+   {
+    "en": "seek",
+    "vi": "tìm kiếm (trang trọng)"
+   },
+   {
+    "en": "search for",
+    "vi": "tìm kiếm"
+   }
+  ],
+  "opposite": {
+   "en": "find",
+   "vi": "tìm thấy"
+  },
+  "mistake": {
+   "wrong": "I looked for my keys for an hour and looked for them under the sofa.",
+   "right": "I looked for my keys for an hour and found them under the sofa.",
+   "why": "Look for là đang tìm; khi đã thấy phải dùng find."
+  }
+ },
+ "look-forward-to": {
+  "summary": "Look forward to là nhìn về phía trước với tâm trạng háo hức, mong một điều sắp tới.",
+  "senses": [
+   {
+    "vi": "mong chờ, háo hức đợi",
+    "example": {
+     "en": "The kids are looking forward to the summer trip to Phu Quoc.",
+     "vi": "Bọn trẻ đang háo hức chờ chuyến đi Phú Quốc mùa hè."
+    }
+   },
+   {
+    "vi": "mong nhận được (thư, phản hồi)",
+    "example": {
+     "en": "I look forward to hearing from you soon.",
+     "vi": "Tôi mong sớm nhận được phản hồi từ anh."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "look forward to + N/V-ing",
+  "note": "To ở đây là giới từ nên theo sau là V-ing. I look forward to... trang trọng (dùng cuối email), I'm looking forward to... thân mật hơn.",
+  "similar": [
+   {
+    "en": "can't wait for",
+    "vi": "nóng lòng chờ"
+   },
+   {
+    "en": "anticipate",
+    "vi": "mong đợi"
+   }
+  ],
+  "opposite": {
+   "en": "dread",
+   "vi": "sợ phải đối mặt"
+  },
+  "mistake": {
+   "wrong": "I look forward to meet you.",
+   "right": "I look forward to meeting you.",
+   "why": "To trong cụm này là giới từ, động từ theo sau phải thêm -ing."
+  }
+ },
+ "look-into": {
+  "summary": "Look into là nhìn vào bên trong một vấn đề để tìm hiểu nguyên nhân.",
+  "senses": [
+   {
+    "vi": "xem xét, điều tra, tìm hiểu",
+    "example": {
+     "en": "The hotel promised to look into our complaint.",
+     "vi": "Khách sạn hứa sẽ xem xét khiếu nại của chúng tôi."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "look into + N (vấn đề, việc)",
+  "note": "Thường dùng trong công việc, dịch vụ khách hàng: We'll look into it. Ít trang trọng hơn investigate.",
+  "similar": [
+   {
+    "en": "investigate",
+    "vi": "điều tra"
+   },
+   {
+    "en": "examine",
+    "vi": "xem xét"
+   }
+  ],
+  "opposite": {
+   "en": "ignore",
+   "vi": "phớt lờ"
+  },
+  "mistake": {
+   "wrong": "We will look it into.",
+   "right": "We will look into it.",
+   "why": "Look into không tách được, đại từ đứng sau into."
+  }
+ },
+ "look-out-for": {
+  "summary": "Look out for là để mắt canh chừng, chờ một thứ xuất hiện hoặc che chở cho ai.",
+  "senses": [
+   {
+    "vi": "để ý, chú ý tìm (ai, cái gì)",
+    "example": {
+     "en": "Look out for a blue gate, that's our house.",
+     "vi": "Để ý cái cổng màu xanh nhé, đó là nhà mình."
+    }
+   },
+   {
+    "vi": "che chở, quan tâm đến (ai)",
+    "example": {
+     "en": "Older students should look out for the new kids.",
+     "vi": "Học sinh lớp lớn nên quan tâm đến các em mới vào."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "look out for + sb/sth",
+  "note": "Watch out for có nghĩa gần giống nhưng thiên về đề phòng nguy hiểm. Danh từ lookout nghĩa là người canh gác.",
+  "similar": [
+   {
+    "en": "watch",
+    "vi": "theo dõi, để mắt"
+   },
+   {
+    "en": "watch out for",
+    "vi": "để ý, coi chừng"
+   },
+   {
+    "en": "keep an eye out for",
+    "vi": "để mắt tìm"
+   }
+  ],
+  "opposite": {
+   "en": "overlook",
+   "vi": "bỏ sót"
+  },
+  "mistake": {
+   "wrong": "Look for out pickpockets in the market.",
+   "right": "Look out for pickpockets in the market.",
+   "why": "Thứ tự đúng là look out for, không đảo giới từ."
+  }
+ },
+ "look-out": {
+  "summary": "Look out là lời cảnh báo bất ngờ: nhìn ra kìa, có nguy hiểm!",
+  "senses": [
+   {
+    "vi": "cẩn thận! coi chừng!",
+    "example": {
+     "en": "Look out! There's a motorbike behind you!",
+     "vi": "Coi chừng! Có xe máy phía sau bạn kìa!"
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "Look out! (câu mệnh lệnh); look out for + N",
+  "note": "Thường dùng như câu cảm thán ngắn khi có nguy hiểm ngay trước mắt. Look out of the window lại là nhìn ra ngoài cửa sổ.",
+  "similar": [
+   {
+    "en": "beware",
+    "vi": "coi chừng (trang trọng)"
+   },
+   {
+    "en": "watch out",
+    "vi": "coi chừng"
+   },
+   {
+    "en": "be careful",
+    "vi": "cẩn thận"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "Look out for! A truck is coming.",
+   "right": "Look out! A truck is coming.",
+   "why": "Khi hô cảnh báo thì dùng Look out! đứng một mình; chỉ thêm for khi có tân ngữ theo sau."
+  }
+ },
+ "look-over": {
+  "summary": "Look over là lướt mắt qua toàn bộ một thứ để kiểm tra nhanh.",
+  "senses": [
+   {
+    "vi": "xem qua, kiểm tra nhanh",
+    "example": {
+     "en": "Can you look over my CV before I send it?",
+     "vi": "Bạn xem qua CV giúp mình trước khi gửi được không?"
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "look over + N; look sth over",
+  "note": "Nhanh và ít chi tiết hơn go through. Đại từ phải đứng giữa: look it over.",
+  "similar": [
+   {
+    "en": "check",
+    "vi": "kiểm tra"
+   },
+   {
+    "en": "go over",
+    "vi": "xem lại"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "Please look over it before the meeting.",
+   "right": "Please look it over before the meeting.",
+   "why": "Look over tách được nên đại từ it đặt giữa look và over."
+  }
+ },
+ "look-through": {
+  "summary": "Look through là nhìn xuyên qua từng trang, từng món để xem lướt hoặc tìm thứ gì đó.",
+  "senses": [
+   {
+    "vi": "lật xem, xem lướt",
+    "example": {
+     "en": "I looked through the menu but nothing looked tasty.",
+     "vi": "Tôi lật xem thực đơn nhưng chẳng món nào hấp dẫn."
+    }
+   },
+   {
+    "vi": "lục tìm (trong giấy tờ, ngăn kéo)",
+    "example": {
+     "en": "Mom looked through every drawer for the house key.",
+     "vi": "Mẹ lục tìm khắp các ngăn kéo để tìm chìa khóa nhà."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "look through + N",
+  "note": "Look through sb còn có nghĩa giả vờ không thấy ai, phớt lờ họ.",
+  "similar": [
+   {
+    "en": "browse",
+    "vi": "xem lướt"
+   },
+   {
+    "en": "flip through",
+    "vi": "lật nhanh"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "I looked the photos through.",
+   "right": "I looked through the photos.",
+   "why": "Với nghĩa xem lướt, tân ngữ đặt sau through."
+  }
+ },
+ "look-up-to": {
+  "summary": "Look up to là ngước nhìn lên ai đó, nghĩa bóng là kính trọng và lấy họ làm tấm gương.",
+  "senses": [
+   {
+    "vi": "kính trọng, ngưỡng mộ",
+    "example": {
+     "en": "Many young players look up to Quang Hai.",
+     "vi": "Nhiều cầu thủ trẻ ngưỡng mộ Quang Hải."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "look up to + sb",
+  "note": "Tân ngữ thường là người. Cụm này trái nghĩa trực tiếp với look down on.",
+  "similar": [
+   {
+    "en": "admire",
+    "vi": "ngưỡng mộ"
+   },
+   {
+    "en": "respect",
+    "vi": "tôn trọng"
+   }
+  ],
+  "opposite": {
+   "en": "look down on",
+   "vi": "coi thường"
+  },
+  "mistake": {
+   "wrong": "I always looked up my older sister.",
+   "right": "I always looked up to my older sister.",
+   "why": "Thiếu to thì câu thành tra cứu chị gái chứ không phải kính trọng."
+  }
+ },
+ "look-up": {
+  "summary": "Look up là hướng lên: ngước mắt lên, tra thông tin, hoặc tình hình đi lên.",
+  "senses": [
+   {
+    "vi": "tra (từ điển, thông tin)",
+    "example": {
+     "en": "Look the word up if you don't know it.",
+     "vi": "Nếu không biết từ đó thì tra từ điển đi."
+    }
+   },
+   {
+    "vi": "ngước lên, ngẩng lên",
+    "example": {
+     "en": "She looked up from her phone and smiled.",
+     "vi": "Cô ấy ngẩng lên khỏi điện thoại và mỉm cười."
+    }
+   },
+   {
+    "vi": "khá lên, tốt lên",
+    "example": {
+     "en": "Business is finally looking up after a slow year.",
+     "vi": "Sau một năm ế ẩm, việc làm ăn cuối cùng cũng khá lên."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "look up + N; look sth up; things are looking up",
+  "note": "Chỉ nghĩa tra cứu mới tách được. Nghĩa khá lên thường dùng ở thì tiếp diễn: Things are looking up.",
+  "similar": [
+   {
+    "en": "check",
+    "vi": "tra, kiểm tra"
+   },
+   {
+    "en": "improve",
+    "vi": "cải thiện"
+   }
+  ],
+  "opposite": {
+   "en": "look down",
+   "vi": "nhìn xuống"
+  },
+  "mistake": {
+   "wrong": "I looked up it in the dictionary.",
+   "right": "I looked it up in the dictionary.",
+   "why": "Với nghĩa tra cứu, đại từ it phải đứng giữa look và up."
+  }
+ },
+ "make-up-for": {
+  "summary": "Make up for là lấp đầy chỗ thiếu hụt, bù vào phần đã mất hoặc lỗi đã gây ra.",
+  "senses": [
+   {
+    "vi": "bù đắp, đền bù",
+    "example": {
+     "en": "I'll cook dinner tonight to make up for being late.",
+     "vi": "Tối nay anh nấu cơm để bù cho việc về muộn."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "make up for + N/V-ing",
+  "note": "Sau for có thể là danh từ hoặc V-ing. Make up for lost time nghĩa là tranh thủ bù lại quãng thời gian đã phí.",
+  "similar": [
+   {
+    "en": "compensate",
+    "vi": "bù đắp"
+   },
+   {
+    "en": "atone for",
+    "vi": "chuộc lỗi"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "Nothing can make up the loss of a friend.",
+   "right": "Nothing can make up for the loss of a friend.",
+   "why": "Nghĩa bù đắp cần for; make up the loss lại thành tạo nên mất mát."
+  }
+ },
+ "make-up": {
+  "summary": "Make up là tạo ra thứ trước đó chưa có: một câu chuyện, một mối hòa giải, hay các thành phần của tổng thể.",
+  "senses": [
+   {
+    "vi": "bịa ra (chuyện, lý do)",
+    "example": {
+     "en": "He made up an excuse about a flat tyre.",
+     "vi": "Anh ta bịa ra lý do bị thủng lốp xe."
+    }
+   },
+   {
+    "vi": "làm lành (sau khi cãi nhau)",
+    "example": {
+     "en": "Linh and her sister argued but made up by lunchtime.",
+     "vi": "Linh và em gái cãi nhau nhưng đến trưa đã làm lành."
+    }
+   },
+   {
+    "vi": "chiếm, tạo thành (một phần của tổng thể)",
+    "example": {
+     "en": "Women make up half of our engineering team.",
+     "vi": "Phụ nữ chiếm một nửa đội kỹ sư của chúng tôi."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "make up + N; make sth up; make up (with sb); be made up of",
+  "note": "Nghĩa làm lành không có tân ngữ: make up with sb. Bị động be made up of nghĩa là gồm có. Danh từ makeup là đồ trang điểm.",
+  "similar": [
+   {
+    "en": "invent",
+    "vi": "bịa ra"
+   },
+   {
+    "en": "reconcile",
+    "vi": "hòa giải"
+   },
+   {
+    "en": "form",
+    "vi": "tạo thành"
+   }
+  ],
+  "opposite": {
+   "en": "fall out",
+   "vi": "cãi nhau, bất hòa"
+  },
+  "mistake": {
+   "wrong": "The story isn't true, she made up it.",
+   "right": "The story isn't true, she made it up.",
+   "why": "Đại từ it phải đứng giữa make và up."
+  }
+ },
+ "pay-back": {
+  "summary": "Pay back là đưa tiền quay trở lại cho người đã cho mình vay.",
+  "senses": [
+   {
+    "vi": "trả lại (tiền đã vay)",
+    "example": {
+     "en": "I'll pay you back on Friday when I get my salary.",
+     "vi": "Thứ Sáu lĩnh lương mình sẽ trả lại cậu."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "pay back + tiền/sb; pay sb back; pay sb back for sth",
+  "note": "Pay sb back for sth còn mang nghĩa trả đũa ai. Danh từ payback cũng có nghĩa sự trả thù.",
+  "similar": [
+   {
+    "en": "repay",
+    "vi": "hoàn trả"
+   },
+   {
+    "en": "return",
+    "vi": "trả lại"
+   }
+  ],
+  "opposite": {
+   "en": "borrow",
+   "vi": "vay, mượn"
+  },
+  "mistake": {
+   "wrong": "When will you pay back me?",
+   "right": "When will you pay me back?",
+   "why": "Đại từ me phải nằm giữa pay và back."
+  }
+ },
+ "pay-off": {
+  "summary": "Pay off là trả cho đến khi xong hẳn (off: hết), và nghĩa bóng là công sức cuối cùng cũng sinh lời.",
+  "senses": [
+   {
+    "vi": "trả hết (nợ, khoản vay)",
+    "example": {
+     "en": "It took them ten years to pay off the house.",
+     "vi": "Họ mất mười năm mới trả hết tiền nhà."
+    }
+   },
+   {
+    "vi": "được đền đáp, có kết quả tốt",
+    "example": {
+     "en": "All those early mornings at the gym finally paid off.",
+     "vi": "Những buổi sáng sớm tập gym cuối cùng đã được đền đáp."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "pay off + N (debt, loan); pay sth off; sth pays off",
+  "note": "Nghĩa có kết quả không có tân ngữ, chủ ngữ là công sức, kế hoạch. Pay sb off còn nghĩa là đút lót cho ai im lặng.",
+  "similar": [
+   {
+    "en": "clear",
+    "vi": "thanh toán hết"
+   },
+   {
+    "en": "succeed",
+    "vi": "thành công"
+   }
+  ],
+  "opposite": {
+   "en": "backfire",
+   "vi": "phản tác dụng"
+  },
+  "mistake": {
+   "wrong": "His hard work paid off him.",
+   "right": "His hard work paid off.",
+   "why": "Nghĩa được đền đáp là nội động từ, không cần tân ngữ."
+  }
+ },
+ "pick-on": {
+  "summary": "Pick on là chọn trúng một người yếu thế để liên tục trêu chọc hoặc bắt lỗi.",
+  "senses": [
+   {
+    "vi": "bắt nạt, trêu chọc, bắt lỗi (ai)",
+    "example": {
+     "en": "The older boys used to pick on him at recess.",
+     "vi": "Hồi trước bọn con trai lớn hay bắt nạt cậu ấy giờ ra chơi."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "pick on + sb",
+  "note": "Câu Pick on someone your own size nghĩa là đi mà bắt nạt người ngang sức mình. Thường dùng trong văn nói.",
+  "similar": [
+   {
+    "en": "bully",
+    "vi": "bắt nạt"
+   },
+   {
+    "en": "tease",
+    "vi": "trêu chọc"
+   }
+  ],
+  "opposite": {
+   "en": "stand up for",
+   "vi": "bênh vực"
+  },
+  "mistake": {
+   "wrong": "Stop picking him on!",
+   "right": "Stop picking on him!",
+   "why": "Pick on không tách được, tân ngữ đứng sau on."
+  }
+ },
+ "pick-out": {
+  "summary": "Pick out là nhặt một thứ ra khỏi cả nhóm, vì mình chọn nó hoặc vì nhận ra nó.",
+  "senses": [
+   {
+    "vi": "chọn ra",
+    "example": {
+     "en": "Pick out a dress you like, it's my treat.",
+     "vi": "Chọn một chiếc váy em thích đi, chị trả tiền."
+    }
+   },
+   {
+    "vi": "nhận ra (giữa đám đông, nhiều thứ)",
+    "example": {
+     "en": "I could pick out my dad's voice in the crowd.",
+     "vi": "Tôi nhận ra giọng bố giữa đám đông."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "pick out + N; pick sb/sth out",
+  "note": "Gần nghĩa choose nhưng thân mật hơn và thường gợi ý chọn kỹ trong nhiều lựa chọn.",
+  "similar": [
+   {
+    "en": "choose",
+    "vi": "chọn"
+   },
+   {
+    "en": "spot",
+    "vi": "nhận ra"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "Can you pick out him in this photo?",
+   "right": "Can you pick him out in this photo?",
+   "why": "Đại từ him đặt giữa pick và out."
+  }
+ },
+ "pick-up": {
+  "summary": "Pick up là nhấc lên: nhấc đồ vật, nhấc người lên xe, hay nhặt được kiến thức một cách tự nhiên.",
+  "senses": [
+   {
+    "vi": "nhặt lên, cầm lên",
+    "example": {
+     "en": "Please pick up your toys before dinner.",
+     "vi": "Con dọn nhặt đồ chơi trước bữa tối nhé."
+    }
+   },
+   {
+    "vi": "đón (ai đó)",
+    "example": {
+     "en": "I'll pick you up at the airport at nine.",
+     "vi": "Chín giờ anh sẽ đón em ở sân bay."
+    }
+   },
+   {
+    "vi": "học được (một cách tự nhiên, không cần học bài bản)",
+    "example": {
+     "en": "Nam picked up some Korean from watching dramas.",
+     "vi": "Nam học lỏm được chút tiếng Hàn nhờ xem phim."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "pick up + N; pick sb/sth up",
+  "note": "Pick up còn có nghĩa nhấc máy điện thoại, và nói về doanh số, gió: tăng lên (Sales are picking up).",
+  "similar": [
+   {
+    "en": "collect",
+    "vi": "đón, lấy"
+   },
+   {
+    "en": "lift",
+    "vi": "nhấc lên"
+   },
+   {
+    "en": "learn",
+    "vi": "học"
+   }
+  ],
+  "opposite": {
+   "en": "drop off",
+   "vi": "thả (ai) xuống"
+  },
+  "mistake": {
+   "wrong": "I'll pick up you after school.",
+   "right": "I'll pick you up after school.",
+   "why": "Đại từ you phải đặt giữa pick và up."
+  }
+ },
+ "put-aside": {
+  "summary": "Put aside là đặt sang một bên: để dành cho sau này hoặc gạt chuyện gì đó ra khỏi đầu.",
+  "senses": [
+   {
+    "vi": "để dành (tiền, thời gian)",
+    "example": {
+     "en": "She puts aside a little money every month for travel.",
+     "vi": "Mỗi tháng cô ấy để dành một ít tiền đi du lịch."
+    }
+   },
+   {
+    "vi": "gác lại (bất đồng, cảm xúc)",
+    "example": {
+     "en": "Let's put aside our differences and finish the project.",
+     "vi": "Hãy gác lại bất đồng và làm xong dự án đã."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put aside + N; put sth aside",
+  "note": "Nghĩa gần với set aside. Khi tân ngữ dài, thường để sau aside: put aside our differences.",
+  "similar": [
+   {
+    "en": "save",
+    "vi": "tiết kiệm"
+   },
+   {
+    "en": "set aside",
+    "vi": "dành riêng, gác lại"
+   }
+  ],
+  "opposite": {
+   "en": "spend",
+   "vi": "tiêu"
+  },
+  "mistake": {
+   "wrong": "I put aside it for later.",
+   "right": "I put it aside for later.",
+   "why": "Đại từ it phải đứng giữa put và aside."
+  }
+ },
+ "put-away": {
+  "summary": "Put away là đưa đồ ra khỏi tầm mắt và cất vào chỗ của nó.",
+  "senses": [
+   {
+    "vi": "cất đi, dọn về chỗ cũ",
+    "example": {
+     "en": "Put the dishes away before your mum gets home.",
+     "vi": "Cất bát đĩa đi trước khi mẹ về."
+    }
+   },
+   {
+    "vi": "để dành (tiền)",
+    "example": {
+     "en": "He puts away 20 percent of his salary.",
+     "vi": "Anh ấy để dành 20 phần trăm lương."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put away + N; put sth away",
+  "note": "Trong văn nói, put sb away còn nghĩa là tống ai vào tù, và put away food là ăn rất nhiều.",
+  "similar": [
+   {
+    "en": "tidy away",
+    "vi": "dọn cất"
+   },
+   {
+    "en": "save",
+    "vi": "để dành"
+   }
+  ],
+  "opposite": {
+   "en": "take out",
+   "vi": "lấy ra"
+  },
+  "mistake": {
+   "wrong": "Put away them, please.",
+   "right": "Put them away, please.",
+   "why": "Đại từ them phải đứng giữa put và away."
+  }
+ },
+ "put-back": {
+  "summary": "Put back là đặt đồ quay về vị trí ban đầu, hoặc đẩy lịch về phía sau.",
+  "senses": [
+   {
+    "vi": "đặt lại chỗ cũ",
+    "example": {
+     "en": "Put the scissors back in the drawer when you're done.",
+     "vi": "Dùng xong thì để kéo lại vào ngăn kéo nhé."
+    }
+   },
+   {
+    "vi": "lùi lại (lịch, thời gian)",
+    "example": {
+     "en": "The concert has been put back to next month.",
+     "vi": "Buổi hòa nhạc đã bị lùi sang tháng sau."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put back + N; put sth back",
+  "note": "Nghĩa lùi lịch phổ biến trong tiếng Anh–Anh; người Mỹ hay dùng push back.",
+  "similar": [
+   {
+    "en": "replace",
+    "vi": "đặt lại"
+   },
+   {
+    "en": "postpone",
+    "vi": "hoãn"
+   }
+  ],
+  "opposite": {
+   "en": "bring forward",
+   "vi": "dời lên sớm hơn"
+  },
+  "mistake": {
+   "wrong": "Please put back it where you found it.",
+   "right": "Please put it back where you found it.",
+   "why": "Đại từ it phải đứng giữa put và back."
+  }
+ },
+ "put-down": {
+  "summary": "Put down là hạ xuống: đặt đồ xuống, ghi chữ xuống giấy, hay hạ thấp người khác bằng lời nói.",
+  "senses": [
+   {
+    "vi": "đặt xuống",
+    "example": {
+     "en": "Put down your pens and listen, everyone.",
+     "vi": "Cả lớp đặt bút xuống và lắng nghe nhé."
+    }
+   },
+   {
+    "vi": "ghi lại, viết xuống",
+    "example": {
+     "en": "Put your phone number down on this form.",
+     "vi": "Ghi số điện thoại của bạn vào mẫu này."
+    }
+   },
+   {
+    "vi": "chê bai, hạ thấp (ai)",
+    "example": {
+     "en": "He always puts his wife down in front of friends.",
+     "vi": "Anh ta luôn hạ thấp vợ trước mặt bạn bè."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put down + N; put sth/sb down",
+  "note": "Put an animal down nghĩa là cho con vật chết nhẹ nhàng (an tử). Put down a rebellion là dẹp loạn.",
+  "similar": [
+   {
+    "en": "write down",
+    "vi": "ghi lại"
+   },
+   {
+    "en": "belittle",
+    "vi": "hạ thấp"
+   }
+  ],
+  "opposite": {
+   "en": "pick up",
+   "vi": "nhặt lên"
+  },
+  "mistake": {
+   "wrong": "Put down it, it's hot!",
+   "right": "Put it down, it's hot!",
+   "why": "Đại từ it phải đứng giữa put và down."
+  }
+ },
+ "put-forward": {
+  "summary": "Put forward là đẩy một ý tưởng ra phía trước để mọi người cùng xem xét.",
+  "senses": [
+   {
+    "vi": "đưa ra, đề xuất (ý kiến, kế hoạch)",
+    "example": {
+     "en": "Thu put forward a plan to cut office costs.",
+     "vi": "Thu đề xuất một kế hoạch cắt giảm chi phí văn phòng."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put forward + N; put sth forward; put sb forward for (đề cử)",
+  "note": "Dùng nhiều trong họp hành, văn viết trang trọng. Put sb forward for a job nghĩa là tiến cử ai.",
+  "similar": [
+   {
+    "en": "propose",
+    "vi": "đề xuất"
+   },
+   {
+    "en": "suggest",
+    "vi": "gợi ý"
+   }
+  ],
+  "opposite": {
+   "en": "withdraw",
+   "vi": "rút lại"
+  },
+  "mistake": {
+   "wrong": "Mai had an idea and put forward it at the meeting.",
+   "right": "Mai had an idea and put it forward at the meeting.",
+   "why": "Đại từ it phải đứng giữa put và forward."
+  }
+ },
+ "put-in": {
+  "summary": "Put in là đưa vào bên trong: đổ công sức vào việc gì hoặc lắp một thiết bị vào nhà.",
+  "senses": [
+   {
+    "vi": "bỏ ra (công sức, thời gian)",
+    "example": {
+     "en": "She put in extra hours to finish the report.",
+     "vi": "Cô ấy làm thêm giờ để hoàn thành báo cáo."
+    }
+   },
+   {
+    "vi": "lắp đặt (thiết bị)",
+    "example": {
+     "en": "We're having a new air conditioner put in.",
+     "vi": "Nhà mình đang cho lắp điều hòa mới."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put in + N; put sth in; put in for sth (xin, nộp đơn)",
+  "note": "Put in for a transfer nghĩa là nộp đơn xin chuyển công tác. Khi nói về công sức, thường để tân ngữ sau in: put in a lot of effort.",
+  "similar": [
+   {
+    "en": "install",
+    "vi": "lắp đặt"
+   },
+   {
+    "en": "invest",
+    "vi": "đầu tư (thời gian, công sức)"
+   }
+  ],
+  "opposite": {
+   "en": "take out",
+   "vi": "tháo ra, lấy ra"
+  },
+  "mistake": {
+   "wrong": "He put a lot of effort in his exam.",
+   "right": "He put a lot of effort into his exam.",
+   "why": "Đổ công sức vào việc gì thì dùng put effort into sth."
+  }
+ },
+ "put-off": {
+  "summary": "Put off là đẩy ra xa: đẩy việc sang lúc khác, hoặc đẩy cảm hứng của ai đi mất.",
+  "senses": [
+   {
+    "vi": "hoãn lại, trì hoãn",
+    "example": {
+     "en": "Stop putting off your homework until Sunday night.",
+     "vi": "Đừng hoãn bài tập về nhà đến tối Chủ nhật nữa."
+    }
+   },
+   {
+    "vi": "làm mất hứng, làm ngán",
+    "example": {
+     "en": "The long queue put me off going inside.",
+     "vi": "Hàng dài làm tôi chẳng còn hứng vào trong."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put off + N/V-ing; put sth off; put sb off (sth/V-ing)",
+  "note": "Sau put off dùng V-ing, không dùng to V. Tính từ off-putting nghĩa là gây mất thiện cảm.",
+  "similar": [
+   {
+    "en": "postpone",
+    "vi": "hoãn"
+   },
+   {
+    "en": "delay",
+    "vi": "trì hoãn"
+   }
+  ],
+  "opposite": {
+   "en": "bring forward",
+   "vi": "dời lên sớm"
+  },
+  "mistake": {
+   "wrong": "We put off to travel because of the storm.",
+   "right": "We put off travelling because of the storm.",
+   "why": "Put off đi với V-ing."
+  }
+ },
+ "put-on": {
+  "summary": "Put on là đặt lên người hoặc đưa vào trạng thái hoạt động: mặc đồ, lên cân, bật máy.",
+  "senses": [
+   {
+    "vi": "mặc vào, đeo vào, đội vào",
+    "example": {
+     "en": "Put on your helmet before you start the bike.",
+     "vi": "Đội mũ bảo hiểm vào trước khi nổ máy."
+    }
+   },
+   {
+    "vi": "tăng (cân)",
+    "example": {
+     "en": "I put on three kilos during Tet.",
+     "vi": "Tết này tôi tăng ba cân."
+    }
+   },
+   {
+    "vi": "bật (nhạc, đèn, máy)",
+    "example": {
+     "en": "Can you put some music on while we cook?",
+     "vi": "Bật chút nhạc trong lúc mình nấu ăn được không?"
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put on + N; put sth on",
+  "note": "Put on chỉ hành động mặc vào, còn wear chỉ trạng thái đang mặc. Put on a show là tổ chức, trình diễn.",
+  "similar": [
+   {
+    "en": "wear",
+    "vi": "mặc (trạng thái)"
+   },
+   {
+    "en": "gain",
+    "vi": "tăng"
+   },
+   {
+    "en": "switch on",
+    "vi": "bật"
+   }
+  ],
+  "opposite": {
+   "en": "take off",
+   "vi": "cởi ra"
+  },
+  "mistake": {
+   "wrong": "She is putting on a red dress today in the photo.",
+   "right": "She is wearing a red dress in the photo.",
+   "why": "Nói về việc đang mặc trên người thì dùng wear; put on là động tác mặc vào."
+  }
+ },
+ "put-out": {
+  "summary": "Put out là đưa ra ngoài: dập tắt ngọn lửa hoặc mang đồ ra bên ngoài.",
+  "senses": [
+   {
+    "vi": "dập tắt (lửa, thuốc lá)",
+    "example": {
+     "en": "Firefighters put out the fire within an hour.",
+     "vi": "Lính cứu hỏa dập tắt đám cháy trong vòng một giờ."
+    }
+   },
+   {
+    "vi": "đem ra ngoài, bày ra",
+    "example": {
+     "en": "Don't forget to put the bins out tonight.",
+     "vi": "Tối nay đừng quên đem thùng rác ra ngoài."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put out + N; put sth out",
+  "note": "Be put out (tính từ) nghĩa là phật ý. Put sb out còn nghĩa là làm phiền ai: I hope I'm not putting you out.",
+  "similar": [
+   {
+    "en": "extinguish",
+    "vi": "dập tắt"
+   },
+   {
+    "en": "take out",
+    "vi": "đem ra"
+   }
+  ],
+  "opposite": {
+   "en": "light",
+   "vi": "thắp, châm lửa"
+  },
+  "mistake": {
+   "wrong": "Please put out it before you sleep.",
+   "right": "Please put it out before you sleep.",
+   "why": "Đại từ it phải nằm giữa put và out."
+  }
+ },
+ "put-through": {
+  "summary": "Put through là đưa ai đi xuyên qua: chuyển cuộc gọi đến người cần gặp, hoặc bắt ai trải qua khó khăn.",
+  "senses": [
+   {
+    "vi": "nối máy (điện thoại)",
+    "example": {
+     "en": "Hold on, I'll put you through to the sales team.",
+     "vi": "Chờ chút, tôi sẽ nối máy cho anh đến bộ phận bán hàng."
+    }
+   },
+   {
+    "vi": "bắt (ai) chịu đựng (điều khó khăn)",
+    "example": {
+     "en": "Her illness put the whole family through a hard year.",
+     "vi": "Bệnh của cô ấy khiến cả nhà trải qua một năm vất vả."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put sb through (to sb); put sb through sth",
+  "note": "Thường đặt người ở giữa: put sb through. Put a child through school nghĩa là nuôi con ăn học.",
+  "similar": [
+   {
+    "en": "connect",
+    "vi": "nối máy"
+   },
+   {
+    "en": "subject to",
+    "vi": "bắt chịu"
+   }
+  ],
+  "opposite": {
+   "en": "cut off",
+   "vi": "ngắt (cuộc gọi)"
+  },
+  "mistake": {
+   "wrong": "Can you put through me to Mr Long?",
+   "right": "Can you put me through to Mr Long?",
+   "why": "Người được nối máy đứng giữa put và through."
+  }
+ },
+ "put-together": {
+  "summary": "Put together là ghép các phần lại với nhau để thành một thứ hoàn chỉnh.",
+  "senses": [
+   {
+    "vi": "lắp ráp",
+    "example": {
+     "en": "It took Dad two hours to put the wardrobe together.",
+     "vi": "Bố mất hai tiếng để lắp xong cái tủ quần áo."
+    }
+   },
+   {
+    "vi": "soạn, chuẩn bị (từ nhiều phần)",
+    "example": {
+     "en": "We put together a short video for Grandma's birthday.",
+     "vi": "Chúng tôi làm một video ngắn mừng sinh nhật bà."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put together + N; put sth together",
+  "note": "Cụm more than... put together nghĩa là nhiều hơn tất cả cộng lại: She earns more than us put together.",
+  "similar": [
+   {
+    "en": "assemble",
+    "vi": "lắp ráp"
+   },
+   {
+    "en": "compile",
+    "vi": "biên soạn"
+   }
+  ],
+  "opposite": {
+   "en": "take apart",
+   "vi": "tháo rời"
+  },
+  "mistake": {
+   "wrong": "Can you help me put together it?",
+   "right": "Can you help me put it together?",
+   "why": "Đại từ it đặt giữa put và together."
+  }
+ },
+ "put-up-with": {
+  "summary": "Put up with là chấp nhận sống chung với điều khó chịu mà không phàn nàn.",
+  "senses": [
+   {
+    "vi": "chịu đựng, cam chịu",
+    "example": {
+     "en": "I can't put up with this noise any longer.",
+     "vi": "Tôi không chịu nổi tiếng ồn này nữa."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "put up with + sb/sth/V-ing",
+  "note": "Thân mật hơn tolerate, hay dùng ở câu phủ định với can't hoặc won't.",
+  "similar": [
+   {
+    "en": "tolerate",
+    "vi": "chịu đựng"
+   },
+   {
+    "en": "stand",
+    "vi": "chịu được"
+   }
+  ],
+  "opposite": {
+   "en": "complain about",
+   "vi": "phàn nàn về"
+  },
+  "mistake": {
+   "wrong": "How do you put up his jokes?",
+   "right": "How do you put up with his jokes?",
+   "why": "Thiếu with thì nghĩa thay đổi hoàn toàn; chịu đựng phải là put up with."
+  }
+ },
+ "put-up": {
+  "summary": "Put up là đưa lên cao: treo, dựng lên, đẩy giá lên, hoặc cho ai một chỗ ngủ.",
+  "senses": [
+   {
+    "vi": "treo lên, dựng lên",
+    "example": {
+     "en": "We put up the tent before it got dark.",
+     "vi": "Chúng tôi dựng lều trước khi trời tối."
+    }
+   },
+   {
+    "vi": "cho (ai) ở nhờ",
+    "example": {
+     "en": "My aunt can put us up for a few nights.",
+     "vi": "Dì mình có thể cho bọn mình ở nhờ vài đêm."
+    }
+   },
+   {
+    "vi": "tăng (giá)",
+    "example": {
+     "en": "The landlord has put the rent up again.",
+     "vi": "Chủ nhà lại tăng tiền thuê nữa rồi."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "put up + N; put sth/sb up",
+  "note": "Đừng nhầm với put up with (chịu đựng). Put up a fight nghĩa là chống trả quyết liệt.",
+  "similar": [
+   {
+    "en": "hang",
+    "vi": "treo"
+   },
+   {
+    "en": "raise",
+    "vi": "tăng"
+   },
+   {
+    "en": "accommodate",
+    "vi": "cho ở"
+   }
+  ],
+  "opposite": {
+   "en": "take down",
+   "vi": "tháo xuống"
+  },
+  "mistake": {
+   "wrong": "Can you put up me tonight?",
+   "right": "Can you put me up tonight?",
+   "why": "Đại từ me phải đứng giữa put và up."
+  }
+ },
+ "run-away": {
+  "summary": "Run away là chạy ra xa khỏi một nơi hoặc một người, thường để trốn tránh.",
+  "senses": [
+   {
+    "vi": "bỏ chạy, chạy trốn",
+    "example": {
+     "en": "The thief ran away when the alarm went off.",
+     "vi": "Tên trộm bỏ chạy khi chuông báo động reo."
+    }
+   },
+   {
+    "vi": "bỏ nhà đi",
+    "example": {
+     "en": "At fifteen, he ran away to work in Saigon.",
+     "vi": "Năm mười lăm tuổi, cậu bỏ nhà vào Sài Gòn làm việc."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "run away (from sb/sth); run away with sb",
+  "note": "Run away from your problems nghĩa là trốn tránh vấn đề. Danh từ runaway chỉ người bỏ nhà đi hoặc thứ mất kiểm soát.",
+  "similar": [
+   {
+    "en": "escape",
+    "vi": "trốn thoát"
+   },
+   {
+    "en": "flee",
+    "vi": "chạy trốn"
+   }
+  ],
+  "opposite": {
+   "en": "face",
+   "vi": "đối mặt"
+  },
+  "mistake": {
+   "wrong": "The dog ran away of the garden.",
+   "right": "The dog ran away from the garden.",
+   "why": "Chạy khỏi nơi nào thì dùng from, không dùng of."
+  }
+ },
+ "run-into": {
+  "summary": "Run into là chạy và va vào, nghĩa bóng là bất ngờ gặp người quen hoặc đụng phải rắc rối.",
+  "senses": [
+   {
+    "vi": "tình cờ gặp (ai)",
+    "example": {
+     "en": "I ran into my old math teacher at the supermarket.",
+     "vi": "Tôi tình cờ gặp thầy dạy toán cũ ở siêu thị."
+    }
+   },
+   {
+    "vi": "gặp phải (khó khăn, vấn đề)",
+    "example": {
+     "en": "The project ran into money problems last spring.",
+     "vi": "Dự án gặp vấn đề tài chính hồi mùa xuân năm ngoái."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "run into + sb/sth",
+  "note": "Nghĩa đen là đâm vào (xe đâm vào tường). Run into có thể dùng với con số lớn: costs running into millions.",
+  "similar": [
+   {
+    "en": "meet",
+    "vi": "gặp"
+   },
+   {
+    "en": "bump into",
+    "vi": "tình cờ gặp"
+   },
+   {
+    "en": "encounter",
+    "vi": "gặp phải"
+   }
+  ],
+  "opposite": {
+   "en": "avoid",
+   "vi": "tránh"
+  },
+  "mistake": {
+   "wrong": "I ran her into at the station.",
+   "right": "I ran into her at the station.",
+   "why": "Run into không tách được, tân ngữ đứng sau into."
+  }
+ },
+ "run-out-of": {
+  "summary": "Run out of là dùng đến mức kho cạn sạch, không còn chút nào.",
+  "senses": [
+   {
+    "vi": "hết, cạn (đồ dùng, vật chất)",
+    "example": {
+     "en": "We've run out of rice, can you buy some?",
+     "vi": "Nhà mình hết gạo rồi, con mua giúp mẹ nhé?"
+    }
+   },
+   {
+    "vi": "hết (thời gian, kiên nhẫn, ý tưởng)",
+    "example": {
+     "en": "I ran out of time before the last question.",
+     "vi": "Tôi hết giờ trước khi làm câu cuối."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "sb runs out of + N; N runs out",
+  "note": "Chủ ngữ là người thì có of: We ran out of milk. Chủ ngữ là thứ bị hết thì không có of: The milk ran out.",
+  "similar": [
+   {
+    "en": "use up",
+    "vi": "dùng hết"
+   },
+   {
+    "en": "be out of",
+    "vi": "hết sạch"
+   }
+  ],
+  "opposite": {
+   "en": "stock up on",
+   "vi": "tích trữ"
+  },
+  "mistake": {
+   "wrong": "The petrol ran out of on the highway.",
+   "right": "The petrol ran out on the highway.",
+   "why": "Khi chủ ngữ là thứ bị hết thì bỏ of."
+  }
+ },
+ "set-about": {
+  "summary": "Set about là bắt đầu xắn tay vào một việc, thường là việc cần nhiều công sức.",
+  "senses": [
+   {
+    "vi": "bắt tay vào làm",
+    "example": {
+     "en": "After the flood, villagers set about rebuilding their homes.",
+     "vi": "Sau lũ, dân làng bắt tay vào dựng lại nhà cửa."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "set about + N/V-ing",
+  "note": "Sau set about dùng V-ing. Văn phong hơi trang trọng, hay gặp trong văn kể chuyện.",
+  "similar": [
+   {
+    "en": "start",
+    "vi": "bắt đầu"
+   },
+   {
+    "en": "get down to",
+    "vi": "bắt tay vào"
+   }
+  ],
+  "opposite": {
+   "en": "abandon",
+   "vi": "bỏ dở"
+  },
+  "mistake": {
+   "wrong": "She set about to clean the kitchen.",
+   "right": "She set about cleaning the kitchen.",
+   "why": "Set about đi với V-ing; set out mới đi với to V."
+  }
+ },
+ "set-aside": {
+  "summary": "Set aside là đặt riêng ra một bên để dành cho một mục đích nhất định.",
+  "senses": [
+   {
+    "vi": "dành riêng (tiền, thời gian)",
+    "example": {
+     "en": "I set aside thirty minutes a day for reading.",
+     "vi": "Mỗi ngày tôi dành riêng ba mươi phút để đọc sách."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "set aside + N (for sth); set sth aside",
+  "note": "Set aside còn nghĩa là gác lại (bất đồng), và trong pháp luật là hủy bỏ một phán quyết.",
+  "similar": [
+   {
+    "en": "reserve",
+    "vi": "dành riêng"
+   },
+   {
+    "en": "put aside",
+    "vi": "để dành"
+   }
+  ],
+  "opposite": {
+   "en": "use up",
+   "vi": "dùng hết"
+  },
+  "mistake": {
+   "wrong": "Set aside it for the trip.",
+   "right": "Set it aside for the trip.",
+   "why": "Đại từ it đứng giữa set và aside."
+  }
+ },
+ "set-back": {
+  "summary": "Set back là đẩy lùi về phía sau: làm chậm tiến độ, hoặc làm ví tiền vơi đi.",
+  "senses": [
+   {
+    "vi": "làm chậm lại, cản trở",
+    "example": {
+     "en": "The injury set him back two months in training.",
+     "vi": "Chấn thương khiến anh ấy chậm hai tháng tập luyện."
+    }
+   },
+   {
+    "vi": "tốn (của ai) bao nhiêu tiền",
+    "example": {
+     "en": "That new laptop must have set you back a lot.",
+     "vi": "Cái laptop mới đó chắc tốn của cậu khối tiền."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "set sb/sth back; set sb back + số tiền",
+  "note": "Nghĩa tốn tiền rất thân mật. Danh từ setback nghĩa là trở ngại, bước lùi.",
+  "similar": [
+   {
+    "en": "delay",
+    "vi": "làm chậm"
+   },
+   {
+    "en": "cost",
+    "vi": "tốn"
+   }
+  ],
+  "opposite": {
+   "en": "speed up",
+   "vi": "đẩy nhanh"
+  },
+  "mistake": {
+   "wrong": "The dinner set back me two million dong.",
+   "right": "The dinner set me back two million dong.",
+   "why": "Người bị tốn tiền đứng giữa set và back."
+  }
+ },
+ "set-in": {
+  "summary": "Set in là khi một điều (thường không vui) bắt đầu và ở lại khá lâu.",
+  "senses": [
+   {
+    "vi": "(thời tiết, điều xấu) bắt đầu và kéo dài",
+    "example": {
+     "en": "The rainy season has set in early this year.",
+     "vi": "Năm nay mùa mưa bắt đầu sớm."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "N + set in (không tân ngữ)",
+  "note": "Chủ ngữ thường là winter, rain, panic, boredom, infection. Hiếm khi dùng cho điều tích cực.",
+  "similar": [
+   {
+    "en": "begin",
+    "vi": "bắt đầu"
+   },
+   {
+    "en": "take hold",
+    "vi": "bám rễ, lan ra"
+   }
+  ],
+  "opposite": {
+   "en": "pass",
+   "vi": "qua đi"
+  },
+  "mistake": {
+   "wrong": "Panic set in him when he saw the exam.",
+   "right": "Panic set in when he saw the exam.",
+   "why": "Set in là nội động từ, không có tân ngữ đi kèm."
+  }
+ },
+ "set-off": {
+  "summary": "Set off là đặt mọi thứ vào chuyển động: bắt đầu một chuyến đi, hoặc kích cho thiết bị phát ra âm thanh.",
+  "senses": [
+   {
+    "vi": "khởi hành, lên đường",
+    "example": {
+     "en": "We set off for Sapa at five in the morning.",
+     "vi": "Chúng tôi lên đường đi Sa Pa lúc năm giờ sáng."
+    }
+   },
+   {
+    "vi": "làm (chuông báo động, pháo) kêu, nổ",
+    "example": {
+     "en": "Smoke from the toast set off the fire alarm.",
+     "vi": "Khói từ bánh mì nướng làm chuông báo cháy kêu."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "set off (for nơi đến); set off + N; set sth off",
+  "note": "Nghĩa khởi hành không có tân ngữ. Set off còn nghĩa là làm nổi bật: The frame sets off the painting.",
+  "similar": [
+   {
+    "en": "leave",
+    "vi": "rời đi"
+   },
+   {
+    "en": "trigger",
+    "vi": "kích hoạt"
+   }
+  ],
+  "opposite": {
+   "en": "arrive",
+   "vi": "đến nơi"
+  },
+  "mistake": {
+   "wrong": "The smoke set off it.",
+   "right": "The smoke set it off.",
+   "why": "Với nghĩa làm chuông kêu, đại từ it phải đứng giữa set và off."
+  }
+ },
+ "set-out": {
+  "summary": "Set out là bước ra khỏi điểm xuất phát với một đích đến hoặc mục tiêu rõ ràng.",
+  "senses": [
+   {
+    "vi": "lên đường (cho chuyến đi dài)",
+    "example": {
+     "en": "The climbers set out before sunrise.",
+     "vi": "Nhóm leo núi lên đường trước khi mặt trời mọc."
+    }
+   },
+   {
+    "vi": "bắt tay vào làm (với một mục tiêu)",
+    "example": {
+     "en": "She set out to open her own bakery by thirty.",
+     "vi": "Cô ấy đặt mục tiêu mở tiệm bánh riêng trước tuổi ba mươi."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "set out (for/on); set out to + V",
+  "note": "Set out to do sth nhấn mạnh có chủ đích. Set sth out (bày ra, trình bày) là nghĩa khác và tách được.",
+  "similar": [
+   {
+    "en": "set off",
+    "vi": "khởi hành"
+   },
+   {
+    "en": "aim",
+    "vi": "nhắm tới"
+   }
+  ],
+  "opposite": {
+   "en": "give up",
+   "vi": "từ bỏ"
+  },
+  "mistake": {
+   "wrong": "He set out writing a novel.",
+   "right": "He set out to write a novel.",
+   "why": "Nghĩa đặt mục tiêu làm gì dùng set out to + V nguyên mẫu."
+  }
+ },
+ "set-up": {
+  "summary": "Set up là dựng lên từ đầu: dựng công ty, dựng thiết bị, hoặc chuẩn bị sẵn mọi thứ cho một sự kiện.",
+  "senses": [
+   {
+    "vi": "thành lập, mở (công ty, cửa hàng)",
+    "example": {
+     "en": "Two friends set up a coffee shop near the lake.",
+     "vi": "Hai người bạn mở một quán cà phê gần hồ."
+    }
+   },
+   {
+    "vi": "lắp đặt, cài đặt (máy móc, phần mềm)",
+    "example": {
+     "en": "Can you help me set up the new printer?",
+     "vi": "Bạn giúp mình cài cái máy in mới được không?"
+    }
+   },
+   {
+    "vi": "sắp xếp, chuẩn bị (cuộc họp, sự kiện)",
+    "example": {
+     "en": "I'll set up a meeting with the client on Monday.",
+     "vi": "Tôi sẽ sắp xếp một buổi gặp khách hàng vào thứ Hai."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "set up + N; set sth up",
+  "note": "Danh từ viết liền setup (cách bố trí, cài đặt). Set sb up còn nghĩa là gài bẫy hoặc mai mối cho ai.",
+  "similar": [
+   {
+    "en": "establish",
+    "vi": "thành lập"
+   },
+   {
+    "en": "install",
+    "vi": "cài đặt"
+   },
+   {
+    "en": "arrange",
+    "vi": "sắp xếp"
+   }
+  ],
+  "opposite": {
+   "en": "shut down",
+   "vi": "đóng cửa"
+  },
+  "mistake": {
+   "wrong": "I need to setup my new phone.",
+   "right": "I need to set up my new phone.",
+   "why": "Động từ viết tách set up; setup viết liền là danh từ."
+  }
+ },
+ "show-around": {
+  "summary": "Show around là dẫn ai đi một vòng quanh một nơi để giới thiệu cho họ.",
+  "senses": [
+   {
+    "vi": "dẫn (ai) đi tham quan",
+    "example": {
+     "en": "Let me show you around the office before you start.",
+     "vi": "Để tôi dẫn bạn đi một vòng văn phòng trước khi bắt đầu nhé."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "show sb around (+ nơi chốn)",
+  "note": "Người được dẫn luôn đứng giữa show và around. Anh–Anh hay dùng show sb round.",
+  "similar": [
+   {
+    "en": "give sb a tour",
+    "vi": "dẫn ai tham quan"
+   },
+   {
+    "en": "guide",
+    "vi": "hướng dẫn"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "He showed around us the museum.",
+   "right": "He showed us around the museum.",
+   "why": "Người được dẫn đặt giữa show và around."
+  }
+ },
+ "show-off": {
+  "summary": "Show off là đưa ra cho mọi người thấy để được khen, thường quá mức.",
+  "senses": [
+   {
+    "vi": "khoe khoang, khoe",
+    "example": {
+     "en": "Khoa loves showing off his new sneakers at school.",
+     "vi": "Khoa thích khoe đôi giày thể thao mới ở trường."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "show off (không tân ngữ); show off + N; show sth off",
+  "note": "Có thể dùng không tân ngữ: Stop showing off! Danh từ a show-off là người hay khoe khoang.",
+  "similar": [
+   {
+    "en": "boast",
+    "vi": "khoe khoang"
+   },
+   {
+    "en": "flaunt",
+    "vi": "phô trương"
+   }
+  ],
+  "opposite": {
+   "en": "play down",
+   "vi": "nói giảm, khiêm tốn"
+  },
+  "mistake": {
+   "wrong": "She showed off it to everyone.",
+   "right": "She showed it off to everyone.",
+   "why": "Đại từ it phải đứng giữa show và off."
+  }
+ },
+ "show-up": {
+  "summary": "Show up là xuất hiện để mọi người nhìn thấy, thường là đến một nơi đã hẹn.",
+  "senses": [
+   {
+    "vi": "đến, có mặt",
+    "example": {
+     "en": "Only five people showed up to the meeting.",
+     "vi": "Chỉ có năm người đến dự cuộc họp."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "show up (at/to + nơi chốn)",
+  "note": "Thân mật hơn arrive, hay dùng khi ai đó đến muộn hoặc không đến. Show sb up (tách được) lại có nghĩa làm ai bẽ mặt.",
+  "similar": [
+   {
+    "en": "arrive",
+    "vi": "đến"
+   },
+   {
+    "en": "turn up",
+    "vi": "xuất hiện"
+   }
+  ],
+  "opposite": {
+   "en": "stay away",
+   "vi": "vắng mặt"
+  },
+  "mistake": {
+   "wrong": "He didn't show up the party.",
+   "right": "He didn't show up at the party.",
+   "why": "Show up là nội động từ, cần giới từ at hoặc to trước nơi chốn."
+  }
+ },
+ "sit-down": {
+  "summary": "Sit down là hạ người xuống để ngồi.",
+  "senses": [
+   {
+    "vi": "ngồi xuống",
+    "example": {
+     "en": "Please sit down, the doctor will see you soon.",
+     "vi": "Mời anh ngồi, bác sĩ sẽ khám cho anh ngay."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "sit down (on/at/in + N)",
+  "note": "Sit down nhấn mạnh động tác từ đứng chuyển sang ngồi. Danh từ sit-down còn chỉ cuộc biểu tình ngồi.",
+  "similar": [
+   {
+    "en": "take a seat",
+    "vi": "mời ngồi"
+   },
+   {
+    "en": "be seated",
+    "vi": "ngồi (trang trọng)"
+   }
+  ],
+  "opposite": {
+   "en": "stand up",
+   "vi": "đứng dậy"
+  },
+  "mistake": {
+   "wrong": "She sat down the chair.",
+   "right": "She sat down on the chair.",
+   "why": "Sit down không có tân ngữ trực tiếp, cần on hoặc in trước chỗ ngồi."
+  }
+ },
+ "stand-by": {
+  "summary": "Stand by là đứng sẵn bên cạnh: bên cạnh để ủng hộ ai, hoặc sẵn sàng chờ lệnh.",
+  "senses": [
+   {
+    "vi": "ủng hộ, ở bên (ai)",
+    "example": {
+     "en": "Her husband stood by her through the hard times.",
+     "vi": "Chồng cô ấy luôn ở bên cô ấy qua những lúc khó khăn."
+    }
+   },
+   {
+    "vi": "sẵn sàng chờ lệnh",
+    "example": {
+     "en": "Medical staff are standing by at the stadium.",
+     "vi": "Nhân viên y tế đang túc trực sẵn ở sân vận động."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "stand by + sb/lời hứa; stand by (không tân ngữ)",
+  "note": "Stand by your promise nghĩa là giữ lời hứa. Danh từ standby chỉ chế độ chờ hoặc người dự bị.",
+  "similar": [
+   {
+    "en": "support",
+    "vi": "ủng hộ"
+   },
+   {
+    "en": "be ready",
+    "vi": "sẵn sàng"
+   }
+  ],
+  "opposite": {
+   "en": "abandon",
+   "vi": "bỏ rơi"
+  },
+  "mistake": {
+   "wrong": "My friends stood me by.",
+   "right": "My friends stood by me.",
+   "why": "Stand by không tách được, người được ủng hộ đứng sau by."
+  }
+ },
+ "stand-for": {
+  "summary": "Stand for là đứng thay cho một thứ khác (chữ viết tắt thay cho cụm đầy đủ), hoặc chấp nhận để điều gì tồn tại.",
+  "senses": [
+   {
+    "vi": "là viết tắt của, tượng trưng cho",
+    "example": {
+     "en": "WHO stands for World Health Organization.",
+     "vi": "WHO là viết tắt của Tổ chức Y tế Thế giới."
+    }
+   },
+   {
+    "vi": "chịu đựng, chấp nhận (thường ở câu phủ định)",
+    "example": {
+     "en": "I won't stand for that kind of language here.",
+     "vi": "Tôi không chấp nhận kiểu ăn nói đó ở đây."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "sth stands for + N; won't/can't stand for + N",
+  "note": "Nghĩa chịu đựng gần như chỉ dùng ở câu phủ định. Stand for còn nghĩa là theo đuổi, ủng hộ (một lý tưởng).",
+  "similar": [
+   {
+    "en": "represent",
+    "vi": "đại diện, tượng trưng"
+   },
+   {
+    "en": "tolerate",
+    "vi": "chịu đựng"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "What does UN stand?",
+   "right": "What does UN stand for?",
+   "why": "Hỏi viết tắt của gì phải giữ giới từ for ở cuối câu."
+  }
+ },
+ "stand-out": {
+  "summary": "Stand out là nhô ra khỏi hàng, nên dễ thấy hơn những thứ xung quanh.",
+  "senses": [
+   {
+    "vi": "nổi bật",
+    "example": {
+     "en": "Her yellow raincoat stood out in the grey crowd.",
+     "vi": "Chiếc áo mưa vàng của cô ấy nổi bật giữa đám đông xám xịt."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "stand out (from/among + N)",
+  "note": "Stand out from the crowd nghĩa là khác biệt, nổi trội. Tính từ standout chỉ người hoặc thứ xuất sắc nhất.",
+  "similar": [
+   {
+    "en": "be noticeable",
+    "vi": "dễ nhận thấy"
+   },
+   {
+    "en": "excel",
+    "vi": "vượt trội"
+   }
+  ],
+  "opposite": {
+   "en": "blend in",
+   "vi": "hòa lẫn"
+  },
+  "mistake": {
+   "wrong": "His talent stands out than others.",
+   "right": "His talent stands out from the others.",
+   "why": "Stand out không phải so sánh hơn nên không dùng than; dùng from hoặc among."
+  }
+ },
+ "stand-up-for": {
+  "summary": "Stand up for là đứng lên về phía ai hoặc điều gì để bảo vệ họ.",
+  "senses": [
+   {
+    "vi": "bênh vực, bảo vệ (ai, quyền lợi)",
+    "example": {
+     "en": "You should stand up for yourself when people are unfair.",
+     "vi": "Khi bị đối xử bất công, bạn nên tự bảo vệ mình."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "stand up for + sb/sth",
+  "note": "Stand up for yourself là cụm rất hay dùng. Khác với stand up to sb là dám đối đầu với người mạnh hơn.",
+  "similar": [
+   {
+    "en": "defend",
+    "vi": "bảo vệ"
+   },
+   {
+    "en": "support",
+    "vi": "ủng hộ"
+   }
+  ],
+  "opposite": {
+   "en": "pick on",
+   "vi": "bắt nạt"
+  },
+  "mistake": {
+   "wrong": "Nobody stood up her.",
+   "right": "Nobody stood up for her.",
+   "why": "Thiếu for thì câu bị hiểu sai nghĩa; bênh vực ai phải là stand up for sb."
+  }
+ },
+ "stand-up": {
+  "summary": "Stand up là đứng thẳng dậy, và nghĩa bóng là để người khác đứng chờ mà mình không đến.",
+  "senses": [
+   {
+    "vi": "đứng dậy",
+    "example": {
+     "en": "Everyone stood up when the bride walked in.",
+     "vi": "Mọi người đứng dậy khi cô dâu bước vào."
+    }
+   },
+   {
+    "vi": "cho (ai) leo cây, lỡ hẹn mà không báo",
+    "example": {
+     "en": "He stood me up on our first date.",
+     "vi": "Anh ta cho tôi leo cây ngay buổi hẹn đầu tiên."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "stand up (không tân ngữ); stand sb up",
+  "note": "Chỉ nghĩa leo cây mới có tân ngữ, và người luôn đặt giữa: stand sb up. Stand up to sb là dám chống lại ai.",
+  "similar": [
+   {
+    "en": "get up",
+    "vi": "đứng dậy"
+   },
+   {
+    "en": "rise",
+    "vi": "đứng lên (trang trọng)"
+   }
+  ],
+  "opposite": {
+   "en": "sit down",
+   "vi": "ngồi xuống"
+  },
+  "mistake": {
+   "wrong": "She stood up me last night.",
+   "right": "She stood me up last night.",
+   "why": "Nghĩa cho leo cây thì người bị leo cây đặt giữa stand và up."
+  }
+ },
+ "take-after": {
+  "summary": "Take after là đi theo sau người lớn trong nhà, mang những nét giống họ.",
+  "senses": [
+   {
+    "vi": "giống (bố mẹ, ông bà về ngoại hình, tính cách)",
+    "example": {
+     "en": "Bao takes after his grandfather, they're both stubborn.",
+     "vi": "Bảo giống ông nội, hai ông cháu đều bướng."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "take after + sb (người thân lớn tuổi hơn)",
+  "note": "Chỉ dùng khi giống người thân lớn tuổi hơn trong gia đình, không dùng cho bạn bè. Không dùng ở thì tiếp diễn.",
+  "similar": [
+   {
+    "en": "resemble",
+    "vi": "giống"
+   },
+   {
+    "en": "look like",
+    "vi": "trông giống"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "She is taking after her mother.",
+   "right": "She takes after her mother.",
+   "why": "Take after chỉ trạng thái, không dùng ở thì tiếp diễn."
+  }
+ },
+ "take-apart": {
+  "summary": "Take apart là tách một vật ra thành từng mảnh riêng (apart: rời nhau).",
+  "senses": [
+   {
+    "vi": "tháo rời ra",
+    "example": {
+     "en": "My son took the old radio apart to see how it worked.",
+     "vi": "Con trai tôi tháo rời chiếc radio cũ để xem nó hoạt động ra sao."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "take sth apart; take apart + N",
+  "note": "Thường đặt tân ngữ ở giữa. Nghĩa bóng thân mật: đánh bại hoặc chỉ trích ai không thương tiếc.",
+  "similar": [
+   {
+    "en": "dismantle",
+    "vi": "tháo dỡ"
+   },
+   {
+    "en": "disassemble",
+    "vi": "tháo rời"
+   }
+  ],
+  "opposite": {
+   "en": "put together",
+   "vi": "lắp ráp"
+  },
+  "mistake": {
+   "wrong": "He took apart it in ten minutes.",
+   "right": "He took it apart in ten minutes.",
+   "why": "Đại từ it phải nằm giữa take và apart."
+  }
+ },
+ "take-away": {
+  "summary": "Take away là cầm một thứ và đưa nó ra khỏi chỗ cũ, làm nó bớt đi.",
+  "senses": [
+   {
+    "vi": "mang đi, lấy đi",
+    "example": {
+     "en": "The waiter took away our plates.",
+     "vi": "Người phục vụ dọn đĩa của chúng tôi đi."
+    }
+   },
+   {
+    "vi": "trừ (trong phép tính)",
+    "example": {
+     "en": "Ten take away four is six.",
+     "vi": "Mười trừ bốn bằng sáu."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "take away + N; take sth away (from sb)",
+  "note": "Anh–Anh: takeaway là đồ ăn mang về (Mỹ: takeout). Khi gọi món, to take away nghĩa là mang về.",
+  "similar": [
+   {
+    "en": "remove",
+    "vi": "loại bỏ"
+   },
+   {
+    "en": "subtract",
+    "vi": "trừ"
+   }
+  ],
+  "opposite": {
+   "en": "bring back",
+   "vi": "mang lại"
+  },
+  "mistake": {
+   "wrong": "The police took away him.",
+   "right": "The police took him away.",
+   "why": "Đại từ him phải đặt giữa took và away."
+  }
+ },
+ "take-back": {
+  "summary": "Take back là đem một thứ quay về chỗ cũ: trả đồ, hoặc rút lời mình đã nói.",
+  "senses": [
+   {
+    "vi": "mang trả lại (đồ đã mua, đã mượn)",
+    "example": {
+     "en": "These shoes are too small, I'll take them back.",
+     "vi": "Đôi giày này chật quá, mình sẽ mang đi trả."
+    }
+   },
+   {
+    "vi": "rút lại (lời đã nói)",
+    "example": {
+     "en": "I'm sorry, I take back what I said.",
+     "vi": "Xin lỗi, tôi rút lại những gì đã nói."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "take back + N; take sth back",
+  "note": "Take sb back còn nghĩa là chấp nhận người yêu cũ quay lại, hoặc gợi nhớ quá khứ: This song takes me back.",
+  "similar": [
+   {
+    "en": "return",
+    "vi": "trả lại"
+   },
+   {
+    "en": "withdraw",
+    "vi": "rút lại"
+   }
+  ],
+  "opposite": {
+   "en": "keep",
+   "vi": "giữ lại"
+  },
+  "mistake": {
+   "wrong": "Take back it, please!",
+   "right": "Take it back, please!",
+   "why": "Đại từ it đứng giữa take và back."
+  }
+ },
+ "take-down": {
+  "summary": "Take down là đưa xuống: đưa lời nói xuống trang giấy, hoặc gỡ vật đang treo xuống.",
+  "senses": [
+   {
+    "vi": "ghi lại, chép lại",
+    "example": {
+     "en": "Let me take down your address.",
+     "vi": "Để tôi ghi lại địa chỉ của bạn."
+    }
+   },
+   {
+    "vi": "tháo xuống, gỡ xuống",
+    "example": {
+     "en": "We took down the Christmas lights in January.",
+     "vi": "Chúng tôi gỡ đèn Giáng sinh xuống vào tháng Một."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "take down + N; take sth down",
+  "note": "Trên mạng, take down a post nghĩa là gỡ bài viết. Gần nghĩa write down nhưng thường là ghi khi người khác đang nói.",
+  "similar": [
+   {
+    "en": "record",
+    "vi": "ghi lại"
+   },
+   {
+    "en": "write down",
+    "vi": "ghi lại"
+   },
+   {
+    "en": "remove",
+    "vi": "gỡ bỏ"
+   }
+  ],
+  "opposite": {
+   "en": "put up",
+   "vi": "treo lên"
+  },
+  "mistake": {
+   "wrong": "Please take down them before the guests leave.",
+   "right": "Please take them down before the guests leave.",
+   "why": "Đại từ them đặt giữa take và down."
+  }
+ },
+ "take-in": {
+  "summary": "Take in là nhận vào bên trong: đưa thông tin vào đầu, đưa người vào nhà, hoặc bị dẫn vào bẫy lừa.",
+  "senses": [
+   {
+    "vi": "hiểu, tiếp thu (thông tin)",
+    "example": {
+     "en": "There was too much data to take in at once.",
+     "vi": "Có quá nhiều số liệu để tiếp thu cùng lúc."
+    }
+   },
+   {
+    "vi": "cho ở nhờ, nhận nuôi",
+    "example": {
+     "en": "An old woman took in the lost puppy.",
+     "vi": "Một bà cụ đã nhận nuôi chú chó con bị lạc."
+    }
+   },
+   {
+    "vi": "lừa, đánh lừa (thường ở bị động)",
+    "example": {
+     "en": "Don't be taken in by those cheap online deals.",
+     "vi": "Đừng để bị lừa bởi những ưu đãi rẻ bèo trên mạng."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "take in + N; take sb/sth in; be taken in (by)",
+  "note": "Take in clothes còn có nghĩa là bóp quần áo cho nhỏ lại. Nghĩa lừa hầu như dùng ở bị động.",
+  "similar": [
+   {
+    "en": "understand",
+    "vi": "hiểu"
+   },
+   {
+    "en": "absorb",
+    "vi": "tiếp thu"
+   },
+   {
+    "en": "deceive",
+    "vi": "lừa dối"
+   }
+  ],
+  "opposite": {
+   "en": "throw out",
+   "vi": "đuổi ra"
+  },
+  "mistake": {
+   "wrong": "It was hard to take in it.",
+   "right": "It was hard to take it in.",
+   "why": "Đại từ it đặt giữa take và in."
+  }
+ },
+ "take-off": {
+  "summary": "Take off là rời khỏi bề mặt: cởi đồ khỏi người, máy bay rời mặt đất, hoặc tách khỏi công việc vài ngày.",
+  "senses": [
+   {
+    "vi": "cởi (quần áo, giày, mũ)",
+    "example": {
+     "en": "Please take off your shoes before entering the temple.",
+     "vi": "Xin cởi giày trước khi vào chùa."
+    }
+   },
+   {
+    "vi": "(máy bay) cất cánh",
+    "example": {
+     "en": "Our flight to Da Nang took off an hour late.",
+     "vi": "Chuyến bay đi Đà Nẵng của chúng tôi cất cánh trễ một tiếng."
+    }
+   },
+   {
+    "vi": "nghỉ (làm) một thời gian",
+    "example": {
+     "en": "I'm taking Friday off to visit my parents.",
+     "vi": "Tôi nghỉ thứ Sáu để về thăm bố mẹ."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "take off + N; take sth off; take + thời gian + off; sth takes off",
+  "note": "Nghĩa cất cánh không có tân ngữ. Take off còn nghĩa là bỗng thành công, nổi lên nhanh: Her career took off.",
+  "similar": [
+   {
+    "en": "remove",
+    "vi": "bỏ ra"
+   },
+   {
+    "en": "depart",
+    "vi": "khởi hành"
+   }
+  ],
+  "opposite": {
+   "en": "put on",
+   "vi": "mặc vào"
+  },
+  "mistake": {
+   "wrong": "It's hot, take off it.",
+   "right": "It's hot, take it off.",
+   "why": "Đại từ it phải đứng giữa take và off."
+  }
+ },
+ "take-on": {
+  "summary": "Take on là nhận thêm lên vai: thêm việc, thêm trách nhiệm, thêm người vào công ty.",
+  "senses": [
+   {
+    "vi": "nhận (thêm việc, trách nhiệm)",
+    "example": {
+     "en": "Don't take on more work than you can handle.",
+     "vi": "Đừng nhận nhiều việc hơn sức mình."
+    }
+   },
+   {
+    "vi": "tuyển (nhân viên)",
+    "example": {
+     "en": "The factory is taking on fifty new workers.",
+     "vi": "Nhà máy đang tuyển năm mươi công nhân mới."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "take on + N; take sb/sth on",
+  "note": "Take on sb còn có nghĩa thách đấu, đối đầu với ai. Nghĩa tuyển người hay dùng trong tiếng Anh–Anh.",
+  "similar": [
+   {
+    "en": "accept",
+    "vi": "chấp nhận"
+   },
+   {
+    "en": "hire",
+    "vi": "thuê, tuyển"
+   }
+  ],
+  "opposite": {
+   "en": "turn down",
+   "vi": "từ chối"
+  },
+  "mistake": {
+   "wrong": "I can't take on it right now.",
+   "right": "I can't take it on right now.",
+   "why": "Đại từ it đặt giữa take và on."
+  }
+ },
+ "take-out": {
+  "summary": "Take out là đưa từ trong ra ngoài: lấy đồ ra, mang rác ra, hoặc đưa ai ra ngoài chơi.",
+  "senses": [
+   {
+    "vi": "lấy ra",
+    "example": {
+     "en": "She took out her phone and showed me the photo.",
+     "vi": "Cô ấy lấy điện thoại ra và cho tôi xem ảnh."
+    }
+   },
+   {
+    "vi": "đem (rác) đi đổ",
+    "example": {
+     "en": "It's your turn to take out the trash.",
+     "vi": "Đến lượt con đi đổ rác rồi."
+    }
+   },
+   {
+    "vi": "dẫn (ai) đi chơi, đi ăn",
+    "example": {
+     "en": "Phong took his mum out for her birthday.",
+     "vi": "Phong dẫn mẹ đi ăn mừng sinh nhật."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "take out + N; take sth/sb out",
+  "note": "Take out a loan là vay tiền ngân hàng. Anh–Mỹ: takeout là đồ ăn mang về.",
+  "similar": [
+   {
+    "en": "remove",
+    "vi": "lấy ra"
+   },
+   {
+    "en": "pull out",
+    "vi": "rút ra"
+   }
+  ],
+  "opposite": {
+   "en": "put in",
+   "vi": "cho vào"
+  },
+  "mistake": {
+   "wrong": "He took out me for dinner.",
+   "right": "He took me out for dinner.",
+   "why": "Đại từ me đặt giữa take và out."
+  }
+ },
+ "take-over": {
+  "summary": "Take over là đến và nắm lấy phần việc hoặc quyền kiểm soát từ người khác.",
+  "senses": [
+   {
+    "vi": "tiếp quản, nắm quyền điều hành",
+    "example": {
+     "en": "A Japanese firm took over the company last year.",
+     "vi": "Một công ty Nhật đã thâu tóm công ty này năm ngoái."
+    }
+   },
+   {
+    "vi": "làm thay, thay ca",
+    "example": {
+     "en": "You've been driving for hours, let me take over.",
+     "vi": "Anh lái mấy tiếng rồi, để em lái thay cho."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "take over + N; take sth over; take over from sb",
+  "note": "Danh từ takeover là vụ thâu tóm. Khi thay ai làm việc, dùng take over from sb.",
+  "similar": [
+   {
+    "en": "control",
+    "vi": "kiểm soát"
+   },
+   {
+    "en": "take control of",
+    "vi": "nắm quyền"
+   },
+   {
+    "en": "replace",
+    "vi": "thay thế"
+   }
+  ],
+  "opposite": {
+   "en": "hand over",
+   "vi": "bàn giao"
+  },
+  "mistake": {
+   "wrong": "Mr Dung will take over Ms Lan as manager.",
+   "right": "Mr Dung will take over from Ms Lan as manager.",
+   "why": "Thay vị trí của ai thì dùng take over from sb."
+  }
+ },
+ "take-to": {
+  "summary": "Take to là tìm đến một người hay một việc và thấy hợp ngay, rồi gắn bó với nó.",
+  "senses": [
+   {
+    "vi": "bắt đầu thích (ai, việc gì) rất nhanh",
+    "example": {
+     "en": "The kids took to their new teacher immediately.",
+     "vi": "Bọn trẻ quý cô giáo mới ngay lập tức."
+    }
+   },
+   {
+    "vi": "bắt đầu có thói quen (làm gì)",
+    "example": {
+     "en": "Since retiring, Dad has taken to gardening every morning.",
+     "vi": "Từ khi nghỉ hưu, bố có thói quen làm vườn mỗi sáng."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "take to + sb/sth; take to + V-ing",
+  "note": "To là giới từ nên theo sau là V-ing. Thành ngữ take to sth like a duck to water nghĩa là làm quen rất nhanh.",
+  "similar": [
+   {
+    "en": "warm to",
+    "vi": "bắt đầu có cảm tình"
+   },
+   {
+    "en": "get into",
+    "vi": "bắt đầu thích"
+   }
+  ],
+  "opposite": {
+   "en": "go off",
+   "vi": "hết thích"
+  },
+  "mistake": {
+   "wrong": "She has taken to walk to work.",
+   "right": "She has taken to walking to work.",
+   "why": "To ở đây là giới từ, nên động từ phải ở dạng V-ing."
+  }
+ },
+ "take-up": {
+  "summary": "Take up là nhấc một thứ lên để dùng: nhận một sở thích mới, hoặc một thứ choán lấy chỗ và thời gian.",
+  "senses": [
+   {
+    "vi": "bắt đầu (một sở thích, môn thể thao)",
+    "example": {
+     "en": "My mum took up yoga after she turned fifty.",
+     "vi": "Mẹ tôi bắt đầu tập yoga sau tuổi năm mươi."
+    }
+   },
+   {
+    "vi": "chiếm (chỗ, thời gian)",
+    "example": {
+     "en": "This big sofa takes up half the living room.",
+     "vi": "Bộ sofa to này chiếm nửa phòng khách."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "take up + N; take sth up",
+  "note": "Take up an offer là nhận lời đề nghị. Nghĩa chiếm chỗ thường để tân ngữ sau up.",
+  "similar": [
+   {
+    "en": "start",
+    "vi": "bắt đầu"
+   },
+   {
+    "en": "occupy",
+    "vi": "chiếm"
+   }
+  ],
+  "opposite": {
+   "en": "give up",
+   "vi": "từ bỏ"
+  },
+  "mistake": {
+   "wrong": "He took up to play the guitar.",
+   "right": "He took up the guitar.",
+   "why": "Take up đi với danh từ hoặc V-ing, không đi với to V."
+  }
+ },
+ "throw-away": {
+  "summary": "Throw away là ném ra xa khỏi mình vì không cần nữa, nghĩa bóng là để vuột mất thứ quý giá.",
+  "senses": [
+   {
+    "vi": "vứt đi, bỏ đi",
+    "example": {
+     "en": "Don't throw away those jars, I can reuse them.",
+     "vi": "Đừng vứt mấy cái lọ đó, mình còn dùng lại được."
+    }
+   },
+   {
+    "vi": "bỏ lỡ, phí hoài (cơ hội, tài năng)",
+    "example": {
+     "en": "He threw away a scholarship to play online games.",
+     "vi": "Cậu ấy phí hoài suất học bổng chỉ để chơi game."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "throw away + N; throw sth away",
+  "note": "Gần nghĩa throw out. Tính từ throwaway chỉ đồ dùng một lần hoặc câu nói buột miệng.",
+  "similar": [
+   {
+    "en": "discard",
+    "vi": "vứt bỏ"
+   },
+   {
+    "en": "waste",
+    "vi": "lãng phí"
+   }
+  ],
+  "opposite": {
+   "en": "keep",
+   "vi": "giữ lại"
+  },
+  "mistake": {
+   "wrong": "Why did you throw away it?",
+   "right": "Why did you throw it away?",
+   "why": "Đại từ it phải đứng giữa throw và away."
+  }
+ },
+ "throw-out": {
+  "summary": "Throw out là ném ra khỏi nhà hoặc khỏi một nơi: bỏ đồ cũ hoặc đuổi người đi.",
+  "senses": [
+   {
+    "vi": "vứt bỏ",
+    "example": {
+     "en": "We threw out the old sofa when we moved.",
+     "vi": "Chúng tôi bỏ cái sofa cũ khi chuyển nhà."
+    }
+   },
+   {
+    "vi": "đuổi ra ngoài",
+    "example": {
+     "en": "The guard threw him out for shouting.",
+     "vi": "Bảo vệ đuổi anh ta ra ngoài vì la hét."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "throw out + N; throw sth/sb out (of + nơi chốn)",
+  "note": "Throw out an idea hoặc a case nghĩa là bác bỏ (ý kiến, vụ kiện).",
+  "similar": [
+   {
+    "en": "get rid of",
+    "vi": "loại bỏ"
+   },
+   {
+    "en": "kick out",
+    "vi": "đuổi ra"
+   }
+  ],
+  "opposite": {
+   "en": "let in",
+   "vi": "cho vào"
+  },
+  "mistake": {
+   "wrong": "They threw out him of the club.",
+   "right": "They threw him out of the club.",
+   "why": "Đại từ him đặt giữa throw và out."
+  }
+ },
+ "throw-up": {
+  "summary": "Throw up là đồ ăn trong dạ dày bị đẩy ngược lên miệng.",
+  "senses": [
+   {
+    "vi": "nôn, ói",
+    "example": {
+     "en": "The boat was rocking so much that I threw up.",
+     "vi": "Thuyền lắc dữ quá nên tôi bị nôn."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "throw up (không tân ngữ)",
+  "note": "Cách nói thân mật; trang trọng hơn là vomit, Anh–Anh hay nói be sick.",
+  "similar": [
+   {
+    "en": "vomit",
+    "vi": "nôn mửa"
+   },
+   {
+    "en": "be sick",
+    "vi": "bị nôn (Anh–Anh)"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "I felt sick and threw out in the car.",
+   "right": "I felt sick and threw up in the car.",
+   "why": "Nôn là throw up; throw out nghĩa là vứt bỏ hoặc đuổi ra."
+  }
+ },
+ "try-on": {
+  "summary": "Try on là mặc thử lên người để xem có vừa hay đẹp không.",
+  "senses": [
+   {
+    "vi": "mặc thử, đi thử, đội thử",
+    "example": {
+     "en": "Can I try on these jeans in a bigger size?",
+     "vi": "Tôi mặc thử chiếc quần jeans này cỡ to hơn được không?"
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "try on + N; try sth on",
+  "note": "Chỉ dùng cho quần áo, giày, mũ, kính. Phòng thử đồ là fitting room (Mỹ: dressing room).",
+  "similar": [
+   {
+    "en": "test",
+    "vi": "thử"
+   },
+   {
+    "en": "fit",
+    "vi": "thử vừa"
+   }
+  ],
+  "opposite": {
+   "en": "take off",
+   "vi": "cởi ra"
+  },
+  "mistake": {
+   "wrong": "Can I try on it?",
+   "right": "Can I try it on?",
+   "why": "Đại từ it đặt giữa try và on."
+  }
+ },
+ "try-out": {
+  "summary": "Try out là đem ra dùng thật để xem có hiệu quả không, hoặc tham gia thử để được chọn.",
+  "senses": [
+   {
+    "vi": "dùng thử, thử nghiệm",
+    "example": {
+     "en": "I'm trying out a new recipe for pho tonight.",
+     "vi": "Tối nay mình thử một công thức nấu phở mới."
+    }
+   },
+   {
+    "vi": "thi tuyển (vào đội, vai diễn)",
+    "example": {
+     "en": "Ha is trying out for the school volleyball team.",
+     "vi": "Hà đang thi tuyển vào đội bóng chuyền của trường."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "try out + N; try sth out; try out for + đội/vai",
+  "note": "Nghĩa thi tuyển phổ biến ở Mỹ, luôn đi với for. Danh từ tryout là buổi thi tuyển.",
+  "similar": [
+   {
+    "en": "test",
+    "vi": "kiểm tra, thử nghiệm"
+   },
+   {
+    "en": "audition",
+    "vi": "thử vai"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "He tried out the football team.",
+   "right": "He tried out for the football team.",
+   "why": "Thi tuyển vào đội phải dùng try out for."
+  }
+ },
+ "turn-around": {
+  "summary": "Turn around là xoay ngược hướng: quay người lại, hoặc đảo chiều một tình hình đang xấu.",
+  "senses": [
+   {
+    "vi": "quay lại, quay người lại",
+    "example": {
+     "en": "She turned around when I called her name.",
+     "vi": "Cô ấy quay lại khi tôi gọi tên."
+    }
+   },
+   {
+    "vi": "vực dậy, làm (tình hình) khá lên",
+    "example": {
+     "en": "The new coach turned the team around in one season.",
+     "vi": "Huấn luyện viên mới vực dậy đội bóng chỉ trong một mùa."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "turn around (không tân ngữ); turn sth around",
+  "note": "Anh–Anh hay dùng turn round. Danh từ turnaround chỉ sự thay đổi lớn theo hướng tốt.",
+  "similar": [
+   {
+    "en": "turn back",
+    "vi": "quay lại"
+   },
+   {
+    "en": "revive",
+    "vi": "vực dậy"
+   }
+  ],
+  "opposite": {
+   "en": "go downhill",
+   "vi": "đi xuống, sa sút"
+  },
+  "mistake": {
+   "wrong": "The manager turned around it quickly.",
+   "right": "The manager turned it around quickly.",
+   "why": "Đại từ it phải đặt giữa turn và around."
+  }
+ },
+ "turn-away": {
+  "summary": "Turn away là quay đi: quay mặt khỏi điều gì, hoặc không cho người khác bước vào.",
+  "senses": [
+   {
+    "vi": "không cho vào, từ chối tiếp",
+    "example": {
+     "en": "The club turned us away because of our sandals.",
+     "vi": "Quán bar không cho chúng tôi vào vì đi dép xăng đan."
+    }
+   },
+   {
+    "vi": "quay mặt đi",
+    "example": {
+     "en": "He turned away so nobody could see him cry.",
+     "vi": "Anh ấy quay mặt đi để không ai thấy mình khóc."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "turn sb away; turn away (from sth)",
+  "note": "Nghĩa không cho vào hay dùng ở bị động: Hundreds of fans were turned away.",
+  "similar": [
+   {
+    "en": "refuse",
+    "vi": "từ chối"
+   },
+   {
+    "en": "look away",
+    "vi": "nhìn đi chỗ khác"
+   }
+  ],
+  "opposite": {
+   "en": "let in",
+   "vi": "cho vào"
+  },
+  "mistake": {
+   "wrong": "The hospital turned away him.",
+   "right": "The hospital turned him away.",
+   "why": "Đại từ him đặt giữa turn và away."
+  }
+ },
+ "turn-back": {
+  "summary": "Turn back là đang đi thì quay đầu trở lại hướng cũ.",
+  "senses": [
+   {
+    "vi": "quay lại, quay về (giữa đường)",
+    "example": {
+     "en": "The fog was so thick that we had to turn back.",
+     "vi": "Sương mù dày quá nên chúng tôi phải quay về."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "turn back (không tân ngữ)",
+  "note": "Cụm there's no turning back nghĩa là không thể quay đầu, đã quyết rồi. Turn back the clock là quay ngược thời gian.",
+  "similar": [
+   {
+    "en": "return",
+    "vi": "trở về"
+   },
+   {
+    "en": "go back",
+    "vi": "quay về"
+   }
+  ],
+  "opposite": {
+   "en": "carry on",
+   "vi": "đi tiếp"
+  },
+  "mistake": null
+ },
+ "turn-down": {
+  "summary": "Turn down là xoay xuống: vặn núm cho nhỏ đi, hoặc gạt bỏ một lời đề nghị.",
+  "senses": [
+   {
+    "vi": "vặn nhỏ (âm lượng, nhiệt độ)",
+    "example": {
+     "en": "Turn the TV down, the baby is sleeping.",
+     "vi": "Vặn nhỏ ti vi đi, em bé đang ngủ."
+    }
+   },
+   {
+    "vi": "từ chối (lời mời, đề nghị)",
+    "example": {
+     "en": "She turned down a job offer in Singapore.",
+     "vi": "Cô ấy từ chối lời mời làm việc ở Singapore."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "turn down + N; turn sth/sb down",
+  "note": "Turn down nhẹ nhàng hơn reject. Có thể dùng với người: She turned him down (từ chối lời tỏ tình).",
+  "similar": [
+   {
+    "en": "refuse",
+    "vi": "từ chối"
+   },
+   {
+    "en": "lower",
+    "vi": "giảm"
+   }
+  ],
+  "opposite": {
+   "en": "turn up",
+   "vi": "vặn to"
+  },
+  "mistake": {
+   "wrong": "They offered me the job but I turned down it.",
+   "right": "They offered me the job but I turned it down.",
+   "why": "Đại từ it phải nằm giữa turn và down."
+  }
+ },
+ "turn-in": {
+  "summary": "Turn in là giao vào tay người có trách nhiệm, hoặc rút vào giường đi ngủ.",
+  "senses": [
+   {
+    "vi": "nộp (bài, giấy tờ)",
+    "example": {
+     "en": "Please turn in your essays by Thursday.",
+     "vi": "Các em nộp bài luận trước thứ Năm nhé."
+    }
+   },
+   {
+    "vi": "đi ngủ",
+    "example": {
+     "en": "I'm exhausted, I think I'll turn in early.",
+     "vi": "Mệt quá, chắc tôi đi ngủ sớm."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "turn in + N; turn sth in; turn in (đi ngủ)",
+  "note": "Nghĩa đi ngủ thân mật, không có tân ngữ. Turn sb in (to the police) nghĩa là giao nộp ai cho công an.",
+  "similar": [
+   {
+    "en": "submit",
+    "vi": "nộp"
+   },
+   {
+    "en": "hand in",
+    "vi": "nộp"
+   }
+  ],
+  "opposite": {
+   "en": "get up",
+   "vi": "thức dậy"
+  },
+  "mistake": {
+   "wrong": "Turn in it before Friday.",
+   "right": "Turn it in before Friday.",
+   "why": "Đại từ it đặt giữa turn và in."
+  }
+ },
+ "turn-into": {
+  "summary": "Turn into là chuyển hóa từ dạng này sang dạng khác.",
+  "senses": [
+   {
+    "vi": "biến thành, trở thành",
+    "example": {
+     "en": "The small café turned into a popular restaurant.",
+     "vi": "Quán cà phê nhỏ đã trở thành một nhà hàng đông khách."
+    }
+   },
+   {
+    "vi": "biến (cái gì) thành (cái khác)",
+    "example": {
+     "en": "They turned the garage into a home office.",
+     "vi": "Họ biến nhà để xe thành văn phòng tại gia."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "A turns into B; turn A into B",
+  "note": "Khi có tân ngữ, tân ngữ luôn đứng giữa turn và into: turn sth into sth. Không thể nói turn into the garage an office.",
+  "similar": [
+   {
+    "en": "become",
+    "vi": "trở thành"
+   },
+   {
+    "en": "transform",
+    "vi": "biến đổi"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "The caterpillar turned to into a butterfly.",
+   "right": "The caterpillar turned into a butterfly.",
+   "why": "Chỉ dùng into (hoặc to), không dùng cả hai."
+  }
+ },
+ "turn-off": {
+  "summary": "Turn off là xoay công tắc về vị trí ngắt, hoặc rẽ ra khỏi con đường đang đi.",
+  "senses": [
+   {
+    "vi": "tắt (đèn, máy, vòi nước)",
+    "example": {
+     "en": "Turn off the lights when you leave the room.",
+     "vi": "Ra khỏi phòng thì tắt đèn đi."
+    }
+   },
+   {
+    "vi": "rẽ khỏi (đường chính)",
+    "example": {
+     "en": "Turn off the highway at the next exit.",
+     "vi": "Rẽ khỏi đường cao tốc ở lối ra tiếp theo."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "turn off + N; turn sth off",
+  "note": "Turn sb off (thân mật) nghĩa là làm ai mất hứng; danh từ turn-off là điều khiến người khác mất cảm tình.",
+  "similar": [
+   {
+    "en": "switch off",
+    "vi": "tắt"
+   },
+   {
+    "en": "shut off",
+    "vi": "ngắt"
+   }
+  ],
+  "opposite": {
+   "en": "turn on",
+   "vi": "bật"
+  },
+  "mistake": {
+   "wrong": "Please turn off it.",
+   "right": "Please turn it off.",
+   "why": "Đại từ it phải đứng giữa turn và off."
+  }
+ },
+ "turn-on": {
+  "summary": "Turn on là xoay công tắc về vị trí mở để máy móc chạy.",
+  "senses": [
+   {
+    "vi": "bật (đèn, máy, vòi nước)",
+    "example": {
+     "en": "Can you turn on the fan? It's so hot.",
+     "vi": "Bạn bật quạt lên được không? Nóng quá."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "turn on + N; turn sth on",
+  "note": "Turn on sb (không tách) lại nghĩa là bất ngờ quay sang tấn công ai. Turn sb on (thân mật) là làm ai hứng thú.",
+  "similar": [
+   {
+    "en": "switch on",
+    "vi": "bật"
+   },
+   {
+    "en": "put on",
+    "vi": "bật (nhạc, đèn)"
+   }
+  ],
+  "opposite": {
+   "en": "turn off",
+   "vi": "tắt"
+  },
+  "mistake": {
+   "wrong": "It's dark, turn on it.",
+   "right": "It's dark, turn it on.",
+   "why": "Đại từ it phải nằm giữa turn và on."
+  }
+ },
+ "turn-out": {
+  "summary": "Turn out là kết quả lộ ra cuối cùng, khác hoặc đúng như dự đoán; nghĩa cũ là tắt đèn.",
+  "senses": [
+   {
+    "vi": "hóa ra, thì ra",
+    "example": {
+     "en": "The stranger turned out to be my cousin.",
+     "vi": "Người lạ đó hóa ra là anh họ tôi."
+    }
+   },
+   {
+    "vi": "tắt (đèn)",
+    "example": {
+     "en": "Turn out the lights before you go to bed.",
+     "vi": "Tắt đèn trước khi đi ngủ nhé."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "turn out + to be/that...; turn out + adj; turn sth out (đèn)",
+  "note": "It turns out that... rất phổ biến trong văn nói. Danh từ turnout là số người tham dự (bầu cử, sự kiện).",
+  "similar": [
+   {
+    "en": "prove",
+    "vi": "hóa ra là"
+   },
+   {
+    "en": "switch off",
+    "vi": "tắt"
+   }
+  ],
+  "opposite": {
+   "en": "turn on",
+   "vi": "bật (đèn)"
+  },
+  "mistake": {
+   "wrong": "The test turned out easy than I thought.",
+   "right": "The test turned out easier than I thought.",
+   "why": "Có than thì tính từ phải ở dạng so sánh hơn."
+  }
+ },
+ "turn-over": {
+  "summary": "Turn over là lật sang phía bên kia: lật trang, lật vật, hoặc trở mình khi nằm.",
+  "senses": [
+   {
+    "vi": "lật (trang, mặt kia)",
+    "example": {
+     "en": "Turn over the paper and start writing.",
+     "vi": "Lật đề lại và bắt đầu làm bài."
+    }
+   },
+   {
+    "vi": "trở mình (khi nằm)",
+    "example": {
+     "en": "He turned over and went back to sleep.",
+     "vi": "Anh ấy trở mình rồi ngủ tiếp."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "turn over + N; turn sth over; turn over (không tân ngữ)",
+  "note": "Turn sth over to sb là giao lại cho ai. Danh từ turnover là doanh thu hoặc tỉ lệ nghỉ việc.",
+  "similar": [
+   {
+    "en": "flip",
+    "vi": "lật"
+   },
+   {
+    "en": "roll over",
+    "vi": "lăn mình"
+   }
+  ],
+  "opposite": null,
+  "mistake": {
+   "wrong": "Turn over it and read the back.",
+   "right": "Turn it over and read the back.",
+   "why": "Đại từ it đặt giữa turn và over."
+  }
+ },
+ "turn-to": {
+  "summary": "Turn to là quay về phía ai hoặc cái gì: tìm người giúp đỡ, hoặc mở đến một trang.",
+  "senses": [
+   {
+    "vi": "tìm đến (ai) để nhờ giúp, an ủi",
+    "example": {
+     "en": "When I'm stressed, I turn to my best friend.",
+     "vi": "Khi căng thẳng, tôi tìm đến bạn thân."
+    }
+   },
+   {
+    "vi": "lật đến (trang nào)",
+    "example": {
+     "en": "Please turn to page 45.",
+     "vi": "Các em lật đến trang 45."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "turn to + sb/sth (for help/advice)",
+  "note": "Turn to sth còn nghĩa là sa vào (rượu chè, tội phạm) khi gặp khó khăn: turn to drink.",
+  "similar": [
+   {
+    "en": "rely on",
+    "vi": "dựa vào"
+   },
+   {
+    "en": "go to",
+    "vi": "tìm đến"
+   }
+  ],
+  "opposite": {
+   "en": "turn away from",
+   "vi": "quay lưng với"
+  },
+  "mistake": {
+   "wrong": "She had nobody to turn.",
+   "right": "She had nobody to turn to.",
+   "why": "Giới từ to phải giữ lại ở cuối câu."
+  }
+ },
+ "turn-up": {
+  "summary": "Turn up là xoay lên: vặn to núm âm lượng, hoặc ai đó bỗng xuất hiện.",
+  "senses": [
+   {
+    "vi": "vặn to (âm lượng, nhiệt độ)",
+    "example": {
+     "en": "Turn up the radio, I love this song!",
+     "vi": "Vặn to đài lên, mình thích bài này lắm!"
+    }
+   },
+   {
+    "vi": "xuất hiện, đến (thường bất ngờ hoặc muộn)",
+    "example": {
+     "en": "Minh turned up an hour late with no excuse.",
+     "vi": "Minh đến muộn một tiếng mà chẳng có lý do gì."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "turn up + N; turn sth up; sb turns up",
+  "note": "Nghĩa xuất hiện không có tân ngữ. Đồ thất lạc cũng có thể turn up: My keys turned up in the car.",
+  "similar": [
+   {
+    "en": "arrive",
+    "vi": "đến"
+   },
+   {
+    "en": "show up",
+    "vi": "xuất hiện"
+   }
+  ],
+  "opposite": {
+   "en": "turn down",
+   "vi": "vặn nhỏ"
+  },
+  "mistake": {
+   "wrong": "Can you turn up it a bit?",
+   "right": "Can you turn it up a bit?",
+   "why": "Đại từ it đặt giữa turn và up."
+  }
+ },
+ "wake-up": {
+  "summary": "Wake up là ra khỏi giấc ngủ, của chính mình hoặc làm cho người khác.",
+  "senses": [
+   {
+    "vi": "thức dậy, tỉnh giấc",
+    "example": {
+     "en": "I usually wake up at six without an alarm.",
+     "vi": "Tôi thường dậy lúc sáu giờ mà không cần báo thức."
+    }
+   },
+   {
+    "vi": "đánh thức (ai đó)",
+    "example": {
+     "en": "Please wake me up before we reach Hue.",
+     "vi": "Gọi tôi dậy trước khi tới Huế nhé."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "wake up (không tân ngữ); wake sb up",
+  "note": "Wake up là tỉnh giấc, get up là ra khỏi giường. Wake up to sth còn nghĩa là bắt đầu nhận ra điều gì.",
+  "similar": [
+   {
+    "en": "awaken",
+    "vi": "thức giấc (văn chương)"
+   },
+   {
+    "en": "get up",
+    "vi": "dậy"
+   }
+  ],
+  "opposite": {
+   "en": "fall asleep",
+   "vi": "ngủ thiếp đi"
+  },
+  "mistake": {
+   "wrong": "Don't wake up him, he's tired.",
+   "right": "Don't wake him up, he's tired.",
+   "why": "Đại từ him phải đứng giữa wake và up."
+  }
+ },
+ "wear-off": {
+  "summary": "Wear off là mòn dần đi theo thời gian, cho đến khi tác dụng hoặc cảm giác không còn.",
+  "senses": [
+   {
+    "vi": "hết tác dụng, nhạt dần",
+    "example": {
+     "en": "The painkiller wore off around midnight.",
+     "vi": "Thuốc giảm đau hết tác dụng vào khoảng nửa đêm."
+    }
+   }
+  ],
+  "separable": false,
+  "pattern": "N + wear off (không tân ngữ)",
+  "note": "Chủ ngữ thường là thuốc, cảm giác mới lạ, sự phấn khích: The novelty wore off.",
+  "similar": [
+   {
+    "en": "fade",
+    "vi": "phai dần"
+   },
+   {
+    "en": "subside",
+    "vi": "lắng xuống"
+   }
+  ],
+  "opposite": {
+   "en": "kick in",
+   "vi": "bắt đầu có tác dụng"
+  },
+  "mistake": {
+   "wrong": "The coffee is wearing off me.",
+   "right": "The coffee is wearing off.",
+   "why": "Wear off không có tân ngữ."
+  }
+ },
+ "wear-out": {
+  "summary": "Wear out là dùng đến khi đồ vật kiệt sức và hỏng, hoặc chính con người kiệt sức.",
+  "senses": [
+   {
+    "vi": "mòn, sờn, hỏng (vì dùng nhiều)",
+    "example": {
+     "en": "I've worn out two pairs of running shoes this year.",
+     "vi": "Năm nay tôi đã chạy mòn hai đôi giày."
+    }
+   },
+   {
+    "vi": "làm mệt lử, kiệt sức",
+    "example": {
+     "en": "Looking after twins really wears you out.",
+     "vi": "Chăm cặp sinh đôi thật sự làm người ta kiệt sức."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "wear out (nội động từ); wear sth/sb out; be worn out",
+  "note": "Tính từ worn out nghĩa là cũ nát hoặc mệt rã rời: I'm worn out.",
+  "similar": [
+   {
+    "en": "exhaust",
+    "vi": "làm kiệt sức"
+   },
+   {
+    "en": "wear down",
+    "vi": "làm mòn"
+   }
+  ],
+  "opposite": {
+   "en": "refresh",
+   "vi": "làm sảng khoái"
+  },
+  "mistake": {
+   "wrong": "I'm wear out after work.",
+   "right": "I'm worn out after work.",
+   "why": "Sau be phải dùng quá khứ phân từ worn."
+  }
+ },
+ "work-out": {
+  "summary": "Work out là làm việc cho tới khi ra kết quả: ra mồ hôi khi tập, ra đáp án, hay mọi chuyện ra tốt đẹp.",
+  "senses": [
+   {
+    "vi": "tập thể dục",
+    "example": {
+     "en": "Linh works out at the gym three times a week.",
+     "vi": "Linh tập ở phòng gym ba buổi mỗi tuần."
+    }
+   },
+   {
+    "vi": "tìm ra, giải được",
+    "example": {
+     "en": "I can't work out how to use this app.",
+     "vi": "Mình không tìm ra cách dùng ứng dụng này."
+    }
+   },
+   {
+    "vi": "diễn ra tốt đẹp, có kết quả tốt",
+    "example": {
+     "en": "Don't worry, everything will work out in the end.",
+     "vi": "Đừng lo, cuối cùng mọi chuyện sẽ ổn thôi."
+    }
+   }
+  ],
+  "separable": true,
+  "pattern": "work out (không tân ngữ); work out + N/wh-; work sth out",
+  "note": "Nghĩa tập thể dục và diễn ra tốt không có tân ngữ. Danh từ workout là buổi tập.",
+  "similar": [
+   {
+    "en": "exercise",
+    "vi": "tập thể dục"
+   },
+   {
+    "en": "figure out",
+    "vi": "tìm ra"
+   },
+   {
+    "en": "solve",
+    "vi": "giải quyết"
+   }
+  ],
+  "opposite": {
+   "en": "fall through",
+   "vi": "đổ bể, thất bại"
+  },
+  "mistake": {
+   "wrong": "I can't work out it.",
+   "right": "I can't work it out.",
+   "why": "Đại từ it phải đứng giữa work và out."
+  }
+ }
+}

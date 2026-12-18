@@ -188,55 +188,24 @@
         const s = stats(stage);
         const upcoming = stage.items.find((item) => !state.done[item.key]);
         const days = streak();
-        let message;
-        if (s.done === s.total) message = null;
-        else if (s.done === 0) message = 'Bắt đầu với mục đầu tiên nhé. Mỗi ngày một mục là đủ.';
-        else if (s.pct >= 70) message = next ? `Sắp xong rồi! Còn ${s.total - s.done} mục nữa là bạn sẵn sàng lên ${next.name}.` : `Còn ${s.total - s.done} mục nữa là về đích!`;
-        else if (s.pct >= 40) message = 'Đã qua gần nửa chặng. Giữ nhịp đều là sẽ tới.';
-        else message = 'Khởi đầu tốt! Học tiếp mục kế bên dưới nhé.';
-
         const bar = progressBar(s.done, s.total, `Tiến trình ${stage.name}`);
         const t = timeStats(stage);
         const quiz = state.quiz[stage.id];
         const passed = quiz && quiz.best >= PASS;
-        const timeBox = el('div', { className: 'rm-time' }, [
-            el('div', { className: 'rm-time-row' }, [
-                el('span', { className: 'rm-time-label', textContent: '☀️ Hôm nay' }),
-                el('strong', { textContent: `${Math.floor(t.todaySec / 60)}/${stage.perDay} phút` }),
-                t.dayPct >= 100 ? el('span', { className: 'rm-ok', textContent: 'Đạt mục tiêu ngày ✓' }) : null,
-            ]),
-            progressBar(t.todaySec, stage.perDay * 60, 'Thời gian học hôm nay', 'is-day'),
-            el('div', { className: 'rm-time-row' }, [
-                el('span', { className: 'rm-time-label', textContent: '⏱️ Cả chặng' }),
-                el('strong', { textContent: `${fmt(t.spent)} / ${fmt(stage.goal)}` }),
-                el('span', { className: 'rm-time-hint', textContent: `(${stage.perDay} phút × ${stage.days} ngày · ${t.pct}%)` }),
-            ]),
-            progressBar(t.spent, stage.goal, 'Thời gian học cả chặng', 'is-time'),
-        ]);
-        const ticks = el('div', { className: 'rm-ticks' }, stage.items.map((item) => {
-            const tick = el('button', { type: 'button', className: 'rm-tick' + (state.done[item.key] ? ' is-done' : ''), title: item.title, ariaLabel: item.title });
-            tick.addEventListener('click', () => focusItem(item));
-            return tick;
-        }));
 
+        const todayMin = Math.floor(t.todaySec / 60);
         const parts = [
             el('div', { className: 'rm-head' }, [
-                icon(stage, 44),
-                el('div', {}, [
-                    el('p', { className: 'rm-eyebrow', textContent: `Chặng ${stage.index + 1}/${info.length} · ${stage.time}` }),
-                    el('h3', { className: 'rm-title', textContent: `Giáo trình ${stage.name} của bạn` }),
-                ]),
-                days ? el('span', { className: 'rm-streak', title: 'Số ngày liên tiếp có học xong ít nhất 1 mục', textContent: `🔥 ${days} ngày liên tiếp` }) : null,
+                icon(stage, 40),
+                el('h3', { className: 'rm-title', textContent: `Giáo trình ${stage.name} của bạn` }),
+                days ? el('span', { className: 'rm-streak', title: 'Số ngày liên tiếp có học xong ít nhất 1 mục', textContent: `🔥 ${days} ngày` }) : null,
             ]),
-            el('div', { className: 'rm-progress' }, [
+            el('p', { className: 'rm-progress' }, [
                 el('strong', { textContent: `${s.done}/${s.total}` }),
-                el('span', { className: 'rm-progress-full', textContent: ` mục đã học · ${s.pct}%` }),
-                el('span', { className: 'rm-progress-brief', textContent: ` bài · Hôm nay ${Math.floor(t.todaySec / 60)}/${stage.perDay} phút${t.dayPct >= 100 ? ' ✓' : ''}` }),
-                disclosure(card, 'Chi tiết'),
+                ` mục · ${s.pct}%`,
+                el('span', { className: 'rm-today' + (t.dayPct >= 100 ? ' is-ok' : ''), textContent: `Hôm nay ${todayMin}/${stage.perDay} phút${t.dayPct >= 100 ? ' ✓' : ''}` }),
             ]),
             bar,
-            ticks,
-            timeBox,
         ];
         const ready = s.done === s.total || passed;
         if (ready && s.done !== s.total) {
@@ -259,30 +228,23 @@
                 ]),
             ]));
         } else {
-            if (!passed) parts.push(el('p', { className: 'rm-message', textContent: message }));
-            if (upcoming) parts.push(el('div', { className: 'rm-next' }, [
-                el('span', { className: 'rm-next-label', textContent: 'Mục tiếp theo' }),
-                el('strong', { textContent: upcoming.title }),
+            const quizBtn = !passed ? el('button', {
+                type: 'button', className: 'rm-btn rm-quiz-btn',
+                title: (next ? `Đã vững rồi? Lên ${next.name} sớm. ` : '') + (quiz ? `10 câu, cần ${PASS}/10 · lần trước ${quiz.best}/10` : `10 câu, đạt ${PASS}/10 là qua chặng`),
+                textContent: '🎯 Thi vượt chặng', onclick: () => openQuiz(stage),
+            }) : null;
+            parts.push(el('div', { className: 'rm-next' }, [
+                upcoming ? el('span', { className: 'rm-next-text' }, [
+                    el('span', { className: 'rm-next-label', textContent: 'Tiếp theo' }),
+                    el('strong', { textContent: upcoming.title }),
+                ]) : null,
                 el('div', { className: 'rm-actions' }, [
-                    upcoming.link ? el('a', { className: 'rm-btn primary', href: upcoming.link.getAttribute('href'), textContent: 'Học ngay →', onclick: () => remember(upcoming) }) : null,
-                    el('button', { type: 'button', className: 'rm-btn', onclick: () => focusItem(upcoming) }, [
-                        el('span', {}, ['Xem ', el('span', { className: 'rm-long-label', textContent: 'trong ' }), 'giáo trình']),
-                    ]),
+                    upcoming?.link ? el('a', { className: 'rm-btn primary', href: upcoming.link.getAttribute('href'), textContent: 'Học ngay →', onclick: () => remember(upcoming) }) : null,
+                    quizBtn,
                 ]),
             ]));
         }
-        const levelup = !passed && s.done < s.total ? el('div', { className: 'rm-levelup' }, [
-                el('span', { className: 'rm-levelup-text' }, [
-                    el('strong', { textContent: next ? `Đã vững rồi? Lên ${next.name} sớm` : 'Thử sức bài thi cuối lộ trình' }),
-                    el('span', { textContent: quiz ? `10 câu, cần ${PASS}/10 · lần trước ${quiz.best}/10` : `10 câu, đạt ${PASS}/10 là qua chặng` }),
-                ]),
-                el('button', { type: 'button', className: 'rm-btn rm-quiz-btn', textContent: '🎯 Thi vượt chặng', onclick: () => openQuiz(stage) }),
-            ]) : null;
-        if (levelup) parts.push(levelup);
-        parts.push(el('div', { className: 'rm-tools' }, [
-            loggedIn ? el('span', { className: 'rm-save', textContent: '✓ Tiến độ lưu vào tài khoản' })
-                : el('a', { className: 'rm-save', href: '/login?next=' + encodeURIComponent(location.pathname), textContent: 'Đăng nhập để lưu tiến độ trên mọi máy' }),
-        ]));
+        if (!loggedIn) parts.push(el('a', { className: 'rm-save', href: '/login?next=' + encodeURIComponent(location.pathname), textContent: 'Đăng nhập để lưu tiến độ trên mọi máy' }));
         card.classList.remove('is-picker');
         card.classList.add('is-course');
         card.classList.toggle('is-finished', Boolean(ready));
@@ -606,7 +568,8 @@
                 ]),
                 progressBar(index, questions.length, 'Tiến độ bài thi', 'is-quiz'),
                 el('p', { className: 'rm-quiz-q', textContent: item.q }),
-                options, feedback, nextBtn,
+                options,
+                el('div', { className: 'rm-quiz-actions' }, [nextBtn, feedback]),
             );
         };
         const finish = () => {

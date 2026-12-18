@@ -20,7 +20,7 @@
     },
     {
       "title": "Công cụ trên Một Chút English cho từng ô trong checklist",
-      "html": "<ul>\n<li>Học từ mới bằng thẻ có hình: <a href=\"/hoc-tu-vung-tieng-anh\">học từ vựng tiếng Anh</a>. Ôn lại đúng lúc sắp quên thì đọc thêm bài <a href=\"/bai-viet/cach-hoc-tu-vung-tieng-anh-nho-lau-bang-on-tap-ngat-quang\">ôn tập ngắt quãng</a>.</li>\n<li>Nghe từ câu ngắn đến hội thoại: <a href=\"/luyen-nghe-tieng-anh\">luyện nghe tiếng Anh</a>.</li>\n<li>Nói và được chấm điểm ngay: <a href=\"/luyen-noi-tieng-anh\">luyện nói tiếng Anh</a>.</li>\n<li>Dịch câu và được sửa từng câu: <a href=\"/luyen-dich-cau-tieng-anh\">luyện dịch câu</a>.</li>\n<li>Nhắc học đúng giờ: <a href=\"/bat-thong-bao\">bật thông báo nhắc học</a>.</li>\n<li>Có bạn đồng hành: <a href=\"/hoc-tieng-anh-cung-ban-be\">học cùng bạn bè</a>.</li>\n<li>Ngày nào quá mệt, chơi một ván <a href=\"/tro-choi-hoc-tieng-anh\">trò chơi học tiếng Anh</a> vẫn tính là có học.</li>\n</ul>\n<p>Chưa biết mình đang ở đâu thì làm bài <a href=\"/kiem-tra-trinh-do-tieng-anh\">kiểm tra trình độ trong 2 phút</a> trước khi chọn bài.</p>"
+      "html": "<ul>\n<li>Học từ mới bằng thẻ có hình: <a href=\"/hoc-tu-vung-tieng-anh\">học từ vựng tiếng Anh</a>. Ôn lại đúng lúc sắp quên thì đọc thêm bài <a href=\"/bai-viet/cach-hoc-tu-vung-tieng-anh-nho-lau-bang-on-tap-ngat-quang\">ôn tập ngắt quãng</a>.</li>\n<li>Nghe từ câu ngắn đến hội thoại: <a href=\"/luyen-nghe-tieng-anh\">luyện nghe tiếng Anh</a>.</li>\n\n<li>Dịch câu và được sửa từng câu: <a href=\"/luyen-dich-cau-tieng-anh\">luyện dịch câu</a>.</li>\n\n\n<li>Ngày nào quá mệt, chơi một ván <a href=\"/tro-choi-hoc-tieng-anh\">trò chơi học tiếng Anh</a> vẫn tính là có học.</li>\n</ul>\n<p>Chưa biết mình đang ở đâu thì làm bài <a href=\"/kiem-tra-trinh-do-tieng-anh\">kiểm tra trình độ trong 2 phút</a> trước khi chọn bài.</p>"
     },
     {
       "title": "Cụm từ tiếng Anh về thói quen và sự kiên trì",
@@ -35,5 +35,5 @@
       "html": "<details><summary>Mười phút mỗi ngày có thật sự đủ không?</summary><p>Đủ để bắt đầu và đủ để không quên. Khi thói quen đã vững, bạn sẽ tự muốn học lâu hơn. Mười phút đều đặn tốt hơn nhiều so với hai tiếng thỉnh thoảng.</p></details>\n<details><summary>Học buổi sáng hay buổi tối tốt hơn?</summary><p>Buổi nào bạn ít bị gián đoạn nhất. Quan trọng là cố định một giờ và gắn với một việc có sẵn, để não không phải quyết định lại mỗi ngày.</p></details>\n<details><summary>Mình lỡ cả tuần rồi, giờ có nên bắt đầu lại từ đầu?</summary><p>Không cần. Quay lại đúng ô bạn đang dở trong checklist, làm phiên bản nhỏ nhất trong hai ba ngày đầu. Đừng học bù, học bù là cách nhanh nhất để thấy nặng nề và bỏ tiếp.</p></details>\n<details><summary>Mình mất gốc thì nên bắt đầu từ đâu?</summary><p>Đọc trang <a href=\"/hoc-tieng-anh-cho-nguoi-mat-goc\">học tiếng Anh cho người mất gốc</a> hoặc xem <a href=\"/lo-trinh-hoc-tieng-anh-tu-con-so-0\">lộ trình từ con số 0</a>, rồi ghép vào kế hoạch 10 phút ở trên.</p></details>"
     }
   ],
-  "cta": {"href": "/bat-thong-bao", "label": "Bật thông báo nhắc học mỗi ngày"}
+  "cta": {"href": "/lo-trinh-hoc-tieng-anh-tu-con-so-0", "label": "Học theo lộ trình 15 phút mỗi ngày"}
 }

@@ -192,7 +192,11 @@
             else await Promise.all([voicesReady, wait(LEAD_MS), waitWarm()]);
             if (ticket !== pending) { onend?.(); return; }
             const synth = () => speakSynth(text, rate, onend, ticket);
-            if (audio && !audio.error) speakFile(audio, synth, onend, ticket);
+            if (audio && !audio.error) {
+                // File thu sẵn đọc ở tốc độ chuẩn; "nghe chậm" thì giảm playbackRate (giữ cao độ).
+                audio.playbackRate = rate < 0.85 ? Math.max(0.5, rate / 0.9) : 1;
+                speakFile(audio, synth, onend, ticket);
+            }
             else synth();
         });
         return true;

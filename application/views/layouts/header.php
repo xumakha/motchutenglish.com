@@ -1,11 +1,11 @@
 <?php $seoMeta=Seo::metadata($page,$title,$metaDescription??null); ?>
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?=h($seoMeta['title'])?> | Một chút English</title><meta name="description" content="<?=h($seoMeta['description'])?>"><link rel="icon" href="<?=h(mce_setting('favicon_media_id')?'/media/'.(int)mce_setting('favicon_media_id'):'/favicon.ico')?>" sizes="any">
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?=h($seoMeta['title'])?> - Một Chút English</title><meta name="description" content="<?=h($seoMeta['description'])?>"><link rel="icon" href="<?=h(mce_setting('favicon_media_id')?'/media/'.(int)mce_setting('favicon_media_id'):'/favicon.ico')?>" sizes="any">
 <?php if (http_response_code()>=400 || in_array($parts[0], ['hoc','admin','ket-qua','account','dashboard','bat-dau','tai-khoan','tien-do','on-tap','so-tu-vung','tim-kiem','reward-shop','login','register','quen-mat-khau','dat-lai-mat-khau','xac-minh-email','huy-nhac-hoc','kiem-tra-dau-vao'], true)): ?><meta name="robots" content="noindex, nofollow"><?php endif ?>
 <meta name="csrf-token" content="<?=h($_SESSION['csrf'])?>">
 <?php
 $canonicalUrl = Identity::publicBase().'/'.trim($page, '/');
-$socialTitle = $seoMeta['title'].' | Một Chút English';
+$socialTitle = $seoMeta['title'].' - Một Chút English';
 $socialDescription = $seoMeta['description'];
 require __DIR__.'/social-meta.php';
 ?>
@@ -19,7 +19,7 @@ require __DIR__.'/social-meta.php';
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="<?=h(mce_setting('primary','#2864dc'))?>">
 <?php $asset = static function (string $path): string { $time = @filemtime(dirname(__DIR__, 3).$path); return $path.($time ? '?v='.$time : ''); }; ?>
-<link rel="stylesheet" href="/assets/fonts/design-fonts.css"><link rel="stylesheet" href="<?=h($asset('/assets/spage/home.css'))?>"><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="/assets/css/product.css"><link rel="stylesheet" href="<?=h($asset('/assets/css/redesign.css'))?>"><link rel="stylesheet" href="/theme.css"><link rel="stylesheet" href="<?=h($asset('/assets/spage/motchut.css'))?>"><script src="<?=h($asset('/assets/spage/menu.js'))?>" defer></script><script src="<?=h($asset('/assets/spage/speech.js'))?>" defer></script><?php if(current_user()): ?><script src="<?=h($asset('/assets/spage/account.js'))?>" defer></script><?php endif ?><script src="<?=h($asset('/assets/js/app.js'))?>" defer></script><?=Home::seasonAssets($asset)?></head><body class="redesign catalog-shell app-shell <?=Home::season()!==''?'theme-'.Home::season().' ':''?>page-<?=h($parts[0]?:'home')?> <?=str_starts_with($page,'hoc/luot/')?'lesson-mode ':''?><?=current_user()&&!mce_profile((int)current_user()['id'])['animations']?'mce-no-motion':''?>">
+<link rel="stylesheet" href="/assets/fonts/design-fonts.css"><link rel="stylesheet" href="<?=h($asset('/assets/spage/home.css'))?>"><script src="<?=h($asset('/assets/spage/dialog.js'))?>" defer></script><link rel="stylesheet" href="/assets/css/style.css"><link rel="stylesheet" href="/assets/css/product.css"><link rel="stylesheet" href="<?=h($asset('/assets/css/redesign.css'))?>"><link rel="stylesheet" href="/theme.css"><link rel="stylesheet" href="<?=h($asset('/assets/spage/motchut.css'))?>"><script src="<?=h($asset('/assets/spage/menu.js'))?>" defer></script><script src="<?=h($asset('/assets/spage/speech.js'))?>" defer></script><?php if(current_user()): ?><script src="<?=h($asset('/assets/spage/account.js'))?>" defer></script><?php endif ?><script src="<?=h($asset('/assets/js/app.js'))?>" defer></script><?=Home::seasonAssets($asset)?></head><body class="redesign catalog-shell app-shell <?=Home::season()!==''?'theme-'.Home::season().' ':''?>page-<?=h($parts[0]?:'home')?> <?=str_starts_with($page,'hoc/luot/')?'lesson-mode ':''?><?=current_user()&&!mce_profile((int)current_user()['id'])['animations']?'mce-no-motion':''?>">
 <a class="skip-link" href="#main-content">Đến nội dung chính</a>
 <?php $currentPath = '/'.trim((string) $page, '/'); require APP_PATH.'/views/spage/chrome.php'; ?>
 <main id="main-content" tabindex="-1"><div class="container page">

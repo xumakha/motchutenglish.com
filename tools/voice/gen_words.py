@@ -4,9 +4,11 @@ Run with VoiceStudio's Python environment, for example:
     C:/Users/thanh/Documents/voicestudio/.venv/Scripts/python.exe tools/voice/gen_words.py \
         --ref "C:/path/to/reference.mp3" --words "baby bottle|dummy|nappy"
 
-Each file is written to assets/audio/words/<slug>.mp3, and
-assets/audio/words/index.json lists the slugs that exist, which the site reads
-before it decides between the MP3 and the browser voice.
+MP3s are written OUTSIDE the project, to C:/Users/thanh/Documents/motchutenglish-audio/words/<slug>.mp3
+(override with --out); that folder is uploaded to R2 (audio.motchutenglish.com/words/).
+Only assets/audio/words/index.json lives in the project: it lists the slugs that exist,
+which the site reads before it decides between the MP3 and the browser voice.
+Works for single words and for whole sentences (slug = lowercase text, non-alphanumerics -> "-").
 """
 
 import argparse
@@ -33,7 +35,8 @@ from omnivoice.utils.audio import save_audio
 from omnivoice.utils.dtype import tts_dtype_name
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "assets" / "audio" / "words"
+INDEX_DIR = ROOT / "assets" / "audio" / "words"
+OUT = Path("C:/Users/thanh/Documents/motchutenglish-audio/words")
 
 
 def slug(text: str) -> str:
@@ -48,7 +51,11 @@ def main() -> int:
     ap.add_argument("--words-file", default=None, help="UTF-8 text file, one word or phrase per line")
     ap.add_argument("--force", action="store_true", help="regenerate files that already exist")
     ap.add_argument("--num-step", type=int, default=32)
+    ap.add_argument("--out", default=None, help="folder for the MP3s (default: motchutenglish-audio/words, outside the project)")
     args = ap.parse_args()
+    global OUT
+    if args.out:
+        OUT = Path(args.out)
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     print(f"device={device}", flush=True)
@@ -74,9 +81,9 @@ def main() -> int:
             if target.exists() and not args.force:
                 print(f"[{i}/{len(words)}] skip {word}", flush=True)
                 continue
-            # A trailing full stop gives a falling, finished intonation on single words.
+            # A trailing full stop gives a falling, finished intonation; sentences keep their own ending.
             audio = model.generate(
-                text=word + ".",
+                text=word if word[-1] in ".!?" else word + ".",
                 language="English",
                 voice_clone_prompt=prompt,
                 num_step=args.num_step,
@@ -106,11 +113,12 @@ def main() -> int:
 
 def write_index() -> int:
     index = sorted(p.stem for p in OUT.glob("*.mp3"))
-    tmp = OUT / "index.json.tmp"
+    INDEX_DIR.mkdir(parents=True, exist_ok=True)
+    tmp = INDEX_DIR / "index.json.tmp"
     # "v" changes on every write, so browsers fetch regenerated MP3s instead of cached ones.
     data = {"v": int(time.time()), "words": index}
     tmp.write_text(json.dumps(data, separators=(",", ":")), encoding="utf-8")
-    tmp.replace(OUT / "index.json")
+    tmp.replace(INDEX_DIR / "index.json")
     return len(index)
 
 

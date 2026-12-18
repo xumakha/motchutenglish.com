@@ -66,6 +66,10 @@ final class Home
             '/ngu-phap-tieng-anh' => 'Ngữ pháp',
             '/dong-tu-co-quy-tac' => 'Động từ có quy tắc',
             '/dong-tu-bat-quy-tac' => 'Động từ bất quy tắc',
+            '/viet-thu-tieng-anh' => 'Viết thư tiếng Anh',
+            '/viet-doan-van-tieng-anh' => 'Viết đoạn văn',
+            '/ten-tieng-anh' => 'Tên tiếng Anh',
+            '/phrasal-verb' => 'Phrasal verb',
         ];
         $crumbs = [['Trang chủ', '/']];
         $prefix = '';
@@ -90,8 +94,31 @@ final class Home
         };
     }
 
+    /**
+     * Gộp trang trùng ý định tìm kiếm (chống ăn thịt từ khóa): URL cũ => URL giữ lại, chuyển 301.
+     * Nguồn bài cũ lưu ở tools/articles/retired/.
+     */
+    public const REDIRECTS = [
+        '/bai-viet/tong-hop-tu-vung-tieng-anh-ve-mau-sac' => '/tu-vung/mau-sac-hinh-dang',
+        '/bai-viet/cach-viet-doan-van-tieng-anh-ve-gia-dinh' => '/viet-doan-van-tieng-anh/gia-dinh',
+        '/bai-viet/tu-vung-tieng-anh-ve-gia-dinh' => '/tu-vung/gia-dinh-con-nguoi',
+        '/bai-viet/cau-dieu-kien-loai-1' => '/ngu-phap-tieng-anh/cau-dieu-kien/cau-dieu-kien-loai-1',
+        '/bai-viet/tu-vung-tieng-anh-ve-dong-vat-bien' => '/tu-vung/sinh-vat-bien',
+        '/bai-viet/bang-chu-cai-tieng-anh' => '/bang-chu-cai-tieng-anh',
+        '/bai-viet/tu-vung-tieng-anh-ve-cac-con-vat' => '/tu-vung/con-vat',
+        // Trang tính năng không có thật (copy từ spage) đã gỡ: chuyển về trang gần nhất.
+        '/luyen-noi-tieng-anh' => '/phat-am-tieng-anh',
+        '/luyen-cong-thuc' => '/cong-thuc-tieng-anh',
+        '/tin-tuc' => '/bai-viet',
+        '/tin-tuc/tieng-anh-theo-nganh-nghe' => '/bai-viet',
+    ];
+
     public function library(string $path): array
     {
+        if (isset(self::REDIRECTS['/'.$path])) {
+            header('Location: '.self::REDIRECTS['/'.$path], true, 301);
+            exit;
+        }
         $page = self::spagePages()['/'.$path] ?? null;
         // Mỗi chặng của lộ trình có URL riêng; cùng một trang, script chỉ hiện chặng đó.
         if (preg_match('~^(lo-trinh-hoc-tieng-anh-tu-con-so-0)/(so-0|a1|a2|b1|b2|c1)$~D', $path, $stage)) {
@@ -105,6 +132,9 @@ final class Home
                 'page' => ['title' => 'Chặng '.$label.' · '.($base['title'] ?? '')] + $base,
                 'roadmapStage' => 'chang-'.$stage[2],
             ];
+        }
+        if ($path === 'tu-dien-viet-anh' || str_starts_with($path, 'tu-dien-viet-anh/')) {
+            return $this->viEn($path);
         }
         if ($path === 'tu-dien' || str_starts_with($path, 'tu-dien/')) {
             return $this->dictionary($path);
@@ -162,7 +192,68 @@ final class Home
             ];
         }
 
-        return ['view' => 'spage/library', 'standalone' => true, 'path' => '/'.$path, 'page' => $page];
+        return ['view' => 'spage/library', 'standalone' => true, 'path' => '/'.$path, 'page' => $page]
+            + (in_array('/'.$path, self::NOINDEX_PAGES, true) ? ['noindex' => 'noindex,follow'] : []);
+    }
+
+    /** Trang tiện ích / không có nhu cầu tìm kiếm: noindex,follow và không đưa vào sitemap. */
+    public const NOINDEX_PAGES = ['/cach-kiem-xu'];
+
+    /**
+     * Trang từ /tu-dien/<từ> mặc định noindex (nội dung mỏng). Thêm slug vào đây khi trang từ đó
+     * đã được làm giàu nội dung (hoặc có nhiều lượt hiển thị trên Search Console) để cho index lại;
+     * trang trong danh sách này cũng tự vào sitemap-tu-vung.xml.
+     */
+    public const DICTIONARY_INDEXABLE = [];
+
+    /**
+     * Sitemap con => các đoạn đầu của URL thuộc về nó (khớp đoạn đầu tiên của đường dẫn).
+     * Trang không khớp nhóm nào rơi vào 'pages'.
+     */
+    public const SITEMAP_SECTIONS = [
+        'ngu-phap' => ['ngu-phap-tieng-anh', 'bai-tap-tieng-anh', 'cong-thuc-tieng-anh', 'dong-tu-bat-quy-tac', 'dong-tu-co-quy-tac', 'phrasal-verb', 'phan-biet-tu-tieng-anh'],
+        'tu-vung' => ['tu-vung', 'tu-vung-tieng-anh-theo-lop', '1000-tu-vung-tieng-anh-thong-dung', 'so-do-tu-duy-tu-vung-tieng-anh', 'ten-tieng-anh', 'cach-doc-so-tieng-anh', 'bang-chu-cai-tieng-anh', 'mau-chu-viet-tieng-anh', 'cac-thang-trong-tieng-anh', 'cac-thu-trong-tieng-anh'],
+        'giao-tiep' => ['mau-cau-tieng-anh', '1000-cau-tieng-anh-giao-tiep', 'loi-chuc-tieng-anh', 'ngay-le', 'viet-doan-van-tieng-anh', 'viet-thu-tieng-anh'],
+        'theo-lop' => ['tieng-anh-theo-lop', 'tieng-anh-theo-mon-hoc'],
+        'bai-viet' => ['bai-viet'],
+        'tro-choi' => ['tro-choi-hoc-tieng-anh', 'luyen-go-phim-10-ngon'],
+    ];
+
+    /**
+     * URL đưa vào từng sitemap con: chỉ trang index được, canonical, trả 200.
+     * @return array<string, array<string, ?string>> nhóm => [đường dẫn => lastmod (Y-m-d) hoặc null]
+     */
+    public static function sitemapGroups(): array
+    {
+        $groups = ['pages' => ['/' => null, '/dieu-khoan' => null, '/bao-mat' => null]] + array_fill_keys(array_keys(self::SITEMAP_SECTIONS), []);
+        $sectionOf = [];
+        foreach (self::SITEMAP_SECTIONS as $group => $segments) {
+            foreach ($segments as $segment) $sectionOf[$segment] = $group;
+        }
+        $add = static function (string $path, ?string $lastmod) use (&$groups, $sectionOf): void {
+            $first = explode('/', trim($path, '/'))[0];
+            $group = str_starts_with($path, '/tu-dien/') ? 'tu-vung' : ($sectionOf[$first] ?? 'pages');
+            $groups[$group][$path] = $lastmod;
+        };
+        $posts = [];
+        try {
+            foreach (Posts::catalog() as $post) $posts[$post['path']] = substr((string) ($post['updated'] ?? $post['published']), 0, 10);
+        } catch (Throwable) {
+            $posts = null; // Không đọc được CSDL: giữ nguyên danh sách bài tĩnh.
+        }
+        foreach (self::spagePages() as $path => $page) {
+            if (in_array($path, self::NOINDEX_PAGES, true) || !empty($page['noindex'])) continue;
+            if ($posts !== null && preg_match('~^/bai-viet/(?!chu-de/)[^/]+$~', $path)) continue; // lấy từ Posts bên dưới
+            $add($path, $page['updated'] ?? null);
+        }
+        foreach ($posts ?? [] as $path => $lastmod) $add($path, $lastmod ?: null);
+        foreach (range('a', 'z') as $letter) $add('/tu-dien/chu-'.$letter, null);
+        // Nội dung Việt→Anh nằm trong trang /tu-dien/<từ> (noindex trừ DICTIONARY_INDEXABLE).
+        foreach (self::DICTIONARY_INDEXABLE as $slug) {
+            if (isset(self::dictionaryWords()[$slug])) $add('/tu-dien/'.$slug, null);
+        }
+        $groups['pages'] += ['/tu-dien' => null];
+        return $groups;
     }
 
     /**
@@ -210,6 +301,125 @@ final class Home
         );
     }
 
+    /**
+     * FAQPage JSON-LD từ khối "Câu hỏi thường gặp" / "Hỏi đáp" của trang (các <details><summary>).
+     * Chỉ lấy câu hỏi (<details>/<summary> hoặc <dt>/<dd>) nằm sau tiêu đề h2 đó và trước h2 kế tiếp.
+     */
+    public static function faqJsonLd(string $html): ?array
+    {
+        if (!preg_match('~<h2\b[^>]*>(?:(?!</h2>).)*(?:Câu hỏi thường gặp|Hỏi đáp|Hỏi &amp; đáp)(?:(?!</h2>).)*</h2>(.*?)(?=<h2\b|$)~su', $html, $block)) {
+            return null;
+        }
+        preg_match_all('~<details\b[^>]*>\s*<summary\b[^>]*>(.*?)</summary>(.*?)</details>|<dt\b[^>]*>(.*?)</dt>\s*<dd\b[^>]*>(.*?)</dd>~su', $block[1], $matches, PREG_SET_ORDER);
+        $items = array_map(static fn(array $m): array => ($m[3] ?? '') !== '' ? [null, $m[3], $m[4]] : [null, $m[1], $m[2]], $matches);
+        $text = static fn(string $markup): string => trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags(str_replace(['</p>', '<br>', '</li>'], [' ', ' ', '; '], $markup)), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+        $questions = [];
+        foreach ($items as [, $question, $answer]) {
+            $question = $text($question);
+            $answer = $text($answer);
+            if ($question !== '' && $answer !== '') {
+                $questions[] = ['@type' => 'Question', 'name' => $question, 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $answer]];
+            }
+        }
+        return $questions ? ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => $questions] : null;
+    }
+
+    /**
+     * Từ điển Việt → Anh: /tu-dien-viet-anh/<slug-tiếng-việt> trả lời "X tiếng Anh là gì".
+     * Dữ liệu: views/spage/library/vi-en.json (tạo bằng tools/seo/vi-en/publish.py, đã qua kiểm tra chất lượng).
+     */
+    public static function viEnEntries(): array
+    {
+        static $entries;
+        if ($entries === null) {
+            $file = APP_PATH.'/views/spage/library/vi-en.json';
+            $entries = is_file($file) ? (json_decode((string) file_get_contents($file), true) ?: []) : [];
+        }
+        return $entries;
+    }
+
+    /**
+     * Phần chi tiết của trang /tu-dien/<từ>: phát âm, nghĩa theo từ loại, ví dụ, dạng từ, cụm từ...
+     * Dữ liệu: views/spage/library/dictionary-details/<chữ cái đầu>.json ({slug: {...}}), schema và
+     * kiểm tra ở tools/seo/dictionary-details/. Từ chưa có dữ liệu thì trả về [] và trang chỉ hiện nghĩa ngắn.
+     */
+    public static function dictionaryDetail(string $slug): array
+    {
+        static $shards = [];
+        $key = preg_match('/^[a-z]/', $slug) ? $slug[0] : '0';
+        if (!array_key_exists($key, $shards)) {
+            $file = APP_PATH.'/views/spage/library/dictionary-details/'.$key.'.json';
+            $shards[$key] = is_file($file) ? (json_decode((string) file_get_contents($file), true) ?: []) : [];
+        }
+        $detail = $shards[$key][$slug] ?? [];
+        return is_array($detail) ? $detail : [];
+    }
+
+    /** Các mục Việt→Anh ({slug: entry}) có đáp án là từ tiếng Anh này: hiển thị ngay trên trang /tu-dien/<từ>. */
+    public static function viEnByEnglish(string $englishSlug): array
+    {
+        static $map;
+        if ($map === null) {
+            $map = [];
+            foreach (self::viEnEntries() as $slug => $entry) {
+                foreach ($entry['answers'] as $answer) {
+                    if (!empty($answer['slug'])) $map[$answer['slug']][$slug] = $entry;
+                }
+            }
+        }
+        return $map[$englishSlug] ?? [];
+    }
+
+    /**
+     * URL Việt→Anh cũ /tu-dien-viet-anh[/<slug>]: nội dung đã gộp vào trang /tu-dien/<từ tiếng Anh>,
+     * nên chuyển hướng 301 về đó (trang chủ mục về /tu-dien).
+     */
+    private function viEn(string $path): array
+    {
+        $target = '/tu-dien';
+        if ($path !== 'tu-dien-viet-anh') {
+            $entry = self::viEnEntries()[substr($path, strlen('tu-dien-viet-anh/'))] ?? null;
+            $slug = $entry ? self::viEnHome($entry) : null;
+            if ($slug === null) {
+                return not_found();
+            }
+            $target .= '/'.$slug;
+        }
+        header('Location: '.$target, true, 301);
+        exit;
+    }
+
+    /** Trang /tu-dien chứa mục Việt→Anh: đáp án đầu tiên có trong dictionary.json. */
+    public static function viEnHome(array $entry): ?string
+    {
+        foreach ($entry['answers'] ?? [] as $answer) {
+            if (!empty($answer['slug']) && isset(self::dictionaryWords()[$answer['slug']])) {
+                return $answer['slug'];
+            }
+        }
+        return null;
+    }
+
+    /** Khoá sắp xếp tiếng Việt đơn giản: bỏ dấu, đ → d. */
+    public static function viSortKey(string $text): string
+    {
+        $plain = str_replace(['đ', 'Đ'], ['d', 'D'], $text);
+        $plain = class_exists(Normalizer::class) ? preg_replace('/\p{Mn}+/u', '', Normalizer::normalize($plain, Normalizer::FORM_D)) : $plain;
+        return mb_strtolower((string) $plain);
+    }
+
+    /** Slug các từ trong trang 1000 từ thông dụng, theo thứ tự thông dụng. */
+    public static function commonWordSlugs(): array
+    {
+        static $slugs;
+        if ($slugs === null) {
+            $html = (string) @file_get_contents(APP_PATH.'/views/spage/library/1000-tu-vung-tieng-anh-thong-dung.html');
+            preg_match_all('~href="/tu-dien/([a-z0-9-]+)"~', $html, $match);
+            $slugs = array_values(array_unique($match[1]));
+        }
+        return $slugs;
+    }
+
     private function dictionary(string $path): array
     {
         $words = self::dictionaryWords();
@@ -220,6 +430,12 @@ final class Home
         $related = [];
 
         if (preg_match('#^tu-dien/chu/([a-z])$#', $path, $parts)) {
+            // URL cũ nhiều cấp -> /tu-dien/chu-<x> (giữ tham số trang/tìm kiếm).
+            $query = http_build_query(array_intersect_key($_GET, ['trang' => 1, 'q' => 1]));
+            header('Location: /tu-dien/chu-'.$parts[1].($query !== '' ? '?'.$query : ''), true, 301);
+            exit;
+        }
+        if (preg_match('#^tu-dien/chu-([a-z])$#', $path, $parts)) {
             $letter = $parts[1];
         } elseif ($path !== 'tu-dien') {
             $slug = substr($path, strlen('tu-dien/'));
@@ -245,6 +461,16 @@ final class Home
             );
         }
 
+        $common = $long = [];
+        if ($letter !== '' && $query === '') {
+            foreach (self::commonWordSlugs() as $slug) {
+                if (isset($words[$slug]) && count($common) < 24) $common[$slug] = $words[$slug];
+            }
+            $single = array_filter($words, static fn(array $entry): bool => preg_match('/^[a-z]{9,}$/D', $entry[0]) === 1);
+            uksort($single, static fn(string $a, string $b): int => strlen($single[$b][0]) <=> strlen($single[$a][0]) ?: strcmp($a, $b));
+            $long = count($words) >= 40 ? array_slice($single, 0, 12, true) : [];
+        }
+
         $perPage = 100;
         $pageCount = max(1, (int) ceil(count($words) / $perPage));
         $page = filter_var($_GET['trang'] ?? 1, FILTER_VALIDATE_INT);
@@ -261,6 +487,9 @@ final class Home
             'related' => $related,
             'letter' => $letter,
             'query' => $query,
+            'total' => $word === null ? count($words) : 0,
+            'common' => $common,
+            'long' => $long,
         ];
     }
 

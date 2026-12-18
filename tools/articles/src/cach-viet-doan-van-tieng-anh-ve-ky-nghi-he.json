@@ -24,7 +24,7 @@
     },
     {
       "title": "Cụm từ giúp câu chuyện trôi chảy",
-      "html": "<h4>Mở đầu</h4>\n<ul>\n<li><em>Last summer / This summer, …</em> Hè năm ngoái / Hè năm nay, …</li>\n</ul>\n<h4>Nối các việc theo thời gian</h4>\n<ul>\n<li><em>On the first day, …</em> Ngày đầu tiên, …</li>\n<li><em>After that, … / Then, …</em> Sau đó, …</li>\n<li><em>One evening, …</em> Có một buổi tối, …</li>\n</ul>\n<h4>Nói cảm xúc</h4>\n<ul>\n<li><em>It was the best trip I have ever had.</em> Đó là chuyến đi tuyệt nhất từ trước tới giờ của mình.</li>\n<li><em>I will never forget …</em> Mình sẽ không bao giờ quên …</li>\n<li><em>I didn't want to go home.</em> Mình chẳng muốn về chút nào.</li>\n</ul>"
+      "html": "<h3>Mở đầu</h3>\n<ul>\n<li><em>Last summer / This summer, …</em> Hè năm ngoái / Hè năm nay, …</li>\n</ul>\n<h3>Nối các việc theo thời gian</h3>\n<ul>\n<li><em>On the first day, …</em> Ngày đầu tiên, …</li>\n<li><em>After that, … / Then, …</em> Sau đó, …</li>\n<li><em>One evening, …</em> Có một buổi tối, …</li>\n</ul>\n<h3>Nói cảm xúc</h3>\n<ul>\n<li><em>It was the best trip I have ever had.</em> Đó là chuyến đi tuyệt nhất từ trước tới giờ của mình.</li>\n<li><em>I will never forget …</em> Mình sẽ không bao giờ quên …</li>\n<li><em>I didn't want to go home.</em> Mình chẳng muốn về chút nào.</li>\n</ul>"
     },
     {
       "title": "Bài mẫu nâng cao: một mùa hè ở quê",
@@ -39,5 +39,8 @@
       "html": "<p>Dịch năm câu sau sang tiếng Anh, rồi mở đáp án.</p>\n<ol>\n<li>Hè năm ngoái, mình đi Sa Pa với lớp.</li>\n<li>Chúng mình ở trong một homestay nhỏ gần ruộng bậc thang.</li>\n<li>Ngày thứ hai, trời mưa suốt cả buổi sáng.</li>\n<li>Mình chụp rất nhiều ảnh mây và núi.</li>\n<li>Mình chẳng muốn về nhà chút nào.</li>\n</ol>\n<details><summary>Xem đáp án</summary><ol>\n<li><em>Last summer, I went to Sa Pa with my class.</em></li>\n<li><em>We stayed in a small homestay near the rice terraces.</em></li>\n<li><em>On the second day, it rained all morning.</em></li>\n<li><em>I took lots of photos of the clouds and mountains.</em></li>\n<li><em>I didn't want to go home at all.</em></li>\n</ol></details>\n<h3>Đề tự luyện</h3>\n<p>Viết 80 đến 120 chữ về kỳ nghỉ hè gần nhất của bạn. Gợi ý: đi theo năm bước Khi, Đi, Làm, Nhớ, Cảm; dùng ít nhất năm động từ bất quy tắc trong bảng ở trên; có đúng một khoảnh khắc đáng nhớ bắt đầu bằng <em>One day</em> hoặc <em>One evening</em>.</p>"
     }
   ],
-  "cta": {"href": "/viet-doan-van-tieng-anh/ky-nghi-he", "label": "Luyện viết đoạn văn về kỳ nghỉ hè"}
+  "cta": {
+    "href": "/viet-doan-van-tieng-anh/ky-nghi-he",
+    "label": "Luyện viết đoạn văn về kỳ nghỉ hè"
+  }
 }

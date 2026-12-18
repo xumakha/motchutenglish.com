@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 $currentPath = $result['path'];
 $page = $result['page'];
-$title = $page['title'].' – Trang '.$result['pageNumber'].' | Một Chút English';
+$title = $page['title'].' – Trang '.$result['pageNumber'].' - Một Chút English';
 $description = $page['description'];
 $previous = $result['pageNumber'] - 1;
 $canonicalPath = $currentPath.'?trang='.$result['pageNumber'];
@@ -23,13 +23,7 @@ require __DIR__.'/header.php';
                 </li>
             <?php endforeach; ?>
         </ul>
-        <nav class="section-links" aria-label="Phân trang bài viết">
-            <a rel="prev" href="<?= h($currentPath.($previous > 1 ? '?trang='.$previous : '')) ?>">‹ Trang trước</a>
-            <span>Trang <?= $result['pageNumber'] ?> / <?= $result['pageCount'] ?></span>
-            <?php if ($result['pageNumber'] < $result['pageCount']): ?>
-                <a rel="next" href="<?= h($currentPath.'?trang='.($result['pageNumber'] + 1)) ?>">Trang sau ›</a>
-            <?php endif; ?>
-        </nav>
+        <?= pagination_html((int) $result['pageNumber'], (int) $result['pageCount'], static fn(int $n): string => $currentPath.($n > 1 ? '?trang='.$n : ''), 'Phân trang bài viết') ?>
     </article>
 </main>
 <?php require __DIR__.'/footer.php'; ?>

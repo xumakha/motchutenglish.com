@@ -343,7 +343,8 @@ a.rm-save { color: var(--primary, #2864dc); }
 }
 
 /* Thời gian học, thi vượt chặng. */
-.rm-time { display: grid; gap: 6px; margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: #f6f8fc; }
+.rm-time { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 28px; margin-top: 14px; padding: 10px 14px; border-radius: 14px; background: #f6f8fc; }
+.library-content .rm-time > .rm-time-row { margin: 0; }
 .rm-time-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: .92rem; }
 .rm-time-label { font-weight: 700; color: #405372; min-width: 90px; }
 .rm-time-row strong { color: var(--ink, #142957); }
@@ -365,6 +366,10 @@ a.rm-save { color: var(--primary, #2864dc); }
 .rm-quiz-option:not(:disabled):hover { border-color: var(--ink, #142957); background: #fffbe9; }
 .rm-quiz-option.is-right { border-color: #2aa865; background: #e3f6ea; color: #14613d; }
 .rm-quiz-option.is-wrong { border-color: #e0524d; background: #fdeceb; color: #a12b27; }
+.rm-quiz-actions { display: flex; align-items: center; gap: 12px; }
+.rm-quiz-actions > .rm-btn { flex: none; }
+.rm-quiz-actions > .rm-quiz-feedback { flex: 1 1 0; min-width: 0; line-height: 1.35; }
+.rm-quiz-actions:has(> .rm-btn[hidden]):has(> .rm-quiz-feedback:empty) { display: none; }
 .rm-quiz-feedback { margin: 0; font-weight: 700; }
 .rm-quiz-feedback.is-right { color: #1d7a4f; }
 .rm-quiz-feedback.is-wrong { color: #a12b27; }
@@ -375,19 +380,14 @@ a.rm-save { color: var(--primary, #2864dc); }
 .rm-quiz-result.is-pass .rm-quiz-score { color: #1d7a4f; }
 #cac-chang ~ div > ol a.panel.rm-chip-view { border: 2px solid var(--ink, #142957); background: var(--sun-soft, #fff4c2); }
 
-/* Đã chọn chặng: thu banner đầu trang, chỉ giữ lối vào Chế độ cho bé. */
+/* Đã chọn chặng: ẩn banner đầu trang (H1 vẫn giữ cho trình đọc màn hình). */
 .library-content.rm-has-level > .panel.yellow {
-    padding: 0; margin: 0; border: 0; background: none; box-shadow: none;
+    display: contents;
 }
 .library-content.rm-has-level > .panel.yellow > h1 {
     position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
 }
-.library-content.rm-has-level > .panel.yellow > :is(p, ul),
-.library-content.rm-has-level > .panel.yellow > div.wrap > a { display: none; }
-.library-content.rm-has-level > .panel.yellow > div.wrap > span {
-    display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1.5px solid #b8c8e0; border-radius: 999px; background: #fff;
-}
-.library-content.rm-has-level > .panel.yellow > div.wrap > span::before { content: "🧸"; }
+.library-content.rm-has-level > .panel.yellow > :not(h1) { display: none; }
 
 /* Thanh chặng thu gọn: chỉ chặng đang xem + nút Đổi chặng. */
 .rm-switch[hidden] { display: none !important; }
@@ -556,3 +556,29 @@ a.rm-save { color: var(--primary, #2864dc); }
     }
 }
 @keyframes rm-rise { from { opacity: 0; transform: translateY(12px); } }
+
+/* Thẻ giáo trình gọn: tiêu đề · 1 dòng số liệu · 1 thanh · 1 hàng "Tiếp theo" */
+.rm-card.is-course .rm-head { flex-wrap: nowrap; }
+.rm-card.is-course .rm-head > .rm-title { flex: 1; min-width: 0; margin: 0; }
+.rm-card.is-course .rm-head > img { width: 40px; height: 40px; }
+.rm-card.is-course .rm-streak { display: inline-block !important; flex: none; padding: 4px 10px; font-size: .84rem; }
+.library-content .rm-card.is-course .rm-progress { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 6px; margin: 12px 0 8px; font-size: .95rem; }
+.rm-card.is-course .rm-progress strong { font-size: 1.25rem; margin: 0; }
+.rm-today { margin-left: auto; font-weight: 700; color: #6a7a96; font-size: .88rem; }
+.rm-today.is-ok { color: #1d7a4f; }
+.rm-card.is-course .rm-bar { height: 12px; border-width: 1.5px; }
+.rm-card.is-course .rm-next { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 14px; padding: 12px 14px; }
+.rm-next-text { display: grid; gap: 2px; flex: 1; min-width: 180px; }
+.rm-card.is-course .rm-next .rm-actions { margin: 0; display: flex; flex-wrap: nowrap; gap: 8px; }
+.rm-card.is-course .rm-next .rm-btn { min-height: 42px; padding: 8px 14px; font-size: .92rem; white-space: nowrap; }
+.rm-card.is-course .rm-next .rm-quiz-btn, .rm-card.is-course:not(.rm-expanded) .rm-next .rm-quiz-btn { width: auto; background: linear-gradient(180deg, #ffa14d, #f5823b); color: #fff; border: 2px solid var(--ink, #142957); display: inline-flex; align-items: center; min-height: 42px; box-shadow: 2px 3px 0 var(--ink, #142957); }
+.rm-card.is-course > a.rm-save { display: block; width: max-content; margin: 12px auto 0; font-size: .86rem; font-weight: 700; }
+@container (max-width: 560px) {
+    .rm-card.is-course .rm-head > img { width: 30px; height: 30px; }
+    .library-content .rm-card.is-course .rm-progress { margin: 8px 0 6px; font-size: .86rem; }
+    .rm-card.is-course .rm-progress strong { font-size: 1.05rem; }
+    .rm-card.is-course .rm-next { padding: 10px; }
+    .rm-next-text { min-width: 100%; }
+    .rm-card.is-course .rm-next .rm-actions { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
+    .rm-card.is-course .rm-next .rm-btn { justify-content: center; padding: 8px 6px; font-size: .86rem; }
+}

@@ -31,6 +31,18 @@
         toastTimer = setTimeout(() => box.classList.remove('is-visible'), 2600);
     };
 
+    // Nút (loa, ☆) không được nằm trong thẻ heading: đặt vào .heading-actions cạnh heading, trong cùng một hàng.
+    const headingActions = (heading) => {
+        if (heading.parentElement?.classList.contains('heading-row')) return heading.parentElement.querySelector(':scope > .heading-actions');
+        const row = document.createElement('div');
+        row.className = 'heading-row';
+        const actions = document.createElement('span');
+        actions.className = 'heading-actions';
+        heading.replaceWith(row);
+        row.append(heading, actions);
+        return actions;
+    };
+
     // ---- Lưu từ ----
     const wordLinks = [...document.querySelectorAll('.library-content a[href^="/tu-dien/"][lang="en"]')]
         .filter((link) => link.closest('h3, h1, h2'));
@@ -68,8 +80,9 @@
                 button.disabled = false;
             }
         });
-        const anchor = link.parentElement?.querySelector(':scope > .speak-word') || link;
-        if (link.matches('h1')) link.append(button); else anchor.after(button);
+        // Không chèn nút vào trong heading: đặt cạnh heading (cùng hàng .heading-row với nút loa nếu có).
+        const heading = link.matches('h1, h2, h3, h4, h5, h6') ? link : link.closest('h1, h2, h3, h4, h5, h6');
+        if (heading) headingActions(heading).append(button); else link.after(button);
         if (!buttons.has(slug)) buttons.set(slug, []);
         buttons.get(slug).push(button);
     }

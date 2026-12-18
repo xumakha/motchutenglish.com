@@ -1,0 +1,27 @@
+/* Bảng IPA 44 âm (#bang-ipa-in): ô gọn, và khi in chỉ in bảng này. */
+.library-content #bang-ipa-in ul.grid { gap: var(--space-sm); grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); }
+.library-content #bang-ipa-in li.rounded { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: var(--space-sm); border: 1px solid var(--line); text-align: center; }
+.library-content #bang-ipa-in li > .bold { font-size: 1.5rem; line-height: 1.2; }
+.library-content #bang-ipa-in li .speak-word { width: 28px; height: 28px; margin-inline-start: 4px; }
+.library-content #ipa-print { padding: 10px 16px; border: 2px solid var(--ink); background: var(--soft-blue); color: var(--ink); font: inherit; font-weight: 800; cursor: pointer; }
+.library-content #phan-4 td:nth-child(2), .library-content #phan-5 td:nth-child(2) { white-space: nowrap; }
+/* Bảng âm có thêm cột khẩu hình: trên điện thoại cuộn ngang thay vì bóp cột. */
+.library-content :is(#phan-4, #phan-5, #phan-6, #phan-7) table { min-width: 680px; }
+@media (max-width: 639px) {
+    .library-content :is(#phan-4, #phan-5, #phan-6, #phan-7) table { display: table; }
+}
+@media print {
+    @page { size: A4; margin: 12mm; }
+    body { zoom: 1 !important; background: white !important; }
+    /* Chỉ giữ bảng và các khối bao ngoài nó; mọi thứ khác ẩn hẳn để không in trang trắng. */
+    body *:not(:has(#bang-ipa-in), #bang-ipa-in, #bang-ipa-in *) { display: none !important; }
+    body *:has(#bang-ipa-in) { display: block !important; margin: 0 !important; padding: 0 !important; border: 0 !important; box-shadow: none !important; background: none !important; max-width: none !important; position: static !important; }
+    #bang-ipa-in { border: 0 !important; box-shadow: none !important; padding: 0 !important; }
+    #bang-ipa-in > div, #bang-ipa-in .speak-word, #bang-ipa-in h2 > span { display: none !important; }
+    #bang-ipa-in h2 { font-size: 18pt; margin: 0 0 6pt; }
+    #bang-ipa-in h3 { font-size: 12pt; margin: 8pt 0 4pt; }
+    #bang-ipa-in ul.grid { display: grid !important; grid-template-columns: repeat(8, 1fr) !important; gap: 4pt !important; }
+    #bang-ipa-in li.rounded { padding: 4pt !important; border: 1px solid #999 !important; break-inside: avoid; }
+    #bang-ipa-in li > .bold { font-size: 16pt; }
+    #bang-ipa-in li .small { font-size: 9pt; }
+}

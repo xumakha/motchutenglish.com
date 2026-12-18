@@ -1,0 +1,4205 @@
+{
+ "arise": {
+  "ipa": {
+   "base": "/əˈraɪz/",
+   "v2": "/əˈrəʊz/",
+   "v3": "/əˈrɪzn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "A small problem arose during the meeting.",
+    "vi": "Một vấn đề nhỏ đã phát sinh trong buổi họp."
+   },
+   {
+    "form": "v3",
+    "en": "Several questions have arisen since the new rule started.",
+    "vi": "Nhiều câu hỏi đã nảy sinh kể từ khi quy định mới áp dụng."
+   },
+   {
+    "form": "base",
+    "en": "Call me if any difficulties arise.",
+    "vi": "Gọi cho tôi nếu có khó khăn nào phát sinh."
+   }
+  ],
+  "memory": "Arise đi theo đúng khuôn của rise: rise - rose - risen, chỉ cần thêm chữ a phía trước thành arise - arose - arisen.",
+  "tip": "Arise là nội động từ, không có tân ngữ, thường đi với chủ ngữ là problem, question, opportunity, difficulty. Đừng nhầm với raise (nâng lên) là ngoại động từ có quy tắc.",
+  "collocations": [
+   {
+    "en": "a problem arises",
+    "vi": "một vấn đề nảy sinh"
+   },
+   {
+    "en": "an opportunity arises",
+    "vi": "có cơ hội xuất hiện"
+   },
+   {
+    "en": "arise from something",
+    "vi": "bắt nguồn từ điều gì"
+   },
+   {
+    "en": "if the need arises",
+    "vi": "nếu có nhu cầu, khi cần thiết"
+   }
+  ],
+  "mistake": {
+   "wrong": "The government arose taxes last year.",
+   "right": "The government raised taxes last year.",
+   "why": "Arise không có tân ngữ; muốn nói tăng hay nâng cái gì lên thì dùng raise - raised - raised."
+  }
+ },
+ "awake": {
+  "ipa": {
+   "base": "/əˈweɪk/",
+   "v2": "/əˈwəʊk/",
+   "v3": "/əˈwəʊkən/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I awoke early to the sound of rain.",
+    "vi": "Tôi thức dậy sớm vì tiếng mưa."
+   },
+   {
+    "form": "v3",
+    "en": "The baby has awoken from her nap.",
+    "vi": "Em bé đã thức dậy sau giấc ngủ ngắn."
+   },
+   {
+    "form": "base",
+    "en": "Please awake me before sunrise.",
+    "vi": "Làm ơn đánh thức tôi trước khi mặt trời mọc."
+   }
+  ],
+  "memory": "Awake đổi a thành o giống wake: wake - woke - woken, thêm a phía trước thành awake - awoke - awoken.",
+  "tip": "Awake (động từ) mang sắc thái văn chương; trong giao tiếp người ta hay dùng wake up. Awake còn là tính từ: be awake (đang thức), wide awake (tỉnh hẳn).",
+  "collocations": [
+   {
+    "en": "stay awake",
+    "vi": "thức, không ngủ"
+   },
+   {
+    "en": "wide awake",
+    "vi": "tỉnh như sáo"
+   },
+   {
+    "en": "awake to the danger",
+    "vi": "nhận ra mối nguy"
+   },
+   {
+    "en": "lie awake",
+    "vi": "nằm trằn trọc không ngủ được"
+   }
+  ],
+  "mistake": {
+   "wrong": "I was awoke all night.",
+   "right": "I was awake all night.",
+   "why": "Muốn nói trạng thái đang thức thì dùng tính từ awake sau be, không dùng dạng quá khứ awoke."
+  }
+ },
+ "babysit": {
+  "ipa": {
+   "base": "/ˈbeɪbisɪt/",
+   "v2": "/ˈbeɪbisæt/",
+   "v3": "/ˈbeɪbisæt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Lan babysat her cousin last Saturday night.",
+    "vi": "Lan trông em họ vào tối thứ Bảy tuần trước."
+   },
+   {
+    "form": "v3",
+    "en": "I have babysat for this family for two years.",
+    "vi": "Tôi đã trông trẻ cho gia đình này được hai năm."
+   },
+   {
+    "form": "base",
+    "en": "Can you babysit the kids on Friday?",
+    "vi": "Bạn trông bọn trẻ giúp vào thứ Sáu được không?"
+   }
+  ],
+  "memory": "Babysit ghép từ baby và sit, nên chia giống sit: sit - sat - sat thành babysit - babysat - babysat.",
+  "tip": "Babysit có thể dùng có tân ngữ (babysit the kids) hoặc đi với for (babysit for a neighbour). Người trông trẻ gọi là babysitter.",
+  "collocations": [
+   {
+    "en": "babysit for someone",
+    "vi": "trông trẻ giúp ai"
+   },
+   {
+    "en": "babysit a toddler",
+    "vi": "trông một bé mới biết đi"
+   },
+   {
+    "en": "earn money babysitting",
+    "vi": "kiếm tiền bằng việc trông trẻ"
+   }
+  ],
+  "mistake": {
+   "wrong": "She babysitted my son yesterday.",
+   "right": "She babysat my son yesterday.",
+   "why": "Babysit chia theo sit nên quá khứ là babysat, không thêm -ed."
+  }
+ },
+ "be": {
+  "ipa": {
+   "base": "/biː/",
+   "v2": "/wɒz/, /wɜː(r)/",
+   "v3": "/biːn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "We were in Da Lat last weekend.",
+    "vi": "Cuối tuần trước chúng tôi ở Đà Lạt."
+   },
+   {
+    "form": "v3",
+    "en": "Have you ever been to Phu Quoc?",
+    "vi": "Bạn đã bao giờ đến Phú Quốc chưa?"
+   },
+   {
+    "form": "base",
+    "en": "Be careful, the floor is wet.",
+    "vi": "Cẩn thận nhé, sàn nhà đang ướt."
+   }
+  ],
+  "memory": "Be là động từ đặc biệt nhất: hiện tại có am, is, are; quá khứ chia was cho I, he, she, it và were cho you, we, they; V3 luôn là been.",
+  "tip": "Have been to chỉ đã từng đến và đã quay về, còn have gone to nghĩa là đã đi và chưa về. Be còn làm trợ động từ trong thì tiếp diễn và câu bị động.",
+  "collocations": [
+   {
+    "en": "be good at",
+    "vi": "giỏi về"
+   },
+   {
+    "en": "be interested in",
+    "vi": "quan tâm, thích thú với"
+   },
+   {
+    "en": "be about to",
+    "vi": "sắp sửa"
+   },
+   {
+    "en": "be on time",
+    "vi": "đúng giờ"
+   }
+  ],
+  "mistake": {
+   "wrong": "They was very tired after the trip.",
+   "right": "They were very tired after the trip.",
+   "why": "Chủ ngữ số nhiều they đi với were; was chỉ dùng cho I, he, she, it và danh từ số ít."
+  }
+ },
+ "bear": {
+  "ipa": {
+   "base": "/beə(r)/",
+   "v2": "/bɔː(r)/",
+   "v3": "/bɔːn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "She bore the pain without a word.",
+    "vi": "Cô ấy chịu đựng cơn đau mà không nói một lời."
+   },
+   {
+    "form": "v3",
+    "en": "My grandfather was born in Hue in 1950.",
+    "vi": "Ông tôi sinh ra ở Huế năm 1950."
+   },
+   {
+    "form": "base",
+    "en": "I can't bear the noise from next door.",
+    "vi": "Tôi không chịu nổi tiếng ồn từ nhà bên cạnh."
+   }
+  ],
+  "memory": "Bear vần với wear và tear: wear - wore - worn, tear - tore - torn, bear - bore - borne/born.",
+  "tip": "Be born (được sinh ra) dùng born; còn khi nghĩa là mang, chịu, hoặc sinh con ở thể chủ động thì V3 là borne (she has borne three children). Can't bear thường dùng để nói không chịu nổi điều gì.",
+  "collocations": [
+   {
+    "en": "can't bear",
+    "vi": "không chịu nổi"
+   },
+   {
+    "en": "bear in mind",
+    "vi": "ghi nhớ, lưu ý"
+   },
+   {
+    "en": "bear the cost",
+    "vi": "gánh chi phí"
+   },
+   {
+    "en": "bear fruit",
+    "vi": "đơm hoa kết trái, có kết quả"
+   }
+  ],
+  "mistake": {
+   "wrong": "I borned in 2005.",
+   "right": "I was born in 2005.",
+   "why": "Nói về năm sinh phải dùng bị động be born; không có dạng borned."
+  }
+ },
+ "beat": {
+  "ipa": {
+   "base": "/biːt/",
+   "v2": "/biːt/",
+   "v3": "/ˈbiːtn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Vietnam beat Thailand two to one last night.",
+    "vi": "Việt Nam thắng Thái Lan hai một tối qua."
+   },
+   {
+    "form": "v3",
+    "en": "Our team has never been beaten at home.",
+    "vi": "Đội chúng tôi chưa bao giờ bị đánh bại trên sân nhà."
+   },
+   {
+    "form": "base",
+    "en": "Beat the eggs before adding the sugar.",
+    "vi": "Đánh trứng trước rồi mới cho đường vào."
+   }
+  ],
+  "memory": "Beat giữ nguyên ở quá khứ, chỉ V3 thêm -en thành beaten, giống eat - eaten nhưng V2 không đổi.",
+  "tip": "Beat dùng khi thắng đối thủ (beat someone), còn win đi với trận đấu hoặc giải thưởng (win a match). Beat còn chỉ tim đập hoặc đánh trứng.",
+  "collocations": [
+   {
+    "en": "beat the record",
+    "vi": "phá kỷ lục"
+   },
+   {
+    "en": "beat the traffic",
+    "vi": "tránh giờ kẹt xe"
+   },
+   {
+    "en": "heart beats fast",
+    "vi": "tim đập nhanh"
+   },
+   {
+    "en": "beat eggs",
+    "vi": "đánh trứng"
+   }
+  ],
+  "mistake": {
+   "wrong": "We won the other team.",
+   "right": "We beat the other team.",
+   "why": "Win đi với trận đấu, giải thưởng; thắng một người hay một đội thì dùng beat."
+  }
+ },
+ "become": {
+  "ipa": {
+   "base": "/bɪˈkʌm/",
+   "v2": "/bɪˈkeɪm/",
+   "v3": "/bɪˈkʌm/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Minh became a doctor at twenty-six.",
+    "vi": "Minh trở thành bác sĩ năm hai mươi sáu tuổi."
+   },
+   {
+    "form": "v3",
+    "en": "The town has become much busier recently.",
+    "vi": "Thị trấn gần đây đã trở nên đông đúc hơn nhiều."
+   },
+   {
+    "form": "base",
+    "en": "I want to become a pilot one day.",
+    "vi": "Tôi muốn trở thành phi công vào một ngày nào đó."
+   }
+  ],
+  "memory": "Become chia y hệt come: come - came - come, nên become - became - become, V1 và V3 giống nhau.",
+  "tip": "Become đi với danh từ (become a teacher) hoặc tính từ (become famous). Không dùng become với động từ nguyên mẫu; muốn nói bắt đầu làm gì thì dùng start hoặc begin.",
+  "collocations": [
+   {
+    "en": "become famous",
+    "vi": "trở nên nổi tiếng"
+   },
+   {
+    "en": "become friends",
+    "vi": "trở thành bạn bè"
+   },
+   {
+    "en": "become clear",
+    "vi": "trở nên rõ ràng"
+   },
+   {
+    "en": "become a member",
+    "vi": "trở thành thành viên"
+   }
+  ],
+  "mistake": {
+   "wrong": "He has became a manager.",
+   "right": "He has become a manager.",
+   "why": "Sau has cần V3, mà V3 của become vẫn là become chứ không phải became."
+  }
+ },
+ "begin": {
+  "ipa": {
+   "base": "/bɪˈɡɪn/",
+   "v2": "/bɪˈɡæn/",
+   "v3": "/bɪˈɡʌn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The concert began half an hour late.",
+    "vi": "Buổi hòa nhạc bắt đầu muộn nửa tiếng."
+   },
+   {
+    "form": "v3",
+    "en": "Has the film begun yet?",
+    "vi": "Phim đã bắt đầu chưa?"
+   },
+   {
+    "form": "base",
+    "en": "Classes begin at seven every morning.",
+    "vi": "Các lớp học bắt đầu lúc bảy giờ mỗi sáng."
+   }
+  ],
+  "memory": "Begin đổi nguyên âm i - a - u giống swim - swam - swum, sing - sang - sung: begin - began - begun.",
+  "tip": "Begin có thể đi với to V hoặc V-ing (begin to rain, begin raining) mà nghĩa gần như không đổi. Nhớ nhân đôi n khi thêm -ing: beginning.",
+  "collocations": [
+   {
+    "en": "begin with",
+    "vi": "bắt đầu bằng"
+   },
+   {
+    "en": "begin to cry",
+    "vi": "bắt đầu khóc"
+   },
+   {
+    "en": "to begin with",
+    "vi": "trước hết, ban đầu"
+   },
+   {
+    "en": "begin a new chapter",
+    "vi": "bắt đầu một chương mới"
+   }
+  ],
+  "mistake": {
+   "wrong": "The game has began.",
+   "right": "The game has begun.",
+   "why": "Sau has phải dùng V3 begun; began là V2 chỉ dùng cho quá khứ đơn."
+  }
+ },
+ "bend": {
+  "ipa": {
+   "base": "/bend/",
+   "v2": "/bent/",
+   "v3": "/bent/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Grandma bent down to pick up the coin.",
+    "vi": "Bà cúi xuống nhặt đồng xu."
+   },
+   {
+    "form": "v3",
+    "en": "The spoon has been bent out of shape.",
+    "vi": "Chiếc thìa đã bị uốn cong biến dạng."
+   },
+   {
+    "form": "base",
+    "en": "Bend your knees when you lift heavy boxes.",
+    "vi": "Hãy khuỵu gối khi nâng thùng nặng."
+   }
+  ],
+  "memory": "Động từ tận cùng -end thường đổi d thành t: bend - bent, lend - lent, send - sent, spend - spent.",
+  "tip": "Bend down hoặc bend over là cúi người xuống. Thành ngữ bend the rules nghĩa là lách luật, châm chước quy định.",
+  "collocations": [
+   {
+    "en": "bend down",
+    "vi": "cúi xuống"
+   },
+   {
+    "en": "bend the rules",
+    "vi": "châm chước, lách quy định"
+   },
+   {
+    "en": "bend your knees",
+    "vi": "gập đầu gối"
+   },
+   {
+    "en": "a bend in the road",
+    "vi": "khúc cua trên đường"
+   }
+  ],
+  "mistake": {
+   "wrong": "He bended the wire with his hands.",
+   "right": "He bent the wire with his hands.",
+   "why": "Bend là động từ bất quy tắc, quá khứ là bent chứ không phải bended."
+  }
+ },
+ "bet": {
+  "ipa": {
+   "base": "/bet/",
+   "v2": "/bet/",
+   "v3": "/bet/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Tuan bet me a coffee that it would rain.",
+    "vi": "Tuấn cá với tôi một ly cà phê rằng trời sẽ mưa."
+   },
+   {
+    "form": "v3",
+    "en": "He has bet all his savings on that horse.",
+    "vi": "Anh ta đã đặt cược hết tiền tiết kiệm vào con ngựa đó."
+   },
+   {
+    "form": "base",
+    "en": "I bet she will be late again.",
+    "vi": "Tôi dám chắc cô ấy lại đến muộn."
+   }
+  ],
+  "memory": "Bet thuộc nhóm ba dạng giống hệt như let, set, get không đổi: bet - bet - bet, chỉ cần nhân đôi t khi thêm -ing thành betting.",
+  "tip": "I bet trong giao tiếp nghĩa là tôi dám chắc, không liên quan tiền bạc. Cá cược vào cái gì dùng bet on something.",
+  "collocations": [
+   {
+    "en": "I bet",
+    "vi": "tôi dám chắc"
+   },
+   {
+    "en": "bet on something",
+    "vi": "đặt cược vào"
+   },
+   {
+    "en": "you bet",
+    "vi": "chắc chắn rồi"
+   },
+   {
+    "en": "place a bet",
+    "vi": "đặt cược"
+   }
+  ],
+  "mistake": {
+   "wrong": "I betted 100,000 dong on the match.",
+   "right": "I bet 100,000 dong on the match.",
+   "why": "Quá khứ của bet vẫn là bet; dạng betted rất hiếm và bị coi là sai trong bài thi."
+  }
+ },
+ "bind": {
+  "ipa": {
+   "base": "/baɪnd/",
+   "v2": "/baʊnd/",
+   "v3": "/baʊnd/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "They bound the old letters with a ribbon.",
+    "vi": "Họ buộc những lá thư cũ bằng một sợi ruy băng."
+   },
+   {
+    "form": "v3",
+    "en": "Both sides are bound by the contract.",
+    "vi": "Cả hai bên đều bị ràng buộc bởi hợp đồng."
+   },
+   {
+    "form": "base",
+    "en": "Shared memories bind old friends together.",
+    "vi": "Những kỷ niệm chung gắn kết bạn cũ với nhau."
+   }
+  ],
+  "memory": "Các động từ -ind đổi thành -ound: bind - bound, find - found, grind - ground, wind - wound.",
+  "tip": "Be bound to do something nghĩa là chắc chắn sẽ xảy ra (It is bound to rain). Be bound by nghĩa là bị ràng buộc bởi luật lệ, hợp đồng.",
+  "collocations": [
+   {
+    "en": "be bound to",
+    "vi": "chắc chắn sẽ"
+   },
+   {
+    "en": "legally binding",
+    "vi": "có hiệu lực pháp lý"
+   },
+   {
+    "en": "bind together",
+    "vi": "gắn kết lại"
+   },
+   {
+    "en": "bind a book",
+    "vi": "đóng sách"
+   }
+  ],
+  "mistake": {
+   "wrong": "The agreement binded both companies.",
+   "right": "The agreement bound both companies.",
+   "why": "Bind là bất quy tắc, quá khứ là bound; không thêm -ed."
+  }
+ },
+ "bite": {
+  "ipa": {
+   "base": "/baɪt/",
+   "v2": "/bɪt/",
+   "v3": "/ˈbɪtn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "A mosquito bit me on the arm last night.",
+    "vi": "Tối qua một con muỗi đốt vào tay tôi."
+   },
+   {
+    "form": "v3",
+    "en": "The postman has been bitten by a dog.",
+    "vi": "Bác đưa thư đã bị chó cắn."
+   },
+   {
+    "form": "base",
+    "en": "Don't bite your nails.",
+    "vi": "Đừng cắn móng tay."
+   }
+  ],
+  "memory": "Bite rút ngắn nguyên âm rồi thêm -ten, giống hide - hid - hidden: bite - bit - bitten.",
+  "tip": "Côn trùng như muỗi, kiến dùng bite; ong thì dùng sting. Thành ngữ bite off more than you can chew là ôm đồm quá sức.",
+  "collocations": [
+   {
+    "en": "bite your nails",
+    "vi": "cắn móng tay"
+   },
+   {
+    "en": "mosquito bite",
+    "vi": "vết muỗi đốt"
+   },
+   {
+    "en": "have a bite to eat",
+    "vi": "ăn chút gì đó"
+   },
+   {
+    "en": "bite your tongue",
+    "vi": "cố nhịn không nói"
+   }
+  ],
+  "mistake": {
+   "wrong": "I was bit by a dog when I was young.",
+   "right": "I was bitten by a dog when I was young.",
+   "why": "Câu bị động cần V3 bitten; bit là V2."
+  }
+ },
+ "bleed": {
+  "ipa": {
+   "base": "/bliːd/",
+   "v2": "/bled/",
+   "v3": "/bled/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "His knee bled after he fell off the bike.",
+    "vi": "Đầu gối cậu ấy chảy máu sau khi ngã xe đạp."
+   },
+   {
+    "form": "v3",
+    "en": "The cut has bled through the bandage.",
+    "vi": "Vết cắt đã chảy máu thấm qua băng."
+   },
+   {
+    "form": "base",
+    "en": "Your nose is bleeding, sit down.",
+    "vi": "Mũi bạn đang chảy máu, ngồi xuống đi."
+   }
+  ],
+  "memory": "Các động từ -eed rút gọn thành -ed: bleed - bled, feed - fed, breed - bred, speed - sped.",
+  "tip": "Bleed là nội động từ, chủ ngữ là bộ phận cơ thể hoặc người bị chảy máu (my finger is bleeding). Danh từ là blood, tính từ là bloody.",
+  "collocations": [
+   {
+    "en": "bleed heavily",
+    "vi": "chảy máu nhiều"
+   },
+   {
+    "en": "nose bleed",
+    "vi": "chảy máu cam"
+   },
+   {
+    "en": "bleed to death",
+    "vi": "mất máu đến chết"
+   }
+  ],
+  "mistake": {
+   "wrong": "My finger bleeded a lot.",
+   "right": "My finger bled a lot.",
+   "why": "Bleed bất quy tắc, quá khứ là bled."
+  }
+ },
+ "blow": {
+  "ipa": {
+   "base": "/bləʊ/",
+   "v2": "/bluː/",
+   "v3": "/bləʊn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Linh blew out the candles on her cake.",
+    "vi": "Linh thổi tắt nến trên bánh sinh nhật."
+   },
+   {
+    "form": "v3",
+    "en": "The roof was blown off in the storm.",
+    "vi": "Mái nhà bị thổi bay trong cơn bão."
+   },
+   {
+    "form": "base",
+    "en": "A cool wind blows from the sea at night.",
+    "vi": "Ban đêm gió mát thổi từ biển vào."
+   }
+  ],
+  "memory": "Blow cùng khuôn -ow, -ew, -own với grow, know, throw, fly: blow - blew - blown.",
+  "tip": "Blow out là thổi tắt, blow up là làm nổ hoặc thổi phồng, blow your nose là xì mũi.",
+  "collocations": [
+   {
+    "en": "blow out the candles",
+    "vi": "thổi nến"
+   },
+   {
+    "en": "blow your nose",
+    "vi": "xì mũi"
+   },
+   {
+    "en": "blow up a balloon",
+    "vi": "thổi bóng bay"
+   },
+   {
+    "en": "the wind blows",
+    "vi": "gió thổi"
+   }
+  ],
+  "mistake": {
+   "wrong": "The wind blowed the leaves away.",
+   "right": "The wind blew the leaves away.",
+   "why": "Blow là bất quy tắc, quá khứ là blew."
+  }
+ },
+ "break": {
+  "ipa": {
+   "base": "/breɪk/",
+   "v2": "/brəʊk/",
+   "v3": "/ˈbrəʊkən/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "My little brother broke the TV remote.",
+    "vi": "Em trai tôi làm hỏng cái điều khiển ti vi."
+   },
+   {
+    "form": "v3",
+    "en": "Someone has broken the window in the kitchen.",
+    "vi": "Ai đó đã làm vỡ cửa sổ trong bếp."
+   },
+   {
+    "form": "base",
+    "en": "Don't break your promise this time.",
+    "vi": "Lần này đừng thất hứa nhé."
+   }
+  ],
+  "memory": "Break theo khuôn speak - spoke - spoken, steal - stole - stolen: break - broke - broken.",
+  "tip": "Broken còn là tính từ (a broken heart, broken English). Broke dùng như tính từ trong văn nói nghĩa là hết tiền: I'm broke.",
+  "collocations": [
+   {
+    "en": "break a promise",
+    "vi": "thất hứa"
+   },
+   {
+    "en": "break the law",
+    "vi": "phạm luật"
+   },
+   {
+    "en": "break a record",
+    "vi": "phá kỷ lục"
+   },
+   {
+    "en": "take a break",
+    "vi": "nghỉ giải lao"
+   }
+  ],
+  "mistake": {
+   "wrong": "My phone is broke.",
+   "right": "My phone is broken.",
+   "why": "Đồ vật bị hỏng dùng tính từ broken; broke chỉ người hết tiền."
+  }
+ },
+ "breed": {
+  "ipa": {
+   "base": "/briːd/",
+   "v2": "/bred/",
+   "v3": "/bred/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "My uncle bred chickens on his farm in Long An.",
+    "vi": "Chú tôi nuôi gà ở trang trại tại Long An."
+   },
+   {
+    "form": "v3",
+    "en": "These dogs have been bred for herding sheep.",
+    "vi": "Những con chó này được lai tạo để chăn cừu."
+   },
+   {
+    "form": "base",
+    "en": "Salmon breed in fresh water.",
+    "vi": "Cá hồi sinh sản ở vùng nước ngọt."
+   }
+  ],
+  "memory": "Giống bleed - bled, feed - fed: breed bỏ một chữ e thành bred.",
+  "tip": "Breed vừa là nội động từ (động vật sinh sản) vừa là ngoại động từ (người gây giống). Well-bred nghĩa là có giáo dục, lịch sự.",
+  "collocations": [
+   {
+    "en": "breed cattle",
+    "vi": "chăn nuôi gia súc"
+   },
+   {
+    "en": "born and bred",
+    "vi": "sinh ra và lớn lên"
+   },
+   {
+    "en": "breeding season",
+    "vi": "mùa sinh sản"
+   },
+   {
+    "en": "a rare breed",
+    "vi": "một giống hiếm"
+   }
+  ],
+  "mistake": {
+   "wrong": "He was born and breed in Hanoi.",
+   "right": "He was born and bred in Hanoi.",
+   "why": "Cụm cố định born and bred dùng V3 bred."
+  }
+ },
+ "bring": {
+  "ipa": {
+   "base": "/brɪŋ/",
+   "v2": "/brɔːt/",
+   "v3": "/brɔːt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Hoa brought some mangoes from her hometown.",
+    "vi": "Hoa mang một ít xoài từ quê lên."
+   },
+   {
+    "form": "v3",
+    "en": "Have you brought your passport?",
+    "vi": "Bạn đã mang hộ chiếu chưa?"
+   },
+   {
+    "form": "base",
+    "en": "Bring an umbrella, it might rain.",
+    "vi": "Mang theo ô nhé, trời có thể mưa."
+   }
+  ],
+  "memory": "Bring cùng đuôi -ought với buy, think, fight, seek: bring - brought - brought.",
+  "tip": "Bring là mang đến chỗ người nói, take là mang đi chỗ khác. Bring up nghĩa là nuôi nấng hoặc nêu ra một vấn đề.",
+  "collocations": [
+   {
+    "en": "bring up a child",
+    "vi": "nuôi dạy con"
+   },
+   {
+    "en": "bring back memories",
+    "vi": "gợi lại kỷ niệm"
+   },
+   {
+    "en": "bring something to an end",
+    "vi": "chấm dứt điều gì"
+   },
+   {
+    "en": "bring good luck",
+    "vi": "mang lại may mắn"
+   }
+  ],
+  "mistake": {
+   "wrong": "She brang a cake to the party.",
+   "right": "She brought a cake to the party.",
+   "why": "Bring không chia theo kiểu sing - sang; quá khứ đúng là brought."
+  }
+ },
+ "broadcast": {
+  "ipa": {
+   "base": "/ˈbrɔːdkɑːst/",
+   "v2": "/ˈbrɔːdkɑːst/",
+   "v3": "/ˈbrɔːdkɑːst/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "VTV broadcast the final live last night.",
+    "vi": "VTV phát sóng trực tiếp trận chung kết tối qua."
+   },
+   {
+    "form": "v3",
+    "en": "The interview has been broadcast on several channels.",
+    "vi": "Cuộc phỏng vấn đã được phát trên nhiều kênh."
+   },
+   {
+    "form": "base",
+    "en": "The station broadcasts news every hour.",
+    "vi": "Đài phát tin tức mỗi giờ."
+   }
+  ],
+  "memory": "Broadcast chứa cast, mà cast - cast - cast không đổi, nên broadcast cũng giữ nguyên cả ba dạng.",
+  "tip": "Broadcast dùng cho truyền hình, phát thanh và cả phát trực tuyến; broadcast live là phát trực tiếp. Dạng broadcasted đôi khi gặp nhưng nên dùng broadcast.",
+  "collocations": [
+   {
+    "en": "broadcast live",
+    "vi": "phát trực tiếp"
+   },
+   {
+    "en": "news broadcast",
+    "vi": "bản tin phát sóng"
+   },
+   {
+    "en": "broadcast a message",
+    "vi": "phát đi một thông điệp"
+   }
+  ],
+  "mistake": {
+   "wrong": "The match was broadcasting live yesterday.",
+   "right": "The match was broadcast live yesterday.",
+   "why": "Trận đấu được phát là bị động, cần be + V3 broadcast chứ không dùng V-ing."
+  }
+ },
+ "build": {
+  "ipa": {
+   "base": "/bɪld/",
+   "v2": "/bɪlt/",
+   "v3": "/bɪlt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "My parents built this house in 1998.",
+    "vi": "Bố mẹ tôi xây ngôi nhà này năm 1998."
+   },
+   {
+    "form": "v3",
+    "en": "A new bridge has been built across the river.",
+    "vi": "Một cây cầu mới đã được xây bắc qua sông."
+   },
+   {
+    "form": "base",
+    "en": "Kids love to build sandcastles on the beach.",
+    "vi": "Trẻ con thích xây lâu đài cát trên bãi biển."
+   }
+  ],
+  "memory": "Đổi d cuối thành t như bend - bent, send - sent: build - built - built.",
+  "tip": "Build không chỉ là xây nhà mà còn là xây dựng quan hệ, sự nghiệp, lòng tin (build trust). Build up là tích lũy dần.",
+  "collocations": [
+   {
+    "en": "build trust",
+    "vi": "xây dựng lòng tin"
+   },
+   {
+    "en": "build a career",
+    "vi": "gây dựng sự nghiệp"
+   },
+   {
+    "en": "build up strength",
+    "vi": "tăng dần sức lực"
+   },
+   {
+    "en": "well built",
+    "vi": "vạm vỡ, xây chắc chắn"
+   }
+  ],
+  "mistake": {
+   "wrong": "This temple was builded 500 years ago.",
+   "right": "This temple was built 500 years ago.",
+   "why": "Build bất quy tắc, V3 là built."
+  }
+ },
+ "burn": {
+  "ipa": {
+   "base": "/bɜːn/",
+   "v2": "/bɜːnd/, /bɜːnt/",
+   "v3": "/bɜːnd/, /bɜːnt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I burned my hand on the hot pan.",
+    "vi": "Tôi bị bỏng tay vì cái chảo nóng."
+   },
+   {
+    "form": "v3",
+    "en": "The toast has burnt again!",
+    "vi": "Bánh mì nướng lại bị cháy rồi!"
+   },
+   {
+    "form": "base",
+    "en": "Dry leaves burn very quickly.",
+    "vi": "Lá khô cháy rất nhanh."
+   }
+  ],
+  "memory": "Burn có hai cách chia như learn, dream: thêm -ed kiểu Mỹ (burned) hoặc -t kiểu Anh (burnt).",
+  "tip": "Burnt thường dùng làm tính từ: burnt toast, burnt rice. Burn out nghĩa là kiệt sức vì làm việc quá nhiều.",
+  "collocations": [
+   {
+    "en": "burn calories",
+    "vi": "đốt cháy calo"
+   },
+   {
+    "en": "burn out",
+    "vi": "kiệt sức"
+   },
+   {
+    "en": "get sunburnt",
+    "vi": "bị cháy nắng"
+   },
+   {
+    "en": "burn the midnight oil",
+    "vi": "thức khuya làm việc"
+   }
+  ],
+  "mistake": {
+   "wrong": "I have burn my finger.",
+   "right": "I have burned my finger.",
+   "why": "Sau have cần V3 burned hoặc burnt, không dùng nguyên mẫu."
+  }
+ },
+ "burst": {
+  "ipa": {
+   "base": "/bɜːst/",
+   "v2": "/bɜːst/",
+   "v3": "/bɜːst/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The little girl burst into tears.",
+    "vi": "Cô bé òa khóc."
+   },
+   {
+    "form": "v3",
+    "en": "A water pipe has burst in the basement.",
+    "vi": "Một ống nước đã bị vỡ dưới tầng hầm."
+   },
+   {
+    "form": "base",
+    "en": "Balloons burst if you blow too much air in.",
+    "vi": "Bóng bay sẽ nổ nếu thổi quá nhiều hơi."
+   }
+  ],
+  "memory": "Burst thuộc nhóm ba dạng giống nhau như cut, hit, cost, đều kết thúc bằng t.",
+  "tip": "Burst into tears hay burst into laughter là bật khóc, bật cười. Burst out laughing dùng V-ing phía sau.",
+  "collocations": [
+   {
+    "en": "burst into tears",
+    "vi": "òa khóc"
+   },
+   {
+    "en": "burst out laughing",
+    "vi": "phá lên cười"
+   },
+   {
+    "en": "burst into flames",
+    "vi": "bốc cháy"
+   },
+   {
+    "en": "a burst pipe",
+    "vi": "ống nước bị vỡ"
+   }
+  ],
+  "mistake": {
+   "wrong": "Everyone bursted out laughing.",
+   "right": "Everyone burst out laughing.",
+   "why": "Burst giữ nguyên ở quá khứ, không thêm -ed."
+  }
+ },
+ "buy": {
+  "ipa": {
+   "base": "/baɪ/",
+   "v2": "/bɔːt/",
+   "v3": "/bɔːt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "We bought fresh fish at the market this morning.",
+    "vi": "Sáng nay chúng tôi mua cá tươi ở chợ."
+   },
+   {
+    "form": "v3",
+    "en": "I have just bought a new laptop.",
+    "vi": "Tôi vừa mua một chiếc laptop mới."
+   },
+   {
+    "form": "base",
+    "en": "Let's buy some fruit for Grandma.",
+    "vi": "Mình mua ít hoa quả cho bà nhé."
+   }
+  ],
+  "memory": "Buy có đuôi -ought như bring - brought; chú ý buy cho bought (có u), còn bring cho brought (có r).",
+  "tip": "Mua cho ai dùng buy somebody something hoặc buy something for somebody. Đừng nhầm bought (mua) với brought (mang).",
+  "collocations": [
+   {
+    "en": "buy online",
+    "vi": "mua trực tuyến"
+   },
+   {
+    "en": "buy someone a drink",
+    "vi": "mời ai một ly"
+   },
+   {
+    "en": "buy time",
+    "vi": "câu giờ"
+   },
+   {
+    "en": "buy in bulk",
+    "vi": "mua số lượng lớn"
+   }
+  ],
+  "mistake": {
+   "wrong": "Yesterday I buyed a new shirt.",
+   "right": "Yesterday I bought a new shirt.",
+   "why": "Buy là bất quy tắc, quá khứ là bought."
+  }
+ },
+ "cast": {
+  "ipa": {
+   "base": "/kɑːst/",
+   "v2": "/kɑːst/",
+   "v3": "/kɑːst/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The old tree cast a long shadow over the yard.",
+    "vi": "Cây cổ thụ đổ bóng dài xuống sân."
+   },
+   {
+    "form": "v3",
+    "en": "She has been cast as the lead in the new film.",
+    "vi": "Cô ấy đã được chọn đóng vai chính trong phim mới."
+   },
+   {
+    "form": "base",
+    "en": "Fishermen cast their nets at dawn.",
+    "vi": "Ngư dân quăng lưới lúc bình minh."
+   }
+  ],
+  "memory": "Cast giống cost, cut: kết thúc bằng t và giữ nguyên cả ba dạng cast - cast - cast.",
+  "tip": "Cast a vote là bỏ phiếu, cast a shadow là đổ bóng, be cast as là được chọn vào vai. Danh từ cast còn chỉ dàn diễn viên hoặc bó bột.",
+  "collocations": [
+   {
+    "en": "cast a vote",
+    "vi": "bỏ phiếu"
+   },
+   {
+    "en": "cast a shadow",
+    "vi": "đổ bóng"
+   },
+   {
+    "en": "cast a net",
+    "vi": "quăng lưới"
+   },
+   {
+    "en": "cast doubt on",
+    "vi": "gây nghi ngờ về"
+   }
+  ],
+  "mistake": {
+   "wrong": "He was casted in a famous drama.",
+   "right": "He was cast in a famous drama.",
+   "why": "V3 của cast vẫn là cast, không thêm -ed."
+  }
+ },
+ "catch": {
+  "ipa": {
+   "base": "/kætʃ/",
+   "v2": "/kɔːt/",
+   "v3": "/kɔːt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I caught a cold after walking in the rain.",
+    "vi": "Tôi bị cảm sau khi đi bộ dưới mưa."
+   },
+   {
+    "form": "v3",
+    "en": "The thief has been caught by the police.",
+    "vi": "Tên trộm đã bị cảnh sát bắt."
+   },
+   {
+    "form": "base",
+    "en": "Hurry up or we won't catch the last bus.",
+    "vi": "Nhanh lên kẻo không kịp chuyến xe buýt cuối."
+   }
+  ],
+  "memory": "Catch có đuôi -aught giống teach - taught: catch - caught - caught, đọc đều là /kɔːt/.",
+  "tip": "Catch dùng cho bắt xe (catch a bus), bắt kịp (catch up with) và bị bệnh (catch a cold). Catch someone doing something là bắt quả tang ai đang làm gì.",
+  "collocations": [
+   {
+    "en": "catch a cold",
+    "vi": "bị cảm"
+   },
+   {
+    "en": "catch the train",
+    "vi": "bắt kịp chuyến tàu"
+   },
+   {
+    "en": "catch up with",
+    "vi": "đuổi kịp"
+   },
+   {
+    "en": "catch someone's eye",
+    "vi": "thu hút sự chú ý của ai"
+   }
+  ],
+  "mistake": {
+   "wrong": "The cat catched a mouse.",
+   "right": "The cat caught a mouse.",
+   "why": "Catch là bất quy tắc, quá khứ là caught."
+  }
+ },
+ "choose": {
+  "ipa": {
+   "base": "/tʃuːz/",
+   "v2": "/tʃəʊz/",
+   "v3": "/ˈtʃəʊzn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Mai chose the blue dress for the wedding.",
+    "vi": "Mai chọn chiếc váy xanh để đi đám cưới."
+   },
+   {
+    "form": "v3",
+    "en": "Our class has been chosen for the school contest.",
+    "vi": "Lớp chúng tôi đã được chọn tham gia cuộc thi của trường."
+   },
+   {
+    "form": "base",
+    "en": "Choose one dish from the menu.",
+    "vi": "Hãy chọn một món trong thực đơn."
+   }
+  ],
+  "memory": "Choose giống freeze - froze - frozen: đổi sang o rồi thêm -n, thành choose - chose - chosen.",
+  "tip": "Choose to do something là quyết định làm gì; choose between A and B là chọn giữa hai thứ. Đừng viết nhầm chose (V2, một chữ o) với choose (V1, hai chữ o).",
+  "collocations": [
+   {
+    "en": "choose between",
+    "vi": "chọn giữa"
+   },
+   {
+    "en": "choose carefully",
+    "vi": "chọn kỹ"
+   },
+   {
+    "en": "choose a career",
+    "vi": "chọn nghề"
+   },
+   {
+    "en": "pick and choose",
+    "vi": "kén cá chọn canh"
+   }
+  ],
+  "mistake": {
+   "wrong": "Yesterday I choose a new phone.",
+   "right": "Yesterday I chose a new phone.",
+   "why": "Nói về hôm qua phải dùng quá khứ chose; choose là hiện tại."
+  }
+ },
+ "cling": {
+  "ipa": {
+   "base": "/klɪŋ/",
+   "v2": "/klʌŋ/",
+   "v3": "/klʌŋ/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The child clung to his mother's hand.",
+    "vi": "Đứa bé níu chặt tay mẹ."
+   },
+   {
+    "form": "v3",
+    "en": "Wet sand had clung to their feet.",
+    "vi": "Cát ướt đã bám chặt vào chân họ."
+   },
+   {
+    "form": "base",
+    "en": "Some people cling to old habits.",
+    "vi": "Một số người cứ khư khư giữ thói quen cũ."
+   }
+  ],
+  "memory": "Cling đổi i thành u giống swing - swung, sting - stung, fling - flung.",
+  "tip": "Cling luôn đi với to: cling to something. Nghĩa bóng là bám víu vào hy vọng, niềm tin hay quá khứ.",
+  "collocations": [
+   {
+    "en": "cling to hope",
+    "vi": "bám víu vào hy vọng"
+   },
+   {
+    "en": "cling to power",
+    "vi": "cố bám lấy quyền lực"
+   },
+   {
+    "en": "cling film",
+    "vi": "màng bọc thực phẩm"
+   }
+  ],
+  "mistake": {
+   "wrong": "The baby clinged on her dad.",
+   "right": "The baby clung to her dad.",
+   "why": "Quá khứ của cling là clung, và động từ này đi với giới từ to."
+  }
+ },
+ "come": {
+  "ipa": {
+   "base": "/kʌm/",
+   "v2": "/keɪm/",
+   "v3": "/kʌm/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Uncle Ba came to visit us at Tet.",
+    "vi": "Chú Ba đến thăm chúng tôi dịp Tết."
+   },
+   {
+    "form": "v3",
+    "en": "Spring has come early this year.",
+    "vi": "Năm nay mùa xuân đến sớm."
+   },
+   {
+    "form": "base",
+    "en": "Come in and sit down, please.",
+    "vi": "Mời vào và ngồi xuống."
+   }
+  ],
+  "memory": "Come là kiểu ABA: V1 và V3 giống nhau, chỉ V2 đổi thành came. Become và overcome chia y như vậy.",
+  "tip": "Come là đến gần người nói, go là đi xa. Come from là đến từ đâu; come true là thành hiện thực.",
+  "collocations": [
+   {
+    "en": "come true",
+    "vi": "trở thành sự thật"
+   },
+   {
+    "en": "come back",
+    "vi": "quay lại"
+   },
+   {
+    "en": "come from",
+    "vi": "đến từ"
+   },
+   {
+    "en": "come up with",
+    "vi": "nghĩ ra"
+   }
+  ],
+  "mistake": {
+   "wrong": "He has came home.",
+   "right": "He has come home.",
+   "why": "Sau has cần V3, mà V3 của come chính là come."
+  }
+ },
+ "cost": {
+  "ipa": {
+   "base": "/kɒst/",
+   "v2": "/kɒst/",
+   "v3": "/kɒst/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "That bowl of pho cost fifty thousand dong.",
+    "vi": "Bát phở đó có giá năm mươi nghìn đồng."
+   },
+   {
+    "form": "v3",
+    "en": "The repairs have cost us a fortune.",
+    "vi": "Việc sửa chữa đã tốn của chúng tôi cả gia tài."
+   },
+   {
+    "form": "base",
+    "en": "How much does this bag cost?",
+    "vi": "Cái túi này giá bao nhiêu?"
+   }
+  ],
+  "memory": "Cost giữ nguyên ba dạng như cut, hit, put: kết thúc bằng t và không đổi gì.",
+  "tip": "Chủ ngữ của cost là đồ vật hoặc việc làm, không phải người: It cost me 2 hours. Người tiêu tiền thì dùng spend. Khi nghĩa là ước tính giá thì cost lại có quy tắc: costed.",
+  "collocations": [
+   {
+    "en": "cost a fortune",
+    "vi": "tốn cả gia tài"
+   },
+   {
+    "en": "cost an arm and a leg",
+    "vi": "đắt cắt cổ"
+   },
+   {
+    "en": "at all costs",
+    "vi": "bằng mọi giá"
+   },
+   {
+    "en": "cost of living",
+    "vi": "chi phí sinh hoạt"
+   }
+  ],
+  "mistake": {
+   "wrong": "I cost 200,000 dong for this book.",
+   "right": "I spent 200,000 dong on this book.",
+   "why": "Người bỏ tiền ra thì dùng spend; cost dùng với chủ ngữ là món đồ: This book cost 200,000 dong."
+  }
+ },
+ "creep": {
+  "ipa": {
+   "base": "/kriːp/",
+   "v2": "/krept/",
+   "v3": "/krept/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Nam crept into the house after midnight.",
+    "vi": "Nam rón rén vào nhà sau nửa đêm."
+   },
+   {
+    "form": "v3",
+    "en": "A few mistakes have crept into the report.",
+    "vi": "Vài lỗi đã lọt vào bản báo cáo."
+   },
+   {
+    "form": "base",
+    "en": "Babies creep before they walk.",
+    "vi": "Trẻ con bò trước khi biết đi."
+   }
+  ],
+  "memory": "Các động từ -eep rút thành -ept: creep - crept, sleep - slept, keep - kept, sweep - swept.",
+  "tip": "Creep up on someone là lén tiến lại gần ai. Tính từ creepy nghĩa là rùng rợn, đáng sợ.",
+  "collocations": [
+   {
+    "en": "creep up on",
+    "vi": "lén tiến lại gần"
+   },
+   {
+    "en": "creep in",
+    "vi": "len lỏi vào"
+   },
+   {
+    "en": "creep along",
+    "vi": "bò chậm chạp"
+   }
+  ],
+  "mistake": {
+   "wrong": "The cat creeped towards the bird.",
+   "right": "The cat crept towards the bird.",
+   "why": "Creep là bất quy tắc, quá khứ là crept."
+  }
+ },
+ "cut": {
+  "ipa": {
+   "base": "/kʌt/",
+   "v2": "/kʌt/",
+   "v3": "/kʌt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I cut my finger while slicing onions.",
+    "vi": "Tôi bị đứt tay khi thái hành."
+   },
+   {
+    "form": "v3",
+    "en": "The company has cut its prices by 10%.",
+    "vi": "Công ty đã giảm giá 10%."
+   },
+   {
+    "form": "base",
+    "en": "Cut the cake into eight pieces.",
+    "vi": "Cắt bánh thành tám miếng."
+   }
+  ],
+  "memory": "Cut ngắn gọn, kết thúc bằng t nên ba dạng y nhau như put, shut, hit; nhớ nhân đôi t: cutting.",
+  "tip": "Get a haircut hoặc have my hair cut là đi cắt tóc (thợ cắt cho mình). Cut down on là cắt giảm, cut off là cắt đứt hoặc ngắt kết nối.",
+  "collocations": [
+   {
+    "en": "cut down on sugar",
+    "vi": "giảm ăn đường"
+   },
+   {
+    "en": "cut costs",
+    "vi": "cắt giảm chi phí"
+   },
+   {
+    "en": "cut off",
+    "vi": "cắt đứt, ngắt"
+   },
+   {
+    "en": "cut in line",
+    "vi": "chen ngang hàng"
+   }
+  ],
+  "mistake": {
+   "wrong": "I cut my hair yesterday at the barber's.",
+   "right": "I had my hair cut yesterday at the barber's.",
+   "why": "Nếu thợ cắt cho bạn thì dùng cấu trúc have something done; I cut my hair nghĩa là tự cắt."
+  }
+ },
+ "deal": {
+  "ipa": {
+   "base": "/diːl/",
+   "v2": "/delt/",
+   "v3": "/delt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The manager dealt with the complaint quickly.",
+    "vi": "Quản lý đã xử lý lời phàn nàn rất nhanh."
+   },
+   {
+    "form": "v3",
+    "en": "The cards have been dealt, let's play.",
+    "vi": "Bài đã chia xong, chơi thôi."
+   },
+   {
+    "form": "base",
+    "en": "How do you deal with stress?",
+    "vi": "Bạn đối phó với căng thẳng thế nào?"
+   }
+  ],
+  "memory": "Deal thêm t và rút ngắn nguyên âm giống feel - felt, mean - meant: deal - dealt.",
+  "tip": "Deal with là giải quyết, đối phó; deal in là buôn bán mặt hàng gì. Lưu ý đọc dealt là /delt/, nguyên âm ngắn.",
+  "collocations": [
+   {
+    "en": "deal with a problem",
+    "vi": "giải quyết vấn đề"
+   },
+   {
+    "en": "deal cards",
+    "vi": "chia bài"
+   },
+   {
+    "en": "a great deal of",
+    "vi": "rất nhiều"
+   },
+   {
+    "en": "make a deal",
+    "vi": "thỏa thuận"
+   }
+  ],
+  "mistake": {
+   "wrong": "She dealed with the issue well.",
+   "right": "She dealt with the issue well.",
+   "why": "Deal là bất quy tắc, quá khứ là dealt."
+  }
+ },
+ "dig": {
+  "ipa": {
+   "base": "/dɪɡ/",
+   "v2": "/dʌɡ/",
+   "v3": "/dʌɡ/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The dog dug a hole under the fence.",
+    "vi": "Con chó đào một cái hố dưới hàng rào."
+   },
+   {
+    "form": "v3",
+    "en": "Workers have dug up the road again.",
+    "vi": "Công nhân lại đào đường lên rồi."
+   },
+   {
+    "form": "base",
+    "en": "Dig a small hole and plant the seeds.",
+    "vi": "Đào một hố nhỏ rồi gieo hạt."
+   }
+  ],
+  "memory": "Dig đổi i thành u ở cả V2 và V3, giống stick - stuck, cling - clung.",
+  "tip": "Dig up là đào lên hoặc moi ra thông tin cũ; dig into là tìm hiểu sâu. Nhớ nhân đôi g khi thêm -ing: digging.",
+  "collocations": [
+   {
+    "en": "dig a hole",
+    "vi": "đào hố"
+   },
+   {
+    "en": "dig up",
+    "vi": "đào lên, bới ra"
+   },
+   {
+    "en": "dig deep",
+    "vi": "cố gắng hết sức"
+   },
+   {
+    "en": "dig into",
+    "vi": "tìm hiểu kỹ"
+   }
+  ],
+  "mistake": {
+   "wrong": "They digged a well in the village.",
+   "right": "They dug a well in the village.",
+   "why": "Dig là bất quy tắc, quá khứ là dug."
+  }
+ },
+ "dive": {
+  "ipa": {
+   "base": "/daɪv/",
+   "v2": "/daɪvd/, /dəʊv/",
+   "v3": "/daɪvd/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Khoa dived into the pool without hesitating.",
+    "vi": "Khoa nhảy ùm xuống hồ bơi không chút do dự."
+   },
+   {
+    "form": "v3",
+    "en": "Have you ever dived in Nha Trang?",
+    "vi": "Bạn đã từng lặn ở Nha Trang chưa?"
+   },
+   {
+    "form": "base",
+    "en": "Seabirds dive to catch fish.",
+    "vi": "Chim biển lao xuống để bắt cá."
+   }
+  ],
+  "memory": "Dive thường chia như động từ có quy tắc: dive - dived - dived; dạng dove chỉ là V2 kiểu Mỹ, giống drive - drove.",
+  "tip": "Dive into nghĩa đen là lao xuống nước, nghĩa bóng là bắt tay ngay vào việc gì. Scuba diving là lặn có bình dưỡng khí.",
+  "collocations": [
+   {
+    "en": "dive into",
+    "vi": "lao vào, bắt tay ngay vào"
+   },
+   {
+    "en": "scuba diving",
+    "vi": "lặn bình dưỡng khí"
+   },
+   {
+    "en": "dive for cover",
+    "vi": "nhào xuống tìm chỗ nấp"
+   }
+  ],
+  "mistake": {
+   "wrong": "He has dove twice this summer.",
+   "right": "He has dived twice this summer.",
+   "why": "Dove chỉ dùng làm V2 trong tiếng Anh Mỹ; V3 luôn là dived."
+  }
+ },
+ "do": {
+  "ipa": {
+   "base": "/duː/",
+   "v2": "/dɪd/",
+   "v3": "/dʌn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I did my homework before dinner.",
+    "vi": "Tôi làm bài tập về nhà trước bữa tối."
+   },
+   {
+    "form": "v3",
+    "en": "Have you done the washing-up?",
+    "vi": "Bạn rửa bát xong chưa?"
+   },
+   {
+    "form": "base",
+    "en": "Do your best in the exam tomorrow.",
+    "vi": "Cố gắng hết sức trong kỳ thi ngày mai nhé."
+   }
+  ],
+  "memory": "Do đổi hoàn toàn ba dạng: do - did - done; ngôi thứ ba số ít là does. Undo, redo, overdo chia y hệt.",
+  "tip": "Do dùng cho công việc, nhiệm vụ (do homework, do the dishes), còn make dùng khi tạo ra thứ gì đó (make a cake). Do còn là trợ động từ trong câu hỏi và câu phủ định.",
+  "collocations": [
+   {
+    "en": "do homework",
+    "vi": "làm bài tập"
+   },
+   {
+    "en": "do the shopping",
+    "vi": "đi mua sắm"
+   },
+   {
+    "en": "do someone a favour",
+    "vi": "giúp ai một việc"
+   },
+   {
+    "en": "do exercise",
+    "vi": "tập thể dục"
+   }
+  ],
+  "mistake": {
+   "wrong": "I have did my homework.",
+   "right": "I have done my homework.",
+   "why": "Sau have phải dùng V3 done; did chỉ dùng ở quá khứ đơn."
+  }
+ },
+ "draw": {
+  "ipa": {
+   "base": "/drɔː/",
+   "v2": "/druː/",
+   "v3": "/drɔːn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "My daughter drew a cat on the wall.",
+    "vi": "Con gái tôi vẽ một con mèo lên tường."
+   },
+   {
+    "form": "v3",
+    "en": "He has drawn some money from the ATM.",
+    "vi": "Anh ấy đã rút ít tiền ở cây ATM."
+   },
+   {
+    "form": "base",
+    "en": "Draw the curtains, it's too bright.",
+    "vi": "Kéo rèm lại đi, sáng quá."
+   }
+  ],
+  "memory": "Draw theo khuôn -ew, -awn giống blow - blew - blown: draw - drew - drawn.",
+  "tip": "Draw là vẽ bằng bút chì, bút mực; vẽ tranh màu dùng paint. Draw attention là thu hút sự chú ý; trận hòa cũng gọi là a draw.",
+  "collocations": [
+   {
+    "en": "draw attention to",
+    "vi": "thu hút sự chú ý vào"
+   },
+   {
+    "en": "draw a conclusion",
+    "vi": "rút ra kết luận"
+   },
+   {
+    "en": "draw the curtains",
+    "vi": "kéo rèm"
+   },
+   {
+    "en": "draw money",
+    "vi": "rút tiền"
+   }
+  ],
+  "mistake": {
+   "wrong": "She drawed a beautiful house.",
+   "right": "She drew a beautiful house.",
+   "why": "Draw là bất quy tắc, quá khứ là drew."
+  }
+ },
+ "dream": {
+  "ipa": {
+   "base": "/driːm/",
+   "v2": "/driːmd/, /dremt/",
+   "v3": "/driːmd/, /dremt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Last night I dreamed about my old school.",
+    "vi": "Tối qua tôi mơ về ngôi trường cũ."
+   },
+   {
+    "form": "v3",
+    "en": "She has always dreamt of visiting Japan.",
+    "vi": "Cô ấy luôn mơ ước được đến Nhật Bản."
+   },
+   {
+    "form": "base",
+    "en": "Never stop dreaming big.",
+    "vi": "Đừng bao giờ ngừng mơ lớn."
+   }
+  ],
+  "memory": "Dream có hai cách như learn, burn: dreamed (Mỹ) hoặc dreamt (Anh), chú ý dreamt đọc /dremt/ với nguyên âm ngắn.",
+  "tip": "Dream of hoặc dream about something là mơ về; dream of doing something là mơ ước làm gì. Wouldn't dream of doing nghĩa là không đời nào làm.",
+  "collocations": [
+   {
+    "en": "dream of",
+    "vi": "mơ ước về"
+   },
+   {
+    "en": "dream come true",
+    "vi": "giấc mơ thành hiện thực"
+   },
+   {
+    "en": "dream job",
+    "vi": "công việc mơ ước"
+   },
+   {
+    "en": "have a bad dream",
+    "vi": "gặp ác mộng"
+   }
+  ],
+  "mistake": {
+   "wrong": "I dream to become a singer.",
+   "right": "I dream of becoming a singer.",
+   "why": "Sau dream of cần V-ing, không dùng to V."
+  }
+ },
+ "drink": {
+  "ipa": {
+   "base": "/drɪŋk/",
+   "v2": "/dræŋk/",
+   "v3": "/drʌŋk/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "We drank iced tea at a roadside stall.",
+    "vi": "Chúng tôi uống trà đá ở quán ven đường."
+   },
+   {
+    "form": "v3",
+    "en": "Have you drunk enough water today?",
+    "vi": "Hôm nay bạn đã uống đủ nước chưa?"
+   },
+   {
+    "form": "base",
+    "en": "Don't drink and drive.",
+    "vi": "Đã uống rượu bia thì không lái xe."
+   }
+  ],
+  "memory": "Drink đổi i - a - u giống sing - sang - sung, swim - swam - swum: drink - drank - drunk.",
+  "tip": "Drunk vừa là V3 vừa là tính từ say rượu (get drunk). Khi nói uống thuốc thì dùng take medicine, không dùng drink.",
+  "collocations": [
+   {
+    "en": "drink water",
+    "vi": "uống nước"
+   },
+   {
+    "en": "get drunk",
+    "vi": "bị say"
+   },
+   {
+    "en": "soft drink",
+    "vi": "nước ngọt"
+   },
+   {
+    "en": "drink to someone",
+    "vi": "nâng ly chúc mừng ai"
+   }
+  ],
+  "mistake": {
+   "wrong": "I have drank three cups of coffee.",
+   "right": "I have drunk three cups of coffee.",
+   "why": "Sau have dùng V3 drunk; drank là V2."
+  }
+ },
+ "drive": {
+  "ipa": {
+   "base": "/draɪv/",
+   "v2": "/drəʊv/",
+   "v3": "/ˈdrɪvn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Dad drove us to the airport at 5 a.m.",
+    "vi": "Bố chở chúng tôi ra sân bay lúc 5 giờ sáng."
+   },
+   {
+    "form": "v3",
+    "en": "I have never driven a truck.",
+    "vi": "Tôi chưa từng lái xe tải."
+   },
+   {
+    "form": "base",
+    "en": "Drive slowly near the school.",
+    "vi": "Lái chậm khi đi gần trường học."
+   }
+  ],
+  "memory": "Drive theo khuôn ride - rode - ridden, write - wrote - written: drive - drove - driven.",
+  "tip": "Drive dùng cho ô tô, xe tải; xe máy, xe đạp thì dùng ride. Drive somebody crazy nghĩa là làm ai phát điên.",
+  "collocations": [
+   {
+    "en": "drive a car",
+    "vi": "lái ô tô"
+   },
+   {
+    "en": "drive someone home",
+    "vi": "chở ai về nhà"
+   },
+   {
+    "en": "drive someone crazy",
+    "vi": "làm ai phát điên"
+   },
+   {
+    "en": "driving licence",
+    "vi": "giấy phép lái xe"
+   }
+  ],
+  "mistake": {
+   "wrong": "I drive a motorbike to work.",
+   "right": "I ride a motorbike to work.",
+   "why": "Xe máy, xe đạp dùng ride; drive dành cho xe có vô lăng như ô tô."
+  }
+ },
+ "eat": {
+  "ipa": {
+   "base": "/iːt/",
+   "v2": "/et/, /eɪt/",
+   "v3": "/ˈiːtn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "We ate banh xeo at a small shop in Can Tho.",
+    "vi": "Chúng tôi ăn bánh xèo ở một quán nhỏ tại Cần Thơ."
+   },
+   {
+    "form": "v3",
+    "en": "Have you eaten breakfast yet?",
+    "vi": "Bạn ăn sáng chưa?"
+   },
+   {
+    "form": "base",
+    "en": "Eat more vegetables and less sugar.",
+    "vi": "Ăn nhiều rau hơn và ít đường hơn."
+   }
+  ],
+  "memory": "Eat thêm -en ở V3 giống beat - beaten; V2 ate viết ngược vần với eat.",
+  "tip": "Eat out là ăn ở ngoài nhà hàng. Trong văn nói người Anh hay dùng have cho bữa ăn: have lunch thay vì eat lunch.",
+  "collocations": [
+   {
+    "en": "eat out",
+    "vi": "ăn ngoài"
+   },
+   {
+    "en": "eat healthily",
+    "vi": "ăn uống lành mạnh"
+   },
+   {
+    "en": "eat up",
+    "vi": "ăn hết"
+   },
+   {
+    "en": "something to eat",
+    "vi": "cái gì đó để ăn"
+   }
+  ],
+  "mistake": {
+   "wrong": "I have ate already.",
+   "right": "I have eaten already.",
+   "why": "Sau have cần V3 eaten; ate là V2."
+  }
+ },
+ "fall": {
+  "ipa": {
+   "base": "/fɔːl/",
+   "v2": "/fel/",
+   "v3": "/ˈfɔːlən/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Quang fell off his bike on the way home.",
+    "vi": "Quang ngã xe đạp trên đường về nhà."
+   },
+   {
+    "form": "v3",
+    "en": "Prices have fallen sharply this month.",
+    "vi": "Giá cả đã giảm mạnh tháng này."
+   },
+   {
+    "form": "base",
+    "en": "Leaves fall in autumn.",
+    "vi": "Lá rụng vào mùa thu."
+   }
+  ],
+  "memory": "Fall - fell - fallen: V2 đổi a thành e, V3 thêm -en vào V1.",
+  "tip": "Fall là nội động từ, không có tân ngữ: không nói fall the cup mà nói drop the cup. Fall asleep là ngủ thiếp đi, fall in love là phải lòng.",
+  "collocations": [
+   {
+    "en": "fall asleep",
+    "vi": "ngủ thiếp đi"
+   },
+   {
+    "en": "fall in love",
+    "vi": "phải lòng"
+   },
+   {
+    "en": "fall ill",
+    "vi": "đổ bệnh"
+   },
+   {
+    "en": "fall behind",
+    "vi": "tụt lại phía sau"
+   }
+  ],
+  "mistake": {
+   "wrong": "I fell my phone on the floor.",
+   "right": "I dropped my phone on the floor.",
+   "why": "Fall không có tân ngữ; làm rơi vật gì thì dùng drop."
+  }
+ },
+ "feed": {
+  "ipa": {
+   "base": "/fiːd/",
+   "v2": "/fed/",
+   "v3": "/fed/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Grandpa fed the fish in the pond every morning.",
+    "vi": "Ông cho cá trong ao ăn mỗi sáng."
+   },
+   {
+    "form": "v3",
+    "en": "Has the cat been fed yet?",
+    "vi": "Con mèo đã được cho ăn chưa?"
+   },
+   {
+    "form": "base",
+    "en": "Please feed the dog while I'm away.",
+    "vi": "Cho chó ăn giúp tôi khi tôi đi vắng nhé."
+   }
+  ],
+  "memory": "Feed bỏ bớt một chữ e thành fed, giống bleed - bled, breed - bred.",
+  "tip": "Feed somebody/something là cho ai ăn; feed on something là ăn, sống nhờ vào. Fed up with nghĩa là chán ngấy.",
+  "collocations": [
+   {
+    "en": "fed up with",
+    "vi": "chán ngấy"
+   },
+   {
+    "en": "feed a family",
+    "vi": "nuôi gia đình"
+   },
+   {
+    "en": "feed on",
+    "vi": "ăn, sống nhờ vào"
+   },
+   {
+    "en": "breastfeed",
+    "vi": "cho con bú"
+   }
+  ],
+  "mistake": {
+   "wrong": "I'm feed up with this job.",
+   "right": "I'm fed up with this job.",
+   "why": "Cụm chán ngấy dùng V3 fed: be fed up with."
+  }
+ },
+ "feel": {
+  "ipa": {
+   "base": "/fiːl/",
+   "v2": "/felt/",
+   "v3": "/felt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I felt nervous before the job interview.",
+    "vi": "Tôi thấy lo lắng trước buổi phỏng vấn xin việc."
+   },
+   {
+    "form": "v3",
+    "en": "I've never felt so tired in my life.",
+    "vi": "Cả đời tôi chưa bao giờ thấy mệt đến thế."
+   },
+   {
+    "form": "base",
+    "en": "Feel free to ask questions.",
+    "vi": "Cứ thoải mái đặt câu hỏi."
+   }
+  ],
+  "memory": "Feel rút gọn nguyên âm và thêm t như kneel - knelt, deal - dealt: feel - felt.",
+  "tip": "Feel đi với tính từ chứ không đi với trạng từ: feel good, feel sad. Feel like + V-ing nghĩa là muốn làm gì.",
+  "collocations": [
+   {
+    "en": "feel like doing",
+    "vi": "muốn làm gì"
+   },
+   {
+    "en": "feel free",
+    "vi": "cứ tự nhiên"
+   },
+   {
+    "en": "feel sorry for",
+    "vi": "thấy thương cho"
+   },
+   {
+    "en": "feel at home",
+    "vi": "thấy thoải mái như ở nhà"
+   }
+  ],
+  "mistake": {
+   "wrong": "I feel badly today.",
+   "right": "I feel bad today.",
+   "why": "Feel là động từ nối, theo sau là tính từ bad chứ không phải trạng từ badly."
+  }
+ },
+ "fight": {
+  "ipa": {
+   "base": "/faɪt/",
+   "v2": "/fɔːt/",
+   "v3": "/fɔːt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The two brothers fought over the TV remote.",
+    "vi": "Hai anh em cãi nhau giành điều khiển ti vi."
+   },
+   {
+    "form": "v3",
+    "en": "Firefighters have fought the blaze for hours.",
+    "vi": "Lính cứu hỏa đã chiến đấu với ngọn lửa hàng giờ liền."
+   },
+   {
+    "form": "base",
+    "en": "We must fight against fake news.",
+    "vi": "Chúng ta phải đấu tranh chống tin giả."
+   }
+  ],
+  "memory": "Fight có đuôi -ought giống bring, buy, think: fight - fought - fought.",
+  "tip": "Fight for là đấu tranh vì, fight against là chống lại, fight with là đánh nhau hoặc cãi nhau với ai.",
+  "collocations": [
+   {
+    "en": "fight for freedom",
+    "vi": "đấu tranh vì tự do"
+   },
+   {
+    "en": "fight against disease",
+    "vi": "chống lại bệnh tật"
+   },
+   {
+    "en": "fight back",
+    "vi": "đánh trả"
+   },
+   {
+    "en": "have a fight",
+    "vi": "cãi nhau, đánh nhau"
+   }
+  ],
+  "mistake": {
+   "wrong": "The soldiers fighted bravely.",
+   "right": "The soldiers fought bravely.",
+   "why": "Fight là bất quy tắc, quá khứ là fought."
+  }
+ },
+ "find": {
+  "ipa": {
+   "base": "/faɪnd/",
+   "v2": "/faʊnd/",
+   "v3": "/faʊnd/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I found my keys under the sofa.",
+    "vi": "Tôi tìm thấy chìa khóa dưới gầm ghế sofa."
+   },
+   {
+    "form": "v3",
+    "en": "Have you found a new flat yet?",
+    "vi": "Bạn đã tìm được căn hộ mới chưa?"
+   },
+   {
+    "form": "base",
+    "en": "I find this book very useful.",
+    "vi": "Tôi thấy cuốn sách này rất hữu ích."
+   }
+  ],
+  "memory": "Find đổi -ind thành -ound giống bind - bound, grind - ground.",
+  "tip": "Find + tân ngữ + tính từ dùng để nêu nhận xét (I find it hard). Find out là tìm ra thông tin. Lưu ý found còn là động từ có quy tắc nghĩa là thành lập: found - founded.",
+  "collocations": [
+   {
+    "en": "find out",
+    "vi": "tìm ra, phát hiện"
+   },
+   {
+    "en": "find a job",
+    "vi": "tìm được việc"
+   },
+   {
+    "en": "find it difficult to",
+    "vi": "thấy khó để"
+   },
+   {
+    "en": "find your way",
+    "vi": "tìm được đường"
+   }
+  ],
+  "mistake": {
+   "wrong": "The school was found in 1990.",
+   "right": "The school was founded in 1990.",
+   "why": "Thành lập là found - founded; was found nghĩa là được tìm thấy."
+  }
+ },
+ "fit": {
+  "ipa": {
+   "base": "/fɪt/",
+   "v2": "/fɪt/, /ˈfɪtɪd/",
+   "v3": "/fɪt/, /ˈfɪtɪd/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The jeans fitted me perfectly last year.",
+    "vi": "Năm ngoái chiếc quần jeans vừa với tôi như in."
+   },
+   {
+    "form": "v3",
+    "en": "A new lock has been fitted on the door.",
+    "vi": "Một ổ khóa mới đã được lắp vào cửa."
+   },
+   {
+    "form": "base",
+    "en": "These shoes don't fit, I need a bigger size.",
+    "vi": "Đôi giày này không vừa, tôi cần cỡ lớn hơn."
+   }
+  ],
+  "memory": "Fit có hai cách: giữ nguyên fit - fit - fit (thường gặp ở Mỹ) hoặc thêm -ted thành fitted (phổ biến ở Anh).",
+  "tip": "Fit nói về kích cỡ vừa vặn, còn suit nói về hợp kiểu dáng, màu sắc. Fit in là hòa nhập với tập thể.",
+  "collocations": [
+   {
+    "en": "fit in",
+    "vi": "hòa nhập"
+   },
+   {
+    "en": "fit perfectly",
+    "vi": "vừa như in"
+   },
+   {
+    "en": "keep fit",
+    "vi": "giữ dáng"
+   },
+   {
+    "en": "fitted kitchen",
+    "vi": "bếp lắp sẵn"
+   }
+  ],
+  "mistake": {
+   "wrong": "This colour fits you very well.",
+   "right": "This colour suits you very well.",
+   "why": "Màu sắc, phong cách hợp với ai dùng suit; fit chỉ dùng cho kích cỡ."
+  }
+ },
+ "flee": {
+  "ipa": {
+   "base": "/fliː/",
+   "v2": "/fled/",
+   "v3": "/fled/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The robbers fled before the police arrived.",
+    "vi": "Bọn cướp đã bỏ chạy trước khi cảnh sát tới."
+   },
+   {
+    "form": "v3",
+    "en": "Thousands have fled their homes because of the flood.",
+    "vi": "Hàng nghìn người đã phải rời bỏ nhà cửa vì lũ."
+   },
+   {
+    "form": "base",
+    "en": "Animals flee when they sense danger.",
+    "vi": "Động vật bỏ chạy khi cảm thấy nguy hiểm."
+   }
+  ],
+  "memory": "Flee rút gọn thành fled giống feed - fed, bleed - bled; đừng nhầm với fly - flew - flown.",
+  "tip": "Flee có thể dùng có tân ngữ (flee the country) hoặc đi với from (flee from danger). Thường dùng trong tin tức, văn viết.",
+  "collocations": [
+   {
+    "en": "flee the country",
+    "vi": "trốn ra nước ngoài"
+   },
+   {
+    "en": "flee the scene",
+    "vi": "bỏ trốn khỏi hiện trường"
+   },
+   {
+    "en": "flee from danger",
+    "vi": "chạy trốn nguy hiểm"
+   }
+  ],
+  "mistake": {
+   "wrong": "The driver flew the scene after the crash.",
+   "right": "The driver fled the scene after the crash.",
+   "why": "Bỏ chạy là flee - fled; flew là quá khứ của fly (bay)."
+  }
+ },
+ "fling": {
+  "ipa": {
+   "base": "/flɪŋ/",
+   "v2": "/flʌŋ/",
+   "v3": "/flʌŋ/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "She flung her bag onto the bed and sighed.",
+    "vi": "Cô ấy quăng túi lên giường và thở dài."
+   },
+   {
+    "form": "v3",
+    "en": "The windows were flung open to let in fresh air.",
+    "vi": "Cửa sổ được mở toang để đón không khí trong lành."
+   },
+   {
+    "form": "base",
+    "en": "Don't fling your clothes on the floor.",
+    "vi": "Đừng quăng quần áo xuống sàn."
+   }
+  ],
+  "memory": "Fling vần với cling - clung, swing - swung: fling - flung - flung.",
+  "tip": "Fling mang sắc thái mạnh và vội hơn throw. Fling open là mở tung cửa; danh từ a fling còn chỉ mối tình ngắn ngủi.",
+  "collocations": [
+   {
+    "en": "fling open",
+    "vi": "mở tung"
+   },
+   {
+    "en": "fling your arms around",
+    "vi": "dang tay ôm chầm"
+   },
+   {
+    "en": "fling aside",
+    "vi": "quăng sang một bên"
+   }
+  ],
+  "mistake": {
+   "wrong": "He flinged the ball over the wall.",
+   "right": "He flung the ball over the wall.",
+   "why": "Fling là bất quy tắc, quá khứ là flung."
+  }
+ },
+ "fly": {
+  "ipa": {
+   "base": "/flaɪ/",
+   "v2": "/fluː/",
+   "v3": "/fləʊn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "We flew from Hanoi to Da Nang in an hour.",
+    "vi": "Chúng tôi bay từ Hà Nội vào Đà Nẵng mất một tiếng."
+   },
+   {
+    "form": "v3",
+    "en": "Have you ever flown business class?",
+    "vi": "Bạn đã bao giờ bay hạng thương gia chưa?"
+   },
+   {
+    "form": "base",
+    "en": "Time flies when you're having fun.",
+    "vi": "Thời gian trôi nhanh khi ta vui vẻ."
+   }
+  ],
+  "memory": "Fly theo khuôn -ew, -own giống know - knew - known: fly - flew - flown; ngôi ba số ít là flies.",
+  "tip": "Fly vừa là bay (chim, máy bay) vừa là đi máy bay hoặc lái máy bay. Fly a kite là thả diều.",
+  "collocations": [
+   {
+    "en": "fly a kite",
+    "vi": "thả diều"
+   },
+   {
+    "en": "time flies",
+    "vi": "thời gian trôi nhanh"
+   },
+   {
+    "en": "fly abroad",
+    "vi": "bay ra nước ngoài"
+   },
+   {
+    "en": "fly into a rage",
+    "vi": "nổi cơn thịnh nộ"
+   }
+  ],
+  "mistake": {
+   "wrong": "I have flew to Singapore twice.",
+   "right": "I have flown to Singapore twice.",
+   "why": "Sau have cần V3 flown; flew là V2."
+  }
+ },
+ "forbid": {
+  "ipa": {
+   "base": "/fəˈbɪd/",
+   "v2": "/fəˈbæd/, /fəˈbeɪd/",
+   "v3": "/fəˈbɪdn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Her parents forbade her to stay out late.",
+    "vi": "Bố mẹ cấm cô ấy đi chơi về khuya."
+   },
+   {
+    "form": "v3",
+    "en": "Smoking is forbidden inside the hospital.",
+    "vi": "Cấm hút thuốc bên trong bệnh viện."
+   },
+   {
+    "form": "base",
+    "en": "The rules forbid phones during the exam.",
+    "vi": "Quy định cấm dùng điện thoại trong giờ thi."
+   }
+  ],
+  "memory": "Forbid thêm -den ở V3 giống hide - hidden; V2 forbade đọc gần như /fəˈbæd/.",
+  "tip": "Cấu trúc forbid somebody to do something hoặc forbid somebody from doing something. God forbid nghĩa là lạy trời đừng xảy ra.",
+  "collocations": [
+   {
+    "en": "forbid someone to do",
+    "vi": "cấm ai làm gì"
+   },
+   {
+    "en": "strictly forbidden",
+    "vi": "nghiêm cấm"
+   },
+   {
+    "en": "God forbid",
+    "vi": "lạy trời đừng xảy ra"
+   },
+   {
+    "en": "forbidden fruit",
+    "vi": "trái cấm"
+   }
+  ],
+  "mistake": {
+   "wrong": "Taking photos is forbid here.",
+   "right": "Taking photos is forbidden here.",
+   "why": "Câu bị động cần V3 forbidden."
+  }
+ },
+ "forecast": {
+  "ipa": {
+   "base": "/ˈfɔːkɑːst/",
+   "v2": "/ˈfɔːkɑːst/",
+   "v3": "/ˈfɔːkɑːst/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Experts forecast slow growth for the next quarter.",
+    "vi": "Các chuyên gia dự báo tăng trưởng chậm trong quý tới."
+   },
+   {
+    "form": "v3",
+    "en": "Heavy rain has been forecast for the weekend.",
+    "vi": "Mưa lớn đã được dự báo vào cuối tuần."
+   },
+   {
+    "form": "base",
+    "en": "It's hard to forecast the weather in the mountains.",
+    "vi": "Thật khó dự báo thời tiết vùng núi."
+   }
+  ],
+  "memory": "Forecast chứa cast nên cũng giữ nguyên ba dạng như cast, broadcast.",
+  "tip": "Forecast vừa là động từ vừa là danh từ (weather forecast). Dạng forecasted đôi khi xuất hiện nhưng forecast phổ biến hơn.",
+  "collocations": [
+   {
+    "en": "weather forecast",
+    "vi": "dự báo thời tiết"
+   },
+   {
+    "en": "forecast growth",
+    "vi": "dự báo tăng trưởng"
+   },
+   {
+    "en": "sales forecast",
+    "vi": "dự báo doanh số"
+   }
+  ],
+  "mistake": {
+   "wrong": "Rain is forecasting for tomorrow.",
+   "right": "Rain is forecast for tomorrow.",
+   "why": "Mưa được dự báo là bị động: be + V3 forecast."
+  }
+ },
+ "forget": {
+  "ipa": {
+   "base": "/fəˈɡet/",
+   "v2": "/fəˈɡɒt/",
+   "v3": "/fəˈɡɒtn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I forgot my wallet at the coffee shop.",
+    "vi": "Tôi để quên ví ở quán cà phê."
+   },
+   {
+    "form": "v3",
+    "en": "Have you forgotten my birthday again?",
+    "vi": "Bạn lại quên sinh nhật mình rồi à?"
+   },
+   {
+    "form": "base",
+    "en": "Don't forget to lock the gate.",
+    "vi": "Đừng quên khóa cổng nhé."
+   }
+  ],
+  "memory": "Forget chứa get nên đổi e thành o: get - got - gotten giống forget - forgot - forgotten.",
+  "tip": "Forget to do là quên làm việc phải làm; forget doing là quên đã từng làm. Quên đồ ở đâu thì dùng leave something somewhere hay hơn forget.",
+  "collocations": [
+   {
+    "en": "forget to do",
+    "vi": "quên làm gì"
+   },
+   {
+    "en": "forget about it",
+    "vi": "bỏ qua đi"
+   },
+   {
+    "en": "never forget",
+    "vi": "không bao giờ quên"
+   },
+   {
+    "en": "completely forget",
+    "vi": "quên béng"
+   }
+  ],
+  "mistake": {
+   "wrong": "I forgot my umbrella at home.",
+   "right": "I left my umbrella at home.",
+   "why": "Khi nói rõ để quên ở đâu, cách chuẩn là leave something + nơi chốn; trong bài thi, forget đi với nơi chốn thường bị coi là chưa chuẩn."
+  }
+ },
+ "forgive": {
+  "ipa": {
+   "base": "/fəˈɡɪv/",
+   "v2": "/fəˈɡeɪv/",
+   "v3": "/fəˈɡɪvn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "She forgave him after a long talk.",
+    "vi": "Cô ấy tha thứ cho anh sau một cuộc nói chuyện dài."
+   },
+   {
+    "form": "v3",
+    "en": "You have been forgiven, don't worry.",
+    "vi": "Bạn đã được tha thứ rồi, đừng lo."
+   },
+   {
+    "form": "base",
+    "en": "Please forgive me for being late.",
+    "vi": "Xin thứ lỗi vì tôi đến muộn."
+   }
+  ],
+  "memory": "Forgive chứa give nên chia như give - gave - given: forgive - forgave - forgiven.",
+  "tip": "Cấu trúc forgive somebody for doing something. Forgive and forget là bỏ qua chuyện cũ.",
+  "collocations": [
+   {
+    "en": "forgive someone for",
+    "vi": "tha thứ cho ai vì"
+   },
+   {
+    "en": "forgive and forget",
+    "vi": "bỏ qua chuyện cũ"
+   },
+   {
+    "en": "never forgive yourself",
+    "vi": "không bao giờ tha thứ cho bản thân"
+   }
+  ],
+  "mistake": {
+   "wrong": "Forgive me to be rude.",
+   "right": "Forgive me for being rude.",
+   "why": "Forgive đi với for + V-ing, không dùng to V."
+  }
+ },
+ "freeze": {
+  "ipa": {
+   "base": "/friːz/",
+   "v2": "/frəʊz/",
+   "v3": "/ˈfrəʊzn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "My laptop froze in the middle of the presentation.",
+    "vi": "Laptop của tôi bị đơ giữa buổi thuyết trình."
+   },
+   {
+    "form": "v3",
+    "en": "The lake has frozen over.",
+    "vi": "Mặt hồ đã đóng băng hoàn toàn."
+   },
+   {
+    "form": "base",
+    "en": "Water freezes at zero degrees Celsius.",
+    "vi": "Nước đóng băng ở 0 độ C."
+   }
+  ],
+  "memory": "Freeze theo khuôn choose - chose - chosen: freeze - froze - frozen.",
+  "tip": "Frozen còn là tính từ: frozen food (đồ đông lạnh). Freeze! là lệnh đứng im; máy tính bị treo cũng dùng freeze.",
+  "collocations": [
+   {
+    "en": "frozen food",
+    "vi": "thực phẩm đông lạnh"
+   },
+   {
+    "en": "freeze to death",
+    "vi": "chết cóng"
+   },
+   {
+    "en": "freezing cold",
+    "vi": "lạnh cóng"
+   },
+   {
+    "en": "price freeze",
+    "vi": "đóng băng giá"
+   }
+  ],
+  "mistake": {
+   "wrong": "The screen freezed again.",
+   "right": "The screen froze again.",
+   "why": "Freeze là bất quy tắc, quá khứ là froze."
+  }
+ },
+ "get": {
+  "ipa": {
+   "base": "/ɡet/",
+   "v2": "/ɡɒt/",
+   "v3": "/ɡɒt/, /ˈɡɒtn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I got a message from my teacher this morning.",
+    "vi": "Sáng nay tôi nhận được tin nhắn của cô giáo."
+   },
+   {
+    "form": "v3",
+    "en": "It has got colder since last week.",
+    "vi": "Trời đã lạnh hơn kể từ tuần trước."
+   },
+   {
+    "form": "base",
+    "en": "What time do you get home?",
+    "vi": "Mấy giờ bạn về đến nhà?"
+   }
+  ],
+  "memory": "Get đổi e thành o: get - got - got; người Mỹ dùng V3 là gotten, người Anh dùng got.",
+  "tip": "Get rất đa nghĩa: get + tính từ là trở nên (get tired), get + nơi chốn là đến (get to school), get + danh từ là nhận hoặc lấy. Have got trong tiếng Anh Anh nghĩa là có.",
+  "collocations": [
+   {
+    "en": "get up",
+    "vi": "thức dậy"
+   },
+   {
+    "en": "get married",
+    "vi": "kết hôn"
+   },
+   {
+    "en": "get better",
+    "vi": "khá lên, khỏi bệnh"
+   },
+   {
+    "en": "get on well with",
+    "vi": "hòa hợp với"
+   }
+  ],
+  "mistake": {
+   "wrong": "I get to home at six.",
+   "right": "I get home at six.",
+   "why": "Trước home không dùng giới từ to: get home, go home."
+  }
+ },
+ "give": {
+  "ipa": {
+   "base": "/ɡɪv/",
+   "v2": "/ɡeɪv/",
+   "v3": "/ˈɡɪvn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Grandma gave each child a red envelope.",
+    "vi": "Bà lì xì cho mỗi đứa cháu một bao lì xì."
+   },
+   {
+    "form": "v3",
+    "en": "We have been given extra homework.",
+    "vi": "Chúng tôi được giao thêm bài tập về nhà."
+   },
+   {
+    "form": "base",
+    "en": "Give me a call when you arrive.",
+    "vi": "Gọi cho tôi khi bạn đến nơi nhé."
+   }
+  ],
+  "memory": "Give đổi i thành a ở V2 rồi thêm -n vào V1 ở V3: give - gave - given; forgive chia y hệt.",
+  "tip": "Give có hai cấu trúc: give somebody something hoặc give something to somebody. Give up là từ bỏ, give back là trả lại.",
+  "collocations": [
+   {
+    "en": "give up",
+    "vi": "từ bỏ"
+   },
+   {
+    "en": "give someone a hand",
+    "vi": "giúp ai một tay"
+   },
+   {
+    "en": "give birth to",
+    "vi": "sinh con"
+   },
+   {
+    "en": "give a speech",
+    "vi": "phát biểu"
+   }
+  ],
+  "mistake": {
+   "wrong": "He gave to me a book.",
+   "right": "He gave me a book.",
+   "why": "Khi người nhận đứng ngay sau give thì không dùng to; chỉ dùng to khi đồ vật đứng trước: gave a book to me."
+  }
+ },
+ "go": {
+  "ipa": {
+   "base": "/ɡəʊ/",
+   "v2": "/went/",
+   "v3": "/ɡɒn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "We went to Ha Long Bay last summer.",
+    "vi": "Hè năm ngoái chúng tôi đi Vịnh Hạ Long."
+   },
+   {
+    "form": "v3",
+    "en": "Dad has gone to the market, he'll be back soon.",
+    "vi": "Bố đi chợ rồi, lát nữa bố về."
+   },
+   {
+    "form": "base",
+    "en": "Let's go for a walk after dinner.",
+    "vi": "Ăn tối xong mình đi dạo nhé."
+   }
+  ],
+  "memory": "Go đổi hẳn sang từ khác ở V2: go - went - gone; ngôi ba số ít là goes. Chỉ cần nhớ went không liên quan gì đến go.",
+  "tip": "Has gone to là đã đi và chưa về, has been to là đã từng đến và đã về. Go + V-ing dùng cho hoạt động: go swimming, go shopping.",
+  "collocations": [
+   {
+    "en": "go shopping",
+    "vi": "đi mua sắm"
+   },
+   {
+    "en": "go home",
+    "vi": "về nhà"
+   },
+   {
+    "en": "go to bed",
+    "vi": "đi ngủ"
+   },
+   {
+    "en": "go on holiday",
+    "vi": "đi nghỉ"
+   }
+  ],
+  "mistake": {
+   "wrong": "Yesterday I goed to the cinema.",
+   "right": "Yesterday I went to the cinema.",
+   "why": "Go là bất quy tắc, quá khứ là went; không có dạng goed."
+  }
+ },
+ "grind": {
+  "ipa": {
+   "base": "/ɡraɪnd/",
+   "v2": "/ɡraʊnd/",
+   "v3": "/ɡraʊnd/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Dad ground fresh coffee beans for breakfast.",
+    "vi": "Bố xay hạt cà phê tươi cho bữa sáng."
+   },
+   {
+    "form": "v3",
+    "en": "The rice has been ground into fine flour.",
+    "vi": "Gạo đã được xay thành bột mịn."
+   },
+   {
+    "form": "base",
+    "en": "Grind the pepper just before serving.",
+    "vi": "Xay tiêu ngay trước khi dọn món."
+   }
+  ],
+  "memory": "Grind đổi -ind thành -ound như find - found, bind - bound: grind - ground.",
+  "tip": "Ground vừa là V2, V3 của grind vừa là danh từ mặt đất; ground beef là thịt bò xay. Grind your teeth là nghiến răng.",
+  "collocations": [
+   {
+    "en": "grind coffee",
+    "vi": "xay cà phê"
+   },
+   {
+    "en": "ground beef",
+    "vi": "thịt bò xay"
+   },
+   {
+    "en": "grind your teeth",
+    "vi": "nghiến răng"
+   },
+   {
+    "en": "grind to a halt",
+    "vi": "dần dần đình trệ"
+   }
+  ],
+  "mistake": {
+   "wrong": "She grinded the spices by hand.",
+   "right": "She ground the spices by hand.",
+   "why": "Grind là bất quy tắc, quá khứ là ground."
+  }
+ },
+ "grow": {
+  "ipa": {
+   "base": "/ɡrəʊ/",
+   "v2": "/ɡruː/",
+   "v3": "/ɡrəʊn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I grew up in a small village near Hue.",
+    "vi": "Tôi lớn lên ở một ngôi làng nhỏ gần Huế."
+   },
+   {
+    "form": "v3",
+    "en": "Online shopping has grown quickly in recent years.",
+    "vi": "Mua sắm trực tuyến đã tăng nhanh trong những năm gần đây."
+   },
+   {
+    "form": "base",
+    "en": "My mother grows herbs on the balcony.",
+    "vi": "Mẹ tôi trồng rau thơm ngoài ban công."
+   }
+  ],
+  "memory": "Grow chia giống know, blow, throw: -ow, -ew, -own thành grow - grew - grown.",
+  "tip": "Grow up là lớn lên (người), grow là mọc, phát triển hoặc trồng cây. Grow + tính từ nghĩa là dần trở nên: grow old.",
+  "collocations": [
+   {
+    "en": "grow up",
+    "vi": "lớn lên"
+   },
+   {
+    "en": "grow vegetables",
+    "vi": "trồng rau"
+   },
+   {
+    "en": "grow old",
+    "vi": "già đi"
+   },
+   {
+    "en": "grown-up",
+    "vi": "người lớn"
+   }
+  ],
+  "mistake": {
+   "wrong": "My son has grew a lot this year.",
+   "right": "My son has grown a lot this year.",
+   "why": "Sau has cần V3 grown; grew là V2."
+  }
+ },
+ "hang": {
+  "ipa": {
+   "base": "/hæŋ/",
+   "v2": "/hʌŋ/",
+   "v3": "/hʌŋ/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "We hung lanterns in the yard for Mid-Autumn.",
+    "vi": "Chúng tôi treo đèn lồng ngoài sân dịp Trung thu."
+   },
+   {
+    "form": "v3",
+    "en": "Her painting has been hung in the gallery.",
+    "vi": "Bức tranh của cô ấy đã được treo trong phòng triển lãm."
+   },
+   {
+    "form": "base",
+    "en": "Hang your coat behind the door.",
+    "vi": "Treo áo khoác sau cánh cửa nhé."
+   }
+  ],
+  "memory": "Hang đổi a thành u: hang - hung - hung, vần với swing - swung, sting - stung.",
+  "tip": "Khi nghĩa là treo cổ (xử tử) thì hang là động từ có quy tắc: hanged. Hang out là đi chơi, hang up là cúp máy.",
+  "collocations": [
+   {
+    "en": "hang out",
+    "vi": "đi chơi, tụ tập"
+   },
+   {
+    "en": "hang up",
+    "vi": "cúp máy"
+   },
+   {
+    "en": "hang on",
+    "vi": "chờ chút"
+   },
+   {
+    "en": "hang the washing",
+    "vi": "phơi quần áo"
+   }
+  ],
+  "mistake": {
+   "wrong": "She hanged the picture on the wall.",
+   "right": "She hung the picture on the wall.",
+   "why": "Treo đồ vật dùng hung; hanged chỉ dùng khi nói xử treo cổ."
+  }
+ },
+ "have": {
+  "ipa": {
+   "base": "/hæv/",
+   "v2": "/hæd/",
+   "v3": "/hæd/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "We had a great time at the beach.",
+    "vi": "Chúng tôi đã có khoảng thời gian tuyệt vời ở biển."
+   },
+   {
+    "form": "v3",
+    "en": "I have had this bike since I was ten.",
+    "vi": "Tôi có chiếc xe đạp này từ năm mười tuổi."
+   },
+   {
+    "form": "base",
+    "en": "Let's have lunch together tomorrow.",
+    "vi": "Mai mình ăn trưa cùng nhau nhé."
+   }
+  ],
+  "memory": "Have rút gọn thành had cho cả V2 và V3; ngôi thứ ba số ít hiện tại là has.",
+  "tip": "Have dùng cho bữa ăn, đồ uống (have breakfast, have a coffee) và trải nghiệm (have fun). Have to là phải; have something done là nhờ ai làm gì.",
+  "collocations": [
+   {
+    "en": "have breakfast",
+    "vi": "ăn sáng"
+   },
+   {
+    "en": "have a shower",
+    "vi": "tắm"
+   },
+   {
+    "en": "have fun",
+    "vi": "vui vẻ"
+   },
+   {
+    "en": "have to",
+    "vi": "phải"
+   }
+  ],
+  "mistake": {
+   "wrong": "She have two brothers.",
+   "right": "She has two brothers.",
+   "why": "Chủ ngữ ngôi ba số ít she, he, it dùng has."
+  }
+ },
+ "hear": {
+  "ipa": {
+   "base": "/hɪə(r)/",
+   "v2": "/hɜːd/",
+   "v3": "/hɜːd/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I heard a strange noise in the kitchen.",
+    "vi": "Tôi nghe thấy một tiếng động lạ trong bếp."
+   },
+   {
+    "form": "v3",
+    "en": "Have you heard the news about Lan?",
+    "vi": "Bạn đã nghe tin về Lan chưa?"
+   },
+   {
+    "form": "base",
+    "en": "Can you hear me at the back?",
+    "vi": "Các bạn ngồi cuối có nghe tôi nói không?"
+   }
+  ],
+  "memory": "Hear chỉ thêm d thành heard, nhưng cách đọc đổi từ /hɪə/ sang /hɜːd/.",
+  "tip": "Hear là nghe thấy một cách tự nhiên, listen to là chủ động lắng nghe. Hear from somebody là nhận được tin từ ai.",
+  "collocations": [
+   {
+    "en": "hear from someone",
+    "vi": "nhận tin từ ai"
+   },
+   {
+    "en": "hear about",
+    "vi": "nghe nói về"
+   },
+   {
+    "en": "hard of hearing",
+    "vi": "nặng tai"
+   },
+   {
+    "en": "hear a noise",
+    "vi": "nghe thấy tiếng động"
+   }
+  ],
+  "mistake": {
+   "wrong": "I am hearing music every evening.",
+   "right": "I listen to music every evening.",
+   "why": "Chủ động nghe nhạc dùng listen to; hear là nghe thấy và hiếm khi dùng ở thì tiếp diễn."
+  }
+ },
+ "hide": {
+  "ipa": {
+   "base": "/haɪd/",
+   "v2": "/hɪd/",
+   "v3": "/ˈhɪdn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The kids hid behind the curtains.",
+    "vi": "Bọn trẻ trốn sau rèm cửa."
+   },
+   {
+    "form": "v3",
+    "en": "Someone has hidden my charger.",
+    "vi": "Ai đó đã giấu cục sạc của tôi."
+   },
+   {
+    "form": "base",
+    "en": "Don't hide your feelings from me.",
+    "vi": "Đừng giấu cảm xúc với tôi."
+   }
+  ],
+  "memory": "Hide rút ngắn nguyên âm thành hid, rồi thêm -den thành hidden, giống bite - bit - bitten.",
+  "tip": "Hide something from somebody là giấu ai điều gì. Hide-and-seek là trò trốn tìm; hidden là tính từ ẩn giấu.",
+  "collocations": [
+   {
+    "en": "hide and seek",
+    "vi": "trốn tìm"
+   },
+   {
+    "en": "hide from",
+    "vi": "trốn khỏi, giấu ai"
+   },
+   {
+    "en": "hidden talent",
+    "vi": "tài năng tiềm ẩn"
+   },
+   {
+    "en": "nothing to hide",
+    "vi": "không có gì phải giấu"
+   }
+  ],
+  "mistake": {
+   "wrong": "He hided the money under the bed.",
+   "right": "He hid the money under the bed.",
+   "why": "Hide là bất quy tắc, quá khứ là hid."
+  }
+ },
+ "hit": {
+  "ipa": {
+   "base": "/hɪt/",
+   "v2": "/hɪt/",
+   "v3": "/hɪt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "A motorbike hit the lamp post last night.",
+    "vi": "Tối qua một chiếc xe máy đâm vào cột đèn."
+   },
+   {
+    "form": "v3",
+    "en": "The region has been hit by a strong typhoon.",
+    "vi": "Khu vực này đã bị một cơn bão mạnh tấn công."
+   },
+   {
+    "form": "base",
+    "en": "Hit the ball as hard as you can.",
+    "vi": "Đánh bóng mạnh hết sức có thể."
+   }
+  ],
+  "memory": "Hit ngắn, kết thúc bằng t nên ba dạng y nhau như cut, put, let; thêm -ing thì nhân đôi t: hitting.",
+  "tip": "Hit còn dùng cho thiên tai, khủng hoảng ập đến (be hit by). Hit it off là hợp nhau ngay từ đầu; a hit là bài hát ăn khách.",
+  "collocations": [
+   {
+    "en": "hit the road",
+    "vi": "lên đường"
+   },
+   {
+    "en": "hit it off",
+    "vi": "hợp nhau ngay"
+   },
+   {
+    "en": "be hit by",
+    "vi": "bị ảnh hưởng nặng bởi"
+   },
+   {
+    "en": "hit the headlines",
+    "vi": "lên trang nhất"
+   }
+  ],
+  "mistake": {
+   "wrong": "The car hitted a tree.",
+   "right": "The car hit a tree.",
+   "why": "Hit giữ nguyên ở quá khứ, không thêm -ed."
+  }
+ },
+ "hold": {
+  "ipa": {
+   "base": "/həʊld/",
+   "v2": "/held/",
+   "v3": "/held/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The school held a sports day last Friday.",
+    "vi": "Trường đã tổ chức ngày hội thể thao thứ Sáu tuần trước."
+   },
+   {
+    "form": "v3",
+    "en": "The meeting has been held online.",
+    "vi": "Cuộc họp đã được tổ chức trực tuyến."
+   },
+   {
+    "form": "base",
+    "en": "Hold my hand when we cross the street.",
+    "vi": "Nắm tay mẹ khi chúng ta qua đường nhé."
+   }
+  ],
+  "memory": "Hold đổi thành held cho cả V2 và V3; behold và withhold cũng chia như vậy.",
+  "tip": "Hold vừa là cầm, nắm vừa là tổ chức sự kiện (hold a meeting). Hold on hoặc hold the line là giữ máy chờ.",
+  "collocations": [
+   {
+    "en": "hold a meeting",
+    "vi": "tổ chức cuộc họp"
+   },
+   {
+    "en": "hold on",
+    "vi": "chờ một chút"
+   },
+   {
+    "en": "hold your breath",
+    "vi": "nín thở"
+   },
+   {
+    "en": "hold hands",
+    "vi": "nắm tay nhau"
+   }
+  ],
+  "mistake": {
+   "wrong": "The festival was holded in March.",
+   "right": "The festival was held in March.",
+   "why": "Hold là bất quy tắc, V3 là held."
+  }
+ },
+ "hurt": {
+  "ipa": {
+   "base": "/hɜːt/",
+   "v2": "/hɜːt/",
+   "v3": "/hɜːt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I hurt my back moving the fridge.",
+    "vi": "Tôi bị đau lưng khi khiêng tủ lạnh."
+   },
+   {
+    "form": "v3",
+    "en": "Nobody was hurt in the accident.",
+    "vi": "Không ai bị thương trong vụ tai nạn."
+   },
+   {
+    "form": "base",
+    "en": "My eyes hurt after hours on the computer.",
+    "vi": "Mắt tôi đau sau hàng giờ ngồi máy tính."
+   }
+  ],
+  "memory": "Hurt kết thúc bằng t và giữ nguyên ba dạng như cut, hit, burst.",
+  "tip": "Hurt vừa là làm đau ai (hurt someone), vừa là bị đau (my leg hurts). Hurt someone's feelings là làm tổn thương ai.",
+  "collocations": [
+   {
+    "en": "get hurt",
+    "vi": "bị thương"
+   },
+   {
+    "en": "hurt someone's feelings",
+    "vi": "làm ai tổn thương"
+   },
+   {
+    "en": "it won't hurt to",
+    "vi": "chẳng hại gì nếu"
+   },
+   {
+    "en": "badly hurt",
+    "vi": "bị thương nặng"
+   }
+  ],
+  "mistake": {
+   "wrong": "He hurted his leg playing football.",
+   "right": "He hurt his leg playing football.",
+   "why": "Hurt giữ nguyên ở quá khứ, không thêm -ed."
+  }
+ },
+ "keep": {
+  "ipa": {
+   "base": "/kiːp/",
+   "v2": "/kept/",
+   "v3": "/kept/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "She kept all the letters from her pen pal.",
+    "vi": "Cô ấy giữ lại tất cả thư của người bạn qua thư."
+   },
+   {
+    "form": "v3",
+    "en": "Thanks for having kept my secret.",
+    "vi": "Cảm ơn bạn đã giữ bí mật cho tôi."
+   },
+   {
+    "form": "base",
+    "en": "Keep calm and carry on.",
+    "vi": "Hãy bình tĩnh và tiếp tục."
+   }
+  ],
+  "memory": "Keep rút ngắn -eep thành -ept giống sleep - slept, sweep - swept.",
+  "tip": "Keep + V-ing nghĩa là cứ tiếp tục làm gì (keep walking). Keep + tân ngữ + tính từ là giữ cho ở trạng thái nào (keep the room clean).",
+  "collocations": [
+   {
+    "en": "keep a promise",
+    "vi": "giữ lời hứa"
+   },
+   {
+    "en": "keep in touch",
+    "vi": "giữ liên lạc"
+   },
+   {
+    "en": "keep an eye on",
+    "vi": "để mắt tới"
+   },
+   {
+    "en": "keep going",
+    "vi": "cứ tiếp tục"
+   }
+  ],
+  "mistake": {
+   "wrong": "Keep to study hard!",
+   "right": "Keep studying hard!",
+   "why": "Keep với nghĩa tiếp tục đi với V-ing, không đi với to V."
+  }
+ },
+ "kneel": {
+  "ipa": {
+   "base": "/niːl/",
+   "v2": "/nelt/, /niːld/",
+   "v3": "/nelt/, /niːld/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "He knelt down and asked her to marry him.",
+    "vi": "Anh ấy quỳ xuống và cầu hôn cô."
+   },
+   {
+    "form": "v3",
+    "en": "The gardener has knelt there all morning pulling weeds.",
+    "vi": "Người làm vườn đã quỳ ở đó cả buổi sáng nhổ cỏ."
+   },
+   {
+    "form": "base",
+    "en": "Kneel on this mat so your knees don't hurt.",
+    "vi": "Quỳ lên tấm thảm này để khỏi đau gối."
+   }
+  ],
+  "memory": "Kneel thêm t và rút ngắn nguyên âm như feel - felt: kneel - knelt; chữ k đầu luôn câm.",
+  "tip": "Kneel down là quỳ xuống; người Mỹ cũng dùng kneeled. Nhớ chữ k không đọc: /niːl/.",
+  "collocations": [
+   {
+    "en": "kneel down",
+    "vi": "quỳ xuống"
+   },
+   {
+    "en": "kneel in prayer",
+    "vi": "quỳ cầu nguyện"
+   },
+   {
+    "en": "kneel beside",
+    "vi": "quỳ bên cạnh"
+   }
+  ],
+  "mistake": {
+   "wrong": "Yesterday she kneel down and prayed.",
+   "right": "Yesterday she knelt down and prayed.",
+   "why": "Câu ở quá khứ cần V2 knelt (Anh) hoặc kneeled (Mỹ), không để nguyên mẫu kneel."
+  }
+ },
+ "know": {
+  "ipa": {
+   "base": "/nəʊ/",
+   "v2": "/njuː/",
+   "v3": "/nəʊn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I knew the answer but forgot to say it.",
+    "vi": "Tôi biết đáp án nhưng quên nói ra."
+   },
+   {
+    "form": "v3",
+    "en": "We have known each other since primary school.",
+    "vi": "Chúng tôi quen nhau từ hồi tiểu học."
+   },
+   {
+    "form": "base",
+    "en": "Do you know where the post office is?",
+    "vi": "Bạn có biết bưu điện ở đâu không?"
+   }
+  ],
+  "memory": "Know chia như grow, blow: know - knew - known; chữ k đầu luôn câm.",
+  "tip": "Know là động từ chỉ trạng thái, không dùng ở thì tiếp diễn. Get to know somebody là làm quen dần với ai; be known for là nổi tiếng vì.",
+  "collocations": [
+   {
+    "en": "get to know",
+    "vi": "làm quen"
+   },
+   {
+    "en": "be known for",
+    "vi": "nổi tiếng vì"
+   },
+   {
+    "en": "as far as I know",
+    "vi": "theo tôi được biết"
+   },
+   {
+    "en": "know by heart",
+    "vi": "thuộc lòng"
+   }
+  ],
+  "mistake": {
+   "wrong": "I am knowing him for five years.",
+   "right": "I have known him for five years.",
+   "why": "Know không dùng tiếp diễn; trạng thái kéo dài đến nay dùng hiện tại hoàn thành."
+  }
+ },
+ "lay": {
+  "ipa": {
+   "base": "/leɪ/",
+   "v2": "/leɪd/",
+   "v3": "/leɪd/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Mum laid the baby gently in the cot.",
+    "vi": "Mẹ nhẹ nhàng đặt em bé vào nôi."
+   },
+   {
+    "form": "v3",
+    "en": "Our hens have laid ten eggs this week.",
+    "vi": "Tuần này gà nhà tôi đã đẻ mười quả trứng."
+   },
+   {
+    "form": "base",
+    "en": "Can you lay the table for dinner?",
+    "vi": "Con dọn bàn ăn tối được không?"
+   }
+  ],
+  "memory": "Lay đổi y thành i rồi thêm d: lay - laid, giống pay - paid, say - said.",
+  "tip": "Lay luôn có tân ngữ (đặt cái gì xuống), còn lie (nằm) thì không. Dễ nhầm vì lay cũng là V2 của lie.",
+  "collocations": [
+   {
+    "en": "lay the table",
+    "vi": "bày bàn ăn"
+   },
+   {
+    "en": "lay eggs",
+    "vi": "đẻ trứng"
+   },
+   {
+    "en": "lay off",
+    "vi": "cho nghỉ việc"
+   },
+   {
+    "en": "lay the foundation",
+    "vi": "đặt nền móng"
+   }
+  ],
+  "mistake": {
+   "wrong": "I layed my bag on the chair.",
+   "right": "I laid my bag on the chair.",
+   "why": "Quá khứ của lay viết là laid, không phải layed."
+  }
+ },
+ "lead": {
+  "ipa": {
+   "base": "/liːd/",
+   "v2": "/led/",
+   "v3": "/led/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "A local guide led us through the cave.",
+    "vi": "Một hướng dẫn viên địa phương dẫn chúng tôi qua hang động."
+   },
+   {
+    "form": "v3",
+    "en": "Her hard work has led to a promotion.",
+    "vi": "Sự chăm chỉ của cô ấy đã đưa đến việc được thăng chức."
+   },
+   {
+    "form": "base",
+    "en": "This road leads to the beach.",
+    "vi": "Con đường này dẫn ra bãi biển."
+   }
+  ],
+  "memory": "Lead rút gọn thành led giống feed - fed, bleed - bled; mislead cũng chia như vậy.",
+  "tip": "Lead to nghĩa là dẫn đến kết quả gì. Đừng nhầm led (V2) với lead đọc /led/ nghĩa là chì.",
+  "collocations": [
+   {
+    "en": "lead to",
+    "vi": "dẫn đến"
+   },
+   {
+    "en": "lead a team",
+    "vi": "dẫn dắt một nhóm"
+   },
+   {
+    "en": "lead a healthy life",
+    "vi": "sống lành mạnh"
+   },
+   {
+    "en": "take the lead",
+    "vi": "dẫn đầu"
+   }
+  ],
+  "mistake": {
+   "wrong": "Too much stress leaded to his illness.",
+   "right": "Too much stress led to his illness.",
+   "why": "Lead là bất quy tắc, quá khứ là led."
+  }
+ },
+ "lean": {
+  "ipa": {
+   "base": "/liːn/",
+   "v2": "/liːnd/, /lent/",
+   "v3": "/liːnd/, /lent/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "He leaned against the wall, waiting for the bus.",
+    "vi": "Anh ấy dựa vào tường đợi xe buýt."
+   },
+   {
+    "form": "v3",
+    "en": "The old tree has leant towards the river for years.",
+    "vi": "Cây cổ thụ đã nghiêng về phía sông từ nhiều năm nay."
+   },
+   {
+    "form": "base",
+    "en": "Don't lean out of the train window.",
+    "vi": "Đừng nhoài người ra cửa sổ tàu."
+   }
+  ],
+  "memory": "Lean có hai dạng như learn, dream: leaned (Mỹ, phổ biến) hoặc leant /lent/ (Anh).",
+  "tip": "Lean against hoặc lean on là dựa vào; lean on somebody còn có nghĩa bóng là nhờ cậy ai. Lean forward là nghiêng người về phía trước.",
+  "collocations": [
+   {
+    "en": "lean against the wall",
+    "vi": "dựa vào tường"
+   },
+   {
+    "en": "lean on someone",
+    "vi": "dựa dẫm, nhờ cậy ai"
+   },
+   {
+    "en": "lean forward",
+    "vi": "chồm người về phía trước"
+   },
+   {
+    "en": "lean out",
+    "vi": "nhoài người ra"
+   }
+  ],
+  "mistake": {
+   "wrong": "She leant to the door.",
+   "right": "She leant against the door.",
+   "why": "Dựa vào vật gì dùng lean against hoặc lean on, không dùng to."
+  }
+ },
+ "leap": {
+  "ipa": {
+   "base": "/liːp/",
+   "v2": "/liːpt/, /lept/",
+   "v3": "/liːpt/, /lept/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The cat leapt onto the kitchen counter.",
+    "vi": "Con mèo phóc lên mặt bếp."
+   },
+   {
+    "form": "v3",
+    "en": "Sales have leaped by 30% this year.",
+    "vi": "Doanh số đã tăng vọt 30% trong năm nay."
+   },
+   {
+    "form": "base",
+    "en": "Look before you leap.",
+    "vi": "Suy nghĩ kỹ trước khi hành động."
+   }
+  ],
+  "memory": "Leap có hai dạng: leaped hoặc leapt /lept/, rút ngắn nguyên âm như sleep - slept.",
+  "tip": "Leap mạnh và xa hơn jump, hay dùng trong văn viết và nghĩa bóng là tăng vọt. Leap year là năm nhuận.",
+  "collocations": [
+   {
+    "en": "leap year",
+    "vi": "năm nhuận"
+   },
+   {
+    "en": "leap at the chance",
+    "vi": "chớp ngay cơ hội"
+   },
+   {
+    "en": "a leap of faith",
+    "vi": "bước đi liều lĩnh dựa vào niềm tin"
+   },
+   {
+    "en": "by leaps and bounds",
+    "vi": "tiến bộ vượt bậc"
+   }
+  ],
+  "mistake": {
+   "wrong": "My English improved by leap and bound.",
+   "right": "My English improved by leaps and bounds.",
+   "why": "Thành ngữ cố định dùng số nhiều: by leaps and bounds."
+  }
+ },
+ "learn": {
+  "ipa": {
+   "base": "/lɜːn/",
+   "v2": "/lɜːnd/, /lɜːnt/",
+   "v3": "/lɜːnd/, /lɜːnt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I learned to swim when I was seven.",
+    "vi": "Tôi học bơi từ năm bảy tuổi."
+   },
+   {
+    "form": "v3",
+    "en": "I have learnt a lot from this job.",
+    "vi": "Tôi đã học được rất nhiều từ công việc này."
+   },
+   {
+    "form": "base",
+    "en": "Learn five new words every day.",
+    "vi": "Mỗi ngày hãy học năm từ mới."
+   }
+  ],
+  "memory": "Learn có hai dạng như burn, dream: learned (Mỹ) hoặc learnt (Anh), cả hai đều đúng.",
+  "tip": "Learn to do something là học cách làm gì; learn about là tìm hiểu về; learn from là rút kinh nghiệm từ. Khi learned là tính từ nghĩa là uyên bác thì đọc /ˈlɜːnɪd/.",
+  "collocations": [
+   {
+    "en": "learn by heart",
+    "vi": "học thuộc lòng"
+   },
+   {
+    "en": "learn from mistakes",
+    "vi": "rút kinh nghiệm từ sai lầm"
+   },
+   {
+    "en": "learn a lesson",
+    "vi": "nhận được bài học"
+   },
+   {
+    "en": "learn the hard way",
+    "vi": "học được qua trải nghiệm đắng cay"
+   }
+  ],
+  "mistake": {
+   "wrong": "My teacher learned me English.",
+   "right": "My teacher taught me English.",
+   "why": "Người dạy dùng teach - taught; learn là việc của người học."
+  }
+ },
+ "leave": {
+  "ipa": {
+   "base": "/liːv/",
+   "v2": "/left/",
+   "v3": "/left/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The train left Saigon at eight o'clock.",
+    "vi": "Tàu rời Sài Gòn lúc tám giờ."
+   },
+   {
+    "form": "v3",
+    "en": "I've left my glasses on the bus.",
+    "vi": "Tôi để quên kính trên xe buýt rồi."
+   },
+   {
+    "form": "base",
+    "en": "Leave the light on, please.",
+    "vi": "Làm ơn cứ để đèn sáng."
+   }
+  ],
+  "memory": "Leave đổi v thành f và thêm t: leave - left - left, cùng chữ với left (bên trái) nên dễ nhớ.",
+  "tip": "Leave + nơi chốn là rời khỏi (không cần from): leave home. Leave for + nơi đến là lên đường đi đâu. Leave something + nơi chốn là để quên ở đâu.",
+  "collocations": [
+   {
+    "en": "leave home",
+    "vi": "rời nhà"
+   },
+   {
+    "en": "leave for",
+    "vi": "khởi hành đi"
+   },
+   {
+    "en": "leave a message",
+    "vi": "để lại lời nhắn"
+   },
+   {
+    "en": "leave someone alone",
+    "vi": "để ai yên"
+   }
+  ],
+  "mistake": {
+   "wrong": "She leaved the office early.",
+   "right": "She left the office early.",
+   "why": "Leave là bất quy tắc, quá khứ là left."
+  }
+ },
+ "lend": {
+  "ipa": {
+   "base": "/lend/",
+   "v2": "/lent/",
+   "v3": "/lent/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Thu lent me her notes before the exam.",
+    "vi": "Thu cho tôi mượn vở ghi trước kỳ thi."
+   },
+   {
+    "form": "v3",
+    "en": "The bank has lent them money to open a café.",
+    "vi": "Ngân hàng đã cho họ vay tiền để mở quán cà phê."
+   },
+   {
+    "form": "base",
+    "en": "Could you lend me a pen?",
+    "vi": "Bạn cho mình mượn cây bút được không?"
+   }
+  ],
+  "memory": "Lend đổi d thành t giống send - sent, spend - spent, bend - bent.",
+  "tip": "Lend là cho mượn (đưa đi), borrow là mượn (nhận về): lend somebody something, borrow something from somebody.",
+  "collocations": [
+   {
+    "en": "lend a hand",
+    "vi": "giúp một tay"
+   },
+   {
+    "en": "lend money to",
+    "vi": "cho vay tiền"
+   },
+   {
+    "en": "lend an ear",
+    "vi": "lắng nghe"
+   }
+  ],
+  "mistake": {
+   "wrong": "Can I lend your bike?",
+   "right": "Can I borrow your bike?",
+   "why": "Người đi mượn dùng borrow; lend là người cho mượn."
+  }
+ },
+ "let": {
+  "ipa": {
+   "base": "/let/",
+   "v2": "/let/",
+   "v3": "/let/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Dad let me stay up late on New Year's Eve.",
+    "vi": "Bố cho tôi thức khuya đêm Giao thừa."
+   },
+   {
+    "form": "v3",
+    "en": "The flat has been let to a young couple.",
+    "vi": "Căn hộ đã được cho một cặp vợ chồng trẻ thuê."
+   },
+   {
+    "form": "base",
+    "en": "Let me help you with that bag.",
+    "vi": "Để tôi xách giúp bạn cái túi."
+   }
+  ],
+  "memory": "Let ngắn, kết thúc bằng t nên giữ nguyên ba dạng như set, bet; thêm -ing nhân đôi t: letting.",
+  "tip": "Let somebody do something: sau tân ngữ dùng động từ nguyên mẫu không to. Let's là lời rủ cùng làm; let down là làm ai thất vọng.",
+  "collocations": [
+   {
+    "en": "let someone know",
+    "vi": "báo cho ai biết"
+   },
+   {
+    "en": "let go of",
+    "vi": "buông bỏ"
+   },
+   {
+    "en": "let someone down",
+    "vi": "làm ai thất vọng"
+   },
+   {
+    "en": "let alone",
+    "vi": "huống chi là"
+   }
+  ],
+  "mistake": {
+   "wrong": "My mum let me to go out.",
+   "right": "My mum let me go out.",
+   "why": "Sau let + tân ngữ dùng động từ nguyên mẫu không có to."
+  }
+ },
+ "lie": {
+  "ipa": {
+   "base": "/laɪ/",
+   "v2": "/leɪ/",
+   "v3": "/leɪn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I lay in bed all morning with a headache.",
+    "vi": "Tôi nằm trên giường cả sáng vì đau đầu."
+   },
+   {
+    "form": "v3",
+    "en": "The letter had lain unopened for weeks.",
+    "vi": "Lá thư đã nằm đó chưa mở suốt mấy tuần."
+   },
+   {
+    "form": "base",
+    "en": "Lie down and rest for a while.",
+    "vi": "Nằm xuống nghỉ một lát đi."
+   }
+  ],
+  "memory": "Lie (nằm) chia lie - lay - lain; dạng -ing đổi ie thành y: lying.",
+  "tip": "Lie với nghĩa nói dối là động từ có quy tắc: lie - lied - lied. Lie (nằm) không có tân ngữ; đặt vật gì xuống thì dùng lay.",
+  "collocations": [
+   {
+    "en": "lie down",
+    "vi": "nằm xuống"
+   },
+   {
+    "en": "lie in bed",
+    "vi": "nằm trên giường"
+   },
+   {
+    "en": "lie on the beach",
+    "vi": "nằm phơi nắng trên bãi biển"
+   },
+   {
+    "en": "lie ahead",
+    "vi": "ở phía trước, sắp tới"
+   }
+  ],
+  "mistake": {
+   "wrong": "Yesterday I laid on the sofa all afternoon.",
+   "right": "Yesterday I lay on the sofa all afternoon.",
+   "why": "Quá khứ của lie (nằm) là lay; laid là quá khứ của lay (đặt)."
+  }
+ },
+ "light": {
+  "ipa": {
+   "base": "/laɪt/",
+   "v2": "/lɪt/",
+   "v3": "/lɪt/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "We lit incense on the family altar at Tet.",
+    "vi": "Chúng tôi thắp hương trên bàn thờ dịp Tết."
+   },
+   {
+    "form": "v3",
+    "en": "The streets are lit with colourful lanterns.",
+    "vi": "Phố phường được thắp sáng bằng đèn lồng rực rỡ."
+   },
+   {
+    "form": "base",
+    "en": "Light the candles before the guests arrive.",
+    "vi": "Thắp nến trước khi khách đến nhé."
+   }
+  ],
+  "memory": "Light rút gọn thành lit, giống bite - bit (bỏ âm ai thành i ngắn).",
+  "tip": "Lighted cũng đúng nhưng ít dùng hơn lit, thường gặp khi đứng trước danh từ (a lighted candle). Light up là bừng sáng.",
+  "collocations": [
+   {
+    "en": "light a fire",
+    "vi": "nhóm lửa"
+   },
+   {
+    "en": "light up",
+    "vi": "bừng sáng"
+   },
+   {
+    "en": "well lit",
+    "vi": "đủ ánh sáng"
+   },
+   {
+    "en": "light a candle",
+    "vi": "thắp nến"
+   }
+  ],
+  "mistake": {
+   "wrong": "He lighten the stove to cook rice.",
+   "right": "He lit the stove to cook rice.",
+   "why": "Quá khứ của light là lit; lighten là động từ khác nghĩa là làm nhẹ đi hoặc làm sáng hơn."
+  }
+ },
+ "lose": {
+  "ipa": {
+   "base": "/luːz/",
+   "v2": "/lɒst/",
+   "v3": "/lɒst/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Our team lost the final on penalties.",
+    "vi": "Đội chúng tôi thua trận chung kết trên chấm phạt đền."
+   },
+   {
+    "form": "v3",
+    "en": "I've lost my phone somewhere in the mall.",
+    "vi": "Tôi đánh rơi điện thoại đâu đó trong trung tâm thương mại."
+   },
+   {
+    "form": "base",
+    "en": "Don't lose hope.",
+    "vi": "Đừng mất hy vọng."
+   }
+  ],
+  "memory": "Lose bỏ e thêm t thành lost cho cả V2 và V3; nhớ lose một chữ o, khác loose (lỏng).",
+  "tip": "Lose weight là giảm cân, get lost là bị lạc. Lose dùng với trận đấu (lose a match), còn bị ai đánh bại thì dùng be beaten by.",
+  "collocations": [
+   {
+    "en": "lose weight",
+    "vi": "giảm cân"
+   },
+   {
+    "en": "get lost",
+    "vi": "bị lạc"
+   },
+   {
+    "en": "lose your temper",
+    "vi": "nổi nóng"
+   },
+   {
+    "en": "lose touch",
+    "vi": "mất liên lạc"
+   }
+  ],
+  "mistake": {
+   "wrong": "Don't loose your ticket.",
+   "right": "Don't lose your ticket.",
+   "why": "Đánh mất là lose (một chữ o); loose là tính từ nghĩa là lỏng."
+  }
+ },
+ "make": {
+  "ipa": {
+   "base": "/meɪk/",
+   "v2": "/meɪd/",
+   "v3": "/meɪd/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Grandma made banh chung for the whole family.",
+    "vi": "Bà gói bánh chưng cho cả nhà."
+   },
+   {
+    "form": "v3",
+    "en": "This table is made of solid wood.",
+    "vi": "Cái bàn này làm bằng gỗ nguyên khối."
+   },
+   {
+    "form": "base",
+    "en": "Funny films always make me laugh.",
+    "vi": "Phim hài lúc nào cũng làm tôi cười."
+   }
+  ],
+  "memory": "Make đổi k thành d: make - made - made, vần với các từ có âm /eɪ/.",
+  "tip": "Make somebody do something (không có to) nghĩa là khiến ai làm gì. Made of là làm bằng chất liệu nhìn thấy được, made from là làm từ nguyên liệu đã biến đổi.",
+  "collocations": [
+   {
+    "en": "make a decision",
+    "vi": "đưa ra quyết định"
+   },
+   {
+    "en": "make friends",
+    "vi": "kết bạn"
+   },
+   {
+    "en": "make money",
+    "vi": "kiếm tiền"
+   },
+   {
+    "en": "make a mistake",
+    "vi": "mắc lỗi"
+   }
+  ],
+  "mistake": {
+   "wrong": "The movie made me to cry.",
+   "right": "The movie made me cry.",
+   "why": "Make + tân ngữ + động từ nguyên mẫu không có to."
+  }
+ },
+ "mean": {
+  "ipa": {
+   "base": "/miːn/",
+   "v2": "/ment/",
+   "v3": "/ment/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Sorry, I meant Tuesday, not Thursday.",
+    "vi": "Xin lỗi, ý tôi là thứ Ba chứ không phải thứ Năm."
+   },
+   {
+    "form": "v3",
+    "en": "I've always meant to learn the guitar.",
+    "vi": "Tôi vẫn luôn định học đàn guitar."
+   },
+   {
+    "form": "base",
+    "en": "What does this word mean?",
+    "vi": "Từ này có nghĩa là gì?"
+   }
+  ],
+  "memory": "Mean thêm t và đọc ngắn lại /ment/, giống deal - dealt, dream - dreamt.",
+  "tip": "Mean to do là có ý định làm gì; mean doing là đồng nghĩa với việc phải làm gì. Mean còn là tính từ nghĩa là xấu tính, keo kiệt.",
+  "collocations": [
+   {
+    "en": "mean to do",
+    "vi": "định làm gì"
+   },
+   {
+    "en": "I mean",
+    "vi": "ý tôi là"
+   },
+   {
+    "en": "mean a lot to",
+    "vi": "có ý nghĩa lớn với"
+   },
+   {
+    "en": "be meant to",
+    "vi": "được cho là phải"
+   }
+  ],
+  "mistake": {
+   "wrong": "What means this word?",
+   "right": "What does this word mean?",
+   "why": "Câu hỏi với mean cần trợ động từ does, và mean đứng cuối câu."
+  }
+ },
+ "meet": {
+  "ipa": {
+   "base": "/miːt/",
+   "v2": "/met/",
+   "v3": "/met/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I met my best friend at a summer camp.",
+    "vi": "Tôi gặp người bạn thân nhất ở một trại hè."
+   },
+   {
+    "form": "v3",
+    "en": "Have we met before?",
+    "vi": "Chúng ta đã gặp nhau trước đây chưa?"
+   },
+   {
+    "form": "base",
+    "en": "Let's meet at the coffee shop at three.",
+    "vi": "Ba giờ mình gặp nhau ở quán cà phê nhé."
+   }
+  ],
+  "memory": "Meet bỏ một chữ e thành met giống feed - fed: meet - met - met.",
+  "tip": "Meet là gặp lần đầu hoặc hẹn gặp; tình cờ gặp thì dùng run into hoặc bump into. Meet a deadline là kịp hạn chót.",
+  "collocations": [
+   {
+    "en": "meet a deadline",
+    "vi": "kịp hạn chót"
+   },
+   {
+    "en": "meet the needs",
+    "vi": "đáp ứng nhu cầu"
+   },
+   {
+    "en": "nice to meet you",
+    "vi": "rất vui được gặp bạn"
+   },
+   {
+    "en": "meet up with",
+    "vi": "gặp gỡ, hẹn gặp"
+   }
+  ],
+  "mistake": {
+   "wrong": "I meeted her at the party.",
+   "right": "I met her at the party.",
+   "why": "Meet là bất quy tắc, quá khứ là met."
+  }
+ },
+ "mislead": {
+  "ipa": {
+   "base": "/ˌmɪsˈliːd/",
+   "v2": "/ˌmɪsˈled/",
+   "v3": "/ˌmɪsˈled/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "The advert misled customers about the price.",
+    "vi": "Quảng cáo đã khiến khách hàng hiểu sai về giá."
+   },
+   {
+    "form": "v3",
+    "en": "Many voters have been misled by fake news.",
+    "vi": "Nhiều cử tri đã bị tin giả đánh lừa."
+   },
+   {
+    "form": "base",
+    "en": "Statistics can mislead if you read them carelessly.",
+    "vi": "Số liệu thống kê có thể gây hiểu lầm nếu đọc cẩu thả."
+   }
+  ],
+  "memory": "Mislead là mis + lead nên chia theo lead - led - led thành mislead - misled - misled.",
+  "tip": "Tính từ misleading nghĩa là gây hiểu lầm (misleading information). Mislead somebody into doing something là lừa ai làm gì.",
+  "collocations": [
+   {
+    "en": "misleading information",
+    "vi": "thông tin gây hiểu lầm"
+   },
+   {
+    "en": "deliberately mislead",
+    "vi": "cố tình đánh lừa"
+   },
+   {
+    "en": "mislead the public",
+    "vi": "đánh lừa dư luận"
+   }
+  ],
+  "mistake": {
+   "wrong": "The title is very misled.",
+   "right": "The title is very misleading.",
+   "why": "Muốn nói cái gì gây hiểu lầm dùng tính từ đuôi -ing misleading; misled chỉ người bị đánh lừa."
+  }
+ },
+ "mistake": {
+  "ipa": {
+   "base": "/mɪˈsteɪk/",
+   "v2": "/mɪˈstʊk/",
+   "v3": "/mɪˈsteɪkən/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "I mistook her for her twin sister.",
+    "vi": "Tôi nhầm cô ấy với chị em sinh đôi của cô."
+   },
+   {
+    "form": "v3",
+    "en": "If I'm not mistaken, the shop opens at nine.",
+    "vi": "Nếu tôi không nhầm thì cửa hàng mở lúc chín giờ."
+   },
+   {
+    "form": "base",
+    "en": "You can't mistake his loud laugh.",
+    "vi": "Không thể nhầm tiếng cười to của anh ấy được."
+   }
+  ],
+  "memory": "Mistake chứa take nên chia như take - took - taken: mistake - mistook - mistaken.",
+  "tip": "Mistake A for B là nhầm A thành B. Be mistaken nghĩa là hiểu sai, nhầm lẫn; mistake còn là danh từ: make a mistake.",
+  "collocations": [
+   {
+    "en": "mistake A for B",
+    "vi": "nhầm A với B"
+   },
+   {
+    "en": "be mistaken",
+    "vi": "bị nhầm, hiểu sai"
+   },
+   {
+    "en": "if I'm not mistaken",
+    "vi": "nếu tôi không nhầm"
+   },
+   {
+    "en": "by mistake",
+    "vi": "do nhầm lẫn"
+   }
+  ],
+  "mistake": {
+   "wrong": "I mistaked him with his brother.",
+   "right": "I mistook him for his brother.",
+   "why": "Quá khứ của mistake là mistook, và cấu trúc đúng là mistake A for B."
+  }
+ },
+ "misunderstand": {
+  "ipa": {
+   "base": "/ˌmɪsʌndəˈstænd/",
+   "v2": "/ˌmɪsʌndəˈstʊd/",
+   "v3": "/ˌmɪsʌndəˈstʊd/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "Sorry, I misunderstood your question.",
+    "vi": "Xin lỗi, tôi đã hiểu sai câu hỏi của bạn."
+   },
+   {
+    "form": "v3",
+    "en": "His joke has been misunderstood by many people.",
+    "vi": "Câu đùa của anh ấy đã bị nhiều người hiểu lầm."
+   },
+   {
+    "form": "base",
+    "en": "Please don't misunderstand me, I'm just worried.",
+    "vi": "Đừng hiểu lầm tôi, tôi chỉ lo thôi."
+   }
+  ],
+  "memory": "Misunderstand là mis + understand, chia theo stand - stood - stood: misunderstand - misunderstood.",
+  "tip": "Danh từ misunderstanding nghĩa là sự hiểu lầm: there's been a misunderstanding. Misunderstood cũng dùng như tính từ: cảm thấy bị hiểu lầm.",
+  "collocations": [
+   {
+    "en": "a misunderstanding",
+    "vi": "một sự hiểu lầm"
+   },
+   {
+    "en": "completely misunderstand",
+    "vi": "hiểu sai hoàn toàn"
+   },
+   {
+    "en": "feel misunderstood",
+    "vi": "cảm thấy bị hiểu lầm"
+   }
+  ],
+  "mistake": {
+   "wrong": "I think you misunderstanded me.",
+   "right": "I think you misunderstood me.",
+   "why": "Misunderstand chia theo understand, quá khứ là misunderstood."
+  }
+ },
+ "outgrow": {
+  "ipa": {
+   "base": "/ˌaʊtˈɡrəʊ/",
+   "v2": "/ˌaʊtˈɡruː/",
+   "v3": "/ˌaʊtˈɡrəʊn/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "My son outgrew his school uniform in one year.",
+    "vi": "Con trai tôi lớn quá, mặc không vừa đồng phục chỉ sau một năm."
+   },
+   {
+    "form": "v3",
+    "en": "She has outgrown her fear of the dark.",
+    "vi": "Cô bé đã lớn và hết sợ bóng tối."
+   },
+   {
+    "form": "base",
+    "en": "Kids outgrow their shoes very quickly.",
+    "vi": "Trẻ con lớn nhanh nên giày chật rất nhanh."
+   }
+  ],
+  "memory": "Outgrow là out + grow nên chia như grow - grew - grown: outgrow - outgrew - outgrown.",
+  "tip": "Outgrow dùng khi lớn quá không còn vừa quần áo, hoặc trưởng thành nên bỏ được thói quen, sở thích cũ. Công ty cũng có thể outgrow văn phòng khi phát triển quá lớn.",
+  "collocations": [
+   {
+    "en": "outgrow clothes",
+    "vi": "lớn không còn vừa quần áo"
+   },
+   {
+    "en": "outgrow a habit",
+    "vi": "lớn lên bỏ được thói quen"
+   },
+   {
+    "en": "outgrow the office",
+    "vi": "phát triển vượt quy mô văn phòng"
+   }
+  ],
+  "mistake": {
+   "wrong": "He has outgrew his bike.",
+   "right": "He has outgrown his bike.",
+   "why": "Sau has cần V3 outgrown; outgrew là V2."
+  }
+ },
+ "overcome": {
+  "ipa": {
+   "base": "/ˌəʊvəˈkʌm/",
+   "v2": "/ˌəʊvəˈkeɪm/",
+   "v3": "/ˌəʊvəˈkʌm/"
+  },
+  "examples": [
+   {
+    "form": "v2",
+    "en": "She overcame her shyness and sang on stage.",
+    "vi": "Cô ấy vượt qua sự nhút nhát và lên sân khấu hát."
+   },
+   {
+    "form": "v3",
+    "en": "The team has overcome many difficulties this season.",
+    "vi": "Đội đã vượt qua nhiều khó khăn trong mùa giải này."
+   },
+   {
+    "form": "base",
+    "en": "Practice helps you overcome the fear of speaking English.",
+    "vi": "Luyện tập giúp bạn vượt qua nỗi sợ nói tiếng Anh."
+   }
+  ],
+  "memory": "Overcome là over + come nên chia như come - came - come: overcome - overcame - overcome.",
+  "tip": "Overcome đi thẳng với tân ngữ là khó khăn, nỗi sợ, trở ngại, không cần giới từ. Be overcome with/by emotion là bị cảm xúc lấn át.",
+  "collocations": [
+   {
+    "en": "overcome difficulties",
+    "vi": "vượt qua khó khăn"
+   },
+   {
+    "en": "overcome a fear",
+    "vi": "vượt qua nỗi sợ"
+   },
+   {
+    "en": "overcome obstacles",
+    "vi": "vượt qua trở ngại"
+   },
+   {
+    "en": "be overcome with emotion",
+    "vi": "xúc động không nói nên lời"
+   }
+  ],
+  "mistake": {
+   "wrong": "We have overcame the crisis.",
+   "right": "We have overcome the crisis.",
+   "why": "V3 của overcome vẫn là overcome; overcame là V2."
+  }
+ }
+}

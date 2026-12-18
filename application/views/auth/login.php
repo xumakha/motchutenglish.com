@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 $currentPath = '/login';
-$title = $result['title'].' | Một Chút English';
+$title = $result['title'].' - Một Chút English';
 $description = '';
 $authErrors = $result['authErrors'];
 require APP_PATH.'/views/spage/header.php';

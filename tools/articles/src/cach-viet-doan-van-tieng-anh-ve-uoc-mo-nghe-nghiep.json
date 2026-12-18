@@ -20,7 +20,7 @@
     },
     {
       "title": "Cụm từ cho từng phần",
-      "html": "<h4>Nói ước mơ</h4>\n<ul>\n<li><em>I want to be / I would like to become a pilot.</em> Mình muốn trở thành phi công.</li>\n<li><em>My dream is <strong>to become</strong> a chef.</em> Ước mơ của mình là trở thành đầu bếp.</li>\n<li><em>I dream <strong>of becoming</strong> an architect.</em> Mình mơ được làm kiến trúc sư.</li>\n</ul>\n<h4>Nói lý do</h4>\n<ul>\n<li><em>I am good at maths, so …</em> Mình giỏi toán nên …</li>\n<li><em>I have been interested in … since …</em> Mình đã thích … từ khi …</li>\n<li><em>I want to help people who …</em> Mình muốn giúp những người …</li>\n</ul>\n<h4>Nói kế hoạch</h4>\n<ul>\n<li><em>To reach my dream, I will …</em> Để đạt ước mơ, mình sẽ …</li>\n<li><em>I am going to study … at university.</em> Mình định học ngành … ở đại học.</li>\n</ul>\n<p>Phần kế hoạch thường dùng <a href=\"/ngu-phap-tieng-anh/cac-thi/tuong-lai-gan-be-going-to\">be going to</a> cho dự định đã có sẵn và <a href=\"/ngu-phap-tieng-anh/cac-thi/tuong-lai-don\">will</a> cho mong muốn, lời hứa.</p>"
+      "html": "<h3>Nói ước mơ</h3>\n<ul>\n<li><em>I want to be / I would like to become a pilot.</em> Mình muốn trở thành phi công.</li>\n<li><em>My dream is <strong>to become</strong> a chef.</em> Ước mơ của mình là trở thành đầu bếp.</li>\n<li><em>I dream <strong>of becoming</strong> an architect.</em> Mình mơ được làm kiến trúc sư.</li>\n</ul>\n<h3>Nói lý do</h3>\n<ul>\n<li><em>I am good at maths, so …</em> Mình giỏi toán nên …</li>\n<li><em>I have been interested in … since …</em> Mình đã thích … từ khi …</li>\n<li><em>I want to help people who …</em> Mình muốn giúp những người …</li>\n</ul>\n<h3>Nói kế hoạch</h3>\n<ul>\n<li><em>To reach my dream, I will …</em> Để đạt ước mơ, mình sẽ …</li>\n<li><em>I am going to study … at university.</em> Mình định học ngành … ở đại học.</li>\n</ul>\n<p>Phần kế hoạch thường dùng <a href=\"/ngu-phap-tieng-anh/cac-thi/tuong-lai-gan-be-going-to\">be going to</a> cho dự định đã có sẵn và <a href=\"/ngu-phap-tieng-anh/cac-thi/tuong-lai-don\">will</a> cho mong muốn, lời hứa.</p>"
     },
     {
       "title": "Đoạn mẫu nâng cao: từ trò chơi đến lập trình",
@@ -35,5 +35,8 @@
       "html": "<ol>\n<li>Ước mơ của mình là trở thành nhà thiết kế thời trang.</li>\n<li>Mình đã thích vẽ từ khi học lớp 3.</li>\n<li>Nghề này rất sáng tạo nhưng cũng khá căng thẳng.</li>\n<li>Để đạt ước mơ, mình sẽ học thêm một khóa vẽ vào mùa hè này.</li>\n<li>Mình hy vọng một ngày nào đó sẽ có cửa hàng riêng.</li>\n</ol>\n<details><summary>Xem đáp án</summary><ol>\n<li><em>My dream is to become a fashion designer.</em></li>\n<li><em>I have liked drawing since I was in grade 3.</em></li>\n<li><em>This job is very creative, but it is also quite stressful.</em></li>\n<li><em>To reach my dream, I am going to take a drawing course this summer.</em></li>\n<li><em>I hope to have my own shop one day.</em></li>\n</ol></details>\n<h3>Đề tự luyện</h3>\n<p>Viết 100 đến 130 chữ về nghề bạn muốn làm. Gợi ý: trả lời đủ What, Why, How, How; phần Why có một câu chuyện nhỏ có thật; nêu ít nhất một khó khăn của nghề bằng <em>However</em> hoặc <em>Still</em>.</p>"
     }
   ],
-  "cta": {"href": "/viet-doan-van-tieng-anh/nghe-nghiep-mo-uoc", "label": "Luyện viết đoạn văn về nghề mơ ước"}
+  "cta": {
+    "href": "/viet-doan-van-tieng-anh/nghe-nghiep-mo-uoc",
+    "label": "Luyện viết đoạn văn về nghề mơ ước"
+  }
 }

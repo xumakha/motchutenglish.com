@@ -1,0 +1,51 @@
+/* /tu-vung: trang chủ đề từ vựng, mỗi nhóm một màu theo theme. */
+.library-content > h1 + p { max-width: 70ch; font-size: 1.05rem; }
+
+/* Nút nhóm ở đầu trang */
+.library-content nav[aria-label="Các nhóm chủ đề"] { gap: 8px; }
+.library-content nav[aria-label="Các nhóm chủ đề"] a {
+    display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border: 2px solid var(--ink, #152448); border-radius: 999px;
+    background: #fff; color: var(--ink, #152448); font-weight: 800; text-decoration: none; box-shadow: 2px 3px 0 var(--ink, #152448);
+    transition: transform .12s, background .12s;
+}
+.library-content nav[aria-label="Các nhóm chủ đề"] a:hover { background: #ffd84d; transform: translateY(-1px); }
+.library-content nav[aria-label="Các nhóm chủ đề"] a > img[src$=".svg"] { flex: none; width: 22px; max-height: 22px; height: 22px; vertical-align: middle; }
+
+/* Mỗi nhóm là một khối màu */
+.library-content section[id]:has(> ul.grid > li > a[href^="/tu-vung/"]) {
+    --tone: #e1efff; --tone-strong: #1473ec;
+    padding: clamp(16px, 2.4vw, 24px); border: 2px solid var(--ink, #152448); border-radius: 24px;
+    background: var(--tone); box-shadow: 4px 5px 0 var(--ink, #152448); scroll-margin-top: 90px;
+}
+.library-content section[id]:nth-of-type(6n+2):has(> ul.grid > li > a[href^="/tu-vung/"]) { --tone: #fff4c7; --tone-strong: #f0a400; }
+.library-content section[id]:nth-of-type(6n+3):has(> ul.grid > li > a[href^="/tu-vung/"]) { --tone: #e3f7ec; --tone-strong: #1f9d55; }
+.library-content section[id]:nth-of-type(6n+4):has(> ul.grid > li > a[href^="/tu-vung/"]) { --tone: #ffe8f0; --tone-strong: #e0457b; }
+.library-content section[id]:nth-of-type(6n+5):has(> ul.grid > li > a[href^="/tu-vung/"]) { --tone: #f1e8ff; --tone-strong: #7a4fd6; }
+.library-content section[id]:nth-of-type(6n):has(> ul.grid > li > a[href^="/tu-vung/"]) { --tone: #ffeede; --tone-strong: #e8701e; }
+.library-content section[id]:has(> ul.grid > li > a[href^="/tu-vung/"]) > h2 {
+    display: inline-flex; align-items: center; gap: 10px; margin: 0 0 14px;
+}
+.library-content section[id]:has(> ul.grid > li > a[href^="/tu-vung/"]) > h2::before {
+    content: ""; width: 12px; height: 28px; border-radius: 6px; background: var(--tone-strong);
+}
+
+/* Thẻ chủ đề */
+.library-content ul.grid > li.rounded.white:has(> a[href^="/tu-vung/"]) { padding: 0; background: none; border: 0; box-shadow: none; }
+.library-content ul.grid > li.rounded.white > a[href^="/tu-vung/"] {
+    display: flex; align-items: center; gap: 12px; min-height: 60px; height: 100%; box-sizing: border-box; padding: 10px 14px;
+    border: 2px solid var(--ink, #152448); border-radius: 16px; background: #fff; box-shadow: 2px 3px 0 var(--ink, #152448);
+    color: var(--ink, #152448); font-weight: 800; text-decoration: none; transition: transform .12s, box-shadow .12s;
+}
+.library-content ul.grid > li.rounded.white > a[href^="/tu-vung/"]:hover { transform: translateY(-2px); box-shadow: 3px 5px 0 var(--ink, #152448); }
+.library-content ul.grid > li.rounded.white > a[href^="/tu-vung/"] > img[src$=".svg"] {
+    flex: none; width: 44px; max-height: 44px; height: 44px; padding: 7px; box-sizing: border-box; border-radius: 12px;
+    background: var(--tone, #e1efff); vertical-align: middle;
+}
+
+@media (max-width: 640px) {
+    .library-content ul.grid:has(> li > a[href^="/tu-vung/"]) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .library-content ul.grid > li.rounded.white > a[href^="/tu-vung/"] {
+        flex-direction: column; justify-content: center; gap: 6px; min-height: 100px; padding: 10px 8px; text-align: center; font-size: .92rem; line-height: 1.3;
+    }
+    .library-content section[id]:has(> ul.grid > li > a[href^="/tu-vung/"]) { padding: 14px 12px; border-radius: 20px; }
+}

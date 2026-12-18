@@ -1,0 +1,6 @@
+/* Ô gõ số trên /cach-doc-so-tieng-anh (xem page-cach-doc-so-tieng-anh.js) */
+.library-content #doc-so input { font: inherit; border: 1px solid #a8bad5; border-radius: 10px; padding: 10px 12px; flex: 1 1 200px; min-width: 0; max-width: 100%; }
+.library-content #doc-so ul { list-style: none; padding: 0; margin-top: var(--space-md); }
+.library-content #doc-so li.rounded { display: flex; justify-content: space-between; gap: var(--space-sm); background: var(--soft-blue); padding: var(--space-sm) var(--space-md); }
+.library-content #so-21-den-100 details ul.grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+.library-content #so-21-den-100 details li { margin: 0; padding: 4px 10px; }
