@@ -24027,5 +24027,70 @@
    "nurse",
    "intensive care unit"
   ]
+ },
+ "ward-round": {
+  "ipa": {
+   "uk": "/ˈwɔːd raʊnd/",
+   "us": "/ˈwɔːrd raʊnd/"
+  },
+  "syllables": "ward round",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“ward” đọc /wɔːd/ giống “word” nhưng nguyên âm là /ɔː/ tròn môi, không phải /ɜː/.",
+   "Nhấn vào “ward”; “round” có nguyên âm đôi /aʊ/ như “rao”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "buổi đi buồng, buổi khám buồng",
+    "definition": "Lượt bác sĩ đi qua từng giường trong khoa để khám và quyết định điều trị cho bệnh nhân.",
+    "examples": [
+     {
+      "en": "The doctors start the ward round at eight o'clock.",
+      "vi": "Các bác sĩ bắt đầu đi buồng lúc tám giờ."
+     },
+     {
+      "en": "Medical students follow the professor on the ward round.",
+      "vi": "Sinh viên y theo giáo sư đi buồng."
+     },
+     {
+      "en": "Ask the doctor about it during the ward round.",
+      "vi": "Hãy hỏi bác sĩ điều đó trong buổi khám buồng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ward rounds"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do a ward round",
+    "vi": "đi buồng",
+    "example": "Dr Minh does a ward round every morning."
+   },
+   {
+    "en": "morning ward round",
+    "vi": "buổi đi buồng sáng"
+   },
+   {
+    "en": "on the ward round",
+    "vi": "trong lúc đi buồng"
+   }
+  ],
+  "usage_notes": [
+   "Cách nói của Anh; tiếng Mỹ thường chỉ nói “rounds”: The doctor is on rounds.",
+   "“Ward” là khoa hoặc buồng bệnh có nhiều giường."
+  ],
+  "related": [
+   "ward",
+   "doctor",
+   "patient",
+   "hospital bed",
+   "nurse"
+  ]
  }
 }

@@ -5938,5 +5938,58 @@
    "demolish",
    "ear protectors"
   ]
+ },
+ "junior-doctor": {
+  "ipa": {
+   "uk": "/ˌdʒuːniə ˈdɒktə/",
+   "us": "/ˌdʒuːniər ˈdɑːktər/"
+  },
+  "syllables": "jun·ior doc·tor",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“junior” đọc /ˈdʒuːniə/: JOO-ni-ə, ba âm tiết.",
+   "“doctor”: Anh /ˈdɒktə/, Mỹ /ˈdɑːktər/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bác sĩ trẻ, bác sĩ mới ra trường",
+    "definition": "Bác sĩ đã tốt nghiệp nhưng còn đang thực hành, chưa thành bác sĩ chuyên khoa chính.",
+    "examples": [
+     {
+      "en": "Junior doctors often work very long shifts.",
+      "vi": "Bác sĩ trẻ thường làm những ca rất dài."
+     },
+     {
+      "en": "A junior doctor took my blood sample.",
+      "vi": "Một bác sĩ trẻ lấy mẫu máu cho tôi."
+     },
+     {
+      "en": "He is a junior doctor at a hospital in Hanoi.",
+      "vi": "Anh ấy là bác sĩ trẻ ở một bệnh viện tại Hà Nội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "junior doctors"
+   }
+  ],
+  "usage_notes": [
+   "Cách gọi của Anh; Mỹ dùng “resident” hoặc “intern”.",
+   "Người đứng đầu nhóm là “consultant” (Anh) hay “attending physician” (Mỹ)."
+  ],
+  "synonyms": [
+   "resident",
+   "intern"
+  ],
+  "related": [
+   "doctor",
+   "ward round",
+   "on duty",
+   "consultant"
+  ]
  }
 }

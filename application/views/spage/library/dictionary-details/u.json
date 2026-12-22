@@ -5922,5 +5922,109 @@
    "blood test",
    "pregnant"
   ]
+ },
+ "unconscious": {
+  "ipa": {
+   "uk": "/ʌnˈkɒnʃəs/",
+   "us": "/ʌnˈkɑːnʃəs/"
+  },
+  "syllables": "un·con·scious",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: un-KON-shəs.",
+   "“sc” trong “scious” đọc /ʃ/, không đọc /sk/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "bất tỉnh",
+    "definition": "Không tỉnh táo, không biết gì xung quanh, như sau khi bị ngất hoặc chấn thương.",
+    "examples": [
+     {
+      "en": "He was knocked unconscious in the accident.",
+      "vi": "Anh ấy bị bất tỉnh trong vụ tai nạn."
+     },
+     {
+      "en": "She lay unconscious on the floor.",
+      "vi": "Cô ấy nằm bất tỉnh trên sàn."
+     },
+     {
+      "en": "Call an ambulance if someone is unconscious.",
+      "vi": "Hãy gọi cấp cứu nếu ai đó bất tỉnh."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "vô thức, không nhận ra",
+    "definition": "Không cố ý hoặc không biết mình đang làm, đang nghĩ gì.",
+    "pattern": "be unconscious of sth",
+    "examples": [
+     {
+      "en": "It was an unconscious habit.",
+      "vi": "Đó là một thói quen vô thức."
+     },
+     {
+      "en": "He was unconscious of the danger.",
+      "vi": "Anh ấy không nhận ra mối nguy hiểm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiềm thức",
+    "definition": "(the unconscious) phần tâm trí con người không ý thức được.",
+    "examples": [
+     {
+      "en": "Dreams come from the unconscious.",
+      "vi": "Giấc mơ đến từ tiềm thức."
+     },
+     {
+      "en": "Freud studied the unconscious mind.",
+      "vi": "Freud nghiên cứu tâm trí vô thức."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "unconsciousness"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "unconsciously"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "knock sb unconscious",
+    "vi": "đánh ai bất tỉnh"
+   },
+   {
+    "en": "fall unconscious",
+    "vi": "ngất đi"
+   },
+   {
+    "en": "remain unconscious",
+    "vi": "vẫn hôn mê"
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa “conscious” (tỉnh táo); không nhầm với “subconscious” (tiềm thức).",
+   "“Knocked unconscious” là cách nói rất phổ biến trong tin tai nạn."
+  ],
+  "synonyms": [
+   "senseless"
+  ],
+  "antonyms": [
+   "conscious"
+  ],
+  "related": [
+   "faint",
+   "first aid",
+   "CPR",
+   "coma"
+  ]
  }
 }

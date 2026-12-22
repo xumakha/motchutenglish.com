@@ -39825,5 +39825,129 @@
    "border gate",
    "layover"
   ]
+ },
+ "take-blood-pressure": {
+  "ipa": {
+   "uk": "/teɪk blʌd ˈpreʃə/",
+   "us": "/teɪk blʌd ˈpreʃər/"
+  },
+  "syllables": "take blood pres·sure",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“blood” đọc /blʌd/ như “blắd”, không đọc /bluːd/ dù viết “oo”.",
+   "“pressure” nhấn âm đầu: PRESH-ə; “ss” đọc /ʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đo huyết áp",
+    "definition": "Dùng máy đo để kiểm tra áp lực máu trong động mạch của ai đó.",
+    "pattern": "take sb's blood pressure",
+    "examples": [
+     {
+      "en": "The nurse will take your blood pressure first.",
+      "vi": "Y tá sẽ đo huyết áp cho bạn trước."
+     },
+     {
+      "en": "My mum takes her blood pressure every morning.",
+      "vi": "Mẹ tôi đo huyết áp mỗi sáng."
+     },
+     {
+      "en": "Let me take your blood pressure again.",
+      "vi": "Để tôi đo huyết áp cho anh lần nữa."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "high blood pressure",
+    "vi": "huyết áp cao",
+    "example": "My grandfather has high blood pressure."
+   },
+   {
+    "en": "low blood pressure",
+    "vi": "huyết áp thấp"
+   },
+   {
+    "en": "check blood pressure",
+    "vi": "kiểm tra huyết áp"
+   },
+   {
+    "en": "blood pressure monitor",
+    "vi": "máy đo huyết áp"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh dùng động từ “take” hoặc “check”, không nói “measure blood pressure” trong giao tiếp hằng ngày.",
+   "Thường thêm sở hữu cách: take your/his blood pressure."
+  ],
+  "related": [
+   "blood pressure",
+   "check the pulse",
+   "vital signs",
+   "nurse"
+  ]
+ },
+ "test-results": {
+  "ipa": {
+   "uk": "/test rɪˈzʌlts/",
+   "us": "/test rɪˈzʌlts/"
+  },
+  "syllables": "test re·sults",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“results” nhấn âm hai: ri-ZULTS; “s” giữa đọc /z/.",
+   "Cụm cuối /lts/ khó: đọc rõ /l/, /t/ rồi /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kết quả xét nghiệm, kết quả kiểm tra",
+    "definition": "Thông tin cho biết kết quả của xét nghiệm y tế hoặc bài kiểm tra.",
+    "examples": [
+     {
+      "en": "My test results will be ready on Friday.",
+      "vi": "Thứ Sáu sẽ có kết quả xét nghiệm của tôi."
+     },
+     {
+      "en": "The doctor explained the blood test results.",
+      "vi": "Bác sĩ giải thích kết quả xét nghiệm máu."
+     },
+     {
+      "en": "Good news, your test results are normal.",
+      "vi": "Tin tốt là kết quả xét nghiệm của bạn bình thường."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get the test results",
+    "vi": "nhận kết quả xét nghiệm"
+   },
+   {
+    "en": "blood test results",
+    "vi": "kết quả xét nghiệm máu"
+   },
+   {
+    "en": "wait for test results",
+    "vi": "chờ kết quả xét nghiệm"
+   },
+   {
+    "en": "positive/negative test results",
+    "vi": "kết quả dương tính/âm tính"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều “results” vì một lần xét nghiệm có nhiều chỉ số.",
+   "Kết quả dương tính/âm tính: The test came back positive/negative."
+  ],
+  "related": [
+   "blood test",
+   "diagnosis",
+   "medical record",
+   "doctor"
+  ]
  }
 }

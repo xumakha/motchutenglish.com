@@ -12449,5 +12449,67 @@
    "constellation",
    "planet"
   ]
+ },
+ "nursing-station": {
+  "ipa": {
+   "uk": "/ˈnɜːsɪŋ steɪʃn/",
+   "us": "/ˈnɜːrsɪŋ steɪʃn/"
+  },
+  "syllables": "nurs·ing sta·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“nursing” có /ɜː/ như “ơ” kéo dài; Mỹ cong lưỡi /ɜːr/.",
+   "“station” đọc /ˈsteɪʃn/, âm cuối /ʃn/ không có nguyên âm rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quầy y tá, phòng trực điều dưỡng",
+    "definition": "Khu vực trong khoa nơi y tá làm việc, giữ hồ sơ và tiếp nhận yêu cầu của bệnh nhân.",
+    "examples": [
+     {
+      "en": "Ask at the nursing station if you need help.",
+      "vi": "Cần giúp gì thì hỏi ở quầy y tá."
+     },
+     {
+      "en": "The nursing station is at the end of the corridor.",
+      "vi": "Quầy y tá ở cuối hành lang."
+     },
+     {
+      "en": "A nurse at the nursing station answered the bell.",
+      "vi": "Một y tá ở phòng trực trả lời chuông gọi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nursing stations"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at the nursing station",
+    "vi": "ở quầy y tá"
+   },
+   {
+    "en": "go to the nursing station",
+    "vi": "đến phòng trực điều dưỡng"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh – Anh cũng hay gọi là “nurses' station”.",
+   "Dùng giới từ “at”: at the nursing station."
+  ],
+  "synonyms": [
+   "nurses' station"
+  ],
+  "related": [
+   "nurse",
+   "ward",
+   "head nurse",
+   "on duty"
+  ]
  }
 }

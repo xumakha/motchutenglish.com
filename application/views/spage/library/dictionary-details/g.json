@@ -20919,5 +20919,145 @@
    "drain",
    "leaky roof"
   ]
+ },
+ "general-practitioner": {
+  "ipa": {
+   "uk": "/ˌdʒenrəl prækˈtɪʃənə/",
+   "us": "/ˌdʒenrəl prækˈtɪʃənər/"
+  },
+  "syllables": "gen·er·al prac·ti·tion·er",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“practitioner” nhấn âm hai: prak-TISH-ə-nə.",
+   "“general” thường đọc gọn hai âm tiết: /ˈdʒenrəl/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bác sĩ đa khoa",
+    "definition": "Bác sĩ khám chữa các bệnh thông thường cho người dân trong khu vực, không chuyên một khoa.",
+    "examples": [
+     {
+      "en": "See a general practitioner if the cough lasts.",
+      "vi": "Nếu ho kéo dài, hãy đi khám bác sĩ đa khoa."
+     },
+     {
+      "en": "Our general practitioner referred me to a specialist.",
+      "vi": "Bác sĩ đa khoa giới thiệu tôi đến bác sĩ chuyên khoa."
+     },
+     {
+      "en": "She works as a general practitioner in Hue.",
+      "vi": "Cô ấy làm bác sĩ đa khoa ở Huế."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "general practitioners"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "GP"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "see a general practitioner",
+    "vi": "đi khám bác sĩ đa khoa"
+   },
+   {
+    "en": "register with a GP",
+    "vi": "đăng ký với bác sĩ gia đình",
+    "example": "You should register with a GP when you move."
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh hầu như luôn nói tắt là “GP” /ˌdʒiː ˈpiː/: I need to see my GP.",
+   "Tiếng Mỹ hay dùng “family doctor” hoặc “primary care doctor”."
+  ],
+  "synonyms": [
+   "GP",
+   "family doctor"
+  ],
+  "antonyms": [
+   "specialist"
+  ],
+  "related": [
+   "doctor",
+   "clinic",
+   "cardiologist",
+   "dermatologist"
+  ]
+ },
+ "give-birth": {
+  "ipa": {
+   "uk": "/ɡɪv ˈbɜːθ/",
+   "us": "/ɡɪv ˈbɜːrθ/"
+  },
+  "syllables": "give birth",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“birth” kết thúc /θ/: lưỡi đặt giữa hai răng và thổi hơi, không đọc “bớt”.",
+   "Nguyên âm /ɜː/ như “ơ” kéo dài; Mỹ cong lưỡi."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "sinh con, đẻ",
+    "definition": "Đưa em bé hoặc con non ra khỏi cơ thể mẹ.",
+    "pattern": "give birth to + em bé",
+    "examples": [
+     {
+      "en": "She gave birth to a baby girl last night.",
+      "vi": "Tối qua cô ấy sinh một bé gái."
+     },
+     {
+      "en": "My aunt gave birth at Tu Du Hospital.",
+      "vi": "Dì tôi sinh ở bệnh viện Từ Dũ."
+     },
+     {
+      "en": "The cat gave birth to four kittens.",
+      "vi": "Con mèo đẻ bốn mèo con."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "gave birth"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "given birth"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "give birth to twins",
+    "vi": "sinh đôi"
+   },
+   {
+    "en": "give birth naturally",
+    "vi": "sinh thường"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “to” trước đứa trẻ: give birth to a son, không nói “give birth a son”.",
+   "Nghĩa bóng: khai sinh, tạo ra: The war gave birth to new ideas."
+  ],
+  "synonyms": [
+   "have a baby",
+   "deliver"
+  ],
+  "related": [
+   "birth",
+   "maternity ward",
+   "pregnant",
+   "midwife",
+   "newborn"
+  ]
  }
 }

@@ -30070,5 +30070,320 @@
    "sand",
    "pour concrete"
   ]
+ },
+ "medical-record": {
+  "ipa": {
+   "uk": "/ˈmedɪkl ˈrekɔːd/",
+   "us": "/ˈmedɪkl ˈrekərd/"
+  },
+  "syllables": "med·i·cal rec·ord",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“record” danh từ nhấn âm đầu: REC-ord; động từ “record” mới nhấn âm hai.",
+   "“medical” đọc /ˈmedɪkl/, âm cuối /kl/ gần như không có nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hồ sơ bệnh án",
+    "definition": "Tài liệu ghi lại thông tin sức khỏe, bệnh, thuốc và quá trình điều trị của một người.",
+    "examples": [
+     {
+      "en": "The nurse checked my medical record before the injection.",
+      "vi": "Y tá xem hồ sơ bệnh án của tôi trước khi tiêm."
+     },
+     {
+      "en": "Please bring your medical records to the appointment.",
+      "vi": "Vui lòng mang theo hồ sơ bệnh án khi đi khám."
+     },
+     {
+      "en": "Many hospitals now keep medical records online.",
+      "vi": "Nhiều bệnh viện giờ lưu hồ sơ bệnh án trực tuyến."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "medical records"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "electronic medical record",
+    "vi": "hồ sơ bệnh án điện tử"
+   },
+   {
+    "en": "keep medical records",
+    "vi": "lưu giữ hồ sơ bệnh án"
+   },
+   {
+    "en": "access medical records",
+    "vi": "truy cập hồ sơ bệnh án",
+    "example": "Only doctors can access your medical records."
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều “medical records” khi nói về toàn bộ hồ sơ của một người.",
+   "Đây là thông tin riêng tư; trong tiếng Anh hay đi với “confidential” (bảo mật)."
+  ],
+  "synonyms": [
+   "medical file",
+   "health record"
+  ],
+  "related": [
+   "medical history",
+   "patient",
+   "diagnosis",
+   "test results"
+  ]
+ },
+ "medical-gloves": {
+  "ipa": {
+   "uk": "/ˈmedɪkl ɡlʌvz/",
+   "us": "/ˈmedɪkl ɡlʌvz/"
+  },
+  "syllables": "med·i·cal gloves",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“gloves” đọc /ɡlʌvz/, nguyên âm như “cup”, không đọc “glốp”.",
+   "Âm cuối /vz/: rung cả hai âm, môi dưới chạm răng trên."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "găng tay y tế",
+    "definition": "Găng tay mỏng dùng một lần, thường bằng cao su hoặc nitrile, để bảo vệ khi khám chữa bệnh.",
+    "examples": [
+     {
+      "en": "The dentist put on a pair of medical gloves.",
+      "vi": "Nha sĩ đeo một đôi găng tay y tế."
+     },
+     {
+      "en": "Throw away the medical gloves after use.",
+      "vi": "Vứt găng tay y tế đi sau khi dùng."
+     },
+     {
+      "en": "We keep medical gloves in the first aid box.",
+      "vi": "Chúng tôi để găng tay y tế trong hộp sơ cứu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of medical gloves",
+    "vi": "một đôi găng tay y tế"
+   },
+   {
+    "en": "put on gloves",
+    "vi": "đeo găng tay",
+    "example": "Put on gloves before you touch the wound."
+   },
+   {
+    "en": "disposable gloves",
+    "vi": "găng tay dùng một lần"
+   },
+   {
+    "en": "latex gloves",
+    "vi": "găng tay cao su latex"
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều “gloves”; một đôi là “a pair of gloves”.",
+   "Trong bệnh viện người ta hay nói ngắn là “gloves” hoặc “disposable gloves”."
+  ],
+  "related": [
+   "face mask",
+   "hand sanitiser",
+   "scrubs",
+   "nurse"
+  ]
+ },
+ "medical-history": {
+  "ipa": {
+   "uk": "/ˈmedɪkl ˈhɪstri/",
+   "us": "/ˈmedɪkl ˈhɪstri/"
+  },
+  "syllables": "med·i·cal his·to·ry",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“history” thường đọc gọn hai âm tiết: /ˈhɪstri/.",
+   "Nhấn đều vào âm đầu của mỗi từ: MED-ical HIS-tory."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiền sử bệnh",
+    "definition": "Thông tin về các bệnh, phẫu thuật và thuốc mà một người đã có trước đây.",
+    "examples": [
+     {
+      "en": "The doctor asked about my medical history.",
+      "vi": "Bác sĩ hỏi về tiền sử bệnh của tôi."
+     },
+     {
+      "en": "Do you have any medical history of asthma?",
+      "vi": "Bạn có tiền sử hen suyễn không?"
+     },
+     {
+      "en": "Her family medical history includes diabetes.",
+      "vi": "Gia đình cô ấy có tiền sử tiểu đường."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "family medical history",
+    "vi": "tiền sử bệnh gia đình"
+   },
+   {
+    "en": "take a medical history",
+    "vi": "hỏi bệnh sử",
+    "example": "The nurse took my medical history."
+   },
+   {
+    "en": "a history of + bệnh",
+    "vi": "có tiền sử bệnh gì",
+    "example": "He has a history of heart problems."
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được trong đa số trường hợp: your medical history.",
+   "Khác “medical record” (hồ sơ giấy tờ): history là thông tin bệnh đã có."
+  ],
+  "confusables": [
+   {
+    "word": "medical record",
+    "note": "hồ sơ bệnh án, tài liệu lưu trữ; medical history là nội dung tiền sử bệnh."
+   }
+  ],
+  "related": [
+   "medical record",
+   "diagnosis",
+   "allergic",
+   "patient"
+  ]
+ },
+ "maternity-ward": {
+  "ipa": {
+   "uk": "/məˈtɜːnəti wɔːd/",
+   "us": "/məˈtɜːrnəti wɔːrd/"
+  },
+  "syllables": "ma·ter·ni·ty ward",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“maternity” nhấn âm hai: mə-TER-nə-ti.",
+   "“ward” đọc /wɔːd/, không đọc như “word”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khoa sản, buồng sản phụ",
+    "definition": "Khu trong bệnh viện dành cho phụ nữ sinh con và chăm sóc sau sinh.",
+    "examples": [
+     {
+      "en": "My sister is in the maternity ward.",
+      "vi": "Chị gái tôi đang nằm ở khoa sản."
+     },
+     {
+      "en": "Visitors to the maternity ward must wash their hands.",
+      "vi": "Người thăm khoa sản phải rửa tay."
+     },
+     {
+      "en": "The maternity ward was full of newborn babies.",
+      "vi": "Khoa sản đầy những em bé sơ sinh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "maternity wards"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "maternity hospital",
+    "vi": "bệnh viện phụ sản"
+   },
+   {
+    "en": "maternity leave",
+    "vi": "nghỉ thai sản",
+    "example": "She is on maternity leave for six months."
+   }
+  ],
+  "usage_notes": [
+   "“Maternity” liên quan đến người mẹ mang thai và sinh con; “paternity” là phía người bố.",
+   "Bệnh viện phụ sản riêng gọi là “maternity hospital”."
+  ],
+  "related": [
+   "give birth",
+   "midwife",
+   "ward",
+   "newborn",
+   "pregnant"
+  ]
+ },
+ "mri": {
+  "ipa": {
+   "uk": "/ˌem ɑːr ˈaɪ/",
+   "us": "/ˌem ɑːr ˈaɪ/"
+  },
+  "syllables": "M·R·I",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: em-ar-AI, nhấn chữ cuối.",
+   "Chữ R nối với I: /ɑːr ˈaɪ/ nghe như “a-rai”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "chụp cộng hưởng từ (MRI)",
+    "definition": "Viết tắt của magnetic resonance imaging: phương pháp chụp ảnh bên trong cơ thể bằng từ trường.",
+    "pattern": "have an MRI (scan)",
+    "examples": [
+     {
+      "en": "The doctor sent me for an MRI of my knee.",
+      "vi": "Bác sĩ cho tôi đi chụp MRI đầu gối."
+     },
+     {
+      "en": "An MRI takes about thirty minutes.",
+      "vi": "Chụp cộng hưởng từ mất khoảng ba mươi phút."
+     },
+     {
+      "en": "The MRI showed a small injury.",
+      "vi": "Phim MRI cho thấy một chấn thương nhỏ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "MRI scan",
+    "vi": "chụp MRI"
+   },
+   {
+    "en": "have an MRI",
+    "vi": "chụp MRI",
+    "example": "She had an MRI yesterday."
+   },
+   {
+    "en": "MRI machine",
+    "vi": "máy chụp cộng hưởng từ"
+   }
+  ],
+  "usage_notes": [
+   "Dùng mạo từ “an” vì chữ M đọc bắt đầu bằng nguyên âm /e/: an MRI.",
+   "Người bệnh không được mang đồ kim loại vào phòng chụp MRI."
+  ],
+  "related": [
+   "scan",
+   "x-ray",
+   "test results",
+   "diagnosis"
+  ]
  }
 }

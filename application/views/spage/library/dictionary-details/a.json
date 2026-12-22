@@ -22352,5 +22352,216 @@
    "surgeon",
    "operating theatre"
   ]
+ },
+ "admit": {
+  "ipa": {
+   "uk": "/ədˈmɪt/",
+   "us": "/ədˈmɪt/"
+  },
+  "syllables": "ad·mit",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: əd-MIT; âm đầu là /ə/ rất nhẹ.",
+   "Quá khứ nhân đôi t: admitted /ədˈmɪtɪd/, đọc rõ đuôi /ɪd/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thừa nhận",
+    "definition": "Nói rằng điều gì là đúng, thường là điều mình không muốn nhận.",
+    "pattern": "admit (that) + mệnh đề · admit + V-ing · admit to + N/V-ing",
+    "examples": [
+     {
+      "en": "He admitted that he was wrong.",
+      "vi": "Anh ấy thừa nhận mình đã sai."
+     },
+     {
+      "en": "I must admit the exam was harder than I thought.",
+      "vi": "Phải thừa nhận là bài thi khó hơn tôi nghĩ."
+     },
+     {
+      "en": "She admitted taking the money.",
+      "vi": "Cô ấy thừa nhận đã lấy tiền."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cho nhập viện; nhập viện",
+    "definition": "Đưa người bệnh vào bệnh viện để điều trị nội trú.",
+    "pattern": "be admitted to hospital",
+    "examples": [
+     {
+      "en": "He was admitted to Bach Mai Hospital last night.",
+      "vi": "Anh ấy được đưa vào nhập viện Bạch Mai tối qua."
+     },
+     {
+      "en": "The doctor decided to admit her for more tests.",
+      "vi": "Bác sĩ quyết định cho cô ấy nhập viện để làm thêm xét nghiệm."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cho vào, nhận vào",
+    "definition": "Cho phép ai vào một nơi hoặc trở thành thành viên của trường, tổ chức.",
+    "examples": [
+     {
+      "en": "Children under 12 are admitted free.",
+      "vi": "Trẻ em dưới 12 tuổi được vào cửa miễn phí."
+     },
+     {
+      "en": "She was admitted to a top university.",
+      "vi": "Cô ấy được nhận vào một trường đại học hàng đầu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "admitted"
+   },
+   {
+    "label": "V-ing",
+    "form": "admitting"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "admits"
+   },
+   {
+    "label": "Danh từ",
+    "form": "admission"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "admit defeat",
+    "vi": "chịu thua",
+    "example": "He refused to admit defeat."
+   },
+   {
+    "en": "admit a mistake",
+    "vi": "nhận lỗi"
+   },
+   {
+    "en": "be admitted to hospital",
+    "vi": "được nhập viện",
+    "example": "She was admitted to hospital with a high fever."
+   },
+   {
+    "en": "freely admit",
+    "vi": "thẳng thắn thừa nhận"
+   }
+  ],
+  "usage_notes": [
+   "Sau “admit” dùng V-ing, không dùng to-V: “admit stealing”, không nói “admit to steal”.",
+   "“Admit to + V-ing” cũng đúng và mang sắc thái thú nhận: He admitted to cheating."
+  ],
+  "confusables": [
+   {
+    "word": "accept",
+    "note": "chấp nhận (lời mời, món quà, sự thật), không mang nghĩa thú nhận lỗi."
+   }
+  ],
+  "synonyms": [
+   "confess",
+   "acknowledge"
+  ],
+  "antonyms": [
+   "deny",
+   "discharge"
+  ],
+  "related": [
+   "admission",
+   "hospital",
+   "confess"
+  ]
+ },
+ "antibiotic": {
+  "ipa": {
+   "uk": "/ˌæntibaɪˈɒtɪk/",
+   "us": "/ˌæntibaɪˈɑːtɪk/"
+  },
+  "syllables": "an·ti·bi·ot·ic",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ tư: an-ti-bai-OT-ik.",
+   "“bi” đọc /baɪ/ như “bai”, không đọc “bi”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuốc kháng sinh",
+    "definition": "Thuốc diệt hoặc ngăn vi khuẩn phát triển, dùng chữa nhiễm trùng.",
+    "pattern": "be on antibiotics · a course of antibiotics",
+    "examples": [
+     {
+      "en": "The doctor prescribed antibiotics for my throat infection.",
+      "vi": "Bác sĩ kê kháng sinh cho bệnh viêm họng của tôi."
+     },
+     {
+      "en": "Antibiotics don't work against the flu.",
+      "vi": "Kháng sinh không có tác dụng với bệnh cúm."
+     },
+     {
+      "en": "Finish all your antibiotics, even if you feel better.",
+      "vi": "Uống hết kháng sinh, kể cả khi đã thấy khỏe."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(thuộc) kháng sinh",
+    "definition": "Có tác dụng diệt vi khuẩn.",
+    "examples": [
+     {
+      "en": "Use an antibiotic cream on the cut.",
+      "vi": "Bôi kem kháng sinh lên vết đứt."
+     },
+     {
+      "en": "This plant has antibiotic properties.",
+      "vi": "Loài cây này có đặc tính kháng sinh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "antibiotics"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a course of antibiotics",
+    "vi": "một đợt kháng sinh",
+    "example": "He needs a seven-day course of antibiotics."
+   },
+   {
+    "en": "be on antibiotics",
+    "vi": "đang uống kháng sinh"
+   },
+   {
+    "en": "prescribe antibiotics",
+    "vi": "kê đơn kháng sinh"
+   },
+   {
+    "en": "antibiotic resistance",
+    "vi": "kháng kháng sinh"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều: take antibiotics.",
+   "Kháng sinh chỉ chữa bệnh do vi khuẩn, không chữa bệnh do virus như cảm cúm."
+  ],
+  "related": [
+   "infection",
+   "capsule",
+   "medicine",
+   "bacteria",
+   "prescription"
+  ]
  }
 }

@@ -8652,5 +8652,151 @@
    "wood",
    "plywood"
   ]
+ },
+ "ventilator": {
+  "ipa": {
+   "uk": "/ˈventɪleɪtə/",
+   "us": "/ˈventɪleɪtər/"
+  },
+  "syllables": "ven·ti·la·tor",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VEN-ti-lay-tə.",
+   "Giọng Mỹ: âm /t/ cuối thường đọc như /d/ nhẹ: VEN-ti-lay-dər."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy thở",
+    "definition": "Máy bơm không khí vào và ra khỏi phổi cho người không tự thở được.",
+    "examples": [
+     {
+      "en": "He was put on a ventilator in intensive care.",
+      "vi": "Anh ấy được cho thở máy ở khoa hồi sức."
+     },
+     {
+      "en": "The hospital needed more ventilators during the pandemic.",
+      "vi": "Bệnh viện cần thêm máy thở trong đại dịch."
+     },
+     {
+      "en": "She came off the ventilator after three days.",
+      "vi": "Cô ấy được cai máy thở sau ba ngày."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quạt thông gió",
+    "definition": "Thiết bị hoặc lỗ để không khí lưu thông trong phòng.",
+    "examples": [
+     {
+      "en": "The bathroom has a small ventilator.",
+      "vi": "Phòng tắm có một quạt thông gió nhỏ."
+     },
+     {
+      "en": "Clean the ventilator to keep air fresh.",
+      "vi": "Lau quạt thông gió để không khí trong lành."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ventilators"
+   },
+   {
+    "label": "Động từ",
+    "form": "ventilate"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on a ventilator",
+    "vi": "đang thở máy",
+    "example": "The patient is still on a ventilator."
+   },
+   {
+    "en": "put sb on a ventilator",
+    "vi": "cho ai thở máy"
+   },
+   {
+    "en": "come off a ventilator",
+    "vi": "cai máy thở"
+   }
+  ],
+  "usage_notes": [
+   "“On a ventilator” = đang thở máy; đây là cách nói thông dụng trong tin tức.",
+   "Động từ “ventilate” = thông gió, làm thoáng khí."
+  ],
+  "synonyms": [
+   "respirator"
+  ],
+  "related": [
+   "oxygen mask",
+   "intensive care",
+   "critical condition",
+   "lung"
+  ]
+ },
+ "vital-signs": {
+  "ipa": {
+   "uk": "/ˈvaɪtl saɪnz/",
+   "us": "/ˈvaɪtl saɪnz/"
+  },
+  "syllables": "vi·tal signs",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“vital” đọc /ˈvaɪtl/: VAI-tl; Mỹ thường đọc /t/ như /d/ nhẹ.",
+   "“signs” chữ g câm: /saɪnz/, kết thúc /nz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dấu hiệu sinh tồn",
+    "definition": "Các chỉ số cơ bản cho biết cơ thể còn hoạt động: mạch, huyết áp, nhịp thở, nhiệt độ.",
+    "examples": [
+     {
+      "en": "The nurse checks his vital signs every hour.",
+      "vi": "Y tá kiểm tra dấu hiệu sinh tồn của anh ấy mỗi giờ."
+     },
+     {
+      "en": "Her vital signs are stable now.",
+      "vi": "Dấu hiệu sinh tồn của cô ấy hiện đã ổn định."
+     },
+     {
+      "en": "The machine shows the patient's vital signs.",
+      "vi": "Máy hiển thị các dấu hiệu sinh tồn của bệnh nhân."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "check vital signs",
+    "vi": "kiểm tra dấu hiệu sinh tồn"
+   },
+   {
+    "en": "monitor vital signs",
+    "vi": "theo dõi dấu hiệu sinh tồn"
+   },
+   {
+    "en": "stable vital signs",
+    "vi": "dấu hiệu sinh tồn ổn định"
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều; trong bệnh viện hay nói tắt là “vitals”: Check his vitals.",
+   "“Vital” còn nghĩa là “cực kỳ quan trọng”: It is vital to drink water."
+  ],
+  "synonyms": [
+   "vitals"
+  ],
+  "related": [
+   "heart rate",
+   "pulse",
+   "take blood pressure",
+   "temperature"
+  ]
  }
 }

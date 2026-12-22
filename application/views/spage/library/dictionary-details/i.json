@@ -12621,5 +12621,71 @@
    "injection",
    "dehydration"
   ]
+ },
+ "isolation-ward": {
+  "ipa": {
+   "uk": "/ˌaɪsəˈleɪʃn wɔːd/",
+   "us": "/ˌaɪsəˈleɪʃn wɔːrd/"
+  },
+  "syllables": "i·so·la·tion ward",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“isolation” nhấn âm ba: ai-sə-LAY-shn; âm đầu /aɪ/ như “ai”.",
+   "“s” đọc /s/, không phải /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khu cách ly",
+    "definition": "Khu riêng trong bệnh viện để điều trị người mắc bệnh dễ lây, tránh lây cho người khác.",
+    "examples": [
+     {
+      "en": "Patients with measles are kept in the isolation ward.",
+      "vi": "Bệnh nhân sởi được đưa vào khu cách ly."
+     },
+     {
+      "en": "Nobody can visit the isolation ward.",
+      "vi": "Không ai được vào thăm khu cách ly."
+     },
+     {
+      "en": "He spent ten days in an isolation ward.",
+      "vi": "Anh ấy nằm khu cách ly mười ngày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "isolation wards"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in isolation",
+    "vi": "đang cách ly",
+    "example": "She is in isolation for a week."
+   },
+   {
+    "en": "isolation room",
+    "vi": "phòng cách ly"
+   }
+  ],
+  "usage_notes": [
+   "Động từ “isolate” = cách ly; “self-isolate” = tự cách ly ở nhà.",
+   "Khác “quarantine” (cách ly người có thể đã nhiễm nhưng chưa có bệnh)."
+  ],
+  "confusables": [
+   {
+    "word": "quarantine",
+    "note": "cách ly để theo dõi người hoặc động vật có nguy cơ nhiễm."
+   }
+  ],
+  "related": [
+   "contagious",
+   "quarantine",
+   "ward",
+   "infection"
+  ]
  }
 }

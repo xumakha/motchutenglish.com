@@ -29358,5 +29358,346 @@
    "prescription",
    "side effect"
   ]
+ },
+ "diagnosis": {
+  "ipa": {
+   "uk": "/ˌdaɪəɡˈnəʊsɪs/",
+   "us": "/ˌdaɪəɡˈnoʊsɪs/"
+  },
+  "syllables": "di·ag·no·sis",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ ba: dai-əg-NOU-sis; âm đầu “di” đọc là /daɪ/ như “đai”.",
+   "Cụm /ɡn/ ở giữa: đọc /ɡ/ nhẹ rồi nối ngay sang /n/, không thêm âm “ờ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự chẩn đoán, kết quả chẩn đoán",
+    "definition": "Việc bác sĩ xác định bệnh dựa trên triệu chứng và xét nghiệm, hoặc kết luận về bệnh đó.",
+    "pattern": "make/give a diagnosis · a diagnosis of + bệnh",
+    "examples": [
+     {
+      "en": "The doctor made a diagnosis after the blood test.",
+      "vi": "Bác sĩ đưa ra chẩn đoán sau khi xét nghiệm máu."
+     },
+     {
+      "en": "An early diagnosis can save lives.",
+      "vi": "Chẩn đoán sớm có thể cứu sống nhiều người."
+     },
+     {
+      "en": "Her diagnosis was a mild lung infection.",
+      "vi": "Kết quả chẩn đoán của cô ấy là nhiễm trùng phổi nhẹ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự xác định nguyên nhân (sự cố, vấn đề)",
+    "definition": "Việc tìm ra nguyên nhân của một lỗi hay vấn đề, không chỉ trong y tế.",
+    "examples": [
+     {
+      "en": "The mechanic's diagnosis was a faulty battery.",
+      "vi": "Thợ máy kết luận nguyên nhân là ắc quy hỏng."
+     },
+     {
+      "en": "We need a clear diagnosis of the company's problems.",
+      "vi": "Chúng ta cần xác định rõ các vấn đề của công ty."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "diagnoses",
+    "ipa": "/ˌdaɪəɡˈnəʊsiːz/"
+   },
+   {
+    "label": "Động từ",
+    "form": "diagnose"
+   },
+   {
+    "label": "Tính từ",
+    "form": "diagnostic"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "make a diagnosis",
+    "vi": "đưa ra chẩn đoán",
+    "example": "It took two days to make a diagnosis."
+   },
+   {
+    "en": "early diagnosis",
+    "vi": "chẩn đoán sớm"
+   },
+   {
+    "en": "wrong diagnosis",
+    "vi": "chẩn đoán sai",
+    "example": "A wrong diagnosis delayed his treatment."
+   },
+   {
+    "en": "diagnosis and treatment",
+    "vi": "chẩn đoán và điều trị"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều là “diagnoses” (đuôi -ses đọc /siːz/), không phải “diagnosises”.",
+   "Động từ là “diagnose”: be diagnosed with + bệnh = được chẩn đoán mắc bệnh gì."
+  ],
+  "confusables": [
+   {
+    "word": "prognosis",
+    "note": "tiên lượng: dự đoán bệnh sẽ diễn biến ra sao, khác với chẩn đoán bệnh là gì."
+   }
+  ],
+  "related": [
+   "diagnose",
+   "symptom",
+   "treatment",
+   "doctor",
+   "test results"
+  ]
+ },
+ "discharge": {
+  "ipa": {
+   "uk": "/dɪsˈtʃɑːdʒ/",
+   "us": "/dɪsˈtʃɑːrdʒ/"
+  },
+  "syllables": "dis·charge",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Động từ nhấn âm hai: dis-CHARGE; danh từ thường nhấn âm đầu: DIS-charge.",
+   "Kết thúc bằng /dʒ/: chu môi và bật nhẹ, đừng đọc thành “sạc”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "cho xuất viện",
+    "definition": "Cho bệnh nhân rời bệnh viện vì đã đủ khỏe.",
+    "pattern": "discharge sb from hospital · be discharged",
+    "examples": [
+     {
+      "en": "She was discharged from hospital on Monday.",
+      "vi": "Cô ấy được xuất viện vào thứ Hai."
+     },
+     {
+      "en": "The doctor will discharge him tomorrow morning.",
+      "vi": "Bác sĩ sẽ cho anh ấy xuất viện sáng mai."
+     },
+     {
+      "en": "Patients are discharged when their fever goes down.",
+      "vi": "Bệnh nhân được cho xuất viện khi hết sốt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự xuất viện",
+    "definition": "Việc bệnh nhân chính thức rời bệnh viện sau khi điều trị.",
+    "examples": [
+     {
+      "en": "Please sign these papers before discharge.",
+      "vi": "Vui lòng ký các giấy tờ này trước khi xuất viện."
+     },
+     {
+      "en": "His discharge was delayed by a high fever.",
+      "vi": "Việc xuất viện của anh ấy bị hoãn vì sốt cao."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thải ra, xả ra",
+    "definition": "Cho chất lỏng, khí... chảy ra ngoài, nhất là ra môi trường.",
+    "examples": [
+     {
+      "en": "The factory discharged waste into the river.",
+      "vi": "Nhà máy xả chất thải ra sông."
+     },
+     {
+      "en": "Some factories still discharge dirty water at night.",
+      "vi": "Một số nhà máy vẫn xả nước bẩn vào ban đêm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dịch tiết (từ vết thương, cơ thể)",
+    "definition": "Chất lỏng chảy ra từ mắt, mũi, vết thương... thường là dấu hiệu bệnh.",
+    "examples": [
+     {
+      "en": "There is a yellow discharge from the wound.",
+      "vi": "Có dịch màu vàng chảy ra từ vết thương."
+     },
+     {
+      "en": "Eye discharge can be a sign of infection.",
+      "vi": "Mắt có ghèn có thể là dấu hiệu nhiễm trùng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "discharged"
+   },
+   {
+    "label": "V-ing",
+    "form": "discharging"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "discharges"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "discharge from hospital",
+    "vi": "xuất viện",
+    "example": "He was discharged from hospital after a week."
+   },
+   {
+    "en": "discharge papers",
+    "vi": "giấy ra viện"
+   },
+   {
+    "en": "discharge summary",
+    "vi": "giấy tóm tắt ra viện"
+   },
+   {
+    "en": "discharge waste",
+    "vi": "xả chất thải"
+   }
+  ],
+  "usage_notes": [
+   "Hay dùng ở thể bị động: “be discharged (from hospital)” = được xuất viện.",
+   "Còn có nghĩa “cho giải ngũ” (quân đội) hoặc “sa thải” trong văn trang trọng."
+  ],
+  "antonyms": [
+   "admit"
+  ],
+  "related": [
+   "admit",
+   "hospital",
+   "patient",
+   "ward",
+   "release"
+  ]
+ },
+ "dermatologist": {
+  "ipa": {
+   "uk": "/ˌdɜːməˈtɒlədʒɪst/",
+   "us": "/ˌdɜːrməˈtɑːlədʒɪst/"
+  },
+  "syllables": "der·ma·tol·o·gist",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ ba: der-mə-TOL-ə-jist.",
+   "Âm đầu /ɜː/ như “ơ” dài; giọng Mỹ cong lưỡi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bác sĩ da liễu",
+    "definition": "Bác sĩ chuyên điều trị các bệnh về da, tóc và móng.",
+    "examples": [
+     {
+      "en": "I went to a dermatologist for my acne.",
+      "vi": "Tôi đi khám bác sĩ da liễu vì bị mụn."
+     },
+     {
+      "en": "The dermatologist gave me a cream for the rash.",
+      "vi": "Bác sĩ da liễu kê cho tôi kem bôi chữa phát ban."
+     },
+     {
+      "en": "Ask a dermatologist before using strong products.",
+      "vi": "Hãy hỏi bác sĩ da liễu trước khi dùng sản phẩm mạnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dermatologists"
+   },
+   {
+    "label": "Ngành",
+    "form": "dermatology"
+   }
+  ],
+  "usage_notes": [
+   "Ngành da liễu là “dermatology”; bệnh viện da liễu: dermatology hospital.",
+   "Không nhầm với “cosmetologist” (chuyên viên thẩm mỹ, không phải bác sĩ)."
+  ],
+  "related": [
+   "skin",
+   "acne",
+   "ointment",
+   "cardiologist"
+  ]
+ },
+ "donate-blood": {
+  "ipa": {
+   "uk": "/dəʊˌneɪt ˈblʌd/",
+   "us": "/ˈdoʊneɪt ˈblʌd/"
+  },
+  "syllables": "do·nate blood",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“donate”: Anh nhấn âm hai /dəʊˈneɪt/, Mỹ thường nhấn âm đầu /ˈdoʊneɪt/.",
+   "“blood” đọc /blʌd/, nguyên âm như “cup”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "hiến máu",
+    "definition": "Tự nguyện cho máu của mình để cứu người bệnh.",
+    "examples": [
+     {
+      "en": "I donate blood twice a year.",
+      "vi": "Tôi hiến máu hai lần một năm."
+     },
+     {
+      "en": "Students donated blood at the Red Cross event.",
+      "vi": "Sinh viên hiến máu tại sự kiện của Hội Chữ thập đỏ."
+     },
+     {
+      "en": "You must weigh over 45 kilos to donate blood.",
+      "vi": "Bạn phải nặng hơn 45 cân mới được hiến máu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "blood donor",
+    "vi": "người hiến máu"
+   },
+   {
+    "en": "blood donation",
+    "vi": "việc hiến máu",
+    "example": "The school holds a blood donation day."
+   },
+   {
+    "en": "give blood",
+    "vi": "hiến máu (thân mật hơn)"
+   }
+  ],
+  "usage_notes": [
+   "Trong giao tiếp người Anh hay nói “give blood”.",
+   "“Donate” còn dùng với tiền, quần áo, nội tạng: donate money, donate organs."
+  ],
+  "synonyms": [
+   "give blood"
+  ],
+  "related": [
+   "blood",
+   "donor",
+   "blood type",
+   "Red Cross"
+  ]
  }
 }

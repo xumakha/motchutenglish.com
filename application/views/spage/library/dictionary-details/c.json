@@ -62740,5 +62740,576 @@
    "MRI",
    "blood test"
   ]
+ },
+ "check-the-pulse": {
+  "ipa": {
+   "uk": "/tʃek ðə pʌls/",
+   "us": "/tʃek ðə pʌls/"
+  },
+  "syllables": "check the pulse",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“pulse” đọc /pʌls/, âm cuối /ls/: chạm lưỡi lên lợi cho /l/ rồi mới ra /s/.",
+   "“the” trước phụ âm đọc /ðə/ nhẹ, lưỡi đặt giữa hai hàm răng."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bắt mạch, kiểm tra mạch",
+    "definition": "Đặt ngón tay lên cổ tay hoặc cổ để đếm nhịp tim của ai đó.",
+    "pattern": "check sb's pulse",
+    "examples": [
+     {
+      "en": "The nurse checked my pulse and temperature.",
+      "vi": "Y tá bắt mạch và đo nhiệt độ cho tôi."
+     },
+     {
+      "en": "First, check the pulse on his neck.",
+      "vi": "Trước tiên, hãy kiểm tra mạch ở cổ anh ấy."
+     },
+     {
+      "en": "The traditional doctor checked the pulse on both wrists.",
+      "vi": "Ông lang bắt mạch ở cả hai cổ tay."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take sb's pulse",
+    "vi": "bắt mạch cho ai",
+    "example": "The doctor took my pulse."
+   },
+   {
+    "en": "a weak pulse",
+    "vi": "mạch yếu"
+   },
+   {
+    "en": "a fast pulse",
+    "vi": "mạch nhanh"
+   },
+   {
+    "en": "feel for a pulse",
+    "vi": "sờ tìm mạch",
+    "example": "She felt for a pulse but found nothing."
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng tính từ sở hữu thay cho “the”: check his pulse, check my pulse.",
+   "“Take sb's pulse” đồng nghĩa và rất hay gặp."
+  ],
+  "related": [
+   "pulse",
+   "heart rate",
+   "vital signs",
+   "take blood pressure"
+  ]
+ },
+ "cardiologist": {
+  "ipa": {
+   "uk": "/ˌkɑːdiˈɒlədʒɪst/",
+   "us": "/ˌkɑːrdiˈɑːlədʒɪst/"
+  },
+  "syllables": "car·di·ol·o·gist",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ ba: kaa-di-OL-ə-jist, giống mọi từ đuôi -ologist.",
+   "“g” đọc /dʒ/ như “gi” bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bác sĩ tim mạch",
+    "definition": "Bác sĩ chuyên chẩn đoán và điều trị bệnh về tim.",
+    "examples": [
+     {
+      "en": "My father sees a cardiologist every three months.",
+      "vi": "Bố tôi khám bác sĩ tim mạch ba tháng một lần."
+     },
+     {
+      "en": "The cardiologist ordered a heart scan.",
+      "vi": "Bác sĩ tim mạch chỉ định chụp tim."
+     },
+     {
+      "en": "She wants to become a cardiologist.",
+      "vi": "Cô ấy muốn trở thành bác sĩ tim mạch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cardiologists"
+   },
+   {
+    "label": "Ngành",
+    "form": "cardiology"
+   }
+  ],
+  "usage_notes": [
+   "Ngành tim mạch là “cardiology”; khoa tim mạch: cardiology department.",
+   "Tiền tố “cardio-” nghĩa là tim, như trong “cardio” (bài tập tim mạch)."
+  ],
+  "related": [
+   "heart",
+   "heart attack",
+   "heart rate",
+   "dermatologist",
+   "general practitioner"
+  ]
+ },
+ "capsule": {
+  "ipa": {
+   "uk": "/ˈkæpsjuːl/",
+   "us": "/ˈkæpsl/"
+  },
+  "syllables": "cap·sule",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: CAP-sule. Anh đọc /ˈkæpsjuːl/, Mỹ thường gọn thành /ˈkæpsl/.",
+   "/æ/ mở miệng rộng, khác “cáp” tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "viên nang (thuốc)",
+    "definition": "Viên thuốc có vỏ mềm hoặc cứng bọc ngoài, tan trong dạ dày.",
+    "examples": [
+     {
+      "en": "Take one capsule after each meal.",
+      "vi": "Uống một viên nang sau mỗi bữa ăn."
+     },
+     {
+      "en": "Swallow the capsule with a glass of water.",
+      "vi": "Nuốt viên nang với một cốc nước."
+     },
+     {
+      "en": "These vitamin capsules are easy to swallow.",
+      "vi": "Những viên nang vitamin này dễ nuốt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khoang tàu vũ trụ; viên nang cà phê",
+    "definition": "Vật nhỏ có vỏ kín, như khoang chở người của tàu vũ trụ hay viên cà phê dùng cho máy pha.",
+    "examples": [
+     {
+      "en": "The space capsule landed in the sea.",
+      "vi": "Khoang tàu vũ trụ đáp xuống biển."
+     },
+     {
+      "en": "This coffee machine uses capsules.",
+      "vi": "Máy pha cà phê này dùng viên nang."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "capsules"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take a capsule",
+    "vi": "uống một viên nang"
+   },
+   {
+    "en": "vitamin capsule",
+    "vi": "viên nang vitamin"
+   },
+   {
+    "en": "time capsule",
+    "vi": "hộp thời gian (chôn lại để đời sau mở)"
+   },
+   {
+    "en": "space capsule",
+    "vi": "khoang tàu vũ trụ"
+   }
+  ],
+  "usage_notes": [
+   "“Capsule” là dạng viên có vỏ; “tablet”/“pill” là viên nén thông thường.",
+   "Hướng dẫn trên hộp thuốc thường viết: “Take 1 capsule twice a day.”"
+  ],
+  "confusables": [
+   {
+    "word": "tablet",
+    "note": "viên nén (thuốc ép cứng), không có vỏ bọc như capsule."
+   }
+  ],
+  "related": [
+   "tablet",
+   "pill",
+   "medicine",
+   "antibiotic"
+  ]
+ },
+ "consultation": {
+  "ipa": {
+   "uk": "/ˌkɒnslˈteɪʃn/",
+   "us": "/ˌkɑːnslˈteɪʃn/"
+  },
+  "syllables": "con·sul·ta·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ ba: kon-sl-TAY-shn, như mọi từ đuôi -tion.",
+   "Âm “sul” đọc lướt /sl/, gần như không có nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "buổi khám, buổi tư vấn",
+    "definition": "Buổi gặp bác sĩ, luật sư hay chuyên gia để được khám hoặc xin lời khuyên.",
+    "examples": [
+     {
+      "en": "The first consultation is free.",
+      "vi": "Buổi tư vấn đầu tiên miễn phí."
+     },
+     {
+      "en": "I booked a consultation with a skin doctor.",
+      "vi": "Tôi đặt lịch khám với bác sĩ da liễu."
+     },
+     {
+      "en": "Each consultation lasts about fifteen minutes.",
+      "vi": "Mỗi buổi khám kéo dài khoảng mười lăm phút."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự tham khảo ý kiến, sự bàn bạc",
+    "definition": "Việc hỏi ý kiến người khác trước khi quyết định.",
+    "pattern": "in consultation with sb",
+    "examples": [
+     {
+      "en": "The plan was made in consultation with local people.",
+      "vi": "Kế hoạch được lập sau khi tham khảo ý kiến người dân địa phương."
+     },
+     {
+      "en": "After much consultation, they changed the rules.",
+      "vi": "Sau nhiều lần bàn bạc, họ đã thay đổi quy định."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "consultations"
+   },
+   {
+    "label": "Động từ",
+    "form": "consult"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "consultant"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "book a consultation",
+    "vi": "đặt lịch tư vấn/khám"
+   },
+   {
+    "en": "free consultation",
+    "vi": "tư vấn miễn phí"
+   },
+   {
+    "en": "in consultation with",
+    "vi": "có tham khảo ý kiến của",
+    "example": "We chose the design in consultation with the client."
+   },
+   {
+    "en": "consultation fee",
+    "vi": "phí khám, phí tư vấn"
+   }
+  ],
+  "usage_notes": [
+   "Ở phòng khám tư, “consultation fee” là tiền khám chưa tính thuốc.",
+   "Động từ “consult” = hỏi ý kiến, tra cứu: consult a doctor, consult a dictionary."
+  ],
+  "synonyms": [
+   "appointment",
+   "meeting"
+  ],
+  "related": [
+   "consult",
+   "consultant",
+   "doctor",
+   "follow-up visit"
+  ]
+ },
+ "cpr": {
+  "ipa": {
+   "uk": "/ˌsiː piː ˈɑː/",
+   "us": "/ˌsiː piː ˈɑːr/"
+  },
+  "syllables": "C·P·R",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái, nhấn chữ cuối: see-pee-AR.",
+   "Chữ “R”: Anh đọc /ɑː/ không cong lưỡi, Mỹ đọc /ɑːr/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "hồi sức tim phổi, ép tim (CPR)",
+    "definition": "Viết tắt của cardiopulmonary resuscitation: ép ngực và thổi ngạt để cứu người ngừng tim.",
+    "pattern": "give/perform CPR (on sb)",
+    "examples": [
+     {
+      "en": "The lifeguard gave him CPR on the beach.",
+      "vi": "Nhân viên cứu hộ ép tim cho anh ấy trên bãi biển."
+     },
+     {
+      "en": "Every teacher should learn CPR.",
+      "vi": "Giáo viên nào cũng nên học hồi sức tim phổi."
+     },
+     {
+      "en": "She performed CPR until the ambulance came.",
+      "vi": "Cô ấy ép tim cho đến khi xe cấp cứu tới."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "perform CPR",
+    "vi": "thực hiện hồi sức tim phổi"
+   },
+   {
+    "en": "give sb CPR",
+    "vi": "ép tim cho ai"
+   },
+   {
+    "en": "CPR training",
+    "vi": "khóa huấn luyện CPR"
+   },
+   {
+    "en": "learn CPR",
+    "vi": "học sơ cấp cứu hồi sức tim phổi"
+   }
+  ],
+  "usage_notes": [
+   "Không có mạo từ: give CPR, không nói “give a CPR”.",
+   "Dạng đầy đủ “cardiopulmonary resuscitation” rất dài và ít dùng trong giao tiếp."
+  ],
+  "related": [
+   "first aid",
+   "heart attack",
+   "unconscious",
+   "pulse"
+  ]
+ },
+ "change-a-dressing": {
+  "ipa": {
+   "uk": "/tʃeɪndʒ ə ˈdresɪŋ/",
+   "us": "/tʃeɪndʒ ə ˈdresɪŋ/"
+  },
+  "syllables": "change a dress·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“change” kết thúc /ndʒ/: đọc liền sang “a” thành “chane-jə”.",
+   "“dressing” nhấn âm đầu: DRESS-ing; cụm /dr/ không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "thay băng (vết thương)",
+    "definition": "Tháo miếng gạc cũ trên vết thương và đắp miếng sạch mới.",
+    "pattern": "change a/the dressing (on a wound)",
+    "examples": [
+     {
+      "en": "The nurse changes the dressing every morning.",
+      "vi": "Y tá thay băng mỗi sáng."
+     },
+     {
+      "en": "Wash your hands before you change a dressing.",
+      "vi": "Rửa tay trước khi thay băng."
+     },
+     {
+      "en": "I went to the clinic to change the dressing.",
+      "vi": "Tôi đến phòng khám để thay băng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "change the dressing on a wound",
+    "vi": "thay băng vết thương"
+   },
+   {
+    "en": "a clean dressing",
+    "vi": "miếng băng sạch"
+   },
+   {
+    "en": "put on a dressing",
+    "vi": "băng vết thương"
+   }
+  ],
+  "usage_notes": [
+   "“Dressing” ở đây là miếng gạc, băng; nó còn có nghĩa “nước sốt trộn salad”.",
+   "Có thể dùng “the” thay “a”: change the dressing."
+  ],
+  "related": [
+   "bandage",
+   "wound",
+   "stitches",
+   "nurse",
+   "first aid"
+  ]
+ },
+ "contagious": {
+  "ipa": {
+   "uk": "/kənˈteɪdʒəs/",
+   "us": "/kənˈteɪdʒəs/"
+  },
+  "syllables": "con·ta·gious",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: kən-TAY-jəs.",
+   "“gious” đọc /dʒəs/, một âm tiết, không đọc “gi-ớt”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "dễ lây, truyền nhiễm",
+    "definition": "(Bệnh) lây từ người này sang người khác qua tiếp xúc.",
+    "examples": [
+     {
+      "en": "Chickenpox is very contagious.",
+      "vi": "Thủy đậu rất dễ lây."
+     },
+     {
+      "en": "Stay home while you are still contagious.",
+      "vi": "Ở nhà khi bạn vẫn còn có thể lây bệnh."
+     },
+     {
+      "en": "Is pink eye contagious?",
+      "vi": "Đau mắt đỏ có lây không?"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "dễ lan truyền (cảm xúc)",
+    "definition": "Cảm xúc, tiếng cười... dễ lan sang người khác.",
+    "examples": [
+     {
+      "en": "Her laugh is really contagious.",
+      "vi": "Tiếng cười của cô ấy thật dễ lây."
+     },
+     {
+      "en": "His energy was contagious.",
+      "vi": "Năng lượng của anh ấy lan sang mọi người."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "contagion"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "contagiously"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "highly contagious",
+    "vi": "rất dễ lây",
+    "example": "The new virus is highly contagious."
+   },
+   {
+    "en": "contagious disease",
+    "vi": "bệnh truyền nhiễm"
+   },
+   {
+    "en": "contagious laughter",
+    "vi": "tiếng cười dễ lây"
+   }
+  ],
+  "usage_notes": [
+   "“Contagious” nhấn vào lây qua tiếp xúc; “infectious” rộng hơn (lây qua không khí, nước...). Trong giao tiếp hai từ thường dùng thay nhau.",
+   "Dùng được cho cả bệnh và người: The child is no longer contagious."
+  ],
+  "synonyms": [
+   "infectious",
+   "catching"
+  ],
+  "related": [
+   "isolation ward",
+   "virus",
+   "infection",
+   "disease"
+  ]
+ },
+ "critical-condition": {
+  "ipa": {
+   "uk": "/ˈkrɪtɪkl kənˈdɪʃn/",
+   "us": "/ˈkrɪtɪkl kənˈdɪʃn/"
+  },
+  "syllables": "crit·i·cal con·di·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“critical” nhấn âm đầu: KRIT-i-kl.",
+   "“condition” nhấn âm hai: kən-DISH-n."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tình trạng nguy kịch",
+    "definition": "Trạng thái sức khỏe rất nặng, có thể tử vong.",
+    "pattern": "in (a) critical condition",
+    "examples": [
+     {
+      "en": "The driver is in critical condition in hospital.",
+      "vi": "Tài xế đang trong tình trạng nguy kịch tại bệnh viện."
+     },
+     {
+      "en": "Two people were taken to hospital in critical condition.",
+      "vi": "Hai người được đưa vào viện trong tình trạng nguy kịch."
+     },
+     {
+      "en": "Her critical condition improved overnight.",
+      "vi": "Tình trạng nguy kịch của cô ấy cải thiện qua đêm."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in critical condition",
+    "vi": "trong tình trạng nguy kịch"
+   },
+   {
+    "en": "stable condition",
+    "vi": "tình trạng ổn định"
+   },
+   {
+    "en": "serious condition",
+    "vi": "tình trạng nặng"
+   }
+  ],
+  "usage_notes": [
+   "Anh thường nói “in a critical condition”, Mỹ “in critical condition” (không mạo từ).",
+   "Cụm hay gặp trong tin tức về tai nạn."
+  ],
+  "antonyms": [
+   "stable condition"
+  ],
+  "related": [
+   "intensive care",
+   "ventilator",
+   "emergency",
+   "heart attack"
+  ]
  }
 }

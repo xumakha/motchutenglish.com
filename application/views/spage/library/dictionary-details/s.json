@@ -78350,5 +78350,426 @@
    "vaccine",
    "allergy"
   ]
+ },
+ "stitches": {
+  "ipa": {
+   "uk": "/ˈstɪtʃɪz/",
+   "us": "/ˈstɪtʃɪz/"
+  },
+  "syllables": "stitch·es",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đuôi -es sau /tʃ/ đọc /ɪz/: STITCH-iz, có hai âm tiết.",
+   "/ɪ/ ngắn như “i” trong “ít”, không kéo dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mũi khâu (vết thương)",
+    "definition": "Các mũi chỉ bác sĩ khâu để khép miệng vết thương.",
+    "pattern": "have/need + số + stitches",
+    "examples": [
+     {
+      "en": "He needed five stitches in his forehead.",
+      "vi": "Anh ấy phải khâu năm mũi ở trán."
+     },
+     {
+      "en": "The stitches will come out next week.",
+      "vi": "Tuần sau sẽ cắt chỉ."
+     },
+     {
+      "en": "Keep your stitches dry for three days.",
+      "vi": "Giữ vết khâu khô ráo trong ba ngày."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mũi khâu, mũi đan (may vá)",
+    "definition": "Các vòng chỉ hoặc len khi may, thêu hoặc đan.",
+    "examples": [
+     {
+      "en": "My grandmother sews with tiny stitches.",
+      "vi": "Bà tôi khâu bằng những mũi rất nhỏ."
+     },
+     {
+      "en": "Count the stitches on your needle.",
+      "vi": "Hãy đếm số mũi đan trên kim."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "stitch"
+   },
+   {
+    "label": "Động từ",
+    "form": "stitch (up)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have stitches",
+    "vi": "được khâu",
+    "example": "She had stitches in her hand."
+   },
+   {
+    "en": "take out the stitches",
+    "vi": "cắt chỉ",
+    "example": "The nurse took out the stitches."
+   },
+   {
+    "en": "need stitches",
+    "vi": "cần khâu"
+   },
+   {
+    "en": "in stitches",
+    "vi": "cười nghiêng ngả",
+    "example": "The comedy had us in stitches."
+   }
+  ],
+  "usage_notes": [
+   "“A stitch” (số ít) còn nghĩa là cơn đau xóc ở bụng khi chạy: I've got a stitch.",
+   "“Be in stitches” là cách nói thân mật: cười không ngừng được."
+  ],
+  "related": [
+   "wound",
+   "scar",
+   "change a dressing",
+   "needle"
+  ]
+ },
+ "sterilise": {
+  "ipa": {
+   "uk": "/ˈsterəlaɪz/",
+   "us": "/ˈsterəlaɪz/"
+  },
+  "syllables": "ster·il·ise",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: STER-ə-laiz; đuôi “-ise” đọc /aɪz/ có /z/.",
+   "“ste” bắt đầu bằng cụm /st/: không thêm âm “xờ-tờ”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "tiệt trùng, khử trùng",
+    "definition": "Làm sạch hoàn toàn vi khuẩn bằng nhiệt hoặc hóa chất.",
+    "examples": [
+     {
+      "en": "Sterilise the baby's bottles in boiling water.",
+      "vi": "Tiệt trùng bình sữa của em bé bằng nước sôi."
+     },
+     {
+      "en": "All tools are sterilised before surgery.",
+      "vi": "Mọi dụng cụ đều được khử trùng trước khi mổ."
+     },
+     {
+      "en": "The nurse sterilised the needle.",
+      "vi": "Y tá đã tiệt trùng cây kim."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "triệt sản",
+    "definition": "Làm cho người hoặc động vật không thể sinh sản.",
+    "examples": [
+     {
+      "en": "Many owners sterilise their pet cats.",
+      "vi": "Nhiều chủ nuôi triệt sản cho mèo của mình."
+     },
+     {
+      "en": "The dog was sterilised at the vet's.",
+      "vi": "Con chó đã được triệt sản ở phòng khám thú y."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "sterilised"
+   },
+   {
+    "label": "V-ing",
+    "form": "sterilising"
+   },
+   {
+    "label": "Danh từ",
+    "form": "sterilisation"
+   },
+   {
+    "label": "Tính từ",
+    "form": "sterile"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sterilise equipment",
+    "vi": "tiệt trùng dụng cụ"
+   },
+   {
+    "en": "sterilise bottles",
+    "vi": "tiệt trùng bình sữa"
+   },
+   {
+    "en": "sterilised water",
+    "vi": "nước vô trùng"
+   }
+  ],
+  "usage_notes": [
+   "Anh viết “sterilise”, Mỹ viết “sterilize”.",
+   "Tính từ “sterile” = vô trùng: a sterile bandage."
+  ],
+  "synonyms": [
+   "disinfect"
+  ],
+  "related": [
+   "sterile",
+   "germ",
+   "syringe",
+   "medical gloves"
+  ]
+ },
+ "scrubs": {
+  "ipa": {
+   "uk": "/skrʌbz/",
+   "us": "/skrʌbz/"
+  },
+  "syllables": "scrubs",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Cụm đầu /skr/: ba phụ âm liền, không chèn nguyên âm.",
+   "Âm cuối /bz/ rung; nguyên âm /ʌ/ như “cup”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bộ đồ phẫu thuật, đồ mổ",
+    "definition": "Bộ quần áo đơn giản, thường màu xanh, nhân viên y tế mặc khi làm việc.",
+    "pattern": "in scrubs · a pair of scrubs",
+    "examples": [
+     {
+      "en": "The surgeon changed into blue scrubs.",
+      "vi": "Bác sĩ phẫu thuật thay bộ đồ mổ màu xanh."
+     },
+     {
+      "en": "Nurses in scrubs walked past us.",
+      "vi": "Những y tá mặc đồ y tế đi ngang qua chúng tôi."
+     },
+     {
+      "en": "She wears scrubs at work every day.",
+      "vi": "Ngày nào cô ấy cũng mặc đồ y tế khi làm việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ liên quan",
+    "form": "scrub (chà rửa)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "surgical scrubs",
+    "vi": "đồ phẫu thuật"
+   },
+   {
+    "en": "in scrubs",
+    "vi": "mặc đồ y tế"
+   },
+   {
+    "en": "scrub up",
+    "vi": "rửa tay kỹ trước khi mổ",
+    "example": "The doctors scrubbed up before the operation."
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều “scrubs” khi nói về bộ quần áo.",
+   "Tên gọi xuất phát từ việc “scrub” (chà rửa) tay kỹ trước khi mổ."
+  ],
+  "related": [
+   "surgeon",
+   "medical gloves",
+   "hospital gown",
+   "uniform"
+  ]
+ },
+ "splint": {
+  "ipa": {
+   "uk": "/splɪnt/",
+   "us": "/splɪnt/"
+  },
+  "syllables": "splint",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Cụm đầu /spl/ gồm ba phụ âm: không chèn “xờ-pờ”.",
+   "Kết thúc /nt/: đọc rõ /t/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nẹp (cố định xương)",
+    "definition": "Thanh cứng buộc dọc chân tay để giữ chỗ gãy xương không cử động.",
+    "examples": [
+     {
+      "en": "The nurse put a splint on his broken finger.",
+      "vi": "Y tá nẹp ngón tay bị gãy của anh ấy."
+     },
+     {
+      "en": "Use a stick as a splint until help arrives.",
+      "vi": "Dùng que làm nẹp tạm cho tới khi có người cứu."
+     },
+     {
+      "en": "She wore a splint for three weeks.",
+      "vi": "Cô ấy đeo nẹp ba tuần."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nẹp, bó nẹp",
+    "definition": "Cố định phần bị thương bằng nẹp.",
+    "examples": [
+     {
+      "en": "They splinted his leg before moving him.",
+      "vi": "Họ nẹp chân anh ấy trước khi di chuyển."
+     },
+     {
+      "en": "The doctor splinted my wrist.",
+      "vi": "Bác sĩ nẹp cổ tay cho tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "splints"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "splinted"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put on a splint",
+    "vi": "đặt nẹp"
+   },
+   {
+    "en": "in a splint",
+    "vi": "đang đeo nẹp",
+    "example": "His arm is in a splint."
+   },
+   {
+    "en": "wrist splint",
+    "vi": "nẹp cổ tay"
+   }
+  ],
+  "usage_notes": [
+   "Nẹp khác bó bột (plaster cast): nẹp tháo ra được và thường dùng tạm thời.",
+   "Không nhầm với “splinter” (dằm, mảnh vụn)."
+  ],
+  "confusables": [
+   {
+    "word": "splinter",
+    "note": "dằm gỗ, mảnh vụn nhỏ đâm vào da."
+   }
+  ],
+  "related": [
+   "plaster cast",
+   "first aid",
+   "bandage",
+   "broken bone"
+  ]
+ },
+ "syringe": {
+  "ipa": {
+   "uk": "/sɪˈrɪndʒ/",
+   "us": "/səˈrɪndʒ/"
+  },
+  "syllables": "sy·ringe",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: si-RINJ.",
+   "“y” đọc /ɪ/ ngắn; đuôi “nge” đọc /ndʒ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ống tiêm, bơm tiêm",
+    "definition": "Ống nhỏ có pít-tông, gắn kim, dùng để tiêm thuốc hoặc hút máu.",
+    "examples": [
+     {
+      "en": "The nurse filled the syringe with medicine.",
+      "vi": "Y tá hút thuốc vào ống tiêm."
+     },
+     {
+      "en": "Throw used syringes into the yellow bin.",
+      "vi": "Bỏ ống tiêm đã dùng vào thùng màu vàng."
+     },
+     {
+      "en": "Never share a syringe with anyone.",
+      "vi": "Không bao giờ dùng chung bơm tiêm với ai."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "bơm rửa",
+    "definition": "Dùng ống tiêm để bơm nước rửa một bộ phận như tai.",
+    "examples": [
+     {
+      "en": "The doctor syringed my ears.",
+      "vi": "Bác sĩ bơm rửa tai cho tôi."
+     },
+     {
+      "en": "He had his ears syringed last week.",
+      "vi": "Tuần trước anh ấy được rửa tai bằng ống bơm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "syringes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "disposable syringe",
+    "vi": "bơm tiêm dùng một lần"
+   },
+   {
+    "en": "fill a syringe",
+    "vi": "hút đầy ống tiêm"
+   },
+   {
+    "en": "needle and syringe",
+    "vi": "kim và ống tiêm"
+   }
+  ],
+  "usage_notes": [
+   "“Syringe” là cả ống tiêm; “needle” chỉ cây kim.",
+   "Trong giao tiếp hằng ngày người ta hay nói “injection” hoặc “jab” khi nói về mũi tiêm."
+  ],
+  "confusables": [
+   {
+    "word": "injection",
+    "note": "mũi tiêm, việc tiêm; syringe là dụng cụ."
+   }
+  ],
+  "related": [
+   "needle",
+   "injection",
+   "vaccine",
+   "nurse"
+  ]
  }
 }

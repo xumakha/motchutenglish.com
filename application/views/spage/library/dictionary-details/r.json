@@ -27963,5 +27963,54 @@
    "transit",
    "transport"
   ]
+ },
+ "recovery-room": {
+  "ipa": {
+   "uk": "/rɪˈkʌvəri ruːm/",
+   "us": "/rɪˈkʌvəri ruːm/"
+  },
+  "syllables": "re·cov·er·y room",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“recovery” nhấn âm hai: ri-KUV-ə-ri.",
+   "“room” có /uː/ dài, kết thúc /m/ ngậm môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng hậu phẫu, phòng hồi tỉnh",
+    "definition": "Phòng nơi bệnh nhân nằm theo dõi ngay sau phẫu thuật cho đến khi tỉnh thuốc mê.",
+    "examples": [
+     {
+      "en": "After surgery, she was taken to the recovery room.",
+      "vi": "Sau ca mổ, cô ấy được đưa sang phòng hậu phẫu."
+     },
+     {
+      "en": "Family can't enter the recovery room.",
+      "vi": "Người nhà không được vào phòng hồi tỉnh."
+     },
+     {
+      "en": "He woke up in the recovery room.",
+      "vi": "Anh ấy tỉnh dậy trong phòng hậu phẫu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "recovery rooms"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Mỹ còn gọi là “recovery” hoặc “PACU” trong môi trường bệnh viện.",
+   "Dùng “in the recovery room”."
+  ],
+  "related": [
+   "operating theatre",
+   "surgery",
+   "anaesthetic",
+   "recover"
+  ]
  }
 }

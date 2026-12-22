@@ -11181,5 +11181,287 @@
    "anaesthetist",
    "operation"
   ]
+ },
+ "on-duty": {
+  "ipa": {
+   "uk": "/ɒn ˈdjuːti/",
+   "us": "/ɑːn ˈduːti/"
+  },
+  "syllables": "on du·ty",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“duty”: Anh đọc /ˈdjuːti/ (diu-ti), Mỹ đọc /ˈduːti/, chữ t thường như /d/ nhẹ.",
+   "Nối “on” với “duty” liền mạch: on-DU-ty."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đang trực, đang làm nhiệm vụ",
+    "definition": "Đang trong giờ làm việc và chịu trách nhiệm, nhất là bác sĩ, y tá, cảnh sát.",
+    "pattern": "be on duty",
+    "examples": [
+     {
+      "en": "Which doctor is on duty tonight?",
+      "vi": "Tối nay bác sĩ nào trực?"
+     },
+     {
+      "en": "Two nurses are on duty at the weekend.",
+      "vi": "Cuối tuần có hai y tá trực."
+     },
+     {
+      "en": "The police officer was on duty when it happened.",
+      "vi": "Viên cảnh sát đang làm nhiệm vụ khi chuyện xảy ra."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go on duty",
+    "vi": "vào ca trực",
+    "example": "She goes on duty at 7 p.m."
+   },
+   {
+    "en": "doctor on duty",
+    "vi": "bác sĩ trực"
+   },
+   {
+    "en": "night duty",
+    "vi": "trực đêm"
+   },
+   {
+    "en": "on duty all night",
+    "vi": "trực suốt đêm"
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa là “off duty”: hết ca, không trực.",
+   "Dùng giới từ “on”, không nói “in duty”."
+  ],
+  "antonyms": [
+   "off duty"
+  ],
+  "related": [
+   "shift",
+   "night shift",
+   "nurse",
+   "duty"
+  ]
+ },
+ "outpatient": {
+  "ipa": {
+   "uk": "/ˈaʊtpeɪʃnt/",
+   "us": "/ˈaʊtpeɪʃnt/"
+  },
+  "syllables": "out·pa·tient",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: OUT-pay-shənt; “tient” đọc /ʃnt/, không đọc “ti-ent”.",
+   "“out” là /aʊ/ như “ao”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bệnh nhân ngoại trú",
+    "definition": "Người đến bệnh viện khám, chữa rồi về trong ngày, không nằm lại.",
+    "examples": [
+     {
+      "en": "Outpatients wait on the ground floor.",
+      "vi": "Bệnh nhân ngoại trú chờ ở tầng trệt."
+     },
+     {
+      "en": "She was treated as an outpatient.",
+      "vi": "Cô ấy được điều trị ngoại trú."
+     },
+     {
+      "en": "The clinic sees about 300 outpatients a day.",
+      "vi": "Phòng khám tiếp khoảng 300 bệnh nhân ngoại trú mỗi ngày."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "ngoại trú",
+    "definition": "Dành cho người không cần nằm lại bệnh viện.",
+    "examples": [
+     {
+      "en": "Go to the outpatient department on the left.",
+      "vi": "Đi đến khoa khám ngoại trú bên trái."
+     },
+     {
+      "en": "It's a simple outpatient procedure.",
+      "vi": "Đây là thủ thuật đơn giản, làm xong về trong ngày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "outpatients"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "outpatient clinic",
+    "vi": "phòng khám ngoại trú"
+   },
+   {
+    "en": "outpatient department",
+    "vi": "khoa khám bệnh ngoại trú"
+   },
+   {
+    "en": "as an outpatient",
+    "vi": "theo hình thức ngoại trú",
+    "example": "He is being treated as an outpatient."
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa là “inpatient”: bệnh nhân nội trú, nằm lại viện.",
+   "Viết liền một từ: outpatient."
+  ],
+  "antonyms": [
+   "inpatient"
+  ],
+  "related": [
+   "patient",
+   "clinic",
+   "admit",
+   "consultation"
+  ]
+ },
+ "ointment": {
+  "ipa": {
+   "uk": "/ˈɔɪntmənt/",
+   "us": "/ˈɔɪntmənt/"
+  },
+  "syllables": "oint·ment",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm đầu là nguyên âm đôi /ɔɪ/ như “oi”: OINT-mənt.",
+   "Cụm /ntm/ ở giữa: không thêm nguyên âm giữa “oint” và “ment”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuốc mỡ, thuốc bôi",
+    "definition": "Chất sệt, nhờn dùng bôi lên da để chữa vết thương hoặc bệnh da.",
+    "examples": [
+     {
+      "en": "Put some ointment on the cut.",
+      "vi": "Bôi ít thuốc mỡ lên vết đứt."
+     },
+     {
+      "en": "This ointment helps burns heal faster.",
+      "vi": "Thuốc mỡ này giúp vết bỏng mau lành."
+     },
+     {
+      "en": "The doctor gave me an ointment for my rash.",
+      "vi": "Bác sĩ cho tôi thuốc bôi trị phát ban."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ointments"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "apply ointment",
+    "vi": "bôi thuốc mỡ",
+    "example": "Apply the ointment twice a day."
+   },
+   {
+    "en": "antibiotic ointment",
+    "vi": "thuốc mỡ kháng sinh"
+   },
+   {
+    "en": "a tube of ointment",
+    "vi": "một tuýp thuốc mỡ"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a fly in the ointment",
+    "vi": "con sâu làm rầu nồi canh, điểm trừ nhỏ",
+    "example": "The rain was the only fly in the ointment."
+   }
+  ],
+  "usage_notes": [
+   "Ointment nhờn và đặc hơn “cream” (kem bôi).",
+   "Động từ đi kèm thường là “apply” hoặc “put on”, không dùng “drink/take”."
+  ],
+  "synonyms": [
+   "cream",
+   "balm"
+  ],
+  "related": [
+   "cream",
+   "wound",
+   "dermatologist",
+   "first aid"
+  ]
+ },
+ "oxygen-mask": {
+  "ipa": {
+   "uk": "/ˈɒksɪdʒən mɑːsk/",
+   "us": "/ˈɑːksɪdʒən mæsk/"
+  },
+  "syllables": "ox·y·gen mask",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“oxygen” nhấn âm đầu: OK-si-jən; “g” đọc /dʒ/.",
+   "“mask”: Anh /mɑːsk/, Mỹ /mæsk/; đọc rõ cụm cuối /sk/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mặt nạ thở oxy",
+    "definition": "Mặt nạ úp lên mũi và miệng để cung cấp oxy cho người khó thở.",
+    "examples": [
+     {
+      "en": "The patient was breathing through an oxygen mask.",
+      "vi": "Bệnh nhân đang thở qua mặt nạ oxy."
+     },
+     {
+      "en": "Oxygen masks drop down if the plane loses pressure.",
+      "vi": "Mặt nạ oxy sẽ rơi xuống nếu máy bay mất áp suất."
+     },
+     {
+      "en": "Put on your own oxygen mask first.",
+      "vi": "Hãy đeo mặt nạ oxy của mình trước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oxygen masks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put on an oxygen mask",
+    "vi": "đeo mặt nạ oxy"
+   },
+   {
+    "en": "on an oxygen mask",
+    "vi": "đang thở oxy qua mặt nạ"
+   }
+  ],
+  "usage_notes": [
+   "Trên máy bay, tiếp viên luôn dặn “put on your own mask before helping others”.",
+   "Khác “ventilator”: máy thở làm thay việc thở; mặt nạ oxy chỉ cung cấp thêm oxy."
+  ],
+  "related": [
+   "oxygen",
+   "ventilator",
+   "mask",
+   "critical condition"
+  ]
  }
 }

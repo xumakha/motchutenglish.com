@@ -26950,5 +26950,399 @@
    "tariff",
    "import duty"
   ]
+ },
+ "hand-sanitiser": {
+  "ipa": {
+   "uk": "/ˈhænd sænɪtaɪzə/",
+   "us": "/ˈhænd sænɪtaɪzər/"
+  },
+  "syllables": "hand san·i·tis·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“sanitiser” nhấn âm đầu: SAN-i-tai-zə; “s” giữa đọc /z/.",
+   "“hand” có /æ/ mở miệng rộng, khác “hen”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nước rửa tay sát khuẩn",
+    "definition": "Dung dịch hoặc gel có cồn để làm sạch tay mà không cần nước.",
+    "examples": [
+     {
+      "en": "There is hand sanitiser at the hospital entrance.",
+      "vi": "Có nước rửa tay sát khuẩn ở cửa bệnh viện."
+     },
+     {
+      "en": "I always carry hand sanitiser in my bag.",
+      "vi": "Tôi luôn mang nước rửa tay trong túi."
+     },
+     {
+      "en": "Use hand sanitiser before you eat.",
+      "vi": "Dùng nước rửa tay sát khuẩn trước khi ăn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bottle of hand sanitiser",
+    "vi": "một chai nước rửa tay",
+    "example": "She bought a small bottle of hand sanitiser."
+   },
+   {
+    "en": "alcohol-based hand sanitiser",
+    "vi": "nước rửa tay có cồn"
+   },
+   {
+    "en": "hand sanitiser gel",
+    "vi": "gel rửa tay khô"
+   }
+  ],
+  "usage_notes": [
+   "Là danh từ không đếm được: some hand sanitiser, không nói “a hand sanitiser” khi chỉ chất lỏng.",
+   "Anh viết “sanitiser”, Mỹ viết “sanitizer”."
+  ],
+  "synonyms": [
+   "hand gel"
+  ],
+  "related": [
+   "medical gloves",
+   "soap",
+   "alcohol",
+   "germ"
+  ]
+ },
+ "head-nurse": {
+  "ipa": {
+   "uk": "/ˌhed ˈnɜːs/",
+   "us": "/ˌhed ˈnɜːrs/"
+  },
+  "syllables": "head nurse",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“head” đọc /hed/, “ea” ở đây là /e/ ngắn, không phải /iː/.",
+   "“nurse” kết thúc /s/ rõ; đừng bỏ âm cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "điều dưỡng trưởng, y tá trưởng",
+    "definition": "Y tá phụ trách một khoa, quản lý các y tá khác.",
+    "examples": [
+     {
+      "en": "The head nurse makes the weekly schedule.",
+      "vi": "Điều dưỡng trưởng lập lịch trực hằng tuần."
+     },
+     {
+      "en": "Please speak to the head nurse about visiting hours.",
+      "vi": "Vui lòng hỏi điều dưỡng trưởng về giờ thăm bệnh."
+     },
+     {
+      "en": "She became head nurse after ten years.",
+      "vi": "Sau mười năm, cô ấy trở thành điều dưỡng trưởng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "head nurses"
+   }
+  ],
+  "usage_notes": [
+   "Trong bệnh viện Anh còn gặp “ward sister” hoặc “charge nurse” với nghĩa tương tự.",
+   "“Head” đứng trước danh từ chỉ người đứng đầu: head teacher, head chef."
+  ],
+  "synonyms": [
+   "charge nurse",
+   "ward sister"
+  ],
+  "related": [
+   "nurse",
+   "nursing station",
+   "ward",
+   "matron"
+  ]
+ },
+ "hospital-bed": {
+  "ipa": {
+   "uk": "/ˈhɒspɪtl bed/",
+   "us": "/ˈhɑːspɪtl bed/"
+  },
+  "syllables": "hos·pi·tal bed",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“hospital” nhấn âm đầu: HOS-pi-tl; âm cuối /tl/ gọn.",
+   "“bed” kết thúc /d/: đọc rõ để không nhầm với “bet”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giường bệnh",
+    "definition": "Giường đặc biệt trong bệnh viện, có thể nâng hạ, dành cho bệnh nhân.",
+    "examples": [
+     {
+      "en": "He spent two weeks in a hospital bed.",
+      "vi": "Anh ấy nằm giường bệnh hai tuần."
+     },
+     {
+      "en": "There are not enough hospital beds in the city.",
+      "vi": "Thành phố không đủ giường bệnh."
+     },
+     {
+      "en": "Two patients sometimes share one hospital bed.",
+      "vi": "Đôi khi hai bệnh nhân nằm chung một giường bệnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hospital beds"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in a hospital bed",
+    "vi": "nằm viện, nằm giường bệnh"
+   },
+   {
+    "en": "a shortage of hospital beds",
+    "vi": "thiếu giường bệnh"
+   },
+   {
+    "en": "free hospital bed",
+    "vi": "giường bệnh còn trống"
+   }
+  ],
+  "usage_notes": [
+   "“In hospital” (Anh) / “in the hospital” (Mỹ) = đang nằm viện; “hospital bed” chỉ chiếc giường.",
+   "Số giường bệnh thường dùng để nói về quy mô bệnh viện: a 500-bed hospital."
+  ],
+  "related": [
+   "hospital",
+   "ward",
+   "patient",
+   "hospital gown"
+  ]
+ },
+ "hospital-gown": {
+  "ipa": {
+   "uk": "/ˈhɒspɪtl ɡaʊn/",
+   "us": "/ˈhɑːspɪtl ɡaʊn/"
+  },
+  "syllables": "hos·pi·tal gown",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“gown” đọc /ɡaʊn/ như “gao-n”, không đọc “gôn”.",
+   "Nhấn vào “HOS”: HOS-pi-tl gown."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áo bệnh nhân",
+    "definition": "Áo rộng, mỏng, buộc dây sau lưng, bệnh nhân mặc khi khám hoặc phẫu thuật.",
+    "examples": [
+     {
+      "en": "Please change into this hospital gown.",
+      "vi": "Vui lòng thay chiếc áo bệnh nhân này."
+     },
+     {
+      "en": "He walked down the corridor in a hospital gown.",
+      "vi": "Anh ấy đi dọc hành lang trong bộ áo bệnh nhân."
+     },
+     {
+      "en": "The hospital gown ties at the back.",
+      "vi": "Áo bệnh nhân buộc dây ở phía sau."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hospital gowns"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "change into a hospital gown",
+    "vi": "thay áo bệnh nhân"
+   },
+   {
+    "en": "in a hospital gown",
+    "vi": "mặc áo bệnh nhân"
+   }
+  ],
+  "usage_notes": [
+   "“Gown” cũng là váy dạ hội (evening gown) hoặc áo choàng tốt nghiệp.",
+   "Ở Việt Nam bệnh nhân thường mặc đồ bộ; “hospital gown” chỉ loại áo buộc sau lưng."
+  ],
+  "related": [
+   "patient",
+   "hospital bed",
+   "scrubs",
+   "gown"
+  ]
+ },
+ "heart-rate": {
+  "ipa": {
+   "uk": "/ˈhɑːt reɪt/",
+   "us": "/ˈhɑːrt reɪt/"
+  },
+  "syllables": "heart rate",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“heart” đọc /hɑːt/ như “hart”, không đọc như “hurt” /hɜːt/.",
+   "Nhấn vào “heart”; hai âm /t/ liền nhau chỉ đọc một lần."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhịp tim",
+    "definition": "Số lần tim đập trong một phút.",
+    "examples": [
+     {
+      "en": "My heart rate goes up when I run.",
+      "vi": "Nhịp tim tôi tăng khi chạy."
+     },
+     {
+      "en": "A normal resting heart rate is about 60 to 100.",
+      "vi": "Nhịp tim lúc nghỉ bình thường khoảng 60 đến 100."
+     },
+     {
+      "en": "This watch can measure your heart rate.",
+      "vi": "Chiếc đồng hồ này đo được nhịp tim."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "heart rates"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "resting heart rate",
+    "vi": "nhịp tim lúc nghỉ"
+   },
+   {
+    "en": "heart rate monitor",
+    "vi": "máy đo nhịp tim"
+   },
+   {
+    "en": "raise your heart rate",
+    "vi": "làm tăng nhịp tim",
+    "example": "Cycling raises your heart rate."
+   },
+   {
+    "en": "a high heart rate",
+    "vi": "nhịp tim cao"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “high/low” hoặc “fast/slow” với heart rate, không dùng “big/small”.",
+   "Đơn vị: beats per minute (bpm)."
+  ],
+  "confusables": [
+   {
+    "word": "pulse",
+    "note": "mạch: cảm nhận được ở cổ tay; thường cho cùng con số với nhịp tim."
+   }
+  ],
+  "related": [
+   "pulse",
+   "vital signs",
+   "heart",
+   "check the pulse"
+  ]
+ },
+ "heart-attack": {
+  "ipa": {
+   "uk": "/ˈhɑːt əˌtæk/",
+   "us": "/ˈhɑːrt əˌtæk/"
+  },
+  "syllables": "heart at·tack",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“attack” nhấn âm hai: ə-TAK; nối “heart” với “attack”: har-tə-TAK.",
+   "“heart” /hɑːt/ khác “hurt” /hɜːt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhồi máu cơ tim, cơn đau tim",
+    "definition": "Tình trạng tim bỗng ngừng hoạt động bình thường do máu không đến được, rất nguy hiểm.",
+    "pattern": "have/suffer a heart attack",
+    "examples": [
+     {
+      "en": "My grandfather had a heart attack last year.",
+      "vi": "Năm ngoái ông tôi bị nhồi máu cơ tim."
+     },
+     {
+      "en": "Smoking increases the risk of heart attack.",
+      "vi": "Hút thuốc làm tăng nguy cơ đau tim."
+     },
+     {
+      "en": "He died of a heart attack at sixty.",
+      "vi": "Ông ấy mất vì đau tim năm sáu mươi tuổi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "(thân mật) sự hoảng hồn",
+    "definition": "Dùng phóng đại: làm ai giật mình, sợ hết hồn.",
+    "examples": [
+     {
+      "en": "You nearly gave me a heart attack!",
+      "vi": "Bạn làm tôi suýt đứng tim!"
+     },
+     {
+      "en": "Mum almost had a heart attack when she saw the bill.",
+      "vi": "Mẹ suýt ngất khi thấy hóa đơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "heart attacks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a heart attack",
+    "vi": "bị đau tim"
+   },
+   {
+    "en": "a mild heart attack",
+    "vi": "cơn đau tim nhẹ"
+   },
+   {
+    "en": "a fatal heart attack",
+    "vi": "cơn đau tim gây tử vong"
+   },
+   {
+    "en": "risk of heart attack",
+    "vi": "nguy cơ nhồi máu cơ tim"
+   }
+  ],
+  "usage_notes": [
+   "Động từ đi kèm là “have/suffer”, không dùng “get” trong văn trang trọng.",
+   "“Cardiac arrest” (ngừng tim) là thuật ngữ y khoa khác, nặng hơn."
+  ],
+  "related": [
+   "heart",
+   "cardiologist",
+   "CPR",
+   "heart rate",
+   "cardiac arrest"
+  ]
  }
 }

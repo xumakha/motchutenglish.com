@@ -33536,5 +33536,146 @@
    "export",
    "import duty"
   ]
+ },
+ "follow-up-visit": {
+  "ipa": {
+   "uk": "/ˈfɒləʊ ʌp ˌvɪzɪt/",
+   "us": "/ˈfɑːloʊ ʌp ˌvɪzɪt/"
+  },
+  "syllables": "fol·low-up vis·it",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nối “follow” và “up”: FOL-low-wup, có âm /w/ nối.",
+   "“visit” có “s” đọc /z/: VIZ-it."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "buổi tái khám",
+    "definition": "Lần quay lại gặp bác sĩ để kiểm tra kết quả điều trị.",
+    "examples": [
+     {
+      "en": "Come back for a follow-up visit in two weeks.",
+      "vi": "Hai tuần nữa quay lại tái khám nhé."
+     },
+     {
+      "en": "At the follow-up visit, the doctor removed my stitches.",
+      "vi": "Hôm tái khám, bác sĩ cắt chỉ cho tôi."
+     },
+     {
+      "en": "Don't forget your follow-up visit on Monday.",
+      "vi": "Đừng quên lịch tái khám vào thứ Hai."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "follow-up visits"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "schedule a follow-up visit",
+    "vi": "hẹn lịch tái khám"
+   },
+   {
+    "en": "follow-up appointment",
+    "vi": "lịch hẹn tái khám"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ/tính từ viết có gạch nối “follow-up”; cụm động từ không gạch nối: follow up on a patient.",
+   "Thường nói ngắn: a follow-up."
+  ],
+  "synonyms": [
+   "follow-up appointment",
+   "check-up"
+  ],
+  "related": [
+   "consultation",
+   "appointment",
+   "doctor",
+   "discharge"
+  ]
+ },
+ "first-aid": {
+  "ipa": {
+   "uk": "/ˌfɜːst ˈeɪd/",
+   "us": "/ˌfɜːrst ˈeɪd/"
+  },
+  "syllables": "first aid",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nối /t/ của “first” sang “aid”: fer-STAID.",
+   "“aid” đọc /eɪd/ như “ây-đ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sơ cứu",
+    "definition": "Sự giúp đỡ y tế đơn giản, kịp thời cho người bị thương hoặc ốm trước khi có bác sĩ.",
+    "examples": [
+     {
+      "en": "Every driver should know basic first aid.",
+      "vi": "Tài xế nào cũng nên biết sơ cứu cơ bản."
+     },
+     {
+      "en": "A teacher gave him first aid after he fell.",
+      "vi": "Cô giáo sơ cứu cho cậu ấy sau khi ngã."
+     },
+     {
+      "en": "We learned first aid at school.",
+      "vi": "Chúng tôi học sơ cứu ở trường."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(dùng cho) sơ cứu",
+    "definition": "Dùng trước danh từ: liên quan đến sơ cứu.",
+    "examples": [
+     {
+      "en": "Keep a first-aid kit in your car.",
+      "vi": "Hãy để một hộp sơ cứu trong xe."
+     },
+     {
+      "en": "She took a first-aid course.",
+      "vi": "Cô ấy tham gia một khóa sơ cứu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "first-aid kit",
+    "vi": "hộp sơ cứu, túi cứu thương"
+   },
+   {
+    "en": "give first aid",
+    "vi": "sơ cứu",
+    "example": "He gave first aid to the injured man."
+   },
+   {
+    "en": "first-aid course",
+    "vi": "khóa học sơ cứu"
+   },
+   {
+    "en": "basic first aid",
+    "vi": "sơ cứu cơ bản"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: give first aid, không nói “a first aid”.",
+   "Đứng trước danh từ thì có gạch nối: first-aid kit."
+  ],
+  "related": [
+   "CPR",
+   "bandage",
+   "plaster",
+   "emergency",
+   "splint"
+  ]
  }
 }

@@ -48803,5 +48803,79 @@
    "ward",
    "vaccination"
   ]
+ },
+ "plaster-cast": {
+  "ipa": {
+   "uk": "/ˌplɑːstə ˈkɑːst/",
+   "us": "/ˌplæstər ˈkæst/"
+  },
+  "syllables": "plas·ter cast",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Anh đọc /ɑː/ dài ở cả hai từ; Mỹ đọc /æ/.",
+   "Cụm cuối /st/ trong “cast” đọc rõ /s/ rồi /t/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bó bột",
+    "definition": "Lớp vỏ cứng bằng thạch cao bọc quanh tay chân để giữ xương gãy liền lại.",
+    "pattern": "in a plaster cast",
+    "examples": [
+     {
+      "en": "He had his arm in a plaster cast for six weeks.",
+      "vi": "Anh ấy bó bột tay sáu tuần."
+     },
+     {
+      "en": "Friends wrote their names on her plaster cast.",
+      "vi": "Bạn bè viết tên lên chỗ bó bột của cô ấy."
+     },
+     {
+      "en": "Keep the plaster cast dry.",
+      "vi": "Giữ chỗ bó bột khô ráo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "plaster casts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in plaster",
+    "vi": "đang bó bột",
+    "example": "Her leg is in plaster."
+   },
+   {
+    "en": "put a leg in a cast",
+    "vi": "bó bột chân"
+   },
+   {
+    "en": "take the cast off",
+    "vi": "tháo bột"
+   }
+  ],
+  "usage_notes": [
+   "Thường nói ngắn “cast” hoặc “in plaster” (Anh).",
+   "“Plaster” riêng lẻ ở Anh còn nghĩa là miếng băng dán cá nhân."
+  ],
+  "confusables": [
+   {
+    "word": "splint",
+    "note": "nẹp: cố định tạm, tháo ra được, nhẹ hơn bó bột."
+   }
+  ],
+  "synonyms": [
+   "cast"
+  ],
+  "related": [
+   "splint",
+   "broken bone",
+   "bandage",
+   "x-ray"
+  ]
  }
 }
