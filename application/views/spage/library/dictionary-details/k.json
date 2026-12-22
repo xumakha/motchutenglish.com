@@ -6196,5 +6196,97 @@
    "castle",
    "king"
   ]
+ },
+ "kennel": {
+  "ipa": {
+   "uk": "/ˈkenl/",
+   "us": "/ˈkenl/"
+  },
+  "syllables": "ken·nel",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KEN-l; âm sau rất nhẹ, gần như chỉ còn /l/.",
+   "Không đọc \"ke-nen\"; kết thúc bằng /l/ cong lưỡi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuồng chó, cũi chó",
+    "definition": "Nhà nhỏ hoặc lồng cho chó ngủ, thường đặt ngoài sân.",
+    "examples": [
+     {
+      "en": "Our dog sleeps in a wooden kennel.",
+      "vi": "Chó nhà tôi ngủ trong một cái chuồng gỗ."
+     },
+     {
+      "en": "Dad built a kennel in the garden.",
+      "vi": "Bố làm một cái chuồng chó ngoài vườn."
+     },
+     {
+      "en": "The kennel is too small for a big dog.",
+      "vi": "Cái cũi này quá nhỏ cho chó to."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nơi gửi trông chó",
+    "definition": "Dịch vụ nhận nuôi hộ chó khi chủ đi vắng (thường dùng số nhiều \"kennels\").",
+    "examples": [
+     {
+      "en": "We left our dog at the kennels during Tet.",
+      "vi": "Nhà mình gửi chó ở chỗ trông chó dịp Tết."
+     },
+     {
+      "en": "The kennels charge 150,000 dong a day.",
+      "vi": "Chỗ trông chó lấy 150.000 đồng một ngày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kennels"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dog kennel",
+    "vi": "chuồng chó"
+   },
+   {
+    "en": "boarding kennel",
+    "vi": "nơi gửi trông chó",
+    "example": "Is there a boarding kennel near here?"
+   },
+   {
+    "en": "put the dog in kennels",
+    "vi": "gửi chó cho nơi trông giữ",
+    "example": "We put the dog in kennels for a week."
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh, \"kennels\" (số nhiều) thường là cơ sở nhận trông chó; ở Mỹ \"kennel\" còn là lồng vận chuyển chó."
+  ],
+  "confusables": [
+   {
+    "word": "cage",
+    "note": "lồng nói chung (chim, thú)."
+   },
+   {
+    "word": "hutch",
+    "note": "chuồng thỏ."
+   }
+  ],
+  "synonyms": [
+   "doghouse"
+  ],
+  "related": [
+   "dog",
+   "hutch",
+   "cage",
+   "pet"
+  ]
  }
 }

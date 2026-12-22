@@ -2319,5 +2319,381 @@
    "village-festival",
    "heritage-site"
   ]
+ },
+ "quack": {
+  "ipa": {
+   "uk": "/kwæk/",
+   "us": "/kwæk/"
+  },
+  "syllables": "quack",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"qu\" đọc /kw/: tròn môi ngay sau /k/, gần \"quắc\".",
+   "Âm /æ/ mở rộng miệng, kết thúc bằng /k/ dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "kêu quạc quạc (vịt)",
+    "definition": "Vịt kêu bằng tiếng quạc quạc đặc trưng.",
+    "examples": [
+     {
+      "en": "The ducks quacked by the pond.",
+      "vi": "Lũ vịt kêu quạc quạc bên bờ ao."
+     },
+     {
+      "en": "Can you hear the duck quacking?",
+      "vi": "Bạn có nghe tiếng vịt kêu không?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng quạc quạc",
+    "definition": "Tiếng kêu của vịt.",
+    "examples": [
+     {
+      "en": "The duck gave a loud quack.",
+      "vi": "Con vịt kêu \"quạc\" một tiếng to."
+     },
+     {
+      "en": "Children copy the quack of a duck.",
+      "vi": "Bọn trẻ bắt chước tiếng vịt kêu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lang băm",
+    "definition": "Người giả làm bác sĩ, chữa bệnh không có chuyên môn.",
+    "pattern": "quack doctor",
+    "examples": [
+     {
+      "en": "Don't trust that quack doctor.",
+      "vi": "Đừng tin ông lang băm đó."
+     },
+     {
+      "en": "The quack sold fake medicine.",
+      "vi": "Tên lang băm bán thuốc giả."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "quacked"
+   },
+   {
+    "label": "V-ing",
+    "form": "quacking"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "quacks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "quack quack",
+    "vi": "quạc quạc (tiếng vịt)",
+    "example": "The duck goes quack quack."
+   },
+   {
+    "en": "quack doctor",
+    "vi": "lang băm",
+    "example": "He went to a quack doctor and got worse."
+   },
+   {
+    "en": "quack remedy",
+    "vi": "phương thuốc vớ vẩn"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa \"lang băm\" mang tính chê bai, dùng trong văn nói."
+  ],
+  "confusables": [
+   {
+    "word": "crack",
+    "note": "vết nứt; tiếng rắc: khác âm /kr/."
+   }
+  ],
+  "synonyms": [
+   "charlatan"
+  ],
+  "related": [
+   "duck",
+   "neigh",
+   "oink",
+   "cluck"
+  ]
+ },
+ "quotation": {
+  "ipa": {
+   "uk": "/kwəʊˈteɪʃn/",
+   "us": "/kwoʊˈteɪʃn/"
+  },
+  "syllables": "quo·ta·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"qu\" đọc /kw/; trọng âm ở \"TA\": quo-TA-tion.",
+   "\"tion\" đọc /ʃn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "báo giá",
+    "definition": "Bảng giá dự kiến người bán đưa ra cho một công việc hoặc lô hàng.",
+    "pattern": "a quotation for + N",
+    "examples": [
+     {
+      "en": "Can you send us a quotation for 200 chairs?",
+      "vi": "Anh gửi chúng tôi báo giá cho 200 cái ghế được không?"
+     },
+     {
+      "en": "We got three quotations and chose the cheapest.",
+      "vi": "Chúng tôi nhận ba báo giá và chọn cái rẻ nhất."
+     },
+     {
+      "en": "The quotation is valid for 30 days.",
+      "vi": "Báo giá có hiệu lực trong 30 ngày."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "câu trích dẫn",
+    "definition": "Câu nói hoặc đoạn văn được trích từ người khác.",
+    "examples": [
+     {
+      "en": "She began her speech with a quotation from Ho Chi Minh.",
+      "vi": "Cô ấy mở đầu bài phát biểu bằng một câu trích của Hồ Chí Minh."
+     },
+     {
+      "en": "Put the quotation in inverted commas.",
+      "vi": "Đặt câu trích dẫn trong ngoặc kép."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quotations"
+   },
+   {
+    "label": "Động từ",
+    "form": "quote"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "request a quotation",
+    "vi": "yêu cầu báo giá"
+   },
+   {
+    "en": "send a quotation",
+    "vi": "gửi báo giá"
+   },
+   {
+    "en": "quotation marks",
+    "vi": "dấu ngoặc kép"
+   }
+  ],
+  "usage_notes": [
+   "Trong văn nói, hai nghĩa đều hay rút gọn thành \"quote\": Can I get a quote?",
+   "Viết tắt trong thương mại: RFQ = request for quotation."
+  ],
+  "synonyms": [
+   "quote",
+   "estimate"
+  ],
+  "related": [
+   "purchase order",
+   "price",
+   "procurement"
+  ]
+ },
+ "quarantine": {
+  "ipa": {
+   "uk": "/ˈkwɒrəntiːn/",
+   "us": "/ˈkwɔːrəntiːn/"
+  },
+  "syllables": "quar·an·tine",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: QUAR-an-tine; \"qu\" đọc /kw/.",
+   "Âm cuối \"tine\" đọc /tiːn/, không đọc \"tai\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kiểm dịch",
+    "definition": "Việc kiểm tra và giữ lại động thực vật, hàng hóa để ngăn bệnh lây lan qua biên giới.",
+    "examples": [
+     {
+      "en": "The fruit must pass plant quarantine.",
+      "vi": "Trái cây phải qua kiểm dịch thực vật."
+     },
+     {
+      "en": "Live animals are held in quarantine for a week.",
+      "vi": "Động vật sống bị giữ kiểm dịch một tuần."
+     },
+     {
+      "en": "Get the quarantine certificate before shipping.",
+      "vi": "Lấy giấy chứng nhận kiểm dịch trước khi gửi hàng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cách ly",
+    "definition": "Việc giữ người hoặc động vật riêng ra để tránh lây bệnh.",
+    "examples": [
+     {
+      "en": "He was in quarantine for 14 days.",
+      "vi": "Anh ấy bị cách ly 14 ngày."
+     },
+     {
+      "en": "The whole building was put under quarantine.",
+      "vi": "Cả tòa nhà bị phong tỏa cách ly."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cách ly; kiểm dịch",
+    "definition": "Giữ riêng người, động vật, hàng hóa để tránh lây bệnh.",
+    "examples": [
+     {
+      "en": "The pets were quarantined at the airport.",
+      "vi": "Thú cưng bị cách ly kiểm dịch tại sân bay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "quarantined"
+   },
+   {
+    "label": "V-ing",
+    "form": "quarantining"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in quarantine",
+    "vi": "đang bị cách ly/kiểm dịch"
+   },
+   {
+    "en": "plant quarantine",
+    "vi": "kiểm dịch thực vật"
+   },
+   {
+    "en": "quarantine certificate",
+    "vi": "giấy chứng nhận kiểm dịch"
+   }
+  ],
+  "usage_notes": [
+   "\"Isolation\" là cách ly người đã bị bệnh; \"quarantine\" là cách ly người/vật có thể đã nhiễm."
+  ],
+  "confusables": [
+   {
+    "word": "isolation",
+    "note": "cách ly người đã mắc bệnh."
+   }
+  ],
+  "related": [
+   "fumigation",
+   "inspection",
+   "customs",
+   "isolation"
+  ]
+ },
+ "quota": {
+  "ipa": {
+   "uk": "/ˈkwəʊtə/",
+   "us": "/ˈkwoʊtə/"
+  },
+  "syllables": "quo·ta",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"qu\" đọc /kw/; trọng âm ở âm đầu: QUO-ta.",
+   "Âm đầu là nguyên âm đôi /əʊ/, không đọc \"cô-ta\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạn ngạch",
+    "definition": "Số lượng tối đa được phép nhập, xuất, sản xuất trong một thời gian.",
+    "examples": [
+     {
+      "en": "There is an import quota on sugar.",
+      "vi": "Có hạn ngạch nhập khẩu với đường."
+     },
+     {
+      "en": "The rice export quota was raised this year.",
+      "vi": "Hạn ngạch xuất khẩu gạo đã được nâng năm nay."
+     },
+     {
+      "en": "Fishermen must follow the fishing quota.",
+      "vi": "Ngư dân phải tuân thủ hạn ngạch đánh bắt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chỉ tiêu, định mức",
+    "definition": "Số lượng được giao phải đạt hoặc được phép có.",
+    "examples": [
+     {
+      "en": "Sales staff have a monthly quota.",
+      "vi": "Nhân viên bán hàng có chỉ tiêu hằng tháng."
+     },
+     {
+      "en": "We have used up our data quota.",
+      "vi": "Chúng ta dùng hết dung lượng dữ liệu rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quotas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "import quota",
+    "vi": "hạn ngạch nhập khẩu"
+   },
+   {
+    "en": "export quota",
+    "vi": "hạn ngạch xuất khẩu"
+   },
+   {
+    "en": "meet a quota",
+    "vi": "đạt chỉ tiêu",
+    "example": "She always meets her sales quota."
+   }
+  ],
+  "usage_notes": [
+   "Hay đi với giới từ \"on\": a quota on imports."
+  ],
+  "confusables": [
+   {
+    "word": "quote",
+    "note": "báo giá; trích dẫn."
+   }
+  ],
+  "related": [
+   "tariff",
+   "export licence",
+   "limit",
+   "target"
+  ]
  }
 }

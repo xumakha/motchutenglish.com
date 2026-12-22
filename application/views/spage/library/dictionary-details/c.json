@@ -58388,7 +58388,7 @@
     "pos": "noun",
     "vi": "phin cà phê",
     "definition": "Dụng cụ nhỏ bằng kim loại để pha cà phê nhỏ giọt kiểu Việt Nam.",
-    "pattern": "phin cà phê thường gọi rõ là Vietnamese coffee filter / phin filter",
+    "pattern": "a (Vietnamese) coffee filter · a phin",
     "examples": [
      {
       "en": "Vietnamese coffee drips slowly through a small metal filter.",
@@ -58758,6 +58758,3987 @@
    "team-building",
    "year-end-party",
    "colleague"
+  ]
+ },
+ "cancel-a-meeting": {
+  "ipa": {
+   "uk": "/ˌkænsl ə ˈmiːtɪŋ/",
+   "us": "/ˌkænsl ə ˈmiːt̬ɪŋ/"
+  },
+  "syllables": "can·cel a meet·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“cancel” /ˈkænsl/: hai âm tiết, âm sau rất nhẹ “xồ”; không đọc “can-xen”.",
+   "Nối âm “cancel a” thành /ˈkænslə/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "hủy cuộc họp",
+    "definition": "Quyết định cuộc họp đã lên lịch sẽ không diễn ra nữa.",
+    "examples": [
+     {
+      "en": "The boss had to cancel the meeting because she was ill.",
+      "vi": "Sếp phải hủy cuộc họp vì bị ốm."
+     },
+     {
+      "en": "Don't cancel a meeting at the last minute.",
+      "vi": "Đừng hủy cuộc họp vào phút chót."
+     },
+     {
+      "en": "Today's meeting has been cancelled.",
+      "vi": "Cuộc họp hôm nay đã bị hủy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cancelled (Anh) / canceled (Mỹ)"
+   },
+   {
+    "label": "V-ing",
+    "form": "cancelling / canceling"
+   },
+   {
+    "label": "Danh từ",
+    "form": "cancellation"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at the last minute",
+    "vi": "vào phút chót"
+   },
+   {
+    "en": "cancel and reschedule",
+    "vi": "hủy và dời lịch",
+    "example": "We cancelled and rescheduled for Friday."
+   },
+   {
+    "en": "call off a meeting",
+    "vi": "hủy họp (thân mật)"
+   },
+   {
+    "en": "meeting invitation",
+    "vi": "lời mời họp"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh viết “cancelled, cancelling” (hai l); Anh – Mỹ viết “canceled, canceling”.",
+   "“Postpone” là dời lại, còn “cancel” là hủy hẳn."
+  ],
+  "confusables": [
+   {
+    "word": "postpone",
+    "note": "hoãn, dời lại sang thời gian khác."
+   }
+  ],
+  "synonyms": [
+   "call off a meeting"
+  ],
+  "related": [
+   "cancel",
+   "meeting",
+   "postpone",
+   "agenda",
+   "reschedule"
+  ]
+ },
+ "call-in-sick": {
+  "ipa": {
+   "uk": "/ˌkɔːl ɪn ˈsɪk/",
+   "us": "/ˌkɑːl ɪn ˈsɪk/"
+  },
+  "syllables": "call in sick",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nối âm: “call in” đọc liền /kɔːlɪn/.",
+   "Nhấn vào SICK; “i” ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "gọi điện xin nghỉ ốm",
+    "definition": "Gọi báo cho nơi làm việc rằng mình bị ốm, không đi làm được.",
+    "examples": [
+     {
+      "en": "Lan called in sick this morning.",
+      "vi": "Sáng nay Lan gọi điện xin nghỉ ốm."
+     },
+     {
+      "en": "If you have a fever, call in sick.",
+      "vi": "Nếu bị sốt thì hãy gọi xin nghỉ ốm."
+     },
+     {
+      "en": "Three people called in sick on Monday.",
+      "vi": "Thứ Hai có ba người gọi điện báo ốm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "called in sick"
+   },
+   {
+    "label": "V-ing",
+    "form": "calling in sick"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "call in sick to work",
+    "vi": "gọi điện báo ốm nghỉ làm"
+   },
+   {
+    "en": "take a sick day",
+    "vi": "nghỉ ốm một ngày",
+    "example": "I took a sick day yesterday."
+   },
+   {
+    "en": "feel unwell",
+    "vi": "thấy không khỏe"
+   }
+  ],
+  "usage_notes": [
+   "Thứ tự cố định: call in sick (không nói “call sick in”).",
+   "Gần nghĩa với “take a sick day”; giai đoạn nghỉ ốm dài hơn là “sick-leave”."
+  ],
+  "synonyms": [
+   "phone in sick"
+  ],
+  "related": [
+   "sick",
+   "sick-leave",
+   "illness",
+   "manager"
+  ]
+ },
+ "coffee-break": {
+  "ipa": {
+   "uk": "/ˈkɒfi breɪk/",
+   "us": "/ˈkɔːfi breɪk/"
+  },
+  "syllables": "cof·fee break",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“coffee” nhấn âm đầu: COF-fee; âm /f/ môi răng.",
+   "“break” đọc /breɪk/ như “brếch”, không đọc “brích”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giờ giải lao (uống cà phê)",
+    "definition": "Khoảng nghỉ ngắn trong giờ làm, học hoặc hội thảo để uống nước, ăn nhẹ.",
+    "examples": [
+     {
+      "en": "Let's have a coffee break at 10.",
+      "vi": "10 giờ mình nghỉ giải lao uống cà phê nhé."
+     },
+     {
+      "en": "We chatted during the coffee break.",
+      "vi": "Chúng tôi trò chuyện trong giờ giải lao."
+     },
+     {
+      "en": "There will be a short coffee break after the first talk.",
+      "vi": "Sẽ có giờ giải lao ngắn sau bài nói đầu tiên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "coffee breaks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a coffee break",
+    "vi": "nghỉ giải lao"
+   },
+   {
+    "en": "take a coffee break",
+    "vi": "nghỉ giải lao"
+   },
+   {
+    "en": "during the coffee break",
+    "vi": "trong giờ giải lao"
+   },
+   {
+    "en": "tea break",
+    "vi": "giờ nghỉ uống trà (Anh)"
+   }
+  ],
+  "usage_notes": [
+   "Không nhất thiết phải uống cà phê; chỉ là giờ nghỉ ngắn.",
+   "Người Anh cũng hay nói “tea break”."
+  ],
+  "synonyms": [
+   "break",
+   "tea break"
+  ],
+  "related": [
+   "break",
+   "coffee",
+   "pantry",
+   "lunch break",
+   "seminar"
+  ]
+ },
+ "container": {
+  "ipa": {
+   "uk": "/kənˈteɪnə/",
+   "us": "/kənˈteɪnər/"
+  },
+  "syllables": "con·tain·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: con-TAI-ner, không nhấn âm đầu như tiếng Việt “công-ten-nơ”.",
+   "Âm “tai” là /teɪ/ như “tây”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồ đựng, hộp, thùng chứa",
+    "definition": "Vật như hộp, lọ, thùng, chai dùng để chứa đồ.",
+    "examples": [
+     {
+      "en": "Keep the rice in an airtight container.",
+      "vi": "Bảo quản gạo trong hộp kín."
+     },
+     {
+      "en": "I bring lunch to work in a plastic container.",
+      "vi": "Tôi mang cơm trưa đi làm trong hộp nhựa."
+     },
+     {
+      "en": "Please recycle empty containers.",
+      "vi": "Vui lòng tái chế các vỏ hộp rỗng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "công-te-nơ",
+    "definition": "Thùng kim loại cỡ lớn dùng để chở hàng trên tàu, xe tải.",
+    "examples": [
+     {
+      "en": "Hundreds of containers arrive at Hai Phong port every day.",
+      "vi": "Hàng trăm công-te-nơ cập cảng Hải Phòng mỗi ngày."
+     },
+     {
+      "en": "The truck is carrying a shipping container.",
+      "vi": "Chiếc xe tải đang chở một công-te-nơ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "containers"
+   },
+   {
+    "label": "Động từ",
+    "form": "contain"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "plastic container",
+    "vi": "hộp nhựa"
+   },
+   {
+    "en": "airtight container",
+    "vi": "hộp kín khí"
+   },
+   {
+    "en": "food container",
+    "vi": "hộp đựng thức ăn"
+   },
+   {
+    "en": "shipping container",
+    "vi": "công-te-nơ vận chuyển"
+   },
+   {
+    "en": "container ship",
+    "vi": "tàu công-te-nơ"
+   }
+  ],
+  "usage_notes": [
+   "Từ chung cho mọi đồ đựng; khi biết rõ thì dùng từ cụ thể: box, jar, bottle, can.",
+   "Động từ “contain” nghĩa là chứa, bao gồm."
+  ],
+  "related": [
+   "contain",
+   "box",
+   "jar",
+   "crate",
+   "tank"
+  ]
+ },
+ "cardboard-box": {
+  "ipa": {
+   "uk": "/ˌkɑːdbɔːd ˈbɒks/",
+   "us": "/ˌkɑːrdbɔːrd ˈbɑːks/"
+  },
+  "syllables": "card·board box",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“cardboard” nhấn âm đầu: CARD-board; chữ “oa” đọc /ɔː/ như “o” dài.",
+   "“box” /bɒks/ kết thúc /ks/ như “kx”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thùng các-tông, hộp giấy cứng",
+    "definition": "Hộp làm bằng bìa cứng, dùng để đóng gói và chuyển đồ.",
+    "examples": [
+     {
+      "en": "We packed our books into cardboard boxes.",
+      "vi": "Chúng tôi xếp sách vào thùng các-tông."
+     },
+     {
+      "en": "The cat loves sleeping in a cardboard box.",
+      "vi": "Con mèo thích ngủ trong thùng giấy."
+     },
+     {
+      "en": "Flatten cardboard boxes before you recycle them.",
+      "vi": "Gấp dẹt thùng các-tông trước khi đem tái chế."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cardboard boxes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "empty cardboard box",
+    "vi": "thùng các-tông rỗng"
+   },
+   {
+    "en": "pack into a cardboard box",
+    "vi": "xếp vào thùng các-tông"
+   },
+   {
+    "en": "tape up a box",
+    "vi": "dán băng dính thùng",
+    "example": "Tape up the box tightly."
+   },
+   {
+    "en": "flatten a box",
+    "vi": "gấp dẹt thùng"
+   }
+  ],
+  "usage_notes": [
+   "Người Việt hay gọi “thùng carton”; trong tiếng Anh “carton” thường là hộp giấy đựng sữa, nước ép, còn thùng to là “cardboard box”.",
+   "Số nhiều của “box” là “boxes”."
+  ],
+  "confusables": [
+   {
+    "word": "carton",
+    "note": "hộp giấy đựng sữa, nước ép; hoặc tút thuốc lá."
+   }
+  ],
+  "related": [
+   "cardboard",
+   "box",
+   "carton",
+   "parcel",
+   "bubble-wrap"
+  ]
+ },
+ "can": {
+  "ipa": {
+   "uk": "/kæn/",
+   "us": "/kæn/"
+  },
+  "syllables": "can",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Động từ khuyết thiếu thường đọc yếu /kən/ trong câu (I can swim), chỉ đọc mạnh /kæn/ khi nhấn mạnh hoặc đứng cuối câu.",
+   "Dạng phủ định “can't” giọng Anh /kɑːnt/, giọng Mỹ /kænt/; nhớ phát âm /t/ để không nghe nhầm thành “can”.",
+   "Danh từ “cái lon” luôn đọc mạnh /kæn/."
+  ],
+  "senses": [
+   {
+    "pos": "modal verb",
+    "vi": "có thể, biết (làm gì)",
+    "definition": "Diễn tả khả năng, sự cho phép hoặc lời đề nghị.",
+    "pattern": "can + V nguyên mẫu · can't / cannot",
+    "examples": [
+     {
+      "en": "I can speak a little Japanese.",
+      "vi": "Tôi nói được chút tiếng Nhật."
+     },
+     {
+      "en": "Can I use your phone?",
+      "vi": "Tôi dùng điện thoại của bạn được không?"
+     },
+     {
+      "en": "You can park here after 6 p.m.",
+      "vi": "Sau 6 giờ tối bạn có thể đỗ xe ở đây."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái lon, hộp",
+    "definition": "Hộp kim loại kín đựng đồ uống hoặc thức ăn.",
+    "examples": [
+     {
+      "en": "He drank a can of Coke.",
+      "vi": "Anh ấy uống một lon Coca."
+     },
+     {
+      "en": "Put the empty cans in the recycling bin.",
+      "vi": "Bỏ vỏ lon vào thùng tái chế."
+     },
+     {
+      "en": "We need two cans of tomatoes for this soup.",
+      "vi": "Món súp này cần hai hộp cà chua."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đóng hộp",
+    "definition": "Cho thức ăn vào hộp kim loại kín để bảo quản.",
+    "examples": [
+     {
+      "en": "This factory cans fish for export.",
+      "vi": "Nhà máy này đóng hộp cá để xuất khẩu."
+     },
+     {
+      "en": "Canned food lasts a long time.",
+      "vi": "Đồ hộp để được lâu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Phủ định",
+    "form": "cannot / can't"
+   },
+   {
+    "label": "Quá khứ (động từ khuyết thiếu)",
+    "form": "could"
+   },
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "cans"
+   },
+   {
+    "label": "Quá khứ (đóng hộp)",
+    "form": "canned"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a can of beer",
+    "vi": "một lon bia"
+   },
+   {
+    "en": "tin can",
+    "vi": "lon thiếc"
+   },
+   {
+    "en": "canned food",
+    "vi": "đồ hộp"
+   },
+   {
+    "en": "can opener",
+    "vi": "cái mở hộp"
+   },
+   {
+    "en": "watering can",
+    "vi": "bình tưới cây"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a can of worms",
+    "vi": "chuyện rắc rối khó lường",
+    "example": "Changing the rules would open a can of worms."
+   }
+  ],
+  "usage_notes": [
+   "Sau “can” dùng động từ nguyên mẫu không “to”: can swim, không nói “can to swim”.",
+   "Người Anh hay dùng “tin” cho đồ hộp thức ăn, còn “can” cho đồ uống; người Mỹ dùng “can” cho cả hai."
+  ],
+  "confusables": [
+   {
+    "word": "could",
+    "note": "quá khứ của can; cũng dùng để hỏi lịch sự hơn."
+   },
+   {
+    "word": "tin",
+    "note": "hộp thiếc (Anh), đồng nghĩa với can đựng thức ăn."
+   }
+  ],
+  "synonyms": [
+   "be able to",
+   "tin"
+  ],
+  "related": [
+   "could",
+   "able",
+   "tin",
+   "bottle",
+   "container"
+  ]
+ },
+ "carton": {
+  "ipa": {
+   "uk": "/ˈkɑːtn/",
+   "us": "/ˈkɑːrtn/"
+  },
+  "syllables": "car·ton",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: CAR-ton. Âm sau rất nhẹ /tn/, gần như không có nguyên âm, không đọc “các-tông”.",
+   "“a” dài /ɑː/, giọng Mỹ có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hộp giấy (đựng sữa, nước ép)",
+    "definition": "Hộp làm bằng giấy cứng phủ lớp chống thấm, đựng đồ uống hoặc thức ăn.",
+    "examples": [
+     {
+      "en": "I buy a carton of milk every morning.",
+      "vi": "Sáng nào tôi cũng mua một hộp sữa giấy."
+     },
+     {
+      "en": "There's a carton of orange juice in the fridge.",
+      "vi": "Trong tủ lạnh có một hộp nước cam."
+     },
+     {
+      "en": "Fold the empty carton before throwing it away.",
+      "vi": "Gấp hộp giấy rỗng trước khi vứt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tút, hộp lớn đựng nhiều gói",
+    "definition": "Hộp chứa nhiều gói nhỏ cùng loại, như tút thuốc lá, khay trứng.",
+    "examples": [
+     {
+      "en": "He bought a carton of cigarettes at the airport.",
+      "vi": "Anh ấy mua một tút thuốc lá ở sân bay."
+     },
+     {
+      "en": "A carton of eggs costs about 40,000 dong.",
+      "vi": "Một hộp trứng giá khoảng 40.000 đồng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cartons"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a carton of milk",
+    "vi": "một hộp sữa"
+   },
+   {
+    "en": "milk carton",
+    "vi": "hộp sữa giấy"
+   },
+   {
+    "en": "egg carton",
+    "vi": "hộp đựng trứng"
+   },
+   {
+    "en": "juice carton",
+    "vi": "hộp nước ép"
+   }
+  ],
+  "usage_notes": [
+   "Người Việt gọi “thùng carton” cho thùng giấy to; trong tiếng Anh thùng đó là “cardboard-box”.",
+   "“A carton of” chỉ lượng: a carton of eggs."
+  ],
+  "confusables": [
+   {
+    "word": "cardboard box",
+    "note": "thùng các-tông."
+   },
+   {
+    "word": "cartoon",
+    "note": "phim hoạt hình; phát âm /kɑːˈtuːn/."
+   }
+  ],
+  "related": [
+   "box",
+   "cardboard-box",
+   "milk",
+   "packet",
+   "container"
+  ]
+ },
+ "crate": {
+  "ipa": {
+   "uk": "/kreɪt/",
+   "us": "/kreɪt/"
+  },
+  "syllables": "crate",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Cụm /kr/ đầu đọc liền; nguyên âm đôi /eɪ/ như “ây”; /t/ cuối dứt khoát.",
+   "Không nhầm với “create” /kriˈeɪt/ (hai âm tiết)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái thùng, cái sọt, két",
+    "definition": "Thùng gỗ, nhựa hoặc khung để chở hàng như chai, rau quả.",
+    "examples": [
+     {
+      "en": "The workers loaded crates of mangoes onto the truck.",
+      "vi": "Công nhân bốc những sọt xoài lên xe tải."
+     },
+     {
+      "en": "He carried a crate of beer to the party.",
+      "vi": "Anh ấy vác một két bia đến bữa tiệc."
+     },
+     {
+      "en": "Wooden crates are stacked in the warehouse.",
+      "vi": "Thùng gỗ được xếp chồng trong kho."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đóng thùng",
+    "definition": "Cho hàng vào thùng để vận chuyển.",
+    "examples": [
+     {
+      "en": "The machines were crated and shipped to Japan.",
+      "vi": "Máy móc được đóng thùng và chở sang Nhật."
+     },
+     {
+      "en": "We crated the dog for the long flight.",
+      "vi": "Chúng tôi cho chó vào chuồng vận chuyển cho chuyến bay dài."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "crates"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "crated"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a crate of beer",
+    "vi": "một két bia"
+   },
+   {
+    "en": "wooden crate",
+    "vi": "thùng gỗ"
+   },
+   {
+    "en": "plastic crate",
+    "vi": "sọt nhựa"
+   },
+   {
+    "en": "crate of fruit",
+    "vi": "sọt trái cây"
+   }
+  ],
+  "usage_notes": [
+   "Két bia, sọt rau quả, chuồng vận chuyển thú cưng đều có thể gọi là “crate”.",
+   "Khác “box”: crate thường thô, có khe hở, chắc để chở nặng."
+  ],
+  "confusables": [
+   {
+    "word": "create",
+    "note": "tạo ra; hai âm tiết /kriˈeɪt/."
+   }
+  ],
+  "related": [
+   "box",
+   "container",
+   "barrel",
+   "stack",
+   "warehouse"
+  ]
+ },
+ "case": {
+  "ipa": {
+   "uk": "/keɪs/",
+   "us": "/keɪs/"
+  },
+  "syllables": "case",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /keɪs/ với nguyên âm đôi “ây” và /s/ cuối (không phải /z/). Gần như “kêys”.",
+   "Phân biệt với “cash” /kæʃ/ (tiền mặt)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trường hợp",
+    "definition": "Một tình huống hoặc ví dụ cụ thể của điều gì đó.",
+    "examples": [
+     {
+      "en": "In that case, we'll meet tomorrow.",
+      "vi": "Nếu vậy thì mai mình gặp nhé."
+     },
+     {
+      "en": "Take an umbrella in case it rains.",
+      "vi": "Mang ô theo phòng khi trời mưa."
+     },
+     {
+      "en": "In most cases, the test is free.",
+      "vi": "Trong hầu hết trường hợp, xét nghiệm miễn phí."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hộp đựng, bao đựng",
+    "definition": "Hộp hoặc vỏ để đựng và bảo vệ đồ vật.",
+    "examples": [
+     {
+      "en": "I need a new phone case.",
+      "vi": "Tôi cần một cái ốp điện thoại mới."
+     },
+     {
+      "en": "Put your glasses back in the case.",
+      "vi": "Cất kính vào hộp đi."
+     },
+     {
+      "en": "She packed her clothes in a small case.",
+      "vi": "Cô ấy xếp quần áo vào chiếc va li nhỏ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vụ án, vụ việc",
+    "definition": "Sự việc được cảnh sát điều tra hoặc tòa án xét xử.",
+    "examples": [
+     {
+      "en": "The police are investigating the case.",
+      "vi": "Cảnh sát đang điều tra vụ việc."
+     },
+     {
+      "en": "She won the case in court.",
+      "vi": "Cô ấy thắng kiện tại tòa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ca bệnh",
+    "definition": "Một người mắc bệnh hoặc một lần xuất hiện bệnh.",
+    "examples": [
+     {
+      "en": "There were ten new cases of dengue fever.",
+      "vi": "Có mười ca sốt xuất huyết mới."
+     },
+     {
+      "en": "It was a mild case of flu.",
+      "vi": "Đó là một ca cúm nhẹ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cases"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in case",
+    "vi": "phòng khi"
+   },
+   {
+    "en": "in that case",
+    "vi": "nếu vậy thì"
+   },
+   {
+    "en": "phone case",
+    "vi": "ốp điện thoại"
+   },
+   {
+    "en": "pencil case",
+    "vi": "hộp bút"
+   },
+   {
+    "en": "court case",
+    "vi": "vụ kiện"
+   },
+   {
+    "en": "just in case",
+    "vi": "để phòng xa",
+    "example": "Bring some cash, just in case."
+   }
+  ],
+  "usage_notes": [
+   "“In case” (phòng khi) khác “if” (nếu): Take a coat in case it gets cold = mang áo phòng khi trời lạnh.",
+   "Va li có thể gọi “suitcase” hoặc ngắn gọn “case” (Anh)."
+  ],
+  "synonyms": [
+   "situation",
+   "instance",
+   "box",
+   "container"
+  ],
+  "related": [
+   "suitcase",
+   "pencil case",
+   "container",
+   "example"
+  ]
+ },
+ "cage": {
+  "ipa": {
+   "uk": "/keɪdʒ/",
+   "us": "/keɪdʒ/"
+  },
+  "syllables": "cage",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /keɪdʒ/: “kây” + âm /dʒ/ cuối như “chơ” nhẹ.",
+   "Đừng bỏ âm cuối thành “kây”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái lồng, cái chuồng",
+    "definition": "Lồng có song chắn để nhốt chim, thú.",
+    "examples": [
+     {
+      "en": "My grandfather keeps a bird in a bamboo cage.",
+      "vi": "Ông tôi nuôi một con chim trong lồng tre."
+     },
+     {
+      "en": "Don't put your hand in the lion's cage.",
+      "vi": "Đừng thò tay vào chuồng sư tử."
+     },
+     {
+      "en": "The hamster ran around its cage all night.",
+      "vi": "Con chuột hamster chạy quanh lồng cả đêm."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nhốt vào lồng",
+    "definition": "Giữ con vật trong lồng.",
+    "examples": [
+     {
+      "en": "The tiger was caged for years.",
+      "vi": "Con hổ bị nhốt trong lồng nhiều năm."
+     },
+     {
+      "en": "I don't like caging wild birds.",
+      "vi": "Tôi không thích nhốt chim hoang dã."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cages"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "caged"
+   },
+   {
+    "label": "Tính từ",
+    "form": "caged (bị nhốt)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bird cage",
+    "vi": "lồng chim"
+   },
+   {
+    "en": "in a cage",
+    "vi": "trong lồng"
+   },
+   {
+    "en": "let out of a cage",
+    "vi": "thả ra khỏi lồng"
+   },
+   {
+    "en": "caged bird",
+    "vi": "chim lồng"
+   }
+  ],
+  "usage_notes": [
+   "Lồng chim viết “birdcage” hoặc “bird cage”.",
+   "Chuồng gà, chuồng heo lớn không gọi “cage” mà là “coop”, “pen”, “sty”."
+  ],
+  "related": [
+   "bird",
+   "zoo",
+   "pet",
+   "guinea-pig",
+   "ferret"
+  ]
+ },
+ "cool-box": {
+  "ipa": {
+   "uk": "/ˈkuːl bɒks/",
+   "us": "/ˈkuːl bɑːks/"
+  },
+  "syllables": "cool box",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“cool” /kuːl/ có “u” dài và /l/ cuối; nhấn vào COOL.",
+   "“box” /bɒks/ kết thúc /ks/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thùng giữ lạnh",
+    "definition": "Thùng cách nhiệt đựng đá và đồ ăn uống khi đi chơi.",
+    "examples": [
+     {
+      "en": "We packed drinks and ice in the cool box.",
+      "vi": "Chúng tôi xếp đồ uống và đá vào thùng giữ lạnh."
+     },
+     {
+      "en": "Bring a cool box to the beach.",
+      "vi": "Mang theo thùng giữ lạnh ra biển nhé."
+     },
+     {
+      "en": "The fish stayed fresh in the cool box.",
+      "vi": "Cá vẫn tươi trong thùng giữ lạnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cool boxes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pack a cool box",
+    "vi": "xếp đồ vào thùng giữ lạnh"
+   },
+   {
+    "en": "ice pack",
+    "vi": "túi đá khô giữ lạnh"
+   },
+   {
+    "en": "picnic",
+    "vi": "dã ngoại"
+   }
+  ],
+  "usage_notes": [
+   "“Cool box” là cách nói Anh; người Mỹ gọi là “cooler”.",
+   "Có thể viết liền “coolbox”."
+  ],
+  "synonyms": [
+   "cooler",
+   "ice box"
+  ],
+  "related": [
+   "picnic",
+   "ice",
+   "container",
+   "flask"
+  ]
+ },
+ "cork": {
+  "ipa": {
+   "uk": "/kɔːk/",
+   "us": "/kɔːrk/"
+  },
+  "syllables": "cork",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm /ɔː/ như “o” dài; giọng Mỹ có /r/. Đọc gần “cooc”.",
+   "Không nhầm với “coke” /kəʊk/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nút bần, nút chai",
+    "definition": "Nút đậy chai rượu làm bằng vỏ cây bần.",
+    "examples": [
+     {
+      "en": "He pulled the cork out of the wine bottle.",
+      "vi": "Anh ấy rút nút bần ra khỏi chai rượu."
+     },
+     {
+      "en": "The cork popped loudly.",
+      "vi": "Nút chai bật ra kêu lớn."
+     },
+     {
+      "en": "Keep the cork to close the bottle again.",
+      "vi": "Giữ nút lại để đóng chai."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bần (vật liệu)",
+    "definition": "Vật liệu nhẹ, xốp lấy từ vỏ cây sồi bần.",
+    "examples": [
+     {
+      "en": "The notice board is made of cork.",
+      "vi": "Bảng ghim giấy làm bằng bần."
+     },
+     {
+      "en": "Cork floats on water.",
+      "vi": "Bần nổi trên mặt nước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "corks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pull the cork",
+    "vi": "rút nút chai"
+   },
+   {
+    "en": "cork board",
+    "vi": "bảng ghim bằng bần"
+   },
+   {
+    "en": "pop the cork",
+    "vi": "mở nút (thường để ăn mừng)"
+   },
+   {
+    "en": "cork mat",
+    "vi": "tấm lót bằng bần"
+   }
+  ],
+  "usage_notes": [
+   "Dụng cụ mở nút bần là “corkscrew”.",
+   "Vật liệu “cork” không đếm được; nút chai “a cork” đếm được."
+  ],
+  "confusables": [
+   {
+    "word": "coke",
+    "note": "Coca-Cola; than cốc."
+   },
+   {
+    "word": "cap",
+    "note": "nắp chai kim loại, nhựa."
+   }
+  ],
+  "related": [
+   "corkscrew",
+   "bottle",
+   "bottle-cap",
+   "wine"
+  ]
+ },
+ "cotton": {
+  "ipa": {
+   "uk": "/ˈkɒtn/",
+   "us": "/ˈkɑːtn/"
+  },
+  "syllables": "cot·ton",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: COT-ton; âm sau /tn/ gần như không có nguyên âm, không đọc “cốt-tông”.",
+   "Giọng Mỹ “o” đọc /ɑː/ như “a”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vải cotton, vải bông",
+    "definition": "Vải làm từ sợi cây bông, mềm và thấm mồ hôi.",
+    "examples": [
+     {
+      "en": "Cotton T-shirts are cool in summer.",
+      "vi": "Áo phông cotton mát vào mùa hè."
+     },
+     {
+      "en": "This shirt is 100% cotton.",
+      "vi": "Áo này 100% cotton."
+     },
+     {
+      "en": "Babies' clothes are usually made of cotton.",
+      "vi": "Quần áo trẻ sơ sinh thường làm bằng vải bông."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cây bông, bông",
+    "definition": "Cây trồng lấy sợi trắng mềm; sợi bông đó.",
+    "examples": [
+     {
+      "en": "Farmers grow cotton in Ninh Thuan.",
+      "vi": "Nông dân trồng bông ở Ninh Thuận."
+     },
+     {
+      "en": "Clean the cut with a piece of cotton.",
+      "vi": "Lau vết đứt bằng một miếng bông."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "100% cotton",
+    "vi": "100% cotton"
+   },
+   {
+    "en": "cotton wool",
+    "vi": "bông gòn (Anh)"
+   },
+   {
+    "en": "cotton bud",
+    "vi": "tăm bông (Anh)"
+   },
+   {
+    "en": "cotton candy",
+    "vi": "kẹo bông (Mỹ)"
+   },
+   {
+    "en": "pure cotton",
+    "vi": "cotton nguyên chất"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: không nói “a cotton”.",
+   "Bông gòn y tế: Anh gọi “cotton wool”, Mỹ gọi “cotton balls”."
+  ],
+  "related": [
+   "fabric",
+   "linen",
+   "wool",
+   "silk",
+   "denim"
+  ]
+ },
+ "cardboard": {
+  "ipa": {
+   "uk": "/ˈkɑːdbɔːd/",
+   "us": "/ˈkɑːrdbɔːrd/"
+  },
+  "syllables": "card·board",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: CARD-board. Chữ “oa” đọc /ɔː/ như “o” dài, không đọc “bô-át”.",
+   "Hai âm /d/ đều nhẹ, đừng thêm nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bìa các-tông, giấy bìa cứng",
+    "definition": "Giấy dày và cứng dùng làm hộp, thùng.",
+    "examples": [
+     {
+      "en": "The kids made a robot out of cardboard.",
+      "vi": "Bọn trẻ làm con rô bốt bằng bìa các-tông."
+     },
+     {
+      "en": "Recycle cardboard in the blue bin.",
+      "vi": "Bỏ bìa các-tông vào thùng tái chế màu xanh."
+     },
+     {
+      "en": "Cut a piece of cardboard for the sign.",
+      "vi": "Cắt một miếng bìa cứng để làm biển."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nhạt nhẽo, không thật",
+    "definition": "(Nhân vật, ý tưởng) thiếu chiều sâu, không sinh động.",
+    "examples": [
+     {
+      "en": "The characters in the film are a bit cardboard.",
+      "vi": "Nhân vật trong phim hơi nhạt nhẽo."
+     },
+     {
+      "en": "The story has cardboard villains.",
+      "vi": "Câu chuyện có những kẻ ác thiếu chiều sâu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cardboard-box",
+    "vi": "thùng các-tông"
+   },
+   {
+    "en": "a piece of cardboard",
+    "vi": "một miếng bìa"
+   },
+   {
+    "en": "cardboard cut-out",
+    "vi": "hình cắt bằng bìa"
+   },
+   {
+    "en": "recycled cardboard",
+    "vi": "bìa tái chế"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: a piece/sheet of cardboard.",
+   "Người Việt gọi “các-tông”, nhưng trong tiếng Anh “carton” là hộp giấy (sữa), không phải chất liệu."
+  ],
+  "confusables": [
+   {
+    "word": "carton",
+    "note": "hộp giấy đựng sữa, nước ép."
+   }
+  ],
+  "related": [
+   "paper",
+   "cardboard-box",
+   "carton",
+   "recycle",
+   "material"
+  ]
+ },
+ "concrete": {
+  "ipa": {
+   "uk": "/ˈkɒŋkriːt/",
+   "us": "/ˈkɑːnkriːt/"
+  },
+  "syllables": "con·crete",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu khi là danh từ: CON-crete. “n” đọc /ŋ/ trước /k/ (giọng Anh).",
+   "“crete” /kriːt/ có “i” dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bê tông",
+    "definition": "Vật liệu xây dựng làm từ xi măng, cát, đá và nước.",
+    "examples": [
+     {
+      "en": "The bridge is made of concrete and steel.",
+      "vi": "Cây cầu làm bằng bê tông và thép."
+     },
+     {
+      "en": "The workers poured concrete for the floor.",
+      "vi": "Công nhân đổ bê tông làm sàn."
+     },
+     {
+      "en": "The city has too much concrete and too few trees.",
+      "vi": "Thành phố có quá nhiều bê tông, quá ít cây xanh."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "cụ thể, rõ ràng",
+    "definition": "Có thật, xác định, không mơ hồ.",
+    "examples": [
+     {
+      "en": "Can you give me a concrete example?",
+      "vi": "Bạn có thể cho tôi một ví dụ cụ thể không?"
+     },
+     {
+      "en": "We need concrete evidence.",
+      "vi": "Chúng ta cần bằng chứng cụ thể."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "concretely"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "reinforced concrete",
+    "vi": "bê tông cốt thép"
+   },
+   {
+    "en": "pour concrete",
+    "vi": "đổ bê tông"
+   },
+   {
+    "en": "concrete example",
+    "vi": "ví dụ cụ thể"
+   },
+   {
+    "en": "concrete plan",
+    "vi": "kế hoạch cụ thể"
+   },
+   {
+    "en": "concrete jungle",
+    "vi": "rừng bê tông (thành phố đông đúc)"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: không nói “a concrete”.",
+   "Nghĩa “cụ thể” trái với “abstract” (trừu tượng)."
+  ],
+  "confusables": [
+   {
+    "word": "cement",
+    "note": "xi măng: một thành phần của bê tông."
+   }
+  ],
+  "antonyms": [
+   "abstract"
+  ],
+  "related": [
+   "cement",
+   "steel",
+   "brick",
+   "sand",
+   "building"
+  ]
+ },
+ "cement": {
+  "ipa": {
+   "uk": "/sɪˈment/",
+   "us": "/sɪˈment/"
+  },
+  "syllables": "ce·ment",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: ce-MENT. Chữ “c” đọc /s/, không đọc “xi-măng” hay “ce”.",
+   "Âm cuối /nt/ phải đọc đủ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xi măng",
+    "definition": "Bột màu xám trộn với nước, cát để xây và kết dính gạch, đá.",
+    "examples": [
+     {
+      "en": "They mixed cement and sand to build the wall.",
+      "vi": "Họ trộn xi măng và cát để xây tường."
+     },
+     {
+      "en": "A bag of cement costs about 90,000 dong.",
+      "vi": "Một bao xi măng giá khoảng 90.000 đồng."
+     },
+     {
+      "en": "The cement needs a day to dry.",
+      "vi": "Xi măng cần một ngày để khô."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "củng cố, thắt chặt",
+    "definition": "Làm cho mối quan hệ hay vị trí vững chắc hơn.",
+    "examples": [
+     {
+      "en": "The visit cemented the friendship between the two countries.",
+      "vi": "Chuyến thăm thắt chặt tình hữu nghị giữa hai nước."
+     },
+     {
+      "en": "This win cemented his place in the team.",
+      "vi": "Chiến thắng này củng cố vị trí của anh ấy trong đội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cemented"
+   },
+   {
+    "label": "V-ing",
+    "form": "cementing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bag of cement",
+    "vi": "một bao xi măng"
+   },
+   {
+    "en": "mix cement",
+    "vi": "trộn xi măng"
+   },
+   {
+    "en": "cement factory",
+    "vi": "nhà máy xi măng"
+   },
+   {
+    "en": "cement a relationship",
+    "vi": "thắt chặt quan hệ"
+   }
+  ],
+  "usage_notes": [
+   "Trong văn nói, người ta hay gọi nhầm bê tông là “cement”; chính xác thì “concrete” là bê tông, “cement” là xi măng.",
+   "Danh từ không đếm được: a bag of cement."
+  ],
+  "confusables": [
+   {
+    "word": "concrete",
+    "note": "bê tông (xi măng + cát + đá + nước)."
+   }
+  ],
+  "related": [
+   "concrete",
+   "brick",
+   "sand",
+   "sack",
+   "builder"
+  ]
+ },
+ "clay": {
+  "ipa": {
+   "uk": "/kleɪ/",
+   "us": "/kleɪ/"
+  },
+  "syllables": "clay",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Cụm /kl/ đầu đọc liền; nguyên âm đôi /eɪ/ như “ây”: “klây”.",
+   "Không chèn “ơ” giữa k và l."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đất sét",
+    "definition": "Đất mịn, dẻo khi ướt, cứng khi nung, dùng làm gốm, gạch.",
+    "examples": [
+     {
+      "en": "Bat Trang potters shape clay into vases.",
+      "vi": "Thợ gốm Bát Tràng nặn đất sét thành bình."
+     },
+     {
+      "en": "The children made animals out of clay.",
+      "vi": "Bọn trẻ nặn con vật bằng đất sét."
+     },
+     {
+      "en": "Clay pots keep water cool.",
+      "vi": "Chum đất giữ nước mát."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clay pot",
+    "vi": "nồi đất"
+   },
+   {
+    "en": "modelling clay",
+    "vi": "đất nặn"
+   },
+   {
+    "en": "shape clay",
+    "vi": "nặn đất sét"
+   },
+   {
+    "en": "fired clay",
+    "vi": "đất nung"
+   },
+   {
+    "en": "clay soil",
+    "vi": "đất sét (trồng trọt)"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: a lump of clay.",
+   "Đất nặn cho trẻ em có thể gọi “modelling clay” hoặc tên thương hiệu “Play-Doh”."
+  ],
+  "related": [
+   "pottery",
+   "ceramic",
+   "brick",
+   "porcelain",
+   "mud"
+  ]
+ },
+ "copper": {
+  "ipa": {
+   "uk": "/ˈkɒpə/",
+   "us": "/ˈkɑːpər/"
+  },
+  "syllables": "cop·per",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: COP-per. Giọng Anh “o” ngắn /ɒ/, giọng Mỹ /ɑː/.",
+   "Âm cuối /ə/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồng (kim loại)",
+    "definition": "Kim loại màu nâu đỏ, dẫn điện tốt, dùng làm dây điện, ống nước.",
+    "examples": [
+     {
+      "en": "Electric wires are usually made of copper.",
+      "vi": "Dây điện thường làm bằng đồng."
+     },
+     {
+      "en": "This old pot is made of copper.",
+      "vi": "Cái nồi cổ này làm bằng đồng."
+     },
+     {
+      "en": "Copper turns green over time.",
+      "vi": "Đồng bị xanh theo thời gian."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cảnh sát (Anh, thân mật)",
+    "definition": "Từ lóng chỉ cảnh sát.",
+    "examples": [
+     {
+      "en": "A copper stopped him on the street.",
+      "vi": "Một anh cảnh sát chặn ông ta lại trên phố."
+     },
+     {
+      "en": "The kids ran when they saw the coppers.",
+      "vi": "Bọn trẻ chạy khi thấy cảnh sát."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "màu đồng",
+    "definition": "Có màu nâu đỏ như đồng.",
+    "examples": [
+     {
+      "en": "She has copper hair.",
+      "vi": "Cô ấy có mái tóc màu đồng."
+     },
+     {
+      "en": "The leaves turn copper in autumn.",
+      "vi": "Lá chuyển màu đồng vào mùa thu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "copper wire",
+    "vi": "dây đồng"
+   },
+   {
+    "en": "copper pipe",
+    "vi": "ống đồng"
+   },
+   {
+    "en": "copper coin",
+    "vi": "đồng xu bằng đồng"
+   },
+   {
+    "en": "copper mine",
+    "vi": "mỏ đồng"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Việt “đồng” có thể là “copper” (đồng nguyên chất, đỏ) hoặc “bronze” (đồng thiếc) hay “brass” (đồng thau).",
+   "Nghĩa “cảnh sát” là từ lóng cũ của Anh; ngắn gọn là “cop”."
+  ],
+  "confusables": [
+   {
+    "word": "bronze",
+    "note": "đồng thiếc (hợp kim đồng và thiếc)."
+   },
+   {
+    "word": "brass",
+    "note": "đồng thau (hợp kim đồng và kẽm)."
+   }
+  ],
+  "related": [
+   "bronze",
+   "brass",
+   "metal",
+   "wire",
+   "steel"
+  ]
+ },
+ "ceramic": {
+  "ipa": {
+   "uk": "/səˈræmɪk/",
+   "us": "/səˈræmɪk/"
+  },
+  "syllables": "ce·ram·ic",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: ce-RAM-ic. Chữ “c” đầu đọc /s/, không đọc “k” hay “xê”.",
+   "Âm /æ/ mở rộng miệng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gốm, đồ gốm",
+    "definition": "Đồ làm từ đất sét nung ở nhiệt độ cao.",
+    "examples": [
+     {
+      "en": "Bat Trang is famous for ceramics.",
+      "vi": "Bát Tràng nổi tiếng về đồ gốm."
+     },
+     {
+      "en": "She studies ceramics at art school.",
+      "vi": "Cô ấy học gốm ở trường mỹ thuật."
+     },
+     {
+      "en": "These ceramics were made by hand.",
+      "vi": "Những đồ gốm này được làm bằng tay."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "bằng gốm",
+    "definition": "Làm từ đất sét nung.",
+    "examples": [
+     {
+      "en": "I bought a ceramic vase as a souvenir.",
+      "vi": "Tôi mua một bình gốm làm quà lưu niệm."
+     },
+     {
+      "en": "The bathroom has ceramic tiles.",
+      "vi": "Phòng tắm lát gạch men."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ceramics"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ceramic tiles",
+    "vi": "gạch men"
+   },
+   {
+    "en": "ceramic vase",
+    "vi": "bình gốm"
+   },
+   {
+    "en": "ceramic bowl",
+    "vi": "bát gốm"
+   },
+   {
+    "en": "ceramic village",
+    "vi": "làng gốm"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ thường ở số nhiều “ceramics” khi chỉ đồ gốm nói chung hoặc nghề làm gốm.",
+   "“Pottery” gần nghĩa, thiên về đồ gốm thủ công; “porcelain” là sứ cao cấp hơn."
+  ],
+  "synonyms": [
+   "pottery"
+  ],
+  "related": [
+   "pottery",
+   "porcelain",
+   "clay",
+   "tile",
+   "vase"
+  ]
+ },
+ "canvas": {
+  "ipa": {
+   "uk": "/ˈkænvəs/",
+   "us": "/ˈkænvəs/"
+  },
+  "syllables": "can·vas",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: CAN-vas; âm /v/ cắn môi dưới.",
+   "Âm cuối /vəs/ nhẹ, không đọc “van-xơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vải bạt",
+    "definition": "Vải dày, chắc dùng làm lều, túi, giày.",
+    "examples": [
+     {
+      "en": "The tent is made of canvas.",
+      "vi": "Lều làm bằng vải bạt."
+     },
+     {
+      "en": "I wear canvas shoes in summer.",
+      "vi": "Mùa hè tôi đi giày vải."
+     },
+     {
+      "en": "She carries a canvas bag to the market.",
+      "vi": "Cô ấy xách túi vải bạt đi chợ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vải toan, bức tranh sơn dầu",
+    "definition": "Tấm vải căng để vẽ tranh sơn dầu; bức tranh trên đó.",
+    "examples": [
+     {
+      "en": "The artist painted on a large canvas.",
+      "vi": "Họa sĩ vẽ trên một tấm toan lớn."
+     },
+     {
+      "en": "His canvases sell for thousands of dollars.",
+      "vi": "Tranh của ông ấy bán được hàng nghìn đô."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "canvases"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "canvas bag",
+    "vi": "túi vải bạt"
+   },
+   {
+    "en": "canvas shoes",
+    "vi": "giày vải"
+   },
+   {
+    "en": "canvas tent",
+    "vi": "lều bạt"
+   },
+   {
+    "en": "paint on canvas",
+    "vi": "vẽ trên toan"
+   },
+   {
+    "en": "oil on canvas",
+    "vi": "sơn dầu trên toan"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được khi chỉ chất liệu; đếm được khi chỉ bức tranh (a canvas).",
+   "Đừng nhầm với “canvass” (vận động phiếu bầu)."
+  ],
+  "confusables": [
+   {
+    "word": "canvass",
+    "note": "đi vận động, thăm dò ý kiến; thêm một chữ s."
+   }
+  ],
+  "related": [
+   "tent",
+   "painting",
+   "denim",
+   "cotton",
+   "fabric"
+  ]
+ },
+ "cluck": {
+  "ipa": {
+   "uk": "/klʌk/",
+   "us": "/klʌk/"
+  },
+  "syllables": "cluck",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Âm /ʌ/ ngắn như \"ă\": KLĂK; cụm /kl/ đọc liền.",
+   "Đừng nhầm với \"clock\" /klɒk/ (đồng hồ)."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "kêu cục tác (gà mái)",
+    "definition": "Gà mái kêu tiếng cục cục, cục tác.",
+    "examples": [
+     {
+      "en": "The hens clucked around the yard.",
+      "vi": "Lũ gà mái kêu cục tác quanh sân."
+     },
+     {
+      "en": "A hen clucks after laying an egg.",
+      "vi": "Gà mái cục tác sau khi đẻ trứng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tặc lưỡi",
+    "definition": "Người tặc lưỡi để tỏ ý không hài lòng hoặc thương hại.",
+    "pattern": "cluck + one's tongue",
+    "examples": [
+     {
+      "en": "Grandma clucked her tongue at the mess.",
+      "vi": "Bà tặc lưỡi khi thấy đống bừa bộn."
+     },
+     {
+      "en": "She clucked sadly at the news.",
+      "vi": "Bà ấy tặc lưỡi buồn bã khi nghe tin."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng cục tác",
+    "definition": "Tiếng kêu ngắn của gà mái.",
+    "examples": [
+     {
+      "en": "I heard the cluck of chickens outside.",
+      "vi": "Tôi nghe tiếng gà cục tác bên ngoài."
+     },
+     {
+      "en": "The hen gave a soft cluck.",
+      "vi": "Con gà mái kêu cục khe khẽ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "clucked"
+   },
+   {
+    "label": "V-ing",
+    "form": "clucking"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cluck one's tongue",
+    "vi": "tặc lưỡi",
+    "example": "He clucked his tongue in surprise."
+   },
+   {
+    "en": "cluck cluck",
+    "vi": "cục cục (tiếng gà)"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng gà trống gáy là \"crow\" (cock-a-doodle-doo), không dùng \"cluck\"."
+  ],
+  "confusables": [
+   {
+    "word": "clock",
+    "note": "đồng hồ: âm /ɒ/."
+   },
+   {
+    "word": "crow",
+    "note": "gáy (gà trống)."
+   }
+  ],
+  "related": [
+   "hen",
+   "chicken",
+   "quack",
+   "oink"
+  ]
+ },
+ "cuddle": {
+  "ipa": {
+   "uk": "/ˈkʌdl/",
+   "us": "/ˈkʌdl/"
+  },
+  "syllables": "cud·dle",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KĂ-dl; âm cuối /dl/ rất nhẹ.",
+   "Âm /ʌ/ ngắn như \"ă\", không đọc \"cu-đồ\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "ôm ấp, âu yếm",
+    "definition": "Ôm ai hoặc con vật vào lòng một cách yêu thương.",
+    "examples": [
+     {
+      "en": "The little girl cuddled her teddy bear.",
+      "vi": "Cô bé ôm chặt con gấu bông."
+     },
+     {
+      "en": "Mum cuddled the baby to sleep.",
+      "vi": "Mẹ ôm em bé ru ngủ."
+     },
+     {
+      "en": "My cat likes to cuddle on cold nights.",
+      "vi": "Con mèo nhà tôi thích rúc vào người vào những đêm lạnh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái ôm âu yếm",
+    "definition": "Hành động ôm ấp thân mật.",
+    "pattern": "give sb a cuddle",
+    "examples": [
+     {
+      "en": "Come here and give me a cuddle.",
+      "vi": "Lại đây ôm mẹ một cái nào."
+     },
+     {
+      "en": "The kids had a cuddle on the sofa.",
+      "vi": "Bọn trẻ ôm nhau trên ghế sofa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cuddled"
+   },
+   {
+    "label": "V-ing",
+    "form": "cuddling"
+   },
+   {
+    "label": "Tính từ",
+    "form": "cuddly",
+    "ipa": "/ˈkʌdli/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "give sb a cuddle",
+    "vi": "ôm ai âu yếm",
+    "example": "Give Grandma a cuddle."
+   },
+   {
+    "en": "cuddle up",
+    "vi": "rúc vào nhau",
+    "example": "We cuddled up under the blanket."
+   },
+   {
+    "en": "cuddly toy",
+    "vi": "thú nhồi bông",
+    "example": "She sleeps with a cuddly toy."
+   }
+  ],
+  "usage_notes": [
+   "\"Cuddle\" ấm áp và lâu hơn \"hug\" (cái ôm nhanh).",
+   "Hay dùng với trẻ em, thú cưng, người thân, người yêu."
+  ],
+  "confusables": [
+   {
+    "word": "hug",
+    "note": "ôm (ngắn, phổ biến hơn)."
+   }
+  ],
+  "synonyms": [
+   "hug",
+   "snuggle"
+  ],
+  "related": [
+   "hug",
+   "kiss",
+   "stroke",
+   "teddy bear"
+  ]
+ },
+ "change-the-sheets": {
+  "ipa": {
+   "uk": "/ˌtʃeɪndʒ ðə ˈʃiːts/",
+   "us": "/ˌtʃeɪndʒ ðə ˈʃiːts/"
+  },
+  "syllables": "change the sheets",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"sheets\" có /iː/ dài: SHEETS; đọc ngắn dễ thành một từ tục, cần chú ý.",
+   "\"change\" cuối là /dʒ/, nối nhẹ sang /ð/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "thay ga giường",
+    "definition": "Bỏ ga trải giường cũ ra giặt và trải ga sạch vào.",
+    "examples": [
+     {
+      "en": "I change the sheets every week.",
+      "vi": "Tuần nào tôi cũng thay ga giường."
+     },
+     {
+      "en": "The hotel staff change the sheets daily.",
+      "vi": "Nhân viên khách sạn thay ga hằng ngày."
+     },
+     {
+      "en": "Help me change the sheets on your bed.",
+      "vi": "Giúp mẹ thay ga giường của con nào."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "changed the sheets"
+   },
+   {
+    "label": "V-ing",
+    "form": "changing the sheets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clean sheets",
+    "vi": "ga sạch",
+    "example": "There's nothing better than clean sheets."
+   },
+   {
+    "en": "change the pillowcases",
+    "vi": "thay vỏ gối"
+   },
+   {
+    "en": "make the bed",
+    "vi": "dọn giường"
+   }
+  ],
+  "usage_notes": [
+   "\"Sheet\" là ga trải giường; \"bed sheet\" rõ nghĩa hơn khi cần.",
+   "Phát âm /iː/ dài thật rõ để tránh nghe nhầm."
+  ],
+  "related": [
+   "sheet",
+   "pillowcase",
+   "make the bed",
+   "bed"
+  ]
+ },
+ "clean-the-bathroom": {
+  "ipa": {
+   "uk": "/ˌkliːn ðə ˈbɑːθruːm/",
+   "us": "/ˌkliːn ðə ˈbæθruːm/"
+  },
+  "syllables": "clean the bath·room",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"bath\" có /θ/: đặt lưỡi giữa răng thổi hơi, không đọc \"bát\".",
+   "Giọng Anh /ɑː/ dài, giọng Mỹ /æ/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "dọn nhà tắm, lau dọn phòng tắm",
+    "definition": "Cọ rửa bồn cầu, bồn rửa, sàn và gương trong phòng tắm.",
+    "examples": [
+     {
+      "en": "It's my turn to clean the bathroom.",
+      "vi": "Đến lượt tôi dọn nhà tắm."
+     },
+     {
+      "en": "We clean the bathroom every Saturday.",
+      "vi": "Thứ Bảy nào chúng tôi cũng lau dọn phòng tắm."
+     },
+     {
+      "en": "Wear gloves when you clean the bathroom.",
+      "vi": "Đeo găng tay khi dọn nhà tắm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cleaned the bathroom"
+   },
+   {
+    "label": "V-ing",
+    "form": "cleaning the bathroom"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "scrub the toilet",
+    "vi": "cọ bồn cầu"
+   },
+   {
+    "en": "wipe the mirror",
+    "vi": "lau gương"
+   },
+   {
+    "en": "bathroom cleaner",
+    "vi": "nước tẩy rửa nhà tắm",
+    "example": "This bathroom cleaner works well."
+   }
+  ],
+  "usage_notes": [
+   "Ở Mỹ, \"bathroom\" cũng dùng để chỉ nhà vệ sinh nói chung."
+  ],
+  "related": [
+   "bathroom",
+   "toilet brush",
+   "scrub",
+   "cleaning products"
+  ]
+ },
+ "clean-the-windows": {
+  "ipa": {
+   "uk": "/ˌkliːn ðə ˈwɪndəʊz/",
+   "us": "/ˌkliːn ðə ˈwɪndoʊz/"
+  },
+  "syllables": "clean the win·dows",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"windows\" nhấn WIN, âm cuối /əʊz/ (UK) hoặc /oʊz/ (US), không đọc \"uyn-đô\".",
+   "\"clean\" có /iː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "lau cửa kính",
+    "definition": "Lau sạch kính cửa sổ cho trong.",
+    "examples": [
+     {
+      "en": "We clean the windows before Tet.",
+      "vi": "Nhà tôi lau cửa kính trước Tết."
+     },
+     {
+      "en": "Use newspaper to clean the windows.",
+      "vi": "Dùng giấy báo để lau cửa kính."
+     },
+     {
+      "en": "Dad climbed a ladder to clean the windows.",
+      "vi": "Bố trèo thang để lau cửa kính."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cleaned the windows"
+   },
+   {
+    "label": "V-ing",
+    "form": "cleaning the windows"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "glass cleaner",
+    "vi": "nước lau kính"
+   },
+   {
+    "en": "window cleaner",
+    "vi": "người/nước lau kính"
+   },
+   {
+    "en": "wipe the glass",
+    "vi": "lau kính"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay nói \"clean the windows\"; \"wash the windows\" cũng đúng."
+  ],
+  "related": [
+   "window",
+   "glass",
+   "spring cleaning",
+   "cloth"
+  ]
+ },
+ "cobweb": {
+  "ipa": {
+   "uk": "/ˈkɒbweb/",
+   "us": "/ˈkɑːbweb/"
+  },
+  "syllables": "cob·web",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KOB-web.",
+   "Âm /b/ cuối \"cob\" nối thẳng sang /w/, đừng thêm \"ơ\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mạng nhện (cũ, bám bụi)",
+    "definition": "Mạng nhện, nhất là loại cũ bám bụi ở góc nhà.",
+    "examples": [
+     {
+      "en": "There are cobwebs in the corner of the ceiling.",
+      "vi": "Có mạng nhện ở góc trần nhà."
+     },
+     {
+      "en": "We cleaned off all the cobwebs before Tet.",
+      "vi": "Chúng tôi quét sạch mạng nhện trước Tết."
+     },
+     {
+      "en": "The old house was full of cobwebs.",
+      "vi": "Ngôi nhà cũ đầy mạng nhện."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cobwebs"
+   },
+   {
+    "label": "Tính từ",
+    "form": "cobwebbed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "brush away the cobwebs",
+    "vi": "quét mạng nhện"
+   },
+   {
+    "en": "covered in cobwebs",
+    "vi": "phủ đầy mạng nhện"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "blow away the cobwebs",
+    "vi": "làm cho tỉnh táo, sảng khoái",
+    "example": "A walk by the sea will blow away the cobwebs."
+   }
+  ],
+  "usage_notes": [
+   "\"Cobweb\" thường là mạng nhện cũ, bám bụi trong nhà; \"spider web\"/\"spider's web\" là mạng nhện nói chung."
+  ],
+  "synonyms": [
+   "spider web"
+  ],
+  "related": [
+   "spider",
+   "dust",
+   "web",
+   "ceiling"
+  ]
+ },
+ "cleaning-products": {
+  "ipa": {
+   "uk": "/ˈkliːnɪŋ ˌprɒdʌkts/",
+   "us": "/ˈkliːnɪŋ ˌprɑːdʌkts/"
+  },
+  "syllables": "clean·ing prod·ucts",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"products\" nhấn PRO; cuối /kts/ khó, đọc chậm PRO-dăk-ts.",
+   "\"cleaning\" có /iː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồ tẩy rửa, chất tẩy rửa",
+    "definition": "Các loại hóa chất, dung dịch dùng để lau chùi nhà cửa.",
+    "examples": [
+     {
+      "en": "Keep cleaning products away from food.",
+      "vi": "Để chất tẩy rửa xa thực phẩm."
+     },
+     {
+      "en": "The supermarket has many cleaning products.",
+      "vi": "Siêu thị có rất nhiều đồ tẩy rửa."
+     },
+     {
+      "en": "We use natural cleaning products at home.",
+      "vi": "Nhà tôi dùng chất tẩy rửa tự nhiên."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "household cleaning products",
+    "vi": "đồ tẩy rửa gia dụng"
+   },
+   {
+    "en": "eco-friendly cleaning products",
+    "vi": "chất tẩy rửa thân thiện môi trường"
+   },
+   {
+    "en": "store cleaning products",
+    "vi": "cất giữ chất tẩy rửa"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều. Từ chung khác: \"cleaners\", \"cleaning supplies\"."
+  ],
+  "synonyms": [
+   "cleaners",
+   "cleaning supplies"
+  ],
+  "related": [
+   "bleach",
+   "disinfect",
+   "rubber gloves",
+   "air freshener"
+  ]
+ },
+ "change-a-light-bulb": {
+  "ipa": {
+   "uk": "/ˌtʃeɪndʒ ə ˈlaɪt bʌlb/",
+   "us": "/ˌtʃeɪndʒ ə ˈlaɪt bʌlb/"
+  },
+  "syllables": "change a light bulb",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"bulb\" đọc /bʌlb/: âm /ʌ/ như \"ă\" rồi /lb/, không đọc \"búp\".",
+   "Nối \"change a\" thành CHEIN-jə."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "thay bóng đèn",
+    "definition": "Tháo bóng đèn hỏng ra và lắp bóng mới vào.",
+    "examples": [
+     {
+      "en": "Can you change a light bulb?",
+      "vi": "Bạn biết thay bóng đèn không?"
+     },
+     {
+      "en": "Turn off the power before you change a light bulb.",
+      "vi": "Ngắt điện trước khi thay bóng đèn."
+     },
+     {
+      "en": "Dad changed the light bulb in the kitchen.",
+      "vi": "Bố đã thay bóng đèn trong bếp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "changed a light bulb"
+   },
+   {
+    "label": "V-ing",
+    "form": "changing a light bulb"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the bulb has gone",
+    "vi": "bóng đèn cháy rồi",
+    "example": "The bulb in the hall has gone."
+   },
+   {
+    "en": "LED bulb",
+    "vi": "bóng đèn LED"
+   },
+   {
+    "en": "screw in a bulb",
+    "vi": "vặn bóng đèn vào"
+   }
+  ],
+  "usage_notes": [
+   "Bóng đèn cháy: \"the bulb has blown\" (Anh) hoặc \"the bulb burned out\" (Mỹ).",
+   "Có thể nói \"change the light bulb\" khi biết rõ bóng nào."
+  ],
+  "related": [
+   "light bulb",
+   "lamp",
+   "handyman",
+   "electricity"
+  ]
+ },
+ "clean-the-fan": {
+  "ipa": {
+   "uk": "/ˌkliːn ðə ˈfæn/",
+   "us": "/ˌkliːn ðə ˈfæn/"
+  },
+  "syllables": "clean the fan",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"fan\" có /æ/ mở rộng: gần \"fen\", không đọc \"phan\".",
+   "\"clean\" có /iː/ dài, kết thúc /n/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "lau quạt, vệ sinh quạt",
+    "definition": "Tháo lồng quạt và lau sạch bụi trên cánh quạt.",
+    "examples": [
+     {
+      "en": "The fan is so dusty. Let's clean the fan.",
+      "vi": "Quạt bụi quá. Mình vệ sinh quạt đi."
+     },
+     {
+      "en": "Unplug it before you clean the fan.",
+      "vi": "Rút điện trước khi lau quạt nhé."
+     },
+     {
+      "en": "We clean the fans before summer.",
+      "vi": "Nhà tôi vệ sinh quạt trước mùa hè."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cleaned the fan"
+   },
+   {
+    "label": "V-ing",
+    "form": "cleaning the fan"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fan blades",
+    "vi": "cánh quạt"
+   },
+   {
+    "en": "electric fan",
+    "vi": "quạt điện"
+   },
+   {
+    "en": "ceiling fan",
+    "vi": "quạt trần",
+    "example": "Clean the ceiling fan with a long brush."
+   }
+  ],
+  "usage_notes": [
+   "\"Fan\" còn có nghĩa người hâm mộ; ngữ cảnh sẽ giúp phân biệt."
+  ],
+  "related": [
+   "fan",
+   "dust the shelves",
+   "spring cleaning",
+   "air conditioner"
+  ]
+ },
+ "clean-out-the-fridge": {
+  "ipa": {
+   "uk": "/ˌkliːn aʊt ðə ˈfrɪdʒ/",
+   "us": "/ˌkliːn aʊt ðə ˈfrɪdʒ/"
+  },
+  "syllables": "clean out the fridge",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nối \"clean out\" thành KLEE-naut.",
+   "\"fridge\" đọc /frɪdʒ/: FRIJ, chữ \"d\" câm."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "dọn tủ lạnh",
+    "definition": "Lấy hết đồ ra, bỏ đồ hỏng và lau sạch bên trong tủ lạnh.",
+    "examples": [
+     {
+      "en": "I clean out the fridge every month.",
+      "vi": "Tháng nào tôi cũng dọn tủ lạnh."
+     },
+     {
+      "en": "Let's clean out the fridge before we go on holiday.",
+      "vi": "Dọn tủ lạnh trước khi đi du lịch đi."
+     },
+     {
+      "en": "Mum cleaned out the fridge and found old cheese.",
+      "vi": "Mẹ dọn tủ lạnh và thấy miếng phô mai cũ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cleaned out the fridge"
+   },
+   {
+    "label": "V-ing",
+    "form": "cleaning out the fridge"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "throw away old food",
+    "vi": "vứt đồ ăn cũ"
+   },
+   {
+    "en": "defrost the fridge",
+    "vi": "rã đông tủ lạnh"
+   },
+   {
+    "en": "wipe the shelves",
+    "vi": "lau các ngăn"
+   }
+  ],
+  "usage_notes": [
+   "\"Clean out\" = dọn sạch bên trong và bỏ thứ không cần (clean out the cupboard, clean out the car).",
+   "\"Fridge\" là cách nói ngắn của \"refrigerator\"."
+  ],
+  "related": [
+   "fridge",
+   "leftovers",
+   "declutter",
+   "mould"
+  ]
+ },
+ "comet": {
+  "ipa": {
+   "uk": "/ˈkɒmɪt/",
+   "us": "/ˈkɑːmət/"
+  },
+  "syllables": "com·et",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KOM-it; không đọc \"cô-mét\".",
+   "Giọng Mỹ âm đầu /ɑː/ mở rộng hơn: KAH-mət."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sao chổi",
+    "definition": "Thiên thể bằng băng và bụi, khi đến gần Mặt Trời thì có đuôi sáng dài.",
+    "examples": [
+     {
+      "en": "We saw a comet with a long tail.",
+      "vi": "Chúng tôi thấy một ngôi sao chổi có đuôi dài."
+     },
+     {
+      "en": "Halley's Comet comes back every 76 years.",
+      "vi": "Sao chổi Halley quay lại mỗi 76 năm."
+     },
+     {
+      "en": "Comets are made of ice and dust.",
+      "vi": "Sao chổi được tạo nên từ băng và bụi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "comets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Halley's Comet",
+    "vi": "sao chổi Halley"
+   },
+   {
+    "en": "comet's tail",
+    "vi": "đuôi sao chổi"
+   },
+   {
+    "en": "a bright comet",
+    "vi": "sao chổi sáng"
+   }
+  ],
+  "usage_notes": [
+   "Sao chổi khác sao băng (meteor): sao chổi di chuyển chậm, có thể nhìn thấy nhiều đêm."
+  ],
+  "confusables": [
+   {
+    "word": "meteor",
+    "note": "sao băng, vụt qua trong vài giây."
+   },
+   {
+    "word": "comment",
+    "note": "bình luận: trọng âm và âm khác."
+   }
+  ],
+  "related": [
+   "meteor",
+   "asteroid",
+   "orbit",
+   "solar system"
+  ]
+ },
+ "crescent-moon": {
+  "ipa": {
+   "uk": "/ˌkresnt ˈmuːn/",
+   "us": "/ˌkresnt ˈmuːn/"
+  },
+  "syllables": "cres·cent moon",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"crescent\" đọc /ˈkresnt/: KRES-nt, chữ \"sc\" chỉ đọc /s/.",
+   "Trọng âm chính ở \"MOON\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trăng lưỡi liềm",
+    "definition": "Mặt Trăng chỉ hiện một phần mỏng, cong như lưỡi liềm.",
+    "examples": [
+     {
+      "en": "A thin crescent moon hung over the river.",
+      "vi": "Vầng trăng lưỡi liềm mảnh treo trên dòng sông."
+     },
+     {
+      "en": "We saw a crescent moon early this evening.",
+      "vi": "Chập tối nay chúng tôi thấy trăng lưỡi liềm."
+     },
+     {
+      "en": "The flag has a crescent moon and a star.",
+      "vi": "Lá cờ có hình trăng lưỡi liềm và ngôi sao."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "crescent moons"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a thin crescent moon",
+    "vi": "trăng lưỡi liềm mảnh"
+   },
+   {
+    "en": "crescent shape",
+    "vi": "hình lưỡi liềm"
+   }
+  ],
+  "usage_notes": [
+   "\"Crescent\" một mình cũng chỉ hình lưỡi liềm; ở Anh còn là tên dãy phố cong."
+  ],
+  "related": [
+   "moon",
+   "full moon",
+   "star",
+   "sky"
+  ]
+ },
+ "constellation": {
+  "ipa": {
+   "uk": "/ˌkɒnstəˈleɪʃn/",
+   "us": "/ˌkɑːnstəˈleɪʃn/"
+  },
+  "syllables": "con·stel·la·tion",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm chính ở LA: kon-stə-LEI-shn.",
+   "Đuôi \"-tion\" đọc /ʃn/, không đọc \"sừn\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chòm sao",
+    "definition": "Nhóm ngôi sao tạo thành hình dạng và có tên riêng.",
+    "examples": [
+     {
+      "en": "Orion is an easy constellation to find.",
+      "vi": "Lạp Hộ là chòm sao dễ tìm."
+     },
+     {
+      "en": "My dad taught me the names of the constellations.",
+      "vi": "Bố dạy tôi tên các chòm sao."
+     },
+     {
+      "en": "The Big Dipper is part of a constellation.",
+      "vi": "Sao Bắc Đẩu là một phần của một chòm sao."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "một tập hợp, nhóm",
+    "definition": "Nhóm người hoặc sự vật có liên quan với nhau (trang trọng).",
+    "examples": [
+     {
+      "en": "A constellation of stars came to the film festival.",
+      "vi": "Một dàn ngôi sao đến liên hoan phim."
+     },
+     {
+      "en": "The disease has a constellation of symptoms.",
+      "vi": "Bệnh có một loạt triệu chứng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "constellations"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "star constellation",
+    "vi": "chòm sao"
+   },
+   {
+    "en": "find a constellation",
+    "vi": "tìm chòm sao"
+   }
+  ],
+  "usage_notes": [
+   "Cung hoàng đạo (zodiac sign) gắn với 12 chòm sao, nhưng \"constellation\" là tên thiên văn học."
+  ],
+  "related": [
+   "star",
+   "galaxy",
+   "telescope",
+   "sky"
+  ]
+ },
+ "crater": {
+  "ipa": {
+   "uk": "/ˈkreɪtə/",
+   "us": "/ˈkreɪtər/"
+  },
+  "syllables": "cra·ter",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KREI-tə; cụm /kr/ đọc liền.",
+   "Giọng Mỹ /t/ đọc gần /d/: KREI-dər."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hố (va chạm), miệng núi lửa",
+    "definition": "Hố tròn lớn do thiên thạch, bom rơi hoặc ở đỉnh núi lửa.",
+    "examples": [
+     {
+      "en": "The Moon is covered in craters.",
+      "vi": "Mặt Trăng phủ đầy hố."
+     },
+     {
+      "en": "We walked to the edge of the volcano's crater.",
+      "vi": "Chúng tôi đi đến mép miệng núi lửa."
+     },
+     {
+      "en": "A meteor made this huge crater.",
+      "vi": "Một thiên thạch đã tạo ra cái hố khổng lồ này."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hố sâu (trên đường, mặt đất)",
+    "definition": "Hố lớn trên mặt đất, mặt đường.",
+    "examples": [
+     {
+      "en": "The bomb left a crater in the field.",
+      "vi": "Quả bom để lại hố sâu trên cánh đồng."
+     },
+     {
+      "en": "There's a crater in the road after the flood.",
+      "vi": "Sau lũ, trên đường có một cái hố lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "craters"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "volcanic crater",
+    "vi": "miệng núi lửa"
+   },
+   {
+    "en": "impact crater",
+    "vi": "hố va chạm"
+   },
+   {
+    "en": "bomb crater",
+    "vi": "hố bom",
+    "example": "Old bomb craters became fish ponds."
+   }
+  ],
+  "usage_notes": [
+   "Ổ gà nhỏ trên đường gọi là \"pothole\"; \"crater\" là hố rất lớn."
+  ],
+  "confusables": [
+   {
+    "word": "pothole",
+    "note": "ổ gà trên đường."
+   },
+   {
+    "word": "creator",
+    "note": "người sáng tạo."
+   }
+  ],
+  "related": [
+   "volcano",
+   "moon",
+   "meteor",
+   "hole"
+  ]
+ },
+ "countdown": {
+  "ipa": {
+   "uk": "/ˈkaʊntdaʊn/",
+   "us": "/ˈkaʊntdaʊn/"
+  },
+  "syllables": "count·down",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở \"COUNT\"; hai âm /aʊ/ như \"ao\".",
+   "/t/ cuối \"count\" gần như nuốt vào /d/: KAUN-daun."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đếm ngược",
+    "definition": "Việc đếm lùi về số 0 trước khi một việc bắt đầu, như phóng tên lửa hay đón năm mới.",
+    "examples": [
+     {
+      "en": "The New Year countdown starts at 11:59.",
+      "vi": "Màn đếm ngược đón năm mới bắt đầu lúc 11 giờ 59."
+     },
+     {
+      "en": "The rocket launched after a ten-second countdown.",
+      "vi": "Tên lửa phóng sau mười giây đếm ngược."
+     },
+     {
+      "en": "Everyone joined the countdown in the square.",
+      "vi": "Mọi người cùng đếm ngược ở quảng trường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khoảng thời gian chờ đến sự kiện",
+    "definition": "Giai đoạn trước một sự kiện lớn.",
+    "pattern": "the countdown to + N",
+    "examples": [
+     {
+      "en": "The countdown to Tet has begun.",
+      "vi": "Đã bắt đầu đếm ngược đến Tết."
+     },
+     {
+      "en": "It's the countdown to the final exam.",
+      "vi": "Đang đến những ngày cuối trước kỳ thi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "countdowns"
+   },
+   {
+    "label": "Động từ",
+    "form": "count down"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "New Year countdown",
+    "vi": "đếm ngược năm mới"
+   },
+   {
+    "en": "the countdown to",
+    "vi": "đếm ngược đến"
+   },
+   {
+    "en": "countdown clock",
+    "vi": "đồng hồ đếm ngược"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ viết liền \"countdown\"; động từ tách rời \"count down\": Let's count down from ten."
+  ],
+  "related": [
+   "launch",
+   "rocket",
+   "New Year",
+   "count"
+  ]
+ },
+ "circuit": {
+  "ipa": {
+   "uk": "/ˈsɜːkɪt/",
+   "us": "/ˈsɜːrkɪt/"
+  },
+  "syllables": "cir·cuit",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /ˈsɜːkɪt/: SER-kit; chữ \"ui\" đọc /ɪ/, không đọc \"xơ-kuýt\".",
+   "Trọng âm ở âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mạch điện",
+    "definition": "Đường đi khép kín của dòng điện qua dây dẫn và thiết bị.",
+    "examples": [
+     {
+      "en": "We made a simple circuit with a battery and a bulb.",
+      "vi": "Chúng tôi làm một mạch điện đơn giản với pin và bóng đèn."
+     },
+     {
+      "en": "The circuit is broken, so the light is off.",
+      "vi": "Mạch bị hở nên đèn tắt."
+     },
+     {
+      "en": "This board has many tiny circuits.",
+      "vi": "Bảng mạch này có nhiều mạch nhỏ li ti."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đường đua; vòng đi",
+    "definition": "Đường vòng khép kín cho đua xe; một vòng di chuyển qua nhiều nơi.",
+    "examples": [
+     {
+      "en": "The cars raced around the circuit.",
+      "vi": "Những chiếc xe đua quanh đường đua."
+     },
+     {
+      "en": "I ran two circuits of the lake.",
+      "vi": "Tôi chạy hai vòng quanh hồ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "circuits"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "electric circuit",
+    "vi": "mạch điện"
+   },
+   {
+    "en": "short circuit",
+    "vi": "chập điện",
+    "example": "A short circuit caused the fire."
+   },
+   {
+    "en": "circuit board",
+    "vi": "bảng mạch"
+   },
+   {
+    "en": "circuit breaker",
+    "vi": "cầu dao tự động (aptomat)"
+   }
+  ],
+  "usage_notes": [
+   "Chữ \"u\" trong \"circuit\" câm; chú ý chính tả -cuit."
+  ],
+  "related": [
+   "electricity",
+   "battery",
+   "wire",
+   "switch"
+  ]
+ },
+ "construction-worker": {
+  "ipa": {
+   "uk": "/kənˈstrʌkʃn ˌwɜːkə/",
+   "us": "/kənˈstrʌkʃn ˌwɝːkər/"
+  },
+  "syllables": "con·struc·tion work·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"construction\": trọng âm ở \"STRUC\"; cụm /str/ đọc liền.",
+   "\"worker\" có âm /ɜː/ (Anh) hoặc /ɝː/ (Mỹ), giữa \"ơ\" kéo dài, không đọc \"woóc-cơ\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "công nhân xây dựng",
+    "definition": "Người làm việc chân tay ở công trường xây dựng.",
+    "examples": [
+     {
+      "en": "Construction workers start early to avoid the heat.",
+      "vi": "Công nhân xây dựng bắt đầu sớm để tránh nắng."
+     },
+     {
+      "en": "My uncle is a construction worker in Binh Duong.",
+      "vi": "Chú tôi là công nhân xây dựng ở Bình Dương."
+     },
+     {
+      "en": "Construction workers must wear helmets.",
+      "vi": "Công nhân xây dựng phải đội mũ bảo hộ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "construction workers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hire construction workers",
+    "vi": "thuê công nhân xây dựng"
+   },
+   {
+    "en": "skilled construction worker",
+    "vi": "thợ xây lành nghề"
+   }
+  ],
+  "usage_notes": [
+   "Thợ chuyên xây gạch là \"bricklayer\"; \"construction worker\" là cách gọi chung."
+  ],
+  "synonyms": [
+   "builder",
+   "labourer"
+  ],
+  "related": [
+   "bricklayer",
+   "foreman",
+   "construction site",
+   "hard hat"
+  ]
+ },
+ "corrugated-iron": {
+  "ipa": {
+   "uk": "/ˌkɒrəɡeɪtɪd ˈaɪən/",
+   "us": "/ˌkɔːrəɡeɪtɪd ˈaɪərn/"
+  },
+  "syllables": "cor·ru·gat·ed i·ron",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"iron\" đọc /ˈaɪən/, chữ \"r\" gần như câm ở giọng Anh; không đọc \"ai-ron\".",
+   "\"corrugated\": trọng âm ở âm đầu \"COR\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tấm tôn",
+    "definition": "Tấm kim loại có nếp gợn sóng dùng lợp mái, làm vách.",
+    "examples": [
+     {
+      "en": "Many houses in the countryside have corrugated iron roofs.",
+      "vi": "Nhiều nhà ở quê lợp mái tôn."
+     },
+     {
+      "en": "Rain is very loud on corrugated iron.",
+      "vi": "Mưa rơi trên mái tôn nghe rất to."
+     },
+     {
+      "en": "The shed is made of corrugated iron.",
+      "vi": "Nhà kho làm bằng tôn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "corrugated iron roof",
+    "vi": "mái tôn"
+   },
+   {
+    "en": "corrugated iron sheet",
+    "vi": "tấm tôn"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được; muốn đếm thì nói \"a sheet of corrugated iron\".",
+   "Tôn lạnh hiện đại thường gọi là \"metal roofing\" hoặc \"steel roofing sheet\"."
+  ],
+  "related": [
+   "roof tile",
+   "roof",
+   "metal",
+   "shed"
+  ]
+ },
+ "crack": {
+  "ipa": {
+   "uk": "/kræk/",
+   "us": "/kræk/"
+  },
+  "syllables": "crack",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm /æ/ mở rộng miệng; cụm /kr/ đọc liền.",
+   "Âm /k/ cuối bật nhẹ, không thành \"cờ\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vết nứt",
+    "definition": "Đường nứt mảnh trên bề mặt của tường, kính, đá…",
+    "examples": [
+     {
+      "en": "There's a crack in the wall.",
+      "vi": "Có một vết nứt trên tường."
+     },
+     {
+      "en": "My phone screen has a big crack.",
+      "vi": "Màn hình điện thoại tôi có một vết nứt lớn."
+     },
+     {
+      "en": "Water came in through a crack in the roof.",
+      "vi": "Nước lọt vào qua một vết nứt trên mái."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nứt, làm nứt",
+    "definition": "Bị vỡ một đường mảnh nhưng chưa tách rời; hoặc làm cho như vậy.",
+    "examples": [
+     {
+      "en": "The glass cracked in the hot water.",
+      "vi": "Cái cốc bị nứt trong nước nóng."
+     },
+     {
+      "en": "I dropped my phone and cracked the screen.",
+      "vi": "Tôi làm rơi điện thoại và nứt màn hình."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đập vỡ (vỏ); giải được",
+    "definition": "Đập vỡ vỏ trứng, hạt; hoặc tìm ra lời giải, mật mã.",
+    "examples": [
+     {
+      "en": "Crack two eggs into the bowl.",
+      "vi": "Đập hai quả trứng vào bát."
+     },
+     {
+      "en": "The police finally cracked the case.",
+      "vi": "Cảnh sát cuối cùng đã phá được vụ án."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng nổ giòn",
+    "definition": "Âm thanh đanh, giòn như tiếng gỗ gãy, sấm.",
+    "examples": [
+     {
+      "en": "We heard a loud crack of thunder.",
+      "vi": "Chúng tôi nghe một tiếng sấm nổ giòn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cracks"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "cracked"
+   },
+   {
+    "label": "V-ing",
+    "form": "cracking"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a crack in the wall",
+    "vi": "vết nứt trên tường"
+   },
+   {
+    "en": "crack an egg",
+    "vi": "đập trứng"
+   },
+   {
+    "en": "crack a joke",
+    "vi": "pha trò",
+    "example": "He always cracks jokes in class."
+   },
+   {
+    "en": "crack the code",
+    "vi": "giải được mật mã"
+   },
+   {
+    "en": "crack down on",
+    "vi": "trấn áp, mạnh tay xử lý",
+    "example": "Police are cracking down on drunk driving."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "at the crack of dawn",
+    "vi": "từ tờ mờ sáng",
+    "example": "We left at the crack of dawn."
+   }
+  ],
+  "usage_notes": [
+   "\"Crack\" là nứt nhưng chưa vỡ rời; \"break\" là vỡ thành nhiều mảnh.",
+   "\"Crack a joke\" là cách nói tự nhiên, không nói \"make a crack joke\"."
+  ],
+  "confusables": [
+   {
+    "word": "break",
+    "note": "vỡ, gãy hẳn."
+   },
+   {
+    "word": "crash",
+    "note": "đâm, va chạm mạnh."
+   }
+  ],
+  "related": [
+   "break",
+   "split",
+   "wall",
+   "glass"
+  ]
+ },
+ "collapse": {
+  "ipa": {
+   "uk": "/kəˈlæps/",
+   "us": "/kəˈlæps/"
+  },
+  "syllables": "col·lapse",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: col-LAPSE; âm đầu /kə/ đọc lướt.",
+   "Cụm cuối /ps/ phải rõ: ngậm môi /p/ rồi xì /s/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "sập, đổ sập",
+    "definition": "(Nhà, cầu, mái) đột ngột đổ xuống.",
+    "examples": [
+     {
+      "en": "The old bridge collapsed in the flood.",
+      "vi": "Cây cầu cũ bị sập trong trận lũ."
+     },
+     {
+      "en": "Part of the roof collapsed after the storm.",
+      "vi": "Một phần mái nhà đổ sập sau cơn bão."
+     },
+     {
+      "en": "The wall could collapse at any time.",
+      "vi": "Bức tường có thể sập bất cứ lúc nào."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "ngã quỵ, ngất xỉu",
+    "definition": "(Người) đột ngột ngã xuống vì ốm, mệt.",
+    "examples": [
+     {
+      "en": "A runner collapsed at the finish line.",
+      "vi": "Một vận động viên ngã quỵ ở vạch đích."
+     },
+     {
+      "en": "She collapsed from the heat.",
+      "vi": "Cô ấy ngất xỉu vì nắng nóng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "sụp đổ, thất bại",
+    "definition": "(Công ty, kế hoạch, giá cả) thất bại hoặc giảm mạnh đột ngột.",
+    "examples": [
+     {
+      "en": "The company collapsed last year.",
+      "vi": "Công ty đã sụp đổ năm ngoái."
+     },
+     {
+      "en": "Prices collapsed after the harvest.",
+      "vi": "Giá cả lao dốc sau vụ thu hoạch."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự sụp đổ",
+    "definition": "Việc nhà, công trình, tổ chức đổ sập hoặc thất bại.",
+    "examples": [
+     {
+      "en": "The collapse of the building killed three people.",
+      "vi": "Vụ sập tòa nhà làm ba người chết."
+     },
+     {
+      "en": "The economy is close to collapse.",
+      "vi": "Nền kinh tế đang bên bờ sụp đổ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "collapses"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "collapsed"
+   },
+   {
+    "label": "V-ing",
+    "form": "collapsing"
+   },
+   {
+    "label": "Tính từ",
+    "form": "collapsible"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "collapse in an earthquake",
+    "vi": "sập vì động đất"
+   },
+   {
+    "en": "on the verge of collapse",
+    "vi": "trên bờ vực sụp đổ"
+   },
+   {
+    "en": "collapse with exhaustion",
+    "vi": "ngã quỵ vì kiệt sức"
+   },
+   {
+    "en": "economic collapse",
+    "vi": "sụp đổ kinh tế"
+   }
+  ],
+  "usage_notes": [
+   "\"Collapse\" là nội động từ: The roof collapsed (không nói \"was collapsed\").",
+   "Tính từ \"collapsible\" là gấp gọn được: a collapsible chair."
+  ],
+  "confusables": [
+   {
+    "word": "demolish",
+    "note": "phá dỡ có chủ đích, khác với tự sập."
+   }
+  ],
+  "synonyms": [
+   "fall down",
+   "cave in",
+   "break down"
+  ],
+  "related": [
+   "rubble",
+   "crack",
+   "earthquake"
+  ]
+ },
+ "customs-declaration": {
+  "ipa": {
+   "uk": "/ˈkʌstəmz ˌdekləˌreɪʃn/",
+   "us": "/ˈkʌstəmz ˌdekləˌreɪʃn/"
+  },
+  "syllables": "cus·toms dec·la·ra·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"customs\" có /z/ cuối: /ˈkʌstəmz/.",
+   "\"declaration\": trọng âm ở \"RA\": dec-la-RA-tion."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tờ khai hải quan",
+    "definition": "Giấy tờ khai báo hàng hóa, giá trị khi xuất nhập khẩu hoặc qua cửa khẩu.",
+    "examples": [
+     {
+      "en": "Please fill in the customs declaration.",
+      "vi": "Vui lòng điền tờ khai hải quan."
+     },
+     {
+      "en": "The broker submitted the customs declaration online.",
+      "vi": "Đại lý đã nộp tờ khai hải quan trực tuyến."
+     },
+     {
+      "en": "The value on the customs declaration was wrong.",
+      "vi": "Giá trị trên tờ khai hải quan bị sai."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "customs declarations"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fill in a customs declaration",
+    "vi": "điền tờ khai hải quan"
+   },
+   {
+    "en": "submit a customs declaration",
+    "vi": "nộp tờ khai hải quan"
+   },
+   {
+    "en": "customs declaration form",
+    "vi": "mẫu tờ khai hải quan"
+   }
+  ],
+  "usage_notes": [
+   "\"Customs\" (hải quan) luôn có \"s\"; \"custom\" không \"s\" là phong tục.",
+   "Viết tắt thông dụng trong ngành: \"customs dec\" hoặc \"CD\"."
+  ],
+  "related": [
+   "customs",
+   "declare",
+   "customs clearance",
+   "HS code"
+  ]
+ },
+ "customs-officer": {
+  "ipa": {
+   "uk": "/ˈkʌstəmz ˌɒfɪsə/",
+   "us": "/ˈkʌstəmz ˌɑːfɪsər/"
+  },
+  "syllables": "cus·toms of·fi·cer",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"officer\": trọng âm ở âm đầu \"OF\"; chữ \"c\" đọc /s/.",
+   "Âm /z/ cuối \"customs\" nối sang \"officer\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cán bộ hải quan",
+    "definition": "Người làm việc cho cơ quan hải quan, kiểm tra hàng hóa và hành lý.",
+    "examples": [
+     {
+      "en": "The customs officer checked my suitcase.",
+      "vi": "Cán bộ hải quan kiểm tra vali của tôi."
+     },
+     {
+      "en": "Customs officers found drugs in the container.",
+      "vi": "Hải quan phát hiện ma túy trong container."
+     },
+     {
+      "en": "Answer the customs officer's questions honestly.",
+      "vi": "Hãy trả lời câu hỏi của cán bộ hải quan một cách trung thực."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "customs officers"
+   }
+  ],
+  "usage_notes": [
+   "Cũng nói \"customs official\"; Mỹ gọi chính thức là \"customs agent\"."
+  ],
+  "synonyms": [
+   "customs official"
+  ],
+  "related": [
+   "customs",
+   "inspection",
+   "smuggling",
+   "border gate"
+  ]
+ },
+ "customs-clearance": {
+  "ipa": {
+   "uk": "/ˈkʌstəmz ˌklɪərəns/",
+   "us": "/ˈkʌstəmz ˌklɪrəns/"
+  },
+  "syllables": "cus·toms clear·ance",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"clearance\": trọng âm ở \"CLEAR\"; đọc /ˈklɪərəns/.",
+   "Âm cuối /ns/ đọc nhẹ, không thành \"nét\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thông quan, làm thủ tục hải quan",
+    "definition": "Việc hải quan cho phép hàng hóa được xuất hoặc nhập sau khi kiểm tra và nộp thuế.",
+    "examples": [
+     {
+      "en": "Customs clearance usually takes two days.",
+      "vi": "Thông quan thường mất hai ngày."
+     },
+     {
+      "en": "The goods are waiting for customs clearance.",
+      "vi": "Hàng đang chờ thông quan."
+     },
+     {
+      "en": "We hired an agent to handle customs clearance.",
+      "vi": "Chúng tôi thuê đại lý lo thủ tục hải quan."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get customs clearance",
+    "vi": "được thông quan"
+   },
+   {
+    "en": "delay in customs clearance",
+    "vi": "chậm thông quan"
+   },
+   {
+    "en": "customs clearance fee",
+    "vi": "phí làm thủ tục hải quan"
+   }
+  ],
+  "usage_notes": [
+   "Động từ tương ứng: \"clear customs\" (thông quan): The shipment cleared customs yesterday."
+  ],
+  "related": [
+   "customs broker",
+   "customs declaration",
+   "import duty",
+   "inspection"
+  ]
+ },
+ "customs-broker": {
+  "ipa": {
+   "uk": "/ˈkʌstəmz ˌbrəʊkə/",
+   "us": "/ˈkʌstəmz ˌbroʊkər/"
+  },
+  "syllables": "cus·toms bro·ker",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"broker\" có /əʊ/ (Anh) hoặc /oʊ/ (Mỹ): BRO-ker.",
+   "Cụm /br/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đại lý hải quan",
+    "definition": "Người hoặc công ty được cấp phép làm thủ tục hải quan thay chủ hàng.",
+    "examples": [
+     {
+      "en": "Our customs broker prepared all the documents.",
+      "vi": "Đại lý hải quan của chúng tôi chuẩn bị toàn bộ chứng từ."
+     },
+     {
+      "en": "A good customs broker saves you time.",
+      "vi": "Một đại lý hải quan giỏi giúp bạn tiết kiệm thời gian."
+     },
+     {
+      "en": "The customs broker charged a small fee.",
+      "vi": "Đại lý hải quan thu một khoản phí nhỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "customs brokers"
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh – Anh còn gọi là \"customs agent\"."
+  ],
+  "synonyms": [
+   "customs agent"
+  ],
+  "related": [
+   "freight forwarder",
+   "customs clearance",
+   "broker"
+  ]
+ },
+ "cargo-ship": {
+  "ipa": {
+   "uk": "/ˈkɑːɡəʊ ʃɪp/",
+   "us": "/ˈkɑːrɡoʊ ʃɪp/"
+  },
+  "syllables": "car·go ship",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"cargo\": trọng âm ở \"CAR\", âm cuối /əʊ/; không đọc \"các-gô\" ngắn.",
+   "\"ship\" có /ɪ/ ngắn, khác \"sheep\" /iː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tàu chở hàng",
+    "definition": "Tàu lớn chuyên chở hàng hóa trên biển.",
+    "examples": [
+     {
+      "en": "A cargo ship arrived at Hai Phong port.",
+      "vi": "Một tàu chở hàng cập cảng Hải Phòng."
+     },
+     {
+      "en": "The cargo ship carries 5,000 containers.",
+      "vi": "Tàu chở hàng chở 5.000 container."
+     },
+     {
+      "en": "The cargo ship was delayed by the storm.",
+      "vi": "Tàu chở hàng bị chậm vì bão."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cargo ships"
+   }
+  ],
+  "usage_notes": [
+   "Tàu chở container gọi cụ thể là \"container ship\"; \"vessel\" là cách gọi trang trọng trong chứng từ."
+  ],
+  "confusables": [
+   {
+    "word": "sheep",
+    "note": "con cừu; dễ đọc nhầm với ship."
+   }
+  ],
+  "synonyms": [
+   "freighter",
+   "vessel"
+  ],
+  "related": [
+   "cargo",
+   "container",
+   "seaport",
+   "shipping line"
+  ]
+ },
+ "container-yard": {
+  "ipa": {
+   "uk": "/kənˈteɪnə jɑːd/",
+   "us": "/kənˈteɪnər jɑːrd/"
+  },
+  "syllables": "con·tain·er yard",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"container\": trọng âm ở \"TAIN\" với /eɪ/; không đọc \"công-te-nơ\".",
+   "\"yard\" đọc /jɑːd/, chữ \"y\" như \"i\" lướt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bãi công-te-nơ",
+    "definition": "Bãi ở cảng hoặc gần cảng để chứa container trước khi xếp lên tàu hay sau khi dỡ.",
+    "examples": [
+     {
+      "en": "The container is still at the container yard.",
+      "vi": "Container vẫn còn ở bãi."
+     },
+     {
+      "en": "Trucks wait outside the container yard all night.",
+      "vi": "Xe tải chờ ngoài bãi container suốt đêm."
+     },
+     {
+      "en": "Empty containers are returned to the container yard.",
+      "vi": "Container rỗng được trả về bãi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "container yards"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt trong ngành: \"CY\". Bãi đóng hàng lẻ là \"container freight station\" (CFS)."
+  ],
+  "related": [
+   "container",
+   "seaport",
+   "container truck",
+   "demurrage"
+  ]
+ },
+ "consignee": {
+  "ipa": {
+   "uk": "/ˌkɒnsaɪˈniː/",
+   "us": "/ˌkɑːnsaɪˈniː/"
+  },
+  "syllables": "con·sign·ee",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm cuối: con-sign-EE.",
+   "Chữ \"g\" câm; \"sign\" đọc /saɪn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người nhận hàng",
+    "definition": "Người hoặc công ty được ghi là bên nhận hàng trên chứng từ vận chuyển.",
+    "examples": [
+     {
+      "en": "The consignee must pay the import duty.",
+      "vi": "Người nhận hàng phải nộp thuế nhập khẩu."
+     },
+     {
+      "en": "Write the consignee's address clearly.",
+      "vi": "Ghi rõ địa chỉ người nhận hàng."
+     },
+     {
+      "en": "The consignee collected the goods at the port.",
+      "vi": "Người nhận hàng đã nhận hàng tại cảng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "consignees"
+   },
+   {
+    "label": "Danh từ",
+    "form": "consignment"
+   }
+  ],
+  "usage_notes": [
+   "Đuôi \"-ee\" chỉ người nhận hành động (employee, trainee); đuôi \"-or\" chỉ người làm (consignor = người gửi)."
+  ],
+  "antonyms": [
+   "shipper",
+   "consignor"
+  ],
+  "related": [
+   "bill of lading",
+   "port of discharge",
+   "consignment"
+  ]
+ },
+ "commercial-invoice": {
+  "ipa": {
+   "uk": "/kəˌmɜːʃl ˈɪnvɔɪs/",
+   "us": "/kəˌmɝːʃl ˈɪnvɔɪs/"
+  },
+  "syllables": "com·mer·cial in·voice",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"invoice\": trọng âm ở \"IN\", \"voice\" có /ɔɪ/ như \"oi\".",
+   "\"commercial\": trọng âm ở \"MER\"; \"cial\" đọc /ʃl/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hóa đơn thương mại",
+    "definition": "Hóa đơn người bán gửi người mua quốc tế, ghi hàng hóa, giá và điều kiện giao hàng.",
+    "examples": [
+     {
+      "en": "The commercial invoice shows a total of 20,000 USD.",
+      "vi": "Hóa đơn thương mại ghi tổng 20.000 đô la."
+     },
+     {
+      "en": "Customs uses the commercial invoice to calculate tax.",
+      "vi": "Hải quan dựa vào hóa đơn thương mại để tính thuế."
+     },
+     {
+      "en": "Please sign the commercial invoice.",
+      "vi": "Vui lòng ký vào hóa đơn thương mại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "commercial invoices"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt: \"CI\". Khác \"proforma invoice\" (hóa đơn chiếu lệ, gửi trước khi giao hàng)."
+  ],
+  "confusables": [
+   {
+    "word": "proforma invoice",
+    "note": "hóa đơn chiếu lệ, dùng để báo giá hoặc xin mở L/C."
+   }
+  ],
+  "related": [
+   "invoice",
+   "packing list",
+   "customs declaration",
+   "payment terms"
+  ]
+ },
+ "certificate-of-origin": {
+  "ipa": {
+   "uk": "/səˌtɪfɪkət əv ˈɒrɪdʒɪn/",
+   "us": "/sərˌtɪfɪkət əv ˈɔːrɪdʒɪn/"
+  },
+  "syllables": "cer·tif·i·cate of or·i·gin",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"certificate\" danh từ có đuôi /kət/, trọng âm ở \"TIF\".",
+   "\"origin\": trọng âm ở âm đầu \"OR\", \"g\" đọc /dʒ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giấy chứng nhận xuất xứ",
+    "definition": "Giấy tờ xác nhận hàng hóa được sản xuất tại nước nào.",
+    "examples": [
+     {
+      "en": "With a certificate of origin, we pay lower tax.",
+      "vi": "Có giấy chứng nhận xuất xứ, chúng tôi được giảm thuế."
+     },
+     {
+      "en": "The buyer asked for a certificate of origin.",
+      "vi": "Người mua yêu cầu giấy chứng nhận xuất xứ."
+     },
+     {
+      "en": "The certificate of origin says Made in Vietnam.",
+      "vi": "Giấy chứng nhận xuất xứ ghi sản xuất tại Việt Nam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "certificates of origin"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt: \"C/O\". Theo từng hiệp định có các mẫu như C/O form D, form E, EUR.1."
+  ],
+  "related": [
+   "free trade agreement",
+   "tariff",
+   "customs",
+   "export licence"
+  ]
+ },
+ "container-truck": {
+  "ipa": {
+   "uk": "/kənˈteɪnə trʌk/",
+   "us": "/kənˈteɪnər trʌk/"
+  },
+  "syllables": "con·tain·er truck",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"container\": trọng âm ở \"TAIN\" /teɪ/.",
+   "\"truck\" có /ʌ/ như \"ă\", cụm /tr/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe container",
+    "definition": "Xe đầu kéo kéo theo rơ-moóc chở container.",
+    "examples": [
+     {
+      "en": "Container trucks are not allowed in the city centre by day.",
+      "vi": "Xe container không được vào trung tâm thành phố ban ngày."
+     },
+     {
+      "en": "A container truck carried the goods to Cat Lai port.",
+      "vi": "Một xe container chở hàng ra cảng Cát Lái."
+     },
+     {
+      "en": "The road was blocked by a container truck.",
+      "vi": "Con đường bị một chiếc xe container chắn ngang."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "container trucks"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh gọi xe đầu kéo là \"lorry\" hoặc \"articulated lorry\"; Mỹ gọi \"semi-truck\", \"tractor-trailer\"."
+  ],
+  "related": [
+   "container",
+   "container yard",
+   "truck",
+   "trailer"
+  ]
+ },
+ "ct-scan": {
+  "ipa": {
+   "uk": "/ˌsiː ˈtiː skæn/",
+   "us": "/ˌsiː ˈtiː skæn/"
+  },
+  "syllables": "C·T scan",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ \"C-T\": /siː tiː/; \"T\" bật hơi rõ.",
+   "\"scan\" có /æ/ mở; \"c\" sau \"s\" không bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chụp CT, chụp cắt lớp vi tính",
+    "definition": "Phương pháp chụp X-quang nhiều lát cắt bằng máy tính để thấy rõ bên trong cơ thể.",
+    "examples": [
+     {
+      "en": "The doctor sent him for a CT scan of his head.",
+      "vi": "Bác sĩ cho anh ấy đi chụp CT đầu."
+     },
+     {
+      "en": "The CT scan showed no bleeding.",
+      "vi": "Kết quả chụp CT không thấy chảy máu."
+     },
+     {
+      "en": "A CT scan takes only a few minutes.",
+      "vi": "Chụp CT chỉ mất vài phút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "CT scans"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a CT scan",
+    "vi": "đi chụp CT"
+   },
+   {
+    "en": "CT scan results",
+    "vi": "kết quả chụp CT"
+   }
+  ],
+  "usage_notes": [
+   "CT là viết tắt của computed tomography. Anh – Anh cũng gọi \"CAT scan\".",
+   "Không nhầm với \"MRI scan\" (chụp cộng hưởng từ)."
+  ],
+  "confusables": [
+   {
+    "word": "MRI scan",
+    "note": "chụp cộng hưởng từ, không dùng tia X."
+   }
+  ],
+  "synonyms": [
+   "CAT scan"
+  ],
+  "related": [
+   "X-ray",
+   "ultrasound",
+   "MRI",
+   "blood test"
   ]
  }
 }

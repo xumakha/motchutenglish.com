@@ -12159,5 +12159,295 @@
    "agreement",
    "secret"
   ]
+ },
+ "nylon": {
+  "ipa": {
+   "uk": "/ˈnaɪlɒn/",
+   "us": "/ˈnaɪlɑːn/"
+  },
+  "syllables": "ny·lon",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: NY-lon; “ny” đọc /naɪ/ như “nai”, không đọc “ni”.",
+   "Không đọc theo tiếng Việt “ni-lông”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ni lông (sợi tổng hợp)",
+    "definition": "Sợi nhân tạo chắc, nhẹ, dùng làm vải, dây, tất.",
+    "examples": [
+     {
+      "en": "This raincoat is made of nylon.",
+      "vi": "Áo mưa này làm bằng ni lông."
+     },
+     {
+      "en": "Nylon dries very quickly.",
+      "vi": "Vải ni lông khô rất nhanh."
+     },
+     {
+      "en": "Fishermen use nylon nets.",
+      "vi": "Ngư dân dùng lưới ni lông."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tất ni lông (nylons)",
+    "definition": "Tất da chân của phụ nữ làm từ ni lông (số nhiều).",
+    "examples": [
+     {
+      "en": "She wore black nylons to the party.",
+      "vi": "Cô ấy đi tất da đen đến bữa tiệc."
+     },
+     {
+      "en": "My nylons have a hole in them.",
+      "vi": "Tất da của tôi bị thủng một lỗ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nylons (tất da)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "nylon bag",
+    "vi": "túi vải dù"
+   },
+   {
+    "en": "nylon rope",
+    "vi": "dây ni lông"
+   },
+   {
+    "en": "nylon jacket",
+    "vi": "áo khoác vải dù"
+   },
+   {
+    "en": "nylon thread",
+    "vi": "chỉ ni lông, cước"
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh “nylon” là sợi vải; “túi ni lông” phải nói “plastic-bag”.",
+   "Vải dù ở Việt Nam thường là nylon hoặc polyester."
+  ],
+  "confusables": [
+   {
+    "word": "plastic",
+    "note": "nhựa; túi ni lông là plastic bag."
+   }
+  ],
+  "related": [
+   "polyester",
+   "fabric",
+   "plastic",
+   "material",
+   "denim"
+  ]
+ },
+ "neigh": {
+  "ipa": {
+   "uk": "/neɪ/",
+   "us": "/neɪ/"
+  },
+  "syllables": "neigh",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc giống \"nay\" /neɪ/; cụm \"gh\" câm hoàn toàn.",
+   "Phát âm giống \"nay\" và gần \"nây\" trong tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "hí (ngựa)",
+    "definition": "Ngựa kêu to, cao giọng.",
+    "examples": [
+     {
+      "en": "The horse neighed loudly.",
+      "vi": "Con ngựa hí vang."
+     },
+     {
+      "en": "We heard a horse neighing in the field.",
+      "vi": "Chúng tôi nghe tiếng ngựa hí ngoài đồng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng hí",
+    "definition": "Tiếng kêu to của ngựa.",
+    "examples": [
+     {
+      "en": "The pony gave a happy neigh.",
+      "vi": "Chú ngựa nhỏ hí lên vui vẻ."
+     },
+     {
+      "en": "A neigh came from the stable.",
+      "vi": "Một tiếng hí vọng ra từ chuồng ngựa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "neighed"
+   },
+   {
+    "label": "V-ing",
+    "form": "neighing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "neighs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "neigh loudly",
+    "vi": "hí vang"
+   },
+   {
+    "en": "let out a neigh",
+    "vi": "hí lên một tiếng"
+   }
+  ],
+  "usage_notes": [
+   "Chữ \"eigh\" đọc /eɪ/ giống trong \"eight\", \"weigh\".",
+   "Sách tranh tiếng Anh thể hiện tiếng ngựa hí là \"neigh!\"."
+  ],
+  "confusables": [
+   {
+    "word": "nay",
+    "note": "không (từ cổ): phát âm giống hệt."
+   }
+  ],
+  "related": [
+   "horse",
+   "moo",
+   "bark",
+   "quack"
+  ]
+ },
+ "neptune": {
+  "ipa": {
+   "uk": "/ˈneptjuːn/",
+   "us": "/ˈneptuːn/"
+  },
+  "syllables": "Nep·tune",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: NEP-tyoon (UK) / NEP-toon (US).",
+   "Giọng Anh \"tune\" đọc /tjuːn/, có thể nghe như \"chun\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sao Hải Vương",
+    "definition": "Hành tinh thứ tám, xa Mặt Trời nhất trong hệ mặt trời.",
+    "examples": [
+     {
+      "en": "Neptune is the farthest planet from the Sun.",
+      "vi": "Sao Hải Vương là hành tinh xa Mặt Trời nhất."
+     },
+     {
+      "en": "Neptune has very strong winds.",
+      "vi": "Sao Hải Vương có gió rất mạnh."
+     },
+     {
+      "en": "Neptune looks deep blue.",
+      "vi": "Sao Hải Vương có màu xanh thẫm."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the planet Neptune",
+    "vi": "sao Hải Vương"
+   },
+   {
+    "en": "ice giant",
+    "vi": "hành tinh băng khổng lồ"
+   }
+  ],
+  "usage_notes": [
+   "Cũng là tên thần biển La Mã, nên tiếng Việt gọi là \"Hải Vương\"."
+  ],
+  "related": [
+   "Uranus",
+   "planet",
+   "solar system",
+   "Pluto"
+  ]
+ },
+ "night-sky": {
+  "ipa": {
+   "uk": "/ˌnaɪt ˈskaɪ/",
+   "us": "/ˌnaɪt ˈskaɪ/"
+  },
+  "syllables": "night sky",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"night\" đọc /naɪt/, chữ \"gh\" câm; âm /t/ cuối gần như nuốt khi nối với \"sky\".",
+   "\"sky\": \"k\" sau \"s\" không bật hơi, nghe gần như \"sgai\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bầu trời đêm",
+    "definition": "Bầu trời lúc trời tối, khi có thể thấy trăng và sao.",
+    "examples": [
+     {
+      "en": "The night sky in Da Lat is full of stars.",
+      "vi": "Bầu trời đêm ở Đà Lạt đầy sao."
+     },
+     {
+      "en": "We lay on the grass and looked at the night sky.",
+      "vi": "Chúng tôi nằm trên cỏ ngắm bầu trời đêm."
+     },
+     {
+      "en": "Fireworks lit up the night sky at Tet.",
+      "vi": "Pháo hoa thắp sáng bầu trời đêm dịp Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "night skies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clear night sky",
+    "vi": "bầu trời đêm quang đãng"
+   },
+   {
+    "en": "light up the night sky",
+    "vi": "thắp sáng bầu trời đêm",
+    "example": "Lanterns lit up the night sky."
+   },
+   {
+    "en": "look up at the night sky",
+    "vi": "ngước nhìn bầu trời đêm"
+   }
+  ],
+  "usage_notes": [
+   "Thường đi với mạo từ \"the\": in the night sky.",
+   "Dùng giới từ \"in\": stars in the night sky, không dùng \"on\"."
+  ],
+  "related": [
+   "star",
+   "moon",
+   "twinkle",
+   "constellation",
+   "planet"
+  ]
  }
 }

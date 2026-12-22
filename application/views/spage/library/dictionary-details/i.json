@@ -11905,5 +11905,721 @@
    "send-an-email",
    "reply"
   ]
+ },
+ "introduce-yourself": {
+  "ipa": {
+   "uk": "/ˌɪntrəˈdjuːs jɔːˈself/",
+   "us": "/ˌɪntrəˈduːs jərˈself/"
+  },
+  "syllables": "in·tro·duce your·self",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“introduce” nhấn âm thứ ba: in-tro-DUCE; giọng Anh /djuːs/ (“điu-x”), giọng Mỹ /duːs/.",
+   "“yourself” nhấn SELF; âm /f/ cuối nhẹ nhưng phải có."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "tự giới thiệu",
+    "definition": "Nói tên và vài thông tin về mình khi gặp người mới.",
+    "pattern": "introduce yourself/myself/himself… (to someone)",
+    "examples": [
+     {
+      "en": "Could you introduce yourself to the class?",
+      "vi": "Em có thể tự giới thiệu với cả lớp không?"
+     },
+     {
+      "en": "Let me introduce myself. I'm Lan from Hue.",
+      "vi": "Cho phép tôi tự giới thiệu. Tôi là Lan đến từ Huế."
+     },
+     {
+      "en": "He introduced himself to the new neighbours.",
+      "vi": "Anh ấy tự giới thiệu với hàng xóm mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi thứ nhất",
+    "form": "introduce myself"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "introduced yourself"
+   },
+   {
+    "label": "Danh từ",
+    "form": "introduction",
+    "ipa": "/ˌɪntrəˈdʌkʃn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "let me introduce myself",
+    "vi": "cho phép tôi tự giới thiệu"
+   },
+   {
+    "en": "briefly introduce yourself",
+    "vi": "giới thiệu ngắn gọn về bản thân",
+    "example": "Please briefly introduce yourself."
+   },
+   {
+    "en": "introduce someone to someone",
+    "vi": "giới thiệu ai với ai",
+    "example": "Let me introduce you to my boss."
+   },
+   {
+    "en": "self-introduction",
+    "vi": "phần tự giới thiệu"
+   }
+  ],
+  "usage_notes": [
+   "Đổi đại từ phản thân theo người nói: introduce myself, introduce herself, introduce ourselves.",
+   "Trong phỏng vấn, câu “Tell me about yourself” cũng là yêu cầu tự giới thiệu."
+  ],
+  "related": [
+   "introduce",
+   "introduction",
+   "name",
+   "hello",
+   "nice to meet you"
+  ]
+ },
+ "invention": {
+  "ipa": {
+   "uk": "/ɪnˈvenʃn/",
+   "us": "/ɪnˈvenʃn/"
+  },
+  "syllables": "in·ven·tion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm giữa: in-VEN-shn.",
+   "Đuôi \"-tion\" đọc /ʃn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phát minh",
+    "definition": "Vật hoặc cách làm mới do ai đó nghĩ ra lần đầu.",
+    "examples": [
+     {
+      "en": "The phone is a great invention.",
+      "vi": "Điện thoại là một phát minh vĩ đại."
+     },
+     {
+      "en": "His invention helps farmers save water.",
+      "vi": "Phát minh của anh ấy giúp nông dân tiết kiệm nước."
+     },
+     {
+      "en": "Which invention changed the world most?",
+      "vi": "Phát minh nào thay đổi thế giới nhiều nhất?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự phát minh",
+    "definition": "Việc tạo ra thứ mới.",
+    "pattern": "the invention of + N",
+    "examples": [
+     {
+      "en": "The invention of the internet changed our lives.",
+      "vi": "Việc phát minh ra internet đã thay đổi cuộc sống."
+     },
+     {
+      "en": "Printing spread after the invention of paper.",
+      "vi": "Nghề in lan rộng sau khi giấy được phát minh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chuyện bịa đặt",
+    "definition": "Điều được nghĩ ra, không có thật.",
+    "examples": [
+     {
+      "en": "His story was pure invention.",
+      "vi": "Câu chuyện của anh ta hoàn toàn bịa đặt."
+     },
+     {
+      "en": "That rumour is a complete invention.",
+      "vi": "Tin đồn đó hoàn toàn là bịa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "inventions"
+   },
+   {
+    "label": "Động từ",
+    "form": "invent"
+   },
+   {
+    "label": "Tính từ",
+    "form": "inventive"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a great invention",
+    "vi": "phát minh vĩ đại"
+   },
+   {
+    "en": "the invention of",
+    "vi": "sự phát minh ra"
+   },
+   {
+    "en": "new invention",
+    "vi": "phát minh mới"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "necessity is the mother of invention",
+    "vi": "cái khó ló cái khôn"
+   }
+  ],
+  "usage_notes": [
+   "Phân biệt \"invention\" (tạo ra cái chưa có) với \"discovery\" (tìm ra cái đã có sẵn)."
+  ],
+  "confusables": [
+   {
+    "word": "discovery",
+    "note": "sự khám phá thứ đã có sẵn."
+   },
+   {
+    "word": "intention",
+    "note": "ý định."
+   }
+  ],
+  "related": [
+   "inventor",
+   "invent",
+   "discover",
+   "technology"
+  ]
+ },
+ "inventor": {
+  "ipa": {
+   "uk": "/ɪnˈventə/",
+   "us": "/ɪnˈventər/"
+  },
+  "syllables": "in·ven·tor",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm giữa: in-VEN-tə.",
+   "Giọng Mỹ /t/ sau /n/ có thể gần như mất: in-VEN-ər."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà phát minh",
+    "definition": "Người nghĩ ra và tạo ra thứ mới.",
+    "pattern": "the inventor of + N",
+    "examples": [
+     {
+      "en": "Edison was a famous inventor.",
+      "vi": "Edison là một nhà phát minh nổi tiếng."
+     },
+     {
+      "en": "The young inventor made a robot from rubbish.",
+      "vi": "Nhà phát minh trẻ làm robot từ rác."
+     },
+     {
+      "en": "Who was the inventor of the telephone?",
+      "vi": "Ai là người phát minh ra điện thoại?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "inventors"
+   },
+   {
+    "label": "Động từ",
+    "form": "invent"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "famous inventor",
+    "vi": "nhà phát minh nổi tiếng"
+   },
+   {
+    "en": "young inventor",
+    "vi": "nhà phát minh trẻ"
+   },
+   {
+    "en": "the inventor of",
+    "vi": "người phát minh ra"
+   }
+  ],
+  "usage_notes": [
+   "Đuôi \"-or\" chỉ người: inventor, actor, visitor."
+  ],
+  "related": [
+   "invention",
+   "invent",
+   "scientist",
+   "engineer"
+  ]
+ },
+ "insulation": {
+  "ipa": {
+   "uk": "/ˌɪnsjuˈleɪʃn/",
+   "us": "/ˌɪnsəˈleɪʃn/"
+  },
+  "syllables": "in·su·la·tion",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ ba: in-su-LA-tion.",
+   "\"tion\" đọc /ʃn/, không đọc \"tiôn\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vật liệu cách nhiệt",
+    "definition": "Vật liệu giữ nhiệt hoặc chống nóng, chống ồn cho nhà, ống.",
+    "examples": [
+     {
+      "en": "Good insulation keeps the house cool in summer.",
+      "vi": "Lớp cách nhiệt tốt giữ nhà mát vào mùa hè."
+     },
+     {
+      "en": "They put insulation under the metal roof.",
+      "vi": "Họ lót vật liệu cách nhiệt dưới mái tôn."
+     },
+     {
+      "en": "Foam insulation also reduces noise.",
+      "vi": "Lớp xốp cách nhiệt cũng giảm tiếng ồn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự cách điện, cách nhiệt",
+    "definition": "Việc ngăn điện, nhiệt hoặc âm thanh truyền qua.",
+    "examples": [
+     {
+      "en": "The wire has plastic insulation.",
+      "vi": "Dây điện có lớp nhựa cách điện."
+     },
+     {
+      "en": "Check the insulation on old cables.",
+      "vi": "Kiểm tra lớp cách điện trên dây cáp cũ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "insulate"
+   },
+   {
+    "label": "Tính từ",
+    "form": "insulated"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "heat insulation",
+    "vi": "cách nhiệt"
+   },
+   {
+    "en": "sound insulation",
+    "vi": "cách âm"
+   },
+   {
+    "en": "roof insulation",
+    "vi": "cách nhiệt mái"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được.",
+   "Động từ là \"insulate\": insulate the roof (cách nhiệt cho mái)."
+  ],
+  "confusables": [
+   {
+    "word": "isolation",
+    "note": "sự cô lập, cách ly; chính tả và nghĩa khác hẳn."
+   }
+  ],
+  "related": [
+   "insulate",
+   "roof",
+   "wiring",
+   "foam"
+  ]
+ },
+ "import-duty": {
+  "ipa": {
+   "uk": "/ˈɪmpɔːt ˌdjuːti/",
+   "us": "/ˈɪmpɔːrt ˌduːti/"
+  },
+  "syllables": "im·port du·ty",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"import\" danh từ nhấn âm đầu: IM-port.",
+   "\"duty\": giọng Anh /ˈdjuːti/ (\"điu-ti\"), giọng Mỹ /ˈduːti/ (\"đu-đi\")."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuế nhập khẩu",
+    "definition": "Khoản thuế phải nộp khi đưa hàng từ nước ngoài vào.",
+    "examples": [
+     {
+      "en": "We paid 10% import duty on the machines.",
+      "vi": "Chúng tôi nộp 10% thuế nhập khẩu cho máy móc."
+     },
+     {
+      "en": "Import duty on cars is very high in Vietnam.",
+      "vi": "Thuế nhập khẩu ô tô ở Việt Nam rất cao."
+     },
+     {
+      "en": "The price includes import duty.",
+      "vi": "Giá đã bao gồm thuế nhập khẩu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "import duties"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pay import duty",
+    "vi": "nộp thuế nhập khẩu"
+   },
+   {
+    "en": "exempt from import duty",
+    "vi": "được miễn thuế nhập khẩu"
+   },
+   {
+    "en": "import duty rate",
+    "vi": "thuế suất nhập khẩu"
+   }
+  ],
+  "usage_notes": [
+   "\"Duty\" ở đây là thuế, không phải \"nhiệm vụ\". Thuế xuất khẩu là \"export duty\"."
+  ],
+  "synonyms": [
+   "import tax",
+   "tariff"
+  ],
+  "related": [
+   "tariff",
+   "duty-free",
+   "HS code",
+   "customs"
+  ]
+ },
+ "inventory": {
+  "ipa": {
+   "uk": "/ˈɪnvəntri/",
+   "us": "/ˈɪnvəntɔːri/"
+  },
+  "syllables": "in·ven·to·ry",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: IN-ven-to-ry; đừng nhấn \"VEN\".",
+   "Giọng Anh 3 âm tiết /ˈɪnvəntri/, giọng Mỹ 4 âm tiết /ˈɪnvəntɔːri/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hàng tồn kho",
+    "definition": "Toàn bộ hàng hóa, nguyên liệu công ty đang có trong kho.",
+    "examples": [
+     {
+      "en": "We keep too much inventory in the warehouse.",
+      "vi": "Chúng ta giữ quá nhiều hàng tồn kho."
+     },
+     {
+      "en": "Low inventory means faster delivery is needed.",
+      "vi": "Tồn kho thấp thì cần giao hàng nhanh hơn."
+     },
+     {
+      "en": "The shop sells old inventory at a discount.",
+      "vi": "Cửa hàng bán giảm giá hàng tồn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bản kiểm kê; danh mục",
+    "definition": "Danh sách chi tiết mọi thứ trong kho, trong nhà…",
+    "examples": [
+     {
+      "en": "We do an inventory at the end of each month.",
+      "vi": "Chúng tôi kiểm kê vào cuối mỗi tháng."
+     },
+     {
+      "en": "The landlord gave us an inventory of the furniture.",
+      "vi": "Chủ nhà đưa chúng tôi danh mục đồ đạc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "inventories"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "inventory management",
+    "vi": "quản lý tồn kho"
+   },
+   {
+    "en": "take inventory",
+    "vi": "kiểm kê",
+    "example": "We take inventory every Friday."
+   },
+   {
+    "en": "inventory level",
+    "vi": "mức tồn kho"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh hay dùng \"stock\" cho hàng tồn kho; \"inventory\" phổ biến hơn trong tiếng Mỹ và ngành logistics."
+  ],
+  "synonyms": [
+   "stock"
+  ],
+  "related": [
+   "warehouse",
+   "warehouse keeper",
+   "supply chain",
+   "stocktake"
+  ]
+ },
+ "inspection": {
+  "ipa": {
+   "uk": "/ɪnˈspekʃn/",
+   "us": "/ɪnˈspekʃn/"
+  },
+  "syllables": "in·spec·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: in-SPEC-tion.",
+   "Cụm /sp/: \"p\" không bật hơi; \"tion\" đọc /ʃn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kiểm hóa, kiểm tra hàng",
+    "definition": "Việc kiểm tra kỹ hàng hóa (của hải quan, người mua) xem có đúng khai báo, đạt chất lượng không.",
+    "examples": [
+     {
+      "en": "The container was selected for physical inspection.",
+      "vi": "Container bị chọn kiểm hóa thực tế."
+     },
+     {
+      "en": "The buyer sent a team for quality inspection.",
+      "vi": "Người mua cử đội kiểm tra chất lượng."
+     },
+     {
+      "en": "The goods passed inspection.",
+      "vi": "Hàng đã qua kiểm tra."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự kiểm tra, thanh tra",
+    "definition": "Việc xem xét kỹ một nơi, đồ vật hoặc tổ chức để đánh giá.",
+    "examples": [
+     {
+      "en": "There's a school inspection next week.",
+      "vi": "Tuần sau có đoàn thanh tra trường."
+     },
+     {
+      "en": "On closer inspection, the note was fake.",
+      "vi": "Xem kỹ hơn thì tờ tiền là giả."
+     },
+     {
+      "en": "The car needs a safety inspection.",
+      "vi": "Xe cần kiểm định an toàn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "inspections"
+   },
+   {
+    "label": "Động từ",
+    "form": "inspect"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "inspector"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "customs inspection",
+    "vi": "kiểm hóa hải quan"
+   },
+   {
+    "en": "quality inspection",
+    "vi": "kiểm tra chất lượng"
+   },
+   {
+    "en": "on closer inspection",
+    "vi": "khi xem kỹ hơn"
+   },
+   {
+    "en": "carry out an inspection",
+    "vi": "tiến hành kiểm tra"
+   }
+  ],
+  "usage_notes": [
+   "\"Inspection\" trang trọng và kỹ hơn \"check\"."
+  ],
+  "synonyms": [
+   "check",
+   "examination"
+  ],
+  "related": [
+   "inspector",
+   "customs officer",
+   "quarantine"
+  ]
+ },
+ "intensive-care-unit": {
+  "ipa": {
+   "uk": "/ɪnˌtensɪv ˈkeə ˌjuːnɪt/",
+   "us": "/ɪnˌtensɪv ˈker ˌjuːnɪt/"
+  },
+  "syllables": "in·ten·sive care u·nit",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"intensive\": trọng âm ở \"TEN\"; \"unit\" đọc /ˈjuːnɪt/ (\"iu-nit\").",
+   "\"care\" đọc /keə/, không đọc \"ke\" ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng hồi sức tích cực",
+    "definition": "Khoa trong bệnh viện chăm sóc, theo dõi liên tục bệnh nhân nguy kịch.",
+    "examples": [
+     {
+      "en": "After the surgery, he was moved to the intensive care unit.",
+      "vi": "Sau ca mổ, ông ấy được chuyển vào phòng hồi sức tích cực."
+     },
+     {
+      "en": "The intensive care unit is full.",
+      "vi": "Phòng hồi sức tích cực đã kín giường."
+     },
+     {
+      "en": "She spent a week in the intensive care unit.",
+      "vi": "Cô ấy nằm một tuần ở phòng hồi sức tích cực."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "intensive care units"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in intensive care",
+    "vi": "đang nằm hồi sức tích cực",
+    "example": "He is still in intensive care."
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt: \"ICU\", đọc từng chữ. Văn nói thường chỉ nói \"intensive care\"."
+  ],
+  "synonyms": [
+   "ICU"
+  ],
+  "related": [
+   "emergency room",
+   "ward",
+   "operating theatre",
+   "patient"
+  ]
+ },
+ "iv-drip": {
+  "ipa": {
+   "uk": "/ˌaɪ ˈviː drɪp/",
+   "us": "/ˌaɪ ˈviː drɪp/"
+  },
+  "syllables": "I·V drip",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ \"I-V\": /aɪ viː/; chữ V phải rung môi, không đọc \"vi\" kiểu tiếng Việt quá ngắn.",
+   "\"drip\" có /ɪ/ ngắn, cụm /dr/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "truyền dịch, chai truyền dịch",
+    "definition": "Dụng cụ đưa dịch, thuốc vào tĩnh mạch từng giọt qua kim.",
+    "examples": [
+     {
+      "en": "The nurse put him on an IV drip.",
+      "vi": "Y tá cho anh ấy truyền dịch."
+     },
+     {
+      "en": "She was on a drip for two days.",
+      "vi": "Cô ấy phải truyền dịch hai ngày."
+     },
+     {
+      "en": "The IV drip helps with dehydration.",
+      "vi": "Truyền dịch giúp chống mất nước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "IV drips"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on a drip",
+    "vi": "đang truyền dịch"
+   },
+   {
+    "en": "put somebody on a drip",
+    "vi": "cho ai truyền dịch"
+   }
+  ],
+  "usage_notes": [
+   "IV là viết tắt của \"intravenous\" (qua tĩnh mạch). Anh – Anh thường chỉ nói \"a drip\"; Mỹ hay nói \"an IV\".",
+   "Dùng mạo từ \"an\" vì chữ I đọc bắt đầu bằng nguyên âm: an IV drip."
+  ],
+  "synonyms": [
+   "drip",
+   "IV"
+  ],
+  "related": [
+   "nurse",
+   "ward",
+   "injection",
+   "dehydration"
+  ]
  }
 }

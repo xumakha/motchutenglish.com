@@ -26785,5 +26785,1183 @@
    "memory",
    "to-do-list"
   ]
+ },
+ "reply": {
+  "ipa": {
+   "uk": "/rɪˈplaɪ/",
+   "us": "/rɪˈplaɪ/"
+  },
+  "syllables": "re·ply",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: re-PLY. Cụm /pl/ đọc liền, “ply” như “plai”.",
+   "Âm đầu /rɪ/ ngắn, nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "trả lời, hồi âm",
+    "definition": "Đáp lại bằng lời nói, thư, email hoặc tin nhắn.",
+    "pattern": "reply to + N · reply that…",
+    "examples": [
+     {
+      "en": "Please reply to my email as soon as possible.",
+      "vi": "Vui lòng trả lời email của tôi sớm nhất có thể."
+     },
+     {
+      "en": "She didn't reply to my message.",
+      "vi": "Cô ấy không trả lời tin nhắn của tôi."
+     },
+     {
+      "en": "“I'm fine,” he replied with a smile.",
+      "vi": "“Tôi ổn,” anh ấy mỉm cười đáp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "câu trả lời, thư trả lời",
+    "definition": "Lời đáp hoặc thư, tin nhắn gửi lại.",
+    "examples": [
+     {
+      "en": "I'm still waiting for a reply.",
+      "vi": "Tôi vẫn đang chờ hồi âm."
+     },
+     {
+      "en": "Thank you for your quick reply.",
+      "vi": "Cảm ơn bạn đã trả lời nhanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "replies"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "replied"
+   },
+   {
+    "label": "V-ing",
+    "form": "replying"
+   },
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "replies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "reply to an email",
+    "vi": "trả lời email"
+   },
+   {
+    "en": "get a reply",
+    "vi": "nhận được hồi âm"
+   },
+   {
+    "en": "quick reply",
+    "vi": "trả lời nhanh"
+   },
+   {
+    "en": "in reply to",
+    "vi": "để trả lời",
+    "example": "In reply to your letter, I am happy to accept."
+   },
+   {
+    "en": "reply all",
+    "vi": "trả lời tất cả"
+   }
+  ],
+  "usage_notes": [
+   "Phải có “to” khi có tân ngữ: reply to the email, không nói “reply the email”.",
+   "“Answer” không cần “to”: answer the email."
+  ],
+  "confusables": [
+   {
+    "word": "answer",
+    "note": "trả lời; không cần giới từ “to”."
+   },
+   {
+    "word": "respond",
+    "note": "phản hồi; trang trọng hơn."
+   }
+  ],
+  "synonyms": [
+   "answer",
+   "respond",
+   "response"
+  ],
+  "related": [
+   "answer",
+   "email",
+   "inbox",
+   "message",
+   "forward-an-email"
+  ]
+ },
+ "rinse": {
+  "ipa": {
+   "uk": "/rɪns/",
+   "us": "/rɪns/"
+  },
+  "syllables": "rinse",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn, cuối là /ns/: RINS, không đọc \"rin-sơ\".",
+   "Chữ \"e\" cuối câm."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "xả, tráng nước",
+    "definition": "Dùng nước sạch rửa lại để bỏ xà phòng hoặc bụi bẩn.",
+    "pattern": "rinse + sth (out/off)",
+    "examples": [
+     {
+      "en": "Rinse the rice two or three times.",
+      "vi": "Vo gạo hai ba lần."
+     },
+     {
+      "en": "Rinse the shirt in cold water.",
+      "vi": "Xả áo bằng nước lạnh."
+     },
+     {
+      "en": "Rinse your mouth after brushing your teeth.",
+      "vi": "Súc miệng sau khi đánh răng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lần xả, lần tráng",
+    "definition": "Một lần rửa lại bằng nước sạch.",
+    "examples": [
+     {
+      "en": "Give the glasses a quick rinse.",
+      "vi": "Tráng qua mấy cái cốc đi."
+     },
+     {
+      "en": "The washing machine is on the rinse cycle.",
+      "vi": "Máy giặt đang ở chế độ xả."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "rinsed"
+   },
+   {
+    "label": "V-ing",
+    "form": "rinsing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "rinses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rinse off",
+    "vi": "xả sạch (xà phòng)",
+    "example": "Rinse off the soap."
+   },
+   {
+    "en": "rinse out",
+    "vi": "súc, tráng bên trong",
+    "example": "Rinse out the bottle before recycling."
+   },
+   {
+    "en": "give sth a rinse",
+    "vi": "tráng qua"
+   },
+   {
+    "en": "rinse cycle",
+    "vi": "chu trình xả"
+   }
+  ],
+  "usage_notes": [
+   "\"Wash\" là rửa có xà phòng; \"rinse\" là tráng lại bằng nước sạch sau đó."
+  ],
+  "confusables": [
+   {
+    "word": "wash",
+    "note": "rửa, giặt (thường có xà phòng)."
+   }
+  ],
+  "related": [
+   "wash",
+   "soap",
+   "water",
+   "fabric softener"
+  ]
+ },
+ "repot-a-plant": {
+  "ipa": {
+   "uk": "/ˌriːˈpɒt ə ˈplɑːnt/",
+   "us": "/ˌriːˈpɑːt ə ˈplænt/"
+  },
+  "syllables": "re·pot a plant",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"repot\" nhấn ở POT: ree-POT; /iː/ dài ở \"re\".",
+   "Giọng Anh \"plant\" /ɑː/ dài, giọng Mỹ /æ/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "thay chậu cho cây",
+    "definition": "Chuyển cây sang chậu khác, thường lớn hơn, với đất mới.",
+    "examples": [
+     {
+      "en": "You should repot a plant when its roots grow out.",
+      "vi": "Nên thay chậu khi rễ cây mọc ra ngoài."
+     },
+     {
+      "en": "I repotted my orchid last weekend.",
+      "vi": "Cuối tuần trước tôi thay chậu cho cây lan."
+     },
+     {
+      "en": "Spring is a good time to repot a plant.",
+      "vi": "Mùa xuân là lúc tốt để thay chậu cây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "repotted a plant"
+   },
+   {
+    "label": "V-ing",
+    "form": "repotting a plant"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "potting soil",
+    "vi": "đất trồng cây chậu",
+    "example": "Buy some fresh potting soil."
+   },
+   {
+    "en": "a bigger pot",
+    "vi": "chậu lớn hơn"
+   },
+   {
+    "en": "water the plants",
+    "vi": "tưới cây"
+   }
+  ],
+  "usage_notes": [
+   "Nhân đôi \"t\": repotted, repotting.",
+   "Tiền tố \"re-\" = lại: repot (trồng lại vào chậu)."
+  ],
+  "related": [
+   "plant",
+   "pot",
+   "soil",
+   "water the plants"
+  ]
+ },
+ "recycling-bin": {
+  "ipa": {
+   "uk": "/riːˈsaɪklɪŋ bɪn/",
+   "us": "/riːˈsaɪklɪŋ bɪn/"
+  },
+  "syllables": "re·cy·cling bin",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở CY: ree-SAI-kling bin.",
+   "\"bin\" có /ɪ/ ngắn, không đọc \"binh\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thùng rác tái chế",
+    "definition": "Thùng riêng để bỏ giấy, nhựa, lon… sẽ được tái chế.",
+    "examples": [
+     {
+      "en": "Put the bottles in the recycling bin.",
+      "vi": "Bỏ chai vào thùng rác tái chế."
+     },
+     {
+      "en": "Our school has a recycling bin in every class.",
+      "vi": "Trường tôi có thùng rác tái chế ở mỗi lớp."
+     },
+     {
+      "en": "The blue recycling bin is for paper.",
+      "vi": "Thùng tái chế màu xanh dùng cho giấy."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thùng rác (máy tính)",
+    "definition": "Nơi chứa tệp đã xóa trên máy tính.",
+    "examples": [
+     {
+      "en": "I found the file in the Recycle Bin.",
+      "vi": "Tôi tìm thấy tệp trong Thùng rác."
+     },
+     {
+      "en": "Empty the recycling bin to free up space.",
+      "vi": "Dọn sạch thùng rác để có thêm dung lượng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "recycling bins"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put sth in the recycling bin",
+    "vi": "bỏ gì vào thùng tái chế"
+   },
+   {
+    "en": "empty the recycling bin",
+    "vi": "đổ thùng rác tái chế"
+   }
+  ],
+  "usage_notes": [
+   "Trên Windows, tên chính thức là \"Recycle Bin\". Ở Mỹ còn gọi \"recycling can\"."
+  ],
+  "related": [
+   "bin",
+   "recycle",
+   "sort the recycling",
+   "bin bag"
+  ]
+ },
+ "rubber-gloves": {
+  "ipa": {
+   "uk": "/ˌrʌbə ˈɡlʌvz/",
+   "us": "/ˌrʌbər ˈɡlʌvz/"
+  },
+  "syllables": "rub·ber gloves",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"gloves\" đọc /ɡlʌvz/ với /ʌ/ như \"ă\", không đọc \"glốp\".",
+   "Kết thúc bằng /vz/: rung môi /v/ rồi /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "găng tay cao su",
+    "definition": "Găng tay bằng cao su đeo khi rửa bát, lau dọn để bảo vệ da tay.",
+    "examples": [
+     {
+      "en": "Wear rubber gloves when you use bleach.",
+      "vi": "Đeo găng tay cao su khi dùng thuốc tẩy."
+     },
+     {
+      "en": "My rubber gloves have a hole in them.",
+      "vi": "Găng tay cao su của tôi bị thủng."
+     },
+     {
+      "en": "Mum puts on rubber gloves to wash the dishes.",
+      "vi": "Mẹ đeo găng tay cao su để rửa bát."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of rubber gloves",
+    "vi": "một đôi găng tay cao su"
+   },
+   {
+    "en": "put on rubber gloves",
+    "vi": "đeo găng tay cao su"
+   },
+   {
+    "en": "disposable gloves",
+    "vi": "găng tay dùng một lần"
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều \"gloves\"; đếm bằng \"a pair of\"."
+  ],
+  "related": [
+   "gloves",
+   "bleach",
+   "clean the bathroom",
+   "do the dishes"
+  ]
+ },
+ "rocket": {
+  "ipa": {
+   "uk": "/ˈrɒkɪt/",
+   "us": "/ˈrɑːkɪt/"
+  },
+  "syllables": "rock·et",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: ROK-it; không đọc \"rô-két\" nhấn cuối.",
+   "Âm /r/ đầu tròn môi, không rung lưỡi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tên lửa",
+    "definition": "Phương tiện hoặc vũ khí bay nhờ động cơ phụt khí rất mạnh.",
+    "examples": [
+     {
+      "en": "The rocket took off into space.",
+      "vi": "Tên lửa phóng lên vũ trụ."
+     },
+     {
+      "en": "They are building a rocket to go to Mars.",
+      "vi": "Họ đang chế tạo tên lửa để lên sao Hỏa."
+     },
+     {
+      "en": "The kids made a rocket from a plastic bottle.",
+      "vi": "Bọn trẻ làm tên lửa từ chai nhựa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tăng vọt",
+    "definition": "(Giá cả, số lượng) tăng rất nhanh.",
+    "pattern": "rocket (up) to + N",
+    "examples": [
+     {
+      "en": "House prices rocketed last year.",
+      "vi": "Giá nhà tăng vọt năm ngoái."
+     },
+     {
+      "en": "The song rocketed to number one.",
+      "vi": "Bài hát vọt lên vị trí số một."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rockets"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "rocketed"
+   },
+   {
+    "label": "V-ing",
+    "form": "rocketing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "launch a rocket",
+    "vi": "phóng tên lửa"
+   },
+   {
+    "en": "space rocket",
+    "vi": "tên lửa vũ trụ"
+   },
+   {
+    "en": "rocket launch",
+    "vi": "vụ phóng tên lửa"
+   },
+   {
+    "en": "prices rocket",
+    "vi": "giá tăng vọt"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "it's not rocket science",
+    "vi": "chẳng có gì khó cả",
+    "example": "Cooking rice is not rocket science."
+   }
+  ],
+  "usage_notes": [
+   "\"Missile\" là tên lửa quân sự; \"rocket\" dùng cả cho tên lửa vũ trụ.",
+   "Không nhân đôi \"t\": rocketed."
+  ],
+  "confusables": [
+   {
+    "word": "missile",
+    "note": "tên lửa quân sự, có điều khiển."
+   },
+   {
+    "word": "racket",
+    "note": "cái vợt (tennis, cầu lông)."
+   }
+  ],
+  "related": [
+   "launch",
+   "spaceship",
+   "space shuttle",
+   "countdown"
+  ]
+ },
+ "rover": {
+  "ipa": {
+   "uk": "/ˈrəʊvə/",
+   "us": "/ˈroʊvər/"
+  },
+  "syllables": "rov·er",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: RÂU-və; \"o\" đọc /əʊ/.",
+   "Âm /v/ rung môi, không đọc \"rô-bơ\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe tự hành (thám hiểm)",
+    "definition": "Xe điều khiển từ xa dùng khám phá bề mặt Mặt Trăng, sao Hỏa.",
+    "examples": [
+     {
+      "en": "The rover sent photos from Mars.",
+      "vi": "Xe tự hành gửi ảnh từ sao Hỏa về."
+     },
+     {
+      "en": "The Mars rover found signs of water.",
+      "vi": "Xe tự hành sao Hỏa tìm thấy dấu hiệu của nước."
+     },
+     {
+      "en": "Engineers control the rover from Earth.",
+      "vi": "Các kỹ sư điều khiển xe tự hành từ Trái Đất."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người lang thang",
+    "definition": "(Văn chương) người hay đi khắp nơi, không ở cố định.",
+    "examples": [
+     {
+      "en": "He was a rover in his youth.",
+      "vi": "Thời trẻ anh ấy là kẻ lãng du."
+     },
+     {
+      "en": "The old rover told stories of many lands.",
+      "vi": "Người lãng du già kể chuyện về nhiều vùng đất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rovers"
+   },
+   {
+    "label": "Động từ",
+    "form": "rove"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Mars rover",
+    "vi": "xe tự hành sao Hỏa"
+   },
+   {
+    "en": "lunar rover",
+    "vi": "xe tự hành mặt trăng"
+   }
+  ],
+  "usage_notes": [
+   "Động từ \"rove\" = đi lang thang; \"roving reporter\" = phóng viên lưu động."
+  ],
+  "related": [
+   "Mars",
+   "mission",
+   "robot",
+   "space"
+  ]
+ },
+ "road-roller": {
+  "ipa": {
+   "uk": "/ˈrəʊd ˌrəʊlə/",
+   "us": "/ˈroʊd ˌroʊlər/"
+  },
+  "syllables": "road roll·er",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Hai từ đều có nguyên âm đôi /əʊ/ (Anh) hoặc /oʊ/ (Mỹ), trượt từ \"ơ\" sang \"u\".",
+   "Âm /r/ đầu cong lưỡi, không đọc thành \"z\" hay \"l\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe lu",
+    "definition": "Xe có trục lăn nặng để nén phẳng mặt đường, đất, nhựa.",
+    "examples": [
+     {
+      "en": "A road roller flattened the new asphalt.",
+      "vi": "Xe lu cán phẳng lớp nhựa đường mới."
+     },
+     {
+      "en": "The road roller moves very slowly.",
+      "vi": "Xe lu chạy rất chậm."
+     },
+     {
+      "en": "We waited behind a road roller for ten minutes.",
+      "vi": "Chúng tôi phải chờ sau xe lu mười phút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "road rollers"
+   }
+  ],
+  "usage_notes": [
+   "Có thể nói ngắn là \"roller\" khi ngữ cảnh đã rõ.",
+   "Tiếng Anh – Anh còn gọi vui là \"steamroller\"; từ này cũng dùng theo nghĩa bóng \"đè bẹp\"."
+  ],
+  "synonyms": [
+   "steamroller"
+  ],
+  "related": [
+   "asphalt",
+   "road",
+   "gravel",
+   "dump truck"
+  ]
+ },
+ "roof-tile": {
+  "ipa": {
+   "uk": "/ˈruːf taɪl/",
+   "us": "/ˈruːf taɪl/"
+  },
+  "syllables": "roof tile",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"tile\" đọc /taɪl/ như \"tai\" + /l/, không đọc \"tin\".",
+   "\"roof\" có âm /uː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngói",
+    "definition": "Tấm đất nung hoặc vật liệu khác lợp trên mái nhà.",
+    "examples": [
+     {
+      "en": "The storm blew off some roof tiles.",
+      "vi": "Cơn bão thổi bay một số viên ngói."
+     },
+     {
+      "en": "Old houses in Hoi An have red roof tiles.",
+      "vi": "Nhà cổ ở Hội An lợp ngói đỏ."
+     },
+     {
+      "en": "We need to replace a broken roof tile.",
+      "vi": "Chúng ta cần thay một viên ngói vỡ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "roof tiles"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clay roof tiles",
+    "vi": "ngói đất nung"
+   },
+   {
+    "en": "replace a roof tile",
+    "vi": "thay ngói"
+   }
+  ],
+  "usage_notes": [
+   "Ngữ cảnh rõ thì chỉ cần \"tiles\": \"The roof has red tiles.\"",
+   "\"Tile\" một mình cũng là gạch lát sàn/ốp tường."
+  ],
+  "related": [
+   "roof",
+   "leaky roof",
+   "corrugated iron",
+   "gutter"
+  ]
+ },
+ "rubble": {
+  "ipa": {
+   "uk": "/ˈrʌbl/",
+   "us": "/ˈrʌbl/"
+  },
+  "syllables": "rub·ble",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Âm /ʌ/ ngắn như \"ă\"; âm cuối /bl/, không đọc \"rắp-bồ\".",
+   "Trọng âm ở âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gạch vụn, xà bần",
+    "definition": "Đống gạch, đá, bê tông vụn còn lại sau khi phá dỡ hoặc đổ sập.",
+    "examples": [
+     {
+      "en": "Trucks took away the rubble from the old house.",
+      "vi": "Xe tải chở xà bần từ căn nhà cũ đi."
+     },
+     {
+      "en": "The earthquake turned the town into rubble.",
+      "vi": "Trận động đất biến thị trấn thành đống đổ nát."
+     },
+     {
+      "en": "Rescuers searched the rubble for survivors.",
+      "vi": "Đội cứu hộ tìm người sống sót trong đống đổ nát."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pile of rubble",
+    "vi": "một đống gạch vụn"
+   },
+   {
+    "en": "reduce to rubble",
+    "vi": "biến thành đống đổ nát",
+    "example": "The bombs reduced the city to rubble."
+   },
+   {
+    "en": "clear the rubble",
+    "vi": "dọn gạch vụn"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: \"a lot of rubble\", không nói \"rubbles\"."
+  ],
+  "synonyms": [
+   "debris",
+   "ruins"
+  ],
+  "related": [
+   "demolish",
+   "collapse",
+   "brick",
+   "sledgehammer"
+  ]
+ },
+ "replace": {
+  "ipa": {
+   "uk": "/rɪˈpleɪs/",
+   "us": "/rɪˈpleɪs/"
+  },
+  "syllables": "re·place",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: re-PLACE.",
+   "Âm cuối là /s/, không phải /z/; \"a\" đọc /eɪ/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thay, thay thế (cái mới)",
+    "definition": "Bỏ cái cũ, hỏng và đặt cái mới vào.",
+    "pattern": "replace A with B",
+    "examples": [
+     {
+      "en": "We need to replace the broken window.",
+      "vi": "Chúng ta cần thay cửa sổ bị vỡ."
+     },
+     {
+      "en": "I replaced the old battery with a new one.",
+      "vi": "Tôi thay pin cũ bằng pin mới."
+     },
+     {
+      "en": "The roof tiles must be replaced.",
+      "vi": "Phải thay ngói mái."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thay thế (vị trí, vai trò)",
+    "definition": "Đảm nhận vị trí, vai trò của người hoặc vật khác.",
+    "examples": [
+     {
+      "en": "Machines are replacing many workers.",
+      "vi": "Máy móc đang thay thế nhiều công nhân."
+     },
+     {
+      "en": "Who will replace Ms Lan as head teacher?",
+      "vi": "Ai sẽ thay cô Lan làm hiệu trưởng?"
+     },
+     {
+      "en": "Nothing can replace a mother's love.",
+      "vi": "Không gì thay thế được tình mẹ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đặt lại chỗ cũ",
+    "definition": "Để một vật trở lại vị trí ban đầu (trang trọng).",
+    "examples": [
+     {
+      "en": "Please replace the books on the shelf.",
+      "vi": "Vui lòng để sách lại lên kệ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "replaces"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "replaced"
+   },
+   {
+    "label": "V-ing",
+    "form": "replacing"
+   },
+   {
+    "label": "Danh từ",
+    "form": "replacement"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "replace A with B",
+    "vi": "thay A bằng B",
+    "example": "Replace the bulb with an LED one."
+   },
+   {
+    "en": "be replaced by",
+    "vi": "bị thay thế bởi"
+   },
+   {
+    "en": "difficult to replace",
+    "vi": "khó thay thế"
+   },
+   {
+    "en": "replace a battery",
+    "vi": "thay pin"
+   }
+  ],
+  "usage_notes": [
+   "Cấu trúc đúng: replace A with/by B (bỏ A, dùng B). Đừng nhầm thứ tự với \"substitute B for A\".",
+   "Danh từ \"replacement\" vừa là sự thay thế vừa là người/vật thay thế."
+  ],
+  "confusables": [
+   {
+    "word": "substitute",
+    "note": "thay thế tạm thời; cấu trúc substitute B for A."
+   }
+  ],
+  "synonyms": [
+   "change",
+   "substitute",
+   "swap"
+  ],
+  "related": [
+   "replacement",
+   "repair",
+   "fix"
+  ]
+ },
+ "renovate": {
+  "ipa": {
+   "uk": "/ˈrenəveɪt/",
+   "us": "/ˈrenəveɪt/"
+  },
+  "syllables": "ren·o·vate",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: REN-o-vate.",
+   "Âm /v/ rung môi; \"ate\" đọc /eɪt/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "cải tạo, sửa sang (nhà)",
+    "definition": "Sửa chữa và làm mới một tòa nhà cũ cho đẹp và tốt hơn.",
+    "examples": [
+     {
+      "en": "We are renovating our kitchen this summer.",
+      "vi": "Hè này chúng tôi cải tạo lại bếp."
+     },
+     {
+      "en": "They renovated an old French villa in Da Lat.",
+      "vi": "Họ cải tạo một biệt thự Pháp cũ ở Đà Lạt."
+     },
+     {
+      "en": "The school was renovated last year.",
+      "vi": "Trường được sửa sang lại năm ngoái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "renovates"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "renovated"
+   },
+   {
+    "label": "V-ing",
+    "form": "renovating"
+   },
+   {
+    "label": "Danh từ",
+    "form": "renovation",
+    "ipa": "/ˌrenəˈveɪʃn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "renovate a house",
+    "vi": "cải tạo nhà"
+   },
+   {
+    "en": "fully renovated",
+    "vi": "được cải tạo toàn bộ",
+    "example": "The flat is fully renovated."
+   },
+   {
+    "en": "under renovation",
+    "vi": "đang được cải tạo",
+    "example": "The museum is under renovation."
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng cho nhà cửa, tòa nhà. Sửa nhỏ thì dùng \"repair\" hoặc \"fix\".",
+   "Văn nói thân mật hay dùng \"do up\": They did up the old house."
+  ],
+  "confusables": [
+   {
+    "word": "repair",
+    "note": "sửa chỗ hỏng, không nhất thiết làm mới."
+   }
+  ],
+  "synonyms": [
+   "refurbish",
+   "restore",
+   "do up",
+   "remodel"
+  ],
+  "related": [
+   "renovation",
+   "DIY",
+   "repair"
+  ]
+ },
+ "rusty": {
+  "ipa": {
+   "uk": "/ˈrʌsti/",
+   "us": "/ˈrʌsti/"
+  },
+  "syllables": "rust·y",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm /ʌ/ như \"ă\": RUS-ty.",
+   "Cụm /st/ giữa từ đọc rõ."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "gỉ sét",
+    "definition": "Bị phủ gỉ màu nâu đỏ do kim loại tiếp xúc nước, không khí.",
+    "examples": [
+     {
+      "en": "The gate is old and rusty.",
+      "vi": "Cái cổng cũ và gỉ sét."
+     },
+     {
+      "en": "Don't step on rusty nails.",
+      "vi": "Đừng giẫm lên đinh gỉ."
+     },
+     {
+      "en": "The sea air makes bikes rusty quickly.",
+      "vi": "Gió biển làm xe đạp nhanh gỉ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lụt nghề, mai một",
+    "definition": "(Kỹ năng) kém đi vì lâu không dùng.",
+    "examples": [
+     {
+      "en": "My English is a bit rusty.",
+      "vi": "Tiếng Anh của tôi hơi mai một."
+     },
+     {
+      "en": "I haven't played the piano for years, so I'm rusty.",
+      "vi": "Lâu năm không chơi piano nên tôi bị lụt tay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "rustier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "rustiest"
+   },
+   {
+    "label": "Danh từ / Động từ",
+    "form": "rust"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rusty nail",
+    "vi": "đinh gỉ"
+   },
+   {
+    "en": "rusty gate",
+    "vi": "cổng gỉ sét"
+   },
+   {
+    "en": "a bit rusty",
+    "vi": "hơi mai một, hơi lụt"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa bóng \"my English is rusty\" rất hay dùng khi nói về kỹ năng ngoại ngữ."
+  ],
+  "related": [
+   "rust",
+   "metal",
+   "steel",
+   "corrugated iron"
+  ]
+ },
+ "route": {
+  "ipa": {
+   "uk": "/ruːt/",
+   "us": "/ruːt/"
+  },
+  "syllables": "route",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Giọng Anh luôn đọc /ruːt/ giống \"root\"; giọng Mỹ có thể đọc /raʊt/ như \"rao-t\".",
+   "Chữ \"e\" cuối câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tuyến đường, lộ trình",
+    "definition": "Đường đi từ nơi này đến nơi khác.",
+    "examples": [
+     {
+      "en": "What's the fastest route to the airport?",
+      "vi": "Đường nào nhanh nhất ra sân bay?"
+     },
+     {
+      "en": "We took the coast route to Da Nang.",
+      "vi": "Chúng tôi đi theo đường ven biển ra Đà Nẵng."
+     },
+     {
+      "en": "The app shows three routes.",
+      "vi": "Ứng dụng hiển thị ba lộ trình."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tuyến (xe buýt, tàu, bay)",
+    "definition": "Tuyến cố định mà xe buýt, tàu, máy bay chạy.",
+    "examples": [
+     {
+      "en": "Bus route 32 goes past my school.",
+      "vi": "Tuyến xe buýt số 32 chạy qua trường tôi."
+     },
+     {
+      "en": "The airline opened a new route to Seoul.",
+      "vi": "Hãng bay mở đường bay mới đến Seoul."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "định tuyến, gửi theo đường",
+    "definition": "Gửi hàng, cuộc gọi, dữ liệu theo một đường nhất định.",
+    "examples": [
+     {
+      "en": "The goods were routed through Singapore.",
+      "vi": "Hàng được chuyển tuyến qua Singapore."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "routes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "routed"
+   },
+   {
+    "label": "V-ing",
+    "form": "routing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bus route",
+    "vi": "tuyến xe buýt"
+   },
+   {
+    "en": "take a route",
+    "vi": "đi theo đường"
+   },
+   {
+    "en": "shipping route",
+    "vi": "tuyến hàng hải"
+   },
+   {
+    "en": "en route",
+    "vi": "trên đường đi",
+    "example": "We stopped for lunch en route to Hue."
+   }
+  ],
+  "usage_notes": [
+   "\"Route\" là con đường cụ thể để đi; \"road\" là bản thân con đường."
+  ],
+  "confusables": [
+   {
+    "word": "root",
+    "note": "rễ cây; giọng Anh đọc giống route."
+   },
+   {
+    "word": "road",
+    "note": "con đường (vật thể)."
+   }
+  ],
+  "synonyms": [
+   "way",
+   "path",
+   "course"
+  ],
+  "related": [
+   "road",
+   "transit",
+   "transport"
+  ]
  }
 }

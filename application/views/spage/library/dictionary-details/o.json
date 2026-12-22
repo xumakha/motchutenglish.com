@@ -10605,5 +10605,581 @@
    "swipe-card",
    "skyscraper"
   ]
+ },
+ "office-hours": {
+  "ipa": {
+   "uk": "/ˈɒfɪs ˌaʊəz/",
+   "us": "/ˈɑːfɪs ˌaʊərz/"
+  },
+  "syllables": "of·fice hours",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ “h” trong “hours” câm: /ˈaʊəz/, đọc giống “our”.",
+   "Nối âm: “office hours” /ˈɒfɪsaʊəz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giờ hành chính, giờ làm việc",
+    "definition": "Khoảng thời gian văn phòng mở cửa làm việc trong ngày.",
+    "examples": [
+     {
+      "en": "Please call us during office hours.",
+      "vi": "Vui lòng gọi cho chúng tôi trong giờ hành chính."
+     },
+     {
+      "en": "Our office hours are 8 a.m. to 5 p.m.",
+      "vi": "Giờ làm việc của chúng tôi từ 8 giờ sáng đến 5 giờ chiều."
+     },
+     {
+      "en": "The bank is closed outside office hours.",
+      "vi": "Ngân hàng đóng cửa ngoài giờ hành chính."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giờ tiếp sinh viên",
+    "definition": "Thời gian giảng viên ngồi tại phòng để sinh viên đến hỏi bài.",
+    "examples": [
+     {
+      "en": "My professor's office hours are on Tuesday afternoon.",
+      "vi": "Giờ tiếp sinh viên của giáo sư là chiều thứ Ba."
+     },
+     {
+      "en": "Come to my office hours if you have questions.",
+      "vi": "Có câu hỏi thì đến gặp tôi trong giờ tiếp sinh viên."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "during office hours",
+    "vi": "trong giờ hành chính"
+   },
+   {
+    "en": "outside office hours",
+    "vi": "ngoài giờ hành chính"
+   },
+   {
+    "en": "normal office hours",
+    "vi": "giờ làm việc thông thường"
+   },
+   {
+    "en": "opening hours",
+    "vi": "giờ mở cửa"
+   }
+  ],
+  "usage_notes": [
+   "Luôn ở dạng số nhiều “hours”.",
+   "Người Anh hay nói “working hours” hoặc “business hours” với nghĩa giờ hành chính."
+  ],
+  "synonyms": [
+   "business hours",
+   "working hours"
+  ],
+  "related": [
+   "office",
+   "hour",
+   "clock-in",
+   "work-late",
+   "opening hours"
+  ]
+ },
+ "oink": {
+  "ipa": {
+   "uk": "/ɔɪŋk/",
+   "us": "/ɔɪŋk/"
+  },
+  "syllables": "oink",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /ɔɪ/ như \"oi\" trong tiếng Việt, rồi /ŋk/: OING-k.",
+   "Không đọc tách \"ô-in\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "kêu ụt ịt (lợn)",
+    "definition": "Lợn kêu tiếng ủn ỉn, ụt ịt.",
+    "examples": [
+     {
+      "en": "The pigs oinked at feeding time.",
+      "vi": "Đến giờ ăn, lũ lợn kêu ụt ịt."
+     },
+     {
+      "en": "The little pig oinked happily.",
+      "vi": "Chú lợn con kêu ụt ịt vui vẻ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng ụt ịt",
+    "definition": "Tiếng kêu của lợn (từ tượng thanh).",
+    "examples": [
+     {
+      "en": "A pig says \"oink\".",
+      "vi": "Con lợn kêu \"ụt ịt\"."
+     },
+     {
+      "en": "We heard an oink from the farm.",
+      "vi": "Chúng tôi nghe tiếng ụt ịt từ trang trại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "oinked"
+   },
+   {
+    "label": "V-ing",
+    "form": "oinking"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "oink oink",
+    "vi": "ụt à ụt ịt",
+    "example": "The pig goes oink oink."
+   }
+  ],
+  "usage_notes": [
+   "Từ tượng thanh, chủ yếu dùng với trẻ em và trong truyện tranh.",
+   "Tiếng lợn kêu thật, dùng trong văn viết, là \"grunt\"."
+  ],
+  "confusables": [
+   {
+    "word": "grunt",
+    "note": "tiếng ủn ỉn trầm; cũng dùng cho người càu nhàu."
+   }
+  ],
+  "synonyms": [
+   "grunt"
+  ],
+  "related": [
+   "pig",
+   "quack",
+   "moo",
+   "cluck"
+  ]
+ },
+ "orbit": {
+  "ipa": {
+   "uk": "/ˈɔːbɪt/",
+   "us": "/ˈɔːrbɪt/"
+  },
+  "syllables": "or·bit",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: OR-bit; giọng Anh không có /r/: AW-bit.",
+   "Không đọc \"o-bít\" với trọng âm cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quỹ đạo",
+    "definition": "Đường cong mà một vật đi theo khi quay quanh hành tinh hoặc ngôi sao.",
+    "pattern": "in orbit · into orbit",
+    "examples": [
+     {
+      "en": "The Moon's orbit around Earth takes about a month.",
+      "vi": "Mặt Trăng mất khoảng một tháng để đi hết quỹ đạo quanh Trái Đất."
+     },
+     {
+      "en": "The satellite is now in orbit.",
+      "vi": "Vệ tinh hiện đã vào quỹ đạo."
+     },
+     {
+      "en": "Earth's orbit is not a perfect circle.",
+      "vi": "Quỹ đạo Trái Đất không phải hình tròn hoàn hảo."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "quay quanh (theo quỹ đạo)",
+    "definition": "Chuyển động vòng quanh một thiên thể.",
+    "examples": [
+     {
+      "en": "The Earth orbits the Sun.",
+      "vi": "Trái Đất quay quanh Mặt Trời."
+     },
+     {
+      "en": "The space station orbits Earth every 90 minutes.",
+      "vi": "Trạm vũ trụ bay quanh Trái Đất mỗi 90 phút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "orbits"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "orbited"
+   },
+   {
+    "label": "Tính từ",
+    "form": "orbital"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in orbit",
+    "vi": "trên quỹ đạo"
+   },
+   {
+    "en": "go into orbit",
+    "vi": "đi vào quỹ đạo"
+   },
+   {
+    "en": "put sth into orbit",
+    "vi": "đưa vào quỹ đạo",
+    "example": "The rocket put the satellite into orbit."
+   },
+   {
+    "en": "orbit the Earth",
+    "vi": "bay quanh Trái Đất"
+   }
+  ],
+  "usage_notes": [
+   "Động từ \"orbit\" đi thẳng với tân ngữ: orbit the Sun; \"orbit around\" cũng gặp nhưng không cần thiết.",
+   "Không nhân đôi \"t\": orbited, orbiting."
+  ],
+  "related": [
+   "planet",
+   "satellite",
+   "gravity",
+   "solar system"
+  ]
+ },
+ "observatory": {
+  "ipa": {
+   "uk": "/əbˈzɜːvətri/",
+   "us": "/əbˈzɜːrvətɔːri/"
+  },
+  "syllables": "ob·serv·a·to·ry",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: əb-ZER-və-tri; chữ \"s\" đọc /z/.",
+   "Giọng Mỹ thêm âm /tɔːri/ rõ hơn: əb-ZER-və-tor-ee."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đài thiên văn",
+    "definition": "Tòa nhà có kính thiên văn lớn để quan sát sao, hành tinh hoặc thời tiết.",
+    "examples": [
+     {
+      "en": "We visited an observatory on the mountain.",
+      "vi": "Chúng tôi tham quan một đài thiên văn trên núi."
+     },
+     {
+      "en": "The observatory has a huge telescope.",
+      "vi": "Đài thiên văn có một kính thiên văn khổng lồ."
+     },
+     {
+      "en": "Scientists at the observatory found a new comet.",
+      "vi": "Các nhà khoa học ở đài thiên văn phát hiện một sao chổi mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "observatories"
+   },
+   {
+    "label": "Động từ",
+    "form": "observe"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "astronomical observatory",
+    "vi": "đài thiên văn"
+   },
+   {
+    "en": "weather observatory",
+    "vi": "đài khí tượng"
+   }
+  ],
+  "usage_notes": [
+   "Từ động từ \"observe\" (quan sát). Không nhầm với \"laboratory\" (phòng thí nghiệm)."
+  ],
+  "confusables": [
+   {
+    "word": "laboratory",
+    "note": "phòng thí nghiệm."
+   }
+  ],
+  "related": [
+   "telescope",
+   "star",
+   "planet",
+   "observe"
+  ]
+ },
+ "observe": {
+  "ipa": {
+   "uk": "/əbˈzɜːv/",
+   "us": "/əbˈzɝːv/"
+  },
+  "syllables": "ob·serve",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: ob-SERVE; âm đầu /əb/ đọc nhẹ, lướt.",
+   "Chữ \"s\" đọc /z/, không đọc /s/: /əbˈzɜːv/.",
+   "Âm cuối /v/ phải rung môi, đừng nuốt mất hoặc đọc thành /f/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "quan sát",
+    "definition": "Nhìn kỹ và chú ý để hiểu hoặc ghi nhận điều gì.",
+    "pattern": "observe + N · observe how/what…",
+    "examples": [
+     {
+      "en": "Students observe the plants every morning.",
+      "vi": "Học sinh quan sát cây trồng mỗi sáng."
+     },
+     {
+      "en": "We observed the birds through binoculars.",
+      "vi": "Chúng tôi quan sát đàn chim qua ống nhòm."
+     },
+     {
+      "en": "Observe how the teacher mixes the colours.",
+      "vi": "Hãy quan sát cách cô giáo pha màu."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nhận thấy",
+    "definition": "Để ý thấy một điều gì đó.",
+    "pattern": "observe that + mệnh đề",
+    "examples": [
+     {
+      "en": "I observed that he looked tired.",
+      "vi": "Tôi nhận thấy anh ấy trông mệt mỏi."
+     },
+     {
+      "en": "Did you observe anything strange?",
+      "vi": "Bạn có thấy điều gì lạ không?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tuân thủ; giữ (lễ, phong tục)",
+    "definition": "Làm theo luật lệ, quy định hoặc giữ một ngày lễ, phong tục.",
+    "pattern": "observe the rules/law",
+    "examples": [
+     {
+      "en": "Drivers must observe the speed limit.",
+      "vi": "Tài xế phải tuân thủ giới hạn tốc độ."
+     },
+     {
+      "en": "Many families observe Tet traditions carefully.",
+      "vi": "Nhiều gia đình giữ gìn kỹ các phong tục Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "observes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "observed"
+   },
+   {
+    "label": "V-ing",
+    "form": "observing"
+   },
+   {
+    "label": "Danh từ",
+    "form": "observation",
+    "ipa": "/ˌɒbzəˈveɪʃn/"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "observer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "observe closely",
+    "vi": "quan sát kỹ",
+    "example": "Observe the cells closely under the microscope."
+   },
+   {
+    "en": "observe the rules",
+    "vi": "tuân thủ quy định",
+    "example": "Everyone must observe the school rules."
+   },
+   {
+    "en": "observe a minute's silence",
+    "vi": "mặc niệm một phút",
+    "example": "We observed a minute's silence."
+   },
+   {
+    "en": "observe the law",
+    "vi": "chấp hành pháp luật"
+   }
+  ],
+  "usage_notes": [
+   "\"Observe\" trang trọng hơn \"watch\"/\"notice\"; hay gặp trong khoa học và văn bản.",
+   "Nghĩa \"tuân thủ\" dùng với rules, law, speed limit; đừng nhầm với \"obey\" (vâng lời người)."
+  ],
+  "confusables": [
+   {
+    "word": "watch",
+    "note": "xem, nhìn theo dõi; thân mật, thông dụng hơn."
+   },
+   {
+    "word": "preserve",
+    "note": "bảo tồn, giữ gìn; khác nghĩa dù chính tả gần giống."
+   }
+  ],
+  "synonyms": [
+   "watch",
+   "notice",
+   "monitor",
+   "follow"
+  ],
+  "related": [
+   "observation",
+   "observer",
+   "experiment",
+   "microscope"
+  ]
+ },
+ "oxygen": {
+  "ipa": {
+   "uk": "/ˈɒksɪdʒən/",
+   "us": "/ˈɑːksɪdʒən/"
+  },
+  "syllables": "ox·y·gen",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: OX-y-gen; hai âm sau đọc nhẹ.",
+   "Chữ \"g\" đọc /dʒ/ như \"j\", không đọc \"ô-xy-gen\" kiểu tiếng Việt.",
+   "Giọng Mỹ âm đầu là /ɑː/ (gần \"a\"), giọng Anh là /ɒ/ (gần \"o\" ngắn)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khí ô-xy",
+    "definition": "Chất khí không màu, không mùi trong không khí, cần cho sự sống và sự cháy.",
+    "examples": [
+     {
+      "en": "Plants produce oxygen during the day.",
+      "vi": "Cây xanh tạo ra khí ô-xy vào ban ngày."
+     },
+     {
+      "en": "Fish get oxygen from the water.",
+      "vi": "Cá lấy ô-xy từ nước."
+     },
+     {
+      "en": "The patient needed oxygen at the hospital.",
+      "vi": "Bệnh nhân cần thở ô-xy ở bệnh viện."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "oxygen tank",
+    "vi": "bình ô-xy",
+    "example": "The diver checked his oxygen tank."
+   },
+   {
+    "en": "oxygen mask",
+    "vi": "mặt nạ thở ô-xy",
+    "example": "Put on your oxygen mask first."
+   },
+   {
+    "en": "lack of oxygen",
+    "vi": "thiếu ô-xy",
+    "example": "The fish died from lack of oxygen."
+   },
+   {
+    "en": "oxygen level",
+    "vi": "nồng độ ô-xy"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: không nói \"an oxygen\" hay \"oxygens\".",
+   "Ký hiệu hóa học là O; khí ô-xy trong không khí là O₂."
+  ],
+  "related": [
+   "carbon dioxide",
+   "hydrogen",
+   "air",
+   "breathe",
+   "gas"
+  ]
+ },
+ "operating-theatre": {
+  "ipa": {
+   "uk": "/ˈɒpəreɪtɪŋ ˌθɪətə/",
+   "us": "/ˈɑːpəreɪtɪŋ ˌθiːətər/"
+  },
+  "syllables": "op·er·at·ing the·a·tre",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"theatre\" bắt đầu bằng /θ/: đặt lưỡi giữa hai răng, không đọc \"thi\" hay \"t\".",
+   "\"operating\": trọng âm ở âm đầu \"OP\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng mổ",
+    "definition": "Phòng trong bệnh viện nơi bác sĩ tiến hành phẫu thuật.",
+    "examples": [
+     {
+      "en": "The patient was taken to the operating theatre.",
+      "vi": "Bệnh nhân được đưa vào phòng mổ."
+     },
+     {
+      "en": "Doctors wear masks in the operating theatre.",
+      "vi": "Bác sĩ đeo khẩu trang trong phòng mổ."
+     },
+     {
+      "en": "The hospital has six operating theatres.",
+      "vi": "Bệnh viện có sáu phòng mổ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "operating theatres"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh: \"operating theatre\" hoặc ngắn gọn \"theatre\"; Anh – Mỹ: \"operating room\" (OR)."
+  ],
+  "synonyms": [
+   "operating room",
+   "theatre"
+  ],
+  "related": [
+   "surgery",
+   "surgeon",
+   "anaesthetist",
+   "operation"
+  ]
  }
 }

@@ -27001,5 +27001,2362 @@
    "agenda",
    "opinion"
   ]
+ },
+ "department": {
+  "ipa": {
+   "uk": "/dɪˈpɑːtmənt/",
+   "us": "/dɪˈpɑːrtmənt/"
+  },
+  "syllables": "de·part·ment",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: de-PART-ment. Âm /t/ trong “part” thường nuốt nhẹ trước /m/.",
+   "Âm cuối /mənt/ đọc nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng, ban (công ty)",
+    "definition": "Một bộ phận trong công ty, tổ chức phụ trách một mảng việc.",
+    "examples": [
+     {
+      "en": "She works in the sales department.",
+      "vi": "Cô ấy làm ở phòng kinh doanh."
+     },
+     {
+      "en": "Please send this form to the HR department.",
+      "vi": "Vui lòng gửi mẫu này cho phòng nhân sự."
+     },
+     {
+      "en": "Our department has twelve people.",
+      "vi": "Phòng chúng tôi có mười hai người."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khoa (trường đại học), bộ, sở",
+    "definition": "Bộ phận trong trường học hoặc cơ quan nhà nước.",
+    "examples": [
+     {
+      "en": "He teaches in the English department.",
+      "vi": "Thầy ấy dạy ở khoa tiếng Anh."
+     },
+     {
+      "en": "The Department of Education announced the new timetable.",
+      "vi": "Sở Giáo dục công bố thời khóa biểu mới."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "gian hàng (trong cửa hàng lớn)",
+    "definition": "Khu bán một loại hàng trong trung tâm thương mại.",
+    "examples": [
+     {
+      "en": "The toy department is on the third floor.",
+      "vi": "Gian đồ chơi ở tầng ba."
+     },
+     {
+      "en": "I bought these shoes in the men's department.",
+      "vi": "Tôi mua đôi giày này ở gian đồ nam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "departments"
+   },
+   {
+    "label": "Tính từ",
+    "form": "departmental"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sales department",
+    "vi": "phòng kinh doanh"
+   },
+   {
+    "en": "HR department",
+    "vi": "phòng nhân sự"
+   },
+   {
+    "en": "accounting department",
+    "vi": "phòng kế toán"
+   },
+   {
+    "en": "head of department",
+    "vi": "trưởng phòng, trưởng khoa",
+    "example": "She was made head of department."
+   },
+   {
+    "en": "department store",
+    "vi": "cửa hàng bách hóa"
+   }
+  ],
+  "usage_notes": [
+   "Dùng giới từ “in”: work in the marketing department.",
+   "Viết tắt thường gặp: Dept. (Dept. of Finance)."
+  ],
+  "confusables": [
+   {
+    "word": "apartment",
+    "note": "căn hộ; vần giống nhưng nghĩa khác."
+   },
+   {
+    "word": "departure",
+    "note": "sự khởi hành."
+   }
+  ],
+  "synonyms": [
+   "division",
+   "section",
+   "office"
+  ],
+  "related": [
+   "office",
+   "manager",
+   "team-leader",
+   "faculty",
+   "department store"
+  ]
+ },
+ "denim": {
+  "ipa": {
+   "uk": "/ˈdenɪm/",
+   "us": "/ˈdenɪm/"
+  },
+  "syllables": "den·im",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: DEN-im; âm cuối /ɪm/ ngắn, ngậm môi ở /m/.",
+   "Không đọc “đê-nim” kéo dài âm cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vải bò, vải jean",
+    "definition": "Vải cotton dày, thường màu xanh, dùng may quần bò, áo khoác.",
+    "examples": [
+     {
+      "en": "I love my old denim jacket.",
+      "vi": "Tôi rất thích chiếc áo khoác bò cũ."
+     },
+     {
+      "en": "Denim is strong and lasts a long time.",
+      "vi": "Vải bò chắc và bền lâu."
+     },
+     {
+      "en": "She wore a denim skirt to school.",
+      "vi": "Cô ấy mặc váy bò đến trường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quần áo bò (denims)",
+    "definition": "Quần áo làm bằng vải bò (số nhiều, ít dùng).",
+    "examples": [
+     {
+      "en": "He turned up in denims and a T-shirt.",
+      "vi": "Anh ấy xuất hiện với quần bò và áo phông."
+     },
+     {
+      "en": "Faded denims are in fashion again.",
+      "vi": "Đồ bò bạc màu lại thịnh hành."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "denim jacket",
+    "vi": "áo khoác bò"
+   },
+   {
+    "en": "denim shorts",
+    "vi": "quần soóc bò"
+   },
+   {
+    "en": "blue denim",
+    "vi": "vải bò xanh"
+   },
+   {
+    "en": "ripped denim",
+    "vi": "đồ bò rách"
+   }
+  ],
+  "usage_notes": [
+   "“Jeans” là quần bò; “denim” là loại vải. Áo khoác bò nên nói “denim jacket”, không nói “jeans jacket”.",
+   "Không đếm được khi chỉ chất liệu."
+  ],
+  "related": [
+   "jeans",
+   "cotton",
+   "fabric",
+   "canvas",
+   "jacket"
+  ]
+ },
+ "duckling": {
+  "ipa": {
+   "uk": "/ˈdʌklɪŋ/",
+   "us": "/ˈdʌklɪŋ/"
+  },
+  "syllables": "duck·ling",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: DUCK-ling; /ʌ/ như “ă”. Cụm /kl/ đọc liền.",
+   "Đuôi /lɪŋ/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vịt con",
+    "definition": "Con vịt còn nhỏ.",
+    "examples": [
+     {
+      "en": "The ducklings follow their mother to the pond.",
+      "vi": "Đàn vịt con theo mẹ ra ao."
+     },
+     {
+      "en": "My grandma raises ducklings in the yard.",
+      "vi": "Bà tôi nuôi vịt con ngoài sân."
+     },
+     {
+      "en": "The yellow duckling can already swim.",
+      "vi": "Chú vịt con màu vàng đã biết bơi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ducklings"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "baby duckling",
+    "vi": "vịt con"
+   },
+   {
+    "en": "a line of ducklings",
+    "vi": "một hàng vịt con"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "ugly duckling",
+    "vi": "vịt con xấu xí (người lúc nhỏ kém sắc, lớn lên đẹp)",
+    "example": "She was an ugly duckling who became a model."
+   }
+  ],
+  "usage_notes": [
+   "Đuôi “-ling” chỉ con non: duckling, gosling (ngỗng con).",
+   "“The Ugly Duckling” là truyện cổ tích của Andersen."
+  ],
+  "related": [
+   "duck",
+   "chick",
+   "piglet",
+   "pond",
+   "flock"
+  ]
+ },
+ "dog-bowl": {
+  "ipa": {
+   "uk": "/ˈdɒɡ bəʊl/",
+   "us": "/ˈdɔːɡ boʊl/"
+  },
+  "syllables": "dog bowl",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"bowl\" đọc /bəʊl/ (UK) hoặc /boʊl/ (US), giống \"bôl\", không đọc như \"bao\".",
+   "Trọng âm ở \"DOG\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bát ăn của chó",
+    "definition": "Bát đựng thức ăn hoặc nước cho chó.",
+    "examples": [
+     {
+      "en": "Fill the dog bowl with fresh water.",
+      "vi": "Đổ đầy nước sạch vào bát của chó."
+     },
+     {
+      "en": "The puppy knocked over its dog bowl.",
+      "vi": "Chó con làm đổ bát ăn của nó."
+     },
+     {
+      "en": "Wash the dog bowl after every meal.",
+      "vi": "Rửa bát của chó sau mỗi bữa ăn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dog bowls"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "water bowl",
+    "vi": "bát nước"
+   },
+   {
+    "en": "food bowl",
+    "vi": "bát đựng thức ăn"
+   },
+   {
+    "en": "fill the dog bowl",
+    "vi": "đổ đầy bát cho chó",
+    "example": "Can you fill the dog bowl?"
+   }
+  ],
+  "usage_notes": [
+   "\"Bowl\" khác \"ball\" (quả bóng) và \"bowel\" (ruột); chú ý phát âm /əʊ/."
+  ],
+  "confusables": [
+   {
+    "word": "ball",
+    "note": "quả bóng: âm /ɔː/."
+   }
+  ],
+  "related": [
+   "dog",
+   "pet food",
+   "bowl",
+   "water"
+  ]
+ },
+ "do-the-ironing": {
+  "ipa": {
+   "uk": "/ˌduː ði ˈaɪənɪŋ/",
+   "us": "/ˌduː ði ˈaɪərnɪŋ/"
+  },
+  "syllables": "do the i·ron·ing",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"ironing\" đọc /ˈaɪənɪŋ/: AI-ə-ning; chữ \"r\" không đọc trong giọng Anh.",
+   "\"the\" trước nguyên âm đọc /ði/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "ủi đồ, là quần áo",
+    "definition": "Dùng bàn là làm phẳng quần áo, như một việc nhà.",
+    "examples": [
+     {
+      "en": "My dad does the ironing on Sunday nights.",
+      "vi": "Bố tôi là quần áo vào tối Chủ nhật."
+     },
+     {
+      "en": "I hate doing the ironing.",
+      "vi": "Tôi ghét ủi đồ."
+     },
+     {
+      "en": "Who does the ironing in your family?",
+      "vi": "Trong nhà bạn ai là người ủi đồ?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "did the ironing"
+   },
+   {
+    "label": "V-ing",
+    "form": "doing the ironing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ironing board",
+    "vi": "cầu là, bàn để ủi",
+    "example": "Set up the ironing board."
+   },
+   {
+    "en": "a pile of ironing",
+    "vi": "một đống đồ cần ủi",
+    "example": "There's a pile of ironing on the bed."
+   },
+   {
+    "en": "iron a shirt",
+    "vi": "ủi áo sơ mi"
+   }
+  ],
+  "usage_notes": [
+   "Dùng động từ \"do\" với việc nhà dạng -ing: do the ironing, do the cleaning, do the shopping.",
+   "Có thể nói ngắn: \"I iron my clothes.\""
+  ],
+  "confusables": [
+   {
+    "word": "iron",
+    "note": "bàn là; động từ là, ủi."
+   }
+  ],
+  "related": [
+   "iron",
+   "ironing board",
+   "do the laundry",
+   "housework"
+  ]
+ },
+ "drying-rack": {
+  "ipa": {
+   "uk": "/ˈdraɪɪŋ ræk/",
+   "us": "/ˈdraɪɪŋ ræk/"
+  },
+  "syllables": "dry·ing rack",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"drying\" đọc /ˈdraɪɪŋ/: DRAI-ing; cụm /dr/ đọc liền.",
+   "\"rack\" có /æ/ mở rộng miệng, cuối /k/ dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giá phơi đồ, sào phơi đồ",
+    "definition": "Khung kim loại hoặc gỗ để phơi quần áo cho khô.",
+    "examples": [
+     {
+      "en": "Put the wet clothes on the drying rack.",
+      "vi": "Phơi quần áo ướt lên giá phơi."
+     },
+     {
+      "en": "We keep the drying rack on the balcony.",
+      "vi": "Nhà tôi để giá phơi đồ ngoài ban công."
+     },
+     {
+      "en": "The drying rack folds up easily.",
+      "vi": "Giá phơi đồ gấp gọn dễ dàng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giá úp bát",
+    "definition": "Giá để bát đĩa sau khi rửa cho ráo nước.",
+    "examples": [
+     {
+      "en": "Leave the plates on the drying rack.",
+      "vi": "Để đĩa trên giá úp cho ráo."
+     },
+     {
+      "en": "The drying rack is next to the sink.",
+      "vi": "Giá úp bát ở cạnh bồn rửa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "drying racks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clothes drying rack",
+    "vi": "giá phơi quần áo"
+   },
+   {
+    "en": "folding drying rack",
+    "vi": "giá phơi gấp được"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh còn gọi giá phơi quần áo là \"clothes horse\" hoặc \"airer\"."
+  ],
+  "synonyms": [
+   "clothes horse",
+   "airer"
+  ],
+  "related": [
+   "hang out the washing",
+   "dish rack",
+   "laundry"
+  ]
+ },
+ "dry-the-dishes": {
+  "ipa": {
+   "uk": "/ˌdraɪ ðə ˈdɪʃɪz/",
+   "us": "/ˌdraɪ ðə ˈdɪʃɪz/"
+  },
+  "syllables": "dry the dish·es",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"dishes\" đọc /ˈdɪʃɪz/: DI-shiz, hai âm tiết, kết thúc bằng /z/.",
+   "Cụm /dr/ trong \"dry\" đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "lau khô bát đĩa",
+    "definition": "Dùng khăn lau bát đĩa vừa rửa cho khô.",
+    "examples": [
+     {
+      "en": "I wash, and you dry the dishes.",
+      "vi": "Tôi rửa, còn bạn lau khô bát đĩa nhé."
+     },
+     {
+      "en": "My brother always dries the dishes after dinner.",
+      "vi": "Anh tôi luôn lau khô bát sau bữa tối."
+     },
+     {
+      "en": "Use a clean towel to dry the dishes.",
+      "vi": "Dùng khăn sạch để lau khô bát đĩa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "dried the dishes"
+   },
+   {
+    "label": "V-ing",
+    "form": "drying the dishes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tea towel",
+    "vi": "khăn lau bát (Anh – Anh)",
+    "example": "Pass me a tea towel."
+   },
+   {
+    "en": "dish towel",
+    "vi": "khăn lau bát (Anh – Mỹ)"
+   },
+   {
+    "en": "do the dishes",
+    "vi": "rửa bát"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh cũng nói \"do the drying up\" hoặc \"dry up\"."
+  ],
+  "related": [
+   "do the dishes",
+   "dish rack",
+   "tea towel",
+   "kitchen"
+  ]
+ },
+ "dish-rack": {
+  "ipa": {
+   "uk": "/ˈdɪʃ ræk/",
+   "us": "/ˈdɪʃ ræk/"
+  },
+  "syllables": "dish rack",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở \"DISH\"; /ʃ/ nối thẳng sang /r/.",
+   "\"rack\" có /æ/ mở rộng miệng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giá úp bát, rổ úp chén",
+    "definition": "Giá đặt cạnh bồn rửa để bát đĩa ráo nước.",
+    "examples": [
+     {
+      "en": "Put the clean bowls in the dish rack.",
+      "vi": "Úp bát sạch lên giá."
+     },
+     {
+      "en": "The dish rack is full of plates.",
+      "vi": "Giá úp bát đầy đĩa."
+     },
+     {
+      "en": "We bought a stainless steel dish rack.",
+      "vi": "Nhà tôi mua giá úp bát bằng inox."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dish racks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "stainless steel dish rack",
+    "vi": "giá úp bát inox"
+   },
+   {
+    "en": "dish drainer",
+    "vi": "rổ úp bát"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay gọi \"draining rack\" hoặc \"plate rack\"."
+  ],
+  "synonyms": [
+   "dish drainer",
+   "draining rack"
+  ],
+  "related": [
+   "drying rack",
+   "do the dishes",
+   "sink"
+  ]
+ },
+ "do-the-vacuuming": {
+  "ipa": {
+   "uk": "/ˌduː ðə ˈvækjuːmɪŋ/",
+   "us": "/ˌduː ðə ˈvækjuːmɪŋ/"
+  },
+  "syllables": "do the vac·uum·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"vacuuming\" đọc /ˈvækjuːmɪŋ/: VAK-yoo-ming; hai chữ \"u\" chỉ là một âm /juː/.",
+   "Âm /v/ rung môi, không đọc \"ba-cum\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "hút bụi",
+    "definition": "Dùng máy hút bụi làm sạch sàn, thảm như một việc nhà.",
+    "examples": [
+     {
+      "en": "I do the vacuuming every Sunday morning.",
+      "vi": "Sáng Chủ nhật nào tôi cũng hút bụi."
+     },
+     {
+      "en": "Can you do the vacuuming while I cook?",
+      "vi": "Con hút bụi trong lúc mẹ nấu ăn nhé?"
+     },
+     {
+      "en": "The robot does the vacuuming for us.",
+      "vi": "Robot hút bụi giúp chúng tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "did the vacuuming"
+   },
+   {
+    "label": "V-ing",
+    "form": "doing the vacuuming"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "vacuum the floor",
+    "vi": "hút bụi sàn nhà",
+    "example": "Vacuum the floor under the bed."
+   },
+   {
+    "en": "vacuum cleaner",
+    "vi": "máy hút bụi"
+   },
+   {
+    "en": "robot vacuum",
+    "vi": "robot hút bụi"
+   }
+  ],
+  "usage_notes": [
+   "Có thể nói ngắn: \"vacuum\" (động từ); người Anh còn nói \"do the hoovering\"."
+  ],
+  "synonyms": [
+   "vacuum",
+   "hoover"
+  ],
+  "related": [
+   "vacuum cleaner",
+   "mop the floor",
+   "dust the shelves",
+   "housework"
+  ]
+ },
+ "dust-the-shelves": {
+  "ipa": {
+   "uk": "/ˌdʌst ðə ˈʃelvz/",
+   "us": "/ˌdʌst ðə ˈʃelvz/"
+  },
+  "syllables": "dust the shelves",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"shelves\" đọc /ʃelvz/: cụm /lvz/ cuối rất khó, đọc chậm SHEL-V-Z.",
+   "\"dust\" cuối /st/, /t/ nhẹ khi nối sang \"the\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "phủi bụi kệ, lau bụi giá sách",
+    "definition": "Dùng khăn hoặc chổi lông lau bụi trên kệ, giá.",
+    "examples": [
+     {
+      "en": "I dust the shelves once a week.",
+      "vi": "Tôi lau bụi các kệ mỗi tuần một lần."
+     },
+     {
+      "en": "Use a dry cloth to dust the shelves.",
+      "vi": "Dùng khăn khô để lau bụi kệ."
+     },
+     {
+      "en": "Grandpa asked me to dust the bookshelves.",
+      "vi": "Ông nhờ tôi phủi bụi giá sách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "dusted the shelves"
+   },
+   {
+    "label": "V-ing",
+    "form": "dusting the shelves"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "feather duster",
+    "vi": "chổi lông gà",
+    "example": "Use a feather duster for high shelves."
+   },
+   {
+    "en": "dust the furniture",
+    "vi": "lau bụi đồ đạc"
+   },
+   {
+    "en": "do the dusting",
+    "vi": "lau bụi (việc nhà)"
+   }
+  ],
+  "usage_notes": [
+   "\"Dust\" vừa là danh từ (bụi), vừa là động từ (lau bụi). Số nhiều của \"shelf\" là \"shelves\" (f → ves)."
+  ],
+  "related": [
+   "dust",
+   "shelf",
+   "cloth",
+   "cobweb"
+  ]
+ },
+ "disinfect": {
+  "ipa": {
+   "uk": "/ˌdɪsɪnˈfekt/",
+   "us": "/ˌdɪsɪnˈfekt/"
+  },
+  "syllables": "dis·in·fect",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm cuối: dis-in-FECT.",
+   "Cụm /kt/ cuối: đọc /k/ rồi /t/ nhẹ, không bỏ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "khử trùng, sát khuẩn",
+    "definition": "Dùng hóa chất làm sạch để diệt vi khuẩn, virus.",
+    "examples": [
+     {
+      "en": "Disinfect the table after cutting raw meat.",
+      "vi": "Khử trùng mặt bàn sau khi thái thịt sống."
+     },
+     {
+      "en": "The school disinfects the classrooms every week.",
+      "vi": "Trường khử khuẩn lớp học mỗi tuần."
+     },
+     {
+      "en": "Clean and disinfect the wound.",
+      "vi": "Rửa sạch và sát trùng vết thương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "disinfected"
+   },
+   {
+    "label": "V-ing",
+    "form": "disinfecting"
+   },
+   {
+    "label": "Danh từ",
+    "form": "disinfectant",
+    "ipa": "/ˌdɪsɪnˈfektənt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clean and disinfect",
+    "vi": "làm sạch và khử trùng"
+   },
+   {
+    "en": "hand disinfectant",
+    "vi": "dung dịch sát khuẩn tay"
+   },
+   {
+    "en": "disinfect surfaces",
+    "vi": "khử khuẩn bề mặt"
+   }
+  ],
+  "usage_notes": [
+   "\"Disinfectant\" là danh từ: chất khử trùng. Tiền tố \"dis-\" = loại bỏ, \"infect\" = lây nhiễm."
+  ],
+  "synonyms": [
+   "sanitize",
+   "sterilize"
+  ],
+  "related": [
+   "bleach",
+   "germ",
+   "clean",
+   "infect"
+  ]
+ },
+ "declutter": {
+  "ipa": {
+   "uk": "/ˌdiːˈklʌtə/",
+   "us": "/ˌdiːˈklʌtər/"
+  },
+  "syllables": "de·clut·ter",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở CLUT: dee-KLĂ-tə.",
+   "\"clutter\" có /ʌ/ ngắn như \"ă\"; giọng Mỹ /t/ đọc gần /d/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "dọn bớt đồ, bỏ bớt đồ không dùng",
+    "definition": "Bỏ đi những thứ thừa, không cần để nơi ở gọn gàng hơn.",
+    "examples": [
+     {
+      "en": "I need to declutter my wardrobe.",
+      "vi": "Tôi cần dọn bớt đồ trong tủ quần áo."
+     },
+     {
+      "en": "We decluttered the house before Tet.",
+      "vi": "Nhà tôi bỏ bớt đồ cũ trước Tết."
+     },
+     {
+      "en": "Decluttering makes small rooms look bigger.",
+      "vi": "Bớt đồ đạc khiến phòng nhỏ trông rộng hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "decluttered"
+   },
+   {
+    "label": "V-ing",
+    "form": "decluttering"
+   },
+   {
+    "label": "Danh từ",
+    "form": "clutter"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "declutter your home",
+    "vi": "dọn bớt đồ trong nhà"
+   },
+   {
+    "en": "declutter your desk",
+    "vi": "dọn gọn bàn làm việc"
+   },
+   {
+    "en": "get rid of",
+    "vi": "bỏ đi, vứt bỏ",
+    "example": "Get rid of clothes you never wear."
+   }
+  ],
+  "usage_notes": [
+   "\"Clutter\" là danh từ không đếm được: đồ đạc bừa bộn. \"De-\" = loại bỏ.",
+   "Hay đi với xu hướng sống tối giản (minimalism)."
+  ],
+  "synonyms": [
+   "tidy up",
+   "clear out"
+  ],
+  "related": [
+   "clutter",
+   "tidy",
+   "put away",
+   "spring cleaning"
+  ]
+ },
+ "do-the-dishes": {
+  "ipa": {
+   "uk": "/ˌduː ðə ˈdɪʃɪz/",
+   "us": "/ˌduː ðə ˈdɪʃɪz/"
+  },
+  "syllables": "do the dish·es",
+  "level": "A1",
+  "pronunciation_tips": [
+   "\"dishes\" hai âm tiết: DI-shiz, cuối /z/.",
+   "\"do\" đọc /duː/, không đọc \"đô\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "rửa bát",
+    "definition": "Rửa bát đĩa, nồi chảo sau bữa ăn.",
+    "examples": [
+     {
+      "en": "I do the dishes after dinner.",
+      "vi": "Tôi rửa bát sau bữa tối."
+     },
+     {
+      "en": "It's your turn to do the dishes.",
+      "vi": "Đến lượt bạn rửa bát."
+     },
+     {
+      "en": "My brother never does the dishes.",
+      "vi": "Anh tôi chẳng bao giờ rửa bát."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "did the dishes"
+   },
+   {
+    "label": "V-ing",
+    "form": "doing the dishes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "washing-up liquid",
+    "vi": "nước rửa bát",
+    "example": "We need more washing-up liquid."
+   },
+   {
+    "en": "dry the dishes",
+    "vi": "lau khô bát"
+   },
+   {
+    "en": "dirty dishes",
+    "vi": "bát bẩn"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay nói \"do the washing-up\"; người Mỹ nói \"do the dishes\".",
+   "Dùng \"do\", không dùng \"make\": do the dishes."
+  ],
+  "synonyms": [
+   "wash up",
+   "do the washing-up"
+  ],
+  "related": [
+   "dish",
+   "dry the dishes",
+   "load the dishwasher",
+   "dish rack"
+  ]
+ },
+ "do-the-laundry": {
+  "ipa": {
+   "uk": "/ˌduː ðə ˈlɔːndri/",
+   "us": "/ˌduː ðə ˈlɔːndri/"
+  },
+  "syllables": "do the laun·dry",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"laundry\" đọc LAWN-dri với /ɔː/, không đọc \"lao-đờ-ri\".",
+   "Trọng âm chính ở LAUN."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "giặt đồ",
+    "definition": "Giặt quần áo, ga gối như một việc nhà.",
+    "examples": [
+     {
+      "en": "I do the laundry on Saturdays.",
+      "vi": "Tôi giặt đồ vào thứ Bảy."
+     },
+     {
+      "en": "Who does the laundry in your house?",
+      "vi": "Ở nhà bạn ai giặt đồ?"
+     },
+     {
+      "en": "We do the laundry with a washing machine.",
+      "vi": "Nhà tôi giặt đồ bằng máy giặt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "did the laundry"
+   },
+   {
+    "label": "V-ing",
+    "form": "doing the laundry"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "laundry basket",
+    "vi": "giỏ đồ giặt"
+   },
+   {
+    "en": "washing machine",
+    "vi": "máy giặt"
+   },
+   {
+    "en": "fold the laundry",
+    "vi": "gấp quần áo",
+    "example": "I fold the laundry while watching TV."
+   }
+  ],
+  "usage_notes": [
+   "Người Anh cũng nói \"do the washing\". \"Laundry\" không đếm được."
+  ],
+  "synonyms": [
+   "do the washing"
+  ],
+  "related": [
+   "laundry",
+   "sort the laundry",
+   "hang out the washing",
+   "fabric softener"
+  ]
+ },
+ "discover": {
+  "ipa": {
+   "uk": "/dɪˈskʌvə/",
+   "us": "/dɪˈskʌvər/"
+  },
+  "syllables": "dis·cov·er",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm giữa: dis-KĂ-və.",
+   "\"cov\" đọc /kʌv/ với /ʌ/ như \"ă\", không đọc \"cô\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "khám phá, phát hiện",
+    "definition": "Tìm thấy điều gì có sẵn nhưng trước đó chưa ai biết.",
+    "examples": [
+     {
+      "en": "Scientists discovered a new species in Vietnam.",
+      "vi": "Các nhà khoa học phát hiện một loài mới ở Việt Nam."
+     },
+     {
+      "en": "Son Doong Cave was discovered by a local man.",
+      "vi": "Hang Sơn Đoòng được một người dân địa phương phát hiện."
+     },
+     {
+      "en": "Who discovered penicillin?",
+      "vi": "Ai đã phát hiện ra penicillin?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nhận ra, phát hiện ra",
+    "definition": "Biết được một sự thật mà trước đây mình không biết.",
+    "pattern": "discover + that + mệnh đề",
+    "examples": [
+     {
+      "en": "I discovered that my phone was missing.",
+      "vi": "Tôi phát hiện điện thoại của mình bị mất."
+     },
+     {
+      "en": "She discovered a love for cooking.",
+      "vi": "Cô ấy nhận ra mình đam mê nấu ăn."
+     },
+     {
+      "en": "We discovered a great café near school.",
+      "vi": "Chúng tôi tìm thấy một quán cà phê tuyệt gần trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "discovered"
+   },
+   {
+    "label": "V-ing",
+    "form": "discovering"
+   },
+   {
+    "label": "Danh từ",
+    "form": "discovery",
+    "ipa": "/dɪˈskʌvəri/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "discover a cure",
+    "vi": "tìm ra cách chữa"
+   },
+   {
+    "en": "discover the truth",
+    "vi": "phát hiện ra sự thật"
+   },
+   {
+    "en": "newly discovered",
+    "vi": "mới được phát hiện"
+   },
+   {
+    "en": "discover a new place",
+    "vi": "khám phá nơi mới"
+   }
+  ],
+  "usage_notes": [
+   "\"Discover\" = tìm ra cái đã có (châu lục, loài vật); \"invent\" = tạo ra cái chưa có (máy móc).",
+   "Không nói \"discover a machine\" khi ý là phát minh."
+  ],
+  "confusables": [
+   {
+    "word": "invent",
+    "note": "phát minh, tạo ra thứ mới."
+   },
+   {
+    "word": "uncover",
+    "note": "phơi bày, mở nắp."
+   }
+  ],
+  "synonyms": [
+   "find",
+   "find out",
+   "uncover"
+  ],
+  "related": [
+   "discovery",
+   "explore",
+   "invent",
+   "explorer"
+  ]
+ },
+ "dissolve": {
+  "ipa": {
+   "uk": "/dɪˈzɒlv/",
+   "us": "/dɪˈzɑːlv/"
+  },
+  "syllables": "dis·solve",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: dis-SOLVE.",
+   "\"ss\" ở đây đọc /z/: /dɪˈzɒlv/.",
+   "Cụm cuối /lv/: cong lưỡi cho /l/ rồi rung môi cho /v/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "hòa tan, tan",
+    "definition": "(Chất rắn) tan vào chất lỏng, hoặc làm cho nó tan.",
+    "pattern": "dissolve in + chất lỏng · dissolve something",
+    "examples": [
+     {
+      "en": "Sugar dissolves quickly in hot water.",
+      "vi": "Đường tan nhanh trong nước nóng."
+     },
+     {
+      "en": "Dissolve the salt in a cup of water.",
+      "vi": "Hòa tan muối vào một cốc nước."
+     },
+     {
+      "en": "This tablet dissolves on your tongue.",
+      "vi": "Viên thuốc này tan trên lưỡi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "giải tán; chấm dứt",
+    "definition": "Chính thức kết thúc một tổ chức, cuộc hôn nhân, quốc hội…",
+    "examples": [
+     {
+      "en": "The company was dissolved last year.",
+      "vi": "Công ty đã bị giải thể năm ngoái."
+     },
+     {
+      "en": "Their partnership dissolved after a big argument.",
+      "vi": "Mối hợp tác của họ chấm dứt sau một trận cãi lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "dissolves"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "dissolved"
+   },
+   {
+    "label": "V-ing",
+    "form": "dissolving"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dissolve in water",
+    "vi": "tan trong nước"
+   },
+   {
+    "en": "completely dissolved",
+    "vi": "tan hoàn toàn",
+    "example": "Stir until the sugar is completely dissolved."
+   },
+   {
+    "en": "dissolve into tears",
+    "vi": "bật khóc",
+    "example": "She dissolved into tears."
+   }
+  ],
+  "usage_notes": [
+   "Dùng giới từ \"in\": dissolve in water, không dùng \"into\" cho nghĩa hòa tan.",
+   "\"Melt\" là tan chảy vì nhiệt (đá, bơ), khác với \"dissolve\" (tan vào chất lỏng)."
+  ],
+  "confusables": [
+   {
+    "word": "melt",
+    "note": "tan chảy do nóng, ví dụ đá tan thành nước."
+   }
+  ],
+  "related": [
+   "solution",
+   "liquid",
+   "melt",
+   "mix",
+   "stir"
+  ]
+ },
+ "dump-truck": {
+  "ipa": {
+   "uk": "/ˈdʌmp trʌk/",
+   "us": "/ˈdʌmp trʌk/"
+  },
+  "syllables": "dump truck",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"dump\" có âm /ʌ/ ngắn như \"ă\", không đọc \"đum\".",
+   "Cụm /tr/ trong \"truck\" đọc liền, gần như \"chrắc\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe ben",
+    "definition": "Xe tải có thùng nâng lên được để đổ cát, đá, đất.",
+    "examples": [
+     {
+      "en": "A dump truck brought sand to the site.",
+      "vi": "Một chiếc xe ben chở cát đến công trường."
+     },
+     {
+      "en": "The dump truck tipped the gravel onto the road.",
+      "vi": "Xe ben đổ đá dăm xuống mặt đường."
+     },
+     {
+      "en": "Little boys love toy dump trucks.",
+      "vi": "Các bé trai rất thích xe ben đồ chơi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dump trucks"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh – Anh hay gọi là \"dumper truck\" hoặc \"tipper truck\"."
+  ],
+  "synonyms": [
+   "dumper truck",
+   "tipper truck"
+  ],
+  "related": [
+   "truck",
+   "gravel",
+   "sand",
+   "excavator"
+  ]
+ },
+ "drill-bit": {
+  "ipa": {
+   "uk": "/ˈdrɪl bɪt/",
+   "us": "/ˈdrɪl bɪt/"
+  },
+  "syllables": "drill bit",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Cả hai từ có âm /ɪ/ ngắn; \"drill\" có /l/ cuối rõ.",
+   "Cụm /dr/ đầu đọc liền, gần như \"jr\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mũi khoan",
+    "definition": "Phần kim loại xoắn lắp vào máy khoan để tạo lỗ.",
+    "examples": [
+     {
+      "en": "Use a concrete drill bit for this wall.",
+      "vi": "Dùng mũi khoan bê tông cho bức tường này."
+     },
+     {
+      "en": "The drill bit broke inside the wood.",
+      "vi": "Mũi khoan bị gãy trong gỗ."
+     },
+     {
+      "en": "I need a smaller drill bit for the screw.",
+      "vi": "Tôi cần mũi khoan nhỏ hơn cho con vít."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "drill bits"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "change the drill bit",
+    "vi": "thay mũi khoan"
+   },
+   {
+    "en": "masonry drill bit",
+    "vi": "mũi khoan tường gạch, bê tông"
+   }
+  ],
+  "usage_notes": [
+   "Ngữ cảnh rõ thì nói ngắn \"bit\": \"Which bit should I use?\""
+  ],
+  "related": [
+   "drill",
+   "drill a hole",
+   "screw",
+   "wall plug"
+  ]
+ },
+ "drainpipe": {
+  "ipa": {
+   "uk": "/ˈdreɪnpaɪp/",
+   "us": "/ˈdreɪnpaɪp/"
+  },
+  "syllables": "drain·pipe",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: DRAIN-pipe.",
+   "Hai nguyên âm đôi khác nhau: /eɪ/ trong \"drain\", /aɪ/ trong \"pipe\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ống thoát nước",
+    "definition": "Ống chạy dọc tường dẫn nước mưa từ mái xuống đất.",
+    "examples": [
+     {
+      "en": "The drainpipe is blocked with leaves.",
+      "vi": "Ống thoát nước bị tắc vì lá cây."
+     },
+     {
+      "en": "Water runs from the gutter into the drainpipe.",
+      "vi": "Nước chảy từ máng xối xuống ống thoát nước."
+     },
+     {
+      "en": "The thief climbed up the drainpipe.",
+      "vi": "Tên trộm trèo lên theo ống thoát nước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "drainpipes"
+   }
+  ],
+  "usage_notes": [
+   "Ở Mỹ thường gọi là \"downspout\"; \"drainpipe\" cũng chỉ ống thoát nước thải nói chung."
+  ],
+  "synonyms": [
+   "downspout"
+  ],
+  "related": [
+   "gutter",
+   "drain",
+   "pipe",
+   "roof"
+  ]
+ },
+ "damp": {
+  "ipa": {
+   "uk": "/dæmp/",
+   "us": "/dæmp/"
+  },
+  "syllables": "damp",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm /æ/ mở rộng miệng; cụm cuối /mp/ ngậm môi rồi bật nhẹ.",
+   "Đừng đọc thành \"đam\" thiếu /p/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ẩm, ẩm thấp",
+    "definition": "Hơi ướt, có hơi nước, thường gây khó chịu.",
+    "examples": [
+     {
+      "en": "The walls are damp during Hanoi's rainy spring.",
+      "vi": "Tường nhà bị ẩm vào mùa nồm ở Hà Nội."
+     },
+     {
+      "en": "Don't wear damp clothes.",
+      "vi": "Đừng mặc quần áo còn ẩm."
+     },
+     {
+      "en": "Wipe the table with a damp cloth.",
+      "vi": "Lau bàn bằng khăn ẩm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự ẩm ướt, hơi ẩm",
+    "definition": "Hơi ẩm trong tường, trong nhà gây nấm mốc.",
+    "examples": [
+     {
+      "en": "There's damp in the bathroom wall.",
+      "vi": "Tường phòng tắm bị thấm ẩm."
+     },
+     {
+      "en": "Damp can cause black mould.",
+      "vi": "Hơi ẩm có thể gây nấm mốc đen."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "damper"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "dampest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "dampness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "damp cloth",
+    "vi": "khăn ẩm"
+   },
+   {
+    "en": "damp patch",
+    "vi": "vết ố ẩm trên tường",
+    "example": "There's a damp patch on the ceiling."
+   },
+   {
+    "en": "rising damp",
+    "vi": "ẩm từ chân tường lên"
+   }
+  ],
+  "usage_notes": [
+   "\"Damp\" thường mang nghĩa khó chịu; \"moist\" mang nghĩa ẩm dễ chịu (bánh mềm ẩm).",
+   "\"Damp\" ít ướt hơn \"wet\"."
+  ],
+  "confusables": [
+   {
+    "word": "wet",
+    "note": "ướt hẳn."
+   },
+   {
+    "word": "humid",
+    "note": "(không khí, thời tiết) nồm, oi ẩm."
+   }
+  ],
+  "synonyms": [
+   "moist",
+   "wet",
+   "humid"
+  ],
+  "antonyms": [
+   "dry"
+  ],
+  "related": [
+   "mould",
+   "humid",
+   "leaky roof"
+  ]
+ },
+ "diy": {
+  "ipa": {
+   "uk": "/ˌdiː aɪ ˈwaɪ/",
+   "us": "/ˌdiː aɪ ˈwaɪ/"
+  },
+  "syllables": "D·I·Y",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái: \"dee-eye-why\", trọng âm ở chữ cuối Y.",
+   "Chữ Y đọc /waɪ/ như \"oai\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tự làm, tự sửa đồ (DIY)",
+    "definition": "Việc tự sửa, trang trí, làm đồ trong nhà thay vì thuê thợ; viết tắt của do it yourself.",
+    "examples": [
+     {
+      "en": "My dad loves DIY at the weekend.",
+      "vi": "Bố tôi thích tự sửa đồ vào cuối tuần."
+     },
+     {
+      "en": "She made a DIY bookshelf from old wood.",
+      "vi": "Cô ấy tự làm kệ sách từ gỗ cũ."
+     },
+     {
+      "en": "Watch some DIY videos before you start.",
+      "vi": "Xem vài video hướng dẫn tự làm trước khi bắt đầu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "DIY store",
+    "vi": "cửa hàng đồ sửa chữa, vật liệu tự làm"
+   },
+   {
+    "en": "DIY project",
+    "vi": "món đồ tự làm"
+   },
+   {
+    "en": "DIY kit",
+    "vi": "bộ dụng cụ tự lắp"
+   }
+  ],
+  "usage_notes": [
+   "Dùng được như tính từ đứng trước danh từ: a DIY shop, DIY skills.",
+   "Luôn viết hoa vì là chữ viết tắt."
+  ],
+  "related": [
+   "renovate",
+   "drill",
+   "paint the wall",
+   "handmade"
+  ]
+ },
+ "demolish": {
+  "ipa": {
+   "uk": "/dɪˈmɒlɪʃ/",
+   "us": "/dɪˈmɑːlɪʃ/"
+  },
+  "syllables": "de·mol·ish",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: de-MOL-ish.",
+   "Âm cuối /ʃ/ như \"sh\", không đọc \"s\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "phá dỡ",
+    "definition": "Phá bỏ hoàn toàn một tòa nhà, công trình.",
+    "examples": [
+     {
+      "en": "The old market was demolished last year.",
+      "vi": "Khu chợ cũ đã bị phá dỡ năm ngoái."
+     },
+     {
+      "en": "They will demolish the building to make a park.",
+      "vi": "Họ sẽ phá dỡ tòa nhà để làm công viên."
+     },
+     {
+      "en": "It took a week to demolish the house.",
+      "vi": "Mất một tuần để phá dỡ ngôi nhà."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đập tan (lập luận); đánh bại",
+    "definition": "Chứng minh một ý kiến hoàn toàn sai; hoặc thắng đậm.",
+    "examples": [
+     {
+      "en": "She demolished his argument in minutes.",
+      "vi": "Cô ấy bác bỏ lập luận của anh ta trong vài phút."
+     },
+     {
+      "en": "Vietnam demolished the other team 5–0.",
+      "vi": "Việt Nam đè bẹp đội kia 5–0."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "demolishes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "demolished"
+   },
+   {
+    "label": "V-ing",
+    "form": "demolishing"
+   },
+   {
+    "label": "Danh từ",
+    "form": "demolition",
+    "ipa": "/ˌdeməˈlɪʃn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "demolish a building",
+    "vi": "phá dỡ tòa nhà"
+   },
+   {
+    "en": "be demolished to make way for",
+    "vi": "bị phá để nhường chỗ cho",
+    "example": "The houses were demolished to make way for a road."
+   },
+   {
+    "en": "demolition work",
+    "vi": "công việc phá dỡ"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng ở thể bị động: The building was demolished.",
+   "\"Demolish\" là phá có chủ đích; \"collapse\" là tự đổ sập."
+  ],
+  "confusables": [
+   {
+    "word": "destroy",
+    "note": "phá hủy nói chung, kể cả do thiên tai, chiến tranh."
+   },
+   {
+    "word": "collapse",
+    "note": "tự sập đổ."
+   }
+  ],
+  "synonyms": [
+   "knock down",
+   "pull down",
+   "tear down",
+   "destroy"
+  ],
+  "antonyms": [
+   "build",
+   "construct"
+  ],
+  "related": [
+   "rubble",
+   "sledgehammer",
+   "demolition"
+  ]
+ },
+ "drill-a-hole": {
+  "ipa": {
+   "uk": "/ˌdrɪl ə ˈhəʊl/",
+   "us": "/ˌdrɪl ə ˈhoʊl/"
+  },
+  "syllables": "drill a hole",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nối \"drill a\" thành \"dri-lə\"; \"hole\" có /əʊ/ (Anh) hoặc /oʊ/ (Mỹ).",
+   "\"hole\" đọc giống \"whole\", âm /h/ phải bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "khoan lỗ",
+    "definition": "Dùng máy khoan tạo một lỗ trên tường, gỗ, kim loại.",
+    "pattern": "drill a hole in/through + N",
+    "examples": [
+     {
+      "en": "Drill a hole in the wall for the shelf.",
+      "vi": "Khoan một lỗ trên tường để gắn kệ."
+     },
+     {
+      "en": "He drilled two holes for the screws.",
+      "vi": "Anh ấy khoan hai lỗ để bắt vít."
+     },
+     {
+      "en": "Check for wires before you drill a hole.",
+      "vi": "Kiểm tra dây điện trước khi khoan lỗ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "drilled a hole"
+   },
+   {
+    "label": "V-ing",
+    "form": "drilling a hole"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "power drill",
+    "vi": "máy khoan điện"
+   },
+   {
+    "en": "wall plug",
+    "vi": "tắc kê nhựa",
+    "example": "Put a wall plug in the hole."
+   }
+  ],
+  "usage_notes": [
+   "Dùng \"in\" cho lỗ trên bề mặt, \"through\" khi khoan xuyên qua: drill through the wall."
+  ],
+  "related": [
+   "drill",
+   "drill bit",
+   "screw",
+   "DIY"
+  ]
+ },
+ "distribution-centre": {
+  "ipa": {
+   "uk": "/ˌdɪstrɪˈbjuːʃn ˌsentə/",
+   "us": "/ˌdɪstrɪˈbjuːʃn ˌsentər/"
+  },
+  "syllables": "dis·tri·bu·tion cen·tre",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"distribution\": trọng âm ở \"BU\" /bjuː/: dis-tri-BU-tion.",
+   "\"centre\" đọc /ˈsentə/, chữ \"re\" cuối chỉ là /ə/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trung tâm phân phối",
+    "definition": "Kho lớn nhận hàng từ nhà sản xuất rồi chia đi các cửa hàng hoặc khách.",
+    "examples": [
+     {
+      "en": "The new distribution centre is in Bac Ninh.",
+      "vi": "Trung tâm phân phối mới nằm ở Bắc Ninh."
+     },
+     {
+      "en": "Orders leave the distribution centre every hour.",
+      "vi": "Đơn hàng rời trung tâm phân phối mỗi giờ."
+     },
+     {
+      "en": "The distribution centre serves 200 shops.",
+      "vi": "Trung tâm phân phối phục vụ 200 cửa hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "distribution centres"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Mỹ viết \"distribution center\". Viết tắt: \"DC\".",
+   "Khác \"warehouse\" ở chỗ hàng luân chuyển nhanh chứ không lưu lâu."
+  ],
+  "confusables": [
+   {
+    "word": "warehouse",
+    "note": "kho chứa hàng, thường lưu trữ lâu hơn."
+   }
+  ],
+  "related": [
+   "warehouse",
+   "logistics",
+   "pick and pack",
+   "supply chain"
+  ]
+ },
+ "delivery-time": {
+  "ipa": {
+   "uk": "/dɪˈlɪvəri taɪm/",
+   "us": "/dɪˈlɪvəri taɪm/"
+  },
+  "syllables": "de·liv·er·y time",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"delivery\": trọng âm ở \"LIV\": de-LIV-er-y.",
+   "Âm /v/ rung môi, không đọc \"b\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thời gian giao hàng",
+    "definition": "Khoảng thời gian từ lúc đặt đến lúc nhận hàng, hoặc giờ giao hàng.",
+    "examples": [
+     {
+      "en": "The delivery time is three to five days.",
+      "vi": "Thời gian giao hàng là ba đến năm ngày."
+     },
+     {
+      "en": "Can you shorten the delivery time?",
+      "vi": "Bạn có thể rút ngắn thời gian giao hàng không?"
+     },
+     {
+      "en": "Choose a delivery time that suits you.",
+      "vi": "Hãy chọn giờ giao hàng phù hợp với bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "delivery times"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "estimated delivery time",
+    "vi": "thời gian giao hàng dự kiến"
+   },
+   {
+    "en": "fast delivery time",
+    "vi": "giao hàng nhanh"
+   }
+  ],
+  "usage_notes": [
+   "Trong hợp đồng hay dùng \"lead time\" (thời gian chờ từ khi đặt đến khi có hàng)."
+  ],
+  "synonyms": [
+   "lead time"
+  ],
+  "related": [
+   "delivery note",
+   "express delivery",
+   "track an order"
+  ]
+ },
+ "delivery-note": {
+  "ipa": {
+   "uk": "/dɪˈlɪvəri nəʊt/",
+   "us": "/dɪˈlɪvəri noʊt/"
+  },
+  "syllables": "de·liv·er·y note",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"note\" có /əʊ/ (Anh) hoặc /oʊ/ (Mỹ); âm /t/ cuối nhẹ.",
+   "Trọng âm chính ở \"LIV\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phiếu giao hàng",
+    "definition": "Giấy đi kèm hàng, liệt kê hàng được giao; người nhận ký xác nhận.",
+    "examples": [
+     {
+      "en": "Please sign the delivery note.",
+      "vi": "Vui lòng ký vào phiếu giao hàng."
+     },
+     {
+      "en": "Check the goods against the delivery note.",
+      "vi": "Đối chiếu hàng với phiếu giao hàng."
+     },
+     {
+      "en": "The driver forgot the delivery note.",
+      "vi": "Tài xế quên mang phiếu giao hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "delivery notes"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Mỹ hay gọi là \"packing slip\" hoặc \"delivery receipt\"."
+  ],
+  "related": [
+   "delivery time",
+   "invoice",
+   "warehouse keeper",
+   "packing list"
+  ]
+ },
+ "damaged-goods": {
+  "ipa": {
+   "uk": "/ˌdæmɪdʒd ˈɡʊdz/",
+   "us": "/ˌdæmɪdʒd ˈɡʊdz/"
+  },
+  "syllables": "dam·aged goods",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"damaged\" đọc /ˈdæmɪdʒd/, hai âm tiết; đuôi \"-ed\" chỉ là /d/.",
+   "\"goods\" có /ʊ/ ngắn và /dz/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hàng hư hỏng",
+    "definition": "Hàng bị vỡ, móp, ướt… trong lúc vận chuyển hoặc lưu kho.",
+    "examples": [
+     {
+      "en": "Please take photos of the damaged goods.",
+      "vi": "Vui lòng chụp ảnh hàng bị hư hỏng."
+     },
+     {
+      "en": "The insurance will pay for the damaged goods.",
+      "vi": "Bảo hiểm sẽ chi trả cho hàng hư hỏng."
+     },
+     {
+      "en": "We returned the damaged goods to the supplier.",
+      "vi": "Chúng tôi trả hàng hỏng lại cho nhà cung cấp."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "claim for damaged goods",
+    "vi": "khiếu nại hàng hư hỏng"
+   },
+   {
+    "en": "report damaged goods",
+    "vi": "báo hàng hư hỏng"
+   }
+  ],
+  "usage_notes": [
+   "\"Goods\" luôn ở số nhiều; không nói \"a good\" với nghĩa hàng hóa.",
+   "Nghĩa bóng thân mật \"damaged goods\" chỉ người từng bị tổn thương, mang tiếng."
+  ],
+  "related": [
+   "goods",
+   "insurance",
+   "inspection",
+   "delivery note"
+  ]
+ },
+ "demurrage": {
+  "ipa": {
+   "uk": "/dɪˈmʌrɪdʒ/",
+   "us": "/dɪˈmɝːɪdʒ/"
+  },
+  "syllables": "de·mur·rage",
+  "level": "C2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: de-MUR-rage.",
+   "Đuôi \"-age\" đọc /ɪdʒ/, không đọc \"ây-giơ\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phí lưu công-te-nơ tại cảng",
+    "definition": "Phí phạt trả cho hãng tàu khi giữ container ở cảng quá số ngày miễn phí.",
+    "examples": [
+     {
+      "en": "We paid demurrage because customs clearance was late.",
+      "vi": "Chúng tôi phải trả phí lưu container vì thông quan chậm."
+     },
+     {
+      "en": "Demurrage starts after seven free days.",
+      "vi": "Phí lưu container tính sau bảy ngày miễn phí."
+     },
+     {
+      "en": "Ask the shipping line for more free demurrage days.",
+      "vi": "Hãy xin hãng tàu thêm ngày miễn phí lưu container."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "demurrage charges",
+    "vi": "phí lưu container"
+   },
+   {
+    "en": "free demurrage days",
+    "vi": "số ngày miễn phí lưu container"
+   }
+  ],
+  "usage_notes": [
+   "Khác \"detention\": phí giữ container bên ngoài cảng quá hạn. Hai phí thường gộp là \"DEM/DET\".",
+   "Không đếm được."
+  ],
+  "confusables": [
+   {
+    "word": "detention",
+    "note": "phí lưu container ngoài cảng (đã kéo về kho)."
+   }
+  ],
+  "related": [
+   "storage fee",
+   "container yard",
+   "shipping line"
+  ]
+ },
+ "declare": {
+  "ipa": {
+   "uk": "/dɪˈkleə/",
+   "us": "/dɪˈkler/"
+  },
+  "syllables": "de·clare",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: de-CLARE; \"clare\" đọc /kleə/ như \"cle-ơ\".",
+   "Cụm /kl/ đọc liền, không chèn âm \"cờ-le\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "tuyên bố",
+    "definition": "Nói hoặc công bố chính thức, rõ ràng một điều gì.",
+    "pattern": "declare that… · declare something + adj/N",
+    "examples": [
+     {
+      "en": "The government declared a state of emergency.",
+      "vi": "Chính phủ ban bố tình trạng khẩn cấp."
+     },
+     {
+      "en": "He declared that he was innocent.",
+      "vi": "Anh ta tuyên bố mình vô tội."
+     },
+     {
+      "en": "The referee declared the match over.",
+      "vi": "Trọng tài tuyên bố trận đấu kết thúc."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "khai báo",
+    "definition": "Khai với hải quan, cơ quan thuế về hàng hóa, thu nhập phải chịu thuế.",
+    "examples": [
+     {
+      "en": "Do you have anything to declare?",
+      "vi": "Anh có gì cần khai báo không?"
+     },
+     {
+      "en": "You must declare cash over 5,000 USD.",
+      "vi": "Bạn phải khai báo tiền mặt trên 5.000 đô la."
+     },
+     {
+      "en": "She declared all her income to the tax office.",
+      "vi": "Cô ấy khai báo toàn bộ thu nhập với cơ quan thuế."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "declares"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "declared"
+   },
+   {
+    "label": "V-ing",
+    "form": "declaring"
+   },
+   {
+    "label": "Danh từ",
+    "form": "declaration",
+    "ipa": "/ˌdekləˈreɪʃn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "declare war on",
+    "vi": "tuyên chiến với"
+   },
+   {
+    "en": "nothing to declare",
+    "vi": "không có gì phải khai báo",
+    "example": "Go through the green channel if you have nothing to declare."
+   },
+   {
+    "en": "declare independence",
+    "vi": "tuyên bố độc lập"
+   },
+   {
+    "en": "declare income",
+    "vi": "khai báo thu nhập"
+   }
+  ],
+  "usage_notes": [
+   "Ở sân bay có hai lối: \"Nothing to declare\" (luồng xanh) và \"Goods to declare\" (luồng đỏ).",
+   "\"Declare\" trang trọng hơn \"say\" hay \"announce\"."
+  ],
+  "synonyms": [
+   "announce",
+   "state",
+   "proclaim"
+  ],
+  "related": [
+   "declaration",
+   "customs declaration",
+   "customs"
+  ]
+ },
+ "dispatch": {
+  "ipa": {
+   "uk": "/dɪˈspætʃ/",
+   "us": "/dɪˈspætʃ/"
+  },
+  "syllables": "dis·patch",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: dis-PATCH.",
+   "Âm cuối /tʃ/ như \"ch\"; \"p\" sau \"s\" không bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "xuất hàng, gửi đi",
+    "definition": "Gửi hàng, thư hoặc người đi đến nơi nào đó.",
+    "examples": [
+     {
+      "en": "Your order will be dispatched within 24 hours.",
+      "vi": "Đơn hàng của bạn sẽ được gửi đi trong 24 giờ."
+     },
+     {
+      "en": "We dispatch goods from our warehouse in Binh Duong.",
+      "vi": "Chúng tôi xuất hàng từ kho ở Bình Dương."
+     },
+     {
+      "en": "An ambulance was dispatched to the scene.",
+      "vi": "Một xe cứu thương được điều đến hiện trường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "việc gửi đi, xuất hàng",
+    "definition": "Hành động gửi hàng hoặc người đi.",
+    "examples": [
+     {
+      "en": "The goods are ready for dispatch.",
+      "vi": "Hàng đã sẵn sàng xuất đi."
+     },
+     {
+      "en": "Check the dispatch date on the website.",
+      "vi": "Xem ngày xuất hàng trên website."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "dispatches"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "dispatched"
+   },
+   {
+    "label": "V-ing",
+    "form": "dispatching"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ready for dispatch",
+    "vi": "sẵn sàng xuất hàng"
+   },
+   {
+    "en": "dispatch date",
+    "vi": "ngày xuất hàng"
+   },
+   {
+    "en": "dispatch an order",
+    "vi": "gửi đơn hàng đi"
+   }
+  ],
+  "usage_notes": [
+   "Trang trọng hơn \"send\"; hay gặp trong email từ cửa hàng online.",
+   "Anh – Anh có thể viết \"despatch\"."
+  ],
+  "synonyms": [
+   "send",
+   "ship"
+  ],
+  "related": [
+   "delivery",
+   "warehouse",
+   "track an order"
+  ]
+ },
+ "duty-free": {
+  "ipa": {
+   "uk": "/ˌdjuːti ˈfriː/",
+   "us": "/ˌduːti ˈfriː/"
+  },
+  "syllables": "du·ty-free",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"duty\": Anh /ˈdjuːti/, Mỹ /ˈduːti/ (\"t\" gần như /d/).",
+   "Trọng âm chính rơi vào \"FREE\"."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "miễn thuế",
+    "definition": "(Hàng hóa) không phải chịu thuế, thường bán ở sân bay.",
+    "examples": [
+     {
+      "en": "I bought duty-free perfume at the airport.",
+      "vi": "Tôi mua nước hoa miễn thuế ở sân bay."
+     },
+     {
+      "en": "Duty-free shops are near the departure gates.",
+      "vi": "Cửa hàng miễn thuế ở gần cửa ra máy bay."
+     },
+     {
+      "en": "These goods are duty-free under the agreement.",
+      "vi": "Theo hiệp định, hàng này được miễn thuế."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "không chịu thuế",
+    "definition": "Theo cách được miễn thuế.",
+    "examples": [
+     {
+      "en": "You can bring two bottles in duty-free.",
+      "vi": "Bạn được mang hai chai vào mà không phải chịu thuế."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "duty-free shop",
+    "vi": "cửa hàng miễn thuế"
+   },
+   {
+    "en": "duty-free allowance",
+    "vi": "định mức hàng miễn thuế"
+   },
+   {
+    "en": "duty-free goods",
+    "vi": "hàng miễn thuế"
+   }
+  ],
+  "usage_notes": [
+   "Có gạch nối khi đứng trước danh từ: a duty-free shop.",
+   "Danh từ \"duty-free\" cũng chỉ cửa hàng miễn thuế: Let's look around the duty-free."
+  ],
+  "synonyms": [
+   "tax-free"
+  ],
+  "related": [
+   "import duty",
+   "tariff",
+   "bonded warehouse",
+   "airport"
+  ]
+ },
+ "dosage": {
+  "ipa": {
+   "uk": "/ˈdəʊsɪdʒ/",
+   "us": "/ˈdoʊsɪdʒ/"
+  },
+  "syllables": "dos·age",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: DOS-age; âm đầu là /əʊ/.",
+   "Đuôi \"-age\" đọc /ɪdʒ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "liều lượng, liều dùng",
+    "definition": "Lượng thuốc cần uống và số lần uống.",
+    "examples": [
+     {
+      "en": "Don't take more than the recommended dosage.",
+      "vi": "Đừng uống quá liều khuyến cáo."
+     },
+     {
+      "en": "The dosage for children is half a tablet.",
+      "vi": "Liều cho trẻ em là nửa viên."
+     },
+     {
+      "en": "The doctor increased the dosage.",
+      "vi": "Bác sĩ đã tăng liều."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dosages"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "recommended dosage",
+    "vi": "liều khuyến cáo"
+   },
+   {
+    "en": "increase the dosage",
+    "vi": "tăng liều"
+   },
+   {
+    "en": "reduce the dosage",
+    "vi": "giảm liều"
+   }
+  ],
+  "usage_notes": [
+   "\"Dose\" là một lần uống; \"dosage\" là chế độ liều (bao nhiêu, mấy lần)."
+  ],
+  "confusables": [
+   {
+    "word": "dose",
+    "note": "một liều thuốc, một lần dùng."
+   }
+  ],
+  "related": [
+   "dose",
+   "medicine",
+   "prescription",
+   "side effect"
+  ]
  }
 }

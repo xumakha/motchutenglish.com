@@ -16674,5 +16674,509 @@
    "brocade",
    "traditional-costume"
   ]
+ },
+ "eclipse": {
+  "ipa": {
+   "uk": "/ɪˈklɪps/",
+   "us": "/ɪˈklɪps/"
+  },
+  "syllables": "e·clipse",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm sau: i-KLIPS.",
+   "Cuối là /ps/: khép môi /p/ rồi /s/; chữ \"e\" cuối câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhật thực, nguyệt thực",
+    "definition": "Hiện tượng Mặt Trăng che Mặt Trời hoặc bóng Trái Đất che Mặt Trăng.",
+    "examples": [
+     {
+      "en": "Don't look at a solar eclipse without special glasses.",
+      "vi": "Đừng nhìn nhật thực khi không có kính chuyên dụng."
+     },
+     {
+      "en": "We watched the lunar eclipse from the rooftop.",
+      "vi": "Chúng tôi xem nguyệt thực trên sân thượng."
+     },
+     {
+      "en": "The next total eclipse is years away.",
+      "vi": "Lần nhật thực toàn phần tiếp theo còn nhiều năm nữa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "che khuất; làm lu mờ",
+    "definition": "Che mất ánh sáng; vượt trội đến mức làm người khác bị lu mờ.",
+    "examples": [
+     {
+      "en": "Her success eclipsed her brother's.",
+      "vi": "Thành công của cô ấy làm lu mờ anh trai."
+     },
+     {
+      "en": "The Moon eclipsed the Sun for three minutes.",
+      "vi": "Mặt Trăng che khuất Mặt Trời trong ba phút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "eclipses"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "eclipsed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "solar eclipse",
+    "vi": "nhật thực"
+   },
+   {
+    "en": "lunar eclipse",
+    "vi": "nguyệt thực"
+   },
+   {
+    "en": "total eclipse",
+    "vi": "nhật/nguyệt thực toàn phần"
+   },
+   {
+    "en": "partial eclipse",
+    "vi": "nhật/nguyệt thực một phần"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh dùng một từ cho cả hai hiện tượng; thêm \"solar\" (nhật thực) hoặc \"lunar\" (nguyệt thực) để rõ nghĩa."
+  ],
+  "related": [
+   "moon",
+   "sun",
+   "full moon",
+   "shadow"
+  ]
+ },
+ "experiment": {
+  "ipa": {
+   "uk": "/ɪkˈsperɪmənt/",
+   "us": "/ɪkˈsperɪmənt/"
+  },
+  "syllables": "ex·per·i·ment",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: ik-SPE-ri-mənt.",
+   "Động từ đọc âm cuối mạnh hơn: /ɪkˈsperɪment/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thí nghiệm",
+    "definition": "Việc làm thử một cách khoa học để kiểm tra hoặc khám phá điều gì.",
+    "pattern": "do/carry out an experiment",
+    "examples": [
+     {
+      "en": "We did an experiment with water and salt.",
+      "vi": "Chúng tôi làm thí nghiệm với nước và muối."
+     },
+     {
+      "en": "The experiment failed the first time.",
+      "vi": "Thí nghiệm thất bại lần đầu."
+     },
+     {
+      "en": "Scientists carry out experiments in the lab.",
+      "vi": "Các nhà khoa học tiến hành thí nghiệm trong phòng lab."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thử nghiệm",
+    "definition": "Thử làm điều gì mới để xem kết quả thế nào.",
+    "pattern": "experiment with + N",
+    "examples": [
+     {
+      "en": "I like to experiment with new recipes.",
+      "vi": "Tôi thích thử các công thức nấu ăn mới."
+     },
+     {
+      "en": "Young people experiment with different styles.",
+      "vi": "Người trẻ thử nghiệm nhiều phong cách khác nhau."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "experiments"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "experimented"
+   },
+   {
+    "label": "Tính từ",
+    "form": "experimental",
+    "ipa": "/ɪkˌsperɪˈmentl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do an experiment",
+    "vi": "làm thí nghiệm"
+   },
+   {
+    "en": "carry out an experiment",
+    "vi": "tiến hành thí nghiệm"
+   },
+   {
+    "en": "science experiment",
+    "vi": "thí nghiệm khoa học"
+   },
+   {
+    "en": "experiment with",
+    "vi": "thử nghiệm với"
+   }
+  ],
+  "usage_notes": [
+   "Dùng \"do/carry out/conduct an experiment\", không dùng \"make an experiment\".",
+   "Khác \"experience\" (kinh nghiệm, trải nghiệm)."
+  ],
+  "confusables": [
+   {
+    "word": "experience",
+    "note": "kinh nghiệm, trải nghiệm."
+   }
+  ],
+  "synonyms": [
+   "test",
+   "trial"
+  ],
+  "related": [
+   "test tube",
+   "microscope",
+   "lab coat",
+   "scientist"
+  ]
+ },
+ "evaporate": {
+  "ipa": {
+   "uk": "/ɪˈvæpəreɪt/",
+   "us": "/ɪˈvæpəreɪt/"
+  },
+  "syllables": "e·vap·o·rate",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: e-VAP-o-rate.",
+   "Âm /v/ rung môi, không đọc thành /b/ hay /p/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "bay hơi",
+    "definition": "(Chất lỏng) biến thành hơi và mất đi.",
+    "examples": [
+     {
+      "en": "Water evaporates in the hot sun.",
+      "vi": "Nước bay hơi dưới nắng nóng."
+     },
+     {
+      "en": "Farmers let sea water evaporate to make salt.",
+      "vi": "Diêm dân để nước biển bay hơi để làm muối."
+     },
+     {
+      "en": "The puddles evaporated by noon.",
+      "vi": "Những vũng nước đã bay hơi hết trước trưa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tan biến, tiêu tan",
+    "definition": "(Cảm xúc, hy vọng) dần biến mất.",
+    "examples": [
+     {
+      "en": "His confidence evaporated during the interview.",
+      "vi": "Sự tự tin của anh ấy tan biến trong buổi phỏng vấn."
+     },
+     {
+      "en": "Our hopes evaporated after the second goal.",
+      "vi": "Hy vọng của chúng tôi tiêu tan sau bàn thua thứ hai."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "evaporates"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "evaporated"
+   },
+   {
+    "label": "V-ing",
+    "form": "evaporating"
+   },
+   {
+    "label": "Danh từ",
+    "form": "evaporation",
+    "ipa": "/ɪˌvæpəˈreɪʃn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "evaporate quickly",
+    "vi": "bay hơi nhanh"
+   },
+   {
+    "en": "evaporated milk",
+    "vi": "sữa cô đặc không đường",
+    "example": "Add a can of evaporated milk."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ \"evaporation\" (sự bay hơi) hay gặp trong bài về vòng tuần hoàn nước."
+  ],
+  "confusables": [
+   {
+    "word": "condense",
+    "note": "ngưng tụ: hơi biến lại thành nước, quá trình ngược lại."
+   }
+  ],
+  "antonyms": [
+   "condense"
+  ],
+  "related": [
+   "water vapour",
+   "steam",
+   "boil",
+   "water cycle"
+  ]
+ },
+ "ear-protectors": {
+  "ipa": {
+   "uk": "/ˈɪə prəˌtektəz/",
+   "us": "/ˈɪr prəˌtektərz/"
+  },
+  "syllables": "ear pro·tec·tors",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"protectors\": trọng âm ở \"TEC\"; âm cuối /təz/ có /z/ nhẹ.",
+   "\"ear\" đọc /ɪə/, không đọc \"ia\" quá mạnh."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chụp tai chống ồn",
+    "definition": "Dụng cụ đeo trùm lên tai để giảm tiếng ồn lớn.",
+    "examples": [
+     {
+      "en": "Wear ear protectors when you use the drill.",
+      "vi": "Đeo chụp tai chống ồn khi dùng máy khoan."
+     },
+     {
+      "en": "The noise was loud even with ear protectors.",
+      "vi": "Tiếng ồn vẫn to dù đã đeo chụp tai."
+     },
+     {
+      "en": "Each worker has his own ear protectors.",
+      "vi": "Mỗi công nhân có chụp tai chống ồn riêng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of ear protectors",
+    "vi": "một chiếc chụp tai chống ồn"
+   },
+   {
+    "en": "put on ear protectors",
+    "vi": "đeo chụp tai chống ồn"
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều, giống \"headphones\".",
+   "Cũng gọi là \"ear defenders\" (Anh) hoặc \"earmuffs\"; nút bịt tai là \"earplugs\"."
+  ],
+  "synonyms": [
+   "ear defenders",
+   "earmuffs"
+  ],
+  "related": [
+   "earplugs",
+   "jackhammer",
+   "noise"
+  ]
+ },
+ "export-licence": {
+  "ipa": {
+   "uk": "/ˈekspɔːt ˌlaɪsns/",
+   "us": "/ˈekspɔːrt ˌlaɪsns/"
+  },
+  "syllables": "ex·port li·cence",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"export\" danh từ nhấn âm đầu: EX-port.",
+   "\"licence\" đọc /ˈlaɪsns/, âm đầu /laɪ/ như \"lai\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giấy phép xuất khẩu",
+    "definition": "Giấy phép nhà nước cấp cho phép xuất khẩu một số mặt hàng.",
+    "examples": [
+     {
+      "en": "You need an export licence for this product.",
+      "vi": "Bạn cần giấy phép xuất khẩu cho mặt hàng này."
+     },
+     {
+      "en": "The company applied for an export licence.",
+      "vi": "Công ty đã xin giấy phép xuất khẩu."
+     },
+     {
+      "en": "Their export licence was cancelled.",
+      "vi": "Giấy phép xuất khẩu của họ đã bị thu hồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "export licences"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "apply for an export licence",
+    "vi": "xin giấy phép xuất khẩu"
+   },
+   {
+    "en": "grant an export licence",
+    "vi": "cấp giấy phép xuất khẩu"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh viết danh từ \"licence\"; Anh – Mỹ viết \"export license\"."
+  ],
+  "related": [
+   "licence",
+   "quota",
+   "certificate of origin",
+   "customs"
+  ]
+ },
+ "express-delivery": {
+  "ipa": {
+   "uk": "/ɪkˌspres dɪˈlɪvəri/",
+   "us": "/ɪkˌspres dɪˈlɪvəri/"
+  },
+  "syllables": "ex·press de·liv·er·y",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"express\": trọng âm ở \"PRESS\", âm đầu /ɪk/ nhẹ.",
+   "\"delivery\": trọng âm ở \"LIV\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giao hàng nhanh, chuyển phát nhanh",
+    "definition": "Dịch vụ giao hàng nhanh hơn bình thường, thường đắt hơn.",
+    "examples": [
+     {
+      "en": "Express delivery costs 30,000 dong more.",
+      "vi": "Giao hàng nhanh đắt hơn 30.000 đồng."
+     },
+     {
+      "en": "I chose express delivery so it arrives tomorrow.",
+      "vi": "Tôi chọn giao nhanh để mai hàng đến."
+     },
+     {
+      "en": "Send the documents by express delivery.",
+      "vi": "Gửi giấy tờ bằng chuyển phát nhanh."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "same-day delivery",
+    "vi": "giao trong ngày"
+   },
+   {
+    "en": "by express delivery",
+    "vi": "bằng chuyển phát nhanh"
+   }
+  ],
+  "usage_notes": [
+   "Cũng nói \"express shipping\"; ngược lại là \"standard delivery\" (giao tiêu chuẩn)."
+  ],
+  "synonyms": [
+   "express shipping"
+  ],
+  "related": [
+   "courier",
+   "delivery time",
+   "track an order"
+  ]
+ },
+ "emergency-room": {
+  "ipa": {
+   "uk": "/ɪˈmɜːdʒənsi ruːm/",
+   "us": "/ɪˈmɝːdʒənsi ruːm/"
+  },
+  "syllables": "e·mer·gen·cy room",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"emergency\": trọng âm ở \"MER\": e-MER-gen-cy; \"g\" đọc /dʒ/.",
+   "\"room\" có /uː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng cấp cứu, khoa cấp cứu",
+    "definition": "Khu trong bệnh viện tiếp nhận người bị thương, ốm nặng cần chữa ngay.",
+    "examples": [
+     {
+      "en": "They rushed him to the emergency room.",
+      "vi": "Họ đưa anh ấy gấp vào phòng cấp cứu."
+     },
+     {
+      "en": "The emergency room was crowded after the accident.",
+      "vi": "Phòng cấp cứu đông nghẹt sau vụ tai nạn."
+     },
+     {
+      "en": "We waited two hours in the emergency room.",
+      "vi": "Chúng tôi chờ hai tiếng ở phòng cấp cứu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "emergency rooms"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt Mỹ: \"ER\". Anh – Anh gọi là \"A&E\" (Accident and Emergency) hoặc \"casualty\"."
+  ],
+  "synonyms": [
+   "ER",
+   "A&E"
+  ],
+  "related": [
+   "ambulance",
+   "emergency",
+   "ward",
+   "intensive care unit"
+  ]
  }
 }

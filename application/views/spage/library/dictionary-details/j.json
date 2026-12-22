@@ -5640,5 +5640,303 @@
    "job",
    "recruitment"
   ]
+ },
+ "jar": {
+  "ipa": {
+   "uk": "/dʒɑː/",
+   "us": "/dʒɑːr/"
+  },
+  "syllables": "jar",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/ như “giơ” bật mạnh; “a” dài /ɑː/, giọng Mỹ có /r/ cuối.",
+   "Đừng đọc thành “da” hay “gia” ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái lọ, cái hũ",
+    "definition": "Đồ đựng bằng thủy tinh hoặc gốm, miệng rộng, có nắp.",
+    "examples": [
+     {
+      "en": "My mum keeps pickles in a glass jar.",
+      "vi": "Mẹ tôi để dưa muối trong hũ thủy tinh."
+     },
+     {
+      "en": "Can you open this jar of honey?",
+      "vi": "Bạn mở giúp lọ mật ong này được không?"
+     },
+     {
+      "en": "We bought two jars of jam.",
+      "vi": "Chúng tôi mua hai lọ mứt."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm chói tai, gây khó chịu; va mạnh",
+    "definition": "Gây cảm giác khó chịu, không hợp; hoặc làm rung, va đập mạnh.",
+    "examples": [
+     {
+      "en": "The loud music jarred on my nerves.",
+      "vi": "Tiếng nhạc to làm tôi bực bội."
+     },
+     {
+      "en": "He jarred his knee when he fell.",
+      "vi": "Anh ấy bị va đầu gối khi ngã."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jars"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "jarred"
+   },
+   {
+    "label": "V-ing",
+    "form": "jarring"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "glass jar",
+    "vi": "lọ thủy tinh"
+   },
+   {
+    "en": "a jar of honey",
+    "vi": "một lọ mật ong"
+   },
+   {
+    "en": "jam jar",
+    "vi": "lọ mứt"
+   },
+   {
+    "en": "open a jar",
+    "vi": "mở nắp lọ"
+   },
+   {
+    "en": "cookie jar",
+    "vi": "hũ bánh quy"
+   }
+  ],
+  "usage_notes": [
+   "“A jar of + N” chỉ lượng trong lọ: a jar of peanut butter.",
+   "“Jar” thường miệng rộng; “bottle” miệng hẹp."
+  ],
+  "confusables": [
+   {
+    "word": "bottle",
+    "note": "chai, miệng hẹp."
+   },
+   {
+    "word": "jug",
+    "note": "bình có quai và vòi rót."
+   }
+  ],
+  "related": [
+   "container",
+   "lid",
+   "bottle",
+   "honey",
+   "pot"
+  ]
+ },
+ "jug": {
+  "ipa": {
+   "uk": "/dʒʌɡ/",
+   "us": "/dʒʌɡ/"
+  },
+  "syllables": "jug",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm /dʒ/ đầu như “giơ” bật; /ʌ/ như “ă”; /ɡ/ cuối nhẹ.",
+   "Đọc gần “giắg”, không đọc “giúc”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái bình có quai",
+    "definition": "Bình có quai cầm và vòi rót, đựng nước, sữa (Anh).",
+    "examples": [
+     {
+      "en": "Put a jug of water on the table.",
+      "vi": "Đặt một bình nước lên bàn."
+     },
+     {
+      "en": "She poured milk from a glass jug.",
+      "vi": "Cô ấy rót sữa từ bình thủy tinh."
+     },
+     {
+      "en": "We ordered a jug of lemonade for the group.",
+      "vi": "Chúng tôi gọi một bình nước chanh cho cả nhóm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "can lớn (Mỹ)",
+    "definition": "Bình lớn có quai, cổ hẹp, có nắp, đựng nước, sữa (cách dùng Mỹ).",
+    "examples": [
+     {
+      "en": "He bought a gallon jug of milk.",
+      "vi": "Anh ấy mua một can sữa một gallon."
+     },
+     {
+      "en": "Fill the jug with clean water.",
+      "vi": "Đổ nước sạch vào can."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jugs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a jug of water",
+    "vi": "một bình nước"
+   },
+   {
+    "en": "milk jug",
+    "vi": "bình sữa"
+   },
+   {
+    "en": "water jug",
+    "vi": "bình nước"
+   },
+   {
+    "en": "glass jug",
+    "vi": "bình thủy tinh"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh dùng “jug” cho bình rót có quai; người Mỹ gọi loại đó là “pitcher”.",
+   "Lượng: a jug of juice, a jug of beer."
+  ],
+  "synonyms": [
+   "pitcher"
+  ],
+  "related": [
+   "jar",
+   "pitcher",
+   "flask",
+   "kettle",
+   "water-bottle"
+  ]
+ },
+ "jupiter": {
+  "ipa": {
+   "uk": "/ˈdʒuːpɪtə/",
+   "us": "/ˈdʒuːpɪtər/"
+  },
+  "syllables": "Ju·pi·ter",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"J\" đọc /dʒ/: JOO-pi-tə, không đọc \"giu-pi-tê\".",
+   "Trọng âm ở âm đầu; giọng Mỹ /t/ đọc gần /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sao Mộc",
+    "definition": "Hành tinh lớn nhất trong hệ mặt trời, là hành tinh khí khổng lồ.",
+    "examples": [
+     {
+      "en": "Jupiter is the largest planet.",
+      "vi": "Sao Mộc là hành tinh lớn nhất."
+     },
+     {
+      "en": "Jupiter has a giant red spot.",
+      "vi": "Sao Mộc có một vết đỏ khổng lồ."
+     },
+     {
+      "en": "Jupiter has many moons.",
+      "vi": "Sao Mộc có rất nhiều mặt trăng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the Great Red Spot",
+    "vi": "Vết Đỏ Lớn (trên sao Mộc)"
+   },
+   {
+    "en": "gas giant",
+    "vi": "hành tinh khí khổng lồ"
+   },
+   {
+    "en": "moons of Jupiter",
+    "vi": "các mặt trăng của sao Mộc"
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết hoa, không dùng \"the\". Cũng là tên vị thần tối cao La Mã."
+  ],
+  "related": [
+   "Saturn",
+   "planet",
+   "Mars",
+   "solar system"
+  ]
+ },
+ "jackhammer": {
+  "ipa": {
+   "uk": "/ˈdʒækhæmə/",
+   "us": "/ˈdʒækhæmər/"
+  },
+  "syllables": "jack·ham·mer",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: JACK-ham-mer.",
+   "Âm /dʒ/ đầu giống \"j\" trong \"jam\", không đọc \"giắc\" kiểu tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy khoan phá bê tông",
+    "definition": "Máy cầm tay chạy bằng khí nén, đập liên tục để phá bê tông, mặt đường.",
+    "examples": [
+     {
+      "en": "The noise of the jackhammer woke me up.",
+      "vi": "Tiếng máy khoan phá bê tông đánh thức tôi."
+     },
+     {
+      "en": "Workers used a jackhammer to break the road.",
+      "vi": "Công nhân dùng máy khoan phá để đục mặt đường."
+     },
+     {
+      "en": "He wore ear protectors with the jackhammer.",
+      "vi": "Anh ấy đeo chụp tai khi dùng máy khoan phá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jackhammers"
+   }
+  ],
+  "usage_notes": [
+   "\"Jackhammer\" là từ Mỹ; tiếng Anh – Anh gọi là \"pneumatic drill\"."
+  ],
+  "synonyms": [
+   "pneumatic drill"
+  ],
+  "related": [
+   "drill",
+   "concrete",
+   "demolish",
+   "ear protectors"
+  ]
  }
 }

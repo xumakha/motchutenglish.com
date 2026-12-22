@@ -26037,5 +26037,918 @@
    "hand in",
    "task"
   ]
+ },
+ "handout": {
+  "ipa": {
+   "uk": "/ˈhændaʊt/",
+   "us": "/ˈhændaʊt/"
+  },
+  "syllables": "hand·out",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: HAND-out. Nối âm /d/ sang “out” thành /hændaʊt/.",
+   "Âm “out” /aʊt/ là “ao” với /t/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tài liệu phát tay",
+    "definition": "Tờ giấy in thông tin phát cho người học hoặc người dự họp.",
+    "examples": [
+     {
+      "en": "Please look at the handout on page two.",
+      "vi": "Mời mọi người xem tài liệu phát tay trang hai."
+     },
+     {
+      "en": "The teacher gave us a handout of new words.",
+      "vi": "Cô giáo phát cho chúng tôi tờ giấy từ mới."
+     },
+     {
+      "en": "I'll email the handouts after the seminar.",
+      "vi": "Tôi sẽ gửi email tài liệu sau buổi hội thảo."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiền, đồ cứu trợ (phát không)",
+    "definition": "Tiền hoặc hàng được cho không, thường mang ý chê.",
+    "examples": [
+     {
+      "en": "The farmers don't want handouts; they want jobs.",
+      "vi": "Nông dân không muốn của bố thí; họ muốn việc làm."
+     },
+     {
+      "en": "The government gave cash handouts after the flood.",
+      "vi": "Chính phủ hỗ trợ tiền mặt sau lũ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "handouts"
+   },
+   {
+    "label": "Cụm động từ",
+    "form": "hand out"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "give out handouts",
+    "vi": "phát tài liệu"
+   },
+   {
+    "en": "refer to the handout",
+    "vi": "xem tài liệu phát tay"
+   },
+   {
+    "en": "cash handout",
+    "vi": "khoản trợ cấp tiền mặt"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ viết liền “handout”; cụm động từ viết rời: hand out the papers.",
+   "Nghĩa “tiền cho không” có thể mang sắc thái chê bai."
+  ],
+  "related": [
+   "hand out",
+   "worksheet",
+   "seminar",
+   "flip-chart",
+   "leaflet"
+  ]
+ },
+ "headset": {
+  "ipa": {
+   "uk": "/ˈhedset/",
+   "us": "/ˈhedset/"
+  },
+  "syllables": "head·set",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: HEAD-set. “head” /hed/ có /h/ bật hơi và “e” ngắn.",
+   "Âm /d/ nối sang /s/ nhanh, gần như không nghe."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tai nghe có mic",
+    "definition": "Tai nghe chụp đầu kèm micro, dùng khi gọi điện, chơi game, làm tổng đài.",
+    "examples": [
+     {
+      "en": "Call centre staff wear a headset all day.",
+      "vi": "Nhân viên tổng đài đeo tai nghe có mic cả ngày."
+     },
+     {
+      "en": "I need a new headset for online meetings.",
+      "vi": "Tôi cần tai nghe mới để họp trực tuyến."
+     },
+     {
+      "en": "His gaming headset has bright lights.",
+      "vi": "Tai nghe chơi game của anh ấy có đèn sáng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "headsets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear a headset",
+    "vi": "đeo tai nghe"
+   },
+   {
+    "en": "wireless headset",
+    "vi": "tai nghe không dây"
+   },
+   {
+    "en": "gaming headset",
+    "vi": "tai nghe chơi game"
+   },
+   {
+    "en": "VR headset",
+    "vi": "kính thực tế ảo"
+   }
+  ],
+  "usage_notes": [
+   "“Headphones” là tai nghe nói chung; “headset” thường có thêm micro.",
+   "“VR headset” là kính thực tế ảo đeo đầu."
+  ],
+  "confusables": [
+   {
+    "word": "headphones",
+    "note": "tai nghe (thường không có mic)."
+   },
+   {
+    "word": "earphones",
+    "note": "tai nghe nhét tai."
+   }
+  ],
+  "related": [
+   "headphones",
+   "microphone",
+   "conference-call",
+   "call centre"
+  ]
+ },
+ "herd": {
+  "ipa": {
+   "uk": "/hɜːd/",
+   "us": "/hɜːrd/"
+  },
+  "syllables": "herd",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /hɜːd/: /h/ bật hơi, “ơ” dài; phát âm giống “heard” (quá khứ của hear).",
+   "Âm /d/ cuối nhẹ nhưng phải có."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đàn (trâu, bò, voi…)",
+    "definition": "Một nhóm lớn động vật ăn cỏ sống và di chuyển cùng nhau.",
+    "examples": [
+     {
+      "en": "A herd of buffalo is crossing the field.",
+      "vi": "Một đàn trâu đang băng qua cánh đồng."
+     },
+     {
+      "en": "We saw a herd of elephants in Yok Don.",
+      "vi": "Chúng tôi thấy một đàn voi ở Yók Đôn."
+     },
+     {
+      "en": "The boy looks after a herd of cows.",
+      "vi": "Cậu bé chăn một đàn bò."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chăn, lùa (thành đàn)",
+    "definition": "Lùa động vật hoặc người đi theo một nhóm.",
+    "examples": [
+     {
+      "en": "The farmer herded the goats into the pen.",
+      "vi": "Bác nông dân lùa đàn dê vào chuồng."
+     },
+     {
+      "en": "The guide herded us onto the bus.",
+      "vi": "Hướng dẫn viên lùa chúng tôi lên xe."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "herds"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "herded"
+   },
+   {
+    "label": "Danh từ (người chăn)",
+    "form": "herder"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a herd of cattle",
+    "vi": "một đàn gia súc"
+   },
+   {
+    "en": "a herd of buffalo",
+    "vi": "một đàn trâu"
+   },
+   {
+    "en": "herd animals",
+    "vi": "động vật sống theo đàn"
+   },
+   {
+    "en": "herd immunity",
+    "vi": "miễn dịch cộng đồng"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "follow the herd",
+    "vi": "a dua, làm theo số đông",
+    "example": "Think for yourself; don't just follow the herd."
+   }
+  ],
+  "usage_notes": [
+   "“Herd” dùng cho trâu, bò, voi, ngựa, hươu; cừu và chim dùng “flock”; chó sói dùng “pack”.",
+   "Phát âm giống “heard”."
+  ],
+  "confusables": [
+   {
+    "word": "flock",
+    "note": "đàn cừu, đàn chim."
+   },
+   {
+    "word": "heard",
+    "note": "quá khứ của hear; đồng âm."
+   }
+  ],
+  "related": [
+   "flock",
+   "pack",
+   "cattle",
+   "buffalo",
+   "shepherd"
+  ]
+ },
+ "hoof": {
+  "ipa": {
+   "uk": "/huːf/",
+   "us": "/huːf/"
+  },
+  "syllables": "hoof",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm /uː/ dài như trong \"food\", không đọc ngắn thành \"húp\".",
+   "Âm cuối /f/ phải nghe rõ: chạm răng trên vào môi dưới rồi thổi hơi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "móng guốc",
+    "definition": "Phần sừng cứng ở cuối chân của ngựa, bò, dê, hươu…",
+    "examples": [
+     {
+      "en": "The horse has a stone stuck in its hoof.",
+      "vi": "Con ngựa bị kẹt một viên sỏi trong móng."
+     },
+     {
+      "en": "Cows and goats have split hooves.",
+      "vi": "Bò và dê có móng guốc chẻ đôi."
+     },
+     {
+      "en": "We heard the sound of hooves on the road.",
+      "vi": "Chúng tôi nghe tiếng vó ngựa trên đường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hooves / hoofs",
+    "ipa": "/huːvz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "horse's hoof",
+    "vi": "móng ngựa",
+    "example": "The vet checked the horse's hoof."
+   },
+   {
+    "en": "the sound of hooves",
+    "vi": "tiếng vó (ngựa)",
+    "example": "The sound of hooves came closer."
+   },
+   {
+    "en": "cloven hoof",
+    "vi": "móng chẻ đôi",
+    "example": "Pigs have cloven hooves."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều phổ biến là \"hooves\" (f đổi thành v), \"hoofs\" ít gặp hơn.",
+   "\"Hoof\" chỉ móng cứng của thú có guốc; móng vuốt của mèo, chim là \"claw\"."
+  ],
+  "confusables": [
+   {
+    "word": "claw",
+    "note": "móng vuốt nhọn của mèo, chim, cua."
+   },
+   {
+    "word": "nail",
+    "note": "móng tay, móng chân người."
+   }
+  ],
+  "related": [
+   "horse",
+   "horseshoe",
+   "cow",
+   "goat",
+   "claw"
+  ]
+ },
+ "hutch": {
+  "ipa": {
+   "uk": "/hʌtʃ/",
+   "us": "/hʌtʃ/"
+  },
+  "syllables": "hutch",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Âm /ʌ/ ngắn như \"ă\": HĂTCH; \"tch\" đọc /tʃ/ như \"ch\" bật hơi.",
+   "Phát âm rõ /h/ đầu, không đọc thành \"ắt\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuồng thỏ",
+    "definition": "Chuồng gỗ có lưới, dùng nuôi thỏ hay chuột lang.",
+    "examples": [
+     {
+      "en": "The rabbits live in a hutch in the yard.",
+      "vi": "Lũ thỏ sống trong chuồng ngoài sân."
+     },
+     {
+      "en": "Clean the rabbit hutch every week.",
+      "vi": "Hãy dọn chuồng thỏ mỗi tuần."
+     },
+     {
+      "en": "My brother made a hutch from old wood.",
+      "vi": "Anh tôi làm chuồng thỏ từ gỗ cũ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hutches"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rabbit hutch",
+    "vi": "chuồng thỏ",
+    "example": "The rabbit hutch needs fresh straw."
+   },
+   {
+    "en": "clean the hutch",
+    "vi": "dọn chuồng",
+    "example": "I clean the hutch on Saturdays."
+   }
+  ],
+  "usage_notes": [
+   "\"Hutch\" chủ yếu dùng cho thỏ; chuồng chó là \"kennel\", chuồng gà là \"henhouse\" hoặc \"coop\"."
+  ],
+  "confusables": [
+   {
+    "word": "hatch",
+    "note": "nở (trứng); cửa sập: chỉ khác một nguyên âm."
+   }
+  ],
+  "related": [
+   "rabbit",
+   "cage",
+   "kennel",
+   "pet"
+  ]
+ },
+ "henhouse": {
+  "ipa": {
+   "uk": "/ˈhenhaʊs/",
+   "us": "/ˈhenhaʊs/"
+  },
+  "syllables": "hen·house",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở \"HEN\"; \"house\" đọc /haʊs/ với /s/, không phải /z/.",
+   "Phát âm cả hai âm /h/: HEN-haus."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuồng gà",
+    "definition": "Chuồng nhỏ cho gà ngủ và đẻ trứng.",
+    "examples": [
+     {
+      "en": "Grandma checks the henhouse for eggs every morning.",
+      "vi": "Sáng nào bà cũng ra chuồng gà nhặt trứng."
+     },
+     {
+      "en": "Close the henhouse door at night.",
+      "vi": "Đóng cửa chuồng gà vào ban đêm."
+     },
+     {
+      "en": "A snake got into the henhouse.",
+      "vi": "Một con rắn đã chui vào chuồng gà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "henhouses",
+    "ipa": "/ˈhenhaʊzɪz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clean the henhouse",
+    "vi": "dọn chuồng gà"
+   },
+   {
+    "en": "henhouse door",
+    "vi": "cửa chuồng gà",
+    "example": "The fox found the henhouse door open."
+   }
+  ],
+  "usage_notes": [
+   "Viết liền một từ. Từ đồng nghĩa hay gặp là \"chicken coop\" (hoặc \"hen coop\")."
+  ],
+  "synonyms": [
+   "chicken coop",
+   "coop"
+  ],
+  "related": [
+   "hen",
+   "chicken",
+   "egg",
+   "farm"
+  ]
+ },
+ "horseshoe": {
+  "ipa": {
+   "uk": "/ˈhɔːsʃuː/",
+   "us": "/ˈhɔːrsʃuː/"
+  },
+  "syllables": "horse·shoe",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở \"HORSE\"; /s/ và /ʃ/ đứng sát nhau, đọc gần như một âm \"sh\".",
+   "\"shoe\" đọc /ʃuː/ với /uː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "móng ngựa (bằng sắt)",
+    "definition": "Miếng sắt hình chữ U đóng vào móng ngựa để bảo vệ chân.",
+    "examples": [
+     {
+      "en": "The blacksmith fitted a new horseshoe.",
+      "vi": "Người thợ rèn đóng một chiếc móng ngựa mới."
+     },
+     {
+      "en": "Some people hang a horseshoe for good luck.",
+      "vi": "Một số người treo móng ngựa để cầu may."
+     },
+     {
+      "en": "The horse lost a horseshoe on the road.",
+      "vi": "Con ngựa bị rơi móng sắt trên đường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hình móng ngựa, hình chữ U",
+    "definition": "Vật có hình cong như chiếc móng ngựa.",
+    "pattern": "horseshoe shape",
+    "examples": [
+     {
+      "en": "The tables were set in a horseshoe.",
+      "vi": "Bàn được kê thành hình chữ U."
+     },
+     {
+      "en": "Horseshoe Bend is a famous river view.",
+      "vi": "Horseshoe Bend là một khúc sông cong nổi tiếng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "horseshoes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lucky horseshoe",
+    "vi": "móng ngựa may mắn",
+    "example": "A lucky horseshoe hangs over the door."
+   },
+   {
+    "en": "horseshoe shape",
+    "vi": "hình móng ngựa"
+   },
+   {
+    "en": "horseshoe magnet",
+    "vi": "nam châm hình chữ U",
+    "example": "We used a horseshoe magnet in science class."
+   }
+  ],
+  "usage_notes": [
+   "Viết liền một từ. Phân biệt với \"hoof\" là móng tự nhiên của ngựa."
+  ],
+  "confusables": [
+   {
+    "word": "hoof",
+    "note": "móng guốc tự nhiên của ngựa."
+   }
+  ],
+  "related": [
+   "horse",
+   "hoof",
+   "magnet",
+   "luck"
+  ]
+ },
+ "hand-wash": {
+  "ipa": {
+   "uk": "/ˈhændwɒʃ/",
+   "us": "/ˈhændwɑːʃ/"
+  },
+  "syllables": "hand-wash",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở \"HAND\"; /d/ cuối \"hand\" nuốt nhẹ khi nối sang /w/.",
+   "\"wash\" kết thúc bằng /ʃ/, không đọc \"woát\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "giặt tay",
+    "definition": "Giặt quần áo bằng tay thay vì cho vào máy giặt.",
+    "examples": [
+     {
+      "en": "You should hand-wash this silk dress.",
+      "vi": "Bạn nên giặt tay chiếc váy lụa này."
+     },
+     {
+      "en": "I hand-wash my socks in the sink.",
+      "vi": "Tôi giặt tay tất ở bồn rửa."
+     },
+     {
+      "en": "The label says \"hand-wash only\".",
+      "vi": "Nhãn ghi \"chỉ giặt tay\"."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "việc giặt tay; chế độ giặt tay",
+    "definition": "Việc giặt bằng tay, hoặc chế độ giặt nhẹ trên máy giặt.",
+    "examples": [
+     {
+      "en": "Use the hand-wash setting for wool.",
+      "vi": "Dùng chế độ giặt tay cho đồ len."
+     },
+     {
+      "en": "These shirts need a quick hand-wash.",
+      "vi": "Mấy cái áo này cần giặt tay nhanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "hand-washed"
+   },
+   {
+    "label": "V-ing",
+    "form": "hand-washing"
+   },
+   {
+    "label": "Tính từ",
+    "form": "hand-washable"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hand-wash only",
+    "vi": "chỉ giặt tay (nhãn quần áo)"
+   },
+   {
+    "en": "hand-wash cycle",
+    "vi": "chu trình giặt tay trên máy"
+   },
+   {
+    "en": "wash by hand",
+    "vi": "giặt bằng tay",
+    "example": "I wash my school uniform by hand."
+   }
+  ],
+  "usage_notes": [
+   "Có thể viết \"hand-wash\", \"handwash\" hoặc nói \"wash by hand\".",
+   "\"Hand wash\" (danh từ) còn có nghĩa nước rửa tay."
+  ],
+  "confusables": [
+   {
+    "word": "hand wash",
+    "note": "nước rửa tay (xà phòng lỏng)."
+   }
+  ],
+  "antonyms": [
+   "machine-wash"
+  ],
+  "related": [
+   "wash",
+   "laundry",
+   "rinse",
+   "wring out"
+  ]
+ },
+ "hang-a-picture": {
+  "ipa": {
+   "uk": "/ˌhæŋ ə ˈpɪktʃə/",
+   "us": "/ˌhæŋ ə ˈpɪktʃər/"
+  },
+  "syllables": "hang a pic·ture",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"hang\" kết thúc bằng /ŋ/, nối sang \"a\": HANG-ngə.",
+   "\"picture\" đọc /ˈpɪktʃə/, không đọc \"pít-chơ\" bỏ /k/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "treo tranh",
+    "definition": "Đóng đinh hoặc móc rồi treo tranh, ảnh lên tường.",
+    "examples": [
+     {
+      "en": "Can you help me hang a picture in the living room?",
+      "vi": "Bạn giúp tôi treo tranh trong phòng khách nhé?"
+     },
+     {
+      "en": "We hung a family photo above the sofa.",
+      "vi": "Chúng tôi treo ảnh gia đình phía trên ghế sofa."
+     },
+     {
+      "en": "You need a nail and a hammer to hang a picture.",
+      "vi": "Cần đinh và búa để treo tranh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "hung a picture",
+    "ipa": "/hʌŋ/"
+   },
+   {
+    "label": "V-ing",
+    "form": "hanging a picture"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hammer in a nail",
+    "vi": "đóng đinh",
+    "example": "Hammer the nail in gently."
+   },
+   {
+    "en": "picture frame",
+    "vi": "khung tranh"
+   },
+   {
+    "en": "hang it straight",
+    "vi": "treo cho thẳng"
+   }
+  ],
+  "usage_notes": [
+   "\"Hang\" (treo) có quá khứ \"hung\"; \"hanged\" chỉ dùng với nghĩa treo cổ."
+  ],
+  "related": [
+   "picture",
+   "nail",
+   "hammer",
+   "wall"
+  ]
+ },
+ "handyman": {
+  "ipa": {
+   "uk": "/ˈhændimæn/",
+   "us": "/ˈhændimæn/"
+  },
+  "syllables": "han·dy·man",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: HAN-di-man.",
+   "Âm \"man\" cuối có /æ/, không đọc \"mần\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thợ sửa đồ trong nhà",
+    "definition": "Người làm các việc sửa chữa nhỏ trong nhà như điện, nước, đồ gỗ.",
+    "examples": [
+     {
+      "en": "We called a handyman to fix the door.",
+      "vi": "Chúng tôi gọi thợ đến sửa cửa."
+     },
+     {
+      "en": "My uncle is a good handyman.",
+      "vi": "Chú tôi rất khéo sửa đồ."
+     },
+     {
+      "en": "The handyman put up shelves in my room.",
+      "vi": "Anh thợ lắp kệ trong phòng tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "handymen",
+    "ipa": "/ˈhændimen/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hire a handyman",
+    "vi": "thuê thợ sửa chữa"
+   },
+   {
+    "en": "local handyman",
+    "vi": "thợ sửa chữa trong khu"
+   },
+   {
+    "en": "handyman services",
+    "vi": "dịch vụ sửa chữa nhà"
+   }
+  ],
+  "usage_notes": [
+   "Cũng dùng cho người trong nhà khéo tay: Dad is quite a handyman.",
+   "Tính từ \"handy\" = khéo tay, tiện dụng."
+  ],
+  "related": [
+   "fix a leak",
+   "put up a shelf",
+   "plumber",
+   "electrician"
+  ]
+ },
+ "hang-out-the-washing": {
+  "ipa": {
+   "uk": "/ˌhæŋ aʊt ðə ˈwɒʃɪŋ/",
+   "us": "/ˌhæŋ aʊt ðə ˈwɑːʃɪŋ/"
+  },
+  "syllables": "hang out the wash·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nối \"hang out\" thành HANG-ngaut.",
+   "\"washing\" trọng âm ở WASH, không đọc \"woa-sinh\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "phơi quần áo",
+    "definition": "Treo quần áo vừa giặt lên dây hoặc sào để phơi khô.",
+    "examples": [
+     {
+      "en": "It's sunny, so let's hang out the washing.",
+      "vi": "Trời nắng, mình phơi quần áo đi."
+     },
+     {
+      "en": "I hung out the washing on the balcony.",
+      "vi": "Tôi phơi quần áo ngoài ban công."
+     },
+     {
+      "en": "Don't hang out the washing, it might rain.",
+      "vi": "Đừng phơi đồ, trời có thể mưa đấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "hung out the washing"
+   },
+   {
+    "label": "V-ing",
+    "form": "hanging out the washing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "washing line",
+    "vi": "dây phơi quần áo",
+    "example": "Put the shirts on the washing line."
+   },
+   {
+    "en": "clothes pegs",
+    "vi": "kẹp phơi quần áo"
+   },
+   {
+    "en": "bring in the washing",
+    "vi": "rút quần áo vào"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Mỹ: \"hang (up) the laundry\". \"Hang out\" một mình còn có nghĩa đi chơi, tụ tập."
+  ],
+  "confusables": [
+   {
+    "word": "hang out",
+    "note": "đi chơi, la cà với bạn bè."
+   }
+  ],
+  "antonyms": [
+   "bring in the washing"
+  ],
+  "related": [
+   "washing",
+   "drying rack",
+   "do the laundry",
+   "bring in the washing"
+  ]
+ },
+ "hs-code": {
+  "ipa": {
+   "uk": "/ˌeɪtʃ ˈes kəʊd/",
+   "us": "/ˌeɪtʃ ˈes koʊd/"
+  },
+  "syllables": "H·S code",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: \"aitch-ess code\"; chữ H là /eɪtʃ/, không đọc \"hát\".",
+   "\"code\" có /əʊ/ (Anh) hoặc /oʊ/ (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mã HS, mã phân loại hàng hóa",
+    "definition": "Mã số quốc tế dùng để phân loại hàng hóa khi xuất nhập khẩu và tính thuế.",
+    "examples": [
+     {
+      "en": "What is the HS code for coffee beans?",
+      "vi": "Mã HS của cà phê hạt là gì?"
+     },
+     {
+      "en": "A wrong HS code can mean a higher tax.",
+      "vi": "Áp sai mã HS có thể phải đóng thuế cao hơn."
+     },
+     {
+      "en": "Write the HS code on the customs declaration.",
+      "vi": "Ghi mã HS lên tờ khai hải quan."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "HS codes"
+   }
+  ],
+  "usage_notes": [
+   "HS là viết tắt của Harmonized System; luôn viết hoa \"HS\"."
+  ],
+  "related": [
+   "customs declaration",
+   "tariff",
+   "import duty"
+  ]
  }
 }

@@ -45925,5 +45925,2883 @@
    "coffee-break",
    "water-cooler"
   ]
+ },
+ "paper-jam": {
+  "ipa": {
+   "uk": "/ˈpeɪpə dʒæm/",
+   "us": "/ˈpeɪpər dʒæm/"
+  },
+  "syllables": "pa·per jam",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“paper” /ˈpeɪpə/: nhấn PA, nguyên âm đôi “ây”.",
+   "“jam” /dʒæm/ bắt đầu bằng âm “giơ” bật, mở miệng rộng ở /æ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kẹt giấy",
+    "definition": "Tình trạng giấy bị mắc kẹt bên trong máy in hoặc máy photo.",
+    "examples": [
+     {
+      "en": "There's a paper jam in the printer again.",
+      "vi": "Máy in lại kẹt giấy rồi."
+     },
+     {
+      "en": "I spent ten minutes fixing a paper jam.",
+      "vi": "Tôi mất mười phút gỡ giấy kẹt."
+     },
+     {
+      "en": "Old paper often causes a paper jam.",
+      "vi": "Giấy cũ hay làm kẹt máy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "paper jams"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clear a paper jam",
+    "vi": "gỡ giấy kẹt",
+    "example": "Open the cover to clear the paper jam."
+   },
+   {
+    "en": "fix a paper jam",
+    "vi": "sửa lỗi kẹt giấy"
+   },
+   {
+    "en": "the paper is jammed",
+    "vi": "giấy bị kẹt"
+   }
+  ],
+  "usage_notes": [
+   "Có thể dùng động từ: The printer has jammed (Máy in bị kẹt).",
+   "“Jam” còn có nghĩa mứt và tắc đường (traffic jam)."
+  ],
+  "related": [
+   "printer",
+   "photocopier",
+   "scanner",
+   "jam",
+   "paper"
+  ]
+ },
+ "pie-chart": {
+  "ipa": {
+   "uk": "/ˈpaɪ tʃɑːt/",
+   "us": "/ˈpaɪ tʃɑːrt/"
+  },
+  "syllables": "pie chart",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“pie” /paɪ/ đọc như “pai”; “chart” /tʃɑːt/ với “a” dài.",
+   "Nhấn vào PIE."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "biểu đồ tròn",
+    "definition": "Biểu đồ hình tròn chia thành các phần như miếng bánh để thể hiện tỉ lệ.",
+    "examples": [
+     {
+      "en": "The pie chart shows how students spend their time.",
+      "vi": "Biểu đồ tròn cho thấy học sinh dùng thời gian thế nào."
+     },
+     {
+      "en": "Half of the pie chart is blue.",
+      "vi": "Một nửa biểu đồ tròn có màu xanh."
+     },
+     {
+      "en": "IELTS Task 1 often has a pie chart.",
+      "vi": "Bài Task 1 IELTS thường có biểu đồ tròn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pie charts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the pie chart shows",
+    "vi": "biểu đồ tròn cho thấy"
+   },
+   {
+    "en": "slice of the pie chart",
+    "vi": "phần của biểu đồ tròn"
+   },
+   {
+    "en": "bar chart",
+    "vi": "biểu đồ cột"
+   },
+   {
+    "en": "line graph",
+    "vi": "biểu đồ đường"
+   }
+  ],
+  "usage_notes": [
+   "Khi mô tả, dùng “account for”: Rice accounts for 40% of the chart.",
+   "Mỗi phần gọi là “slice”, “segment” hoặc “section”."
+  ],
+  "related": [
+   "chart",
+   "bar chart",
+   "graph",
+   "percentage",
+   "spreadsheet"
+  ]
+ },
+ "personal-assistant": {
+  "ipa": {
+   "uk": "/ˌpɜːsənl əˈsɪstənt/",
+   "us": "/ˌpɜːrsənl əˈsɪstənt/"
+  },
+  "syllables": "per·son·al as·sis·tant",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“personal” nhấn âm đầu PER /ˈpɜːsənl/; “assistant” nhấn âm thứ hai as-SIS-tant.",
+   "Viết tắt PA đọc là /ˌpiː ˈeɪ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trợ lý riêng",
+    "definition": "Người giúp một người quản lý sắp xếp lịch, email, giấy tờ và việc riêng.",
+    "examples": [
+     {
+      "en": "The director's personal assistant booked my flight.",
+      "vi": "Trợ lý riêng của giám đốc đã đặt vé máy bay cho tôi."
+     },
+     {
+      "en": "She works as a personal assistant to the CEO.",
+      "vi": "Cô ấy làm trợ lý riêng cho tổng giám đốc."
+     },
+     {
+      "en": "Please contact my personal assistant to arrange a meeting.",
+      "vi": "Vui lòng liên hệ trợ lý của tôi để sắp xếp cuộc họp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trợ lý ảo",
+    "definition": "Phần mềm trả lời câu hỏi và làm việc theo lệnh giọng nói.",
+    "examples": [
+     {
+      "en": "I asked my phone's personal assistant about the weather.",
+      "vi": "Tôi hỏi trợ lý ảo trên điện thoại về thời tiết."
+     },
+     {
+      "en": "Many people use a digital personal assistant at home.",
+      "vi": "Nhiều người dùng trợ lý ảo ở nhà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "personal assistants"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "PA"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "personal assistant to",
+    "vi": "trợ lý riêng của"
+   },
+   {
+    "en": "executive assistant",
+    "vi": "trợ lý điều hành"
+   },
+   {
+    "en": "virtual assistant",
+    "vi": "trợ lý ảo"
+   },
+   {
+    "en": "work as a PA",
+    "vi": "làm trợ lý riêng"
+   }
+  ],
+  "usage_notes": [
+   "Dùng giới từ “to”: PA to the director.",
+   "“Secretary” (thư ký) gần nghĩa nhưng PA thường làm cả việc riêng cho sếp."
+  ],
+  "synonyms": [
+   "PA",
+   "assistant",
+   "secretary"
+  ],
+  "related": [
+   "assistant",
+   "secretary",
+   "manager",
+   "agenda"
+  ]
+ },
+ "plastic-bag": {
+  "ipa": {
+   "uk": "/ˌplæstɪk ˈbæɡ/",
+   "us": "/ˌplæstɪk ˈbæɡ/"
+  },
+  "syllables": "plas·tic bag",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“plastic” nhấn âm đầu: PLAS-tic; giọng Anh cũng nghe /ˈplɑːstɪk/.",
+   "“bag” /bæɡ/ mở miệng rộng, /ɡ/ cuối nhẹ, không đọc “béc”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "túi ni lông",
+    "definition": "Túi làm bằng nhựa mỏng để đựng đồ khi mua sắm.",
+    "examples": [
+     {
+      "en": "Please don't give me a plastic bag.",
+      "vi": "Làm ơn đừng đưa tôi túi ni lông."
+     },
+     {
+      "en": "Many shops in Vietnam now charge for plastic bags.",
+      "vi": "Nhiều cửa hàng ở Việt Nam giờ tính tiền túi ni lông."
+     },
+     {
+      "en": "Plastic bags pollute rivers and the sea.",
+      "vi": "Túi ni lông gây ô nhiễm sông và biển."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "plastic bags"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "single-use plastic bag",
+    "vi": "túi ni lông dùng một lần"
+   },
+   {
+    "en": "reduce plastic bags",
+    "vi": "hạn chế túi ni lông"
+   },
+   {
+    "en": "reusable bag",
+    "vi": "túi dùng nhiều lần",
+    "example": "I always bring a reusable bag to the market."
+   },
+   {
+    "en": "say no to plastic bags",
+    "vi": "nói không với túi ni lông"
+   }
+  ],
+  "usage_notes": [
+   "“Nylon” trong tiếng Anh là tên một loại sợi vải; túi ni lông phải nói “plastic bag”.",
+   "Người Mỹ còn nói “grocery bag” cho túi đựng đồ siêu thị."
+  ],
+  "synonyms": [
+   "carrier bag"
+  ],
+  "related": [
+   "plastic",
+   "bag",
+   "paper-bag",
+   "recycle",
+   "pollution"
+  ]
+ },
+ "paper-bag": {
+  "ipa": {
+   "uk": "/ˌpeɪpə ˈbæɡ/",
+   "us": "/ˌpeɪpər ˈbæɡ/"
+  },
+  "syllables": "pa·per bag",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“paper” /ˈpeɪpə/ nhấn âm đầu, nguyên âm đôi “ây”.",
+   "“bag” /bæɡ/ khác “back” /bæk/: âm cuối /ɡ/ rung nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "túi giấy",
+    "definition": "Túi làm bằng giấy để đựng đồ mua, bánh mì, quà.",
+    "examples": [
+     {
+      "en": "The bakery puts bread in a paper bag.",
+      "vi": "Tiệm bánh cho bánh mì vào túi giấy."
+     },
+     {
+      "en": "Paper bags are better for the environment.",
+      "vi": "Túi giấy tốt hơn cho môi trường."
+     },
+     {
+      "en": "She carried a brown paper bag full of fruit.",
+      "vi": "Cô ấy xách một túi giấy nâu đầy trái cây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "paper bags"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "brown paper bag",
+    "vi": "túi giấy nâu"
+   },
+   {
+    "en": "paper shopping bag",
+    "vi": "túi giấy mua sắm"
+   },
+   {
+    "en": "gift bag",
+    "vi": "túi đựng quà"
+   }
+  ],
+  "usage_notes": [
+   "Trái với “plastic-bag” (túi ni lông).",
+   "Túi giấy có quai để đựng quà thường gọi là “gift bag”."
+  ],
+  "related": [
+   "paper",
+   "bag",
+   "plastic-bag",
+   "gift-box",
+   "shopping"
+  ]
+ },
+ "packet": {
+  "ipa": {
+   "uk": "/ˈpækɪt/",
+   "us": "/ˈpækɪt/"
+  },
+  "syllables": "pack·et",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: PACK-et; âm /æ/ mở rộng.",
+   "Âm cuối /ɪt/ ngắn, /t/ nhẹ, không đọc “pác-kê”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái gói, gói nhỏ",
+    "definition": "Gói nhỏ bằng giấy hoặc nhựa đựng hàng bán sẵn (Anh).",
+    "examples": [
+     {
+      "en": "I bought a packet of instant noodles.",
+      "vi": "Tôi mua một gói mì ăn liền."
+     },
+     {
+      "en": "Read the instructions on the packet.",
+      "vi": "Đọc hướng dẫn trên bao bì."
+     },
+     {
+      "en": "She always carries a packet of tissues.",
+      "vi": "Cô ấy luôn mang theo một gói khăn giấy."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "gói tin (mạng)",
+    "definition": "Một khối dữ liệu nhỏ gửi qua mạng máy tính.",
+    "examples": [
+     {
+      "en": "Data is sent in small packets.",
+      "vi": "Dữ liệu được gửi đi thành những gói nhỏ."
+     },
+     {
+      "en": "Some packets were lost during the transfer.",
+      "vi": "Một số gói tin bị mất khi truyền."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "packets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a packet of crisps",
+    "vi": "một gói khoai tây chiên"
+   },
+   {
+    "en": "a packet of noodles",
+    "vi": "một gói mì"
+   },
+   {
+    "en": "seed packet",
+    "vi": "gói hạt giống"
+   },
+   {
+    "en": "cost a packet",
+    "vi": "rất đắt (Anh, thân mật)",
+    "example": "That car must have cost a packet."
+   }
+  ],
+  "usage_notes": [
+   "Người Anh dùng “packet”, người Mỹ hay dùng “pack” hoặc “package”: a pack of gum.",
+   "“Packet” nhỏ hơn “parcel” (bưu kiện)."
+  ],
+  "confusables": [
+   {
+    "word": "pocket",
+    "note": "túi áo, túi quần."
+   },
+   {
+    "word": "parcel",
+    "note": "bưu kiện gửi qua bưu điện."
+   }
+  ],
+  "synonyms": [
+   "pack",
+   "package"
+  ],
+  "related": [
+   "pack",
+   "parcel",
+   "wrapper",
+   "carton",
+   "sachet"
+  ]
+ },
+ "parcel": {
+  "ipa": {
+   "uk": "/ˈpɑːsl/",
+   "us": "/ˈpɑːrsl/"
+  },
+  "syllables": "par·cel",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: PAR-cel; âm sau rất nhẹ /sl/, không đọc “pa-xen”.",
+   "“a” dài /ɑː/; giọng Mỹ có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bưu kiện, gói hàng",
+    "definition": "Gói đồ được bọc lại để gửi qua bưu điện hoặc dịch vụ giao hàng.",
+    "examples": [
+     {
+      "en": "A parcel arrived for you this morning.",
+      "vi": "Sáng nay có bưu kiện gửi cho bạn."
+     },
+     {
+      "en": "I sent a parcel to my sister in Germany.",
+      "vi": "Tôi gửi một gói hàng cho chị gái ở Đức."
+     },
+     {
+      "en": "The delivery man left the parcel at the door.",
+      "vi": "Anh giao hàng để gói hàng ở cửa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mảnh, lô (đất)",
+    "definition": "Một mảnh đất được chia ra.",
+    "examples": [
+     {
+      "en": "They bought a small parcel of land in Da Lat.",
+      "vi": "Họ mua một mảnh đất nhỏ ở Đà Lạt."
+     },
+     {
+      "en": "The farm was divided into three parcels.",
+      "vi": "Trang trại được chia thành ba lô đất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "parcels"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "send a parcel",
+    "vi": "gửi bưu kiện"
+   },
+   {
+    "en": "receive a parcel",
+    "vi": "nhận bưu kiện"
+   },
+   {
+    "en": "deliver a parcel",
+    "vi": "giao bưu kiện"
+   },
+   {
+    "en": "parcel of land",
+    "vi": "mảnh đất"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "part and parcel of",
+    "vi": "phần không thể thiếu của",
+    "example": "Stress is part and parcel of the job."
+   }
+  ],
+  "usage_notes": [
+   "Người Mỹ thường nói “package” thay cho “parcel”.",
+   "Động từ “parcel up” nghĩa là gói lại."
+  ],
+  "synonyms": [
+   "package"
+  ],
+  "related": [
+   "package",
+   "post office",
+   "delivery",
+   "packet",
+   "bubble-wrap"
+  ]
+ },
+ "pouch": {
+  "ipa": {
+   "uk": "/paʊtʃ/",
+   "us": "/paʊtʃ/"
+  },
+  "syllables": "pouch",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“ou” đọc /aʊ/ như “ao”; âm cuối /tʃ/ như “ch”. Đọc gần “pao-ch”.",
+   "Không đọc thành “pút”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "túi nhỏ",
+    "definition": "Túi nhỏ, mềm, thường có khóa kéo hoặc dây rút, để đựng đồ lặt vặt.",
+    "examples": [
+     {
+      "en": "I keep my coins in a small leather pouch.",
+      "vi": "Tôi để tiền xu trong túi da nhỏ."
+     },
+     {
+      "en": "This pouch is perfect for cables and chargers.",
+      "vi": "Túi nhỏ này rất hợp để đựng dây sạc."
+     },
+     {
+      "en": "Buy coffee in a resealable pouch.",
+      "vi": "Mua cà phê đựng trong túi có khóa kéo."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "túi (của chuột túi)",
+    "definition": "Túi da trên bụng một số loài thú như chuột túi để mang con.",
+    "examples": [
+     {
+      "en": "A baby kangaroo lives in its mother's pouch.",
+      "vi": "Chuột túi con sống trong túi của mẹ."
+     },
+     {
+      "en": "The joey jumped out of the pouch.",
+      "vi": "Chuột túi con nhảy ra khỏi túi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pouches"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "leather pouch",
+    "vi": "túi da nhỏ"
+   },
+   {
+    "en": "zip pouch",
+    "vi": "túi khóa kéo"
+   },
+   {
+    "en": "coin pouch",
+    "vi": "túi đựng tiền xu"
+   },
+   {
+    "en": "pencil pouch",
+    "vi": "túi bút"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thêm “-es”: pouches.",
+   "Bao bì đứng như túi cà phê, nước giặt cũng gọi là “pouch” (stand-up pouch)."
+  ],
+  "synonyms": [
+   "bag",
+   "purse"
+  ],
+  "related": [
+   "bag",
+   "purse",
+   "sack",
+   "kangaroo",
+   "pocket"
+  ]
+ },
+ "pack": {
+  "ipa": {
+   "uk": "/pæk/",
+   "us": "/pæk/"
+  },
+  "syllables": "pack",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /æ/ mở rộng miệng, /k/ cuối dứt khoát: “péc”.",
+   "Phân biệt với “pick” /pɪk/ và “park” /pɑːk/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "xếp đồ, đóng gói",
+    "definition": "Cho đồ vào vali, túi, hộp để mang đi hoặc gửi đi.",
+    "examples": [
+     {
+      "en": "Have you packed your suitcase yet?",
+      "vi": "Con xếp vali chưa?"
+     },
+     {
+      "en": "I'm packing for my trip to Sa Pa.",
+      "vi": "Tôi đang chuẩn bị đồ cho chuyến đi Sa Pa."
+     },
+     {
+      "en": "The workers pack the tea into boxes.",
+      "vi": "Công nhân đóng chè vào hộp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "gói, hộp, bao",
+    "definition": "Một gói gồm nhiều thứ cùng loại bán chung.",
+    "examples": [
+     {
+      "en": "He buys a pack of gum every day.",
+      "vi": "Ngày nào anh ấy cũng mua một gói kẹo cao su."
+     },
+     {
+      "en": "A six-pack of beer is in the fridge.",
+      "vi": "Có lốc sáu lon bia trong tủ lạnh."
+     },
+     {
+      "en": "Read the information pack carefully.",
+      "vi": "Hãy đọc kỹ bộ tài liệu thông tin."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chen chúc, làm chật",
+    "definition": "Làm một nơi đông kín người.",
+    "examples": [
+     {
+      "en": "Thousands of fans packed the stadium.",
+      "vi": "Hàng nghìn cổ động viên chật kín sân vận động."
+     },
+     {
+      "en": "The bus was packed with students.",
+      "vi": "Xe buýt chật cứng học sinh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bầy, đàn (chó sói)",
+    "definition": "Một nhóm thú săn mồi như chó sói, chó hoang.",
+    "examples": [
+     {
+      "en": "Wolves hunt in packs.",
+      "vi": "Sói săn mồi theo bầy."
+     },
+     {
+      "en": "A pack of dogs barked at the stranger.",
+      "vi": "Một bầy chó sủa người lạ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "packs"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "packed"
+   },
+   {
+    "label": "V-ing",
+    "form": "packing"
+   },
+   {
+    "label": "Tính từ",
+    "form": "packed (đông nghẹt)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pack a bag",
+    "vi": "xếp đồ vào túi"
+   },
+   {
+    "en": "pack up",
+    "vi": "thu dọn đồ",
+    "example": "It's time to pack up and go home."
+   },
+   {
+    "en": "a pack of cards",
+    "vi": "một bộ bài"
+   },
+   {
+    "en": "packed lunch",
+    "vi": "cơm hộp mang theo"
+   },
+   {
+    "en": "backpack",
+    "vi": "ba lô"
+   }
+  ],
+  "usage_notes": [
+   "“Packed” làm tính từ nghĩa là đông nghẹt: The café was packed.",
+   "“Pack” (Mỹ) gần nghĩa với “packet” (Anh): a pack/packet of cigarettes."
+  ],
+  "confusables": [
+   {
+    "word": "packet",
+    "note": "gói nhỏ (Anh)."
+   },
+   {
+    "word": "package",
+    "note": "bưu kiện; gói dịch vụ."
+   }
+  ],
+  "antonyms": [
+   "unpack"
+  ],
+  "related": [
+   "packet",
+   "package",
+   "suitcase",
+   "backpack",
+   "wrap"
+  ]
+ },
+ "plastic": {
+  "ipa": {
+   "uk": "/ˈplæstɪk/",
+   "us": "/ˈplæstɪk/"
+  },
+  "syllables": "plas·tic",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: PLAS-tic. Cụm /pl/ và /st/ đọc liền.",
+   "Giọng Anh cũng nghe /ˈplɑːstɪk/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhựa, chất dẻo",
+    "definition": "Vật liệu nhân tạo nhẹ, bền, dùng làm rất nhiều đồ vật.",
+    "examples": [
+     {
+      "en": "This chair is made of plastic.",
+      "vi": "Cái ghế này làm bằng nhựa."
+     },
+     {
+      "en": "Plastic takes hundreds of years to break down.",
+      "vi": "Nhựa mất hàng trăm năm để phân hủy."
+     },
+     {
+      "en": "We should use less plastic.",
+      "vi": "Chúng ta nên dùng ít đồ nhựa hơn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "bằng nhựa",
+    "definition": "Làm từ nhựa.",
+    "examples": [
+     {
+      "en": "Bring a plastic bottle for water.",
+      "vi": "Mang một chai nhựa để đựng nước."
+     },
+     {
+      "en": "Kids eat from plastic bowls.",
+      "vi": "Trẻ con ăn bằng bát nhựa."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "giả tạo",
+    "definition": "Có vẻ không thật, thiếu tự nhiên.",
+    "examples": [
+     {
+      "en": "Her smile looked a bit plastic.",
+      "vi": "Nụ cười của cô ấy trông hơi giả."
+     },
+     {
+      "en": "I don't like plastic pop music.",
+      "vi": "Tôi không thích nhạc pop thiếu chân thật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "plastics"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "plastic waste",
+    "vi": "rác thải nhựa"
+   },
+   {
+    "en": "single-use plastic",
+    "vi": "nhựa dùng một lần"
+   },
+   {
+    "en": "made of plastic",
+    "vi": "làm bằng nhựa"
+   },
+   {
+    "en": "plastic surgery",
+    "vi": "phẫu thuật thẩm mỹ"
+   },
+   {
+    "en": "plastic-bag",
+    "vi": "túi ni lông"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ chỉ chất liệu không đếm được; “plastics” chỉ các loại nhựa nói chung.",
+   "Thẻ tín dụng đôi khi được gọi thân mật là “plastic”: Do you take plastic?"
+  ],
+  "related": [
+   "plastic-bag",
+   "material",
+   "recycle",
+   "nylon",
+   "foam"
+  ]
+ },
+ "porcelain": {
+  "ipa": {
+   "uk": "/ˈpɔːsəlɪn/",
+   "us": "/ˈpɔːrsəlɪn/"
+  },
+  "syllables": "por·ce·lain",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: POR-ce-lain; âm cuối “lain” đọc nhẹ /lɪn/, không đọc “lây-n”.",
+   "Chữ “c” đọc /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sứ, đồ sứ",
+    "definition": "Gốm trắng, mỏng, cứng, nung ở nhiệt độ rất cao.",
+    "examples": [
+     {
+      "en": "This teapot is made of fine porcelain.",
+      "vi": "Ấm trà này làm bằng sứ mịn."
+     },
+     {
+      "en": "Blue and white porcelain is very old in Vietnam.",
+      "vi": "Sứ men lam ở Việt Nam có từ rất lâu."
+     },
+     {
+      "en": "Be careful, porcelain breaks easily.",
+      "vi": "Cẩn thận, đồ sứ dễ vỡ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "porcelain cup",
+    "vi": "chén sứ"
+   },
+   {
+    "en": "blue and white porcelain",
+    "vi": "sứ men lam (hoa lam)"
+   },
+   {
+    "en": "fine porcelain",
+    "vi": "sứ cao cấp"
+   },
+   {
+    "en": "porcelain doll",
+    "vi": "búp bê sứ"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được khi chỉ chất liệu; có thể dùng “a piece of porcelain”.",
+   "Người Anh cũng gọi đồ sứ là “china”."
+  ],
+  "synonyms": [
+   "china"
+  ],
+  "related": [
+   "ceramic",
+   "pottery",
+   "clay",
+   "vase",
+   "china"
+  ]
+ },
+ "pony": {
+  "ipa": {
+   "uk": "/ˈpəʊni/",
+   "us": "/ˈpoʊni/"
+  },
+  "syllables": "po·ny",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: PO-ny; nguyên âm đôi /əʊ/ như “âu”, không đọc “pô-ni”.",
+   "Âm cuối /i/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngựa lùn, ngựa pony",
+    "definition": "Giống ngựa nhỏ, thường cho trẻ em cưỡi.",
+    "examples": [
+     {
+      "en": "The kids rode a pony at the farm.",
+      "vi": "Bọn trẻ cưỡi ngựa lùn ở trang trại."
+     },
+     {
+      "en": "A pony is smaller than a horse.",
+      "vi": "Ngựa pony nhỏ hơn ngựa thường."
+     },
+     {
+      "en": "The pony has a long, thick mane.",
+      "vi": "Con ngựa lùn có bờm dài và dày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ponies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ride a pony",
+    "vi": "cưỡi ngựa lùn"
+   },
+   {
+    "en": "pony ride",
+    "vi": "lượt cưỡi ngựa lùn"
+   },
+   {
+    "en": "ponytail",
+    "vi": "tóc đuôi ngựa",
+    "example": "She wears her hair in a ponytail."
+   }
+  ],
+  "usage_notes": [
+   "Ngựa con là “foal”, không phải “pony”; pony là giống ngựa nhỏ đã trưởng thành.",
+   "Số nhiều đổi “y” thành “ies”: ponies."
+  ],
+  "confusables": [
+   {
+    "word": "foal",
+    "note": "ngựa con (non)."
+   },
+   {
+    "word": "horse",
+    "note": "ngựa nói chung."
+   }
+  ],
+  "related": [
+   "horse",
+   "foal",
+   "mule",
+   "trot",
+   "saddle"
+  ]
+ },
+ "piglet": {
+  "ipa": {
+   "uk": "/ˈpɪɡlət/",
+   "us": "/ˈpɪɡlət/"
+  },
+  "syllables": "pig·let",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: PIG-let; âm sau nhẹ /lət/.",
+   "Âm /ɡ/ và /l/ đọc liền, không chèn “ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lợn con, heo con",
+    "definition": "Con lợn còn nhỏ.",
+    "examples": [
+     {
+      "en": "The mother pig has ten piglets.",
+      "vi": "Lợn mẹ có mười con lợn con."
+     },
+     {
+      "en": "The piglets are sleeping in the straw.",
+      "vi": "Đàn heo con đang ngủ trên rơm."
+     },
+     {
+      "en": "We bought two piglets at the market.",
+      "vi": "Chúng tôi mua hai con lợn giống ở chợ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "piglets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "litter of piglets",
+    "vi": "một lứa lợn con"
+   },
+   {
+    "en": "baby pig",
+    "vi": "lợn con"
+   },
+   {
+    "en": "sow and piglets",
+    "vi": "lợn nái và đàn con"
+   }
+  ],
+  "usage_notes": [
+   "Đuôi “-let” mang nghĩa nhỏ: piglet, booklet, droplet.",
+   "Piglet cũng là tên chú lợn nhỏ trong truyện Winnie-the-Pooh."
+  ],
+  "related": [
+   "pig",
+   "sow",
+   "farm",
+   "lamb",
+   "duckling"
+  ]
+ },
+ "paw": {
+  "ipa": {
+   "uk": "/pɔː/",
+   "us": "/pɑː/"
+  },
+  "syllables": "paw",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Giọng Anh /pɔː/ như “po” dài; giọng Mỹ thường /pɑː/ như “pa”.",
+   "Chữ “w” không đọc thành âm riêng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bàn chân (chó, mèo)",
+    "definition": "Bàn chân có móng và đệm thịt của thú như chó, mèo, gấu.",
+    "examples": [
+     {
+      "en": "The dog left muddy paw prints on the floor.",
+      "vi": "Con chó để lại dấu chân bùn trên sàn."
+     },
+     {
+      "en": "My cat licks her paws after eating.",
+      "vi": "Con mèo nhà tôi liếm chân sau khi ăn."
+     },
+     {
+      "en": "The puppy hurt its front paw.",
+      "vi": "Chú cún bị đau chân trước."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cào, vờn bằng chân",
+    "definition": "Dùng chân cào hoặc chạm vào vật gì.",
+    "examples": [
+     {
+      "en": "The dog pawed at the door to go out.",
+      "vi": "Con chó cào cửa đòi ra ngoài."
+     },
+     {
+      "en": "The kitten pawed at the ball of wool.",
+      "vi": "Mèo con vờn cuộn len."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "paws"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "pawed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "paw print",
+    "vi": "dấu chân thú"
+   },
+   {
+    "en": "front paw",
+    "vi": "chân trước"
+   },
+   {
+    "en": "paw at",
+    "vi": "cào vào"
+   },
+   {
+    "en": "give a paw",
+    "vi": "đưa chân (lệnh cho chó)"
+   }
+  ],
+  "usage_notes": [
+   "“Paw” dùng cho thú có móng vuốt; ngựa, bò có móng guốc gọi là “hoof”.",
+   "Dùng cho người là cách nói đùa: Keep your paws off my food!"
+  ],
+  "confusables": [
+   {
+    "word": "hoof",
+    "note": "móng guốc (ngựa, bò)."
+   },
+   {
+    "word": "claw",
+    "note": "móng vuốt."
+   }
+  ],
+  "related": [
+   "claw",
+   "hoof",
+   "dog",
+   "cat",
+   "whiskers"
+  ]
+ },
+ "parakeet": {
+  "ipa": {
+   "uk": "/ˈpærəkiːt/",
+   "us": "/ˈpærəkiːt/"
+  },
+  "syllables": "par·a·keet",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: PA-ra-keet; âm giữa đọc yếu /ə/.",
+   "Âm cuối /kiːt/ có /iː/ dài và /t/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vẹt đuôi dài (vẹt yến phụng)",
+    "definition": "Loài vẹt nhỏ, lông nhiều màu, đuôi dài, hay nuôi trong lồng.",
+    "examples": [
+     {
+      "en": "Our parakeet can say \"hello\".",
+      "vi": "Con vẹt nhà tôi biết nói \"hello\"."
+     },
+     {
+      "en": "Grandpa keeps two green parakeets.",
+      "vi": "Ông tôi nuôi hai con vẹt đuôi dài màu xanh."
+     },
+     {
+      "en": "The parakeet sings every morning.",
+      "vi": "Sáng nào con vẹt cũng hót."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "parakeets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pet parakeet",
+    "vi": "vẹt cảnh"
+   },
+   {
+    "en": "parakeet cage",
+    "vi": "lồng vẹt",
+    "example": "The parakeet cage hangs by the window."
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh loài vẹt nhỏ nuôi trong nhà thường gọi là \"budgie\" (budgerigar)."
+  ],
+  "confusables": [
+   {
+    "word": "parrot",
+    "note": "con vẹt nói chung, thường to hơn."
+   }
+  ],
+  "synonyms": [
+   "budgie"
+  ],
+  "related": [
+   "parrot",
+   "bird",
+   "cage",
+   "pet"
+  ]
+ },
+ "poodle": {
+  "ipa": {
+   "uk": "/ˈpuːdl/",
+   "us": "/ˈpuːdl/"
+  },
+  "syllables": "poo·dle",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm /uː/ dài: POO-dl; âm sau chỉ còn /dl/, không đọc \"pu-đồ\".",
+   "Đừng nhầm với \"puddle\" /ˈpʌdl/ (vũng nước)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chó poodle",
+    "definition": "Giống chó lông xoăn dày, thông minh, có nhiều cỡ từ nhỏ đến lớn.",
+    "examples": [
+     {
+      "en": "She walks her white poodle every evening.",
+      "vi": "Tối nào cô ấy cũng dắt chú poodle trắng đi dạo."
+     },
+     {
+      "en": "Poodles are clever and easy to train.",
+      "vi": "Chó poodle thông minh và dễ huấn luyện."
+     },
+     {
+      "en": "My aunt's poodle has very curly fur.",
+      "vi": "Con poodle của dì tôi có bộ lông rất xoăn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "poodles"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "toy poodle",
+    "vi": "poodle tí hon",
+    "example": "A toy poodle is good for a small flat."
+   },
+   {
+    "en": "miniature poodle",
+    "vi": "poodle cỡ nhỏ"
+   }
+  ],
+  "usage_notes": [
+   "Ở Việt Nam chó poodle tí hon hay được gọi là \"chó Phốc\" hoặc \"poodle tiny\"."
+  ],
+  "confusables": [
+   {
+    "word": "puddle",
+    "note": "vũng nước: phát âm /ˈpʌdl/."
+   }
+  ],
+  "related": [
+   "dog",
+   "bulldog",
+   "puppy",
+   "pet"
+  ]
+ },
+ "purr": {
+  "ipa": {
+   "uk": "/pɜː(r)/",
+   "us": "/pɜːr/"
+  },
+  "syllables": "purr",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc giống \"per\" /pɜː/: miệng tròn nhẹ, kéo dài; giọng Mỹ cuộn lưỡi /r/.",
+   "Không đọc \"pua\" hay \"pơ-rơ\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "kêu gừ gừ (mèo)",
+    "definition": "Mèo phát ra tiếng rù rù nhỏ trong họng khi thấy dễ chịu.",
+    "examples": [
+     {
+      "en": "The cat purrs when I stroke it.",
+      "vi": "Con mèo kêu gừ gừ khi tôi vuốt ve nó."
+     },
+     {
+      "en": "My kitten purred on my lap.",
+      "vi": "Mèo con nằm trên đùi tôi kêu gừ gừ."
+     },
+     {
+      "en": "Cats often purr when they are happy.",
+      "vi": "Mèo thường kêu gừ gừ khi vui."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng gừ gừ; tiếng rì rì (máy)",
+    "definition": "Âm thanh rù rù đều, của mèo hoặc động cơ chạy êm.",
+    "examples": [
+     {
+      "en": "I love the soft purr of my cat.",
+      "vi": "Tôi thích tiếng gừ gừ khe khẽ của con mèo."
+     },
+     {
+      "en": "The new car engine has a quiet purr.",
+      "vi": "Động cơ xe mới kêu rì rì rất êm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "purred"
+   },
+   {
+    "label": "V-ing",
+    "form": "purring"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "purrs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "purr loudly",
+    "vi": "gừ gừ to",
+    "example": "The cat purred loudly by the fire."
+   },
+   {
+    "en": "purr with pleasure",
+    "vi": "gừ gừ vì thích thú"
+   },
+   {
+    "en": "the purr of an engine",
+    "vi": "tiếng rì rì của động cơ"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng kêu \"meo meo\" là \"meow\"; \"purr\" là tiếng rù rù trong họng."
+  ],
+  "confusables": [
+   {
+    "word": "meow",
+    "note": "tiếng kêu meo meo của mèo."
+   },
+   {
+    "word": "hiss",
+    "note": "tiếng xì của mèo khi tức giận."
+   }
+  ],
+  "related": [
+   "cat",
+   "meow",
+   "hiss",
+   "stroke"
+  ]
+ },
+ "pet-food": {
+  "ipa": {
+   "uk": "/ˈpet fuːd/",
+   "us": "/ˈpet fuːd/"
+  },
+  "syllables": "pet food",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở \"PET\"; /t/ cuối \"pet\" gần như nuốt vào /f/.",
+   "\"food\" có /uː/ dài: FUUD."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thức ăn cho thú cưng",
+    "definition": "Đồ ăn làm sẵn cho chó, mèo, cá, chim nuôi trong nhà.",
+    "examples": [
+     {
+      "en": "This shop sells pet food and toys.",
+      "vi": "Cửa hàng này bán thức ăn và đồ chơi cho thú cưng."
+     },
+     {
+      "en": "Pet food is getting more expensive.",
+      "vi": "Thức ăn cho thú cưng ngày càng đắt."
+     },
+     {
+      "en": "Keep the pet food in a dry place.",
+      "vi": "Cất thức ăn cho thú cưng ở chỗ khô ráo."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dry pet food",
+    "vi": "thức ăn hạt khô"
+   },
+   {
+    "en": "wet pet food",
+    "vi": "pate, thức ăn ướt"
+   },
+   {
+    "en": "pet food shop",
+    "vi": "cửa hàng đồ thú cưng",
+    "example": "There's a pet food shop near my house."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: some pet food, không nói \"a pet food\".",
+   "Cụ thể hơn: dog food, cat food, fish food."
+  ],
+  "related": [
+   "pet",
+   "dog bowl",
+   "cat",
+   "dog"
+  ]
+ },
+ "pillowcase": {
+  "ipa": {
+   "uk": "/ˈpɪləʊkeɪs/",
+   "us": "/ˈpɪloʊkeɪs/"
+  },
+  "syllables": "pil·low·case",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: PI-lâu-keis.",
+   "\"pillow\" có /ɪ/ ngắn, không đọc \"pi-lô\" kéo dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vỏ gối, áo gối",
+    "definition": "Túi vải bọc bên ngoài chiếc gối, có thể tháo ra giặt.",
+    "examples": [
+     {
+      "en": "I bought new pillowcases with cartoon pictures.",
+      "vi": "Tôi mua vỏ gối mới có hình hoạt hình."
+     },
+     {
+      "en": "Wash your pillowcase once a week.",
+      "vi": "Giặt vỏ gối mỗi tuần một lần."
+     },
+     {
+      "en": "Silk pillowcases are good for your hair.",
+      "vi": "Vỏ gối lụa tốt cho tóc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pillowcases"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "change the pillowcases",
+    "vi": "thay vỏ gối"
+   },
+   {
+    "en": "silk pillowcase",
+    "vi": "vỏ gối lụa"
+   },
+   {
+    "en": "cotton pillowcase",
+    "vi": "vỏ gối cotton"
+   }
+  ],
+  "usage_notes": [
+   "Cũng gọi là \"pillow slip\"; viết liền \"pillowcase\"."
+  ],
+  "synonyms": [
+   "pillow slip"
+  ],
+  "related": [
+   "pillow",
+   "sheet",
+   "blanket",
+   "bed"
+  ]
+ },
+ "polish": {
+  "ipa": {
+   "uk": "/ˈpɒlɪʃ/",
+   "us": "/ˈpɑːlɪʃ/"
+  },
+  "syllables": "pol·ish",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: PO-lish; âm /ɒ/ ngắn.",
+   "Viết hoa \"Polish\" (người/tiếng Ba Lan) đọc khác: /ˈpəʊlɪʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đánh bóng",
+    "definition": "Chà lên bề mặt cho sáng bóng.",
+    "examples": [
+     {
+      "en": "Dad polishes his shoes every Monday.",
+      "vi": "Thứ Hai nào bố cũng đánh giày."
+     },
+     {
+      "en": "She polished the silver spoons.",
+      "vi": "Bà ấy đánh bóng những chiếc thìa bạc."
+     },
+     {
+      "en": "Polish the table with a soft cloth.",
+      "vi": "Đánh bóng bàn bằng khăn mềm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "xi, chất đánh bóng; sơn móng",
+    "definition": "Chất bôi để làm bóng giày, đồ gỗ; nước sơn móng tay.",
+    "examples": [
+     {
+      "en": "I need some black shoe polish.",
+      "vi": "Tôi cần xi đánh giày màu đen."
+     },
+     {
+      "en": "She wears red nail polish.",
+      "vi": "Cô ấy sơn móng tay màu đỏ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "trau chuốt, hoàn thiện",
+    "definition": "Làm cho bài viết, kỹ năng tốt hơn, hoàn chỉnh hơn.",
+    "pattern": "polish up + skill",
+    "examples": [
+     {
+      "en": "I need to polish my English before the interview.",
+      "vi": "Tôi cần trau dồi tiếng Anh trước buổi phỏng vấn."
+     },
+     {
+      "en": "Polish your essay before you hand it in.",
+      "vi": "Chỉnh sửa bài luận cho hoàn chỉnh trước khi nộp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "polished"
+   },
+   {
+    "label": "V-ing",
+    "form": "polishing"
+   },
+   {
+    "label": "Tính từ",
+    "form": "polished"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "shoe polish",
+    "vi": "xi đánh giày"
+   },
+   {
+    "en": "nail polish",
+    "vi": "sơn móng tay"
+   },
+   {
+    "en": "polish up",
+    "vi": "trau dồi lại",
+    "example": "I'm polishing up my French."
+   },
+   {
+    "en": "furniture polish",
+    "vi": "chất đánh bóng đồ gỗ"
+   }
+  ],
+  "usage_notes": [
+   "Tính từ \"polished\" còn có nghĩa chuyên nghiệp, trau chuốt: a polished performance."
+  ],
+  "confusables": [
+   {
+    "word": "Polish",
+    "note": "thuộc Ba Lan, đọc /ˈpəʊlɪʃ/."
+   },
+   {
+    "word": "publish",
+    "note": "xuất bản."
+   }
+  ],
+  "synonyms": [
+   "shine",
+   "buff"
+  ],
+  "related": [
+   "shine",
+   "shoe",
+   "clean",
+   "wax"
+  ]
+ },
+ "put-away": {
+  "ipa": {
+   "uk": "/ˌpʊt əˈweɪ/",
+   "us": "/ˌpʊt əˈweɪ/"
+  },
+  "syllables": "put a·way",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nối /t/ của \"put\" sang \"away\": PU-tə-WAY; giọng Mỹ /t/ thành gần /d/.",
+   "Trọng âm ở \"WAY\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "cất đi, cất vào chỗ cũ",
+    "definition": "Để đồ vật vào nơi vẫn cất sau khi dùng xong.",
+    "pattern": "put + sth + away · put away + sth",
+    "examples": [
+     {
+      "en": "Put away your toys before dinner.",
+      "vi": "Cất đồ chơi đi trước bữa tối nhé."
+     },
+     {
+      "en": "I put the dishes away after drying them.",
+      "vi": "Tôi cất bát đĩa sau khi lau khô."
+     },
+     {
+      "en": "Where should I put this away?",
+      "vi": "Tôi cất cái này ở đâu?"
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "để dành (tiền)",
+    "definition": "Tiết kiệm tiền cho sau này.",
+    "examples": [
+     {
+      "en": "She puts away a little money every month.",
+      "vi": "Tháng nào cô ấy cũng để dành một ít tiền."
+     },
+     {
+      "en": "We put away money for our holiday.",
+      "vi": "Chúng tôi để dành tiền đi du lịch."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "tống giam",
+    "definition": "(Văn nói) cho ai vào tù.",
+    "examples": [
+     {
+      "en": "The thief was put away for five years.",
+      "vi": "Tên trộm bị tống giam năm năm."
+     },
+     {
+      "en": "They put him away for a long time.",
+      "vi": "Họ bỏ tù hắn ta một thời gian dài."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "put away"
+   },
+   {
+    "label": "V-ing",
+    "form": "putting away"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put away the dishes",
+    "vi": "cất bát đĩa"
+   },
+   {
+    "en": "put away your phone",
+    "vi": "cất điện thoại đi",
+    "example": "Put away your phone in class."
+   },
+   {
+    "en": "put away the groceries",
+    "vi": "cất đồ đi chợ về"
+   }
+  ],
+  "usage_notes": [
+   "Với đại từ, đặt giữa: put it away, không nói \"put away it\".",
+   "\"Put away\" (cất đi) khác \"throw away\" (vứt đi)."
+  ],
+  "confusables": [
+   {
+    "word": "throw away",
+    "note": "vứt bỏ."
+   },
+   {
+    "word": "put off",
+    "note": "hoãn lại."
+   }
+  ],
+  "synonyms": [
+   "tidy away",
+   "store"
+  ],
+  "related": [
+   "tidy",
+   "declutter",
+   "unpack the groceries"
+  ]
+ },
+ "plunger": {
+  "ipa": {
+   "uk": "/ˈplʌndʒə/",
+   "us": "/ˈplʌndʒər/"
+  },
+  "syllables": "plung·er",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"g\" đọc /dʒ/: PLĂN-jə; âm /ʌ/ như \"ă\".",
+   "Cụm /pl/ đầu đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái thụt bồn cầu, dụng cụ thông tắc",
+    "definition": "Dụng cụ có đầu cao su hình chén gắn cán gỗ, ấn mạnh để thông chỗ tắc.",
+    "examples": [
+     {
+      "en": "The toilet is blocked. Where's the plunger?",
+      "vi": "Bồn cầu bị tắc rồi. Cái thụt đâu?"
+     },
+     {
+      "en": "Dad used a plunger to unblock the sink.",
+      "vi": "Bố dùng cái thụt để thông bồn rửa."
+     },
+     {
+      "en": "Every bathroom should have a plunger.",
+      "vi": "Nhà tắm nào cũng nên có cái thụt bồn cầu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "plungers"
+   },
+   {
+    "label": "Động từ",
+    "form": "plunge"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "toilet plunger",
+    "vi": "cái thụt bồn cầu"
+   },
+   {
+    "en": "use a plunger",
+    "vi": "dùng cái thụt"
+   }
+  ],
+  "usage_notes": [
+   "Từ động từ \"plunge\" (lao, nhúng mạnh). \"Plunger\" cũng là pít-tông của ống tiêm, bình pha cà phê kiểu Pháp."
+  ],
+  "related": [
+   "unblock the sink",
+   "toilet",
+   "sink",
+   "toilet brush"
+  ]
+ },
+ "put-up-a-shelf": {
+  "ipa": {
+   "uk": "/ˌpʊt ʌp ə ˈʃelf/",
+   "us": "/ˌpʊt ʌp ə ˈʃelf/"
+  },
+  "syllables": "put up a shelf",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nối liền cả cụm: PU-tă-pə-SHELF; giọng Mỹ /t/ đọc gần /d/.",
+   "\"shelf\" kết thúc /lf/, nhớ thổi hơi ở /f/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "lắp kệ, đóng giá lên tường",
+    "definition": "Gắn một tấm kệ lên tường bằng ốc vít hoặc giá đỡ.",
+    "examples": [
+     {
+      "en": "Dad put up a shelf for my books.",
+      "vi": "Bố đã lắp một cái kệ cho sách của tôi."
+     },
+     {
+      "en": "I need a drill to put up a shelf.",
+      "vi": "Tôi cần máy khoan để lắp kệ."
+     },
+     {
+      "en": "Let's put up a shelf above the desk.",
+      "vi": "Lắp một cái kệ phía trên bàn học đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "put up a shelf"
+   },
+   {
+    "label": "V-ing",
+    "form": "putting up a shelf"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wall shelf",
+    "vi": "kệ treo tường"
+   },
+   {
+    "en": "put up shelves",
+    "vi": "lắp kệ"
+   },
+   {
+    "en": "use a drill",
+    "vi": "dùng máy khoan"
+   }
+  ],
+  "usage_notes": [
+   "\"Put up\" = dựng lên, treo lên (put up a tent, put up a poster). Quá khứ vẫn là \"put\"."
+  ],
+  "related": [
+   "shelf",
+   "handyman",
+   "drill",
+   "hang a picture"
+  ]
+ },
+ "planet": {
+  "ipa": {
+   "uk": "/ˈplænɪt/",
+   "us": "/ˈplænɪt/"
+  },
+  "syllables": "plan·et",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: PLAN-it; âm /æ/ mở rộng miệng.",
+   "Âm sau /nɪt/ đọc nhẹ, không đọc \"pla-nét\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hành tinh",
+    "definition": "Thiên thể lớn quay quanh một ngôi sao, như Trái Đất quay quanh Mặt Trời.",
+    "examples": [
+     {
+      "en": "Earth is the third planet from the Sun.",
+      "vi": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời."
+     },
+     {
+      "en": "Mars is called the red planet.",
+      "vi": "Sao Hỏa được gọi là hành tinh đỏ."
+     },
+     {
+      "en": "Which planet has rings?",
+      "vi": "Hành tinh nào có vành đai?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "Trái Đất (the planet)",
+    "definition": "Trái Đất, nhất là khi nói về môi trường.",
+    "pattern": "the planet",
+    "examples": [
+     {
+      "en": "We must protect the planet.",
+      "vi": "Chúng ta phải bảo vệ Trái Đất."
+     },
+     {
+      "en": "Plastic is harming the planet.",
+      "vi": "Nhựa đang gây hại cho hành tinh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "planets"
+   },
+   {
+    "label": "Tính từ",
+    "form": "planetary",
+    "ipa": "/ˈplænətri/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "save the planet",
+    "vi": "cứu lấy Trái Đất",
+    "example": "Recycling helps save the planet."
+   },
+   {
+    "en": "the red planet",
+    "vi": "hành tinh đỏ (sao Hỏa)"
+   },
+   {
+    "en": "dwarf planet",
+    "vi": "hành tinh lùn",
+    "example": "Pluto is now a dwarf planet."
+   },
+   {
+    "en": "planet Earth",
+    "vi": "hành tinh Trái Đất"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "what planet are you on?",
+    "vi": "bạn ở trên trời à? (ý chê ai không thực tế)",
+    "example": "You think it's cheap? What planet are you on?"
+   }
+  ],
+  "usage_notes": [
+   "Tên hành tinh viết hoa: Mars, Venus. \"Earth\" có thể dùng có hoặc không có \"the\"."
+  ],
+  "confusables": [
+   {
+    "word": "plant",
+    "note": "cây: không có âm /ɪ/ ở giữa."
+   },
+   {
+    "word": "star",
+    "note": "ngôi sao, tự phát sáng."
+   }
+  ],
+  "related": [
+   "solar system",
+   "orbit",
+   "star",
+   "Earth"
+  ]
+ },
+ "plywood": {
+  "ipa": {
+   "uk": "/ˈplaɪwʊd/",
+   "us": "/ˈplaɪwʊd/"
+  },
+  "syllables": "ply·wood",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: PLY-wood; \"ply\" đọc /plaɪ/.",
+   "\"wood\" có âm /ʊ/ ngắn, không kéo dài thành \"wuud\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gỗ ván ép",
+    "definition": "Tấm gỗ làm từ nhiều lớp gỗ mỏng dán chồng lên nhau.",
+    "examples": [
+     {
+      "en": "The cupboard is made of plywood.",
+      "vi": "Tủ bếp được làm bằng gỗ ván ép."
+     },
+     {
+      "en": "They covered the broken window with plywood.",
+      "vi": "Họ che cửa sổ vỡ bằng tấm ván ép."
+     },
+     {
+      "en": "Plywood is cheaper than solid wood.",
+      "vi": "Ván ép rẻ hơn gỗ tự nhiên."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a sheet of plywood",
+    "vi": "một tấm ván ép"
+   },
+   {
+    "en": "marine plywood",
+    "vi": "ván ép chịu nước"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được; đếm bằng \"a sheet/piece of plywood\"."
+  ],
+  "related": [
+   "wood",
+   "timber",
+   "MDF",
+   "varnish"
+  ]
+ },
+ "peeling-paint": {
+  "ipa": {
+   "uk": "/ˌpiːlɪŋ ˈpeɪnt/",
+   "us": "/ˌpiːlɪŋ ˈpeɪnt/"
+  },
+  "syllables": "peel·ing paint",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"peeling\" có /iː/ dài; \"paint\" có /eɪ/ như \"ây\".",
+   "Âm /t/ cuối \"paint\" nhẹ nhưng có."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sơn bị bong tróc",
+    "definition": "Lớp sơn cũ đang tróc, bong ra khỏi tường hoặc đồ vật.",
+    "examples": [
+     {
+      "en": "The old house has peeling paint everywhere.",
+      "vi": "Ngôi nhà cũ chỗ nào cũng bong tróc sơn."
+     },
+     {
+      "en": "Damp walls often have peeling paint.",
+      "vi": "Tường ẩm thường bị bong sơn."
+     },
+     {
+      "en": "Scrape off the peeling paint first.",
+      "vi": "Cạo bỏ lớp sơn bong tróc trước đã."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Dùng động từ: The paint is peeling (off the wall).",
+   "Không đếm được: \"some peeling paint\"."
+  ],
+  "related": [
+   "peel",
+   "paint the wall",
+   "damp",
+   "sand down"
+  ]
+ },
+ "paint-the-wall": {
+  "ipa": {
+   "uk": "/ˌpeɪnt ðə ˈwɔːl/",
+   "us": "/ˌpeɪnt ðə ˈwɔːl/"
+  },
+  "syllables": "paint the wall",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"wall\" có /ɔː/ dài và /l/ tối cuối; đừng đọc \"woan\".",
+   "\"paint\" có /eɪ/; âm /t/ nối nhẹ sang \"the\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "sơn tường",
+    "definition": "Quét sơn lên bức tường.",
+    "examples": [
+     {
+      "en": "We painted the wall light blue before Tet.",
+      "vi": "Chúng tôi sơn tường màu xanh nhạt trước Tết."
+     },
+     {
+      "en": "Cover the floor before you paint the wall.",
+      "vi": "Che sàn lại trước khi sơn tường."
+     },
+     {
+      "en": "It took two days to paint the walls.",
+      "vi": "Mất hai ngày để sơn xong các bức tường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "painted the wall"
+   },
+   {
+    "label": "V-ing",
+    "form": "painting the wall"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a coat of paint",
+    "vi": "một lớp sơn",
+    "example": "The wall needs another coat of paint."
+   },
+   {
+    "en": "paint roller",
+    "vi": "con lăn sơn"
+   },
+   {
+    "en": "wet paint",
+    "vi": "sơn còn ướt"
+   }
+  ],
+  "usage_notes": [
+   "Sơn màu gì: paint the wall + màu (paint the wall white).",
+   "Thuê người sơn: have/get the walls painted."
+  ],
+  "related": [
+   "paint",
+   "paintbrush",
+   "masking tape",
+   "peeling paint"
+  ]
+ },
+ "patch-the-wall": {
+  "ipa": {
+   "uk": "/ˌpætʃ ðə ˈwɔːl/",
+   "us": "/ˌpætʃ ðə ˈwɔːl/"
+  },
+  "syllables": "patch the wall",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"patch\" đọc /pætʃ/ với /æ/ mở và /tʃ/ cuối như \"ch\".",
+   "\"wall\" có /ɔː/ dài và /l/ tối."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "trám tường",
+    "definition": "Lấp, vá những chỗ lỗ, vết nứt nhỏ trên tường.",
+    "examples": [
+     {
+      "en": "Patch the wall before you paint it.",
+      "vi": "Trám tường trước khi sơn."
+     },
+     {
+      "en": "He patched the wall where the nails were.",
+      "vi": "Anh ấy trám những chỗ đóng đinh trên tường."
+     },
+     {
+      "en": "We used putty to patch the wall.",
+      "vi": "Chúng tôi dùng bột trét để trám tường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "patched the wall"
+   },
+   {
+    "label": "V-ing",
+    "form": "patching the wall"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "patch up",
+    "vi": "vá víu, sửa tạm",
+    "example": "They patched up the hole in the wall."
+   },
+   {
+    "en": "wall putty",
+    "vi": "bột trét tường"
+   }
+  ],
+  "usage_notes": [
+   "\"Patch\" là vá một chỗ nhỏ; trát lại cả mảng tường là \"plaster the wall\"."
+  ],
+  "confusables": [
+   {
+    "word": "plaster the wall",
+    "note": "trát cả bức tường bằng vữa."
+   }
+  ],
+  "related": [
+   "crack",
+   "putty",
+   "plaster the wall",
+   "paint the wall"
+  ]
+ },
+ "pour-concrete": {
+  "ipa": {
+   "uk": "/ˌpɔː ˈkɒŋkriːt/",
+   "us": "/ˌpɔːr ˈkɑːŋkriːt/"
+  },
+  "syllables": "pour con·crete",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"pour\" đọc /pɔː/ giống \"poor\" giọng Anh, không đọc \"pao\".",
+   "\"concrete\": trọng âm ở âm đầu \"CON\"; \"crete\" đọc /kriːt/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đổ bê tông",
+    "definition": "Rót hỗn hợp bê tông lỏng vào khuôn hoặc nền.",
+    "examples": [
+     {
+      "en": "They will pour concrete for the roof tomorrow.",
+      "vi": "Ngày mai họ sẽ đổ bê tông mái."
+     },
+     {
+      "en": "Workers poured concrete into the foundation.",
+      "vi": "Công nhân đổ bê tông vào móng."
+     },
+     {
+      "en": "Don't pour concrete when it's raining hard.",
+      "vi": "Đừng đổ bê tông khi mưa to."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "poured concrete"
+   },
+   {
+    "label": "V-ing",
+    "form": "pouring concrete"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "concrete mixer",
+    "vi": "máy trộn bê tông"
+   },
+   {
+    "en": "reinforced concrete",
+    "vi": "bê tông cốt thép"
+   }
+  ],
+  "usage_notes": [
+   "\"Concrete\" là danh từ không đếm được.",
+   "\"Concrete\" còn là tính từ \"cụ thể\": a concrete example."
+  ],
+  "related": [
+   "concrete",
+   "cement",
+   "mix cement",
+   "steel bar",
+   "foundation"
+  ]
+ },
+ "plaster-the-wall": {
+  "ipa": {
+   "uk": "/ˌplɑːstə ðə ˈwɔːl/",
+   "us": "/ˌplæstər ðə ˈwɔːl/"
+  },
+  "syllables": "plas·ter the wall",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"plaster\": giọng Anh /ɑː/ dài, giọng Mỹ /æ/; trọng âm ở \"PLAS\".",
+   "Cụm /pl/ đầu đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "trát tường",
+    "definition": "Phủ một lớp vữa mịn lên tường gạch cho phẳng trước khi sơn.",
+    "examples": [
+     {
+      "en": "The workers plastered the walls after laying bricks.",
+      "vi": "Thợ trát tường sau khi xây gạch."
+     },
+     {
+      "en": "Wait for the plaster to dry before painting.",
+      "vi": "Chờ vữa trát khô rồi mới sơn."
+     },
+     {
+      "en": "We need to plaster the wall in the bathroom.",
+      "vi": "Chúng ta cần trát lại tường nhà tắm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "plastered the wall"
+   },
+   {
+    "label": "V-ing",
+    "form": "plastering the wall"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "plasterer"
+   }
+  ],
+  "usage_notes": [
+   "\"Plaster\" còn là danh từ \"vữa trát\" và (Anh) \"băng dán vết thương\".",
+   "Người làm việc này là \"plasterer\" (thợ trát)."
+  ],
+  "confusables": [
+   {
+    "word": "patch the wall",
+    "note": "trám vá một chỗ nhỏ trên tường."
+   }
+  ],
+  "related": [
+   "plaster",
+   "mortar",
+   "trowel",
+   "paint the wall"
+  ]
+ },
+ "port-of-loading": {
+  "ipa": {
+   "uk": "/ˌpɔːt əv ˈləʊdɪŋ/",
+   "us": "/ˌpɔːrt əv ˈloʊdɪŋ/"
+  },
+  "syllables": "port of load·ing",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"of\" đọc nhẹ /əv/; \"loading\" có /əʊ/ và trọng âm ở \"LOAD\".",
+   "Nối \"port of\" thành \"por-təv\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cảng xếp hàng, cảng đi",
+    "definition": "Cảng nơi hàng được xếp lên tàu, ghi trên vận đơn.",
+    "examples": [
+     {
+      "en": "The port of loading is Cat Lai, Ho Chi Minh City.",
+      "vi": "Cảng xếp hàng là Cát Lái, TP.HCM."
+     },
+     {
+      "en": "Write the port of loading on the invoice.",
+      "vi": "Ghi cảng xếp hàng lên hóa đơn."
+     },
+     {
+      "en": "The port of loading was changed to Hai Phong.",
+      "vi": "Cảng xếp hàng đã đổi sang Hải Phòng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ports of loading"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt trên chứng từ: \"POL\". Số nhiều là \"ports of loading\" (thêm s vào port)."
+  ],
+  "antonyms": [
+   "port of discharge"
+  ],
+  "related": [
+   "bill of lading",
+   "seaport",
+   "shipper"
+  ]
+ },
+ "port-of-discharge": {
+  "ipa": {
+   "uk": "/ˌpɔːt əv ˈdɪstʃɑːdʒ/",
+   "us": "/ˌpɔːrt əv ˈdɪstʃɑːrdʒ/"
+  },
+  "syllables": "port of dis·charge",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"discharge\" danh từ thường nhấn âm đầu: DIS-charge; \"charge\" có /tʃ/ và /dʒ/.",
+   "\"of\" đọc nhẹ /əv/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cảng dỡ hàng, cảng đến",
+    "definition": "Cảng nơi hàng được dỡ khỏi tàu, ghi trên vận đơn.",
+    "examples": [
+     {
+      "en": "The port of discharge is Busan, Korea.",
+      "vi": "Cảng dỡ hàng là Busan, Hàn Quốc."
+     },
+     {
+      "en": "Check the port of discharge on the bill of lading.",
+      "vi": "Kiểm tra cảng dỡ hàng trên vận đơn."
+     },
+     {
+      "en": "The ship reached the port of discharge on time.",
+      "vi": "Tàu đến cảng dỡ hàng đúng hạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ports of discharge"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt: \"POD\". \"Discharge\" ở đây là dỡ hàng, không phải \"xuất viện\" hay \"xả\"."
+  ],
+  "antonyms": [
+   "port of loading"
+  ],
+  "related": [
+   "bill of lading",
+   "consignee",
+   "seaport",
+   "unload"
+  ]
+ },
+ "pallet": {
+  "ipa": {
+   "uk": "/ˈpælət/",
+   "us": "/ˈpælət/"
+  },
+  "syllables": "pal·let",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: PAL-let; âm sau nhẹ /lət/.",
+   "Đọc giống \"palette\" (bảng màu); đừng đọc \"pa-lét\" nhấn cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tấm kê hàng, pallet",
+    "definition": "Tấm kê bằng gỗ hoặc nhựa để xếp hàng lên, dễ nâng bằng xe nâng.",
+    "examples": [
+     {
+      "en": "Stack the boxes on the pallet.",
+      "vi": "Xếp các thùng lên tấm pallet."
+     },
+     {
+      "en": "The forklift moved ten pallets an hour.",
+      "vi": "Xe nâng chuyển mười pallet mỗi giờ."
+     },
+     {
+      "en": "Each pallet holds 40 cartons.",
+      "vi": "Mỗi pallet chứa 40 thùng carton."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pallets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wooden pallet",
+    "vi": "pallet gỗ"
+   },
+   {
+    "en": "plastic pallet",
+    "vi": "pallet nhựa"
+   },
+   {
+    "en": "load a pallet",
+    "vi": "xếp hàng lên pallet"
+   }
+  ],
+  "usage_notes": [
+   "Đồng âm với \"palette\" (bảng pha màu)."
+  ],
+  "confusables": [
+   {
+    "word": "palette",
+    "note": "bảng pha màu của họa sĩ; đọc giống hệt."
+   }
+  ],
+  "related": [
+   "forklift",
+   "shrink wrap",
+   "warehouse",
+   "carton"
+  ]
+ },
+ "pick-and-pack": {
+  "ipa": {
+   "uk": "/ˌpɪk ən ˈpæk/",
+   "us": "/ˌpɪk ən ˈpæk/"
+  },
+  "syllables": "pick and pack",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"and\" đọc lướt thành /ən/: \"pick-ən-pack\".",
+   "Hai từ có âm /ɪ/ và /æ/ khác nhau; đừng đọc giống nhau."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lấy hàng và đóng gói",
+    "definition": "Quy trình trong kho: lấy từng mặt hàng theo đơn rồi đóng gói để giao.",
+    "examples": [
+     {
+      "en": "Our warehouse offers pick and pack services.",
+      "vi": "Kho của chúng tôi có dịch vụ lấy hàng và đóng gói."
+     },
+     {
+      "en": "Pick and pack is busy during sales events.",
+      "vi": "Khâu lấy hàng đóng gói rất bận vào mùa sale."
+     },
+     {
+      "en": "Online shops often outsource pick and pack.",
+      "vi": "Các shop online thường thuê ngoài khâu đóng gói."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pick and pack service",
+    "vi": "dịch vụ lấy hàng đóng gói"
+   },
+   {
+    "en": "pick and pack fee",
+    "vi": "phí lấy hàng đóng gói"
+   }
+  ],
+  "usage_notes": [
+   "Dùng như tính từ trước danh từ thì thường có gạch nối: pick-and-pack service."
+  ],
+  "related": [
+   "fulfilment",
+   "distribution centre",
+   "warehouse",
+   "packing list"
+  ]
+ },
+ "packing-list": {
+  "ipa": {
+   "uk": "/ˈpækɪŋ lɪst/",
+   "us": "/ˈpækɪŋ lɪst/"
+  },
+  "syllables": "pack·ing list",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"packing\" có /æ/ mở; trọng âm ở \"PACK\".",
+   "Âm cuối /st/ của \"list\" phải rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phiếu đóng gói, chi tiết đóng hàng",
+    "definition": "Danh sách chi tiết hàng trong từng kiện: số lượng, trọng lượng, kích thước.",
+    "examples": [
+     {
+      "en": "The packing list shows the weight of each box.",
+      "vi": "Phiếu đóng gói ghi trọng lượng từng thùng."
+     },
+     {
+      "en": "Customs asked for the packing list.",
+      "vi": "Hải quan yêu cầu xuất trình phiếu đóng gói."
+     },
+     {
+      "en": "Attach the packing list to the pallet.",
+      "vi": "Dán phiếu đóng gói lên pallet."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "danh sách đồ cần mang",
+    "definition": "Danh sách đồ cần xếp vào vali khi đi du lịch.",
+    "examples": [
+     {
+      "en": "I made a packing list for the trip to Sa Pa.",
+      "vi": "Tôi lập danh sách đồ cần mang đi Sa Pa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "packing lists"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt trong ngành: \"P/L\". Thường đi kèm commercial invoice khi làm thủ tục hải quan."
+  ],
+  "related": [
+   "commercial invoice",
+   "bill of lading",
+   "carton",
+   "pallet"
+  ]
+ },
+ "payment-terms": {
+  "ipa": {
+   "uk": "/ˈpeɪmənt tɜːmz/",
+   "us": "/ˈpeɪmənt tɝːmz/"
+  },
+  "syllables": "pay·ment terms",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"terms\" có /ɜː/ dài và /mz/ cuối.",
+   "\"payment\": trọng âm ở \"PAY\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "điều khoản thanh toán",
+    "definition": "Các điều kiện về cách thức và thời hạn trả tiền trong hợp đồng.",
+    "examples": [
+     {
+      "en": "Our payment terms are 30 days after delivery.",
+      "vi": "Điều khoản thanh toán của chúng tôi là 30 ngày sau khi giao hàng."
+     },
+     {
+      "en": "Can we discuss the payment terms?",
+      "vi": "Chúng ta bàn về điều khoản thanh toán được không?"
+     },
+     {
+      "en": "The supplier offered better payment terms.",
+      "vi": "Nhà cung cấp đưa ra điều khoản thanh toán tốt hơn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "agree on payment terms",
+    "vi": "thống nhất điều khoản thanh toán"
+   },
+   {
+    "en": "flexible payment terms",
+    "vi": "điều khoản thanh toán linh hoạt"
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều \"terms\". Ví dụ thường gặp: T/T in advance, L/C at sight, net 30."
+  ],
+  "related": [
+   "letter of credit",
+   "purchase order",
+   "quotation",
+   "invoice"
+  ]
+ },
+ "purchase-order": {
+  "ipa": {
+   "uk": "/ˈpɜːtʃəs ˌɔːdə/",
+   "us": "/ˈpɝːtʃəs ˌɔːrdər/"
+  },
+  "syllables": "pur·chase or·der",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"purchase\" đọc /ˈpɜːtʃəs/, âm sau là /tʃəs/, không đọc \"pơ-chây\".",
+   "Trọng âm chính ở \"PUR\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đơn đặt hàng",
+    "definition": "Văn bản người mua gửi người bán, xác nhận mua hàng với số lượng, giá cụ thể.",
+    "examples": [
+     {
+      "en": "We received a purchase order for 5,000 shirts.",
+      "vi": "Chúng tôi nhận được đơn đặt hàng 5.000 áo sơ mi."
+     },
+     {
+      "en": "Please send the purchase order by email.",
+      "vi": "Vui lòng gửi đơn đặt hàng qua email."
+     },
+     {
+      "en": "The purchase order number is on the invoice.",
+      "vi": "Số đơn đặt hàng có trên hóa đơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "purchase orders"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "issue a purchase order",
+    "vi": "phát hành đơn đặt hàng"
+   },
+   {
+    "en": "confirm a purchase order",
+    "vi": "xác nhận đơn đặt hàng"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt: \"PO\": \"Please quote our PO number.\""
+  ],
+  "related": [
+   "quotation",
+   "procurement",
+   "invoice",
+   "supplier"
+  ]
+ },
+ "procurement": {
+  "ipa": {
+   "uk": "/prəˈkjʊəmənt/",
+   "us": "/proʊˈkjʊrmənt/"
+  },
+  "syllables": "pro·cure·ment",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: pro-CURE-ment; \"cure\" đọc /kjʊə/.",
+   "Âm cuối /mənt/ đọc nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thu mua, mua hàng",
+    "definition": "Việc tìm nguồn và mua hàng hóa, dịch vụ cho công ty hoặc tổ chức.",
+    "examples": [
+     {
+      "en": "She works in the procurement department.",
+      "vi": "Cô ấy làm ở phòng thu mua."
+     },
+     {
+      "en": "Procurement of raw materials is our biggest cost.",
+      "vi": "Thu mua nguyên liệu là khoản chi lớn nhất của chúng tôi."
+     },
+     {
+      "en": "Public procurement must be transparent.",
+      "vi": "Mua sắm công phải minh bạch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "procure"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "procurement department",
+    "vi": "phòng thu mua"
+   },
+   {
+    "en": "procurement process",
+    "vi": "quy trình mua hàng"
+   },
+   {
+    "en": "public procurement",
+    "vi": "mua sắm công"
+   }
+  ],
+  "usage_notes": [
+   "Trang trọng hơn \"purchasing\"; hay gặp trong công ty lớn và cơ quan nhà nước.",
+   "Không đếm được."
+  ],
+  "synonyms": [
+   "purchasing",
+   "buying",
+   "sourcing"
+  ],
+  "related": [
+   "purchase order",
+   "supplier",
+   "supply chain",
+   "quotation"
+  ]
+ },
+ "paediatrician": {
+  "ipa": {
+   "uk": "/ˌpiːdiəˈtrɪʃn/",
+   "us": "/ˌpiːdiəˈtrɪʃn/"
+  },
+  "syllables": "pae·di·a·tri·cian",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở \"TRI\": pae-di-a-TRI-cian; \"cian\" đọc /ʃn/.",
+   "Âm đầu \"pae\" đọc /piː/ như \"pi\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bác sĩ nhi khoa",
+    "definition": "Bác sĩ chuyên khám và chữa bệnh cho trẻ em.",
+    "examples": [
+     {
+      "en": "Take the baby to a paediatrician if the fever continues.",
+      "vi": "Đưa bé đi bác sĩ nhi nếu vẫn sốt."
+     },
+     {
+      "en": "Our paediatrician works at the Children's Hospital.",
+      "vi": "Bác sĩ nhi của chúng tôi làm ở Bệnh viện Nhi."
+     },
+     {
+      "en": "The paediatrician checked the baby's weight.",
+      "vi": "Bác sĩ nhi khoa kiểm tra cân nặng của em bé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "paediatricians"
+   },
+   {
+    "label": "Danh từ (ngành)",
+    "form": "paediatrics"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Mỹ viết \"pediatrician\" (không có \"a\")."
+  ],
+  "synonyms": [
+   "children's doctor"
+  ],
+  "related": [
+   "paediatrics",
+   "doctor",
+   "ward",
+   "vaccination"
+  ]
  }
 }

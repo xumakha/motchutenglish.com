@@ -21644,5 +21644,713 @@
    "send-an-email",
    "inbox"
   ]
+ },
+ "approve": {
+  "ipa": {
+   "uk": "/əˈpruːv/",
+   "us": "/əˈpruːv/"
+  },
+  "syllables": "ap·prove",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: ap-PROVE. “prove” đọc /pruːv/ có “u” dài.",
+   "Âm /v/ cuối cắn môi dưới, không đọc thành “p” hay bỏ đi."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "phê duyệt, duyệt",
+    "definition": "Chính thức đồng ý cho một kế hoạch, đề xuất, yêu cầu.",
+    "examples": [
+     {
+      "en": "The manager approved my leave request.",
+      "vi": "Quản lý đã duyệt đơn xin nghỉ của tôi."
+     },
+     {
+      "en": "The plan must be approved by the director.",
+      "vi": "Kế hoạch phải được giám đốc phê duyệt."
+     },
+     {
+      "en": "Has the budget been approved yet?",
+      "vi": "Ngân sách đã được duyệt chưa?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tán thành, đồng tình",
+    "definition": "Cho rằng ai đó hoặc điều gì là tốt, đúng.",
+    "pattern": "approve of + N/V-ing",
+    "examples": [
+     {
+      "en": "My parents don't approve of my boyfriend.",
+      "vi": "Bố mẹ tôi không ưng bạn trai tôi."
+     },
+     {
+      "en": "I don't approve of smoking in restaurants.",
+      "vi": "Tôi không tán thành việc hút thuốc trong nhà hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "approves"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "approved"
+   },
+   {
+    "label": "V-ing",
+    "form": "approving"
+   },
+   {
+    "label": "Danh từ",
+    "form": "approval",
+    "ipa": "/əˈpruːvl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "approve a request",
+    "vi": "duyệt yêu cầu"
+   },
+   {
+    "en": "approve a plan",
+    "vi": "phê duyệt kế hoạch"
+   },
+   {
+    "en": "approve of",
+    "vi": "tán thành"
+   },
+   {
+    "en": "get approval",
+    "vi": "được duyệt",
+    "example": "We need to get approval from the boss."
+   },
+   {
+    "en": "officially approved",
+    "vi": "được phê duyệt chính thức"
+   }
+  ],
+  "usage_notes": [
+   "“Approve + N” là phê duyệt; “approve of + N” là tán thành, đồng ý về mặt quan điểm.",
+   "Danh từ là “approval”, không phải “approvement”."
+  ],
+  "synonyms": [
+   "accept",
+   "authorise",
+   "sign off"
+  ],
+  "antonyms": [
+   "reject",
+   "disapprove"
+  ],
+  "related": [
+   "approval",
+   "permission",
+   "manager",
+   "request"
+  ]
+ },
+ "aluminium": {
+  "ipa": {
+   "uk": "/ˌæləˈmɪniəm/",
+   "us": "/əˈluːmənəm/"
+  },
+  "syllables": "al·u·min·i·um",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Giọng Anh: aluminium, nhấn âm thứ ba al-u-MIN-i-um /ˌæləˈmɪniəm/.",
+   "Giọng Mỹ viết “aluminum”, đọc khác hẳn: a-LU-mi-num /əˈluːmənəm/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhôm",
+    "definition": "Kim loại nhẹ, màu bạc, không gỉ, dùng làm lon, nồi, khung cửa.",
+    "examples": [
+     {
+      "en": "Drink cans are made of aluminium.",
+      "vi": "Lon nước ngọt làm bằng nhôm."
+     },
+     {
+      "en": "We bought aluminium windows for the new house.",
+      "vi": "Chúng tôi mua cửa sổ nhôm cho nhà mới."
+     },
+     {
+      "en": "Aluminium is light but strong.",
+      "vi": "Nhôm nhẹ nhưng chắc."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "aluminium foil",
+    "vi": "giấy bạc, giấy nhôm"
+   },
+   {
+    "en": "aluminium can",
+    "vi": "lon nhôm"
+   },
+   {
+    "en": "aluminium frame",
+    "vi": "khung nhôm"
+   },
+   {
+    "en": "aluminium pot",
+    "vi": "nồi nhôm"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh: aluminium; Anh – Mỹ: aluminum (bớt một chữ i).",
+   "Không đếm được khi chỉ chất liệu."
+  ],
+  "related": [
+   "metal",
+   "foil",
+   "can",
+   "tin",
+   "steel"
+  ]
+ },
+ "air-freshener": {
+  "ipa": {
+   "uk": "/ˈeə ˌfreʃnə/",
+   "us": "/ˈer ˌfreʃnər/"
+  },
+  "syllables": "air fresh·en·er",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"air\" đọc /eə/ giống \"e-ơ\", không đọc \"ai-rơ\".",
+   "\"freshener\" chỉ có hai âm tiết: FRESH-nə."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xịt thơm phòng, nước hoa xịt phòng",
+    "definition": "Chất xịt hoặc sáp tạo mùi thơm và khử mùi trong phòng, xe.",
+    "examples": [
+     {
+      "en": "Spray some air freshener in the bathroom.",
+      "vi": "Xịt chút nước thơm trong nhà tắm."
+     },
+     {
+      "en": "This car air freshener smells of lemon.",
+      "vi": "Sáp thơm ô tô này có mùi chanh."
+     },
+     {
+      "en": "Too much air freshener gives me a headache.",
+      "vi": "Xịt thơm nhiều quá làm tôi đau đầu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "air fresheners"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "spray air freshener",
+    "vi": "xịt thơm phòng"
+   },
+   {
+    "en": "car air freshener",
+    "vi": "sáp thơm ô tô"
+   },
+   {
+    "en": "plug-in air freshener",
+    "vi": "máy khuếch tán tinh dầu cắm điện"
+   }
+  ],
+  "usage_notes": [
+   "Có thể đếm được (từng sản phẩm) hoặc không đếm được (chất xịt)."
+  ],
+  "related": [
+   "smell",
+   "spray",
+   "clean the bathroom",
+   "fresh"
+  ]
+ },
+ "asteroid": {
+  "ipa": {
+   "uk": "/ˈæstərɔɪd/",
+   "us": "/ˈæstərɔɪd/"
+  },
+  "syllables": "as·ter·oid",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: AS-tə-roid; âm cuối /ɔɪd/ như \"oi\".",
+   "Không đọc \"át-tê-rô-ít\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiểu hành tinh",
+    "definition": "Khối đá hoặc kim loại nhỏ quay quanh Mặt Trời.",
+    "examples": [
+     {
+      "en": "An asteroid may have killed the dinosaurs.",
+      "vi": "Có thể một tiểu hành tinh đã giết loài khủng long."
+     },
+     {
+      "en": "Most asteroids are between Mars and Jupiter.",
+      "vi": "Phần lớn tiểu hành tinh nằm giữa sao Hỏa và sao Mộc."
+     },
+     {
+      "en": "The asteroid passed close to Earth.",
+      "vi": "Tiểu hành tinh bay qua gần Trái Đất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "asteroids"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "asteroid belt",
+    "vi": "vành đai tiểu hành tinh"
+   },
+   {
+    "en": "asteroid impact",
+    "vi": "va chạm tiểu hành tinh"
+   },
+   {
+    "en": "near-Earth asteroid",
+    "vi": "tiểu hành tinh gần Trái Đất"
+   }
+  ],
+  "usage_notes": [
+   "Tiểu hành tinh bằng đá; sao chổi (comet) chứa nhiều băng và có đuôi."
+  ],
+  "confusables": [
+   {
+    "word": "comet",
+    "note": "sao chổi, có đuôi sáng."
+   },
+   {
+    "word": "meteor",
+    "note": "sao băng."
+   }
+  ],
+  "related": [
+   "comet",
+   "meteor",
+   "planet",
+   "orbit"
+  ]
+ },
+ "alien": {
+  "ipa": {
+   "uk": "/ˈeɪliən/",
+   "us": "/ˈeɪliən/"
+  },
+  "syllables": "a·li·en",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /ˈeɪliən/: EI-li-ən, ba âm tiết; không đọc \"a-li-en\".",
+   "Trọng âm ở âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người ngoài hành tinh",
+    "definition": "Sinh vật đến từ hành tinh khác (trong truyện, phim).",
+    "examples": [
+     {
+      "en": "Do you believe in aliens?",
+      "vi": "Bạn có tin vào người ngoài hành tinh không?"
+     },
+     {
+      "en": "The film is about aliens attacking Earth.",
+      "vi": "Bộ phim kể về người ngoài hành tinh tấn công Trái Đất."
+     },
+     {
+      "en": "The kids dressed up as green aliens.",
+      "vi": "Bọn trẻ hóa trang thành người ngoài hành tinh màu xanh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người nước ngoài (pháp lý)",
+    "definition": "Người không có quốc tịch của nước mình đang sống (từ pháp lý).",
+    "examples": [
+     {
+      "en": "He is a resident alien in the US.",
+      "vi": "Ông ấy là người nước ngoài thường trú ở Mỹ."
+     },
+     {
+      "en": "Illegal aliens may be sent home.",
+      "vi": "Người nhập cư trái phép có thể bị trục xuất."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "xa lạ",
+    "definition": "Lạ lẫm, khác hẳn với những gì mình quen.",
+    "pattern": "alien to + sb/sth",
+    "examples": [
+     {
+      "en": "City life felt alien to him.",
+      "vi": "Cuộc sống thành phố thật xa lạ với anh ấy."
+     },
+     {
+      "en": "Lying is alien to her nature.",
+      "vi": "Nói dối là điều xa lạ với bản tính của cô ấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "aliens"
+   },
+   {
+    "label": "Động từ",
+    "form": "alienate",
+    "ipa": "/ˈeɪliəneɪt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "alien life",
+    "vi": "sự sống ngoài hành tinh"
+   },
+   {
+    "en": "alien invasion",
+    "vi": "cuộc xâm lăng của người ngoài hành tinh"
+   },
+   {
+    "en": "alien species",
+    "vi": "loài ngoại lai"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa \"người nước ngoài\" mang tính pháp lý, có thể nghe xúc phạm; hằng ngày nên dùng \"foreigner\"."
+  ],
+  "confusables": [
+   {
+    "word": "foreigner",
+    "note": "người nước ngoài (thông dụng)."
+   }
+  ],
+  "synonyms": [
+   "extraterrestrial"
+  ],
+  "related": [
+   "flying saucer",
+   "spaceship",
+   "planet",
+   "UFO"
+  ]
+ },
+ "atom": {
+  "ipa": {
+   "uk": "/ˈætəm/",
+   "us": "/ˈætəm/"
+  },
+  "syllables": "at·om",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: A-təm; giọng Mỹ /t/ đọc gần /d/: A-dəm.",
+   "Âm sau rất nhẹ, không đọc \"a-tôm\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nguyên tử",
+    "definition": "Hạt rất nhỏ cấu tạo nên mọi vật chất.",
+    "examples": [
+     {
+      "en": "Everything is made of atoms.",
+      "vi": "Mọi vật đều được tạo nên từ nguyên tử."
+     },
+     {
+      "en": "A water molecule has three atoms.",
+      "vi": "Một phân tử nước có ba nguyên tử."
+     },
+     {
+      "en": "Atoms are too small to see.",
+      "vi": "Nguyên tử quá nhỏ để nhìn thấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "atoms"
+   },
+   {
+    "label": "Tính từ",
+    "form": "atomic",
+    "ipa": "/əˈtɒmɪk/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "carbon atom",
+    "vi": "nguyên tử cacbon"
+   },
+   {
+    "en": "split the atom",
+    "vi": "phân hạch nguyên tử"
+   },
+   {
+    "en": "atomic bomb",
+    "vi": "bom nguyên tử"
+   }
+  ],
+  "usage_notes": [
+   "Tính từ \"atomic\" đổi trọng âm: a-TOM-ic.",
+   "Nhiều nguyên tử liên kết với nhau tạo thành \"molecule\" (phân tử)."
+  ],
+  "confusables": [
+   {
+    "word": "molecule",
+    "note": "phân tử, gồm nhiều nguyên tử."
+   }
+  ],
+  "related": [
+   "molecule",
+   "electron",
+   "chemistry",
+   "science"
+  ]
+ },
+ "angle-grinder": {
+  "ipa": {
+   "uk": "/ˈæŋɡl ˌɡraɪndə/",
+   "us": "/ˈæŋɡl ˌɡraɪndər/"
+  },
+  "syllables": "an·gle grind·er",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"angle\" đọc /ˈæŋɡl/ với âm /ŋ/ rồi /ɡ/, không đọc \"en-giồ\".",
+   "\"grinder\" có /aɪ/ như \"ai\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy mài cầm tay",
+    "definition": "Máy cầm tay có đĩa quay nhanh để mài, cắt kim loại, gạch.",
+    "examples": [
+     {
+      "en": "He cut the steel bar with an angle grinder.",
+      "vi": "Anh ấy cắt thanh thép bằng máy mài cầm tay."
+     },
+     {
+      "en": "Wear goggles when you use an angle grinder.",
+      "vi": "Đeo kính bảo hộ khi dùng máy mài."
+     },
+     {
+      "en": "Sparks flew from the angle grinder.",
+      "vi": "Tia lửa bắn ra từ máy mài cầm tay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "angle grinders"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cutting disc",
+    "vi": "đĩa cắt",
+    "example": "Change the cutting disc on the angle grinder."
+   }
+  ],
+  "usage_notes": [
+   "Ở Việt Nam hay gọi là \"máy cắt cầm tay\" hoặc \"máy mài góc\"."
+  ],
+  "related": [
+   "grinder",
+   "drill",
+   "steel bar",
+   "goggles"
+  ]
+ },
+ "air-freight": {
+  "ipa": {
+   "uk": "/ˈeə freɪt/",
+   "us": "/ˈer freɪt/"
+  },
+  "syllables": "air freight",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"freight\" đọc /freɪt/; \"gh\" câm.",
+   "\"air\" đọc /eə/, không đọc \"ai\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vận chuyển hàng không",
+    "definition": "Việc gửi hàng bằng máy bay; cũng chỉ hàng gửi theo cách này.",
+    "examples": [
+     {
+      "en": "Air freight is fast but expensive.",
+      "vi": "Vận chuyển hàng không nhanh nhưng đắt."
+     },
+     {
+      "en": "We sent the samples by air freight.",
+      "vi": "Chúng tôi gửi mẫu bằng đường hàng không."
+     },
+     {
+      "en": "Fresh fruit is often sent by air freight.",
+      "vi": "Trái cây tươi thường được gửi bằng đường hàng không."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "by air freight",
+    "vi": "bằng đường hàng không"
+   },
+   {
+    "en": "air freight rates",
+    "vi": "cước hàng không"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được. Có thể viết \"airfreight\" liền."
+  ],
+  "confusables": [
+   {
+    "word": "sea freight",
+    "note": "vận chuyển đường biển, rẻ và chậm hơn."
+   }
+  ],
+  "related": [
+   "air waybill",
+   "sea freight",
+   "cargo",
+   "express delivery"
+  ]
+ },
+ "air-waybill": {
+  "ipa": {
+   "uk": "/ˌeə ˈweɪbɪl/",
+   "us": "/ˌer ˈweɪbɪl/"
+  },
+  "syllables": "air way·bill",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"waybill\": trọng âm ở \"WAY\" /weɪ/.",
+   "\"air\" đọc /eə/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vận đơn hàng không",
+    "definition": "Chứng từ hãng bay hoặc đại lý cấp cho lô hàng gửi bằng máy bay.",
+    "examples": [
+     {
+      "en": "Send me a copy of the air waybill.",
+      "vi": "Gửi tôi bản sao vận đơn hàng không."
+     },
+     {
+      "en": "You can track the parcel with the air waybill number.",
+      "vi": "Bạn có thể theo dõi kiện hàng bằng số vận đơn hàng không."
+     },
+     {
+      "en": "The air waybill lists ten cartons.",
+      "vi": "Vận đơn hàng không ghi mười thùng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "air waybills"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt: \"AWB\". Khác vận đơn đường biển, air waybill không dùng để chuyển quyền sở hữu hàng."
+  ],
+  "confusables": [
+   {
+    "word": "bill of lading",
+    "note": "vận đơn đường biển."
+   }
+  ],
+  "related": [
+   "air freight",
+   "bill of lading",
+   "consignee"
+  ]
+ },
+ "anaesthetist": {
+  "ipa": {
+   "uk": "/əˈniːsθətɪst/",
+   "us": "/əˈnesθətɪst/"
+  },
+  "syllables": "an·aes·the·tist",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: a-NAES-the-tist; \"th\" là /θ/.",
+   "Chữ \"ae\" giọng Anh đọc /iː/: /əˈniːsθətɪst/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bác sĩ gây mê",
+    "definition": "Bác sĩ chuyên cho bệnh nhân thuốc mê, thuốc tê trước và trong phẫu thuật.",
+    "examples": [
+     {
+      "en": "The anaesthetist asked if I had eaten.",
+      "vi": "Bác sĩ gây mê hỏi tôi đã ăn gì chưa."
+     },
+     {
+      "en": "The anaesthetist stayed with the patient during the operation.",
+      "vi": "Bác sĩ gây mê theo sát bệnh nhân suốt ca mổ."
+     },
+     {
+      "en": "My sister is training to be an anaesthetist.",
+      "vi": "Chị tôi đang học để trở thành bác sĩ gây mê."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "anaesthetists"
+   },
+   {
+    "label": "Danh từ (thuốc mê)",
+    "form": "anaesthetic"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Mỹ gọi là \"anesthesiologist\" (bác sĩ) hoặc \"anesthetist\" (thường là y tá gây mê).",
+   "Thuốc gây mê là \"anaesthetic\": general anaesthetic (gây mê toàn thân), local anaesthetic (gây tê)."
+  ],
+  "synonyms": [
+   "anesthesiologist"
+  ],
+  "related": [
+   "anaesthetic",
+   "surgeon",
+   "operating theatre"
+  ]
  }
 }

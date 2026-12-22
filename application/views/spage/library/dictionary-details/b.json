@@ -42902,5 +42902,1507 @@
    "creative",
    "flip-chart"
   ]
+ },
+ "business-trip": {
+  "ipa": {
+   "uk": "/ˈbɪznəs trɪp/",
+   "us": "/ˈbɪznəs trɪp/"
+  },
+  "syllables": "busi·ness trip",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“business” chỉ có hai âm tiết: /ˈbɪznəs/ (“bít-nợt”), chữ “u” và chữ “i” thứ hai không đọc.",
+   "Nhấn BUSI-ness; “trip” đọc nhẹ hơn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuyến công tác",
+    "definition": "Chuyến đi xa để làm việc cho công ty.",
+    "examples": [
+     {
+      "en": "My dad is on a business trip to Singapore.",
+      "vi": "Bố tôi đang đi công tác Singapore."
+     },
+     {
+      "en": "I go on business trips twice a month.",
+      "vi": "Tôi đi công tác hai lần mỗi tháng."
+     },
+     {
+      "en": "The company pays for hotels on business trips.",
+      "vi": "Công ty trả tiền khách sạn trong các chuyến công tác."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "business trips"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go on a business trip",
+    "vi": "đi công tác"
+   },
+   {
+    "en": "on a business trip",
+    "vi": "đang đi công tác"
+   },
+   {
+    "en": "business trip to",
+    "vi": "chuyến công tác đến"
+   },
+   {
+    "en": "away on business",
+    "vi": "đi công tác vắng",
+    "example": "Mr Hung is away on business this week."
+   }
+  ],
+  "usage_notes": [
+   "Nói “go on a business trip”, không nói “go business trip”. Cũng có thể nói “travel for work”.",
+   "Khác với “company-trip” (du lịch công ty)."
+  ],
+  "confusables": [
+   {
+    "word": "company trip",
+    "note": "chuyến du lịch do công ty tổ chức."
+   }
+  ],
+  "related": [
+   "business",
+   "trip",
+   "travel",
+   "hotel",
+   "company-trip"
+  ]
+ },
+ "barrel": {
+  "ipa": {
+   "uk": "/ˈbærəl/",
+   "us": "/ˈbærəl/"
+  },
+  "syllables": "bar·rel",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: BAR-rel; âm /æ/ mở miệng, âm sau nhẹ /rəl/.",
+   "Âm /l/ cuối phải có, đừng đọc “ba-rơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thùng phuy, thùng gỗ tròn",
+    "definition": "Thùng lớn hình trụ phình giữa, bằng gỗ hoặc kim loại, đựng chất lỏng.",
+    "examples": [
+     {
+      "en": "The fish sauce is aged in wooden barrels.",
+      "vi": "Nước mắm được ủ trong thùng gỗ."
+     },
+     {
+      "en": "They keep rainwater in a big plastic barrel.",
+      "vi": "Họ chứa nước mưa trong thùng phuy nhựa lớn."
+     },
+     {
+      "en": "Wine barrels are made of oak.",
+      "vi": "Thùng rượu vang làm bằng gỗ sồi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thùng (đơn vị đo dầu)",
+    "definition": "Đơn vị đo dầu mỏ, khoảng 159 lít.",
+    "examples": [
+     {
+      "en": "Oil prices rose to 90 dollars a barrel.",
+      "vi": "Giá dầu tăng lên 90 đô một thùng."
+     },
+     {
+      "en": "The country produces a million barrels a day.",
+      "vi": "Nước này sản xuất một triệu thùng mỗi ngày."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nòng súng",
+    "definition": "Phần ống dài của súng mà đạn đi qua.",
+    "examples": [
+     {
+      "en": "The gun barrel was still hot.",
+      "vi": "Nòng súng vẫn còn nóng."
+     },
+     {
+      "en": "Clean the barrel after shooting.",
+      "vi": "Lau nòng súng sau khi bắn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "barrels"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "oil barrel",
+    "vi": "thùng dầu"
+   },
+   {
+    "en": "wooden barrel",
+    "vi": "thùng gỗ"
+   },
+   {
+    "en": "per barrel",
+    "vi": "mỗi thùng"
+   },
+   {
+    "en": "barrel of wine",
+    "vi": "thùng rượu"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "over a barrel",
+    "vi": "bị dồn vào thế bí",
+    "example": "They had us over a barrel."
+   },
+   {
+    "en": "scrape the bottom of the barrel",
+    "vi": "phải dùng đến thứ tệ nhất còn lại",
+    "example": "We're scraping the bottom of the barrel now."
+   }
+  ],
+  "usage_notes": [
+   "Đơn vị dầu thường viết tắt “bbl”.",
+   "Thùng phuy kim loại cũng có thể gọi “drum” (oil drum)."
+  ],
+  "related": [
+   "drum",
+   "tank",
+   "crate",
+   "container",
+   "oil"
+  ]
+ },
+ "bottle-cap": {
+  "ipa": {
+   "uk": "/ˈbɒtl kæp/",
+   "us": "/ˈbɑːt̬l kæp/"
+  },
+  "syllables": "bot·tle cap",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“bottle” /ˈbɒtl/: âm cuối /tl/ lướt nhanh; giọng Mỹ /t/ đọc nhẹ.",
+   "“cap” /kæp/ mở miệng rộng, khác “cup” /kʌp/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nắp chai",
+    "definition": "Nắp nhỏ bằng kim loại hoặc nhựa đậy miệng chai.",
+    "examples": [
+     {
+      "en": "I can't open this bottle cap.",
+      "vi": "Tôi không mở được nắp chai này."
+     },
+     {
+      "en": "Kids used to collect beer bottle caps.",
+      "vi": "Trẻ con ngày xưa hay sưu tầm nắp chai bia."
+     },
+     {
+      "en": "Put the bottle cap back on tightly.",
+      "vi": "Vặn chặt nắp chai lại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bottle caps"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "screw cap",
+    "vi": "nắp vặn"
+   },
+   {
+    "en": "bottle opener",
+    "vi": "cái mở nắp chai"
+   },
+   {
+    "en": "twist off the cap",
+    "vi": "vặn nắp ra",
+    "example": "Twist off the cap and drink."
+   },
+   {
+    "en": "put the cap back on",
+    "vi": "đậy nắp lại"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay nói “bottle top” hoặc “lid”; nắp chai bia kim loại cũng gọi là “crown cap”.",
+   "Nút bằng bần là “cork”, không phải “cap”."
+  ],
+  "synonyms": [
+   "bottle top",
+   "lid"
+  ],
+  "related": [
+   "bottle",
+   "lid",
+   "cork",
+   "water-bottle"
+  ]
+ },
+ "bubble-wrap": {
+  "ipa": {
+   "uk": "/ˈbʌbl ræp/",
+   "us": "/ˈbʌbl ræp/"
+  },
+  "syllables": "bub·ble wrap",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“bubble” /ˈbʌbl/: âm /ʌ/ như “ă”, âm cuối /bl/ lướt nhanh “bồ”.",
+   "Chữ “w” trong “wrap” câm: /ræp/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "màng xốp hơi, xốp nổ",
+    "definition": "Tấm nhựa có nhiều bong bóng khí nhỏ dùng để bọc đồ dễ vỡ.",
+    "examples": [
+     {
+      "en": "Wrap the glasses in bubble wrap.",
+      "vi": "Bọc ly thủy tinh bằng màng xốp hơi."
+     },
+     {
+      "en": "Kids love popping bubble wrap.",
+      "vi": "Trẻ con thích bóp xốp nổ lép bép."
+     },
+     {
+      "en": "The vase arrived safely in bubble wrap.",
+      "vi": "Bình hoa được giao an toàn nhờ bọc xốp hơi."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wrap in bubble wrap",
+    "vi": "bọc bằng xốp hơi"
+   },
+   {
+    "en": "pop bubble wrap",
+    "vi": "bóp nổ xốp hơi"
+   },
+   {
+    "en": "a roll of bubble wrap",
+    "vi": "một cuộn xốp hơi"
+   },
+   {
+    "en": "fragile items",
+    "vi": "đồ dễ vỡ"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: “some bubble wrap”, “a sheet of bubble wrap”.",
+   "Ban đầu là tên thương hiệu nên đôi khi viết hoa “Bubble Wrap”."
+  ],
+  "related": [
+   "wrap",
+   "parcel",
+   "cardboard-box",
+   "foam",
+   "fragile"
+  ]
+ },
+ "brick": {
+  "ipa": {
+   "uk": "/brɪk/",
+   "us": "/brɪk/"
+  },
+  "syllables": "brick",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Cụm /br/ đầu đọc liền; “i” ngắn; /k/ cuối dứt khoát: “brích”.",
+   "Không đọc thành “bờ-rích”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gạch",
+    "definition": "Khối đất sét nung hình chữ nhật dùng để xây tường, nhà.",
+    "examples": [
+     {
+      "en": "Our house is made of red brick.",
+      "vi": "Nhà chúng tôi xây bằng gạch đỏ."
+     },
+     {
+      "en": "The workers laid bricks all day.",
+      "vi": "Công nhân xây gạch cả ngày."
+     },
+     {
+      "en": "He threw a brick through the window.",
+      "vi": "Hắn ném một viên gạch qua cửa sổ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khối hình viên gạch",
+    "definition": "Vật có hình giống viên gạch, như khối đồ chơi.",
+    "examples": [
+     {
+      "en": "Children love building with toy bricks.",
+      "vi": "Trẻ em thích xếp hình bằng gạch đồ chơi."
+     },
+     {
+      "en": "She bought a brick of ice cream.",
+      "vi": "Cô ấy mua một hộp kem hình khối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bricks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "red brick",
+    "vi": "gạch đỏ"
+   },
+   {
+    "en": "brick wall",
+    "vi": "tường gạch"
+   },
+   {
+    "en": "lay bricks",
+    "vi": "xây gạch"
+   },
+   {
+    "en": "brick kiln",
+    "vi": "lò gạch"
+   },
+   {
+    "en": "bricklayer",
+    "vi": "thợ xây"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "hit a brick wall",
+    "vi": "gặp bế tắc",
+    "example": "Our plan hit a brick wall."
+   }
+  ],
+  "usage_notes": [
+   "Đếm được khi chỉ từng viên (three bricks); không đếm được khi chỉ chất liệu (a house of brick).",
+   "“Brick” đứng trước danh từ chỉ đồ bằng gạch: a brick house."
+  ],
+  "related": [
+   "clay",
+   "cement",
+   "concrete",
+   "wall",
+   "tile"
+  ]
+ },
+ "bronze": {
+  "ipa": {
+   "uk": "/brɒnz/",
+   "us": "/brɑːnz/"
+  },
+  "syllables": "bronze",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm cuối /nz/ rung nhẹ, không đọc “brông” hay “brôn-xơ”.",
+   "Cụm /br/ đầu đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồng thiếc, đồng",
+    "definition": "Hợp kim của đồng và thiếc, màu nâu vàng.",
+    "examples": [
+     {
+      "en": "Dong Son drums are made of bronze.",
+      "vi": "Trống Đông Sơn làm bằng đồng thiếc."
+     },
+     {
+      "en": "There is a bronze statue in the park.",
+      "vi": "Trong công viên có một bức tượng đồng."
+     },
+     {
+      "en": "Bronze was used to make tools long ago.",
+      "vi": "Ngày xưa đồng thiếc được dùng làm công cụ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "huy chương đồng",
+    "definition": "Huy chương cho người về thứ ba.",
+    "examples": [
+     {
+      "en": "Vietnam won a bronze in weightlifting.",
+      "vi": "Việt Nam giành huy chương đồng môn cử tạ."
+     },
+     {
+      "en": "She took bronze in the 100 metres.",
+      "vi": "Cô ấy giành huy chương đồng chạy 100 mét."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "màu đồng, rám nắng",
+    "definition": "Có màu nâu đỏ như đồng.",
+    "examples": [
+     {
+      "en": "He came back from the beach with bronze skin.",
+      "vi": "Anh ấy đi biển về với làn da rám nắng."
+     },
+     {
+      "en": "The sky turned bronze at sunset.",
+      "vi": "Bầu trời ngả màu đồng lúc hoàng hôn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều (huy chương)",
+    "form": "bronzes"
+   },
+   {
+    "label": "Tính từ",
+    "form": "bronzed (rám nắng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bronze medal",
+    "vi": "huy chương đồng"
+   },
+   {
+    "en": "bronze statue",
+    "vi": "tượng đồng"
+   },
+   {
+    "en": "Bronze Age",
+    "vi": "thời đại đồ đồng"
+   },
+   {
+    "en": "bronze-drum",
+    "vi": "trống đồng"
+   },
+   {
+    "en": "win bronze",
+    "vi": "giành huy chương đồng"
+   }
+  ],
+  "usage_notes": [
+   "“Đồng” trong “trống đồng, tượng đồng” thường là “bronze”; dây điện bằng đồng là “copper”.",
+   "Huy chương: gold (vàng), silver (bạc), bronze (đồng)."
+  ],
+  "confusables": [
+   {
+    "word": "copper",
+    "note": "đồng nguyên chất, màu đỏ."
+   },
+   {
+    "word": "brass",
+    "note": "đồng thau."
+   }
+  ],
+  "related": [
+   "copper",
+   "brass",
+   "metal",
+   "medal",
+   "bronze-drum"
+  ]
+ },
+ "bulldog": {
+  "ipa": {
+   "uk": "/ˈbʊldɒɡ/",
+   "us": "/ˈbʊldɔːɡ/"
+  },
+  "syllables": "bull·dog",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"bull\" đọc /bʊl/ với âm /ʊ/ ngắn như trong \"full\", không đọc \"bun\".",
+   "Trọng âm rơi vào \"BULL\"; \"dog\" đọc nhẹ hơn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chó bun (bulldog)",
+    "definition": "Giống chó thân thấp, chắc khỏe, mặt bẹt, hàm dưới chìa ra.",
+    "examples": [
+     {
+      "en": "My neighbour has a fat little bulldog.",
+      "vi": "Hàng xóm tôi nuôi một chú chó bun nhỏ mập mạp."
+     },
+     {
+      "en": "Bulldogs snore loudly when they sleep.",
+      "vi": "Chó bun ngáy rất to khi ngủ."
+     },
+     {
+      "en": "The bulldog looks fierce but is very gentle.",
+      "vi": "Con chó bun trông dữ nhưng rất hiền."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bulldogs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "French bulldog",
+    "vi": "chó bun Pháp",
+    "example": "A French bulldog is popular in small flats."
+   },
+   {
+    "en": "English bulldog",
+    "vi": "chó bun Anh",
+    "example": "English bulldogs don't like hot weather."
+   }
+  ],
+  "usage_notes": [
+   "Viết liền thành một từ: bulldog, không viết \"bull dog\".",
+   "Ở Việt Nam hay gọi \"chó bun\" hoặc \"chó mặt xệ\"."
+  ],
+  "confusables": [
+   {
+    "word": "pit bull",
+    "note": "một giống chó khác, cơ bắp và dữ hơn."
+   }
+  ],
+  "related": [
+   "dog",
+   "poodle",
+   "puppy",
+   "pet"
+  ]
+ },
+ "bring-in-the-washing": {
+  "ipa": {
+   "uk": "/ˌbrɪŋ ɪn ðə ˈwɒʃɪŋ/",
+   "us": "/ˌbrɪŋ ɪn ðə ˈwɑːʃɪŋ/"
+  },
+  "syllables": "bring in the wash·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nối \"bring in\" thành BRING-in; /ŋ/ không thêm /ɡ/.",
+   "Trọng âm chính ở \"WASH\"; giọng Mỹ đọc /wɑː/ mở miệng hơn."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "rút quần áo, cất quần áo vào",
+    "definition": "Lấy quần áo đang phơi ngoài trời vào nhà.",
+    "pattern": "bring in the washing · bring the washing in",
+    "examples": [
+     {
+      "en": "It's going to rain. Bring in the washing!",
+      "vi": "Sắp mưa rồi. Rút quần áo vào đi!"
+     },
+     {
+      "en": "Can you bring in the washing before dark?",
+      "vi": "Con rút quần áo vào trước khi trời tối nhé?"
+     },
+     {
+      "en": "I forgot to bring in the washing yesterday.",
+      "vi": "Hôm qua tôi quên rút quần áo vào."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "brought in the washing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bring the washing in",
+    "vi": "rút quần áo vào",
+    "example": "Bring the washing in, it's dry now."
+   },
+   {
+    "en": "hang out the washing",
+    "vi": "phơi quần áo"
+   }
+  ],
+  "usage_notes": [
+   "\"Washing\" (Anh – Anh) = quần áo cần giặt hoặc đang phơi; người Mỹ hay nói \"bring in the laundry\".",
+   "Quá khứ của \"bring\" là \"brought\" /brɔːt/."
+  ],
+  "antonyms": [
+   "hang out the washing"
+  ],
+  "related": [
+   "washing",
+   "laundry",
+   "clothesline",
+   "rain"
+  ]
+ },
+ "bleach": {
+  "ipa": {
+   "uk": "/bliːtʃ/",
+   "us": "/bliːtʃ/"
+  },
+  "syllables": "bleach",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm /iː/ dài, cuối /tʃ/: BLEECH; cụm /bl/ đọc liền.",
+   "Đừng đọc ngắn thành \"blích\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuốc tẩy",
+    "definition": "Hóa chất mạnh dùng tẩy trắng quần áo hoặc diệt khuẩn.",
+    "examples": [
+     {
+      "en": "Don't mix bleach with other cleaners.",
+      "vi": "Đừng trộn thuốc tẩy với chất tẩy rửa khác."
+     },
+     {
+      "en": "Add a little bleach to the white towels.",
+      "vi": "Cho một ít thuốc tẩy vào khăn trắng."
+     },
+     {
+      "en": "Keep bleach away from children.",
+      "vi": "Để thuốc tẩy xa tầm tay trẻ em."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tẩy trắng; làm bạc màu",
+    "definition": "Làm cho trắng hơn bằng hóa chất hoặc do nắng.",
+    "examples": [
+     {
+      "en": "She bleached her hair blonde.",
+      "vi": "Cô ấy tẩy tóc thành màu vàng."
+     },
+     {
+      "en": "The sun bleached the old curtains.",
+      "vi": "Nắng làm rèm cũ bạc màu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "bleached"
+   },
+   {
+    "label": "V-ing",
+    "form": "bleaching"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bottle of bleach",
+    "vi": "một chai thuốc tẩy"
+   },
+   {
+    "en": "bleach the toilet",
+    "vi": "tẩy bồn cầu"
+   },
+   {
+    "en": "bleached hair",
+    "vi": "tóc tẩy"
+   },
+   {
+    "en": "chlorine bleach",
+    "vi": "thuốc tẩy clo"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: some bleach, không nói \"a bleach\".",
+   "Ở Việt Nam hay gọi là \"nước Javen\" hoặc \"thuốc tẩy\"."
+  ],
+  "confusables": [
+   {
+    "word": "beach",
+    "note": "bãi biển: không có /l/."
+   },
+   {
+    "word": "breach",
+    "note": "vi phạm: âm /r/."
+   }
+  ],
+  "related": [
+   "disinfect",
+   "stain",
+   "cleaning products",
+   "rubber gloves"
+  ]
+ },
+ "bin-bag": {
+  "ipa": {
+   "uk": "/ˈbɪn bæɡ/",
+   "us": "/ˈbɪn bæɡ/"
+  },
+  "syllables": "bin bag",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở \"BIN\"; \"bag\" có /æ/ mở rộng và /ɡ/ cuối rõ.",
+   "Đừng đọc \"bag\" thành \"béc\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "túi đựng rác",
+    "definition": "Túi nilon lớn lót trong thùng rác hoặc dùng để đựng rác.",
+    "examples": [
+     {
+      "en": "Put a new bin bag in the kitchen bin.",
+      "vi": "Thay túi rác mới vào thùng rác bếp."
+     },
+     {
+      "en": "We need a roll of black bin bags.",
+      "vi": "Nhà mình cần một cuộn túi rác đen."
+     },
+     {
+      "en": "Tie the bin bag before you take it out.",
+      "vi": "Buộc túi rác lại trước khi đem đi đổ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bin bags"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "black bin bag",
+    "vi": "túi rác đen"
+   },
+   {
+    "en": "tie the bin bag",
+    "vi": "buộc túi rác"
+   },
+   {
+    "en": "a roll of bin bags",
+    "vi": "một cuộn túi rác"
+   }
+  ],
+  "usage_notes": [
+   "\"Bin bag\" là tiếng Anh – Anh; tiếng Anh – Mỹ nói \"trash bag\" hoặc \"garbage bag\"."
+  ],
+  "synonyms": [
+   "trash bag",
+   "rubbish bag"
+  ],
+  "related": [
+   "bin",
+   "rubbish",
+   "take out the rubbish",
+   "recycling bin"
+  ]
+ },
+ "brush-the-cat": {
+  "ipa": {
+   "uk": "/ˌbrʌʃ ðə ˈkæt/",
+   "us": "/ˌbrʌʃ ðə ˈkæt/"
+  },
+  "syllables": "brush the cat",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"brush\" có /ʌ/ ngắn, cuối /ʃ/.",
+   "\"cat\" có /æ/ mở rộng miệng, /t/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "chải lông cho mèo",
+    "definition": "Dùng lược hoặc bàn chải chải lông mèo cho mượt, bớt rụng.",
+    "examples": [
+     {
+      "en": "I brush the cat every evening.",
+      "vi": "Tối nào tôi cũng chải lông cho mèo."
+     },
+     {
+      "en": "Brush the cat to remove loose hair.",
+      "vi": "Chải lông mèo để bỏ bớt lông rụng."
+     },
+     {
+      "en": "My cat purrs when I brush her.",
+      "vi": "Mèo nhà tôi kêu gừ gừ khi tôi chải lông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "brushed the cat"
+   },
+   {
+    "label": "V-ing",
+    "form": "brushing the cat"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pet brush",
+    "vi": "lược chải lông thú cưng"
+   },
+   {
+    "en": "loose hair",
+    "vi": "lông rụng"
+   },
+   {
+    "en": "groom a pet",
+    "vi": "chăm sóc lông thú cưng"
+   }
+  ],
+  "usage_notes": [
+   "Với chó: \"brush the dog\". Động từ chung chỉ việc chăm lông là \"groom\"."
+  ],
+  "related": [
+   "brush",
+   "cat",
+   "feed the cat",
+   "wash the dog"
+  ]
+ },
+ "black-hole": {
+  "ipa": {
+   "uk": "/ˌblæk ˈhəʊl/",
+   "us": "/ˌblæk ˈhoʊl/"
+  },
+  "syllables": "black hole",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"hole\" đọc /həʊl/ giống \"whole\", không đọc \"hôn\".",
+   "Trọng âm ở \"HOLE\"; \"black\" có /æ/ và /k/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hố đen",
+    "definition": "Vùng trong vũ trụ có lực hấp dẫn mạnh đến mức ánh sáng cũng không thoát ra được.",
+    "examples": [
+     {
+      "en": "Nothing can escape from a black hole.",
+      "vi": "Không gì thoát ra được khỏi hố đen."
+     },
+     {
+      "en": "Scientists took the first photo of a black hole in 2019.",
+      "vi": "Năm 2019 các nhà khoa học chụp được ảnh hố đen đầu tiên."
+     },
+     {
+      "en": "There is a huge black hole in the centre of our galaxy.",
+      "vi": "Ở trung tâm thiên hà của chúng ta có một hố đen khổng lồ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái hố không đáy (nghĩa bóng)",
+    "definition": "Thứ nuốt hết tiền, thời gian mà không có kết quả.",
+    "examples": [
+     {
+      "en": "This project is a black hole for money.",
+      "vi": "Dự án này là cái hố không đáy nuốt tiền."
+     },
+     {
+      "en": "My phone is a black hole for my time.",
+      "vi": "Điện thoại nuốt hết thời gian của tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "black holes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "supermassive black hole",
+    "vi": "hố đen siêu khối lượng"
+   },
+   {
+    "en": "fall into a black hole",
+    "vi": "rơi vào hố đen"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa bóng dùng trong văn nói, nói về tiền, thời gian bị tiêu tốn vô ích."
+  ],
+  "related": [
+   "gravity",
+   "galaxy",
+   "star",
+   "universe"
+  ]
+ },
+ "beaker": {
+  "ipa": {
+   "uk": "/ˈbiːkə/",
+   "us": "/ˈbiːkər/"
+  },
+  "syllables": "beak·er",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm /iː/ dài: BEE-kə; trọng âm ở âm đầu.",
+   "Giọng Mỹ có /r/ cuối, giọng Anh không đọc \"r\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cốc thí nghiệm",
+    "definition": "Cốc thủy tinh có vạch chia và mỏ rót, dùng trong phòng thí nghiệm.",
+    "examples": [
+     {
+      "en": "Pour 50 ml of water into the beaker.",
+      "vi": "Đổ 50 ml nước vào cốc thí nghiệm."
+     },
+     {
+      "en": "The beaker cracked on the hot plate.",
+      "vi": "Cốc thí nghiệm bị nứt trên bếp nóng."
+     },
+     {
+      "en": "Each group gets two beakers and a thermometer.",
+      "vi": "Mỗi nhóm nhận hai cốc thí nghiệm và một nhiệt kế."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cốc nhựa (không quai)",
+    "definition": "Cốc cao, thường bằng nhựa, không có quai (Anh).",
+    "examples": [
+     {
+      "en": "The kids drink juice from plastic beakers.",
+      "vi": "Bọn trẻ uống nước trái cây bằng cốc nhựa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "beakers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "glass beaker",
+    "vi": "cốc thủy tinh thí nghiệm"
+   },
+   {
+    "en": "measuring beaker",
+    "vi": "cốc đong có vạch chia"
+   }
+  ],
+  "usage_notes": [
+   "Trong giờ hóa học, \"beaker\" khác \"test tube\" (ống nghiệm) và \"flask\" (bình cầu)."
+  ],
+  "confusables": [
+   {
+    "word": "test tube",
+    "note": "ống nghiệm hẹp và dài."
+   },
+   {
+    "word": "flask",
+    "note": "bình thí nghiệm có cổ hẹp."
+   }
+  ],
+  "related": [
+   "test tube",
+   "flask",
+   "laboratory",
+   "liquid"
+  ]
+ },
+ "beam": {
+  "ipa": {
+   "uk": "/biːm/",
+   "us": "/biːm/"
+  },
+  "syllables": "beam",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm /iː/ dài; đừng đọc ngắn thành \"bim\".",
+   "Âm cuối /m/ ngậm môi rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xà, dầm",
+    "definition": "Thanh gỗ, thép hoặc bê tông dài đỡ mái hoặc sàn nhà.",
+    "examples": [
+     {
+      "en": "The old house has wooden beams.",
+      "vi": "Ngôi nhà cổ có xà gỗ."
+     },
+     {
+      "en": "The steel beam is very heavy.",
+      "vi": "Dầm thép rất nặng."
+     },
+     {
+      "en": "Workers lifted the beam with a crane.",
+      "vi": "Công nhân dùng cần cẩu nâng dầm lên."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tia (sáng)",
+    "definition": "Một luồng ánh sáng hoặc năng lượng chiếu thẳng.",
+    "examples": [
+     {
+      "en": "A beam of light came through the window.",
+      "vi": "Một tia nắng chiếu qua cửa sổ."
+     },
+     {
+      "en": "Switch the headlights to low beam.",
+      "vi": "Chuyển đèn pha sang chế độ cốt."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cười rạng rỡ",
+    "definition": "Cười tươi vì rất vui.",
+    "examples": [
+     {
+      "en": "She beamed when she saw her exam results.",
+      "vi": "Cô ấy cười rạng rỡ khi xem điểm thi."
+     },
+     {
+      "en": "Grandpa beamed at the new baby.",
+      "vi": "Ông cười tươi rói nhìn em bé mới sinh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "beams"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "beamed"
+   },
+   {
+    "label": "V-ing",
+    "form": "beaming"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wooden beam",
+    "vi": "xà gỗ"
+   },
+   {
+    "en": "steel beam",
+    "vi": "dầm thép"
+   },
+   {
+    "en": "a beam of light",
+    "vi": "một tia sáng"
+   },
+   {
+    "en": "high beam",
+    "vi": "đèn pha (chế độ chiếu xa)"
+   }
+  ],
+  "usage_notes": [
+   "Ba nghĩa thường gặp: dầm (xây dựng), tia sáng, và động từ \"beam\" = cười tươi.",
+   "\"Beam with pride/joy\": rạng rỡ vì tự hào, vui sướng."
+  ],
+  "related": [
+   "steel frame",
+   "foundation",
+   "pillar",
+   "ray"
+  ]
+ },
+ "blueprint": {
+  "ipa": {
+   "uk": "/ˈbluːprɪnt/",
+   "us": "/ˈbluːprɪnt/"
+  },
+  "syllables": "blue·print",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: BLUE-print.",
+   "Cụm /bl/ và /pr/ đọc liền, không chèn \"ơ\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bản vẽ thiết kế",
+    "definition": "Bản vẽ kỹ thuật chi tiết của một ngôi nhà, máy móc.",
+    "examples": [
+     {
+      "en": "The architect showed us the blueprints.",
+      "vi": "Kiến trúc sư cho chúng tôi xem bản vẽ thiết kế."
+     },
+     {
+      "en": "Follow the blueprint carefully.",
+      "vi": "Làm đúng theo bản vẽ thiết kế."
+     },
+     {
+      "en": "The blueprint shows three bedrooms.",
+      "vi": "Bản vẽ cho thấy ba phòng ngủ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kế hoạch chi tiết, mô hình mẫu",
+    "definition": "Kế hoạch hoặc hình mẫu để làm theo.",
+    "examples": [
+     {
+      "en": "The plan is a blueprint for the city's future.",
+      "vi": "Kế hoạch là bản thiết kế cho tương lai thành phố."
+     },
+     {
+      "en": "Their success became a blueprint for others.",
+      "vi": "Thành công của họ trở thành hình mẫu cho người khác."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "blueprints"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "blueprint for success",
+    "vi": "công thức thành công"
+   },
+   {
+    "en": "draw up a blueprint",
+    "vi": "lập bản thiết kế, kế hoạch"
+   }
+  ],
+  "usage_notes": [
+   "Tên gọi xuất phát từ bản in xanh ngày xưa; nay dùng cho mọi bản vẽ kỹ thuật.",
+   "Trong giao tiếp thường ngày người ta hay nói \"plans\": the plans for the house."
+  ],
+  "synonyms": [
+   "plan",
+   "design",
+   "drawing"
+  ],
+  "related": [
+   "architect",
+   "foundation",
+   "construction"
+  ]
+ },
+ "broken-window": {
+  "ipa": {
+   "uk": "/ˌbrəʊkən ˈwɪndəʊ/",
+   "us": "/ˌbroʊkən ˈwɪndoʊ/"
+  },
+  "syllables": "bro·ken win·dow",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"broken\" có /əʊ/ (Anh) hoặc /oʊ/ (Mỹ); âm cuối /kən/ nhẹ.",
+   "\"window\": trọng âm ở \"WIN\", âm cuối /əʊ/ không đọc \"đô\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cửa sổ bị vỡ",
+    "definition": "Cửa sổ có kính bị vỡ, nứt.",
+    "examples": [
+     {
+      "en": "The ball went through the broken window.",
+      "vi": "Quả bóng bay qua cửa sổ bị vỡ."
+     },
+     {
+      "en": "Cold air came in through the broken window.",
+      "vi": "Gió lạnh lùa vào qua cửa sổ vỡ."
+     },
+     {
+      "en": "Who will pay for the broken window?",
+      "vi": "Ai sẽ đền tiền cửa sổ vỡ?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "broken windows"
+   }
+  ],
+  "usage_notes": [
+   "Muốn nói ai làm vỡ: \"He broke the window\"; thay kính là \"replace the glass\"."
+  ],
+  "related": [
+   "window frame",
+   "glass",
+   "crack",
+   "replace"
+  ]
+ },
+ "bonded-warehouse": {
+  "ipa": {
+   "uk": "/ˌbɒndɪd ˈweəhaʊs/",
+   "us": "/ˌbɑːndɪd ˈwerhaʊs/"
+  },
+  "syllables": "bond·ed ware·house",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"bonded\" đọc /ˈbɒndɪd/, đuôi \"-ed\" là /ɪd/ vì đứng sau /d/.",
+   "Trọng âm chính ở \"WARE\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kho ngoại quan",
+    "definition": "Kho chịu giám sát hải quan, hàng gửi ở đó chưa phải nộp thuế nhập khẩu.",
+    "examples": [
+     {
+      "en": "The goods are stored in a bonded warehouse.",
+      "vi": "Hàng được lưu trong kho ngoại quan."
+     },
+     {
+      "en": "No tax is paid while goods stay in the bonded warehouse.",
+      "vi": "Không phải nộp thuế khi hàng còn trong kho ngoại quan."
+     },
+     {
+      "en": "They rent space in a bonded warehouse near the port.",
+      "vi": "Họ thuê chỗ trong một kho ngoại quan gần cảng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bonded warehouses"
+   }
+  ],
+  "usage_notes": [
+   "\"Bonded\" ở đây nghĩa là được bảo lãnh, giám sát về thuế."
+  ],
+  "related": [
+   "warehouse",
+   "customs",
+   "import duty",
+   "duty-free"
+  ]
+ },
+ "bill-of-lading": {
+  "ipa": {
+   "uk": "/ˌbɪl əv ˈleɪdɪŋ/",
+   "us": "/ˌbɪl əv ˈleɪdɪŋ/"
+  },
+  "syllables": "bill of lad·ing",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"lading\" đọc /ˈleɪdɪŋ/ với /eɪ/ như \"ây\", không đọc \"la-đinh\".",
+   "Nối \"bill of\" thành \"bi-ləv\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vận đơn đường biển",
+    "definition": "Chứng từ hãng tàu cấp, xác nhận đã nhận hàng và là bằng chứng sở hữu lô hàng.",
+    "examples": [
+     {
+      "en": "The shipping line issued the bill of lading.",
+      "vi": "Hãng tàu đã phát hành vận đơn."
+     },
+     {
+      "en": "You need the original bill of lading to get the goods.",
+      "vi": "Bạn cần vận đơn gốc để nhận hàng."
+     },
+     {
+      "en": "Check the bill of lading for mistakes.",
+      "vi": "Kiểm tra vận đơn xem có sai sót không."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bills of lading"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "original bill of lading",
+    "vi": "vận đơn gốc"
+   },
+   {
+    "en": "issue a bill of lading",
+    "vi": "phát hành vận đơn"
+   },
+   {
+    "en": "house bill of lading",
+    "vi": "vận đơn nhà (do forwarder cấp)"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt: \"B/L\" hoặc \"BL\". Số nhiều: bills of lading.",
+   "Hàng không dùng \"air waybill\", không dùng bill of lading."
+  ],
+  "confusables": [
+   {
+    "word": "air waybill",
+    "note": "vận đơn hàng không."
+   }
+  ],
+  "related": [
+   "shipper",
+   "consignee",
+   "sea freight",
+   "packing list"
+  ]
+ },
+ "border-gate": {
+  "ipa": {
+   "uk": "/ˈbɔːdə ɡeɪt/",
+   "us": "/ˈbɔːrdər ɡeɪt/"
+  },
+  "syllables": "bor·der gate",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"border\": trọng âm ở \"BOR\", âm cuối /də/ nhẹ.",
+   "\"gate\" có /eɪ/ như \"ây\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cửa khẩu",
+    "definition": "Điểm qua lại chính thức trên biên giới giữa hai nước.",
+    "examples": [
+     {
+      "en": "Trucks wait for days at the Lang Son border gate.",
+      "vi": "Xe tải chờ nhiều ngày ở cửa khẩu Lạng Sơn."
+     },
+     {
+      "en": "Fruit is exported through the border gate.",
+      "vi": "Trái cây được xuất qua cửa khẩu."
+     },
+     {
+      "en": "The border gate closes at 10 p.m.",
+      "vi": "Cửa khẩu đóng lúc 10 giờ tối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "border gates"
+   }
+  ],
+  "usage_notes": [
+   "Người bản xứ hay nói \"border crossing\" hoặc \"border checkpoint\"; \"border gate\" phổ biến trong văn bản Việt Nam và châu Á."
+  ],
+  "synonyms": [
+   "border crossing",
+   "checkpoint"
+  ],
+  "related": [
+   "border",
+   "customs",
+   "smuggling",
+   "transit"
+  ]
+ },
+ "blood-test": {
+  "ipa": {
+   "uk": "/ˈblʌd test/",
+   "us": "/ˈblʌd test/"
+  },
+  "syllables": "blood test",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"blood\" đọc /blʌd/ với /ʌ/ như \"ă\", không đọc \"bluud\".",
+   "Trọng âm chính ở \"BLOOD\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xét nghiệm máu",
+    "definition": "Việc lấy máu để kiểm tra sức khỏe, tìm bệnh.",
+    "examples": [
+     {
+      "en": "The doctor ordered a blood test.",
+      "vi": "Bác sĩ chỉ định xét nghiệm máu."
+     },
+     {
+      "en": "Don't eat anything before the blood test.",
+      "vi": "Đừng ăn gì trước khi xét nghiệm máu."
+     },
+     {
+      "en": "The blood test results came back normal.",
+      "vi": "Kết quả xét nghiệm máu bình thường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "blood tests"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a blood test",
+    "vi": "đi xét nghiệm máu"
+   },
+   {
+    "en": "blood test results",
+    "vi": "kết quả xét nghiệm máu"
+   },
+   {
+    "en": "take a blood sample",
+    "vi": "lấy mẫu máu"
+   }
+  ],
+  "usage_notes": [
+   "Nói \"have/get a blood test\", không nói \"make a blood test\"."
+  ],
+  "related": [
+   "blood",
+   "blood pressure",
+   "ultrasound",
+   "check-up"
+  ]
  }
 }

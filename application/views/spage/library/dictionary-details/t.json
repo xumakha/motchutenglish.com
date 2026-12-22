@@ -38092,5 +38092,1738 @@
    "meeting",
    "lecture"
   ]
+ },
+ "training": {
+  "ipa": {
+   "uk": "/ˈtreɪnɪŋ/",
+   "us": "/ˈtreɪnɪŋ/"
+  },
+  "syllables": "train·ing",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: TRAIN-ing. Cụm /tr/ đọc liền, nguyên âm đôi “ây”.",
+   "Đuôi /ɪŋ/ nhẹ, không đọc “ninh” mạnh."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đào tạo, buổi tập huấn",
+    "definition": "Quá trình dạy kỹ năng cho một công việc.",
+    "examples": [
+     {
+      "en": "New staff get two weeks of training.",
+      "vi": "Nhân viên mới được đào tạo hai tuần."
+     },
+     {
+      "en": "I'm going to a training on customer service.",
+      "vi": "Tôi sắp đi tập huấn về chăm sóc khách hàng."
+     },
+     {
+      "en": "The company pays for English training.",
+      "vi": "Công ty trả tiền học tiếng Anh cho nhân viên."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự tập luyện (thể thao)",
+    "definition": "Việc tập luyện đều đặn để chuẩn bị cho thi đấu.",
+    "examples": [
+     {
+      "en": "The team is in training for the SEA Games.",
+      "vi": "Đội đang tập luyện cho SEA Games."
+     },
+     {
+      "en": "He hurt his leg during training.",
+      "vi": "Anh ấy bị đau chân trong lúc tập."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "train"
+   },
+   {
+    "label": "Danh từ (người được đào tạo)",
+    "form": "trainee",
+    "ipa": "/treɪˈniː/"
+   },
+   {
+    "label": "Danh từ (người đào tạo)",
+    "form": "trainer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "training course",
+    "vi": "khóa đào tạo",
+    "example": "I signed up for a training course."
+   },
+   {
+    "en": "on-the-job training",
+    "vi": "đào tạo tại chỗ"
+   },
+   {
+    "en": "receive training",
+    "vi": "được đào tạo"
+   },
+   {
+    "en": "in training",
+    "vi": "đang tập luyện"
+   },
+   {
+    "en": "training session",
+    "vi": "buổi tập huấn"
+   }
+  ],
+  "usage_notes": [
+   "Thường không đếm được: “some training”, “two days of training”. Muốn đếm thì dùng “a training course/session”.",
+   "Trong văn nói công sở Việt Nam “một buổi training” nên nói “a training session”."
+  ],
+  "synonyms": [
+   "instruction",
+   "coaching",
+   "practice"
+  ],
+  "related": [
+   "train",
+   "trainee",
+   "mentor",
+   "seminar",
+   "course"
+  ]
+ },
+ "tin": {
+  "ipa": {
+   "uk": "/tɪn/",
+   "us": "/tɪn/"
+  },
+  "syllables": "tin",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn và thả lỏng, không đọc kéo dài thành “tiin”.",
+   "Âm /t/ đầu bật hơi mạnh, khác chữ “t” tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hộp thiếc, lon đồ hộp",
+    "definition": "Hộp kim loại đựng thức ăn, bánh kẹo (cách dùng của người Anh).",
+    "examples": [
+     {
+      "en": "Open a tin of tuna for the salad.",
+      "vi": "Mở một hộp cá ngừ để làm sa lát."
+     },
+     {
+      "en": "Grandma keeps biscuits in a round tin.",
+      "vi": "Bà để bánh quy trong hộp thiếc tròn."
+     },
+     {
+      "en": "We gave out tins of cookies at Tet.",
+      "vi": "Chúng tôi biếu những hộp bánh quy dịp Tết."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thiếc",
+    "definition": "Kim loại màu bạc, mềm, thường dùng để mạ hoặc làm hợp kim.",
+    "examples": [
+     {
+      "en": "Bronze is made from copper and tin.",
+      "vi": "Đồng thiếc được làm từ đồng và thiếc."
+     },
+     {
+      "en": "Tin does not rust easily.",
+      "vi": "Thiếc không dễ bị gỉ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khuôn nướng bánh",
+    "definition": "Khuôn kim loại để nướng bánh (Anh).",
+    "examples": [
+     {
+      "en": "Pour the mixture into a cake tin.",
+      "vi": "Đổ hỗn hợp vào khuôn bánh."
+     },
+     {
+      "en": "Grease the tin with a little butter.",
+      "vi": "Quét chút bơ vào khuôn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tins"
+   },
+   {
+    "label": "Tính từ",
+    "form": "tinned (đóng hộp, Anh)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a tin of",
+    "vi": "một hộp…"
+   },
+   {
+    "en": "biscuit tin",
+    "vi": "hộp bánh quy"
+   },
+   {
+    "en": "cake tin",
+    "vi": "khuôn bánh"
+   },
+   {
+    "en": "tinned food",
+    "vi": "đồ hộp (Anh)"
+   },
+   {
+    "en": "tin can",
+    "vi": "lon thiếc"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh nói “a tin of beans”, người Mỹ nói “a can of beans”.",
+   "Danh từ chỉ kim loại “tin” không đếm được."
+  ],
+  "confusables": [
+   {
+    "word": "can",
+    "note": "lon, hộp; người Mỹ dùng thay cho tin."
+   },
+   {
+    "word": "teen",
+    "note": "tuổi teen; nguyên âm dài /iː/."
+   }
+  ],
+  "synonyms": [
+   "can"
+  ],
+  "related": [
+   "can",
+   "metal",
+   "bronze",
+   "container",
+   "aluminium"
+  ]
+ },
+ "tank": {
+  "ipa": {
+   "uk": "/tæŋk/",
+   "us": "/tæŋk/"
+  },
+  "syllables": "tank",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm /æŋk/: miệng mở rộng ở /æ/, sau đó lưỡi chạm vòm mềm ở /ŋ/ rồi bật /k/. Đọc gần “thén-k”.",
+   "Không đọc thành “tăng” như tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bể chứa, bồn chứa",
+    "definition": "Thùng lớn đựng nước, khí, xăng dầu.",
+    "examples": [
+     {
+      "en": "We have a water tank on the roof.",
+      "vi": "Nhà chúng tôi có bồn nước trên mái."
+     },
+     {
+      "en": "The car's petrol tank is almost empty.",
+      "vi": "Bình xăng ô tô sắp hết."
+     },
+     {
+      "en": "Clean the water tank twice a year.",
+      "vi": "Hãy vệ sinh bồn nước hai lần mỗi năm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bể cá",
+    "definition": "Bể kính nuôi cá hoặc động vật nhỏ.",
+    "examples": [
+     {
+      "en": "My brother has a fish tank in his room.",
+      "vi": "Anh tôi có bể cá trong phòng."
+     },
+     {
+      "en": "Change the water in the tank every week.",
+      "vi": "Thay nước bể cá mỗi tuần."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "xe tăng",
+    "definition": "Xe quân sự bọc thép, có súng lớn, chạy bằng xích.",
+    "examples": [
+     {
+      "en": "The tank rolled through the gate of the palace.",
+      "vi": "Chiếc xe tăng húc qua cổng dinh."
+     },
+     {
+      "en": "You can see an old tank at the museum.",
+      "vi": "Bạn có thể thấy một chiếc xe tăng cũ ở bảo tàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tanks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "water tank",
+    "vi": "bồn nước"
+   },
+   {
+    "en": "fuel tank / petrol tank",
+    "vi": "bình xăng"
+   },
+   {
+    "en": "fish tank",
+    "vi": "bể cá"
+   },
+   {
+    "en": "fill up the tank",
+    "vi": "đổ đầy bình xăng",
+    "example": "Fill up the tank before the trip."
+   },
+   {
+    "en": "septic tank",
+    "vi": "bể phốt"
+   }
+  ],
+  "usage_notes": [
+   "“Tank top” là áo ba lỗ; “think tank” là nhóm chuyên gia tư vấn.",
+   "Người Anh nói “petrol tank”, người Mỹ nói “gas tank”."
+  ],
+  "related": [
+   "container",
+   "barrel",
+   "water",
+   "fuel",
+   "aquarium"
+  ]
+ },
+ "tub": {
+  "ipa": {
+   "uk": "/tʌb/",
+   "us": "/tʌb/"
+  },
+  "syllables": "tub",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm /ʌ/ ngắn như “ă”; /b/ cuối nhẹ, không đọc “túp”.",
+   "Khác “tube” /tjuːb/ có “u” dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hộp nhựa tròn (kem, bơ, sữa chua)",
+    "definition": "Hộp nhỏ hình tròn có nắp để đựng thực phẩm.",
+    "examples": [
+     {
+      "en": "I bought a tub of ice cream for the kids.",
+      "vi": "Tôi mua một hộp kem cho bọn trẻ."
+     },
+     {
+      "en": "Keep the leftover soup in a plastic tub.",
+      "vi": "Để súp thừa trong hộp nhựa."
+     },
+     {
+      "en": "A tub of yoghurt is in the fridge.",
+      "vi": "Có một hộp sữa chua trong tủ lạnh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái chậu, bồn tắm",
+    "definition": "Chậu lớn để giặt, ngâm; (Mỹ) bồn tắm.",
+    "examples": [
+     {
+      "en": "Grandma washes clothes in a big plastic tub.",
+      "vi": "Bà giặt quần áo trong một chậu nhựa lớn."
+     },
+     {
+      "en": "The baby is playing in the tub.",
+      "vi": "Em bé đang chơi trong bồn tắm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tubs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a tub of ice cream",
+    "vi": "một hộp kem"
+   },
+   {
+    "en": "plastic tub",
+    "vi": "hộp nhựa, chậu nhựa"
+   },
+   {
+    "en": "hot tub",
+    "vi": "bồn nước nóng sục"
+   },
+   {
+    "en": "bathtub",
+    "vi": "bồn tắm"
+   }
+  ],
+  "usage_notes": [
+   "“Tub” ở Mỹ thường là bồn tắm (bathtub); ở Anh hay chỉ hộp tròn đựng thức ăn.",
+   "Lượng: a tub of butter, a tub of margarine."
+  ],
+  "confusables": [
+   {
+    "word": "tube",
+    "note": "ống, tuýp; đọc /tjuːb/."
+   },
+   {
+    "word": "tap",
+    "note": "vòi nước."
+   }
+  ],
+  "related": [
+   "bathtub",
+   "container",
+   "jar",
+   "carton",
+   "bucket"
+  ]
+ },
+ "tube": {
+  "ipa": {
+   "uk": "/tjuːb/",
+   "us": "/tuːb/"
+  },
+  "syllables": "tube",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Giọng Anh /tjuːb/ có âm /j/ (“tiu-b”), giọng Mỹ /tuːb/ (“tu-b”).",
+   "“u” dài; /b/ cuối nhẹ, không đọc “túp”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái tuýp",
+    "definition": "Ống mềm có nắp đựng kem đánh răng, thuốc mỡ, keo.",
+    "examples": [
+     {
+      "en": "Squeeze the tube from the bottom.",
+      "vi": "Bóp tuýp từ dưới lên."
+     },
+     {
+      "en": "I need a new tube of toothpaste.",
+      "vi": "Tôi cần một tuýp kem đánh răng mới."
+     },
+     {
+      "en": "There's a tube of sun cream in my bag.",
+      "vi": "Trong túi tôi có một tuýp kem chống nắng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái ống",
+    "definition": "Ống dài, rỗng bằng nhựa, kim loại, cao su để dẫn chất lỏng hoặc khí.",
+    "examples": [
+     {
+      "en": "The doctor put a tube into his nose.",
+      "vi": "Bác sĩ luồn một ống vào mũi ông ấy."
+     },
+     {
+      "en": "Water flows through this plastic tube.",
+      "vi": "Nước chảy qua ống nhựa này."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tàu điện ngầm London",
+    "definition": "Hệ thống tàu điện ngầm ở London (the Tube).",
+    "examples": [
+     {
+      "en": "We took the Tube to Oxford Street.",
+      "vi": "Chúng tôi đi tàu điện ngầm đến phố Oxford."
+     },
+     {
+      "en": "The Tube is busy in the morning.",
+      "vi": "Tàu điện ngầm đông vào buổi sáng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tubes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a tube of toothpaste",
+    "vi": "một tuýp kem đánh răng"
+   },
+   {
+    "en": "test tube",
+    "vi": "ống nghiệm"
+   },
+   {
+    "en": "inner tube",
+    "vi": "săm xe"
+   },
+   {
+    "en": "take the Tube",
+    "vi": "đi tàu điện ngầm (London)"
+   },
+   {
+    "en": "Tube station",
+    "vi": "ga tàu điện ngầm"
+   }
+  ],
+  "usage_notes": [
+   "“The Tube” viết hoa khi chỉ tàu điện ngầm London; ở Mỹ gọi là “subway”.",
+   "Lượng: a tube of glue/cream/toothpaste."
+  ],
+  "confusables": [
+   {
+    "word": "tub",
+    "note": "hộp tròn, chậu; nguyên âm ngắn /ʌ/."
+   },
+   {
+    "word": "pipe",
+    "note": "ống dẫn cứng, đường ống."
+   }
+  ],
+  "related": [
+   "pipe",
+   "toothpaste",
+   "subway",
+   "underground",
+   "tube-house"
+  ]
+ },
+ "timber": {
+  "ipa": {
+   "uk": "/ˈtɪmbə/",
+   "us": "/ˈtɪmbər/"
+  },
+  "syllables": "tim·ber",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: TIM-ber; âm cuối /ə/ nhẹ.",
+   "Âm /mb/ đọc liền, môi ngậm rồi bật."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gỗ xây dựng, gỗ xẻ",
+    "definition": "Gỗ đã cưa xẻ dùng để xây nhà, đóng đồ (Anh).",
+    "examples": [
+     {
+      "en": "The old house is built of timber.",
+      "vi": "Ngôi nhà cổ được dựng bằng gỗ."
+     },
+     {
+      "en": "The truck is carrying timber to the factory.",
+      "vi": "Xe tải đang chở gỗ đến nhà máy."
+     },
+     {
+      "en": "Illegal timber is a big problem.",
+      "vi": "Gỗ khai thác trái phép là vấn đề lớn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cây lấy gỗ, rừng gỗ",
+    "definition": "Cây cối trồng để khai thác gỗ.",
+    "examples": [
+     {
+      "en": "This forest is grown for timber.",
+      "vi": "Khu rừng này được trồng để lấy gỗ."
+     },
+     {
+      "en": "They cut timber in the mountains.",
+      "vi": "Họ đốn gỗ trên núi."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "timber frame",
+    "vi": "khung gỗ"
+   },
+   {
+    "en": "timber industry",
+    "vi": "ngành gỗ"
+   },
+   {
+    "en": "timber house",
+    "vi": "nhà gỗ"
+   },
+   {
+    "en": "illegal logging",
+    "vi": "khai thác gỗ trái phép"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh dùng “timber”, người Mỹ hay dùng “lumber” cho gỗ xẻ.",
+   "Không đếm được; “wood” là từ chung cho gỗ."
+  ],
+  "synonyms": [
+   "wood",
+   "lumber"
+  ],
+  "related": [
+   "wood",
+   "log",
+   "forest",
+   "plank",
+   "material"
+  ]
+ },
+ "trot": {
+  "ipa": {
+   "uk": "/trɒt/",
+   "us": "/trɑːt/"
+  },
+  "syllables": "trot",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Cụm /tr/ đầu đọc liền; giọng Anh “o” ngắn /ɒ/, giọng Mỹ /ɑː/.",
+   "Âm /t/ cuối dứt khoát, không đọc “trốt-tơ”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "chạy nước kiệu",
+    "definition": "(Ngựa) chạy nhanh hơn đi bộ nhưng chậm hơn phi.",
+    "examples": [
+     {
+      "en": "The horse trotted along the beach.",
+      "vi": "Con ngựa chạy nước kiệu dọc bãi biển."
+     },
+     {
+      "en": "The pony trots slowly around the field.",
+      "vi": "Con ngựa lùn chạy kiệu chậm quanh bãi cỏ."
+     },
+     {
+      "en": "Can you make your horse trot?",
+      "vi": "Bạn cho ngựa chạy kiệu được không?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chạy lon ton, đi nhanh bước ngắn",
+    "definition": "(Người, con vật nhỏ) đi nhanh với bước ngắn.",
+    "examples": [
+     {
+      "en": "The little boy trotted after his mother.",
+      "vi": "Cậu bé lon ton chạy theo mẹ."
+     },
+     {
+      "en": "The dog trotted happily beside me.",
+      "vi": "Con chó lon ton chạy vui vẻ bên tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nước kiệu",
+    "definition": "Bước chạy kiệu của ngựa.",
+    "examples": [
+     {
+      "en": "The horse slowed to a trot.",
+      "vi": "Con ngựa chậm lại thành nước kiệu."
+     },
+     {
+      "en": "We went at a gentle trot.",
+      "vi": "Chúng tôi đi nước kiệu nhẹ nhàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "trots"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "trotted"
+   },
+   {
+    "label": "V-ing",
+    "form": "trotting"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at a trot",
+    "vi": "chạy nước kiệu"
+   },
+   {
+    "en": "break into a trot",
+    "vi": "chuyển sang chạy kiệu"
+   },
+   {
+    "en": "trot along",
+    "vi": "chạy lon ton"
+   },
+   {
+    "en": "trot out",
+    "vi": "nói đi nói lại (lý do cũ)"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "on the trot",
+    "vi": "liên tiếp (Anh, thân mật)",
+    "example": "They won five games on the trot."
+   }
+  ],
+  "usage_notes": [
+   "Thứ tự tốc độ của ngựa: walk (đi bộ) – trot (kiệu) – canter (phi nhỏ) – gallop (phi nước đại).",
+   "Quá khứ nhân đôi “t”: trotted."
+  ],
+  "confusables": [
+   {
+    "word": "gallop",
+    "note": "phi nước đại, nhanh hơn trot."
+   },
+   {
+    "word": "jog",
+    "note": "chạy bộ chậm (người)."
+   }
+  ],
+  "related": [
+   "gallop",
+   "canter",
+   "horse",
+   "pony",
+   "jog"
+  ]
+ },
+ "tame": {
+  "ipa": {
+   "uk": "/teɪm/",
+   "us": "/teɪm/"
+  },
+  "syllables": "tame",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /eɪ/: TEIM; \"e\" cuối câm.",
+   "Âm /m/ cuối khép môi rõ, không đọc \"tê\"."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đã thuần, hiền (thú vật)",
+    "definition": "Không còn hoang dã, quen với người, không cắn hay sợ người.",
+    "examples": [
+     {
+      "en": "The deer in this park are very tame.",
+      "vi": "Hươu trong công viên này rất dạn người."
+     },
+     {
+      "en": "Is this monkey tame?",
+      "vi": "Con khỉ này đã thuần chưa?"
+     },
+     {
+      "en": "The bird became tame and ate from my hand.",
+      "vi": "Con chim đã thuần, ăn từ tay tôi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thuần hóa, chế ngự",
+    "definition": "Làm cho con vật hoang quen với người; kiểm soát điều gì đó.",
+    "examples": [
+     {
+      "en": "People tamed horses thousands of years ago.",
+      "vi": "Con người thuần hóa ngựa từ hàng nghìn năm trước."
+     },
+     {
+      "en": "The government is trying to tame inflation.",
+      "vi": "Chính phủ đang cố kiềm chế lạm phát."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nhạt nhẽo, kém hấp dẫn",
+    "definition": "Không thú vị, không sôi động như mong đợi.",
+    "examples": [
+     {
+      "en": "The film was quite tame.",
+      "vi": "Bộ phim khá nhạt."
+     },
+     {
+      "en": "The party was tame compared to last year.",
+      "vi": "Bữa tiệc nhạt nhẽo so với năm ngoái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "tamer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "tamest"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "tamed"
+   },
+   {
+    "label": "V-ing",
+    "form": "taming"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tame animal",
+    "vi": "con vật đã thuần"
+   },
+   {
+    "en": "tame a wild horse",
+    "vi": "thuần một con ngựa hoang"
+   },
+   {
+    "en": "tame inflation",
+    "vi": "kiềm chế lạm phát"
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa là \"wild\". Với vật nuôi trong nhà nói chung dùng \"domestic\".",
+   "Nghĩa \"nhạt nhẽo\" thường dùng cho phim, truyện, bữa tiệc."
+  ],
+  "confusables": [
+   {
+    "word": "domestic",
+    "note": "được nuôi trong nhà (loài gia súc, gia cầm)."
+   },
+   {
+    "word": "time",
+    "note": "thời gian: âm /aɪ/."
+   }
+  ],
+  "synonyms": [
+   "gentle",
+   "domesticated"
+  ],
+  "antonyms": [
+   "wild",
+   "fierce"
+  ],
+  "related": [
+   "wild",
+   "pet",
+   "animal"
+  ]
+ },
+ "toilet-brush": {
+  "ipa": {
+   "uk": "/ˈtɔɪlət brʌʃ/",
+   "us": "/ˈtɔɪlət brʌʃ/"
+  },
+  "syllables": "toi·let brush",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"toilet\" đọc /ˈtɔɪlət/: TOI-lət, không đọc \"toa-lét\".",
+   "\"brush\" có /ʌ/ ngắn, cuối /ʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chổi cọ bồn cầu",
+    "definition": "Bàn chải cán dài dùng để cọ bên trong bồn cầu.",
+    "examples": [
+     {
+      "en": "The toilet brush is next to the toilet.",
+      "vi": "Chổi cọ bồn cầu ở cạnh bồn cầu."
+     },
+     {
+      "en": "Use the toilet brush every few days.",
+      "vi": "Vài ngày lại dùng chổi cọ bồn cầu một lần."
+     },
+     {
+      "en": "We need a new toilet brush.",
+      "vi": "Nhà mình cần chổi cọ bồn cầu mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "toilet brushes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "toilet cleaner",
+    "vi": "nước tẩy bồn cầu"
+   },
+   {
+    "en": "scrub the toilet",
+    "vi": "cọ bồn cầu",
+    "example": "Scrub the toilet with the toilet brush."
+   }
+  ],
+  "usage_notes": [
+   "Chú ý phát âm \"toilet\" theo kiểu tiếng Anh, không theo cách nói \"toa-lét\" của tiếng Việt."
+  ],
+  "related": [
+   "toilet",
+   "brush",
+   "clean the bathroom",
+   "plunger"
+  ]
+ },
+ "trim-the-hedge": {
+  "ipa": {
+   "uk": "/ˌtrɪm ðə ˈhedʒ/",
+   "us": "/ˌtrɪm ðə ˈhedʒ/"
+  },
+  "syllables": "trim the hedge",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"hedge\" đọc /hedʒ/: HEJ, chữ \"d\" câm.",
+   "Cụm /tr/ trong \"trim\" đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "tỉa hàng rào cây",
+    "definition": "Cắt tỉa hàng cây bụi trồng làm rào cho gọn, đẹp.",
+    "examples": [
+     {
+      "en": "Grandpa trims the hedge every month.",
+      "vi": "Tháng nào ông cũng tỉa hàng rào cây."
+     },
+     {
+      "en": "We trimmed the hedge before Tet.",
+      "vi": "Chúng tôi tỉa hàng rào cây trước Tết."
+     },
+     {
+      "en": "Use big scissors to trim the hedge.",
+      "vi": "Dùng kéo lớn để tỉa hàng rào."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "trimmed the hedge"
+   },
+   {
+    "label": "V-ing",
+    "form": "trimming the hedge"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hedge trimmer",
+    "vi": "máy tỉa hàng rào"
+   },
+   {
+    "en": "garden shears",
+    "vi": "kéo tỉa cây"
+   },
+   {
+    "en": "mow the lawn",
+    "vi": "cắt cỏ"
+   }
+  ],
+  "usage_notes": [
+   "Nhân đôi \"m\": trimmed, trimming. \"Trim\" cũng dùng cho tóc: trim my hair (tỉa tóc)."
+  ],
+  "related": [
+   "hedge",
+   "garden",
+   "water the plants",
+   "trim"
+  ]
+ },
+ "take-out-the-rubbish": {
+  "ipa": {
+   "uk": "/ˌteɪk aʊt ðə ˈrʌbɪʃ/",
+   "us": "/ˌteɪk aʊt ðə ˈrʌbɪʃ/"
+  },
+  "syllables": "take out the rub·bish",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nối \"take out\" thành TEI-kaut.",
+   "\"rubbish\" đọc /ˈrʌbɪʃ/: RĂ-bish, trọng âm âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đổ rác",
+    "definition": "Mang túi rác trong nhà ra thùng rác lớn hoặc điểm thu gom.",
+    "examples": [
+     {
+      "en": "Can you take out the rubbish tonight?",
+      "vi": "Tối nay con đi đổ rác nhé?"
+     },
+     {
+      "en": "The rubbish truck comes at 8 pm, so take out the rubbish now.",
+      "vi": "Xe rác đến lúc 8 giờ tối, nên đi đổ rác bây giờ đi."
+     },
+     {
+      "en": "I took out the rubbish this morning.",
+      "vi": "Sáng nay tôi đã đổ rác."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "took out the rubbish"
+   },
+   {
+    "label": "V-ing",
+    "form": "taking out the rubbish"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take the rubbish out",
+    "vi": "đổ rác"
+   },
+   {
+    "en": "bin bag",
+    "vi": "túi rác"
+   },
+   {
+    "en": "rubbish bin",
+    "vi": "thùng rác"
+   }
+  ],
+  "usage_notes": [
+   "\"Rubbish\" là Anh – Anh; Anh – Mỹ nói \"take out the trash/garbage\".",
+   "\"Rubbish\" còn có nghĩa vớ vẩn: That's rubbish!"
+  ],
+  "synonyms": [
+   "take out the trash",
+   "take out the garbage"
+  ],
+  "related": [
+   "rubbish",
+   "bin bag",
+   "recycling bin",
+   "sort the recycling"
+  ]
+ },
+ "telescope": {
+  "ipa": {
+   "uk": "/ˈtelɪskəʊp/",
+   "us": "/ˈtelɪskoʊp/"
+  },
+  "syllables": "tel·e·scope",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: TE-li-skâup.",
+   "Âm cuối /skəʊp/ có /əʊ/ như \"âu\", không đọc \"xcốp\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kính thiên văn",
+    "definition": "Dụng cụ dạng ống có thấu kính, giúp nhìn rõ vật ở rất xa như sao, hành tinh.",
+    "examples": [
+     {
+      "en": "We looked at the Moon through a telescope.",
+      "vi": "Chúng tôi nhìn Mặt Trăng qua kính thiên văn."
+     },
+     {
+      "en": "Galileo used a telescope to study Jupiter.",
+      "vi": "Galileo dùng kính thiên văn để nghiên cứu sao Mộc."
+     },
+     {
+      "en": "The new space telescope sends amazing photos.",
+      "vi": "Kính thiên văn vũ trụ mới gửi về những bức ảnh tuyệt đẹp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "telescopes"
+   },
+   {
+    "label": "Tính từ",
+    "form": "telescopic",
+    "ipa": "/ˌtelɪˈskɒpɪk/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "look through a telescope",
+    "vi": "nhìn qua kính thiên văn"
+   },
+   {
+    "en": "space telescope",
+    "vi": "kính thiên văn không gian"
+   },
+   {
+    "en": "powerful telescope",
+    "vi": "kính thiên văn mạnh"
+   }
+  ],
+  "usage_notes": [
+   "Tiền tố \"tele-\" = xa (telephone, television). \"Microscope\" là kính hiển vi, nhìn vật rất nhỏ."
+  ],
+  "confusables": [
+   {
+    "word": "microscope",
+    "note": "kính hiển vi."
+   },
+   {
+    "word": "binoculars",
+    "note": "ống nhòm (hai mắt)."
+   }
+  ],
+  "related": [
+   "observatory",
+   "lens",
+   "star",
+   "planet"
+  ]
+ },
+ "test-tube": {
+  "ipa": {
+   "uk": "/ˈtest tjuːb/",
+   "us": "/ˈtest tuːb/"
+  },
+  "syllables": "test tube",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở \"TEST\"; /t/ cuối \"test\" nối vào /t/ đầu \"tube\".",
+   "Giọng Anh \"tube\" /tjuːb/ nghe như \"chiub\", giọng Mỹ /tuːb/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ống nghiệm",
+    "definition": "Ống thủy tinh nhỏ, dài, một đầu kín, dùng trong thí nghiệm.",
+    "examples": [
+     {
+      "en": "Pour the liquid into a test tube.",
+      "vi": "Rót chất lỏng vào ống nghiệm."
+     },
+     {
+      "en": "The test tube broke when I heated it.",
+      "vi": "Ống nghiệm bị vỡ khi tôi đun nóng."
+     },
+     {
+      "en": "Put the test tubes back in the rack.",
+      "vi": "Cắm các ống nghiệm lại vào giá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "test tubes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "test tube rack",
+    "vi": "giá để ống nghiệm"
+   },
+   {
+    "en": "test-tube baby",
+    "vi": "em bé thụ tinh ống nghiệm"
+   }
+  ],
+  "usage_notes": [
+   "Khi làm tính từ thì có gạch nối: a test-tube baby."
+  ],
+  "related": [
+   "experiment",
+   "lab coat",
+   "microscope",
+   "laboratory"
+  ]
+ },
+ "twinkle": {
+  "ipa": {
+   "uk": "/ˈtwɪŋkl/",
+   "us": "/ˈtwɪŋkl/"
+  },
+  "syllables": "twin·kle",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"nk\" đọc /ŋk/: lưỡi chạm vòm mềm như \"tw-ing-kl\".",
+   "Âm cuối /kl/, không thêm \"ơ\" thành \"twin-cơ-lơ\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "lấp lánh",
+    "definition": "(Ánh sao, đèn) sáng nhấp nháy nhẹ nhàng.",
+    "examples": [
+     {
+      "en": "Stars twinkle in the night sky.",
+      "vi": "Những ngôi sao lấp lánh trên bầu trời đêm."
+     },
+     {
+      "en": "The city lights twinkled below us.",
+      "vi": "Ánh đèn thành phố lấp lánh bên dưới."
+     },
+     {
+      "en": "Christmas lights twinkle on the tree.",
+      "vi": "Đèn Giáng sinh nhấp nháy trên cây thông."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "(mắt) ánh lên",
+    "definition": "Mắt sáng lên vì vui vẻ hoặc tinh nghịch.",
+    "examples": [
+     {
+      "en": "Her eyes twinkled when she laughed.",
+      "vi": "Mắt cô ấy ánh lên khi cô cười."
+     },
+     {
+      "en": "Grandpa's eyes twinkle when he tells jokes.",
+      "vi": "Mắt ông ánh lên mỗi khi ông kể chuyện cười."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ánh lấp lánh",
+    "definition": "Ánh sáng nhấp nháy hoặc vẻ tinh nghịch trong mắt.",
+    "examples": [
+     {
+      "en": "He said it with a twinkle in his eye.",
+      "vi": "Anh ấy nói câu đó với ánh mắt tinh nghịch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "twinkles"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "twinkled"
+   },
+   {
+    "label": "V-ing",
+    "form": "twinkling"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "twinkling stars",
+    "vi": "những ngôi sao lấp lánh"
+   },
+   {
+    "en": "a twinkle in somebody's eye",
+    "vi": "ánh mắt tinh nghịch, vui vẻ"
+   },
+   {
+    "en": "in the twinkling of an eye",
+    "vi": "trong nháy mắt",
+    "example": "It was over in the twinkling of an eye."
+   }
+  ],
+  "usage_notes": [
+   "Bài hát thiếu nhi \"Twinkle, Twinkle, Little Star\" là ví dụ quen thuộc nhất.",
+   "\"Twinkle\" là ánh sáng nhấp nháy nhẹ; \"sparkle\" là lấp lánh rực rỡ hơn."
+  ],
+  "confusables": [
+   {
+    "word": "sparkle",
+    "note": "lấp lánh rực rỡ, như kim cương, mặt nước."
+   }
+  ],
+  "synonyms": [
+   "sparkle",
+   "glitter",
+   "shine",
+   "flicker"
+  ],
+  "related": [
+   "star",
+   "light",
+   "night sky"
+  ]
+ },
+ "trench": {
+  "ipa": {
+   "uk": "/trentʃ/",
+   "us": "/trentʃ/"
+  },
+  "syllables": "trench",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Cụm /tr/ đầu đọc liền; âm cuối /ntʃ/ như \"n\" rồi \"ch\".",
+   "Âm /e/ ngắn như \"e\" tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rãnh, hố đào",
+    "definition": "Rãnh dài và sâu đào xuống đất, ví dụ để đặt ống, cáp hoặc làm móng.",
+    "examples": [
+     {
+      "en": "Workers dug a trench for the water pipe.",
+      "vi": "Công nhân đào rãnh để đặt ống nước."
+     },
+     {
+      "en": "Be careful, there's a deep trench here.",
+      "vi": "Cẩn thận, ở đây có hố đào sâu."
+     },
+     {
+      "en": "The trench was filled with concrete.",
+      "vi": "Rãnh được đổ đầy bê tông."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chiến hào",
+    "definition": "Hào dài đào để lính ẩn nấp trong chiến tranh.",
+    "examples": [
+     {
+      "en": "Soldiers hid in the trenches.",
+      "vi": "Binh lính ẩn nấp trong chiến hào."
+     },
+     {
+      "en": "You can visit old trenches at Dien Bien Phu.",
+      "vi": "Bạn có thể tham quan chiến hào cũ ở Điện Biên Phủ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "trenches"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dig a trench",
+    "vi": "đào rãnh"
+   },
+   {
+    "en": "trench coat",
+    "vi": "áo măng tô",
+    "example": "He wore a long trench coat."
+   }
+  ],
+  "usage_notes": [
+   "\"Trench\" dài và sâu hơn \"ditch\" (mương); \"ditch\" thường là mương thoát nước ven ruộng, đường."
+  ],
+  "confusables": [
+   {
+    "word": "ditch",
+    "note": "mương, rãnh nông bên đường hoặc ruộng."
+   }
+  ],
+  "synonyms": [
+   "ditch",
+   "channel"
+  ],
+  "related": [
+   "dig",
+   "foundation",
+   "pipe"
+  ]
+ },
+ "tariff": {
+  "ipa": {
+   "uk": "/ˈtærɪf/",
+   "us": "/ˈterɪf/"
+  },
+  "syllables": "tar·iff",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: TAR-iff; đừng nhấn âm sau theo kiểu \"ta-ríp\".",
+   "Âm cuối /f/ phải rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuế quan",
+    "definition": "Thuế đánh vào hàng hóa nhập khẩu hoặc xuất khẩu.",
+    "pattern": "tariff on + hàng hóa",
+    "examples": [
+     {
+      "en": "The US raised tariffs on steel.",
+      "vi": "Mỹ tăng thuế quan với thép."
+     },
+     {
+      "en": "The trade deal cut tariffs on rice.",
+      "vi": "Hiệp định thương mại giảm thuế quan với gạo."
+     },
+     {
+      "en": "High tariffs make imported cars expensive.",
+      "vi": "Thuế quan cao khiến ô tô nhập khẩu đắt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "biểu giá, bảng giá",
+    "definition": "Danh sách giá cước, giá dịch vụ (điện, khách sạn…).",
+    "examples": [
+     {
+      "en": "The hotel tariff is on the website.",
+      "vi": "Bảng giá phòng khách sạn có trên website."
+     },
+     {
+      "en": "Electricity tariffs will rise next month.",
+      "vi": "Giá điện sẽ tăng vào tháng sau."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tariffs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "impose tariffs on",
+    "vi": "áp thuế quan lên",
+    "example": "They imposed tariffs on imported goods."
+   },
+   {
+    "en": "cut tariffs",
+    "vi": "giảm thuế quan"
+   },
+   {
+    "en": "tariff barrier",
+    "vi": "hàng rào thuế quan"
+   }
+  ],
+  "usage_notes": [
+   "Giới từ đi kèm là \"on\": a tariff on cars.",
+   "Viết hai chữ \"f\", một chữ \"r\": tariff."
+  ],
+  "synonyms": [
+   "duty",
+   "tax"
+  ],
+  "related": [
+   "import duty",
+   "quota",
+   "free trade agreement",
+   "customs"
+  ]
+ },
+ "track-an-order": {
+  "ipa": {
+   "uk": "/ˌtræk ən ˈɔːdə/",
+   "us": "/ˌtræk ən ˈɔːrdər/"
+  },
+  "syllables": "track an or·der",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nối \"track an order\" thành \"tra-kə-nor-də\".",
+   "\"track\" có /æ/ mở và cụm /tr/ đầu."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "theo dõi đơn hàng",
+    "definition": "Kiểm tra đơn hàng đang ở đâu, bao giờ đến.",
+    "examples": [
+     {
+      "en": "You can track your order on the app.",
+      "vi": "Bạn có thể theo dõi đơn hàng trên ứng dụng."
+     },
+     {
+      "en": "Enter your phone number to track an order.",
+      "vi": "Nhập số điện thoại để theo dõi đơn hàng."
+     },
+     {
+      "en": "I tracked the order and it's in Da Nang now.",
+      "vi": "Tôi theo dõi đơn hàng và giờ nó đang ở Đà Nẵng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "tracked an order"
+   },
+   {
+    "label": "V-ing",
+    "form": "tracking an order"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tracking number",
+    "vi": "mã vận đơn, mã theo dõi",
+    "example": "Here is your tracking number."
+   },
+   {
+    "en": "order status",
+    "vi": "tình trạng đơn hàng"
+   }
+  ],
+  "usage_notes": [
+   "Trên website thường thấy nút \"Track your order\"."
+  ],
+  "related": [
+   "track",
+   "tracking number",
+   "express delivery",
+   "dispatch"
+  ]
+ },
+ "transport": {
+  "ipa": {
+   "uk": "/ˈtrænspɔːt/",
+   "us": "/ˈtrænspɔːrt/"
+  },
+  "syllables": "trans·port",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Danh từ nhấn âm đầu: TRANS-port; động từ nhấn âm sau: trans-PORT.",
+   "Cụm /tr/ đầu đọc liền, /sp/ không bật hơi \"p\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giao thông, phương tiện đi lại",
+    "definition": "Hệ thống hoặc phương tiện đưa người, hàng đi từ nơi này đến nơi khác.",
+    "examples": [
+     {
+      "en": "Public transport in Hanoi is getting better.",
+      "vi": "Giao thông công cộng ở Hà Nội đang tốt dần lên."
+     },
+     {
+      "en": "What's the cheapest form of transport?",
+      "vi": "Phương tiện đi lại nào rẻ nhất?"
+     },
+     {
+      "en": "The hotel provides free transport to the airport.",
+      "vi": "Khách sạn đưa đón miễn phí ra sân bay."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "vận chuyển, vận tải",
+    "definition": "Chở người hoặc hàng hóa đi bằng xe, tàu, máy bay.",
+    "pattern": "transport something (from A) to B",
+    "examples": [
+     {
+      "en": "The goods are transported by train.",
+      "vi": "Hàng được vận chuyển bằng tàu hỏa."
+     },
+     {
+      "en": "Trucks transport rice from the Mekong Delta.",
+      "vi": "Xe tải chở gạo từ đồng bằng sông Cửu Long."
+     },
+     {
+      "en": "We need to transport the furniture carefully.",
+      "vi": "Chúng ta cần vận chuyển đồ nội thất cẩn thận."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đưa (tâm trí) về",
+    "definition": "Làm cho người ta có cảm giác như đang ở thời điểm, nơi khác.",
+    "examples": [
+     {
+      "en": "The music transported me back to my childhood.",
+      "vi": "Bản nhạc đưa tôi về thời thơ ấu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "transported"
+   },
+   {
+    "label": "V-ing",
+    "form": "transporting"
+   },
+   {
+    "label": "Danh từ",
+    "form": "transportation"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "public transport",
+    "vi": "giao thông công cộng"
+   },
+   {
+    "en": "means of transport",
+    "vi": "phương tiện giao thông"
+   },
+   {
+    "en": "transport costs",
+    "vi": "chi phí vận chuyển"
+   },
+   {
+    "en": "road transport",
+    "vi": "vận tải đường bộ"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh dùng \"transport\"; Anh – Mỹ hay dùng \"transportation\" cho nghĩa danh từ.",
+   "Danh từ không đếm được: không nói \"a transport\" khi chỉ phương tiện chung."
+  ],
+  "synonyms": [
+   "carry",
+   "ship",
+   "move"
+  ],
+  "related": [
+   "transportation",
+   "logistics",
+   "vehicle",
+   "route"
+  ]
+ },
+ "transit": {
+  "ipa": {
+   "uk": "/ˈtrænzɪt/",
+   "us": "/ˈtrænzɪt/"
+  },
+  "syllables": "tran·sit",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: TRAN-sit; chữ \"s\" thường đọc /z/.",
+   "Âm cuối /ɪt/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quá cảnh",
+    "definition": "Việc đi qua một nơi (sân bay, nước) để đến nơi khác.",
+    "examples": [
+     {
+      "en": "We had a three-hour transit in Bangkok.",
+      "vi": "Chúng tôi quá cảnh ba tiếng ở Bangkok."
+     },
+     {
+      "en": "Do I need a visa for transit?",
+      "vi": "Tôi có cần visa quá cảnh không?"
+     },
+     {
+      "en": "Goods in transit through Laos are not taxed.",
+      "vi": "Hàng quá cảnh qua Lào không bị đánh thuế."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đang trên đường vận chuyển",
+    "definition": "Tình trạng hàng hóa đang được chở đi, chưa tới nơi.",
+    "examples": [
+     {
+      "en": "Your parcel is in transit.",
+      "vi": "Bưu kiện của bạn đang trên đường vận chuyển."
+     },
+     {
+      "en": "Some glasses broke in transit.",
+      "vi": "Vài cái cốc bị vỡ trong lúc vận chuyển."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giao thông công cộng (Mỹ)",
+    "definition": "Hệ thống xe buýt, tàu điện trong thành phố.",
+    "examples": [
+     {
+      "en": "The city needs better public transit.",
+      "vi": "Thành phố cần hệ thống giao thông công cộng tốt hơn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in transit",
+    "vi": "đang vận chuyển; đang quá cảnh"
+   },
+   {
+    "en": "transit passenger",
+    "vi": "hành khách quá cảnh"
+   },
+   {
+    "en": "transit visa",
+    "vi": "thị thực quá cảnh"
+   },
+   {
+    "en": "transit time",
+    "vi": "thời gian vận chuyển"
+   }
+  ],
+  "usage_notes": [
+   "\"In transit\" là cụm rất hay gặp trên trang theo dõi đơn hàng.",
+   "Khác \"transition\" (sự chuyển tiếp)."
+  ],
+  "confusables": [
+   {
+    "word": "transition",
+    "note": "sự chuyển đổi, chuyển tiếp."
+   },
+   {
+    "word": "transfer",
+    "note": "chuyển (chuyến bay, tiền); đổi chuyến."
+   }
+  ],
+  "related": [
+   "transport",
+   "route",
+   "border gate",
+   "layover"
+  ]
  }
 }

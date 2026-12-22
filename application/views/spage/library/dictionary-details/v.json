@@ -8445,5 +8445,212 @@
    "banyan tree",
    "water"
   ]
+ },
+ "velvet": {
+  "ipa": {
+   "uk": "/ˈvelvɪt/",
+   "us": "/ˈvelvɪt/"
+  },
+  "syllables": "vel·vet",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VEL-vet. Cả hai /v/ đều cắn môi dưới, không đọc thành “b”.",
+   "Âm /l/ cuối âm tiết đầu đọc nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhung",
+    "definition": "Vải dày, mềm, mặt có lớp lông ngắn mịn và bóng.",
+    "examples": [
+     {
+      "en": "The singer wore a red velvet dress.",
+      "vi": "Ca sĩ mặc váy nhung đỏ."
+     },
+     {
+      "en": "Velvet feels soft and smooth.",
+      "vi": "Nhung sờ vào mềm mịn."
+     },
+     {
+      "en": "The theatre has velvet curtains.",
+      "vi": "Nhà hát có rèm nhung."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "velvety (mịn như nhung)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "velvet dress",
+    "vi": "váy nhung"
+   },
+   {
+    "en": "velvet sofa",
+    "vi": "ghế sofa bọc nhung"
+   },
+   {
+    "en": "red velvet cake",
+    "vi": "bánh red velvet"
+   },
+   {
+    "en": "crushed velvet",
+    "vi": "nhung nhàu"
+   }
+  ],
+  "usage_notes": [
+   "“Velvety” dùng để tả giọng hát, làn da hoặc vị rượu êm mượt: a velvety voice.",
+   "Không đếm được khi chỉ chất liệu."
+  ],
+  "related": [
+   "silk",
+   "fabric",
+   "satin",
+   "fur",
+   "linen"
+  ]
+ },
+ "venus": {
+  "ipa": {
+   "uk": "/ˈviːnəs/",
+   "us": "/ˈviːnəs/"
+  },
+  "syllables": "Ve·nus",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: VEE-nəs; /iː/ dài.",
+   "Âm /v/ rung môi, không đọc \"bê-nút\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sao Kim",
+    "definition": "Hành tinh thứ hai tính từ Mặt Trời, rất sáng trên bầu trời.",
+    "examples": [
+     {
+      "en": "Venus is the hottest planet.",
+      "vi": "Sao Kim là hành tinh nóng nhất."
+     },
+     {
+      "en": "You can see Venus in the early evening.",
+      "vi": "Bạn có thể thấy sao Kim lúc chập tối."
+     },
+     {
+      "en": "Venus is almost the same size as Earth.",
+      "vi": "Sao Kim có kích thước gần bằng Trái Đất."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the planet Venus",
+    "vi": "sao Kim"
+   },
+   {
+    "en": "the morning star",
+    "vi": "sao Mai (sao Kim lúc sáng)"
+   },
+   {
+    "en": "the evening star",
+    "vi": "sao Hôm (sao Kim lúc tối)"
+   }
+  ],
+  "usage_notes": [
+   "Người Việt gọi sao Kim là \"sao Mai\" (buổi sáng) hoặc \"sao Hôm\" (buổi tối).",
+   "\"Venus\" còn là nữ thần tình yêu La Mã."
+  ],
+  "related": [
+   "Mercury",
+   "Mars",
+   "planet",
+   "Earth"
+  ]
+ },
+ "varnish": {
+  "ipa": {
+   "uk": "/ˈvɑːnɪʃ/",
+   "us": "/ˈvɑːrnɪʃ/"
+  },
+  "syllables": "var·nish",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Âm /v/ đầu rung môi, không đọc thành \"b\".",
+   "Trọng âm ở âm đầu; âm cuối /ɪʃ/ như \"ish\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dầu bóng, véc-ni",
+    "definition": "Chất lỏng trong suốt quét lên gỗ để bảo vệ và làm bóng.",
+    "examples": [
+     {
+      "en": "Put two coats of varnish on the table.",
+      "vi": "Quét hai lớp dầu bóng lên bàn."
+     },
+     {
+      "en": "The varnish needs a day to dry.",
+      "vi": "Lớp véc-ni cần một ngày mới khô."
+     },
+     {
+      "en": "The old varnish is peeling off.",
+      "vi": "Lớp dầu bóng cũ đang bong ra."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "quét dầu bóng",
+    "definition": "Phủ một lớp dầu bóng lên bề mặt.",
+    "examples": [
+     {
+      "en": "We varnished the wooden door.",
+      "vi": "Chúng tôi quét dầu bóng cho cánh cửa gỗ."
+     },
+     {
+      "en": "Sand the chair before you varnish it.",
+      "vi": "Chà nhám ghế trước khi quét dầu bóng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "varnishes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "varnished"
+   },
+   {
+    "label": "V-ing",
+    "form": "varnishing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a coat of varnish",
+    "vi": "một lớp dầu bóng"
+   },
+   {
+    "en": "nail varnish",
+    "vi": "sơn móng tay (Anh)",
+    "example": "She bought red nail varnish."
+   }
+  ],
+  "usage_notes": [
+   "\"Nail varnish\" là cách nói Anh – Anh; Mỹ nói \"nail polish\"."
+  ],
+  "related": [
+   "paint",
+   "sand down",
+   "wood",
+   "plywood"
+  ]
  }
 }
