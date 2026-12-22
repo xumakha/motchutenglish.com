@@ -54644,5 +54644,4120 @@
    "impossible",
    "probability"
   ]
+ },
+ "centimetre": {
+  "ipa": {
+   "uk": "/ˈsentɪmiːtə/",
+   "us": "/ˈsentɪmiːtər/"
+  },
+  "syllables": "cen·ti·me·tre",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: CEN-ti-me-tre; chữ “c” đọc /s/.",
+   "Âm “me” có /iː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xăng-ti-mét",
+    "definition": "Đơn vị đo độ dài, bằng một phần trăm mét (viết tắt cm).",
+    "examples": [
+     {
+      "en": "This pencil is 15 centimetres long.",
+      "vi": "Cây bút chì này dài 15 xăng-ti-mét."
+     },
+     {
+      "en": "I grew five centimetres this year.",
+      "vi": "Năm nay em cao thêm năm phân."
+     },
+     {
+      "en": "Measure the line in centimetres.",
+      "vi": "Đo đoạn thẳng bằng xăng-ti-mét."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "centimetres"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "centimeter"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "cm"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "square centimetre",
+    "vi": "xăng-ti-mét vuông"
+   },
+   {
+    "en": "cubic centimetre",
+    "vi": "xăng-ti-mét khối"
+   },
+   {
+    "en": "in centimetres",
+    "vi": "tính bằng xăng-ti-mét"
+   }
+  ],
+  "usage_notes": [
+   "Người Việt hay gọi “phân”; tiếng Anh chỉ dùng “centimetre” hoặc “cm”.",
+   "1 cm = 10 mm; 100 cm = 1 m."
+  ],
+  "confusables": [
+   {
+    "word": "centimetre / centimeter",
+    "note": "chỉ khác cách viết Anh – Mỹ."
+   }
+  ],
+  "related": [
+   "metre",
+   "millimetre",
+   "ruler",
+   "measure"
+  ]
+ },
+ "cubic-centimetre": {
+  "ipa": {
+   "uk": "/ˌkjuːbɪk ˈsentɪmiːtə/",
+   "us": "/ˌkjuːbɪk ˈsentɪmiːtər/"
+  },
+  "syllables": "cu·bic cen·ti·me·tre",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“cubic” đọc /ˈkjuːbɪk/ như “kiu-bik”, trọng âm ở âm đầu.",
+   "Ký hiệu cm³ (hoặc cc) đọc là “cubic centimetres”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xăng-ti-mét khối",
+    "definition": "Đơn vị đo thể tích, bằng thể tích khối lập phương cạnh 1 xăng-ti-mét (cm³).",
+    "examples": [
+     {
+      "en": "The box has a volume of 64 cubic centimetres.",
+      "vi": "Cái hộp có thể tích 64 xăng-ti-mét khối."
+     },
+     {
+      "en": "One cubic centimetre of water weighs one gram.",
+      "vi": "Một xăng-ti-mét khối nước nặng một gam."
+     },
+     {
+      "en": "My motorbike has a 110 cc engine.",
+      "vi": "Xe máy của tôi có động cơ 110 phân khối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cubic centimetres"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "cubic centimeter"
+   },
+   {
+    "label": "Ký hiệu",
+    "form": "cm³ / cc"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in cubic centimetres",
+    "vi": "tính bằng xăng-ti-mét khối"
+   },
+   {
+    "en": "cc engine",
+    "vi": "động cơ ... phân khối"
+   }
+  ],
+  "usage_notes": [
+   "1 cm³ = 1 ml.",
+   "“Phân khối” xe máy chính là cc (cubic centimetres)."
+  ],
+  "confusables": [
+   {
+    "word": "square centimetre",
+    "note": "xăng-ti-mét vuông (diện tích)."
+   }
+  ],
+  "related": [
+   "cubic-metre",
+   "volume",
+   "millilitre"
+  ]
+ },
+ "cubic-metre": {
+  "ipa": {
+   "uk": "/ˌkjuːbɪk ˈmiːtə/",
+   "us": "/ˌkjuːbɪk ˈmiːtər/"
+  },
+  "syllables": "cu·bic me·tre",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“cubic” đọc /ˈkjuːbɪk/; “metre” có /iː/ dài.",
+   "Ký hiệu m³ đọc là “cubic metres”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mét khối",
+    "definition": "Đơn vị đo thể tích, bằng thể tích khối lập phương cạnh 1 mét (m³).",
+    "examples": [
+     {
+      "en": "The tank holds two cubic metres of water.",
+      "vi": "Bể chứa được hai mét khối nước."
+     },
+     {
+      "en": "We used 15 cubic metres of water last month.",
+      "vi": "Tháng trước nhà tôi dùng 15 khối nước."
+     },
+     {
+      "en": "One cubic metre equals 1,000 litres.",
+      "vi": "Một mét khối bằng 1.000 lít."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cubic metres"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "cubic meter"
+   },
+   {
+    "label": "Ký hiệu",
+    "form": "m³"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cubic metres of",
+    "vi": "... mét khối",
+    "example": "ten cubic metres of sand"
+   },
+   {
+    "en": "per cubic metre",
+    "vi": "mỗi mét khối"
+   }
+  ],
+  "usage_notes": [
+   "Người Việt hay nói tắt “khối” (15 khối nước); tiếng Anh phải nói đủ “cubic metres”.",
+   "1 m³ = 1.000 lít."
+  ],
+  "confusables": [
+   {
+    "word": "square metre",
+    "note": "mét vuông (diện tích)."
+   }
+  ],
+  "related": [
+   "cubic-centimetre",
+   "volume",
+   "capacity",
+   "litre"
+  ]
+ },
+ "capacity": {
+  "ipa": {
+   "uk": "/kəˈpæsəti/",
+   "us": "/kəˈpæsəti/"
+  },
+  "syllables": "ca·pac·i·ty",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: ca-PAC-i-ty.",
+   "Giọng Mỹ đọc /t/ cuối như “đ” nhẹ: kə-PAS-ə-đi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dung tích",
+    "definition": "Lượng chất lỏng tối đa mà một vật chứa được.",
+    "examples": [
+     {
+      "en": "The capacity of this bottle is 1.5 litres.",
+      "vi": "Dung tích của chai này là 1,5 lít."
+     },
+     {
+      "en": "What is the capacity of the fish tank?",
+      "vi": "Bể cá có dung tích bao nhiêu?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sức chứa",
+    "definition": "Số người hoặc lượng tối đa một nơi có thể chứa.",
+    "examples": [
+     {
+      "en": "My Dinh Stadium has a capacity of 40,000.",
+      "vi": "Sân vận động Mỹ Đình có sức chứa 40.000 người."
+     },
+     {
+      "en": "The bus was full to capacity.",
+      "vi": "Xe buýt đã chật kín."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khả năng, năng lực",
+    "definition": "Khả năng làm hoặc hiểu được điều gì.",
+    "pattern": "capacity for + N · capacity to + V",
+    "examples": [
+     {
+      "en": "Children have a great capacity to learn languages.",
+      "vi": "Trẻ em có khả năng học ngoại ngữ rất lớn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tư cách, vai trò",
+    "definition": "Vị trí, vai trò mà ai đó đảm nhận (trang trọng).",
+    "examples": [
+     {
+      "en": "She spoke in her capacity as class monitor.",
+      "vi": "Cô ấy phát biểu với tư cách lớp trưởng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "capacities"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "full to capacity",
+    "vi": "chật kín, đầy ắp"
+   },
+   {
+    "en": "seating capacity",
+    "vi": "số chỗ ngồi"
+   },
+   {
+    "en": "storage capacity",
+    "vi": "dung lượng lưu trữ"
+   },
+   {
+    "en": "in my capacity as",
+    "vi": "với tư cách là"
+   }
+  ],
+  "usage_notes": [
+   "Trong toán tiểu học, “capacity” là dung tích (đo bằng lít, ml); “volume” là thể tích (đo bằng cm³, m³).",
+   "Danh từ đếm được khi nói sức chứa cụ thể: a capacity of 500."
+  ],
+  "confusables": [
+   {
+    "word": "volume",
+    "note": "thể tích; âm lượng."
+   },
+   {
+    "word": "ability",
+    "note": "khả năng (thông dụng hơn)."
+   }
+  ],
+  "synonyms": [
+   "volume",
+   "space",
+   "ability"
+  ],
+  "related": [
+   "litre",
+   "volume",
+   "measuring-jug"
+  ]
+ },
+ "convert": {
+  "ipa": {
+   "uk": "/kənˈvɜːt/",
+   "us": "/kənˈvɜːrt/"
+  },
+  "syllables": "con·vert",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Động từ trọng âm ở âm thứ hai: con-VERT; danh từ (người cải đạo) trọng âm âm đầu: CON-vert.",
+   "/ɜː/ dài, giọng Mỹ có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đổi, chuyển đổi (đơn vị, tiền tệ)",
+    "definition": "Đổi một số đo hay khoản tiền sang đơn vị khác.",
+    "pattern": "convert A into/to B",
+    "examples": [
+     {
+      "en": "Convert 3 metres into centimetres.",
+      "vi": "Đổi 3 mét ra xăng-ti-mét."
+     },
+     {
+      "en": "Can you convert dollars to dong?",
+      "vi": "Bạn đổi đô la sang đồng được không?"
+     },
+     {
+      "en": "This app converts kilometres to miles.",
+      "vi": "Ứng dụng này đổi ki-lô-mét sang dặm."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cải tạo, chuyển đổi (công năng)",
+    "definition": "Thay đổi một vật để dùng vào mục đích khác.",
+    "examples": [
+     {
+      "en": "They converted the garage into a café.",
+      "vi": "Họ cải tạo nhà để xe thành quán cà phê."
+     },
+     {
+      "en": "The old factory was converted into flats.",
+      "vi": "Nhà máy cũ được chuyển thành căn hộ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chuyển đổi (tôn giáo, quan điểm)",
+    "definition": "Thay đổi niềm tin hay tôn giáo.",
+    "examples": [
+     {
+      "en": "He converted to Buddhism.",
+      "vi": "Anh ấy chuyển sang đạo Phật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "converted"
+   },
+   {
+    "label": "V-ing",
+    "form": "converting"
+   },
+   {
+    "label": "Danh từ",
+    "form": "conversion"
+   },
+   {
+    "label": "Danh từ (thiết bị)",
+    "form": "converter"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "convert into/to",
+    "vi": "đổi sang"
+   },
+   {
+    "en": "convert currency",
+    "vi": "đổi tiền tệ"
+   },
+   {
+    "en": "convert units",
+    "vi": "đổi đơn vị"
+   },
+   {
+    "en": "convert a file",
+    "vi": "chuyển đổi định dạng tệp",
+    "example": "Convert the file to PDF."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “into” hoặc “to”: convert cm to m / convert the room into an office.",
+   "Trong toán, “convert” = đổi đơn vị; danh từ là “conversion”."
+  ],
+  "confusables": [
+   {
+    "word": "change",
+    "note": "đổi (chung)."
+   },
+   {
+    "word": "exchange",
+    "note": "đổi tiền, trao đổi."
+   }
+  ],
+  "synonyms": [
+   "change",
+   "transform",
+   "turn into"
+  ],
+  "related": [
+   "conversion",
+   "metre",
+   "unit"
+  ]
+ },
+ "count-money": {
+  "ipa": {
+   "uk": "/ˌkaʊnt ˈmʌni/",
+   "us": "/ˌkaʊnt ˈmʌni/"
+  },
+  "syllables": "count mon·ey",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Count\" có nguyên âm đôi /aʊ/ như \"ao\"; \"money\" đọc /ˈmʌni/, chữ \"o\" là /ʌ/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đếm tiền",
+    "definition": "Tính xem có bao nhiêu tiền.",
+    "examples": [
+     {
+      "en": "The cashier counts money very fast.",
+      "vi": "Cô thu ngân đếm tiền rất nhanh."
+     },
+     {
+      "en": "Let's count the money in your piggy bank.",
+      "vi": "Mình đếm tiền trong lợn đất của em nhé."
+     },
+     {
+      "en": "Children learn to count money at school.",
+      "vi": "Học sinh học đếm tiền ở trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "counted money"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "count change",
+    "vi": "đếm tiền thối",
+    "example": "Count your change before you leave."
+   }
+  ],
+  "usage_notes": [
+   "\"Money\" không đếm được: không nói \"moneys\"; dùng \"how much money\"."
+  ],
+  "related": [
+   "money",
+   "coin",
+   "note",
+   "how-much"
+  ]
+ },
+ "circumference": {
+  "ipa": {
+   "uk": "/səˈkʌmfərəns/",
+   "us": "/sərˈkʌmfərəns/"
+  },
+  "syllables": "cir·cum·fer·ence",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: cir-CUM-fer-ence; âm đầu đọc yếu /sə/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chu vi hình tròn",
+    "definition": "Độ dài đường bao quanh một hình tròn.",
+    "examples": [
+     {
+      "en": "The circumference of a circle is π times the diameter.",
+      "vi": "Chu vi hình tròn bằng π nhân đường kính."
+     },
+     {
+      "en": "Find the circumference of the wheel.",
+      "vi": "Tính chu vi bánh xe."
+     },
+     {
+      "en": "The tree has a circumference of two metres.",
+      "vi": "Thân cây có chu vi hai mét."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đường vòng quanh, chu vi (vật tròn)",
+    "definition": "Đường bao quanh mép của một vật hay khu vực hình tròn.",
+    "examples": [
+     {
+      "en": "We walked around the circumference of the lake.",
+      "vi": "Chúng tôi đi bộ quanh vòng hồ."
+     },
+     {
+      "en": "Lights hang along the circumference of the tent.",
+      "vi": "Đèn treo dọc quanh mép lều."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "circumferences"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "circumference of a circle",
+    "vi": "chu vi hình tròn",
+    "example": "Calculate the circumference of a circle with radius 7 cm."
+   }
+  ],
+  "usage_notes": [
+   "Với đa giác, chu vi là \"perimeter\"; với hình tròn, dùng \"circumference\"."
+  ],
+  "confusables": [
+   {
+    "word": "perimeter",
+    "note": "chu vi của đa giác."
+   }
+  ],
+  "related": [
+   "diameter",
+   "radius",
+   "perimeter",
+   "circle"
+  ]
+ },
+ "clockwise": {
+  "ipa": {
+   "uk": "/ˈklɒkwaɪz/",
+   "us": "/ˈklɑːkwaɪz/"
+  },
+  "syllables": "clock·wise",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: CLOCK-wise; \"wise\" kết thúc bằng /z/."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "theo chiều kim đồng hồ",
+    "definition": "Quay cùng hướng với kim đồng hồ.",
+    "examples": [
+     {
+      "en": "Turn the key clockwise to lock the door.",
+      "vi": "Vặn chìa theo chiều kim đồng hồ để khóa cửa."
+     },
+     {
+      "en": "Rotate the square 90 degrees clockwise.",
+      "vi": "Xoay hình vuông 90 độ theo chiều kim đồng hồ."
+     },
+     {
+      "en": "The children walked clockwise around the tree.",
+      "vi": "Bọn trẻ đi vòng quanh cây theo chiều kim đồng hồ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "theo chiều kim đồng hồ",
+    "definition": "Có hướng quay giống kim đồng hồ.",
+    "examples": [
+     {
+      "en": "Make a clockwise turn.",
+      "vi": "Quay một vòng theo chiều kim đồng hồ."
+     },
+     {
+      "en": "The arrow shows a clockwise direction.",
+      "vi": "Mũi tên chỉ hướng theo chiều kim đồng hồ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "turn clockwise",
+    "vi": "quay theo chiều kim đồng hồ",
+    "example": "Turn the lid clockwise to close it."
+   },
+   {
+    "en": "clockwise direction",
+    "vi": "chiều kim đồng hồ",
+    "example": "Move the pieces in a clockwise direction."
+   }
+  ],
+  "usage_notes": [
+   "Ngược lại: \"anticlockwise\" (Anh) hoặc \"counterclockwise\" (Mỹ)."
+  ],
+  "antonyms": [
+   "anticlockwise",
+   "counterclockwise"
+  ],
+  "related": [
+   "rotate",
+   "quarter-turn",
+   "half-turn"
+  ]
+ },
+ "common-denominator": {
+  "ipa": {
+   "uk": "/ˌkɒmən dɪˈnɒmɪneɪtə/",
+   "us": "/ˌkɑːmən dɪˈnɑːməneɪtər/"
+  },
+  "syllables": "com·mon de·nom·i·na·tor",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"Common\" nhấn âm đầu: COM-mon; giọng Mỹ âm đầu /kɑː/ như \"ca\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mẫu số chung",
+    "definition": "Một số mà mẫu số của các phân số đều chia hết.",
+    "examples": [
+     {
+      "en": "6 is a common denominator of 1/2 and 1/3.",
+      "vi": "6 là mẫu số chung của 1/2 và 1/3."
+     },
+     {
+      "en": "Find a common denominator before you add.",
+      "vi": "Tìm mẫu số chung trước khi cộng."
+     },
+     {
+      "en": "Use the lowest common denominator to keep numbers small.",
+      "vi": "Dùng mẫu số chung nhỏ nhất để số gọn hơn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "điểm chung (nghĩa bóng)",
+    "definition": "Đặc điểm hay mối quan tâm mà mọi người trong nhóm đều có.",
+    "examples": [
+     {
+      "en": "Love of football is the common denominator in our group.",
+      "vi": "Tình yêu bóng đá là điểm chung của nhóm tôi."
+     },
+     {
+      "en": "Hard work is the common denominator of their success.",
+      "vi": "Sự chăm chỉ là điểm chung trong thành công của họ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "common denominators"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lowest common denominator",
+    "vi": "mẫu số chung nhỏ nhất",
+    "example": "What is the lowest common denominator of 1/4 and 1/6?"
+   }
+  ],
+  "usage_notes": [
+   "Quy đồng mẫu số nói là \"find a common denominator\" hoặc \"put fractions over a common denominator\"."
+  ],
+  "related": [
+   "denominator",
+   "add-fractions",
+   "compare-fractions",
+   "equivalent-fractions"
+  ]
+ },
+ "compare-fractions": {
+  "ipa": {
+   "uk": "/kəmˌpeə ˈfrækʃnz/",
+   "us": "/kəmˌper ˈfrækʃnz/"
+  },
+  "syllables": "com·pare frac·tions",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Compare\" nhấn âm thứ hai: com-PARE; âm đầu /kəm/ đọc yếu."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "so sánh phân số",
+    "definition": "Xác định phân số nào lớn hơn, bé hơn hoặc bằng nhau.",
+    "examples": [
+     {
+      "en": "Let's compare fractions with the same denominator.",
+      "vi": "Chúng ta so sánh các phân số cùng mẫu số."
+     },
+     {
+      "en": "To compare fractions, find a common denominator.",
+      "vi": "Để so sánh phân số, hãy quy đồng mẫu số."
+     },
+     {
+      "en": "We use pictures to compare fractions.",
+      "vi": "Chúng tôi dùng hình vẽ để so sánh phân số."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Dùng ký hiệu và cụm \"greater than\" (lớn hơn), \"less than\" (bé hơn), \"equal to\" (bằng)."
+  ],
+  "related": [
+   "order-fractions",
+   "greater-than",
+   "less-than",
+   "common-denominator"
+  ]
+ },
+ "count-back": {
+  "ipa": {
+   "uk": "/ˌkaʊnt ˈbæk/",
+   "us": "/ˌkaʊnt ˈbæk/"
+  },
+  "syllables": "count back",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn vào \"back\"; /t/ cuối của \"count\" gần như nuốt mất khi nói nhanh."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "đếm lùi",
+    "definition": "Đếm theo thứ tự giảm dần, thường dùng để làm phép trừ.",
+    "examples": [
+     {
+      "en": "Count back from 10 to 1.",
+      "vi": "Đếm lùi từ 10 về 1."
+     },
+     {
+      "en": "To find 9 minus 3, count back three.",
+      "vi": "Để tính 9 trừ 3, đếm lùi ba bước."
+     },
+     {
+      "en": "Use the number line to count back.",
+      "vi": "Dùng tia số để đếm lùi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "counted back"
+   }
+  ],
+  "usage_notes": [
+   "\"Count down\" cũng là đếm ngược, nhưng thường dùng khi chờ một sự kiện (đếm ngược đến Tết)."
+  ],
+  "confusables": [
+   {
+    "word": "count down",
+    "note": "đếm ngược thời gian đến một sự kiện."
+   }
+  ],
+  "antonyms": [
+   "count-on"
+  ],
+  "related": [
+   "count-on",
+   "subtract",
+   "number-line",
+   "skip-count"
+  ]
+ },
+ "count-on": {
+  "ipa": {
+   "uk": "/ˌkaʊnt ˈɒn/",
+   "us": "/ˌkaʊnt ˈɑːn/"
+  },
+  "syllables": "count on",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc nối /kaʊntɒn/: \"cao-ton\"; nhấn vào \"ON\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "đếm tiếp, đếm thêm",
+    "definition": "Bắt đầu từ một số rồi đếm tiếp lên để làm phép cộng.",
+    "examples": [
+     {
+      "en": "Start at 5 and count on 3.",
+      "vi": "Bắt đầu từ 5 và đếm thêm 3."
+     },
+     {
+      "en": "To add 8 and 2, count on from 8.",
+      "vi": "Để cộng 8 và 2, đếm tiếp từ 8."
+     },
+     {
+      "en": "Use your fingers to count on.",
+      "vi": "Dùng ngón tay để đếm tiếp."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "trông cậy vào, tin tưởng",
+    "definition": "Tin rằng ai sẽ giúp mình hoặc điều gì sẽ xảy ra.",
+    "pattern": "count on + sb/sth (to V)",
+    "examples": [
+     {
+      "en": "You can always count on me.",
+      "vi": "Bạn luôn có thể trông cậy vào mình."
+     },
+     {
+      "en": "We're counting on you to win.",
+      "vi": "Chúng tôi trông cậy vào bạn để giành chiến thắng."
+     },
+     {
+      "en": "Don't count on good weather.",
+      "vi": "Đừng trông chờ vào thời tiết đẹp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "counted on"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "count on me",
+    "vi": "cứ tin ở mình",
+    "example": "If you need help, count on me."
+   }
+  ],
+  "usage_notes": [
+   "Ngoài lớp học, \"count on\" chủ yếu mang nghĩa \"trông cậy vào\"."
+  ],
+  "synonyms": [
+   "rely on",
+   "depend on"
+  ],
+  "antonyms": [
+   "count-back"
+  ],
+  "related": [
+   "count-back",
+   "skip-count",
+   "number-line"
+  ]
+ },
+ "cherry": {
+  "ipa": {
+   "uk": "/ˈtʃeri/",
+   "us": "/ˈtʃeri/"
+  },
+  "syllables": "cher·ry",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Ch\" đọc /tʃ/ như \"ch\" bật hơi: CHE-ry, nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả anh đào, cherry",
+    "definition": "Quả nhỏ, tròn, màu đỏ sẫm, có hạt cứng ở giữa.",
+    "examples": [
+     {
+      "en": "Cherries are expensive in Vietnam.",
+      "vi": "Cherry ở Việt Nam khá đắt."
+     },
+     {
+      "en": "There is a cherry on top of the cake.",
+      "vi": "Có một quả cherry trên mặt bánh."
+     },
+     {
+      "en": "I bought a box of cherries from the US.",
+      "vi": "Tôi mua một hộp cherry Mỹ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cây anh đào; hoa anh đào",
+    "definition": "Cây cho quả anh đào hoặc nổi tiếng với hoa đẹp.",
+    "examples": [
+     {
+      "en": "Cherry trees bloom in Japan in spring.",
+      "vi": "Hoa anh đào nở ở Nhật vào mùa xuân."
+     },
+     {
+      "en": "Da Lat has many cherry blossom trees.",
+      "vi": "Đà Lạt có nhiều cây mai anh đào."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cherries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cherry blossom",
+    "vi": "hoa anh đào",
+    "example": "We went to see the cherry blossom."
+   },
+   {
+    "en": "cherry tomato",
+    "vi": "cà chua bi",
+    "example": "Add some cherry tomatoes to the salad."
+   },
+   {
+    "en": "cherry red",
+    "vi": "màu đỏ anh đào",
+    "example": "She bought cherry red lipstick."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "the cherry on the cake",
+    "vi": "điểm nhấn hoàn hảo, cái hay nhất thêm vào",
+    "example": "Winning the prize was the cherry on the cake."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều đổi \"y\" thành \"ies\": cherries."
+  ],
+  "confusables": [
+   {
+    "word": "sherry",
+    "note": "rượu vang mạnh Tây Ban Nha; âm đầu là /ʃ/."
+   }
+  ],
+  "related": [
+   "strawberry",
+   "blueberry",
+   "plum",
+   "fruit"
+  ]
+ },
+ "cranberry": {
+  "ipa": {
+   "uk": "/ˈkrænbəri/",
+   "us": "/ˈkrænberi/"
+  },
+  "syllables": "cran·ber·ry",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở “cran”, âm /æ/ mở rộng miệng.",
+   "Phát âm rõ cụm /kr/ ở đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả nam việt quất",
+    "definition": "Quả mọng nhỏ màu đỏ, vị rất chua, thường làm nước ép hoặc sấy.",
+    "examples": [
+     {
+      "en": "Cranberries are too sour to eat raw.",
+      "vi": "Nam việt quất quá chua để ăn sống."
+     },
+     {
+      "en": "She adds dried cranberries to her oatmeal.",
+      "vi": "Cô ấy cho nam việt quất sấy vào cháo yến mạch."
+     },
+     {
+      "en": "Cranberry juice is popular in America.",
+      "vi": "Nước ép nam việt quất phổ biến ở Mỹ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cranberries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cranberry juice",
+    "vi": "nước ép nam việt quất"
+   },
+   {
+    "en": "dried cranberries",
+    "vi": "nam việt quất sấy"
+   },
+   {
+    "en": "cranberry sauce",
+    "vi": "sốt nam việt quất",
+    "example": "Americans eat turkey with cranberry sauce."
+   }
+  ],
+  "usage_notes": [
+   "Ở Việt Nam nam việt quất chủ yếu bán dạng sấy khô hoặc nước ép đóng chai."
+  ],
+  "related": [
+   "berry",
+   "blueberry",
+   "raisin"
+  ]
+ },
+ "cashew": {
+  "ipa": {
+   "uk": "/ˈkæʃuː/",
+   "us": "/ˈkæʃuː/"
+  },
+  "syllables": "cash·ew",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu KA-shu; “sh” là /ʃ/ có hơi gió.",
+   "Một số người Mỹ nhấn âm sau: /kəˈʃuː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt điều; cây điều",
+    "definition": "Hạt cong hình quả thận, bùi, thường rang muối; cũng chỉ cây điều.",
+    "examples": [
+     {
+      "en": "Binh Phuoc is famous for cashews.",
+      "vi": "Bình Phước nổi tiếng với hạt điều."
+     },
+     {
+      "en": "I brought roasted cashews as a gift.",
+      "vi": "Tôi mang hạt điều rang làm quà."
+     },
+     {
+      "en": "Vietnam exports a lot of cashews.",
+      "vi": "Việt Nam xuất khẩu rất nhiều hạt điều."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cashews"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "roasted cashews",
+    "vi": "hạt điều rang",
+    "example": "Roasted cashews are a popular Tet snack."
+   },
+   {
+    "en": "cashew nuts",
+    "vi": "hạt điều"
+   },
+   {
+    "en": "salted cashews",
+    "vi": "điều rang muối"
+   },
+   {
+    "en": "cashew tree",
+    "vi": "cây điều"
+   }
+  ],
+  "usage_notes": [
+   "Hay nói cashew nut hoặc chỉ cashew.",
+   "Quả điều (phần thịt) gọi là cashew apple."
+  ],
+  "related": [
+   "nut",
+   "almond",
+   "peanut",
+   "macadamia"
+  ]
+ },
+ "core": {
+  "ipa": {
+   "uk": "/kɔː/",
+   "us": "/kɔːr/"
+  },
+  "syllables": "core",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc giống “caw” trong giọng Anh: /kɔː/; giọng Mỹ có /r/ cuối.",
+   "Không đọc “co-rê”: chữ “e” câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lõi (quả)",
+    "definition": "Phần cứng ở giữa một số loại quả như táo, lê, dứa.",
+    "examples": [
+     {
+      "en": "Throw the apple core in the bin.",
+      "vi": "Vứt lõi táo vào thùng rác."
+     },
+     {
+      "en": "Cut out the core of the pineapple.",
+      "vi": "Cắt bỏ lõi quả dứa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cốt lõi, trọng tâm",
+    "definition": "Phần quan trọng nhất, chính yếu của một việc hay vấn đề.",
+    "examples": [
+     {
+      "en": "Honesty is at the core of our friendship.",
+      "vi": "Sự trung thực là cốt lõi của tình bạn chúng tôi."
+     },
+     {
+      "en": "Let's focus on the core of the problem.",
+      "vi": "Hãy tập trung vào cốt lõi của vấn đề."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chính, cốt lõi",
+    "definition": "Quan trọng nhất, cơ bản nhất.",
+    "examples": [
+     {
+      "en": "Maths and literature are core subjects.",
+      "vi": "Toán và văn là các môn chính."
+     },
+     {
+      "en": "These are our core values.",
+      "vi": "Đây là những giá trị cốt lõi của chúng tôi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "bỏ lõi",
+    "definition": "Lấy phần lõi ra khỏi quả.",
+    "examples": [
+     {
+      "en": "Peel and core the apples first.",
+      "vi": "Gọt vỏ và bỏ lõi táo trước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cores"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "cored"
+   },
+   {
+    "label": "V-ing",
+    "form": "coring"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "apple core",
+    "vi": "lõi táo"
+   },
+   {
+    "en": "core subjects",
+    "vi": "các môn chính"
+   },
+   {
+    "en": "core values",
+    "vi": "giá trị cốt lõi"
+   },
+   {
+    "en": "the earth's core",
+    "vi": "lõi Trái Đất"
+   },
+   {
+    "en": "core muscles",
+    "vi": "nhóm cơ trọng tâm",
+    "example": "Planks make your core muscles stronger."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "to the core",
+    "vi": "hoàn toàn, tận xương tủy",
+    "example": "She is honest to the core."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “cốt lõi, chính” (core subject, core value) thực tế gặp nhiều hơn nghĩa “lõi quả”.",
+   "Phát âm giống “corps” (quân đoàn) nhưng nghĩa khác hẳn."
+  ],
+  "confusables": [
+   {
+    "word": "centre",
+    "note": "trung tâm, chỉ vị trí; core nhấn vào phần quan trọng bên trong."
+   },
+   {
+    "word": "seed",
+    "note": "hạt, nằm trong lõi."
+   }
+  ],
+  "synonyms": [
+   "centre",
+   "heart",
+   "essence"
+  ],
+  "related": [
+   "main",
+   "key",
+   "basic"
+  ]
+ },
+ "carp-lantern": {
+  "ipa": {
+   "uk": "/ˌkɑːp ˈlæntən/",
+   "us": "/ˌkɑːrp ˈlæntərn/"
+  },
+  "syllables": "carp lan·tern",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“carp” có /ɑː/ dài và /p/ cuối mím môi, không đọc “cáp”.",
+   "“lantern” đọc /ˈlæntən/ (Anh) hoặc /ˈlæntərn/ (Mỹ), trọng âm ở âm đầu LAN-tơn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đèn cá chép",
+    "definition": "Đèn lồng hình con cá chép, biểu tượng cho sự cố gắng và thành công.",
+    "examples": [
+     {
+      "en": "My little sister wants a carp lantern this year.",
+      "vi": "Năm nay em gái tôi muốn một chiếc đèn cá chép."
+     },
+     {
+      "en": "The carp lantern is a symbol of success.",
+      "vi": "Đèn cá chép là biểu tượng của thành công."
+     },
+     {
+      "en": "Grandpa painted the carp lantern red and gold.",
+      "vi": "Ông sơn đèn cá chép màu đỏ và vàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "carp lanterns"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a red carp lantern",
+    "vi": "đèn cá chép đỏ"
+   },
+   {
+    "en": "make a carp lantern",
+    "vi": "làm đèn cá chép"
+   },
+   {
+    "en": "hang a carp lantern",
+    "vi": "treo đèn cá chép"
+   }
+  ],
+  "usage_notes": [
+   "Carp (cá chép) có số nhiều giống số ít: one carp, two carp.",
+   "Hình ảnh cá chép vượt vũ môn hóa rồng gắn với ước mơ học giỏi, đỗ đạt."
+  ],
+  "related": [
+   "carp",
+   "lantern",
+   "star lantern",
+   "Mid-Autumn Festival"
+  ]
+ },
+ "carry-a-lantern": {
+  "ipa": {
+   "uk": "/ˌkæri ə ˈlæntən/",
+   "us": "/ˌkæri ə ˈlæntərn/"
+  },
+  "syllables": "car·ry a lan·tern",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“carry a” nối liền: KA-ri-ơ.",
+   "Trọng âm câu rơi vào “lantern”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "cầm đèn, xách đèn",
+    "definition": "Mang đèn lồng theo bên mình, thường khi đi rước đèn.",
+    "pattern": "carry + a/the/my + lantern",
+    "examples": [
+     {
+      "en": "Each child carries a lantern in the parade.",
+      "vi": "Mỗi em nhỏ cầm một chiếc đèn trong đoàn rước."
+     },
+     {
+      "en": "She carried a lantern shaped like a rabbit.",
+      "vi": "Cô bé cầm chiếc đèn hình con thỏ."
+     },
+     {
+      "en": "Carry your lantern carefully, or it will burn.",
+      "vi": "Cầm đèn cẩn thận kẻo cháy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "carried a lantern"
+   },
+   {
+    "label": "V-ing",
+    "form": "carrying a lantern"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "carry lanterns around the street",
+    "vi": "cầm đèn đi quanh phố"
+   },
+   {
+    "en": "carry a star lantern",
+    "vi": "cầm đèn ông sao"
+   }
+  ],
+  "usage_notes": [
+   "Có thể thay mạo từ: carry my lantern, carry lanterns.",
+   "Dùng carry (mang theo), không dùng take khi nói cầm đèn đi rước."
+  ],
+  "related": [
+   "lantern",
+   "lantern parade",
+   "hold"
+  ]
+ },
+ "cellophane": {
+  "ipa": {
+   "uk": "/ˈseləfeɪn/",
+   "us": "/ˈseləfeɪn/"
+  },
+  "syllables": "cel·lo·phane",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Chữ “c” đầu đọc /s/: SE-lơ-phâyn.",
+   "“ph” đọc /f/; trọng âm âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giấy bóng kính",
+    "definition": "Tấm giấy mỏng trong suốt, nhiều màu, dùng gói quà hoặc dán đèn lồng.",
+    "examples": [
+     {
+      "en": "We covered the star lantern with red cellophane.",
+      "vi": "Chúng tôi dán giấy bóng kính đỏ lên đèn ông sao."
+     },
+     {
+      "en": "The flowers were wrapped in cellophane.",
+      "vi": "Bó hoa được gói trong giấy bóng kính."
+     },
+     {
+      "en": "Light shines through the coloured cellophane.",
+      "vi": "Ánh sáng chiếu qua lớp giấy bóng kính màu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "red cellophane",
+    "vi": "giấy bóng kính đỏ"
+   },
+   {
+    "en": "wrapped in cellophane",
+    "vi": "bọc giấy bóng kính"
+   },
+   {
+    "en": "a sheet of cellophane",
+    "vi": "một tờ giấy bóng kính"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: some cellophane, a sheet of cellophane.",
+   "Màng bọc thực phẩm thường là cling film (Anh) hoặc plastic wrap (Mỹ)."
+  ],
+  "confusables": [
+   {
+    "word": "cling film",
+    "note": "màng bọc thực phẩm."
+   }
+  ],
+  "related": [
+   "paper",
+   "star lantern",
+   "wrap"
+  ]
+ },
+ "class-monitor": {
+  "ipa": {
+   "uk": "/ˌklɑːs ˈmɒnɪtə/",
+   "us": "/ˌklæs ˈmɑːnɪtər/"
+  },
+  "syllables": "class mon·i·tor",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“monitor” nhấn âm đầu: MON-ni-tơ.",
+   "“class” Anh /klɑːs/ (a dài), Mỹ /klæs/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lớp trưởng",
+    "definition": "Học sinh được chọn để quản lý, giúp đỡ cô giáo trong lớp.",
+    "examples": [
+     {
+      "en": "Lan was chosen as class monitor this year.",
+      "vi": "Năm nay Lan được bầu làm lớp trưởng."
+     },
+     {
+      "en": "The class monitor collects the homework.",
+      "vi": "Lớp trưởng thu bài tập về nhà."
+     },
+     {
+      "en": "Our class monitor keeps the class quiet.",
+      "vi": "Lớp trưởng giữ trật tự cho lớp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "class monitors"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "elect a class monitor",
+    "vi": "bầu lớp trưởng"
+   },
+   {
+    "en": "vice class monitor",
+    "vi": "lớp phó"
+   },
+   {
+    "en": "be class monitor",
+    "vi": "làm lớp trưởng"
+   }
+  ],
+  "usage_notes": [
+   "Khi là chức danh sau “be/as” thường bỏ mạo từ: She is class monitor.",
+   "Trường Mỹ thường dùng class president."
+  ],
+  "synonyms": [
+   "class president"
+  ],
+  "related": [
+   "monitor",
+   "class",
+   "headteacher"
+  ]
+ },
+ "college": {
+  "ipa": {
+   "uk": "/ˈkɒlɪdʒ/",
+   "us": "/ˈkɑːlɪdʒ/"
+  },
+  "syllables": "col·lege",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: KOL-lij; đuôi “-ege” đọc /ɪdʒ/, không đọc “ê-giơ”.",
+   "Giọng Mỹ âm đầu như “ca”: /ˈkɑːlɪdʒ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trường cao đẳng",
+    "definition": "Trường đào tạo sau phổ thông, thường về nghề hoặc chương trình ngắn hơn đại học.",
+    "examples": [
+     {
+      "en": "She studies nursing at a medical college.",
+      "vi": "Cô ấy học điều dưỡng ở một trường cao đẳng y."
+     },
+     {
+      "en": "He went to college to become a chef.",
+      "vi": "Anh ấy học cao đẳng để làm đầu bếp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đại học (Mỹ)",
+    "definition": "Trong tiếng Mỹ, college thường dùng để nói chung về việc học đại học.",
+    "examples": [
+     {
+      "en": "My sister is in college in Hanoi.",
+      "vi": "Chị tôi đang học đại học ở Hà Nội."
+     },
+     {
+      "en": "What do you want to study in college?",
+      "vi": "Lên đại học bạn muốn học ngành gì?"
+     },
+     {
+      "en": "He dropped out of college.",
+      "vi": "Anh ấy bỏ học đại học."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "học viện, trường thành viên",
+    "definition": "Một trường trong một đại học lớn, hoặc tên của một số học viện.",
+    "examples": [
+     {
+      "en": "Oxford University has many colleges.",
+      "vi": "Đại học Oxford có nhiều trường thành viên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "colleges"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to college",
+    "vi": "học cao đẳng, đại học"
+   },
+   {
+    "en": "college student",
+    "vi": "sinh viên"
+   },
+   {
+    "en": "community college",
+    "vi": "cao đẳng cộng đồng"
+   },
+   {
+    "en": "college degree",
+    "vi": "bằng cao đẳng, đại học"
+   },
+   {
+    "en": "drop out of college",
+    "vi": "bỏ học"
+   }
+  ],
+  "usage_notes": [
+   "Người Mỹ nói go to college với nghĩa học đại học nói chung, không dùng mạo từ.",
+   "Ở Việt Nam nên dịch “trường cao đẳng” là college; “trường đại học” là university."
+  ],
+  "confusables": [
+   {
+    "word": "university",
+    "note": "trường đại học."
+   },
+   {
+    "word": "collage",
+    "note": "tranh cắt dán, đọc /kəˈlɑːʒ/."
+   }
+  ],
+  "related": [
+   "university",
+   "school",
+   "student",
+   "degree"
+  ]
+ },
+ "canteen": {
+  "ipa": {
+   "uk": "/kænˈtiːn/",
+   "us": "/kænˈtiːn/"
+  },
+  "syllables": "can·teen",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm sau: can-TIIN, /iː/ kéo dài.",
+   "Không đọc theo tiếng Việt “căng-tin”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "căng tin, nhà ăn",
+    "definition": "Nơi bán đồ ăn uống trong trường học, nhà máy, công ty.",
+    "examples": [
+     {
+      "en": "Let's have lunch in the school canteen.",
+      "vi": "Ăn trưa ở căng tin trường đi."
+     },
+     {
+      "en": "The canteen sells cheap noodles.",
+      "vi": "Căng tin bán mì giá rẻ."
+     },
+     {
+      "en": "Workers eat in the factory canteen.",
+      "vi": "Công nhân ăn ở nhà ăn nhà máy."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bi đông",
+    "definition": "Bình đựng nước mang theo khi đi lính, đi dã ngoại.",
+    "examples": [
+     {
+      "en": "The soldier filled his canteen with water.",
+      "vi": "Người lính đổ đầy nước vào bi đông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "canteens"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "school canteen",
+    "vi": "căng tin trường"
+   },
+   {
+    "en": "canteen food",
+    "vi": "đồ ăn căng tin"
+   },
+   {
+    "en": "staff canteen",
+    "vi": "nhà ăn nhân viên"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Mỹ hay dùng cafeteria cho nhà ăn trường học.",
+   "Nói ở căng tin dùng in hoặc at: in the canteen."
+  ],
+  "synonyms": [
+   "cafeteria"
+  ],
+  "related": [
+   "lunch",
+   "school",
+   "food"
+  ]
+ },
+ "corridor": {
+  "ipa": {
+   "uk": "/ˈkɒrɪdɔː/",
+   "us": "/ˈkɔːrɪdɔːr/"
+  },
+  "syllables": "cor·ri·dor",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: KO-ri-đo.",
+   "Âm cuối /dɔː/ không đọc “đơ”; giọng Mỹ có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hành lang",
+    "definition": "Lối đi dài và hẹp trong tòa nhà, có cửa vào các phòng.",
+    "examples": [
+     {
+      "en": "Don't run in the corridor.",
+      "vi": "Đừng chạy ngoài hành lang."
+     },
+     {
+      "en": "The toilets are at the end of the corridor.",
+      "vi": "Nhà vệ sinh ở cuối hành lang."
+     },
+     {
+      "en": "Students wait in the corridor before class.",
+      "vi": "Học sinh đợi ngoài hành lang trước giờ học."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "corridors"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "down the corridor",
+    "vi": "dọc hành lang",
+    "example": "Walk down the corridor and turn left."
+   },
+   {
+    "en": "at the end of the corridor",
+    "vi": "cuối hành lang"
+   },
+   {
+    "en": "a long corridor",
+    "vi": "hành lang dài"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Mỹ cũng hay dùng hallway hoặc hall.",
+   "Dùng in the corridor, không dùng on."
+  ],
+  "synonyms": [
+   "hallway",
+   "hall",
+   "passage"
+  ],
+  "related": [
+   "classroom",
+   "door",
+   "stairs"
+  ]
+ },
+ "chemistry": {
+  "ipa": {
+   "uk": "/ˈkemɪstri/",
+   "us": "/ˈkemɪstri/"
+  },
+  "syllables": "chem·is·try",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“ch” đọc /k/: KEM-mis-tri.",
+   "Trọng âm âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môn hóa học",
+    "definition": "Môn khoa học về chất, thành phần và phản ứng giữa chúng.",
+    "examples": [
+     {
+      "en": "We have a chemistry test tomorrow.",
+      "vi": "Mai chúng tôi có bài kiểm tra hóa."
+     },
+     {
+      "en": "She's good at chemistry.",
+      "vi": "Cô ấy giỏi hóa."
+     },
+     {
+      "en": "In chemistry, we mixed two liquids.",
+      "vi": "Trong giờ hóa, chúng tôi trộn hai chất lỏng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự hợp nhau, phản ứng hóa học (giữa hai người)",
+    "definition": "Cảm giác hút nhau, ăn ý giữa hai người.",
+    "examples": [
+     {
+      "en": "The two actors have great chemistry.",
+      "vi": "Hai diễn viên rất ăn ý với nhau."
+     },
+     {
+      "en": "There was no chemistry between us.",
+      "vi": "Giữa chúng tôi không có cảm giác gì."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "chemical"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "chemist"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "chemistry lab",
+    "vi": "phòng thí nghiệm hóa"
+   },
+   {
+    "en": "chemistry teacher",
+    "vi": "giáo viên hóa"
+   },
+   {
+    "en": "organic chemistry",
+    "vi": "hóa hữu cơ"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được. Ở Anh chemist còn nghĩa là hiệu thuốc."
+  ],
+  "related": [
+   "chemical",
+   "physics",
+   "biology",
+   "laboratory"
+  ]
+ },
+ "chemical": {
+  "ipa": {
+   "uk": "/ˈkemɪkl/",
+   "us": "/ˈkemɪkl/"
+  },
+  "syllables": "chem·i·cal",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“ch” đọc /k/: KEM-mi-cồl.",
+   "Âm cuối /kl/ nhẹ, không đọc “cần”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hóa chất",
+    "definition": "Chất được tạo ra hoặc dùng trong hóa học.",
+    "examples": [
+     {
+      "en": "Keep chemicals away from children.",
+      "vi": "Để hóa chất xa tầm tay trẻ em."
+     },
+     {
+      "en": "Farmers use too many chemicals on vegetables.",
+      "vi": "Nông dân dùng quá nhiều hóa chất cho rau."
+     },
+     {
+      "en": "This cleaner has strong chemicals.",
+      "vi": "Nước tẩy rửa này có hóa chất mạnh."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(thuộc) hóa học",
+    "definition": "Liên quan đến hóa học hoặc hóa chất.",
+    "examples": [
+     {
+      "en": "Burning paper is a chemical change.",
+      "vi": "Đốt giấy là một biến đổi hóa học."
+     },
+     {
+      "en": "There was a chemical leak at the factory.",
+      "vi": "Có sự cố rò rỉ hóa chất ở nhà máy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "chemicals"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "chemically"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "chemical reaction",
+    "vi": "phản ứng hóa học"
+   },
+   {
+    "en": "toxic chemicals",
+    "vi": "hóa chất độc hại"
+   },
+   {
+    "en": "chemical fertiliser",
+    "vi": "phân bón hóa học"
+   },
+   {
+    "en": "chemical change",
+    "vi": "biến đổi hóa học"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ chemical đếm được: a chemical, chemicals.",
+   "Thực phẩm “không chất bảo quản, không hóa chất” có thể nói chemical-free."
+  ],
+  "related": [
+   "chemistry",
+   "substance",
+   "laboratory"
+  ]
+ },
+ "certificate": {
+  "ipa": {
+   "uk": "/səˈtɪfɪkət/",
+   "us": "/sərˈtɪfɪkət/"
+  },
+  "syllables": "cer·tif·i·cate",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm thứ hai: sơ-TI-phi-kớt.",
+   "Danh từ đọc đuôi /kət/; động từ certificate (ít dùng) đọc /keɪt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giấy chứng nhận, chứng chỉ",
+    "definition": "Giấy tờ chính thức xác nhận một sự việc hoặc trình độ.",
+    "examples": [
+     {
+      "en": "She has an IELTS certificate.",
+      "vi": "Cô ấy có chứng chỉ IELTS."
+     },
+     {
+      "en": "You need a birth certificate to apply.",
+      "vi": "Bạn cần giấy khai sinh để nộp hồ sơ."
+     },
+     {
+      "en": "Each student received a certificate after the course.",
+      "vi": "Mỗi học viên nhận giấy chứng nhận sau khóa học."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giấy khen",
+    "definition": "Giấy khen thưởng cho thành tích tốt ở trường.",
+    "examples": [
+     {
+      "en": "I got a certificate for being a good student.",
+      "vi": "Tôi được giấy khen học sinh giỏi."
+     },
+     {
+      "en": "Her certificates are on the wall.",
+      "vi": "Giấy khen của cô ấy treo trên tường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "certificates"
+   },
+   {
+    "label": "Động từ",
+    "form": "certify"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "birth certificate",
+    "vi": "giấy khai sinh"
+   },
+   {
+    "en": "certificate of merit",
+    "vi": "giấy khen"
+   },
+   {
+    "en": "receive a certificate",
+    "vi": "nhận chứng chỉ, giấy khen"
+   },
+   {
+    "en": "English certificate",
+    "vi": "chứng chỉ tiếng Anh"
+   },
+   {
+    "en": "medical certificate",
+    "vi": "giấy chứng nhận sức khỏe"
+   }
+  ],
+  "usage_notes": [
+   "Bằng đại học là degree; certificate thường là chứng chỉ khóa ngắn hoặc giấy chứng nhận.",
+   "Giấy khen ở trường có thể nói certificate of merit."
+  ],
+  "confusables": [
+   {
+    "word": "degree",
+    "note": "bằng đại học."
+   },
+   {
+    "word": "diploma",
+    "note": "văn bằng, bằng tốt nghiệp."
+   }
+  ],
+  "related": [
+   "degree",
+   "diploma",
+   "award",
+   "exam"
+  ]
+ },
+ "castle": {
+  "ipa": {
+   "uk": "/ˈkɑːsl/",
+   "us": "/ˈkæsl/"
+  },
+  "syllables": "cas·tle",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “t” câm: KAA-sl (Anh), KA-sl (Mỹ).",
+   "Không đọc “cát-tơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lâu đài",
+    "definition": "Tòa nhà lớn bằng đá, có tường dày và tháp cao, xưa dùng để phòng thủ.",
+    "examples": [
+     {
+      "en": "The princess lived in a castle on a hill.",
+      "vi": "Công chúa sống trong lâu đài trên đồi."
+     },
+     {
+      "en": "We visited an old castle in Scotland.",
+      "vi": "Chúng tôi thăm một lâu đài cổ ở Scotland."
+     },
+     {
+      "en": "The kids built a sandcastle at Nha Trang beach.",
+      "vi": "Bọn trẻ xây lâu đài cát ở biển Nha Trang."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quân xe (cờ vua)",
+    "definition": "Tên gọi khác của quân xe (rook) trong cờ vua.",
+    "examples": [
+     {
+      "en": "He moved his castle forward.",
+      "vi": "Anh ấy tiến quân xe lên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "castles"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sandcastle",
+    "vi": "lâu đài cát"
+   },
+   {
+    "en": "a medieval castle",
+    "vi": "lâu đài thời trung cổ"
+   },
+   {
+    "en": "castle walls",
+    "vi": "tường thành"
+   },
+   {
+    "en": "build a castle",
+    "vi": "xây lâu đài"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "castles in the air",
+    "vi": "lâu đài trên cát, mơ mộng viển vông",
+    "example": "Stop building castles in the air."
+   }
+  ],
+  "usage_notes": [
+   "Castle dùng để phòng thủ; palace là nơi vua ở, sang trọng nhưng không phải pháo đài."
+  ],
+  "confusables": [
+   {
+    "word": "palace",
+    "note": "cung điện."
+   }
+  ],
+  "synonyms": [
+   "fortress"
+  ],
+  "related": [
+   "palace",
+   "king",
+   "knight",
+   "tower",
+   "dungeon"
+  ]
+ },
+ "crown": {
+  "ipa": {
+   "uk": "/kraʊn/",
+   "us": "/kraʊn/"
+  },
+  "syllables": "crown",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /aʊ/ như “ao”: KRAON.",
+   "Khác “crow” /krəʊ/ (con quạ) và “clown” /klaʊn/ (chú hề)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vương miện",
+    "definition": "Mũ bằng vàng, đá quý mà vua, hoàng hậu hoặc hoa hậu đội.",
+    "examples": [
+     {
+      "en": "The queen wore a gold crown.",
+      "vi": "Nữ hoàng đội vương miện bằng vàng."
+     },
+     {
+      "en": "The new Miss Vietnam received her crown.",
+      "vi": "Tân Hoa hậu Việt Nam nhận vương miện."
+     },
+     {
+      "en": "The child made a paper crown.",
+      "vi": "Đứa trẻ làm một chiếc vương miện bằng giấy."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "trao vương miện, đăng quang",
+    "definition": "Chính thức đội vương miện cho ai để làm vua, hoa hậu hoặc nhà vô địch.",
+    "examples": [
+     {
+      "en": "She was crowned Miss Universe.",
+      "vi": "Cô ấy đăng quang Hoa hậu Hoàn vũ."
+     },
+     {
+      "en": "He was crowned king at age ten.",
+      "vi": "Ông lên ngôi vua năm mười tuổi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thân răng; chụp răng",
+    "definition": "Phần răng nhô lên; hoặc lớp bọc răng do nha sĩ làm.",
+    "examples": [
+     {
+      "en": "The dentist put a crown on my tooth.",
+      "vi": "Nha sĩ bọc răng sứ cho tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "crowns"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "crowned"
+   },
+   {
+    "label": "Danh từ",
+    "form": "coronation"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear a crown",
+    "vi": "đội vương miện"
+   },
+   {
+    "en": "be crowned champion",
+    "vi": "đăng quang vô địch"
+   },
+   {
+    "en": "the Crown",
+    "vi": "vương quyền, Hoàng gia Anh"
+   },
+   {
+    "en": "crown jewels",
+    "vi": "bộ báu vật hoàng gia"
+   }
+  ],
+  "usage_notes": [
+   "Động từ crown thường dùng ở bị động: be crowned + danh hiệu.",
+   "Đội vương miện là wear a crown."
+  ],
+  "confusables": [
+   {
+    "word": "clown",
+    "note": "chú hề."
+   },
+   {
+    "word": "crow",
+    "note": "con quạ."
+   }
+  ],
+  "related": [
+   "king",
+   "queen",
+   "throne",
+   "jewel"
+  ]
+ },
+ "curse": {
+  "ipa": {
+   "uk": "/kɜːs/",
+   "us": "/kɜːrs/"
+  },
+  "syllables": "curse",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /kɜːs/: âm /ɜː/ như “ơ” kéo dài, không đọc “cớt” hay “kớt-xơ”.",
+   "Giọng Mỹ có /r/: /kɜːrs/; kết thúc bằng /s/ chứ không phải /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lời nguyền",
+    "definition": "Lời phép khiến ai đó gặp điều xấu.",
+    "examples": [
+     {
+      "en": "The witch put a curse on the princess.",
+      "vi": "Mụ phù thủy giáng lời nguyền lên công chúa."
+     },
+     {
+      "en": "Only true love can break the curse.",
+      "vi": "Chỉ tình yêu đích thực mới phá được lời nguyền."
+     },
+     {
+      "en": "Villagers believed the old well was under a curse.",
+      "vi": "Dân làng tin rằng cái giếng cổ bị nguyền rủa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chửi thề, rủa",
+    "definition": "Nói những lời thô tục vì tức giận.",
+    "examples": [
+     {
+      "en": "He cursed when he missed the bus.",
+      "vi": "Anh ấy chửi thề khi lỡ chuyến xe buýt."
+     },
+     {
+      "en": "Don't curse in front of the children.",
+      "vi": "Đừng chửi bậy trước mặt bọn trẻ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nguyền rủa, yểm",
+    "definition": "Dùng phép để gây điều xấu cho ai.",
+    "pattern": "curse somebody",
+    "examples": [
+     {
+      "en": "The old woman cursed the king.",
+      "vi": "Bà lão nguyền rủa nhà vua."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tai họa, điều phiền toái",
+    "definition": "Thứ gây ra nhiều rắc rối, khó chịu.",
+    "examples": [
+     {
+      "en": "Traffic jams are the curse of big cities.",
+      "vi": "Kẹt xe là tai họa của các thành phố lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cursed"
+   },
+   {
+    "label": "V-ing",
+    "form": "cursing"
+   },
+   {
+    "label": "Tính từ",
+    "form": "cursed",
+    "ipa": "/kɜːst/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put a curse on somebody",
+    "vi": "giáng lời nguyền lên ai",
+    "example": "The fairy put a curse on the baby."
+   },
+   {
+    "en": "break a curse",
+    "vi": "phá lời nguyền"
+   },
+   {
+    "en": "lift the curse",
+    "vi": "giải lời nguyền"
+   },
+   {
+    "en": "curse and swear",
+    "vi": "chửi rủa om sòm"
+   },
+   {
+    "en": "under a curse",
+    "vi": "bị nguyền rủa"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a blessing and a curse",
+    "vi": "vừa là phúc vừa là họa",
+    "example": "Being famous is a blessing and a curse."
+   }
+  ],
+  "usage_notes": [
+   "“curse” (chửi thề) gần nghĩa với “swear”; “swear” thông dụng hơn trong văn nói.",
+   "Danh từ “curse” đếm được: a curse, curses."
+  ],
+  "confusables": [
+   {
+    "word": "course",
+    "note": "khóa học; đọc /kɔːs/."
+   },
+   {
+    "word": "cause",
+    "note": "nguyên nhân; đọc /kɔːz/."
+   }
+  ],
+  "synonyms": [
+   "spell",
+   "swear"
+  ],
+  "antonyms": [
+   "blessing",
+   "bless"
+  ],
+  "related": [
+   "witch",
+   "spell",
+   "evil",
+   "cast-a-spell"
+  ]
+ },
+ "crystal-ball": {
+  "ipa": {
+   "uk": "/ˌkrɪstl ˈbɔːl/",
+   "us": "/ˌkrɪstl ˈbɔːl/"
+  },
+  "syllables": "crys·tal ball",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“crystal” nhấn âm đầu: CRIS-tl; chữ “y” đọc /ɪ/, không đọc “crai”.",
+   "Cụm /kr/ đọc liền, không thành “cơ-rít”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả cầu pha lê (để bói)",
+    "definition": "Quả cầu thủy tinh mà thầy bói nhìn vào để đoán tương lai.",
+    "examples": [
+     {
+      "en": "The fortune teller looked into her crystal ball.",
+      "vi": "Bà thầy bói nhìn vào quả cầu pha lê."
+     },
+     {
+      "en": "I don't have a crystal ball, so I can't predict prices.",
+      "vi": "Tôi đâu có quả cầu tiên tri, nên không đoán được giá."
+     },
+     {
+      "en": "The witch saw the prince in her crystal ball.",
+      "vi": "Mụ phù thủy nhìn thấy hoàng tử trong quả cầu pha lê."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "crystal balls"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "look into a crystal ball",
+    "vi": "nhìn vào quả cầu pha lê"
+   },
+   {
+    "en": "crystal ball gazing",
+    "vi": "đoán mò tương lai"
+   }
+  ],
+  "usage_notes": [
+   "Hay dùng nghĩa bóng: “I don't have a crystal ball” = tôi không thể biết trước tương lai."
+  ],
+  "related": [
+   "fortune teller",
+   "magic",
+   "witch",
+   "future"
+  ]
+ },
+ "cloak": {
+  "ipa": {
+   "uk": "/kləʊk/",
+   "us": "/kloʊk/"
+  },
+  "syllables": "cloak",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /kləʊk/ “clâuk”, cụm /kl/ liền, không đọc “cơ-lốc”.",
+   "Kết thúc bằng /k/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áo choàng",
+    "definition": "Áo khoác rộng không tay, khoác qua vai và buộc ở cổ.",
+    "examples": [
+     {
+      "en": "The wizard wore a long black cloak.",
+      "vi": "Lão phù thủy mặc chiếc áo choàng đen dài."
+     },
+     {
+      "en": "Harry has an invisibility cloak.",
+      "vi": "Harry có một chiếc áo choàng tàng hình."
+     },
+     {
+      "en": "She pulled her cloak tightly around her.",
+      "vi": "Cô ấy kéo áo choàng sát người."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "che giấu, bao phủ",
+    "definition": "Che kín hoặc giữ bí mật điều gì đó (văn viết).",
+    "pattern": "be cloaked in something",
+    "examples": [
+     {
+      "en": "The mountains were cloaked in mist.",
+      "vi": "Núi non bị sương mù bao phủ."
+     },
+     {
+      "en": "The plan was cloaked in secrecy.",
+      "vi": "Kế hoạch được giữ kín hoàn toàn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cloaks"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "cloaked"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "invisibility cloak",
+    "vi": "áo choàng tàng hình"
+   },
+   {
+    "en": "a hooded cloak",
+    "vi": "áo choàng có mũ trùm"
+   },
+   {
+    "en": "cloaked in mist",
+    "vi": "bị sương mù bao phủ"
+   },
+   {
+    "en": "cloak of secrecy",
+    "vi": "bức màn bí mật"
+   }
+  ],
+  "usage_notes": [
+   "“cloak” không có tay áo; áo choàng có tay hoặc khoác ngoài thông thường là “coat”.",
+   "“cape” là áo choàng ngắn hơn, như áo của siêu anh hùng."
+  ],
+  "confusables": [
+   {
+    "word": "cape",
+    "note": "áo choàng ngắn; mũi đất."
+   },
+   {
+    "word": "clock",
+    "note": "đồng hồ; đọc /klɒk/."
+   }
+  ],
+  "synonyms": [
+   "cape",
+   "robe"
+  ],
+  "related": [
+   "cape",
+   "wizard",
+   "invisible",
+   "hood"
+  ]
+ },
+ "cast-a-spell": {
+  "ipa": {
+   "uk": "/ˌkɑːst ə ˈspel/",
+   "us": "/ˌkæst ə ˈspel/"
+  },
+  "syllables": "cast a spell",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nối âm “cast a” thành /ˈkɑːstə/ “CAAS-tơ”.",
+   "“cast”: Anh /ɑː/, Mỹ /æ/; “spell” có /sp/ liền và /l/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "làm phép, yểm bùa",
+    "definition": "Dùng phép thuật tác động lên ai hoặc vật gì.",
+    "pattern": "cast a spell on/over somebody/something",
+    "examples": [
+     {
+      "en": "The witch cast a spell on the prince.",
+      "vi": "Mụ phù thủy yểm bùa lên hoàng tử."
+     },
+     {
+      "en": "The fairy cast a spell to make the princess sleep.",
+      "vi": "Bà tiên làm phép khiến công chúa ngủ say."
+     },
+     {
+      "en": "He cast a spell and the door opened.",
+      "vi": "Ông ta làm phép và cánh cửa mở ra."
+     }
+    ]
+   },
+   {
+    "pos": "phrase",
+    "vi": "mê hoặc, quyến rũ",
+    "definition": "Làm ai đó say mê, bị cuốn hút mạnh.",
+    "examples": [
+     {
+      "en": "Hoi An casts a spell on every visitor.",
+      "vi": "Hội An khiến mọi du khách say mê."
+     },
+     {
+      "en": "Her voice cast a spell over the audience.",
+      "vi": "Giọng hát của cô ấy mê hoặc khán giả."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "cast a spell (cast – cast – cast)"
+   },
+   {
+    "label": "V-ing",
+    "form": "casting a spell"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put a spell on somebody",
+    "vi": "bỏ bùa ai"
+   },
+   {
+    "en": "break the spell",
+    "vi": "phá phép, giải bùa",
+    "example": "A kiss broke the spell."
+   },
+   {
+    "en": "under a spell",
+    "vi": "bị bỏ bùa, bị mê hoặc",
+    "example": "He seemed to be under a spell."
+   }
+  ],
+  "usage_notes": [
+   "“cast” là động từ bất quy tắc, ba dạng giống nhau: cast – cast – cast. Không viết “casted”.",
+   "Dùng giới từ “on” hoặc “over”: cast a spell on somebody."
+  ],
+  "synonyms": [
+   "bewitch",
+   "enchant"
+  ],
+  "related": [
+   "spell",
+   "magic",
+   "witch",
+   "curse",
+   "spell-book"
+  ]
+ },
+ "cfo": {
+  "ipa": {
+   "uk": "/ˌsiː ˌef ˈəʊ/",
+   "us": "/ˌsiː ˌef ˈoʊ/"
+  },
+  "syllables": "C·F·O",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái: “xi – ép – âu”, nhấn chữ O cuối.",
+   "Chữ F đọc /ef/ “ép”, không đọc “phờ”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "giám đốc tài chính (CFO)",
+    "definition": "Viết tắt của Chief Financial Officer: người phụ trách toàn bộ tài chính của công ty.",
+    "examples": [
+     {
+      "en": "The CFO presented the annual budget.",
+      "vi": "Giám đốc tài chính trình bày ngân sách năm."
+     },
+     {
+      "en": "She was promoted to CFO last year.",
+      "vi": "Năm ngoái cô ấy được thăng chức giám đốc tài chính."
+     },
+     {
+      "en": "The CFO reports directly to the CEO.",
+      "vi": "Giám đốc tài chính báo cáo trực tiếp cho tổng giám đốc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Chief Financial Officer"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "CFOs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "appoint a CFO",
+    "vi": "bổ nhiệm giám đốc tài chính"
+   },
+   {
+    "en": "former CFO",
+    "vi": "cựu giám đốc tài chính"
+   },
+   {
+    "en": "CFO and CEO",
+    "vi": "giám đốc tài chính và tổng giám đốc"
+   }
+  ],
+  "usage_notes": [
+   "Viết “a CFO” vì chữ C đọc /siː/ bắt đầu bằng phụ âm.",
+   "Kế toán trưởng là “chief accountant”, khác với CFO."
+  ],
+  "confusables": [
+   {
+    "word": "chief accountant",
+    "note": "kế toán trưởng."
+   },
+   {
+    "word": "CEO",
+    "note": "tổng giám đốc điều hành."
+   }
+  ],
+  "synonyms": [
+   "finance director"
+  ],
+  "related": [
+   "ceo",
+   "cto",
+   "finance",
+   "budget",
+   "accountant"
+  ]
+ },
+ "cto": {
+  "ipa": {
+   "uk": "/ˌsiː ˌtiː ˈəʊ/",
+   "us": "/ˌsiː ˌtiː ˈoʊ/"
+  },
+  "syllables": "C·T·O",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái: “xi – ti – âu”, nhấn chữ O.",
+   "Chữ T đọc /tiː/ bật hơi, không đọc “tê”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "giám đốc công nghệ (CTO)",
+    "definition": "Viết tắt của Chief Technology Officer: người lãnh đạo mảng công nghệ của công ty.",
+    "examples": [
+     {
+      "en": "Our CTO built the first version of the app.",
+      "vi": "Giám đốc công nghệ của chúng tôi viết phiên bản đầu tiên của ứng dụng."
+     },
+     {
+      "en": "The CTO is hiring more developers.",
+      "vi": "Giám đốc công nghệ đang tuyển thêm lập trình viên."
+     },
+     {
+      "en": "He left Google to become CTO of a start-up.",
+      "vi": "Anh ấy rời Google để làm CTO cho một công ty khởi nghiệp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Chief Technology Officer"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "CTOs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "co-founder and CTO",
+    "vi": "đồng sáng lập kiêm CTO"
+   },
+   {
+    "en": "CTO of a start-up",
+    "vi": "CTO của công ty khởi nghiệp"
+   }
+  ],
+  "usage_notes": [
+   "Viết “a CTO”, không viết “an CTO”.",
+   "Ở một số nơi, CTO còn là Chief Technical Officer, nghĩa tương tự."
+  ],
+  "confusables": [
+   {
+    "word": "CIO",
+    "note": "giám đốc thông tin, phụ trách hệ thống IT nội bộ."
+   }
+  ],
+  "related": [
+   "ceo",
+   "cfo",
+   "developer",
+   "technology",
+   "it"
+  ]
+ },
+ "cv": {
+  "ipa": {
+   "uk": "/ˌsiː ˈviː/",
+   "us": "/ˌsiː ˈviː/"
+  },
+  "syllables": "C·V",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc “xi – vi”: /ˌsiː ˈviː/; chữ V phải chạm răng trên vào môi dưới.",
+   "Không đọc “xê – vê” như tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "sơ yếu lý lịch, hồ sơ xin việc (CV)",
+    "definition": "Viết tắt của Curriculum Vitae: bản tóm tắt học vấn, kinh nghiệm và kỹ năng để xin việc.",
+    "examples": [
+     {
+      "en": "Please send your CV by Friday.",
+      "vi": "Vui lòng gửi CV trước thứ Sáu."
+     },
+     {
+      "en": "I updated my CV with my new skills.",
+      "vi": "Tôi cập nhật CV với các kỹ năng mới."
+     },
+     {
+      "en": "Keep your CV short, two pages at most.",
+      "vi": "Hãy viết CV ngắn gọn, tối đa hai trang."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "curriculum vitae"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "CVs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "send a CV",
+    "vi": "gửi CV"
+   },
+   {
+    "en": "update your CV",
+    "vi": "cập nhật CV"
+   },
+   {
+    "en": "write a CV",
+    "vi": "viết CV"
+   },
+   {
+    "en": "CV template",
+    "vi": "mẫu CV"
+   },
+   {
+    "en": "attach a CV",
+    "vi": "đính kèm CV",
+    "example": "I've attached my CV to this email."
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh dùng “CV”; ở Mỹ hồ sơ xin việc ngắn thường gọi “résumé” (resume).",
+   "Thư xin việc đi kèm CV là “cover letter”."
+  ],
+  "confusables": [
+   {
+    "word": "resume",
+    "note": "sơ yếu lý lịch kiểu Mỹ."
+   },
+   {
+    "word": "cover letter",
+    "note": "thư xin việc."
+   }
+  ],
+  "synonyms": [
+   "resume",
+   "résumé"
+  ],
+  "related": [
+   "resume",
+   "job",
+   "interview",
+   "jd",
+   "hr"
+  ]
+ },
+ "cc": {
+  "ipa": {
+   "uk": "/ˌsiː ˈsiː/",
+   "us": "/ˌsiː ˈsiː/"
+  },
+  "syllables": "C·C",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “xi – xi” /ˌsiː ˈsiː/.",
+   "Không đọc “xê-xê”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "gửi kèm, đồng gửi (CC)",
+    "definition": "Viết tắt của carbon copy: ô ghi người nhận bản sao của email để họ nắm thông tin.",
+    "examples": [
+     {
+      "en": "Please CC me on that email.",
+      "vi": "Nhớ CC tôi vào email đó nhé."
+     },
+     {
+      "en": "I CC'd my manager on the reply.",
+      "vi": "Tôi CC quản lý của mình trong thư trả lời."
+     },
+     {
+      "en": "Everyone in the CC line can see the email.",
+      "vi": "Mọi người trong ô CC đều thấy email."
+     }
+    ]
+   },
+   {
+    "pos": "abbreviation",
+    "vi": "phân khối, xăng-ti-mét khối (cc)",
+    "definition": "Viết tắt của cubic centimetre: đơn vị đo dung tích, hay dùng cho động cơ xe máy.",
+    "examples": [
+     {
+      "en": "My first motorbike was a 110cc Honda.",
+      "vi": "Chiếc xe máy đầu tiên của tôi là Honda 110 phân khối."
+     },
+     {
+      "en": "Take 5 cc of this medicine.",
+      "vi": "Uống 5 cc thuốc này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "carbon copy"
+   },
+   {
+    "label": "Quá khứ (động từ)",
+    "form": "CC'd / cc'ed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "CC someone on an email",
+    "vi": "CC ai trong email"
+   },
+   {
+    "en": "CC line",
+    "vi": "ô CC"
+   },
+   {
+    "en": "To, CC and BCC",
+    "vi": "ô Đến, CC và BCC"
+   },
+   {
+    "en": "110cc motorbike",
+    "vi": "xe máy 110 phân khối"
+   }
+  ],
+  "usage_notes": [
+   "Người trong ô “To” cần xử lý việc; người trong ô “CC” chỉ cần nắm thông tin.",
+   "Dùng như động từ trong văn nói công sở: CC me, I'll CC you."
+  ],
+  "confusables": [
+   {
+    "word": "BCC",
+    "note": "gửi kèm ẩn: những người khác không thấy địa chỉ."
+   }
+  ],
+  "related": [
+   "bcc",
+   "email",
+   "fyi",
+   "reply"
+  ]
+ },
+ "crm": {
+  "ipa": {
+   "uk": "/ˌsiː ˌɑː ˈem/",
+   "us": "/ˌsiː ˌɑːr ˈem/"
+  },
+  "syllables": "C·R·M",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “xi – a – em” /ˌsiː ɑːr ˈem/.",
+   "Nhấn chữ M cuối."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "quản lý quan hệ khách hàng (CRM)",
+    "definition": "Viết tắt của customer relationship management: cách và phần mềm quản lý thông tin, tương tác với khách hàng.",
+    "examples": [
+     {
+      "en": "Our sales team uses a CRM to track customers.",
+      "vi": "Đội bán hàng dùng CRM để theo dõi khách hàng."
+     },
+     {
+      "en": "Add the new client to the CRM.",
+      "vi": "Thêm khách hàng mới vào hệ thống CRM."
+     },
+     {
+      "en": "A good CRM helps you keep customers.",
+      "vi": "Một phần mềm CRM tốt giúp bạn giữ chân khách hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "customer relationship management"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "CRM system",
+    "vi": "hệ thống CRM"
+   },
+   {
+    "en": "CRM software",
+    "vi": "phần mềm CRM"
+   },
+   {
+    "en": "update the CRM",
+    "vi": "cập nhật CRM"
+   }
+  ],
+  "usage_notes": [
+   "“a CRM” thường hiểu là “một phần mềm CRM”.",
+   "Hay đi cùng ERP trong các doanh nghiệp."
+  ],
+  "related": [
+   "customer",
+   "sales",
+   "erp",
+   "software",
+   "marketing"
+  ]
+ },
+ "cpu": {
+  "ipa": {
+   "uk": "/ˌsiː ˌpiː ˈjuː/",
+   "us": "/ˌsiː ˌpiː ˈjuː/"
+  },
+  "syllables": "C·P·U",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “xi – pi – iu” /ˌsiː piː ˈjuː/.",
+   "Không đọc “xê-pê-u”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "bộ xử lý trung tâm (CPU)",
+    "definition": "Viết tắt của central processing unit: bộ phận chính xử lý mọi lệnh của máy tính.",
+    "examples": [
+     {
+      "en": "This laptop has a fast CPU.",
+      "vi": "Chiếc laptop này có CPU nhanh."
+     },
+     {
+      "en": "The game uses 90% of the CPU.",
+      "vi": "Trò chơi dùng tới 90% CPU."
+     },
+     {
+      "en": "A better CPU makes video editing faster.",
+      "vi": "CPU tốt hơn giúp dựng video nhanh hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "central processing unit"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "CPUs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "CPU usage",
+    "vi": "mức sử dụng CPU"
+   },
+   {
+    "en": "upgrade the CPU",
+    "vi": "nâng cấp CPU"
+   },
+   {
+    "en": "CPU speed",
+    "vi": "tốc độ CPU"
+   }
+  ],
+  "usage_notes": [
+   "Ở Việt Nam, nhiều người gọi cả thùng máy tính là “CPU”; tiếng Anh gọi thùng máy là “computer case” hoặc “tower”.",
+   "CPU còn gọi là “processor” hoặc “chip”."
+  ],
+  "confusables": [
+   {
+    "word": "GPU",
+    "note": "bộ xử lý đồ họa."
+   }
+  ],
+  "synonyms": [
+   "processor"
+  ],
+  "related": [
+   "gpu",
+   "computer",
+   "chip",
+   "laptop"
+  ]
+ },
+ "css": {
+  "ipa": {
+   "uk": "/ˌsiː ˌes ˈes/",
+   "us": "/ˌsiː ˌes ˈes/"
+  },
+  "syllables": "C·S·S",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “xi – ét – ét” /ˌsiː es ˈes/.",
+   "Giữ âm /s/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "ngôn ngữ định dạng giao diện web (CSS)",
+    "definition": "Viết tắt của Cascading Style Sheets: ngôn ngữ quy định màu sắc, phông chữ, bố cục trang web.",
+    "examples": [
+     {
+      "en": "Use CSS to change the colour of the button.",
+      "vi": "Dùng CSS để đổi màu nút bấm."
+     },
+     {
+      "en": "The page looks plain without CSS.",
+      "vi": "Trang web trông trơn trụi nếu không có CSS."
+     },
+     {
+      "en": "She writes HTML and CSS every day.",
+      "vi": "Cô ấy viết HTML và CSS hằng ngày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Cascading Style Sheets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "CSS file",
+    "vi": "tệp CSS"
+   },
+   {
+    "en": "CSS style",
+    "vi": "kiểu định dạng CSS"
+   },
+   {
+    "en": "HTML and CSS",
+    "vi": "HTML và CSS"
+   }
+  ],
+  "usage_notes": [
+   "HTML tạo khung nội dung; CSS lo phần trình bày, giao diện."
+  ],
+  "related": [
+   "html",
+   "website",
+   "design",
+   "code",
+   "ui"
+  ]
+ },
+ "conical-hat": {
+  "ipa": {
+   "uk": "/ˌkɒnɪkl ˈhæt/",
+   "us": "/ˌkɑːnɪkl ˈhæt/"
+  },
+  "syllables": "con·i·cal hat",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“conical” nhấn âm đầu: CON-i-cal /ˈkɒnɪkl/; đuôi “-cal” đọc /kl/.",
+   "“hat” /hæt/: chữ “h” bật hơi, /æ/ mở rộng miệng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nón lá",
+    "definition": "Chiếc nón hình chóp nhọn làm bằng lá, biểu tượng truyền thống của Việt Nam.",
+    "examples": [
+     {
+      "en": "My grandmother wears a conical hat in the field.",
+      "vi": "Bà tôi đội nón lá ra đồng."
+     },
+     {
+      "en": "Tourists love buying conical hats in Hue.",
+      "vi": "Du khách rất thích mua nón lá ở Huế."
+     },
+     {
+      "en": "The conical hat protects you from sun and rain.",
+      "vi": "Nón lá che nắng che mưa cho bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "conical hats"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear a conical hat",
+    "vi": "đội nón lá"
+   },
+   {
+    "en": "palm-leaf conical hat",
+    "vi": "nón lá cọ"
+   },
+   {
+    "en": "conical hat and ao dai",
+    "vi": "nón lá và áo dài"
+   },
+   {
+    "en": "poem conical hat",
+    "vi": "nón bài thơ (Huế)"
+   }
+  ],
+  "usage_notes": [
+   "Người nước ngoài còn gọi là “non la” hoặc “leaf hat”; “conical hat” là cách gọi phổ biến nhất.",
+   "Nón bài thơ xứ Huế thường dịch là “poem conical hat”."
+  ],
+  "synonyms": [
+   "leaf hat",
+   "non la"
+  ],
+  "related": [
+   "hat",
+   "ao-dai",
+   "traditional-costume",
+   "bamboo"
+  ]
+ },
+ "ca-tru": {
+  "ipa": {
+   "uk": "/ˌkɑː ˈtruː/"
+  },
+  "syllables": "ca tru",
+  "level": "C1",
+  "pronunciation_tips": [
+   "IPA chỉ là ước lượng: người nước ngoài thường đọc “ca tru”; bạn cứ đọc “ca trù” như tiếng Việt.",
+   "Viết không dấu trong văn bản tiếng Anh: ca tru."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ca trù",
+    "definition": "Loại hình hát thơ cổ của miền Bắc Việt Nam, có đào nương hát gõ phách và đàn đáy đệm theo.",
+    "examples": [
+     {
+      "en": "Ca tru is an old form of sung poetry.",
+      "vi": "Ca trù là một loại hình hát thơ cổ."
+     },
+     {
+      "en": "The singer beats a small wooden box in ca tru.",
+      "vi": "Đào nương gõ phách khi hát ca trù."
+     },
+     {
+      "en": "UNESCO lists ca tru as heritage in urgent need of protection.",
+      "vi": "UNESCO xếp ca trù là di sản cần được bảo vệ khẩn cấp."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ca tru singer",
+    "vi": "đào nương ca trù"
+   },
+   {
+    "en": "ca tru performance",
+    "vi": "buổi biểu diễn ca trù"
+   },
+   {
+    "en": "ca tru club",
+    "vi": "câu lạc bộ ca trù"
+   }
+  ],
+  "usage_notes": [
+   "Ca trù còn gọi là “hát ả đào”; tiếng Anh có thể giải thích “ceremonial sung poetry”."
+  ],
+  "related": [
+   "quan-ho-singing",
+   "folk-song",
+   "cheo",
+   "cai-luong",
+   "poetry"
+  ]
+ },
+ "cai-luong": {
+  "ipa": {
+   "uk": "/ˌkaɪ ˈlʊəŋ/"
+  },
+  "syllables": "cai luong",
+  "level": "C1",
+  "pronunciation_tips": [
+   "IPA chỉ là ước lượng; người nước ngoài thường đọc “cai lương”. Bạn cứ đọc theo tiếng Việt.",
+   "Viết không dấu trong văn bản tiếng Anh: cai luong."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cải lương",
+    "definition": "Loại hình kịch hát của miền Nam Việt Nam, kết hợp dân ca Nam Bộ với kịch nói.",
+    "examples": [
+     {
+      "en": "Cai luong is popular in southern Vietnam.",
+      "vi": "Cải lương phổ biến ở miền Nam Việt Nam."
+     },
+     {
+      "en": "My grandparents still listen to cai luong on the radio.",
+      "vi": "Ông bà tôi vẫn nghe cải lương trên radio."
+     },
+     {
+      "en": "The cai luong play made the audience cry.",
+      "vi": "Vở cải lương khiến khán giả rơi nước mắt."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cai luong play",
+    "vi": "vở cải lương"
+   },
+   {
+    "en": "cai luong singer",
+    "vi": "nghệ sĩ cải lương"
+   },
+   {
+    "en": "vong co",
+    "vi": "vọng cổ (bài bản cải lương)"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh thường giải thích là “Vietnamese reformed opera” hoặc “southern folk opera”."
+  ],
+  "confusables": [
+   {
+    "word": "cheo",
+    "note": "chèo, loại hình sân khấu dân gian miền Bắc."
+   }
+  ],
+  "synonyms": [
+   "reformed theatre"
+  ],
+  "related": [
+   "cheo",
+   "ca-tru",
+   "opera",
+   "theatre",
+   "folk-song"
+  ]
+ },
+ "cheo": {
+  "ipa": {
+   "uk": "/tʃeə/"
+  },
+  "syllables": "cheo",
+  "level": "C1",
+  "pronunciation_tips": [
+   "IPA chỉ là ước lượng; người nước ngoài thường đọc gần “che-ơ”. Bạn cứ đọc “chèo” như tiếng Việt.",
+   "Viết không dấu trong văn bản tiếng Anh: cheo."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chèo",
+    "definition": "Loại hình sân khấu dân gian miền Bắc Việt Nam, kết hợp hát, múa và kể chuyện, thường diễn ở sân đình.",
+    "examples": [
+     {
+      "en": "Cheo is a traditional theatre of northern Vietnam.",
+      "vi": "Chèo là sân khấu truyền thống của miền Bắc Việt Nam."
+     },
+     {
+      "en": "The village holds a cheo show at the festival.",
+      "vi": "Làng tổ chức diễn chèo trong ngày hội."
+     },
+     {
+      "en": "Cheo often makes fun of greedy officials.",
+      "vi": "Chèo thường châm biếm bọn quan lại tham lam."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cheo theatre",
+    "vi": "sân khấu chèo"
+   },
+   {
+    "en": "cheo play",
+    "vi": "vở chèo"
+   },
+   {
+    "en": "cheo performer",
+    "vi": "nghệ sĩ chèo"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh thường giải thích là “Vietnamese popular opera” hoặc “traditional folk theatre”.",
+   "Vở chèo nổi tiếng: Quan Âm Thị Kính."
+  ],
+  "confusables": [
+   {
+    "word": "cai luong",
+    "note": "cải lương, kịch hát miền Nam."
+   }
+  ],
+  "related": [
+   "cai-luong",
+   "ca-tru",
+   "water-puppetry",
+   "communal-house",
+   "village-festival"
+  ]
+ },
+ "communal-house": {
+  "ipa": {
+   "uk": "/ˌkɒmjʊnl ˈhaʊs/",
+   "us": "/kəˌmjuːnl ˈhaʊs/"
+  },
+  "syllables": "com·mu·nal house",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“communal” có hai cách nhấn: Anh hay đọc COM-mu-nal, Mỹ hay đọc com-MU-nal.",
+   "“house” /haʊs/ kết thúc /s/, không /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đình làng",
+    "definition": "Ngôi nhà chung của làng, nơi thờ thành hoàng và tổ chức hội họp, lễ hội.",
+    "examples": [
+     {
+      "en": "The communal house is the heart of the village.",
+      "vi": "Đình là trung tâm của làng."
+     },
+     {
+      "en": "Villagers gather at the communal house for festivals.",
+      "vi": "Dân làng tụ họp ở đình vào dịp lễ hội."
+     },
+     {
+      "en": "This communal house is over 300 years old.",
+      "vi": "Ngôi đình này đã hơn 300 tuổi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "communal houses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "village communal house",
+    "vi": "đình làng"
+   },
+   {
+    "en": "the yard of the communal house",
+    "vi": "sân đình"
+   },
+   {
+    "en": "tutelary god",
+    "vi": "thành hoàng làng",
+    "example": "The communal house worships the village's tutelary god."
+   }
+  ],
+  "usage_notes": [
+   "Phân biệt: đình = communal house, chùa = pagoda, đền = temple, miếu = shrine.",
+   "Nhà rông Tây Nguyên cũng hay dịch là “communal house” (Rong house)."
+  ],
+  "confusables": [
+   {
+    "word": "pagoda",
+    "note": "chùa, nơi thờ Phật."
+   },
+   {
+    "word": "temple",
+    "note": "đền, nơi thờ thần, anh hùng."
+   }
+  ],
+  "related": [
+   "village",
+   "pagoda",
+   "temple",
+   "village-festival",
+   "heritage-site"
+  ]
+ },
+ "craft-village": {
+  "ipa": {
+   "uk": "/ˈkrɑːft ˌvɪlɪdʒ/",
+   "us": "/ˈkræft ˌvɪlɪdʒ/"
+  },
+  "syllables": "craft vil·lage",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“craft”: Anh /krɑːft/, Mỹ /kræft/; giữ /ft/ cuối.",
+   "“village” /ˈvɪlɪdʒ/: VI-lidʒ, không đọc “vi-lây”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "làng nghề",
+    "definition": "Làng mà nhiều hộ cùng làm một nghề thủ công truyền thống như gốm, lụa, mây tre.",
+    "examples": [
+     {
+      "en": "Bat Trang is a famous craft village near Hanoi.",
+      "vi": "Bát Tràng là làng nghề nổi tiếng gần Hà Nội."
+     },
+     {
+      "en": "Tourists can try making pots in the craft village.",
+      "vi": "Du khách có thể thử làm gốm ở làng nghề."
+     },
+     {
+      "en": "Many craft villages are losing young workers.",
+      "vi": "Nhiều làng nghề đang thiếu lao động trẻ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "craft villages"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "traditional craft village",
+    "vi": "làng nghề truyền thống"
+   },
+   {
+    "en": "visit a craft village",
+    "vi": "thăm làng nghề"
+   },
+   {
+    "en": "handicraft",
+    "vi": "đồ thủ công"
+   },
+   {
+    "en": "craftsman",
+    "vi": "nghệ nhân, thợ thủ công"
+   }
+  ],
+  "usage_notes": [
+   "Cũng gặp cách nói “handicraft village” hoặc “traditional village”."
+  ],
+  "synonyms": [
+   "handicraft village"
+  ],
+  "related": [
+   "pottery-village",
+   "silk-weaving",
+   "lacquerware",
+   "wood-carving",
+   "handicraft"
+  ]
+ },
+ "citadel": {
+  "ipa": {
+   "uk": "/ˈsɪtədəl/",
+   "us": "/ˈsɪtədel/"
+  },
+  "syllables": "cit·a·del",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: CI-ta-del; chữ “c” đọc /s/.",
+   "Không đọc “ki-ta-đen”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thành, thành cổ, thành lũy",
+    "definition": "Tòa thành kiên cố xây để bảo vệ một thành phố hoặc triều đình.",
+    "examples": [
+     {
+      "en": "The Citadel of the Ho Dynasty is made of huge stone blocks.",
+      "vi": "Thành nhà Hồ được xây bằng những khối đá khổng lồ."
+     },
+     {
+      "en": "Quang Tri Citadel is a famous war site.",
+      "vi": "Thành cổ Quảng Trị là di tích chiến tranh nổi tiếng."
+     },
+     {
+      "en": "Soldiers defended the citadel for days.",
+      "vi": "Binh lính bảo vệ tòa thành nhiều ngày liền."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thành trì, pháo đài (nghĩa bóng)",
+    "definition": "Nơi bảo vệ và giữ gìn một điều gì đó.",
+    "examples": [
+     {
+      "en": "The university is a citadel of learning.",
+      "vi": "Trường đại học là thành trì của tri thức."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "citadels"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ancient citadel",
+    "vi": "thành cổ"
+   },
+   {
+    "en": "Imperial Citadel of Thang Long",
+    "vi": "Hoàng thành Thăng Long"
+   },
+   {
+    "en": "Quang Tri Citadel",
+    "vi": "Thành cổ Quảng Trị"
+   },
+   {
+    "en": "citadel walls",
+    "vi": "tường thành"
+   }
+  ],
+  "usage_notes": [
+   "Khi là tên riêng, viết hoa: the Citadel of the Ho Dynasty."
+  ],
+  "confusables": [
+   {
+    "word": "castle",
+    "note": "lâu đài; citadel nhấn mạnh tính phòng thủ."
+   }
+  ],
+  "synonyms": [
+   "fortress",
+   "stronghold"
+  ],
+  "related": [
+   "imperial-city",
+   "castle",
+   "fortress",
+   "heritage-site"
+  ]
+ },
+ "cyclo": {
+  "ipa": {
+   "uk": "/ˈsaɪkləʊ/",
+   "us": "/ˈsaɪkloʊ/"
+  },
+  "syllables": "cy·clo",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /ˈsaɪkləʊ/: “SAI-clâu”, không đọc “xi-clô” như tiếng Việt.",
+   "Nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xích lô",
+    "definition": "Xe ba bánh đạp chân, khách ngồi phía trước, phổ biến ở Việt Nam và Campuchia.",
+    "examples": [
+     {
+      "en": "We took a cyclo tour around the Old Quarter.",
+      "vi": "Chúng tôi đi xích lô dạo quanh phố cổ."
+     },
+     {
+      "en": "The cyclo driver told us about Hanoi's history.",
+      "vi": "Bác xích lô kể cho chúng tôi nghe về lịch sử Hà Nội."
+     },
+     {
+      "en": "A cyclo ride is a slow way to see the city.",
+      "vi": "Đi xích lô là cách ngắm phố chậm rãi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cyclos"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cyclo ride",
+    "vi": "chuyến đi xích lô"
+   },
+   {
+    "en": "cyclo driver",
+    "vi": "người đạp xích lô"
+   },
+   {
+    "en": "cyclo tour",
+    "vi": "tour xích lô"
+   },
+   {
+    "en": "take a cyclo",
+    "vi": "đi xích lô"
+   }
+  ],
+  "usage_notes": [
+   "Từ mượn tiếng Pháp “cyclo-pousse”; người bản xứ đôi khi gọi “pedicab” hoặc “rickshaw”."
+  ],
+  "synonyms": [
+   "pedicab",
+   "rickshaw"
+  ],
+  "related": [
+   "bicycle",
+   "taxi",
+   "tourist",
+   "old quarter"
+  ]
+ },
+ "coffee-filter": {
+  "ipa": {
+   "uk": "/ˈkɒfi ˌfɪltə/",
+   "us": "/ˈkɔːfi ˌfɪltər/"
+  },
+  "syllables": "cof·fee fil·ter",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“coffee” nhấn âm đầu: COF-fee /ˈkɒfi/; âm /f/ là răng chạm môi dưới, không đọc “cà phê”.",
+   "“filter” /ˈfɪltə/: có âm /l/ trước /t/, đọc “phiu-tơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phin cà phê",
+    "definition": "Dụng cụ nhỏ bằng kim loại để pha cà phê nhỏ giọt kiểu Việt Nam.",
+    "pattern": "phin cà phê thường gọi rõ là Vietnamese coffee filter / phin filter",
+    "examples": [
+     {
+      "en": "Vietnamese coffee drips slowly through a small metal filter.",
+      "vi": "Cà phê Việt nhỏ giọt chậm qua chiếc phin kim loại."
+     },
+     {
+      "en": "My dad bought a coffee filter as a souvenir for his friend.",
+      "vi": "Bố tôi mua một cái phin cà phê làm quà cho bạn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giấy lọc cà phê",
+    "definition": "Tờ giấy mỏng dùng để lọc bã khi pha cà phê bằng máy hoặc phễu.",
+    "examples": [
+     {
+      "en": "Put a paper coffee filter in the machine first.",
+      "vi": "Đặt giấy lọc cà phê vào máy trước."
+     },
+     {
+      "en": "We ran out of coffee filters this morning.",
+      "vi": "Sáng nay nhà mình hết giấy lọc cà phê."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "coffee filters"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Vietnamese coffee filter",
+    "vi": "phin cà phê Việt Nam"
+   },
+   {
+    "en": "phin filter",
+    "vi": "phin (cách gọi của người nước ngoài)"
+   },
+   {
+    "en": "drip coffee",
+    "vi": "cà phê nhỏ giọt",
+    "example": "I love slow drip coffee with condensed milk."
+   },
+   {
+    "en": "paper filter",
+    "vi": "giấy lọc"
+   }
+  ],
+  "usage_notes": [
+   "Người nước ngoài nghe “coffee filter” thường nghĩ đến giấy lọc; nói “Vietnamese coffee filter” hoặc “phin” cho rõ.",
+   "Pha phin: make coffee with a phin / drip coffee through a phin."
+  ],
+  "related": [
+   "coffee",
+   "filter",
+   "condensed milk",
+   "sidewalk-cafe"
+  ]
+ },
+ "cubicle": {
+  "ipa": {
+   "uk": "/ˈkjuːbɪkl/",
+   "us": "/ˈkjuːbɪkl/"
+  },
+  "syllables": "cu·bi·cle",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: CU-bi-cle. “cu” đọc /kjuː/ như “kiu”, không đọc “cu”.",
+   "Âm cuối /kl/ không có nguyên âm rõ, đọc lướt “cồ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ô làm việc, buồng làm việc",
+    "definition": "Khoảng nhỏ trong văn phòng mở, ngăn bằng vách thấp, dành cho một người.",
+    "examples": [
+     {
+      "en": "I work in a small cubicle near the window.",
+      "vi": "Tôi làm việc trong một ô nhỏ gần cửa sổ."
+     },
+     {
+      "en": "Every cubicle has a desk, a chair and a computer.",
+      "vi": "Mỗi ô làm việc có bàn, ghế và máy tính."
+     },
+     {
+      "en": "He decorated his cubicle with family photos.",
+      "vi": "Anh ấy trang trí ô làm việc bằng ảnh gia đình."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "buồng thay đồ, buồng vệ sinh nhỏ",
+    "definition": "Phòng nhỏ có vách ngăn để thay đồ hoặc đi vệ sinh.",
+    "examples": [
+     {
+      "en": "The changing cubicles are next to the pool.",
+      "vi": "Các buồng thay đồ ở cạnh bể bơi."
+     },
+     {
+      "en": "All the toilet cubicles were busy.",
+      "vi": "Tất cả buồng vệ sinh đều có người."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "cubicles"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "office cubicle",
+    "vi": "ô làm việc văn phòng"
+   },
+   {
+    "en": "open-plan office",
+    "vi": "văn phòng mở",
+    "example": "Our open-plan office has forty cubicles."
+   },
+   {
+    "en": "changing cubicle",
+    "vi": "buồng thay đồ"
+   },
+   {
+    "en": "toilet cubicle",
+    "vi": "buồng vệ sinh"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “ô làm việc” phổ biến ở Mỹ; người Anh hay gọi chung là “desk” hoặc “workstation”."
+  ],
+  "synonyms": [
+   "workstation",
+   "booth"
+  ],
+  "related": [
+   "desk",
+   "office",
+   "open-plan",
+   "partition"
+  ]
+ },
+ "conference-call": {
+  "ipa": {
+   "uk": "/ˈkɒnfərəns kɔːl/",
+   "us": "/ˈkɑːnfərəns kɑːl/"
+  },
+  "syllables": "con·fer·ence call",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“conference” nhấn âm đầu: CON-fer-ence; âm giữa rất nhẹ, có thể đọc gọn /ˈkɒnfrəns/.",
+   "“call” /kɔːl/ có âm /l/ cuối, không đọc “co”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cuộc gọi hội nghị, họp qua điện thoại",
+    "definition": "Cuộc gọi điện thoại hoặc trực tuyến có từ ba người trở lên cùng tham gia.",
+    "examples": [
+     {
+      "en": "We have a conference call with the Tokyo office at 9.",
+      "vi": "Chúng tôi có cuộc gọi hội nghị với văn phòng Tokyo lúc 9 giờ."
+     },
+     {
+      "en": "Please mute your microphone during the conference call.",
+      "vi": "Vui lòng tắt micro trong cuộc gọi hội nghị."
+     },
+     {
+      "en": "The conference call lasted two hours.",
+      "vi": "Cuộc họp qua điện thoại kéo dài hai tiếng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "conference calls"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a conference call",
+    "vi": "có cuộc họp qua điện thoại"
+   },
+   {
+    "en": "join a conference call",
+    "vi": "tham gia cuộc gọi hội nghị",
+    "example": "I joined the conference call late."
+   },
+   {
+    "en": "set up a conference call",
+    "vi": "sắp xếp cuộc gọi hội nghị"
+   },
+   {
+    "en": "video conference",
+    "vi": "họp trực tuyến có hình"
+   }
+  ],
+  "usage_notes": [
+   "Nếu có hình ảnh, người ta hay nói “video call” hoặc “video conference”.",
+   "Dùng “on a conference call”: She's on a conference call (Cô ấy đang họp qua điện thoại)."
+  ],
+  "related": [
+   "conference",
+   "call",
+   "headset",
+   "meeting",
+   "video call"
+  ]
+ },
+ "clock-in": {
+  "ipa": {
+   "uk": "/ˌklɒk ˈɪn/",
+   "us": "/ˌklɑːk ˈɪn/"
+  },
+  "syllables": "clock in",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nối âm: “clock in” đọc liền /klɒkɪn/, nghe như “clo-kin”.",
+   "Nhấn vào “IN” khi là cụm động từ."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "chấm công vào làm",
+    "definition": "Ghi lại giờ bắt đầu làm việc bằng máy chấm công hoặc thẻ.",
+    "examples": [
+     {
+      "en": "Workers must clock in before 8 a.m.",
+      "vi": "Công nhân phải chấm công trước 8 giờ sáng."
+     },
+     {
+      "en": "I forgot to clock in this morning.",
+      "vi": "Sáng nay tôi quên chấm công."
+     },
+     {
+      "en": "She clocks in with her fingerprint.",
+      "vi": "Cô ấy chấm công bằng vân tay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "clocks in"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "clocked in"
+   },
+   {
+    "label": "V-ing",
+    "form": "clocking in"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clock in and out",
+    "vi": "chấm công vào và ra",
+    "example": "We clock in and out every day."
+   },
+   {
+    "en": "clock in late",
+    "vi": "chấm công muộn"
+   },
+   {
+    "en": "time clock",
+    "vi": "máy chấm công"
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa là “clock out/off” (chấm công ra về).",
+   "Người Anh cũng nói “clock on” với nghĩa tương tự."
+  ],
+  "synonyms": [
+   "clock on",
+   "check in"
+  ],
+  "antonyms": [
+   "clock out",
+   "clock off"
+  ],
+  "related": [
+   "swipe-card",
+   "office-hours",
+   "shift",
+   "work-late"
+  ]
+ },
+ "company-trip": {
+  "ipa": {
+   "uk": "/ˈkʌmpəni trɪp/",
+   "us": "/ˈkʌmpəni trɪp/"
+  },
+  "syllables": "com·pa·ny trip",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“company” nhấn âm đầu: COM-pa-ny, chữ “o” đọc /ʌ/ như “ă”.",
+   "“trip” /trɪp/: cụm /tr/ đọc liền, /p/ cuối bật nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuyến du lịch công ty",
+    "definition": "Chuyến đi chơi do công ty tổ chức và chi trả cho nhân viên.",
+    "examples": [
+     {
+      "en": "This year our company trip is to Nha Trang.",
+      "vi": "Năm nay công ty tôi đi du lịch Nha Trang."
+     },
+     {
+      "en": "Families can join the company trip too.",
+      "vi": "Gia đình cũng có thể đi cùng chuyến du lịch công ty."
+     },
+     {
+      "en": "We played team games on the company trip.",
+      "vi": "Chúng tôi chơi trò chơi đồng đội trong chuyến đi công ty."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "company trips"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go on a company trip",
+    "vi": "đi du lịch công ty"
+   },
+   {
+    "en": "annual company trip",
+    "vi": "chuyến du lịch công ty hằng năm"
+   },
+   {
+    "en": "organise a company trip",
+    "vi": "tổ chức chuyến đi công ty"
+   }
+  ],
+  "usage_notes": [
+   "Người bản xứ còn gọi là “company outing” hoặc “company retreat” (thường kèm hội thảo).",
+   "Khác với “business-trip” (chuyến công tác) là đi làm việc."
+  ],
+  "confusables": [
+   {
+    "word": "business trip",
+    "note": "chuyến công tác, đi để làm việc."
+   }
+  ],
+  "synonyms": [
+   "company outing",
+   "staff trip"
+  ],
+  "related": [
+   "trip",
+   "team-building",
+   "year-end-party",
+   "colleague"
+  ]
  }
 }

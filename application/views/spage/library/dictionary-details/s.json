@@ -70194,5 +70194,4446 @@
    "hand",
    "collect-data"
   ]
+ },
+ "spinner": {
+  "ipa": {
+   "uk": "/ˈspɪnə/",
+   "us": "/ˈspɪnər/"
+  },
+  "syllables": "spin·ner",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: SPIN-ner; /sp/ đọc liền, /p/ không bật hơi.",
+   "Giọng Mỹ thêm /r/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vòng quay (chia ô màu)",
+    "definition": "Đĩa hoặc bảng chia nhiều phần, có kim quay để chọn ngẫu nhiên một phần.",
+    "examples": [
+     {
+      "en": "Spin the spinner and see where it stops.",
+      "vi": "Quay vòng quay và xem kim dừng ở đâu."
+     },
+     {
+      "en": "This spinner has four equal parts.",
+      "vi": "Vòng quay này có bốn phần bằng nhau."
+     },
+     {
+      "en": "Is the spinner more likely to land on red?",
+      "vi": "Vòng quay có dễ dừng ở ô đỏ hơn không?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "con quay đồ chơi (fidget spinner)",
+    "definition": "Đồ chơi nhỏ quay quanh trục khi búng tay.",
+    "examples": [
+     {
+      "en": "Kids loved fidget spinners a few years ago.",
+      "vi": "Vài năm trước trẻ con rất mê con quay spinner."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cầu thủ ném bóng xoáy (cricket)",
+    "definition": "Cầu thủ cricket ném bóng làm bóng xoáy.",
+    "examples": [
+     {
+      "en": "He's a famous spinner from India.",
+      "vi": "Anh ấy là cầu thủ ném bóng xoáy nổi tiếng của Ấn Độ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spinners"
+   },
+   {
+    "label": "Động từ gốc",
+    "form": "spin"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "spin the spinner",
+    "vi": "quay vòng quay"
+   },
+   {
+    "en": "land on",
+    "vi": "dừng ở (ô nào)",
+    "example": "The spinner landed on blue."
+   },
+   {
+    "en": "fair spinner",
+    "vi": "vòng quay công bằng (các phần bằng nhau)"
+   }
+  ],
+  "usage_notes": [
+   "Trong bài xác suất, phần càng lớn thì khả năng kim dừng ở đó càng cao.",
+   "Động từ “spin” bất quy tắc: spin – spun – spun."
+  ],
+  "confusables": [
+   {
+    "word": "spinach",
+    "note": "rau chân vịt."
+   },
+   {
+    "word": "wheel",
+    "note": "bánh xe, vòng quay lớn (wheel of fortune)."
+   }
+  ],
+  "related": [
+   "spin",
+   "roll-the-dice",
+   "outcome",
+   "fair"
+  ]
+ },
+ "square-metre": {
+  "ipa": {
+   "uk": "/ˌskweə ˈmiːtə/",
+   "us": "/ˌskwer ˈmiːtər/"
+  },
+  "syllables": "square me·tre",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“square” đọc /skweə/ (Anh) hay /skwer/ (Mỹ); cụm /skw/ đọc liền.",
+   "Trọng âm chính ở “metre”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mét vuông",
+    "definition": "Đơn vị đo diện tích, bằng diện tích hình vuông cạnh 1 mét (viết m²).",
+    "examples": [
+     {
+      "en": "Our flat is 70 square metres.",
+      "vi": "Căn hộ của chúng tôi rộng 70 mét vuông."
+     },
+     {
+      "en": "The garden is 20 square metres.",
+      "vi": "Khu vườn rộng 20 mét vuông."
+     },
+     {
+      "en": "Land here costs a lot per square metre.",
+      "vi": "Đất ở đây đắt tính theo mỗi mét vuông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "square metres"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "square meter"
+   },
+   {
+    "label": "Ký hiệu",
+    "form": "m²"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "per square metre",
+    "vi": "mỗi mét vuông"
+   },
+   {
+    "en": "square metres of",
+    "vi": "... mét vuông",
+    "example": "100 square metres of land"
+   }
+  ],
+  "usage_notes": [
+   "“Square” đứng trước đơn vị: square metre (không nói “metre square” khi nói diện tích).",
+   "“2 metres square” lại nghĩa là hình vuông cạnh 2 m (= 4 m²)."
+  ],
+  "confusables": [
+   {
+    "word": "cubic metre",
+    "note": "mét khối (thể tích)."
+   }
+  ],
+  "related": [
+   "metre",
+   "area",
+   "hectare",
+   "square-centimetre"
+  ]
+ },
+ "square-centimetre": {
+  "ipa": {
+   "uk": "/ˌskweə ˈsentɪmiːtə/",
+   "us": "/ˌskwer ˈsentɪmiːtər/"
+  },
+  "syllables": "square cen·ti·me·tre",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“square” có cụm /skw/; “centimetre” trọng âm ở âm đầu: CEN-ti.",
+   "Ký hiệu cm² đọc là “square centimetres”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xăng-ti-mét vuông",
+    "definition": "Đơn vị đo diện tích, bằng diện tích hình vuông cạnh 1 xăng-ti-mét (viết cm²).",
+    "examples": [
+     {
+      "en": "The area of the square is 25 square centimetres.",
+      "vi": "Diện tích hình vuông là 25 xăng-ti-mét vuông."
+     },
+     {
+      "en": "A stamp is about 6 square centimetres.",
+      "vi": "Một con tem rộng khoảng 6 xăng-ti-mét vuông."
+     },
+     {
+      "en": "Write your answer in square centimetres.",
+      "vi": "Viết đáp án theo đơn vị xăng-ti-mét vuông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "square centimetres"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "square centimeter"
+   },
+   {
+    "label": "Ký hiệu",
+    "form": "cm²"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in square centimetres",
+    "vi": "tính bằng xăng-ti-mét vuông"
+   }
+  ],
+  "usage_notes": [
+   "1 m² = 10.000 cm².",
+   "Khi đọc “cm²”, nói “square centimetres”, không nói “centimetres two”."
+  ],
+  "confusables": [
+   {
+    "word": "cubic centimetre",
+    "note": "xăng-ti-mét khối."
+   }
+  ],
+  "related": [
+   "centimetre",
+   "square-metre",
+   "area"
+  ]
+ },
+ "speed": {
+  "ipa": {
+   "uk": "/spiːd/",
+   "us": "/spiːd/"
+  },
+  "syllables": "speed",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /iː/ kéo dài, khác \"sped\" /sped/ (quá khứ của speed) có âm /e/ ngắn.",
+   "Cụm /sp/ đầu từ đọc liền, không chèn âm \"xơ\" thành \"xơ-pít\"; nhớ bật nhẹ /d/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tốc độ",
+    "definition": "Mức nhanh hay chậm khi một vật di chuyển hoặc một việc diễn ra.",
+    "pattern": "at a speed of + số + đơn vị",
+    "examples": [
+     {
+      "en": "The speed limit in the city is 50 km/h.",
+      "vi": "Tốc độ tối đa trong thành phố là 50 km/h."
+     },
+     {
+      "en": "A car travels at a speed of 60 kilometres per hour.",
+      "vi": "Một ô tô đi với vận tốc 60 ki-lô-mét một giờ."
+     },
+     {
+      "en": "The internet speed at my school is very slow.",
+      "vi": "Tốc độ mạng ở trường tôi rất chậm."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chạy quá tốc độ; lao nhanh",
+    "definition": "Đi rất nhanh, nhất là lái xe nhanh hơn mức cho phép.",
+    "examples": [
+     {
+      "en": "He was fined for speeding on the highway.",
+      "vi": "Anh ấy bị phạt vì chạy quá tốc độ trên cao tốc."
+     },
+     {
+      "en": "The ambulance sped down the street.",
+      "vi": "Xe cứu thương lao nhanh xuống phố."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "tăng tốc (speed up)",
+    "definition": "Làm cho nhanh hơn hoặc trở nên nhanh hơn.",
+    "pattern": "speed up + N / speed N up",
+    "examples": [
+     {
+      "en": "Can you speed up a little? We're late.",
+      "vi": "Bạn đi nhanh lên chút được không? Mình trễ rồi."
+     },
+     {
+      "en": "Online forms speed up the process.",
+      "vi": "Biểu mẫu trực tuyến giúp quy trình nhanh hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "speeds"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "sped / speeded",
+    "ipa": "/sped/"
+   },
+   {
+    "label": "V-ing",
+    "form": "speeding"
+   },
+   {
+    "label": "Tính từ",
+    "form": "speedy",
+    "ipa": "/ˈspiːdi/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "speed limit",
+    "vi": "giới hạn tốc độ",
+    "example": "Always keep to the speed limit."
+   },
+   {
+    "en": "at full speed",
+    "vi": "hết tốc lực",
+    "example": "The bus drove at full speed."
+   },
+   {
+    "en": "average speed",
+    "vi": "vận tốc trung bình",
+    "example": "Find the average speed of the train."
+   },
+   {
+    "en": "high speed",
+    "vi": "tốc độ cao",
+    "example": "The new train runs at high speed."
+   },
+   {
+    "en": "pick up speed",
+    "vi": "tăng tốc dần",
+    "example": "The plane picked up speed on the runway."
+   }
+  ],
+  "usage_notes": [
+   "Trong toán lớp 5, \"speed\" là vận tốc: speed = distance ÷ time.",
+   "\"Speed\" thiên về độ nhanh; \"velocity\" là vận tốc có hướng, dùng trong vật lý."
+  ],
+  "confusables": [
+   {
+    "word": "velocity",
+    "note": "vận tốc (có hướng), dùng trong vật lý."
+   },
+   {
+    "word": "spend",
+    "note": "tiêu, dành (tiền, thời gian): phát âm gần nhưng nghĩa khác."
+   }
+  ],
+  "synonyms": [
+   "pace",
+   "rate",
+   "velocity"
+  ],
+  "antonyms": [
+   "slowness"
+  ],
+  "related": [
+   "distance",
+   "time",
+   "fast",
+   "slow",
+   "kilometres-per-hour"
+  ]
+ },
+ "stopwatch": {
+  "ipa": {
+   "uk": "/ˈstɒpwɒtʃ/",
+   "us": "/ˈstɑːpwɑːtʃ/"
+  },
+  "syllables": "stop·watch",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở \"stop\": STOP-watch. Âm cuối /tʃ/ giống \"ch\" nhưng bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồng hồ bấm giờ",
+    "definition": "Đồng hồ có nút bấm để đo chính xác thời gian một việc.",
+    "examples": [
+     {
+      "en": "The teacher used a stopwatch to time our race.",
+      "vi": "Thầy dùng đồng hồ bấm giờ để tính giờ cuộc đua."
+     },
+     {
+      "en": "Start the stopwatch when I say go.",
+      "vi": "Khi mình hô chạy thì bấm đồng hồ nhé."
+     },
+     {
+      "en": "My phone has a stopwatch.",
+      "vi": "Điện thoại của tôi có chức năng bấm giờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stopwatches"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "start the stopwatch",
+    "vi": "bấm đồng hồ bắt đầu",
+    "example": "Start the stopwatch now."
+   },
+   {
+    "en": "stop the stopwatch",
+    "vi": "bấm dừng đồng hồ",
+    "example": "Stop the stopwatch at the finish line."
+   }
+  ],
+  "usage_notes": [
+   "Động từ đi kèm thường là \"time\": time a race with a stopwatch (bấm giờ cuộc đua)."
+  ],
+  "related": [
+   "timer",
+   "clock",
+   "watch",
+   "second"
+  ]
+ },
+ "straight-angle": {
+  "ipa": {
+   "uk": "/ˌstreɪt ˈæŋɡl/",
+   "us": "/ˌstreɪt ˈæŋɡl/"
+  },
+  "syllables": "straight an·gle",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Straight\" đọc /streɪt/, \"gh\" câm; cụm /str/ đọc liền, không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "góc bẹt",
+    "definition": "Góc bằng 180 độ, hai cạnh nằm trên một đường thẳng.",
+    "examples": [
+     {
+      "en": "A straight angle measures 180 degrees.",
+      "vi": "Góc bẹt bằng 180 độ."
+     },
+     {
+      "en": "Two right angles make a straight angle.",
+      "vi": "Hai góc vuông ghép lại thành một góc bẹt."
+     },
+     {
+      "en": "The hands of the clock form a straight angle at six o'clock.",
+      "vi": "Lúc sáu giờ, hai kim đồng hồ tạo thành góc bẹt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "straight angles"
+   }
+  ],
+  "usage_notes": [
+   "Góc bẹt trông giống một đường thẳng, nên dễ bị bỏ qua khi đếm góc."
+  ],
+  "related": [
+   "right-angle",
+   "acute-angle",
+   "obtuse-angle",
+   "half-turn"
+  ]
+ },
+ "symmetry": {
+  "ipa": {
+   "uk": "/ˈsɪmətri/",
+   "us": "/ˈsɪmətri/"
+  },
+  "syllables": "sym·me·try",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: SYM-me-try; chữ \"y\" đầu đọc /ɪ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự đối xứng",
+    "definition": "Tính chất hai nửa của một hình giống hệt nhau qua một đường hoặc một điểm.",
+    "examples": [
+     {
+      "en": "A butterfly's wings show symmetry.",
+      "vi": "Đôi cánh bướm có tính đối xứng."
+     },
+     {
+      "en": "Check the symmetry by folding the paper.",
+      "vi": "Kiểm tra tính đối xứng bằng cách gấp đôi tờ giấy."
+     },
+     {
+      "en": "The temple was built with perfect symmetry.",
+      "vi": "Ngôi chùa được xây đối xứng hoàn hảo."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự cân đối, hài hòa",
+    "definition": "Sự cân bằng và đều đặn giữa các phần, tạo vẻ đẹp.",
+    "examples": [
+     {
+      "en": "I love the symmetry of her face.",
+      "vi": "Tôi thích sự cân đối của khuôn mặt cô ấy."
+     },
+     {
+      "en": "The garden design has a pleasing symmetry.",
+      "vi": "Thiết kế khu vườn cân đối, dễ nhìn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "symmetrical",
+    "ipa": "/sɪˈmetrɪkl/"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "symmetrically"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "line of symmetry",
+    "vi": "trục đối xứng",
+    "example": "A square has four lines of symmetry."
+   },
+   {
+    "en": "axis of symmetry",
+    "vi": "trục đối xứng",
+    "example": "Draw the axis of symmetry."
+   },
+   {
+    "en": "perfect symmetry",
+    "vi": "đối xứng hoàn hảo",
+    "example": "The building has perfect symmetry."
+   }
+  ],
+  "usage_notes": [
+   "Tính từ \"symmetrical\" có trọng âm khác: sym-MET-ri-cal."
+  ],
+  "antonyms": [
+   "asymmetry"
+  ],
+  "related": [
+   "line-of-symmetry",
+   "reflection",
+   "mirror"
+  ]
+ },
+ "surface-area": {
+  "ipa": {
+   "uk": "/ˌsɜːfɪs ˈeəriə/",
+   "us": "/ˌsɝːfəs ˈeriə/"
+  },
+  "syllables": "sur·face ar·e·a",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"Surface\" đọc /ˈsɜːfɪs/, âm cuối là /ɪs/, không đọc \"phây\".",
+   "\"Area\" có ba âm tiết: AIR-ri-a."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "diện tích toàn phần, diện tích bề mặt",
+    "definition": "Tổng diện tích tất cả các mặt của một hình khối.",
+    "examples": [
+     {
+      "en": "Find the surface area of the cube.",
+      "vi": "Tính diện tích toàn phần của hình lập phương."
+     },
+     {
+      "en": "A cube has six faces, so add their areas to find the surface area.",
+      "vi": "Hình lập phương có sáu mặt, cộng diện tích chúng lại."
+     },
+     {
+      "en": "The surface area of the box is 94 square centimetres.",
+      "vi": "Diện tích toàn phần của hộp là 94 xăng-ti-mét vuông."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "diện tích bề mặt (vật thể nói chung)",
+    "definition": "Tổng diện tích phần mặt ngoài của một vật thật.",
+    "examples": [
+     {
+      "en": "Crushed ice has a large surface area.",
+      "vi": "Đá bào có diện tích bề mặt lớn."
+     },
+     {
+      "en": "Leaves have a wide surface area to catch sunlight.",
+      "vi": "Lá cây có diện tích bề mặt rộng để hứng nắng."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Ở lớp 5, Việt Nam phân biệt \"diện tích xung quanh\" (lateral surface area) và \"diện tích toàn phần\" (total surface area)."
+  ],
+  "related": [
+   "area",
+   "volume",
+   "face",
+   "cube",
+   "cuboid"
+  ]
+ },
+ "solid-shape": {
+  "ipa": {
+   "uk": "/ˌsɒlɪd ˈʃeɪp/",
+   "us": "/ˌsɑːlɪd ˈʃeɪp/"
+  },
+  "syllables": "sol·id shape",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Solid\" nhấn âm đầu: SOL-id; nhớ bật /d/ cuối trước khi sang \"shape\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình khối",
+    "definition": "Hình ba chiều, có chiều dài, chiều rộng và chiều cao.",
+    "examples": [
+     {
+      "en": "A cube is a solid shape.",
+      "vi": "Hình lập phương là một hình khối."
+     },
+     {
+      "en": "A football is a solid shape called a sphere.",
+      "vi": "Quả bóng đá là hình khối gọi là hình cầu."
+     },
+     {
+      "en": "Solid shapes have faces, edges and vertices.",
+      "vi": "Hình khối có mặt, cạnh và đỉnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "solid shapes"
+   }
+  ],
+  "usage_notes": [
+   "Còn gọi là \"3D shape\" (đọc: three-D shape)."
+  ],
+  "synonyms": [
+   "3D shape"
+  ],
+  "antonyms": [
+   "flat-shape"
+  ],
+  "related": [
+   "cube",
+   "cuboid",
+   "sphere",
+   "cylinder",
+   "cone"
+  ]
+ },
+ "subtract-fractions": {
+  "ipa": {
+   "uk": "/səbˌtrækt ˈfrækʃnz/",
+   "us": "/səbˌtrækt ˈfrækʃnz/"
+  },
+  "syllables": "sub·tract frac·tions",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Subtract\" nhấn âm thứ hai: sub-TRACT, kết thúc /kt/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "trừ phân số",
+    "definition": "Tính hiệu của hai phân số.",
+    "examples": [
+     {
+      "en": "Subtract fractions with the same denominator.",
+      "vi": "Trừ các phân số cùng mẫu số."
+     },
+     {
+      "en": "Subtract fractions: 3/4 minus 1/4 equals 2/4.",
+      "vi": "Trừ phân số: 3/4 trừ 1/4 bằng 2/4."
+     },
+     {
+      "en": "To subtract fractions, find a common denominator first.",
+      "vi": "Để trừ phân số, trước hết quy đồng mẫu số."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Rút gọn kết quả nếu có thể: 2/4 = 1/2."
+  ],
+  "related": [
+   "add-fractions",
+   "multiply-fractions",
+   "subtract",
+   "common-denominator"
+  ]
+ },
+ "shaded-part": {
+  "ipa": {
+   "uk": "/ˌʃeɪdɪd ˈpɑːt/",
+   "us": "/ˌʃeɪdɪd ˈpɑːrt/"
+  },
+  "syllables": "shad·ed part",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Shaded\" đọc /ˈʃeɪdɪd/, đuôi \"-ed\" là /ɪd/ vì sau âm /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phần tô màu",
+    "definition": "Phần của hình đã được tô màu hoặc gạch chéo.",
+    "examples": [
+     {
+      "en": "What fraction is the shaded part?",
+      "vi": "Phần tô màu là phân số bao nhiêu?"
+     },
+     {
+      "en": "The shaded part is one quarter of the square.",
+      "vi": "Phần tô màu là một phần tư hình vuông."
+     },
+     {
+      "en": "Find the area of the shaded part.",
+      "vi": "Tính diện tích phần tô màu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shaded parts"
+   }
+  ],
+  "usage_notes": [
+   "Cũng hay gặp \"shaded area\" (vùng tô màu) trong đề toán."
+  ],
+  "antonyms": [
+   "unshaded part"
+  ],
+  "related": [
+   "shade",
+   "fraction",
+   "equal-parts"
+  ]
+ },
+ "share-equally": {
+  "ipa": {
+   "uk": "/ˌʃeər ˈiːkwəli/",
+   "us": "/ˌʃer ˈiːkwəli/"
+  },
+  "syllables": "share e·qual·ly",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Share\" bắt đầu bằng /ʃ/; giọng Anh nối /r/ sang \"equally\": /ʃeərˈiːkwəli/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "chia đều",
+    "definition": "Chia một lượng thành các phần bằng nhau cho mỗi người hoặc mỗi nhóm.",
+    "pattern": "share + N + equally + among/between + N",
+    "examples": [
+     {
+      "en": "Share the sweets equally among the four children.",
+      "vi": "Chia đều kẹo cho bốn đứa trẻ."
+     },
+     {
+      "en": "We shared the bill equally.",
+      "vi": "Chúng tôi chia đều hóa đơn."
+     },
+     {
+      "en": "Share 12 apples equally into 3 baskets.",
+      "vi": "Chia đều 12 quả táo vào 3 giỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "shared equally"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "share equally between",
+    "vi": "chia đều giữa (hai người)",
+    "example": "Share the cake equally between you two."
+   },
+   {
+    "en": "share equally among",
+    "vi": "chia đều cho (nhiều người)",
+    "example": "The prize was shared equally among the team."
+   }
+  ],
+  "usage_notes": [
+   "\"Between\" thường cho hai người; \"among\" cho ba người trở lên."
+  ],
+  "related": [
+   "divide",
+   "equal-groups",
+   "equal-parts",
+   "division"
+  ]
+ },
+ "subtract": {
+  "ipa": {
+   "uk": "/səbˈtrækt/",
+   "us": "/səbˈtrækt/"
+  },
+  "syllables": "sub·tract",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: sub-TRACT; cụm /kt/ cuối đọc gọn."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "trừ, trừ đi",
+    "definition": "Lấy một số ra khỏi một số khác.",
+    "pattern": "subtract A from B (= B − A)",
+    "examples": [
+     {
+      "en": "Subtract 4 from 10.",
+      "vi": "Lấy 10 trừ 4."
+     },
+     {
+      "en": "If you subtract 5 from 12, you get 7.",
+      "vi": "Lấy 12 trừ 5 thì được 7."
+     },
+     {
+      "en": "Subtract the cost of the ticket from your budget.",
+      "vi": "Trừ tiền vé ra khỏi ngân sách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "subtracted"
+   },
+   {
+    "label": "V-ing",
+    "form": "subtracting"
+   },
+   {
+    "label": "Danh từ",
+    "form": "subtraction",
+    "ipa": "/səbˈtrækʃn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "subtract from",
+    "vi": "trừ đi từ",
+    "example": "Subtract three from nine."
+   }
+  ],
+  "usage_notes": [
+   "Thứ tự ngược với tiếng Việt: \"subtract 4 from 10\" = 10 − 4.",
+   "Thân mật hơn có thể dùng \"take away\"."
+  ],
+  "synonyms": [
+   "take away",
+   "deduct",
+   "minus"
+  ],
+  "antonyms": [
+   "add"
+  ],
+  "related": [
+   "subtraction",
+   "minus",
+   "difference"
+  ]
+ },
+ "subtraction": {
+  "ipa": {
+   "uk": "/səbˈtrækʃn/",
+   "us": "/səbˈtrækʃn/"
+  },
+  "syllables": "sub·trac·tion",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: sub-TRAC-tion; \"-tion\" đọc /ʃn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phép trừ",
+    "definition": "Phép tính lấy một số trừ đi số khác.",
+    "examples": [
+     {
+      "en": "Subtraction is the opposite of addition.",
+      "vi": "Phép trừ ngược với phép cộng."
+     },
+     {
+      "en": "Check your subtraction with addition.",
+      "vi": "Kiểm tra phép trừ bằng phép cộng."
+     },
+     {
+      "en": "The test has ten subtraction questions.",
+      "vi": "Bài kiểm tra có mười câu phép trừ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "subtractions"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "subtraction sign",
+    "vi": "dấu trừ",
+    "example": "The subtraction sign is a short line."
+   }
+  ],
+  "usage_notes": [
+   "Kết quả của phép trừ gọi là \"difference\" (hiệu)."
+  ],
+  "antonyms": [
+   "addition"
+  ],
+  "related": [
+   "subtract",
+   "minus",
+   "difference",
+   "addition"
+  ]
+ },
+ "sum": {
+  "ipa": {
+   "uk": "/sʌm/",
+   "us": "/sʌm/"
+  },
+  "syllables": "sum",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /sʌm/, giống hệt \"some\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tổng",
+    "definition": "Kết quả của phép cộng.",
+    "examples": [
+     {
+      "en": "The sum of 4 and 5 is 9.",
+      "vi": "Tổng của 4 và 5 là 9."
+     },
+     {
+      "en": "Find the sum of all the numbers.",
+      "vi": "Tìm tổng của tất cả các số."
+     },
+     {
+      "en": "The sum is bigger than each number.",
+      "vi": "Tổng lớn hơn từng số hạng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khoản tiền",
+    "definition": "Một lượng tiền.",
+    "examples": [
+     {
+      "en": "He paid a large sum for the house.",
+      "vi": "Anh ấy trả một khoản tiền lớn cho căn nhà."
+     },
+     {
+      "en": "She saved a small sum every month.",
+      "vi": "Mỗi tháng cô ấy tiết kiệm một khoản nhỏ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bài toán (số học)",
+    "definition": "Một phép tính đơn giản (Anh – Anh, thân mật).",
+    "examples": [
+     {
+      "en": "My brother is good at sums.",
+      "vi": "Em trai tôi giỏi làm toán."
+     },
+     {
+      "en": "Do these sums in your notebook.",
+      "vi": "Làm các bài tính này vào vở."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "tóm tắt (sum up)",
+    "definition": "Nói ngắn gọn các ý chính.",
+    "pattern": "sum up + N / to sum up",
+    "examples": [
+     {
+      "en": "Let me sum up the main points.",
+      "vi": "Để tôi tóm tắt các ý chính."
+     },
+     {
+      "en": "To sum up, it was a great trip.",
+      "vi": "Tóm lại, đó là một chuyến đi tuyệt vời."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sums"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "summed"
+   },
+   {
+    "label": "V-ing",
+    "form": "summing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the sum of",
+    "vi": "tổng của",
+    "example": "The sum of the angles is 180 degrees."
+   },
+   {
+    "en": "a large sum of money",
+    "vi": "một khoản tiền lớn",
+    "example": "He won a large sum of money."
+   },
+   {
+    "en": "to sum up",
+    "vi": "tóm lại",
+    "example": "To sum up, practice makes perfect."
+   },
+   {
+    "en": "do sums",
+    "vi": "làm tính",
+    "example": "Children do sums at school."
+   }
+  ],
+  "usage_notes": [
+   "\"In sum\" là cách nói trang trọng của \"tóm lại\"."
+  ],
+  "confusables": [
+   {
+    "word": "some",
+    "note": "một vài; phát âm giống \"sum\"."
+   }
+  ],
+  "synonyms": [
+   "total"
+  ],
+  "related": [
+   "add",
+   "addition",
+   "plus",
+   "altogether"
+  ]
+ },
+ "skip-count": {
+  "ipa": {
+   "uk": "/ˌskɪp ˈkaʊnt/",
+   "us": "/ˌskɪp ˈkaʊnt/"
+  },
+  "syllables": "skip count",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Skip\" có /sk/ đầu đọc liền; /p/ cuối không bật mạnh trước \"count\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đếm thêm, đếm cách (2, 5, 10...)",
+    "definition": "Đếm bằng cách cộng thêm cùng một số mỗi lần.",
+    "pattern": "skip count by + số",
+    "examples": [
+     {
+      "en": "Skip count by twos: 2, 4, 6, 8.",
+      "vi": "Đếm thêm 2: 2, 4, 6, 8."
+     },
+     {
+      "en": "Let's skip count by fives to 50.",
+      "vi": "Mình đếm thêm 5 đến 50 nhé."
+     },
+     {
+      "en": "Skip counting helps you learn the times tables.",
+      "vi": "Đếm cách giúp em học bảng cửu chương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "skip counted"
+   },
+   {
+    "label": "V-ing",
+    "form": "skip counting"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "skip count by tens",
+    "vi": "đếm thêm 10",
+    "example": "Skip count by tens from 10 to 100."
+   }
+  ],
+  "usage_notes": [
+   "Dùng \"by\" để nói bước đếm: skip count by threes."
+  ],
+  "related": [
+   "count-on",
+   "count-back",
+   "multiple",
+   "number-line"
+  ]
+ },
+ "show-your-working": {
+  "ipa": {
+   "uk": "/ˌʃəʊ jɔː ˈwɜːkɪŋ/",
+   "us": "/ˌʃoʊ jʊr ˈwɝːkɪŋ/"
+  },
+  "syllables": "show your work·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Your\" đọc yếu /jə/ khi nói nhanh; nhấn vào \"WORK\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "trình bày cách làm, trình bày bài giải",
+    "definition": "Viết ra các bước tính toán chứ không chỉ ghi đáp án.",
+    "examples": [
+     {
+      "en": "Show your working, not just the answer.",
+      "vi": "Trình bày cách làm, đừng chỉ ghi đáp án."
+     },
+     {
+      "en": "You lose marks if you don't show your working.",
+      "vi": "Em sẽ bị trừ điểm nếu không trình bày bài giải."
+     },
+     {
+      "en": "Show your working in the box below.",
+      "vi": "Trình bày bài làm vào ô bên dưới."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Anh – Mỹ nói \"show your work\"; Anh – Anh nói \"show your working\"."
+  ],
+  "related": [
+   "work-out",
+   "word-problem",
+   "answer"
+  ]
+ },
+ "square-number": {
+  "ipa": {
+   "uk": "/ˌskweə ˈnʌmbə/",
+   "us": "/ˌskwer ˈnʌmbər/"
+  },
+  "syllables": "square num·ber",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Square\" bắt đầu bằng cụm /skw/: đọc liền \"x-que\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số chính phương",
+    "definition": "Số bằng một số tự nhiên nhân với chính nó, như 1, 4, 9, 16.",
+    "examples": [
+     {
+      "en": "16 is a square number because 4 × 4 = 16.",
+      "vi": "16 là số chính phương vì 4 × 4 = 16."
+     },
+     {
+      "en": "Write the first five square numbers.",
+      "vi": "Viết năm số chính phương đầu tiên."
+     },
+     {
+      "en": "Is 50 a square number?",
+      "vi": "50 có phải là số chính phương không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "square numbers"
+   }
+  ],
+  "usage_notes": [
+   "\"4 squared\" (4²) đọc là \"four squared\" và bằng 16."
+  ],
+  "synonyms": [
+   "perfect square"
+  ],
+  "related": [
+   "square",
+   "multiply",
+   "prime-number"
+  ]
+ },
+ "star-fruit": {
+  "ipa": {
+   "uk": "/ˈstɑː fruːt/",
+   "us": "/ˈstɑːr fruːt/"
+  },
+  "syllables": "star fruit",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở “star”; giọng Mỹ có âm /r/ cuối “star”.",
+   "“fruit” chỉ một âm tiết /fruːt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả khế",
+    "definition": "Quả có năm khía, cắt ngang thành hình ngôi sao, vị chua hoặc ngọt.",
+    "examples": [
+     {
+      "en": "When you slice a star fruit, you get little stars.",
+      "vi": "Khi thái quả khế, bạn sẽ được những ngôi sao nhỏ."
+     },
+     {
+      "en": "My mum cooks fish soup with sour star fruit.",
+      "vi": "Mẹ tôi nấu canh cá với khế chua."
+     },
+     {
+      "en": "There is a star fruit tree behind my grandma's house.",
+      "vi": "Sau nhà bà tôi có một cây khế."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "star fruits"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sour star fruit",
+    "vi": "khế chua"
+   },
+   {
+    "en": "sweet star fruit",
+    "vi": "khế ngọt"
+   },
+   {
+    "en": "star fruit tree",
+    "vi": "cây khế"
+   },
+   {
+    "en": "star fruit juice",
+    "vi": "nước khế"
+   }
+  ],
+  "usage_notes": [
+   "Còn gọi là carambola. Có người viết liền starfruit.",
+   "Truyện cổ tích “Cây khế” có thể dịch là The Star Fruit Tree."
+  ],
+  "synonyms": [
+   "carambola"
+  ],
+  "related": [
+   "fruit",
+   "tropical fruit",
+   "sour"
+  ]
+ },
+ "sugarcane": {
+  "ipa": {
+   "uk": "/ˈʃʊɡəkeɪn/",
+   "us": "/ˈʃʊɡərkeɪn/"
+  },
+  "syllables": "sug·ar·cane",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“su” đọc /ʃʊ/ như “su” có hơi gió, không đọc “su-ga” kiểu tiếng Việt.",
+   "Trọng âm âm đầu, “cane” đọc /keɪn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây mía",
+    "definition": "Cây thân dài có đốt, chứa nhiều nước ngọt, dùng làm đường.",
+    "examples": [
+     {
+      "en": "Sugarcane juice is a cheap drink in Vietnam.",
+      "vi": "Nước mía là đồ uống rẻ ở Việt Nam."
+     },
+     {
+      "en": "Farmers in Thanh Hoa grow a lot of sugarcane.",
+      "vi": "Nông dân Thanh Hóa trồng nhiều mía."
+     },
+     {
+      "en": "He chewed a piece of sugarcane.",
+      "vi": "Anh ấy nhai một khúc mía."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sugarcane juice",
+    "vi": "nước mía",
+    "example": "A glass of sugarcane juice, please."
+   },
+   {
+    "en": "a stick of sugarcane",
+    "vi": "một khúc mía"
+   },
+   {
+    "en": "sugarcane field",
+    "vi": "ruộng mía"
+   }
+  ],
+  "usage_notes": [
+   "Thường là danh từ không đếm được: some sugarcane, a stick of sugarcane.",
+   "Còn viết tách “sugar cane”."
+  ],
+  "related": [
+   "sugar",
+   "juice",
+   "sweet"
+  ]
+ },
+ "sunflower-seed": {
+  "ipa": {
+   "uk": "/ˈsʌnflaʊə siːd/",
+   "us": "/ˈsʌnflaʊər siːd/"
+  },
+  "syllables": "sun·flow·er seed",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở “sun”; “flower” đọc /ˈflaʊə/, hai âm tiết nhẹ.",
+   "“seed” có /iː/ dài và /d/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt hướng dương",
+    "definition": "Hạt của cây hướng dương, thường rang lên để cắn khi rảnh.",
+    "examples": [
+     {
+      "en": "We crack sunflower seeds while watching TV at Tet.",
+      "vi": "Ngày Tết chúng tôi cắn hạt hướng dương khi xem ti vi."
+     },
+     {
+      "en": "Sunflower seeds are full of healthy fats.",
+      "vi": "Hạt hướng dương chứa nhiều chất béo tốt."
+     },
+     {
+      "en": "She bought a bag of roasted sunflower seeds.",
+      "vi": "Cô ấy mua một túi hạt hướng dương rang."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sunflower seeds"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "crack sunflower seeds",
+    "vi": "cắn hạt hướng dương"
+   },
+   {
+    "en": "roasted sunflower seeds",
+    "vi": "hạt hướng dương rang"
+   },
+   {
+    "en": "sunflower seed oil",
+    "vi": "dầu hướng dương"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều: sunflower seeds.",
+   "“Cắn hạt” là crack seeds hoặc eat seeds, không dùng bite."
+  ],
+  "related": [
+   "sunflower",
+   "seed",
+   "pumpkin seed",
+   "lotus seed"
+  ]
+ },
+ "seed": {
+  "ipa": {
+   "uk": "/siːd/",
+   "us": "/siːd/"
+  },
+  "syllables": "seed",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /iː/ dài, kéo hơi: SIIID; khác “sit” /ɪ/ ngắn.",
+   "Âm /d/ cuối phải rung, đừng nuốt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt, hạt giống",
+    "definition": "Phần nhỏ cứng trong quả, có thể gieo để mọc thành cây.",
+    "examples": [
+     {
+      "en": "Watermelon has a lot of black seeds.",
+      "vi": "Dưa hấu có nhiều hạt đen."
+     },
+     {
+      "en": "We planted the seeds in small pots.",
+      "vi": "Chúng tôi gieo hạt vào những chậu nhỏ."
+     },
+     {
+      "en": "Spit the seeds out into this bowl.",
+      "vi": "Nhổ hạt vào cái bát này nhé."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "gieo hạt; xếp hạt giống (thể thao)",
+    "definition": "Gieo hạt xuống đất; trong thể thao là xếp hạng hạt giống cho vận động viên.",
+    "examples": [
+     {
+      "en": "Farmers seed the fields in spring.",
+      "vi": "Nông dân gieo hạt trên đồng vào mùa xuân."
+     },
+     {
+      "en": "She was seeded third in the tournament.",
+      "vi": "Cô ấy là hạt giống số ba của giải."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mầm mống, khởi đầu",
+    "definition": "Điều nhỏ có thể phát triển thành chuyện lớn.",
+    "examples": [
+     {
+      "en": "His idea planted the seed of a new business.",
+      "vi": "Ý tưởng của anh ấy gieo mầm cho một công việc kinh doanh mới."
+     },
+     {
+      "en": "Small doubts can be the seeds of a big fight.",
+      "vi": "Những nghi ngờ nhỏ có thể là mầm mống của trận cãi vã lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "seeds"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "seeded"
+   },
+   {
+    "label": "V-ing",
+    "form": "seeding"
+   },
+   {
+    "label": "Tính từ",
+    "form": "seedless"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "plant seeds",
+    "vi": "gieo hạt",
+    "example": "The kids planted seeds in the school garden."
+   },
+   {
+    "en": "sunflower seeds",
+    "vi": "hạt hướng dương"
+   },
+   {
+    "en": "seedless grapes",
+    "vi": "nho không hạt"
+   },
+   {
+    "en": "top seed",
+    "vi": "hạt giống số một"
+   },
+   {
+    "en": "sow the seeds of",
+    "vi": "gieo mầm cho",
+    "example": "The argument sowed the seeds of distrust."
+   }
+  ],
+  "usage_notes": [
+   "Hạt to cứng giữa quả (xoài, đào, bơ) thường gọi là stone hoặc pit, không phải seed.",
+   "“Hạt” ngũ cốc như gạo là grain, không phải seed."
+  ],
+  "confusables": [
+   {
+    "word": "stone",
+    "note": "hạt to giữa quả (đào, mận)."
+   },
+   {
+    "word": "grain",
+    "note": "hạt ngũ cốc (gạo, lúa mì)."
+   },
+   {
+    "word": "nut",
+    "note": "hạt có vỏ cứng (óc chó, điều)."
+   }
+  ],
+  "related": [
+   "plant",
+   "grow",
+   "stone",
+   "grain",
+   "seedling"
+  ]
+ },
+ "soursop": {
+  "ipa": {
+   "uk": "/ˈsaʊəsɒp/",
+   "us": "/ˈsaʊərsɑːp/"
+  },
+  "syllables": "sour·sop",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“sour” đọc /saʊə/ như “sao-ơ”; trọng âm ở âm đầu.",
+   "Âm cuối /p/ mím môi dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả mãng cầu xiêm",
+    "definition": "Quả to vỏ xanh có gai mềm, ruột trắng, vị chua ngọt.",
+    "examples": [
+     {
+      "en": "Soursop smoothie is popular in the South.",
+      "vi": "Sinh tố mãng cầu xiêm phổ biến ở miền Nam."
+     },
+     {
+      "en": "The soursop is soft, so it's ripe.",
+      "vi": "Quả mãng cầu xiêm đã mềm, tức là chín rồi."
+     },
+     {
+      "en": "Soursop has many black seeds inside.",
+      "vi": "Mãng cầu xiêm có nhiều hạt đen bên trong."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "soursops"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "soursop smoothie",
+    "vi": "sinh tố mãng cầu"
+   },
+   {
+    "en": "soursop juice",
+    "vi": "nước mãng cầu"
+   },
+   {
+    "en": "ripe soursop",
+    "vi": "mãng cầu chín"
+   }
+  ],
+  "usage_notes": [
+   "Đừng nhầm với quả na (custard apple, sugar apple): na nhỏ hơn và ngọt hơn.",
+   "Tên gọi “sour-sop” gợi vị chua của quả."
+  ],
+  "confusables": [
+   {
+    "word": "custard apple",
+    "note": "quả na, mãng cầu ta."
+   }
+  ],
+  "related": [
+   "custard apple",
+   "tropical fruit",
+   "fruit"
+  ]
+ },
+ "segment": {
+  "ipa": {
+   "uk": "/ˈseɡmənt/",
+   "us": "/ˈseɡmənt/"
+  },
+  "syllables": "seg·ment",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Danh từ nhấn âm đầu: SEG-mần; động từ có thể nhấn âm sau.",
+   "Âm /ɡ/ giữa từ rung nhẹ, không đọc “sếch”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phần, đoạn",
+    "definition": "Một phần tách riêng của cái gì đó: đoạn đường, phân khúc thị trường, phần chương trình.",
+    "examples": [
+     {
+      "en": "This segment of the road is under repair.",
+      "vi": "Đoạn đường này đang sửa."
+     },
+     {
+      "en": "The news has a short sports segment.",
+      "vi": "Bản tin có một phần thể thao ngắn."
+     },
+     {
+      "en": "Young people are a big market segment.",
+      "vi": "Giới trẻ là một phân khúc thị trường lớn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "múi (cam, quýt, bưởi)",
+    "definition": "Mỗi phần nhỏ bên trong quả họ cam.",
+    "examples": [
+     {
+      "en": "She gave me a segment of her orange.",
+      "vi": "Cô ấy đưa tôi một múi cam."
+     },
+     {
+      "en": "A pomelo has big juicy segments.",
+      "vi": "Quả bưởi có những múi to mọng nước."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "phân đoạn, chia nhỏ",
+    "definition": "Chia thành các phần.",
+    "examples": [
+     {
+      "en": "We segment customers by age.",
+      "vi": "Chúng tôi phân nhóm khách hàng theo độ tuổi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "segments"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "segmented"
+   },
+   {
+    "label": "Danh từ",
+    "form": "segmentation"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "orange segment",
+    "vi": "múi cam"
+   },
+   {
+    "en": "market segment",
+    "vi": "phân khúc thị trường"
+   },
+   {
+    "en": "line segment",
+    "vi": "đoạn thẳng",
+    "example": "Draw a line segment AB."
+   },
+   {
+    "en": "a short segment",
+    "vi": "một phần ngắn"
+   }
+  ],
+  "usage_notes": [
+   "Ngoài trái cây, segment rất hay gặp trong toán (line segment = đoạn thẳng) và kinh doanh (phân khúc).",
+   "Múi mít thường không gọi là segment mà gọi là pod hoặc bulb."
+  ],
+  "synonyms": [
+   "part",
+   "section",
+   "piece"
+  ],
+  "related": [
+   "orange",
+   "pomelo",
+   "section"
+  ]
+ },
+ "stalk": {
+  "ipa": {
+   "uk": "/stɔːk/",
+   "us": "/stɔːk/"
+  },
+  "syllables": "stalk",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Chữ “l” câm: đọc STOOK, giống “stork”.",
+   "Âm /k/ cuối dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cuống, thân (cây, lá, quả)",
+    "definition": "Phần thân mảnh nối lá, hoa hoặc quả với cây; cũng là thân cây rau.",
+    "examples": [
+     {
+      "en": "Remove the stalks from the strawberries.",
+      "vi": "Bỏ cuống dâu tây đi."
+     },
+     {
+      "en": "Hold the flower by its stalk.",
+      "vi": "Cầm bông hoa ở phần cuống."
+     },
+     {
+      "en": "Lemongrass stalks are used in many Vietnamese dishes.",
+      "vi": "Thân sả được dùng trong nhiều món Việt."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đeo bám, theo dõi lén",
+    "definition": "Theo dõi, đeo bám ai một cách đáng sợ; hoặc rình rập con mồi.",
+    "examples": [
+     {
+      "en": "He was arrested for stalking his ex-girlfriend.",
+      "vi": "Hắn bị bắt vì đeo bám bạn gái cũ."
+     },
+     {
+      "en": "The cat stalked a bird in the garden.",
+      "vi": "Con mèo rình một con chim trong vườn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stalks"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "stalked"
+   },
+   {
+    "label": "V-ing",
+    "form": "stalking"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "stalker"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "celery stalk",
+    "vi": "cọng cần tây"
+   },
+   {
+    "en": "lemongrass stalk",
+    "vi": "cây sả"
+   },
+   {
+    "en": "remove the stalks",
+    "vi": "bỏ cuống"
+   }
+  ],
+  "usage_notes": [
+   "Động từ stalk cũng hay gặp trên mạng: stalk someone's Facebook = lén xem trang cá nhân của ai.",
+   "Cuống quả nhỏ (táo, anh đào) còn gọi là stem."
+  ],
+  "confusables": [
+   {
+    "word": "stem",
+    "note": "thân, cuống: từ chung hơn."
+   },
+   {
+    "word": "stork",
+    "note": "con cò, phát âm giống stalk."
+   }
+  ],
+  "synonyms": [
+   "stem"
+  ],
+  "related": [
+   "leaf",
+   "stem",
+   "branch"
+  ]
+ },
+ "sapodilla": {
+  "ipa": {
+   "uk": "/ˌsæpəˈdɪlə/",
+   "us": "/ˌsæpəˈdɪlə/"
+  },
+  "syllables": "sap·o·dil·la",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở “dil”: sa-pơ-ĐI-lơ.",
+   "Không đọc “sa-pô-chê”: đó là tên tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả hồng xiêm, sa-pô-chê",
+    "definition": "Quả nhỏ vỏ nâu sần, ruột mềm rất ngọt.",
+    "examples": [
+     {
+      "en": "Sapodillas are very sweet when ripe.",
+      "vi": "Hồng xiêm chín rất ngọt."
+     },
+     {
+      "en": "My aunt sells sapodillas at the market.",
+      "vi": "Dì tôi bán hồng xiêm ở chợ."
+     },
+     {
+      "en": "A sapodilla smoothie is thick and creamy.",
+      "vi": "Sinh tố sa-pô-chê sánh và béo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sapodillas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ripe sapodilla",
+    "vi": "hồng xiêm chín"
+   },
+   {
+    "en": "sapodilla smoothie",
+    "vi": "sinh tố sa-pô-chê"
+   },
+   {
+    "en": "sapodilla tree",
+    "vi": "cây hồng xiêm"
+   }
+  ],
+  "usage_notes": [
+   "Đây là từ ít gặp với người bản xứ; có thể giải thích thêm: a sweet brown tropical fruit.",
+   "Khác hẳn quả hồng (persimmon)."
+  ],
+  "confusables": [
+   {
+    "word": "persimmon",
+    "note": "quả hồng."
+   }
+  ],
+  "related": [
+   "tropical fruit",
+   "fruit"
+  ]
+ },
+ "star-apple": {
+  "ipa": {
+   "uk": "/ˈstɑːr æpl/",
+   "us": "/ˈstɑːr æpl/"
+  },
+  "syllables": "star ap·ple",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở “star”; /r/ của star nối sang “apple”: STAA-rap-pl.",
+   "“apple” /ˈæpl/, âm /l/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả vú sữa",
+    "definition": "Quả tròn vỏ tím hoặc xanh, ruột trắng có nhựa như sữa, vị ngọt.",
+    "examples": [
+     {
+      "en": "Lo Ren star apples are famous in Tien Giang.",
+      "vi": "Vú sữa Lò Rèn nổi tiếng ở Tiền Giang."
+     },
+     {
+      "en": "When you cut a star apple, you see a star shape.",
+      "vi": "Khi bổ quả vú sữa bạn thấy hình ngôi sao."
+     },
+     {
+      "en": "Squeeze the star apple gently before opening it.",
+      "vi": "Bóp nhẹ quả vú sữa trước khi bổ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "star apples"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Lo Ren star apple",
+    "vi": "vú sữa Lò Rèn"
+   },
+   {
+    "en": "ripe star apple",
+    "vi": "vú sữa chín"
+   },
+   {
+    "en": "star apple tree",
+    "vi": "cây vú sữa"
+   }
+  ],
+  "usage_notes": [
+   "Đừng nhầm với star fruit (quả khế).",
+   "Truyện “Sự tích cây vú sữa” có thể dịch là The Legend of the Star Apple Tree."
+  ],
+  "confusables": [
+   {
+    "word": "star fruit",
+    "note": "quả khế."
+   }
+  ],
+  "related": [
+   "tropical fruit",
+   "fruit",
+   "star fruit"
+  ]
+ },
+ "star-lantern": {
+  "ipa": {
+   "uk": "/ˌstɑː ˈlæntən/",
+   "us": "/ˌstɑːr ˈlæntərn/"
+  },
+  "syllables": "star lan·tern",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm mạnh ở “lantern”; “star” có /ɑː/ dài.",
+   "Giọng Mỹ có /r/ ở cả “star” và cuối “lantern”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đèn ông sao",
+    "definition": "Đèn lồng hình ngôi sao năm cánh, làm bằng khung tre dán giấy bóng kính, trẻ em rước đêm Trung thu.",
+    "examples": [
+     {
+      "en": "My dad made me a red star lantern.",
+      "vi": "Bố làm cho tôi một chiếc đèn ông sao màu đỏ."
+     },
+     {
+      "en": "Children carry star lanterns around the neighbourhood.",
+      "vi": "Trẻ em cầm đèn ông sao đi quanh xóm."
+     },
+     {
+      "en": "A star lantern has five points.",
+      "vi": "Đèn ông sao có năm cánh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "star lanterns"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "make a star lantern",
+    "vi": "làm đèn ông sao"
+   },
+   {
+    "en": "carry a star lantern",
+    "vi": "cầm đèn ông sao"
+   },
+   {
+    "en": "a five-pointed star lantern",
+    "vi": "đèn ông sao năm cánh"
+   }
+  ],
+  "usage_notes": [
+   "Đây là cách dịch mô tả; khi nói với người nước ngoài nên giải thích thêm là đèn của Tết Trung thu.",
+   "Bài hát “Chiếc đèn ông sao” có thể dịch là The Star Lantern."
+  ],
+  "related": [
+   "lantern",
+   "Mid-Autumn Festival",
+   "cellophane",
+   "bamboo frame"
+  ]
+ },
+ "spinning-lantern": {
+  "ipa": {
+   "uk": "/ˌspɪnɪŋ ˈlæntən/",
+   "us": "/ˌspɪnɪŋ ˈlæntərn/"
+  },
+  "syllables": "spin·ning lan·tern",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“spinning” có /ŋ/ cuối, không bật “g”.",
+   "“lantern” đọc /ˈlæntən/ (Anh) hoặc /ˈlæntərn/ (Mỹ), trọng âm ở âm đầu LAN-tơn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đèn kéo quân",
+    "definition": "Đèn lồng có hình cắt giấy bên trong, tự xoay nhờ hơi nóng của ngọn nến, in bóng lên vách đèn.",
+    "examples": [
+     {
+      "en": "The spinning lantern shows shadows of soldiers and horses.",
+      "vi": "Đèn kéo quân in bóng lính và ngựa."
+     },
+     {
+      "en": "Heat from the candle makes the spinning lantern turn.",
+      "vi": "Hơi nóng của ngọn nến làm đèn kéo quân xoay."
+     },
+     {
+      "en": "Few people still make spinning lanterns by hand.",
+      "vi": "Ngày nay ít người còn làm đèn kéo quân bằng tay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spinning lanterns"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a traditional spinning lantern",
+    "vi": "đèn kéo quân truyền thống"
+   },
+   {
+    "en": "make a spinning lantern",
+    "vi": "làm đèn kéo quân"
+   }
+  ],
+  "usage_notes": [
+   "Đây là cách dịch mô tả; có thể giải thích thêm: a lantern that turns and casts moving shadows.",
+   "Đôi khi cũng gọi là revolving lantern."
+  ],
+  "related": [
+   "lantern",
+   "candle",
+   "shadow",
+   "Mid-Autumn Festival"
+  ]
+ },
+ "share-mooncakes": {
+  "ipa": {
+   "uk": "/ˌʃeə ˈmuːnkeɪks/",
+   "us": "/ˌʃer ˈmuːnkeɪks/"
+  },
+  "syllables": "share moon·cakes",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“share” bắt đầu bằng /ʃ/ có hơi gió, không đọc “se”.",
+   "“mooncakes” nhấn âm đầu MUUN-kâyks."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "chia bánh Trung thu",
+    "definition": "Cắt và chia bánh Trung thu cho mọi người cùng ăn.",
+    "pattern": "share mooncakes with + người",
+    "examples": [
+     {
+      "en": "Grandma cut the cake so we could share mooncakes.",
+      "vi": "Bà cắt bánh để cả nhà cùng chia bánh Trung thu."
+     },
+     {
+      "en": "Friends share mooncakes under the full moon.",
+      "vi": "Bạn bè chia nhau bánh trung thu dưới trăng rằm."
+     },
+     {
+      "en": "We share mooncakes with our neighbours.",
+      "vi": "Chúng tôi chia bánh trung thu với hàng xóm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "shared mooncakes"
+   },
+   {
+    "label": "V-ing",
+    "form": "sharing mooncakes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "share with family",
+    "vi": "chia với gia đình"
+   },
+   {
+    "en": "cut a mooncake",
+    "vi": "cắt bánh trung thu"
+   },
+   {
+    "en": "give mooncakes as gifts",
+    "vi": "biếu bánh trung thu"
+   }
+  ],
+  "usage_notes": [
+   "Share something with somebody: share mooncakes with friends."
+  ],
+  "related": [
+   "mooncake",
+   "share",
+   "baked mooncake",
+   "snow skin mooncake"
+  ]
+ },
+ "snow-skin-mooncake": {
+  "ipa": {
+   "uk": "/ˌsnəʊ skɪn ˈmuːnkeɪk/",
+   "us": "/ˌsnoʊ skɪn ˈmuːnkeɪk/"
+  },
+  "syllables": "snow skin moon·cake",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Hai cụm /sn/ và /sk/ đọc liền, không chèn “s-ơ”.",
+   "Trọng âm chính ở “moon”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bánh dẻo",
+    "definition": "Bánh Trung thu không nướng, vỏ trắng mềm dẻo làm từ bột nếp.",
+    "examples": [
+     {
+      "en": "Snow skin mooncakes are soft and white.",
+      "vi": "Bánh dẻo mềm và trắng."
+     },
+     {
+      "en": "Keep snow skin mooncakes in the fridge.",
+      "vi": "Hãy để bánh dẻo trong tủ lạnh."
+     },
+     {
+      "en": "My little brother likes snow skin mooncakes with durian filling.",
+      "vi": "Em trai tôi thích bánh dẻo nhân sầu riêng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "snow skin mooncakes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "durian snow skin mooncake",
+    "vi": "bánh dẻo sầu riêng"
+   },
+   {
+    "en": "a box of snow skin mooncakes",
+    "vi": "một hộp bánh dẻo"
+   }
+  ],
+  "usage_notes": [
+   "Có thể nói ngắn: a snow skin. Một số nơi gọi là sticky rice mooncake."
+  ],
+  "confusables": [
+   {
+    "word": "baked mooncake",
+    "note": "bánh nướng."
+   }
+  ],
+  "related": [
+   "mooncake",
+   "baked mooncake",
+   "filling",
+   "sticky rice"
+  ]
+ },
+ "salted-egg-yolk": {
+  "ipa": {
+   "uk": "/ˌsɔːltɪd eɡ ˈjəʊk/",
+   "us": "/ˌsɔːltɪd eɡ ˈjoʊk/"
+  },
+  "syllables": "salt·ed egg yolk",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“yolk” có chữ “l” câm: /jəʊk/, đọc giống “joke” nhưng bắt đầu bằng /j/.",
+   "“salted” đọc /ˈsɔːltɪd/, đuôi -ed có /ɪd/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trứng muối, lòng đỏ trứng muối",
+    "definition": "Lòng đỏ trứng vịt đã ngâm muối, màu cam, vị bùi mặn, hay dùng làm nhân bánh.",
+    "examples": [
+     {
+      "en": "My mooncake has two salted egg yolks.",
+      "vi": "Bánh trung thu của tôi có hai trứng muối."
+     },
+     {
+      "en": "Salted egg yolk adds a rich, salty taste.",
+      "vi": "Trứng muối làm bánh có vị béo mặn."
+     },
+     {
+      "en": "Salted egg yolk chicken wings are popular in Saigon.",
+      "vi": "Cánh gà sốt trứng muối rất phổ biến ở Sài Gòn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "salted egg yolks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "salted egg yolk sauce",
+    "vi": "sốt trứng muối"
+   },
+   {
+    "en": "mooncake with salted egg yolk",
+    "vi": "bánh trung thu nhân trứng muối"
+   },
+   {
+    "en": "double salted egg yolks",
+    "vi": "hai trứng muối"
+   }
+  ],
+  "usage_notes": [
+   "Cả quả trứng muối là salted egg; chỉ phần lòng đỏ là salted egg yolk.",
+   "Đừng đọc chữ “l” trong yolk."
+  ],
+  "related": [
+   "egg",
+   "yolk",
+   "mooncake",
+   "filling"
+  ]
+ },
+ "secondary-school": {
+  "ipa": {
+   "uk": "/ˈsekəndri skuːl/",
+   "us": "/ˈsekənderi skuːl/"
+  },
+  "syllables": "sec·ond·a·ry school",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“secondary” nhấn âm đầu SE-kần-đri; giọng Anh nuốt một âm tiết.",
+   "“school” /skuːl/, /sk/ liền, không đọc “sờ-cun”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trường trung học (cơ sở)",
+    "definition": "Trường dành cho học sinh sau tiểu học; ở Việt Nam thường dùng để chỉ trường THCS (cấp 2).",
+    "examples": [
+     {
+      "en": "My brother is in his first year of secondary school.",
+      "vi": "Em trai tôi đang học năm đầu trung học cơ sở."
+     },
+     {
+      "en": "Students in secondary school study many subjects.",
+      "vi": "Học sinh THCS học rất nhiều môn."
+     },
+     {
+      "en": "I met my best friend at secondary school.",
+      "vi": "Tôi gặp bạn thân ở trường cấp 2."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "secondary schools"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lower secondary school",
+    "vi": "trường THCS"
+   },
+   {
+    "en": "upper secondary school",
+    "vi": "trường THPT"
+   },
+   {
+    "en": "go to secondary school",
+    "vi": "học trung học"
+   },
+   {
+    "en": "secondary school student",
+    "vi": "học sinh trung học"
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh secondary school bao gồm cả cấp 2 và cấp 3 (11–16/18 tuổi). Để nói rõ THCS dùng lower secondary school, THPT là upper secondary school hoặc high school.",
+   "Mỹ hay dùng middle school (cấp 2) và high school (cấp 3)."
+  ],
+  "confusables": [
+   {
+    "word": "high school",
+    "note": "trường THPT (cấp 3)."
+   },
+   {
+    "word": "middle school",
+    "note": "trường cấp 2 (Mỹ)."
+   }
+  ],
+  "related": [
+   "primary school",
+   "high school",
+   "school",
+   "college"
+  ]
+ },
+ "school-gate": {
+  "ipa": {
+   "uk": "/ˌskuːl ˈɡeɪt/",
+   "us": "/ˌskuːl ˈɡeɪt/"
+  },
+  "syllables": "school gate",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“school” có /sk/ liền và /l/ cuối nhẹ.",
+   "“gate” /ɡeɪt/, /t/ cuối rõ; khác “get” /ɡet/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cổng trường",
+    "definition": "Cổng ra vào của trường học.",
+    "examples": [
+     {
+      "en": "My mum waits for me at the school gate.",
+      "vi": "Mẹ đợi tôi ở cổng trường."
+     },
+     {
+      "en": "The school gate closes at 7 a.m.",
+      "vi": "Cổng trường đóng lúc 7 giờ sáng."
+     },
+     {
+      "en": "Street food sellers stand outside the school gate.",
+      "vi": "Người bán quà vặt đứng ngoài cổng trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "school gates"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at the school gate",
+    "vi": "ở cổng trường"
+   },
+   {
+    "en": "outside the school gate",
+    "vi": "ngoài cổng trường"
+   },
+   {
+    "en": "meet at the school gate",
+    "vi": "gặp nhau ở cổng trường"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay dùng số nhiều the school gates dù chỉ có một cổng."
+  ],
+  "related": [
+   "gate",
+   "school",
+   "school bus"
+  ]
+ },
+ "school-bell": {
+  "ipa": {
+   "uk": "/ˈskuːl bel/",
+   "us": "/ˈskuːl bel/"
+  },
+  "syllables": "school bell",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“bell” /bel/ có /e/ ngắn, /l/ cuối cong lưỡi.",
+   "Trọng âm ở “school”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuông trường, trống trường",
+    "definition": "Chuông hoặc trống báo giờ vào lớp, ra chơi, tan học.",
+    "examples": [
+     {
+      "en": "The school bell rings at 7 a.m.",
+      "vi": "Chuông trường reo lúc 7 giờ sáng."
+     },
+     {
+      "en": "Everyone ran out when the school bell rang.",
+      "vi": "Mọi người chạy ra khi chuông tan học reo."
+     },
+     {
+      "en": "In Vietnam, many schools still use a drum instead of a school bell.",
+      "vi": "Ở Việt Nam nhiều trường vẫn dùng trống thay chuông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "school bells"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the bell rings",
+    "vi": "chuông reo"
+   },
+   {
+    "en": "ring the bell",
+    "vi": "rung chuông, đánh chuông"
+   },
+   {
+    "en": "before the bell",
+    "vi": "trước giờ vào lớp"
+   }
+  ],
+  "usage_notes": [
+   "Trống trường ở Việt Nam là school drum, nhưng khi nói chung với người nước ngoài có thể dùng school bell.",
+   "Động từ hay đi kèm: ring (quá khứ rang)."
+  ],
+  "related": [
+   "bell",
+   "school drum",
+   "break time"
+  ]
+ },
+ "schoolbag": {
+  "ipa": {
+   "uk": "/ˈskuːlbæɡ/",
+   "us": "/ˈskuːlbæɡ/"
+  },
+  "syllables": "school·bag",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở “school”.",
+   "“bag” có /æ/ và /ɡ/ cuối rung, khác “back”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cặp sách",
+    "definition": "Cặp hoặc ba lô học sinh dùng đựng sách vở.",
+    "examples": [
+     {
+      "en": "My schoolbag is too heavy.",
+      "vi": "Cặp sách của tôi nặng quá."
+     },
+     {
+      "en": "Put your books in your schoolbag.",
+      "vi": "Cho sách vào cặp đi con."
+     },
+     {
+      "en": "She bought a new schoolbag for the new school year.",
+      "vi": "Cô bé mua cặp mới cho năm học mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "schoolbags"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pack your schoolbag",
+    "vi": "soạn cặp sách",
+    "example": "Pack your schoolbag before bed."
+   },
+   {
+    "en": "a heavy schoolbag",
+    "vi": "cặp sách nặng"
+   },
+   {
+    "en": "carry a schoolbag",
+    "vi": "đeo cặp"
+   }
+  ],
+  "usage_notes": [
+   "Ba lô thì dùng backpack (Mỹ) hoặc rucksack (Anh); schoolbag là từ chung cho cặp đi học."
+  ],
+  "synonyms": [
+   "school bag",
+   "backpack"
+  ],
+  "related": [
+   "bag",
+   "book",
+   "pencil case",
+   "school uniform"
+  ]
+ },
+ "school-uniform": {
+  "ipa": {
+   "uk": "/ˌskuːl ˈjuːnɪfɔːm/",
+   "us": "/ˌskuːl ˈjuːnɪfɔːrm/"
+  },
+  "syllables": "school u·ni·form",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“uniform” bắt đầu bằng /juː/ (iu), nhấn âm đầu: IU-ni-form.",
+   "Vì bắt đầu bằng âm /j/ nên dùng “a uniform”, không phải “an”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồng phục học sinh",
+    "definition": "Bộ quần áo giống nhau mà học sinh phải mặc khi đến trường.",
+    "examples": [
+     {
+      "en": "We wear school uniform from Monday to Friday.",
+      "vi": "Chúng tôi mặc đồng phục từ thứ Hai đến thứ Sáu."
+     },
+     {
+      "en": "Girls in Vietnam often wear ao dai as school uniform.",
+      "vi": "Nữ sinh Việt Nam thường mặc áo dài làm đồng phục."
+     },
+     {
+      "en": "His school uniform is a white shirt and blue trousers.",
+      "vi": "Đồng phục của cậu ấy là áo sơ mi trắng và quần xanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "school uniforms"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear school uniform",
+    "vi": "mặc đồng phục"
+   },
+   {
+    "en": "in school uniform",
+    "vi": "mặc đồng phục"
+   },
+   {
+    "en": "school uniform rules",
+    "vi": "quy định đồng phục"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay dùng không mạo từ: wear school uniform; cũng nói wear a school uniform.",
+   "Dùng a uniform (không phải an) vì “u” đọc /juː/."
+  ],
+  "related": [
+   "uniform",
+   "school",
+   "ao dai",
+   "schoolbag"
+  ]
+ },
+ "spell": {
+  "ipa": {
+   "uk": "/spel/",
+   "us": "/spel/"
+  },
+  "syllables": "spell",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Cụm /sp/ liền, không chèn “sơ”; /l/ cuối cong lưỡi.",
+   "Nguyên âm /e/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đánh vần",
+    "definition": "Đọc hoặc viết các chữ cái của một từ theo đúng thứ tự.",
+    "pattern": "spell + từ · How do you spell…?",
+    "examples": [
+     {
+      "en": "How do you spell your name?",
+      "vi": "Tên bạn đánh vần thế nào?"
+     },
+     {
+      "en": "Can you spell “Vietnam” for me?",
+      "vi": "Bạn đánh vần chữ Vietnam giúp tôi được không?"
+     },
+     {
+      "en": "He can't spell very well.",
+      "vi": "Cậu ấy viết chính tả không giỏi lắm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "câu thần chú, bùa phép",
+    "definition": "Lời nói có phép thuật làm thay đổi người hoặc vật.",
+    "examples": [
+     {
+      "en": "The witch cast a spell on the princess.",
+      "vi": "Mụ phù thủy yểm bùa nàng công chúa."
+     },
+     {
+      "en": "The spell was broken by a kiss.",
+      "vi": "Lời nguyền bị phá bởi một nụ hôn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "một đợt, một khoảng thời gian",
+    "definition": "Một khoảng thời gian ngắn có đặc điểm riêng, nhất là thời tiết.",
+    "examples": [
+     {
+      "en": "We had a cold spell in January.",
+      "vi": "Tháng Một có một đợt rét."
+     },
+     {
+      "en": "He had a short spell as a teacher.",
+      "vi": "Anh ấy có một thời gian ngắn làm giáo viên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "spells"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "spelled / spelt"
+   },
+   {
+    "label": "V-ing",
+    "form": "spelling"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "spell a word",
+    "vi": "đánh vần một từ"
+   },
+   {
+    "en": "cast a spell",
+    "vi": "yểm bùa, niệm chú"
+   },
+   {
+    "en": "cold spell",
+    "vi": "đợt rét"
+   },
+   {
+    "en": "spelling mistake",
+    "vi": "lỗi chính tả"
+   },
+   {
+    "en": "spell out",
+    "vi": "giải thích rõ ràng",
+    "example": "Let me spell out the rules."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "under a spell",
+    "vi": "bị mê hoặc",
+    "example": "The music held us under a spell."
+   }
+  ],
+  "usage_notes": [
+   "Quá khứ: spelled (Mỹ) hoặc spelt (Anh).",
+   "Lỗi chính tả là spelling mistake, không phải spell mistake."
+  ],
+  "related": [
+   "spelling",
+   "letter",
+   "alphabet",
+   "magic",
+   "witch"
+  ]
+ },
+ "school-bus": {
+  "ipa": {
+   "uk": "/ˈskuːl bʌs/",
+   "us": "/ˈskuːl bʌs/"
+  },
+  "syllables": "school bus",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở “school”.",
+   "“bus” /bʌs/ đọc như “bắt-s”, không đọc “buýt”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe buýt đưa đón học sinh",
+    "definition": "Xe buýt chở học sinh đi học và về nhà.",
+    "examples": [
+     {
+      "en": "I go to school by school bus.",
+      "vi": "Tôi đi học bằng xe buýt của trường."
+     },
+     {
+      "en": "The school bus picks me up at 6:30.",
+      "vi": "Xe đưa đón đón tôi lúc 6 giờ 30."
+     },
+     {
+      "en": "Don't miss the school bus!",
+      "vi": "Đừng để lỡ xe buýt trường nhé!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "school buses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take the school bus",
+    "vi": "đi xe buýt trường"
+   },
+   {
+    "en": "miss the school bus",
+    "vi": "lỡ xe đưa đón"
+   },
+   {
+    "en": "school bus driver",
+    "vi": "tài xế xe buýt trường"
+   }
+  ],
+  "usage_notes": [
+   "Dùng by school bus (không có mạo từ) hoặc on the school bus.",
+   "Số nhiều: buses."
+  ],
+  "related": [
+   "bus",
+   "school",
+   "school gate",
+   "driver"
+  ]
+ },
+ "sports-day": {
+  "ipa": {
+   "uk": "/ˈspɔːts deɪ/",
+   "us": "/ˈspɔːrts deɪ/"
+  },
+  "syllables": "sports day",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc rõ cụm /ts/ cuối “sports”, không bỏ /s/.",
+   "Trọng âm ở “sports”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hội thao, ngày hội thể thao",
+    "definition": "Ngày trường tổ chức các cuộc thi thể thao cho học sinh.",
+    "examples": [
+     {
+      "en": "Our school has a sports day every November.",
+      "vi": "Trường tôi tổ chức hội thao vào tháng Mười Một hằng năm."
+     },
+     {
+      "en": "I won the running race on sports day.",
+      "vi": "Tôi thắng môn chạy trong ngày hội thể thao."
+     },
+     {
+      "en": "Parents came to cheer on sports day.",
+      "vi": "Phụ huynh đến cổ vũ ngày hội thể thao."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sports days"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on sports day",
+    "vi": "vào ngày hội thao"
+   },
+   {
+    "en": "school sports day",
+    "vi": "hội thao của trường"
+   },
+   {
+    "en": "sports day events",
+    "vi": "các môn thi đấu ngày hội thao"
+   }
+  ],
+  "usage_notes": [
+   "Đây là cách nói Anh – Anh; Mỹ hay dùng field day.",
+   "Dùng giới từ on: on sports day."
+  ],
+  "synonyms": [
+   "field day"
+  ],
+  "related": [
+   "sport",
+   "race",
+   "physical education"
+  ]
+ },
+ "sword": {
+  "ipa": {
+   "uk": "/sɔːd/",
+   "us": "/sɔːrd/"
+  },
+  "syllables": "sword",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ “w” câm: đọc SOOD, giống “sawed”.",
+   "Không đọc “su-ớt”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thanh kiếm, gươm",
+    "definition": "Vũ khí có lưỡi dài, sắc, có chuôi cầm.",
+    "examples": [
+     {
+      "en": "King Le Loi returned the sword to the Golden Turtle.",
+      "vi": "Vua Lê Lợi trả gươm cho Rùa Vàng."
+     },
+     {
+      "en": "The knight pulled out his sword.",
+      "vi": "Hiệp sĩ rút kiếm ra."
+     },
+     {
+      "en": "The museum has old swords on display.",
+      "vi": "Bảo tàng trưng bày những thanh kiếm cổ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "swords"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "draw a sword",
+    "vi": "rút kiếm"
+   },
+   {
+    "en": "sword fight",
+    "vi": "đấu kiếm"
+   },
+   {
+    "en": "a sharp sword",
+    "vi": "thanh kiếm sắc"
+   },
+   {
+    "en": "Lake of the Returned Sword",
+    "vi": "hồ Hoàn Kiếm"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a double-edged sword",
+    "vi": "con dao hai lưỡi",
+    "example": "Social media is a double-edged sword."
+   }
+  ],
+  "usage_notes": [
+   "Hồ Hoàn Kiếm thường dịch là Hoan Kiem Lake hoặc Lake of the Returned Sword.",
+   "Nhớ: chữ “w” không phát âm."
+  ],
+  "related": [
+   "knight",
+   "shield",
+   "armour",
+   "weapon"
+  ]
+ },
+ "shield": {
+  "ipa": {
+   "uk": "/ʃiːld/",
+   "us": "/ʃiːld/"
+  },
+  "syllables": "shield",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“sh” đọc /ʃ/ có hơi gió; /iː/ dài: SHIILD.",
+   "Đọc rõ /ld/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái khiên",
+    "definition": "Tấm chắn cầm tay để đỡ đòn khi chiến đấu.",
+    "examples": [
+     {
+      "en": "The soldier held up his shield.",
+      "vi": "Người lính giơ khiên lên."
+     },
+     {
+      "en": "Captain America has a round shield.",
+      "vi": "Đội trưởng Mỹ có chiếc khiên tròn."
+     },
+     {
+      "en": "The knight's shield had a lion on it.",
+      "vi": "Chiếc khiên của hiệp sĩ có hình con sư tử."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vật che chắn, sự bảo vệ",
+    "definition": "Thứ bảo vệ khỏi nguy hiểm hoặc tác hại.",
+    "examples": [
+     {
+      "en": "Sunscreen is a shield against the sun.",
+      "vi": "Kem chống nắng là lớp bảo vệ khỏi ánh nắng."
+     },
+     {
+      "en": "The face shield protects your eyes.",
+      "vi": "Tấm chắn mặt bảo vệ mắt bạn."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "che chở, bảo vệ",
+    "definition": "Bảo vệ ai hoặc cái gì khỏi nguy hiểm.",
+    "pattern": "shield somebody/something from + N",
+    "examples": [
+     {
+      "en": "She shielded her eyes from the sun.",
+      "vi": "Cô ấy lấy tay che mắt khỏi ánh nắng."
+     },
+     {
+      "en": "Parents try to shield their children from danger.",
+      "vi": "Cha mẹ cố che chở con khỏi nguy hiểm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shields"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "shielded"
+   },
+   {
+    "label": "V-ing",
+    "form": "shielding"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "face shield",
+    "vi": "tấm chắn mặt"
+   },
+   {
+    "en": "shield from",
+    "vi": "che chắn khỏi"
+   },
+   {
+    "en": "human shield",
+    "vi": "lá chắn sống"
+   }
+  ],
+  "usage_notes": [
+   "Động từ đi với from: shield your eyes from the sun."
+  ],
+  "synonyms": [
+   "protect",
+   "guard"
+  ],
+  "related": [
+   "sword",
+   "armour",
+   "knight",
+   "protect"
+  ]
+ },
+ "sea-monster": {
+  "ipa": {
+   "uk": "/ˈsiː mɒnstə/",
+   "us": "/ˈsiː mɑːnstər/"
+  },
+  "syllables": "sea mon·ster",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở “sea”, /iː/ kéo dài.",
+   "“monster” nhấn âm đầu: MON-stơ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thủy quái",
+    "definition": "Quái vật khổng lồ sống dưới biển trong truyện kể hoặc truyền thuyết.",
+    "examples": [
+     {
+      "en": "Sailors once feared sea monsters.",
+      "vi": "Thủy thủ xưa kia sợ thủy quái."
+     },
+     {
+      "en": "The old map has drawings of sea monsters.",
+      "vi": "Tấm bản đồ cổ có vẽ hình thủy quái."
+     },
+     {
+      "en": "Is the Loch Ness sea monster real?",
+      "vi": "Thủy quái hồ Loch Ness có thật không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sea monsters"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a giant sea monster",
+    "vi": "thủy quái khổng lồ"
+   },
+   {
+    "en": "Loch Ness Monster",
+    "vi": "quái vật hồ Loch Ness"
+   },
+   {
+    "en": "legend of the sea monster",
+    "vi": "truyền thuyết thủy quái"
+   }
+  ],
+  "usage_notes": [
+   "Quái vật sống ở hồ cũng hay được gọi chung là monster: the Loch Ness Monster."
+  ],
+  "related": [
+   "monster",
+   "mermaid",
+   "sea",
+   "dragon"
+  ]
+ },
+ "superhero": {
+  "ipa": {
+   "uk": "/ˈsuːpəhɪərəʊ/",
+   "us": "/ˈsuːpərhɪroʊ/"
+  },
+  "syllables": "su·per·he·ro",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: SU-per-he-ro.",
+   "“hero” đọc /ˈhɪərəʊ/ “hia-râu”, không đọc “hê-rô”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "siêu anh hùng",
+    "definition": "Nhân vật có sức mạnh phi thường, chuyên bảo vệ mọi người khỏi cái ác.",
+    "examples": [
+     {
+      "en": "Spider-Man is my favourite superhero.",
+      "vi": "Người Nhện là siêu anh hùng tôi thích nhất."
+     },
+     {
+      "en": "Kids love superhero movies.",
+      "vi": "Trẻ con rất thích phim siêu anh hùng."
+     },
+     {
+      "en": "To me, my mum is a real superhero.",
+      "vi": "Với tôi, mẹ là một siêu anh hùng thật sự."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "superheroes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "superhero movie",
+    "vi": "phim siêu anh hùng",
+    "example": "We watched a superhero movie last night."
+   },
+   {
+    "en": "superhero costume",
+    "vi": "trang phục siêu anh hùng"
+   },
+   {
+    "en": "superpower",
+    "vi": "siêu năng lực",
+    "example": "Which superpower would you choose?"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thêm -es: superheroes.",
+   "Có thể viết “super hero” nhưng dạng liền phổ biến hơn."
+  ],
+  "confusables": [
+   {
+    "word": "hero",
+    "note": "anh hùng, không nhất thiết có siêu năng lực."
+   }
+  ],
+  "related": [
+   "hero",
+   "villain",
+   "superpower",
+   "cape",
+   "comic"
+  ]
+ },
+ "stepmother": {
+  "ipa": {
+   "uk": "/ˈstepmʌðə(r)/",
+   "us": "/ˈstepmʌðər/"
+  },
+  "syllables": "step·moth·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: STEP-mother.",
+   "“th” trong “mother” là /ð/ rung, đặt đầu lưỡi giữa hai răng; đừng đọc thành /d/ hay /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mẹ kế, dì ghẻ",
+    "definition": "Người phụ nữ là vợ sau của bố, không phải mẹ ruột.",
+    "examples": [
+     {
+      "en": "Cinderella lived with her cruel stepmother.",
+      "vi": "Lọ Lem sống với bà mẹ kế độc ác."
+     },
+     {
+      "en": "In Tam Cam, the stepmother treats Tam badly.",
+      "vi": "Trong truyện Tấm Cám, dì ghẻ đối xử tệ với Tấm."
+     },
+     {
+      "en": "She gets on well with her stepmother.",
+      "vi": "Cô ấy hòa hợp với mẹ kế."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stepmothers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wicked stepmother",
+    "vi": "mụ dì ghẻ độc ác",
+    "example": "Every fairy tale seems to have a wicked stepmother."
+   },
+   {
+    "en": "cruel stepmother",
+    "vi": "mẹ kế độc ác"
+   },
+   {
+    "en": "stepmother and stepsister",
+    "vi": "dì ghẻ và em gái cùng cha khác mẹ"
+   }
+  ],
+  "usage_notes": [
+   "Trong đời thực, “stepmother” chỉ là “mẹ kế”, không mang nghĩa xấu như “dì ghẻ” trong cổ tích.",
+   "Tương tự: stepfather (bố dượng), stepson, stepdaughter, stepbrother, stepsister."
+  ],
+  "confusables": [
+   {
+    "word": "mother-in-law",
+    "note": "mẹ chồng, mẹ vợ."
+   }
+  ],
+  "related": [
+   "stepfather",
+   "mother",
+   "stepsister",
+   "family",
+   "fairy-tale"
+  ]
+ },
+ "spell-book": {
+  "ipa": {
+   "uk": "/ˈspel bʊk/",
+   "us": "/ˈspel bʊk/"
+  },
+  "syllables": "spell book",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn vào “SPELL”; cụm /sp/ đọc liền, không chèn “xờ”.",
+   "“book” đọc /bʊk/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sách phép thuật, sách thần chú",
+    "definition": "Cuốn sách ghi các câu thần chú và cách làm phép của phù thủy.",
+    "examples": [
+     {
+      "en": "The wizard opened his old spell book.",
+      "vi": "Lão phù thủy mở cuốn sách phép thuật cũ."
+     },
+     {
+      "en": "She found a spell book in the attic.",
+      "vi": "Cô ấy tìm thấy một cuốn sách thần chú trên gác xép."
+     },
+     {
+      "en": "Every witch keeps a spell book.",
+      "vi": "Phù thủy nào cũng có một cuốn sách phép thuật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spell books"
+   },
+   {
+    "label": "Viết liền",
+    "form": "spellbook"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "an ancient spell book",
+    "vi": "cuốn sách phép cổ"
+   },
+   {
+    "en": "read a spell from the book",
+    "vi": "đọc câu thần chú trong sách"
+   }
+  ],
+  "usage_notes": [
+   "Có thể viết liền “spellbook”; cả hai đều đúng."
+  ],
+  "confusables": [
+   {
+    "word": "spelling book",
+    "note": "sách học đánh vần, không liên quan đến phép thuật."
+   }
+  ],
+  "related": [
+   "spell",
+   "magic",
+   "witch",
+   "wizard",
+   "potion"
+  ]
+ },
+ "storybook": {
+  "ipa": {
+   "uk": "/ˈstɔːribʊk/",
+   "us": "/ˈstɔːribʊk/"
+  },
+  "syllables": "sto·ry·book",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: STO-ry-book; “or” đọc /ɔː/ dài.",
+   "“book” /bʊk/ ngắn, không kéo dài “buuk”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sách truyện (cho trẻ em)",
+    "definition": "Cuốn sách kể chuyện, thường có tranh minh họa, dành cho trẻ em.",
+    "examples": [
+     {
+      "en": "My daughter loves her new storybook.",
+      "vi": "Con gái tôi rất thích cuốn sách truyện mới."
+     },
+     {
+      "en": "The teacher read a storybook to the class.",
+      "vi": "Cô giáo đọc truyện cho cả lớp nghe."
+     },
+     {
+      "en": "This storybook has beautiful pictures.",
+      "vi": "Cuốn sách truyện này có tranh rất đẹp."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "đẹp như trong truyện",
+    "definition": "Hoàn hảo, đẹp như trong sách truyện.",
+    "examples": [
+     {
+      "en": "They live in a storybook village in the mountains.",
+      "vi": "Họ sống ở một ngôi làng trên núi đẹp như tranh truyện."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "storybooks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "children's storybook",
+    "vi": "sách truyện thiếu nhi"
+   },
+   {
+    "en": "picture storybook",
+    "vi": "truyện tranh minh họa"
+   },
+   {
+    "en": "storybook ending",
+    "vi": "kết thúc đẹp như truyện"
+   }
+  ],
+  "usage_notes": [
+   "“storybook” thường là sách cho trẻ nhỏ; “truyện tranh” kiểu manga là “comic” hoặc “comic book”."
+  ],
+  "confusables": [
+   {
+    "word": "comic",
+    "note": "truyện tranh."
+   }
+  ],
+  "synonyms": [
+   "picture book"
+  ],
+  "related": [
+   "story",
+   "book",
+   "fairy-tale",
+   "comic"
+  ]
+ },
+ "sop": {
+  "ipa": {
+   "uk": "/ˌes ˌəʊ ˈpiː/",
+   "us": "/ˌes ˌoʊ ˈpiː/"
+  },
+  "syllables": "S·O·P",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ét – âu – pi” /ˌes əʊ ˈpiː/, không đọc như từ “sóp”.",
+   "Giọng Mỹ: /ˌes oʊ ˈpiː/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "quy trình thao tác chuẩn (SOP)",
+    "definition": "Viết tắt của standard operating procedure: các bước làm việc được quy định sẵn để mọi người làm giống nhau.",
+    "examples": [
+     {
+      "en": "New staff must follow the SOP.",
+      "vi": "Nhân viên mới phải làm theo quy trình chuẩn."
+     },
+     {
+      "en": "We wrote an SOP for handling complaints.",
+      "vi": "Chúng tôi viết quy trình chuẩn xử lý khiếu nại."
+     },
+     {
+      "en": "The factory updates its SOPs every year.",
+      "vi": "Nhà máy cập nhật quy trình thao tác chuẩn hằng năm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "standard operating procedure"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "SOPs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "follow the SOP",
+    "vi": "làm theo quy trình chuẩn"
+   },
+   {
+    "en": "write an SOP",
+    "vi": "soạn quy trình chuẩn"
+   },
+   {
+    "en": "safety SOP",
+    "vi": "quy trình an toàn"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an SOP” vì S đọc /es/.",
+   "Gặp nhiều trong nhà máy, bệnh viện, ngân hàng, khách sạn."
+  ],
+  "synonyms": [
+   "procedure",
+   "guideline"
+  ],
+  "related": [
+   "procedure",
+   "process",
+   "qa",
+   "manual"
+  ]
+ },
+ "sql": {
+  "ipa": {
+   "uk": "/ˌes kjuː ˈel/",
+   "us": "/ˌes kjuː ˈel/"
+  },
+  "syllables": "S·Q·L",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Có hai cách đọc: từng chữ /ˌes kjuː ˈel/ hoặc /ˈsiːkwəl/ “SII-quồ”; cả hai đều được chấp nhận.",
+   "Viết “an SQL query” nếu đọc từng chữ, “a SQL query” nếu đọc “sequel”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "ngôn ngữ truy vấn có cấu trúc (SQL)",
+    "definition": "Viết tắt của Structured Query Language: ngôn ngữ dùng để lấy và quản lý dữ liệu trong cơ sở dữ liệu.",
+    "examples": [
+     {
+      "en": "Data analysts use SQL every day.",
+      "vi": "Người phân tích dữ liệu dùng SQL hằng ngày."
+     },
+     {
+      "en": "I wrote an SQL query to find all customers in Hanoi.",
+      "vi": "Tôi viết câu truy vấn SQL để tìm mọi khách hàng ở Hà Nội."
+     },
+     {
+      "en": "This job requires basic SQL skills.",
+      "vi": "Công việc này yêu cầu kỹ năng SQL cơ bản."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Structured Query Language"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "SQL query",
+    "vi": "câu truy vấn SQL"
+   },
+   {
+    "en": "SQL database",
+    "vi": "cơ sở dữ liệu SQL"
+   },
+   {
+    "en": "write SQL",
+    "vi": "viết SQL"
+   }
+  ],
+  "usage_notes": [
+   "Ngành dữ liệu hay nói “query the database” = truy vấn cơ sở dữ liệu."
+  ],
+  "related": [
+   "database",
+   "data",
+   "query",
+   "code"
+  ]
+ },
+ "sms": {
+  "ipa": {
+   "uk": "/ˌes ˌem ˈes/",
+   "us": "/ˌes ˌem ˈes/"
+  },
+  "syllables": "S·M·S",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ét – em – ét” /ˌes em ˈes/.",
+   "Giữ âm /s/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "tin nhắn SMS, tin nhắn điện thoại",
+    "definition": "Viết tắt của Short Message Service: dịch vụ gửi tin nhắn văn bản ngắn qua mạng di động.",
+    "examples": [
+     {
+      "en": "You will receive an SMS with a code.",
+      "vi": "Bạn sẽ nhận được tin nhắn SMS có mã."
+     },
+     {
+      "en": "The bank sends me an SMS for every payment.",
+      "vi": "Ngân hàng gửi tin nhắn cho tôi mỗi lần thanh toán."
+     },
+     {
+      "en": "I sent her an SMS last night.",
+      "vi": "Tối qua tôi đã nhắn tin cho cô ấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Short Message Service"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "send an SMS",
+    "vi": "gửi tin nhắn"
+   },
+   {
+    "en": "SMS message",
+    "vi": "tin nhắn SMS"
+   },
+   {
+    "en": "SMS banking",
+    "vi": "dịch vụ báo số dư qua tin nhắn"
+   },
+   {
+    "en": "text message",
+    "vi": "tin nhắn"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an SMS” vì S đọc /es/.",
+   "Văn nói hằng ngày thường dùng “text” hơn: I'll text you."
+  ],
+  "synonyms": [
+   "text",
+   "text message"
+  ],
+  "related": [
+   "text",
+   "message",
+   "otp",
+   "phone"
+  ]
+ },
+ "sme": {
+  "ipa": {
+   "uk": "/ˌes ˌem ˈiː/",
+   "us": "/ˌes ˌem ˈiː/"
+  },
+  "syllables": "S·M·E",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ét – em – i” /ˌes em ˈiː/.",
+   "Viết “an SME” vì S đọc /es/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "doanh nghiệp vừa và nhỏ (SME)",
+    "definition": "Viết tắt của small and medium-sized enterprise: công ty có quy mô nhỏ hoặc trung bình.",
+    "examples": [
+     {
+      "en": "Most companies in Vietnam are SMEs.",
+      "vi": "Phần lớn doanh nghiệp ở Việt Nam là doanh nghiệp vừa và nhỏ."
+     },
+     {
+      "en": "The bank offers loans for SMEs.",
+      "vi": "Ngân hàng có gói vay cho doanh nghiệp vừa và nhỏ."
+     },
+     {
+      "en": "She runs an SME that makes furniture.",
+      "vi": "Cô ấy điều hành một doanh nghiệp nhỏ làm đồ gỗ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "small and medium-sized enterprise"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "SMEs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "SME owner",
+    "vi": "chủ doanh nghiệp nhỏ"
+   },
+   {
+    "en": "support SMEs",
+    "vi": "hỗ trợ doanh nghiệp vừa và nhỏ"
+   },
+   {
+    "en": "SME sector",
+    "vi": "khu vực doanh nghiệp vừa và nhỏ"
+   }
+  ],
+  "usage_notes": [
+   "Ở Mỹ hay nói “small business” hoặc SMB (small and medium-sized business)."
+  ],
+  "synonyms": [
+   "small business",
+   "SMB"
+  ],
+  "related": [
+   "company",
+   "business",
+   "start-up",
+   "enterprise"
+  ]
+ },
+ "seo": {
+  "ipa": {
+   "uk": "/ˌes ˌiː ˈəʊ/",
+   "us": "/ˌes ˌiː ˈoʊ/"
+  },
+  "syllables": "S·E·O",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ét – i – âu” /ˌes iː ˈəʊ/.",
+   "Không đọc như từ “xeo”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "tối ưu hóa công cụ tìm kiếm (SEO)",
+    "definition": "Viết tắt của search engine optimisation: cách làm cho trang web hiện cao hơn trên kết quả tìm kiếm của Google.",
+    "examples": [
+     {
+      "en": "Good content is important for SEO.",
+      "vi": "Nội dung tốt rất quan trọng cho SEO."
+     },
+     {
+      "en": "She works as an SEO specialist.",
+      "vi": "Cô ấy làm chuyên viên SEO."
+     },
+     {
+      "en": "We improved our SEO and got more visitors.",
+      "vi": "Chúng tôi cải thiện SEO và có thêm nhiều lượt truy cập."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "search engine optimisation / optimization"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "SEO strategy",
+    "vi": "chiến lược SEO"
+   },
+   {
+    "en": "SEO-friendly",
+    "vi": "chuẩn SEO",
+    "example": "an SEO-friendly website"
+   },
+   {
+    "en": "SEO specialist",
+    "vi": "chuyên viên SEO"
+   },
+   {
+    "en": "improve SEO",
+    "vi": "cải thiện SEO"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an SEO expert” vì S đọc /es/.",
+   "Anh viết “optimisation”, Mỹ viết “optimization”."
+  ],
+  "related": [
+   "website",
+   "google",
+   "keyword",
+   "marketing",
+   "url"
+  ]
+ },
+ "silk-weaving": {
+  "ipa": {
+   "uk": "/ˈsɪlk ˌwiːvɪŋ/",
+   "us": "/ˈsɪlk ˌwiːvɪŋ/"
+  },
+  "syllables": "silk weav·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“silk” /sɪlk/: âm /l/ trước /k/ cong lưỡi nhẹ.",
+   "“weaving” /ˈwiːvɪŋ/: /iː/ dài, /v/ chạm răng môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dệt lụa, nghề dệt lụa",
+    "definition": "Công việc hoặc nghề dệt vải lụa từ tơ tằm.",
+    "examples": [
+     {
+      "en": "Van Phuc village is famous for silk weaving.",
+      "vi": "Làng Vạn Phúc nổi tiếng với nghề dệt lụa."
+     },
+     {
+      "en": "Silk weaving needs patience and skill.",
+      "vi": "Dệt lụa đòi hỏi kiên nhẫn và tay nghề."
+     },
+     {
+      "en": "Her family has done silk weaving for generations.",
+      "vi": "Gia đình cô ấy làm nghề dệt lụa qua nhiều thế hệ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "silk-weaving village",
+    "vi": "làng dệt lụa"
+   },
+   {
+    "en": "weave silk",
+    "vi": "dệt lụa"
+   },
+   {
+    "en": "silk worm",
+    "vi": "con tằm"
+   },
+   {
+    "en": "hand-woven silk",
+    "vi": "lụa dệt tay"
+   }
+  ],
+  "usage_notes": [
+   "Động từ “weave” bất quy tắc: weave – wove – woven.",
+   "Làm tính từ trước danh từ thường có gạch nối: a silk-weaving village."
+  ],
+  "related": [
+   "silk",
+   "weave",
+   "craft-village",
+   "brocade",
+   "loom"
+  ]
+ },
+ "stilt-house": {
+  "ipa": {
+   "uk": "/ˈstɪlt haʊs/",
+   "us": "/ˈstɪlt haʊs/"
+  },
+  "syllables": "stilt house",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“stilt” /stɪlt/: cụm /st/ đầu và /lt/ cuối đọc rõ, không chèn nguyên âm.",
+   "Nhấn vào “STILT”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà sàn",
+    "definition": "Ngôi nhà dựng trên các cột cao, sàn cách mặt đất, phổ biến ở vùng núi và vùng sông nước.",
+    "examples": [
+     {
+      "en": "We stayed in a stilt house in Mai Chau.",
+      "vi": "Chúng tôi ở nhà sàn tại Mai Châu."
+     },
+     {
+      "en": "The Thai people live in wooden stilt houses.",
+      "vi": "Người Thái sống trong những ngôi nhà sàn bằng gỗ."
+     },
+     {
+      "en": "Animals are kept under the stilt house.",
+      "vi": "Gia súc được nuôi dưới gầm nhà sàn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stilt houses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wooden stilt house",
+    "vi": "nhà sàn gỗ"
+   },
+   {
+    "en": "stay in a stilt house",
+    "vi": "ở nhà sàn"
+   },
+   {
+    "en": "houses on stilts",
+    "vi": "nhà dựng trên cột"
+   }
+  ],
+  "usage_notes": [
+   "“stilts” là những chiếc cột chống, cũng là đôi cà kheo: walk on stilts.",
+   "Nhà sàn Bác Hồ ở Hà Nội thường dịch là “Uncle Ho's Stilt House”."
+  ],
+  "related": [
+   "ethnic-minority",
+   "house",
+   "wooden",
+   "homestay",
+   "village"
+  ]
+ },
+ "silk-painting": {
+  "ipa": {
+   "uk": "/ˌsɪlk ˈpeɪntɪŋ/",
+   "us": "/ˌsɪlk ˈpeɪntɪŋ/"
+  },
+  "syllables": "silk paint·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“silk” /sɪlk/ có âm /l/ cuối rồi /k/; đừng bỏ /l/ thành “xích”.",
+   "“painting” /ˈpeɪntɪŋ/: nhấn PAIN, âm “ây” rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tranh lụa",
+    "definition": "Tranh vẽ trên vải lụa, một dòng tranh nổi tiếng của mỹ thuật Việt Nam.",
+    "examples": [
+     {
+      "en": "Vietnamese silk painting has soft, gentle colours.",
+      "vi": "Tranh lụa Việt Nam có màu sắc nhẹ nhàng, dịu dàng."
+     },
+     {
+      "en": "She bought a silk painting of Hoan Kiem Lake.",
+      "vi": "Cô ấy mua một bức tranh lụa vẽ hồ Hoàn Kiếm."
+     },
+     {
+      "en": "Nguyen Phan Chanh was a master of silk painting.",
+      "vi": "Nguyễn Phan Chánh là bậc thầy tranh lụa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "silk paintings"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "paint on silk",
+    "vi": "vẽ trên lụa",
+    "example": "The artist paints on silk with watercolours."
+   },
+   {
+    "en": "a silk painting of",
+    "vi": "bức tranh lụa vẽ…"
+   },
+   {
+    "en": "silk painting exhibition",
+    "vi": "triển lãm tranh lụa"
+   }
+  ],
+  "usage_notes": [
+   "Đếm được khi chỉ một bức tranh (a silk painting); không đếm được khi chỉ thể loại nghệ thuật (Silk painting is popular).",
+   "Phân biệt với “lacquer painting” (tranh sơn mài) và “woodblock print” (tranh khắc gỗ)."
+  ],
+  "related": [
+   "silk",
+   "painting",
+   "lacquer painting",
+   "artist",
+   "watercolour"
+  ]
+ },
+ "shoulder-pole": {
+  "ipa": {
+   "uk": "/ˈʃəʊldə pəʊl/",
+   "us": "/ˈʃoʊldər poʊl/"
+  },
+  "syllables": "shoul·der pole",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“shoulder” /ˈʃəʊldə/: âm /ʃ/ như “s” uốn lưỡi, nguyên âm “âu”, không đọc “su-đơ”.",
+   "“pole” /pəʊl/ có âm /l/ cuối; nhấn vào SHOUL-der."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đòn gánh, quang gánh",
+    "definition": "Thanh tre dài đặt trên vai, hai đầu treo quang và thúng để gánh hàng.",
+    "examples": [
+     {
+      "en": "The fruit seller carries her goods on a shoulder pole.",
+      "vi": "Bà bán hoa quả gánh hàng bằng đòn gánh."
+     },
+     {
+      "en": "Tourists love taking photos with a shoulder pole in Hanoi.",
+      "vi": "Du khách thích chụp ảnh với quang gánh ở Hà Nội."
+     },
+     {
+      "en": "Two baskets hang from each end of the shoulder pole.",
+      "vi": "Hai chiếc thúng treo ở hai đầu đòn gánh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shoulder poles"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "carry on a shoulder pole",
+    "vi": "gánh bằng đòn gánh",
+    "example": "She carries vegetables on a shoulder pole."
+   },
+   {
+    "en": "street vendor",
+    "vi": "người bán hàng rong"
+   },
+   {
+    "en": "bamboo shoulder pole",
+    "vi": "đòn gánh tre"
+   }
+  ],
+  "usage_notes": [
+   "Động từ “gánh” có thể nói “carry (something) on a shoulder pole”.",
+   "Hình ảnh quang gánh gắn với người bán hàng rong (street vendor) ở Việt Nam."
+  ],
+  "related": [
+   "shoulder",
+   "pole",
+   "basket",
+   "street vendor",
+   "bamboo"
+  ]
+ },
+ "sidewalk-cafe": {
+  "ipa": {
+   "uk": "/ˈsaɪdwɔːk ˌkæfeɪ/",
+   "us": "/ˈsaɪdwɑːk kæˌfeɪ/"
+  },
+  "syllables": "side·walk ca·fe",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trong “sidewalk”, chữ “l” câm: /ˈsaɪdwɔːk/, đọc như “sai-đuốc”.",
+   "“cafe” giọng Anh nhấn đầu /ˈkæfeɪ/, giọng Mỹ thường nhấn sau /kæˈfeɪ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quán cà phê vỉa hè",
+    "definition": "Quán cà phê đặt bàn ghế ngay trên vỉa hè, rất phổ biến ở Việt Nam.",
+    "examples": [
+     {
+      "en": "We sat on tiny stools at a sidewalk cafe.",
+      "vi": "Chúng tôi ngồi ghế nhựa thấp ở quán cà phê vỉa hè."
+     },
+     {
+      "en": "Sidewalk cafes are everywhere in Ho Chi Minh City.",
+      "vi": "Quán cà phê vỉa hè có ở khắp TP.HCM."
+     },
+     {
+      "en": "Old men play chess at the sidewalk cafe every morning.",
+      "vi": "Các cụ ông chơi cờ ở quán cà phê vỉa hè mỗi sáng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sidewalk cafes"
+   },
+   {
+    "label": "Cách viết khác",
+    "form": "sidewalk café"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sit at a sidewalk cafe",
+    "vi": "ngồi quán cà phê vỉa hè"
+   },
+   {
+    "en": "plastic stool",
+    "vi": "ghế nhựa",
+    "example": "Locals drink coffee on plastic stools."
+   },
+   {
+    "en": "people-watching",
+    "vi": "ngắm người qua lại",
+    "example": "A sidewalk cafe is perfect for people-watching."
+   }
+  ],
+  "usage_notes": [
+   "“Sidewalk” là từ Mỹ; người Anh hay nói “pavement cafe” hoặc “street cafe”.",
+   "Viết “cafe” hay “café” đều đúng."
+  ],
+  "synonyms": [
+   "pavement cafe",
+   "street cafe"
+  ],
+  "related": [
+   "sidewalk",
+   "cafe",
+   "coffee",
+   "street food",
+   "stool"
+  ]
+ },
+ "swipe-card": {
+  "ipa": {
+   "uk": "/ˈswaɪp kɑːd/",
+   "us": "/ˈswaɪp kɑːrd/"
+  },
+  "syllables": "swipe card",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“swipe” /swaɪp/: tròn môi ở /w/ rồi đọc “ai”, kết thúc /p/ bật nhẹ.",
+   "Nhấn vào SWIPE."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thẻ ra vào, thẻ quẹt",
+    "definition": "Thẻ có dải từ hoặc chip, quẹt qua máy để mở cửa hoặc chấm công.",
+    "examples": [
+     {
+      "en": "You need a swipe card to enter the office.",
+      "vi": "Bạn cần thẻ ra vào để vào văn phòng."
+     },
+     {
+      "en": "I left my swipe card at home again.",
+      "vi": "Tôi lại để quên thẻ ra vào ở nhà."
+     },
+     {
+      "en": "Swipe cards also record when staff arrive.",
+      "vi": "Thẻ quẹt còn ghi lại giờ nhân viên đến."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "swipe cards"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "swipe your card",
+    "vi": "quẹt thẻ",
+    "example": "Swipe your card at the gate."
+   },
+   {
+    "en": "lose a swipe card",
+    "vi": "làm mất thẻ ra vào"
+   },
+   {
+    "en": "key card",
+    "vi": "thẻ từ (khách sạn, phòng)"
+   }
+  ],
+  "usage_notes": [
+   "Nhiều công ty nói “access card”, “ID card” hoặc “key card” với nghĩa tương tự.",
+   "Động từ “swipe” cũng dùng cho thao tác vuốt màn hình điện thoại."
+  ],
+  "synonyms": [
+   "access card",
+   "key card"
+  ],
+  "related": [
+   "lanyard",
+   "clock-in",
+   "badge",
+   "office-building"
+  ]
+ },
+ "send-an-email": {
+  "ipa": {
+   "uk": "/ˌsend ən ˈiːmeɪl/",
+   "us": "/ˌsend ən ˈiːmeɪl/"
+  },
+  "syllables": "send an e·mail",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nối âm: “send an” đọc liền /sendən/, “an email” nối /əˈniːmeɪl/.",
+   "“email” nhấn âm đầu: E-mail /ˈiːmeɪl/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "gửi email",
+    "definition": "Gửi một thư điện tử cho ai đó.",
+    "pattern": "send an email to someone · send someone an email",
+    "examples": [
+     {
+      "en": "I'll send an email to the customer this afternoon.",
+      "vi": "Chiều nay tôi sẽ gửi email cho khách hàng."
+     },
+     {
+      "en": "Please send me an email with the details.",
+      "vi": "Vui lòng gửi email cho tôi kèm thông tin chi tiết."
+     },
+     {
+      "en": "She sent an email to all the staff.",
+      "vi": "Cô ấy gửi email cho toàn bộ nhân viên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "sent an email"
+   },
+   {
+    "label": "V-ing",
+    "form": "sending an email"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "send an email to",
+    "vi": "gửi email cho"
+   },
+   {
+    "en": "reply to an email",
+    "vi": "trả lời email"
+   },
+   {
+    "en": "forward an email",
+    "vi": "chuyển tiếp email"
+   },
+   {
+    "en": "check your email",
+    "vi": "kiểm tra email",
+    "example": "I check my email first thing in the morning."
+   }
+  ],
+  "usage_notes": [
+   "Có thể dùng “email” như động từ: I'll email you (Tôi sẽ email cho bạn).",
+   "Quá khứ của “send” là “sent”, không phải “sended”."
+  ],
+  "synonyms": [
+   "email someone"
+  ],
+  "related": [
+   "email",
+   "inbox",
+   "attachment",
+   "reply",
+   "forward-an-email"
+  ]
+ },
+ "sick-leave": {
+  "ipa": {
+   "uk": "/ˈsɪk liːv/",
+   "us": "/ˈsɪk liːv/"
+  },
+  "syllables": "sick leave",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“sick” /sɪk/ có “i” ngắn; “leave” /liːv/ có “i” dài. Phân biệt độ dài hai nguyên âm.",
+   "Âm /v/ cuối phải cắn môi, không đọc thành “líp”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghỉ ốm",
+    "definition": "Thời gian được nghỉ làm vì ốm, thường vẫn được trả lương.",
+    "examples": [
+     {
+      "en": "She is on sick leave this week.",
+      "vi": "Tuần này cô ấy nghỉ ốm."
+     },
+     {
+      "en": "Staff get 10 days of paid sick leave a year.",
+      "vi": "Nhân viên được 10 ngày nghỉ ốm có lương mỗi năm."
+     },
+     {
+      "en": "He took sick leave after the accident.",
+      "vi": "Anh ấy nghỉ ốm sau tai nạn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on sick leave",
+    "vi": "đang nghỉ ốm"
+   },
+   {
+    "en": "take sick leave",
+    "vi": "xin nghỉ ốm"
+   },
+   {
+    "en": "paid sick leave",
+    "vi": "nghỉ ốm có lương"
+   },
+   {
+    "en": "sick note",
+    "vi": "giấy chứng nhận nghỉ ốm",
+    "example": "Bring a sick note from your doctor."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: không nói “a sick leave”; nói “two days of sick leave”.",
+   "Dùng giới từ “on”: be on sick leave."
+  ],
+  "related": [
+   "leave",
+   "annual-leave",
+   "call-in-sick",
+   "maternity-leave",
+   "doctor"
+  ]
+ },
+ "scanner": {
+  "ipa": {
+   "uk": "/ˈskænə/",
+   "us": "/ˈskænər/"
+  },
+  "syllables": "scan·ner",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: SCAN-ner. Cụm /sk/ đầu đọc liền, không thêm “ơ”.",
+   "Âm /æ/ mở miệng rộng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy quét (tài liệu)",
+    "definition": "Máy chuyển giấy tờ, ảnh thành file trên máy tính.",
+    "examples": [
+     {
+      "en": "Put the contract in the scanner, please.",
+      "vi": "Làm ơn đặt hợp đồng vào máy quét."
+     },
+     {
+      "en": "The scanner is next to the printer.",
+      "vi": "Máy quét ở cạnh máy in."
+     },
+     {
+      "en": "This scanner can send files straight to email.",
+      "vi": "Máy quét này có thể gửi file thẳng vào email."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "máy quét, máy chụp (y tế, an ninh)",
+    "definition": "Thiết bị dùng tia hoặc sóng để kiểm tra bên trong cơ thể hoặc hành lý.",
+    "examples": [
+     {
+      "en": "Bags go through a scanner at the airport.",
+      "vi": "Hành lý đi qua máy soi ở sân bay."
+     },
+     {
+      "en": "The doctor used a scanner to check his brain.",
+      "vi": "Bác sĩ dùng máy chụp để kiểm tra não của anh ấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "scanners"
+   },
+   {
+    "label": "Động từ",
+    "form": "scan"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "barcode scanner",
+    "vi": "máy quét mã vạch"
+   },
+   {
+    "en": "put through a scanner",
+    "vi": "cho qua máy quét"
+   },
+   {
+    "en": "body scanner",
+    "vi": "máy soi người"
+   },
+   {
+    "en": "scan a document",
+    "vi": "quét tài liệu",
+    "example": "Can you scan this document for me?"
+   }
+  ],
+  "usage_notes": [
+   "Động từ là “scan”: scan a passport, scan a QR code.",
+   "Máy in đa năng thường gọi là “printer-scanner” hoặc “all-in-one printer”."
+  ],
+  "related": [
+   "scan",
+   "printer",
+   "photocopier",
+   "QR code",
+   "paper-jam"
+  ]
+ },
+ "spreadsheet": {
+  "ipa": {
+   "uk": "/ˈspredʃiːt/",
+   "us": "/ˈspredʃiːt/"
+  },
+  "syllables": "spread·sheet",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: SPREAD-sheet. Cụm /spr/ đọc liền, không chèn “ơ”.",
+   "“sheet” /ʃiːt/ có “i” dài, khác “shit” /ʃɪt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bảng tính",
+    "definition": "Tài liệu dạng hàng và cột trên máy tính để nhập số liệu và tính toán (như Excel).",
+    "examples": [
+     {
+      "en": "I keep our team's budget in a spreadsheet.",
+      "vi": "Tôi theo dõi ngân sách của nhóm trong một bảng tính."
+     },
+     {
+      "en": "Can you send me the spreadsheet by email?",
+      "vi": "Bạn gửi bảng tính qua email cho tôi được không?"
+     },
+     {
+      "en": "The spreadsheet adds up the numbers automatically.",
+      "vi": "Bảng tính tự động cộng các con số."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spreadsheets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Excel spreadsheet",
+    "vi": "bảng tính Excel"
+   },
+   {
+    "en": "in a spreadsheet",
+    "vi": "trong bảng tính"
+   },
+   {
+    "en": "update the spreadsheet",
+    "vi": "cập nhật bảng tính"
+   },
+   {
+    "en": "rows and columns",
+    "vi": "hàng và cột"
+   }
+  ],
+  "usage_notes": [
+   "Dùng giới từ “in” hoặc “on”: the data in/on the spreadsheet.",
+   "Mỗi trang trong file bảng tính gọi là “sheet” hoặc “tab”."
+  ],
+  "related": [
+   "Excel",
+   "column",
+   "row",
+   "data",
+   "pie-chart"
+  ]
  }
 }

@@ -15738,5 +15738,941 @@
    "toss-a-coin",
    "fair"
   ]
+ },
+ "equilateral-triangle": {
+  "ipa": {
+   "uk": "/ˌiːkwɪˌlætərəl ˈtraɪæŋɡl/",
+   "us": "/ˌiːkwəˌlætərəl ˈtraɪæŋɡl/"
+  },
+  "syllables": "e·qui·lat·er·al tri·an·gle",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"Equilateral\" nhấn âm thứ ba: e-qui-LAT-er-al; \"equi\" đọc /iːkwɪ/.",
+   "\"Triangle\" nhấn âm đầu: TRI-an-gle."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tam giác đều",
+    "definition": "Tam giác có ba cạnh bằng nhau và ba góc đều bằng 60 độ.",
+    "examples": [
+     {
+      "en": "All sides of an equilateral triangle are equal.",
+      "vi": "Mọi cạnh của tam giác đều bằng nhau."
+     },
+     {
+      "en": "Each angle in an equilateral triangle is 60 degrees.",
+      "vi": "Mỗi góc của tam giác đều bằng 60 độ."
+     },
+     {
+      "en": "Cut out an equilateral triangle from the card.",
+      "vi": "Cắt một tam giác đều từ tấm bìa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "equilateral triangles"
+   }
+  ],
+  "usage_notes": [
+   "Không nhầm \"tam giác đều\" (equilateral) với \"tam giác cân\" (isosceles)."
+  ],
+  "confusables": [
+   {
+    "word": "isosceles triangle",
+    "note": "tam giác cân: chỉ hai cạnh bằng nhau."
+   }
+  ],
+  "related": [
+   "isosceles-triangle",
+   "right-angled-triangle",
+   "triangle",
+   "polygon"
+  ]
+ },
+ "equivalent-fractions": {
+  "ipa": {
+   "uk": "/ɪˌkwɪvələnt ˈfrækʃnz/",
+   "us": "/ɪˌkwɪvələnt ˈfrækʃnz/"
+  },
+  "syllables": "e·quiv·a·lent frac·tions",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"Equivalent\" nhấn âm thứ hai: e-QUIV-a-lent; /v/ phải chạm môi dưới vào răng trên."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phân số bằng nhau",
+    "definition": "Các phân số khác cách viết nhưng có cùng giá trị.",
+    "examples": [
+     {
+      "en": "1/2 and 2/4 are equivalent fractions.",
+      "vi": "1/2 và 2/4 là hai phân số bằng nhau."
+     },
+     {
+      "en": "Find three equivalent fractions for 1/3.",
+      "vi": "Tìm ba phân số bằng 1/3."
+     },
+     {
+      "en": "Equivalent fractions show the same amount.",
+      "vi": "Các phân số bằng nhau biểu thị cùng một lượng."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Muốn tìm phân số bằng nhau, nhân hoặc chia cả tử và mẫu cho cùng một số khác 0.",
+   "\"Equivalent to\": 1/2 is equivalent to 3/6."
+  ],
+  "related": [
+   "fraction",
+   "simplify",
+   "common-denominator",
+   "compare-fractions"
+  ]
+ },
+ "equal-parts": {
+  "ipa": {
+   "uk": "/ˌiːkwəl ˈpɑːts/",
+   "us": "/ˌiːkwəl ˈpɑːrts/"
+  },
+  "syllables": "e·qual parts",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Equal\" đọc /ˈiːkwəl/, nhấn âm đầu, âm /iː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phần bằng nhau",
+    "definition": "Các phần có kích thước hoặc lượng giống hệt nhau.",
+    "examples": [
+     {
+      "en": "Cut the cake into four equal parts.",
+      "vi": "Cắt bánh thành bốn phần bằng nhau."
+     },
+     {
+      "en": "The square is divided into two equal parts.",
+      "vi": "Hình vuông được chia thành hai phần bằng nhau."
+     },
+     {
+      "en": "Mix the paint in equal parts.",
+      "vi": "Trộn sơn theo các phần bằng nhau."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "divide into equal parts",
+    "vi": "chia thành các phần bằng nhau",
+    "example": "Divide the rope into three equal parts."
+   },
+   {
+    "en": "in equal parts",
+    "vi": "theo phần bằng nhau",
+    "example": "Mix sugar and salt in equal parts."
+   }
+  ],
+  "usage_notes": [
+   "Phân số chỉ có nghĩa khi tổng thể được chia thành các phần bằng nhau."
+  ],
+  "antonyms": [
+   "unequal-parts"
+  ],
+  "related": [
+   "share-equally",
+   "fraction",
+   "half",
+   "equal-groups"
+  ]
+ },
+ "equals": {
+  "ipa": {
+   "uk": "/ˈiːkwəlz/",
+   "us": "/ˈiːkwəlz/"
+  },
+  "syllables": "e·quals",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: E-quals; âm cuối /lz/, nhớ đọc /z/ rung."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "bằng",
+    "definition": "Có giá trị bằng nhau (dùng khi đọc dấu =).",
+    "examples": [
+     {
+      "en": "Two plus two equals four.",
+      "vi": "Hai cộng hai bằng bốn."
+     },
+     {
+      "en": "Ten minus three equals seven.",
+      "vi": "Mười trừ ba bằng bảy."
+     },
+     {
+      "en": "One kilometre equals a thousand metres.",
+      "vi": "Một ki-lô-mét bằng một nghìn mét."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người ngang hàng (số nhiều của equal)",
+    "definition": "Những người có địa vị, khả năng như nhau.",
+    "examples": [
+     {
+      "en": "Teachers and students talked as equals.",
+      "vi": "Thầy và trò trò chuyện bình đẳng."
+     },
+     {
+      "en": "They treat each other as equals.",
+      "vi": "Họ đối xử với nhau như những người ngang hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ nguyên mẫu",
+    "form": "equal"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "equalled / equaled"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "equals sign",
+    "vi": "dấu bằng",
+    "example": "Put an equals sign before the answer."
+   },
+   {
+    "en": "as equals",
+    "vi": "bình đẳng, ngang hàng",
+    "example": "We work together as equals."
+   }
+  ],
+  "usage_notes": [
+   "Khi đọc phép tính, có thể nói \"equals\" hoặc \"is\": 2 + 2 equals four / is four.",
+   "Anh – Mỹ gọi dấu = là \"equal sign\"."
+  ],
+  "related": [
+   "plus",
+   "minus",
+   "times",
+   "divided-by",
+   "equal-parts"
+  ]
+ },
+ "even-number": {
+  "ipa": {
+   "uk": "/ˌiːvn ˈnʌmbə/",
+   "us": "/ˌiːvn ˈnʌmbər/"
+  },
+  "syllables": "e·ven num·ber",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Even\" đọc /ˈiːvn/, âm /iː/ dài; âm tiết sau gần như chỉ còn /vn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số chẵn",
+    "definition": "Số chia hết cho 2.",
+    "examples": [
+     {
+      "en": "2, 4 and 6 are even numbers.",
+      "vi": "2, 4 và 6 là số chẵn."
+     },
+     {
+      "en": "Even numbers end in 0, 2, 4, 6 or 8.",
+      "vi": "Số chẵn có tận cùng là 0, 2, 4, 6 hoặc 8."
+     },
+     {
+      "en": "Is zero an even number?",
+      "vi": "Số 0 có phải là số chẵn không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "even numbers"
+   }
+  ],
+  "usage_notes": [
+   "Số 0 được xem là số chẵn."
+  ],
+  "antonyms": [
+   "odd-number"
+  ],
+  "related": [
+   "odd-number",
+   "double",
+   "divide"
+  ]
+ },
+ "equal-groups": {
+  "ipa": {
+   "uk": "/ˌiːkwəl ˈɡruːps/",
+   "us": "/ˌiːkwəl ˈɡruːps/"
+  },
+  "syllables": "e·qual groups",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Groups\" kết thúc /ps/, đọc rõ cả /p/ và /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "các nhóm bằng nhau",
+    "definition": "Các nhóm có số lượng phần tử như nhau.",
+    "examples": [
+     {
+      "en": "Put 12 counters into 3 equal groups.",
+      "vi": "Xếp 12 que tính thành 3 nhóm bằng nhau."
+     },
+     {
+      "en": "There are 4 equal groups of 5 stars.",
+      "vi": "Có 4 nhóm, mỗi nhóm 5 ngôi sao."
+     },
+     {
+      "en": "Multiplication means adding equal groups.",
+      "vi": "Phép nhân là cộng các nhóm bằng nhau."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in equal groups",
+    "vi": "theo các nhóm bằng nhau",
+    "example": "The children stood in equal groups."
+   }
+  ],
+  "usage_notes": [
+   "\"Equal groups of\" + số: 3 equal groups of 4 = 3 × 4."
+  ],
+  "related": [
+   "equal-parts",
+   "share-equally",
+   "multiplication",
+   "division"
+  ]
+ },
+ "essay": {
+  "ipa": {
+   "uk": "/ˈeseɪ/",
+   "us": "/ˈeseɪ/"
+  },
+  "syllables": "es·say",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: E-sây.",
+   "Chỉ đọc một âm /s/ dù viết “ss”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bài văn, bài luận",
+    "definition": "Bài viết ngắn trình bày ý kiến hoặc phân tích một chủ đề.",
+    "examples": [
+     {
+      "en": "I have to write an essay about my hometown.",
+      "vi": "Tôi phải viết bài văn về quê hương."
+     },
+     {
+      "en": "Her essay won first prize.",
+      "vi": "Bài luận của cô ấy đạt giải nhất."
+     },
+     {
+      "en": "The IELTS test has an essay question.",
+      "vi": "Bài thi IELTS có phần viết bài luận."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "essays"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "write an essay",
+    "vi": "viết bài luận"
+   },
+   {
+    "en": "essay on/about",
+    "vi": "bài luận về",
+    "example": "an essay on climate change"
+   },
+   {
+    "en": "hand in an essay",
+    "vi": "nộp bài luận"
+   },
+   {
+    "en": "essay question",
+    "vi": "câu hỏi tự luận"
+   }
+  ],
+  "usage_notes": [
+   "Đi với giới từ on hoặc about: an essay on pollution.",
+   "Dùng write an essay, không dùng make an essay."
+  ],
+  "related": [
+   "paragraph",
+   "composition",
+   "literature",
+   "writing"
+  ]
+ },
+ "emperor": {
+  "ipa": {
+   "uk": "/ˈempərə/",
+   "us": "/ˈempərər/"
+  },
+  "syllables": "em·per·or",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: EM-pơ-rơ.",
+   "Hai âm sau rất nhẹ; giọng Mỹ có /r/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hoàng đế",
+    "definition": "Người đứng đầu một đế quốc, quyền lực hơn vua.",
+    "examples": [
+     {
+      "en": "Emperor Gia Long founded the Nguyen dynasty.",
+      "vi": "Hoàng đế Gia Long lập ra nhà Nguyễn."
+     },
+     {
+      "en": "The emperor lived in the Imperial City of Hue.",
+      "vi": "Hoàng đế sống trong Hoàng thành Huế."
+     },
+     {
+      "en": "The story is about an emperor and his new clothes.",
+      "vi": "Câu chuyện kể về một hoàng đế và bộ quần áo mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "emperors"
+   },
+   {
+    "label": "Giống cái",
+    "form": "empress"
+   },
+   {
+    "label": "Danh từ",
+    "form": "empire"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the last emperor",
+    "vi": "vị hoàng đế cuối cùng"
+   },
+   {
+    "en": "Roman emperor",
+    "vi": "hoàng đế La Mã"
+   },
+   {
+    "en": "emperor penguin",
+    "vi": "chim cánh cụt hoàng đế"
+   }
+  ],
+  "usage_notes": [
+   "Các vua nhà Nguyễn thường được dịch là emperor.",
+   "Viết hoa khi đi với tên: Emperor Bao Dai."
+  ],
+  "confusables": [
+   {
+    "word": "king",
+    "note": "vua."
+   },
+   {
+    "word": "empire",
+    "note": "đế quốc."
+   }
+  ],
+  "related": [
+   "empire",
+   "empress",
+   "king",
+   "throne",
+   "palace"
+  ]
+ },
+ "elf": {
+  "ipa": {
+   "uk": "/elf/",
+   "us": "/elf/"
+  },
+  "syllables": "elf",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm /e/ ngắn, /l/ cong lưỡi rồi /f/: ELF.",
+   "Số nhiều elves đọc /elvz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiên tí hon, yêu tinh tốt bụng",
+    "definition": "Sinh vật nhỏ có phép thuật, tai nhọn, trong truyện dân gian; cũng là người giúp việc của ông già Noel.",
+    "examples": [
+     {
+      "en": "Santa's elves make toys at the North Pole.",
+      "vi": "Các chú yêu tinh của ông già Noel làm đồ chơi ở Bắc Cực."
+     },
+     {
+      "en": "The elf had pointed ears.",
+      "vi": "Chú tiên tí hon có đôi tai nhọn."
+     },
+     {
+      "en": "In the film, the elves live in a forest.",
+      "vi": "Trong phim, tộc tiên sống trong rừng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "elves"
+   },
+   {
+    "label": "Tính từ",
+    "form": "elfin"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Santa's elves",
+    "vi": "yêu tinh của ông già Noel"
+   },
+   {
+    "en": "elf ears",
+    "vi": "tai nhọn như tiên"
+   },
+   {
+    "en": "Christmas elf",
+    "vi": "chú lùn Giáng sinh"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều bất quy tắc: one elf, two elves.",
+   "Trong truyện giả tưởng (The Lord of the Rings), elves cao lớn và đẹp, không nhỏ bé."
+  ],
+  "related": [
+   "fairy",
+   "dwarf",
+   "Santa Claus",
+   "magic"
+  ]
+ },
+ "evil": {
+  "ipa": {
+   "uk": "/ˈiːvl/",
+   "us": "/ˈiːvl/"
+  },
+  "syllables": "e·vil",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: II-vl; âm /iː/ dài, âm hai /vl/ rất nhẹ.",
+   "Không đọc “ê-vin”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "độc ác, xấu xa",
+    "definition": "Rất xấu, muốn làm hại người khác.",
+    "examples": [
+     {
+      "en": "The evil queen wanted to kill Snow White.",
+      "vi": "Mụ hoàng hậu độc ác muốn giết Bạch Tuyết."
+     },
+     {
+      "en": "He has an evil plan.",
+      "vi": "Hắn có một kế hoạch xấu xa."
+     },
+     {
+      "en": "In fairy tales, evil characters are always punished.",
+      "vi": "Trong cổ tích, kẻ ác luôn bị trừng phạt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái ác, điều xấu",
+    "definition": "Điều ác, tội lỗi; hoặc việc gây hại.",
+    "examples": [
+     {
+      "en": "Good always wins over evil.",
+      "vi": "Cái thiện luôn thắng cái ác."
+     },
+     {
+      "en": "Drugs are a social evil.",
+      "vi": "Ma túy là một tệ nạn xã hội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ (số nhiều)",
+    "form": "evils"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "evilly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "good and evil",
+    "vi": "thiện và ác"
+   },
+   {
+    "en": "evil spirit",
+    "vi": "tà ma, linh hồn xấu"
+   },
+   {
+    "en": "social evil",
+    "vi": "tệ nạn xã hội"
+   },
+   {
+    "en": "evil eye",
+    "vi": "con mắt độc, cái nhìn đem lại xui xẻo"
+   },
+   {
+    "en": "pure evil",
+    "vi": "cực kỳ độc ác"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "the lesser of two evils",
+    "vi": "chọn cái ít tệ hơn",
+    "example": "Staying home was the lesser of two evils."
+   },
+   {
+    "en": "a necessary evil",
+    "vi": "điều xấu nhưng cần thiết",
+    "example": "Exams are a necessary evil."
+   }
+  ],
+  "usage_notes": [
+   "“evil” mạnh hơn nhiều so với “bad”; dùng cho cái ác nghiêm trọng hoặc trong truyện.",
+   "“tệ nạn xã hội” = social evils."
+  ],
+  "confusables": [
+   {
+    "word": "devil",
+    "note": "ma quỷ; chính tả gần giống."
+   },
+   {
+    "word": "live",
+    "note": "viết ngược lại là “evil”."
+   }
+  ],
+  "synonyms": [
+   "wicked",
+   "cruel",
+   "bad"
+  ],
+  "antonyms": [
+   "good",
+   "kind"
+  ],
+  "related": [
+   "villain",
+   "witch",
+   "curse",
+   "devil"
+  ]
+ },
+ "eta": {
+  "ipa": {
+   "uk": "/ˌiː ˌtiː ˈeɪ/",
+   "us": "/ˌiː ˌtiː ˈeɪ/"
+  },
+  "syllables": "E·T·A",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “i – ti – ây” /ˌiː tiː ˈeɪ/.",
+   "Không đọc thành từ “ê-ta” (đó là chữ cái Hy Lạp)."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "giờ đến dự kiến (ETA)",
+    "definition": "Viết tắt của estimated time of arrival: thời điểm dự kiến người hoặc hàng sẽ đến.",
+    "examples": [
+     {
+      "en": "Our ETA is 6 pm.",
+      "vi": "Giờ đến dự kiến của chúng tôi là 6 giờ tối."
+     },
+     {
+      "en": "What's your ETA?",
+      "vi": "Khoảng mấy giờ bạn tới?"
+     },
+     {
+      "en": "The app shows the driver's ETA.",
+      "vi": "Ứng dụng hiển thị giờ tài xế dự kiến tới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "estimated time of arrival"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ETA for the shipment",
+    "vi": "thời gian dự kiến hàng về"
+   },
+   {
+    "en": "give an ETA",
+    "vi": "cho biết giờ đến dự kiến"
+   },
+   {
+    "en": "update the ETA",
+    "vi": "cập nhật giờ đến dự kiến"
+   }
+  ],
+  "usage_notes": [
+   "Hay dùng trong logistics, hàng không, giao hàng; trong công việc còn dùng cho hạn xong việc: “What's the ETA on the report?”",
+   "Giờ khởi hành dự kiến là ETD (estimated time of departure)."
+  ],
+  "confusables": [
+   {
+    "word": "ETD",
+    "note": "giờ khởi hành dự kiến."
+   }
+  ],
+  "related": [
+   "arrival",
+   "flight",
+   "delivery",
+   "schedule"
+  ]
+ },
+ "eod": {
+  "ipa": {
+   "uk": "/ˌiː ˌəʊ ˈdiː/",
+   "us": "/ˌiː ˌoʊ ˈdiː/"
+  },
+  "syllables": "E·O·D",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “i – âu – đi” /ˌiː əʊ ˈdiː/.",
+   "Nhấn vào chữ D cuối."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "cuối ngày làm việc (EOD)",
+    "definition": "Viết tắt của end of day: hạn chót là cuối ngày làm việc hôm đó.",
+    "examples": [
+     {
+      "en": "Please send me the file by EOD.",
+      "vi": "Gửi cho tôi tệp đó trước cuối ngày nhé."
+     },
+     {
+      "en": "I'll finish the report by EOD today.",
+      "vi": "Tôi sẽ hoàn thành báo cáo trước khi hết hôm nay."
+     },
+     {
+      "en": "Can you reply by EOD Friday?",
+      "vi": "Bạn trả lời trước cuối ngày thứ Sáu được không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "end of day"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "by EOD",
+    "vi": "trước cuối ngày"
+   },
+   {
+    "en": "EOD report",
+    "vi": "báo cáo cuối ngày"
+   },
+   {
+    "en": "EOD tomorrow",
+    "vi": "cuối ngày mai"
+   }
+  ],
+  "usage_notes": [
+   "Đi với “by”: by EOD. EOD thường hiểu là khoảng 5–6 giờ chiều; nếu khác múi giờ nên ghi rõ giờ.",
+   "Tương tự: COB (close of business), EOW (end of week)."
+  ],
+  "synonyms": [
+   "COB",
+   "end of business"
+  ],
+  "related": [
+   "deadline",
+   "asap",
+   "report",
+   "ooo"
+  ]
+ },
+ "erp": {
+  "ipa": {
+   "uk": "/ˌiː ˌɑː ˈpiː/",
+   "us": "/ˌiː ˌɑːr ˈpiː/"
+  },
+  "syllables": "E·R·P",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “i – a – pi” /ˌiː ɑː ˈpiː/.",
+   "Giọng Mỹ: /ˌiː ɑːr ˈpiː/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "phần mềm quản trị doanh nghiệp (ERP)",
+    "definition": "Viết tắt của enterprise resource planning: hệ thống phần mềm quản lý tổng thể kế toán, kho, nhân sự, sản xuất.",
+    "examples": [
+     {
+      "en": "The factory uses an ERP system to manage stock.",
+      "vi": "Nhà máy dùng hệ thống ERP để quản lý kho."
+     },
+     {
+      "en": "We spent a year setting up the new ERP.",
+      "vi": "Chúng tôi mất một năm để triển khai ERP mới."
+     },
+     {
+      "en": "All orders are entered into the ERP.",
+      "vi": "Mọi đơn hàng đều được nhập vào ERP."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "enterprise resource planning"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ERP system",
+    "vi": "hệ thống ERP"
+   },
+   {
+    "en": "ERP software",
+    "vi": "phần mềm ERP"
+   },
+   {
+    "en": "implement an ERP",
+    "vi": "triển khai ERP"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an ERP” vì E đọc /iː/."
+  ],
+  "related": [
+   "crm",
+   "software",
+   "accounting",
+   "inventory"
+  ]
+ },
+ "ethnic-minority": {
+  "ipa": {
+   "uk": "/ˌeθnɪk maɪˈnɒrəti/",
+   "us": "/ˌeθnɪk məˈnɔːrəti/"
+  },
+  "syllables": "eth·nic mi·nor·i·ty",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“ethnic” có /θ/: đặt lưỡi giữa hai răng và thổi hơi, không đọc “ét-ních”.",
+   "“minority” nhấn âm hai: mi-NOR-i-ty."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dân tộc thiểu số",
+    "definition": "Nhóm dân tộc có số dân ít hơn so với dân tộc đa số trong một nước.",
+    "examples": [
+     {
+      "en": "Vietnam has 53 ethnic minorities.",
+      "vi": "Việt Nam có 53 dân tộc thiểu số."
+     },
+     {
+      "en": "Many ethnic minorities live in the northern mountains.",
+      "vi": "Nhiều dân tộc thiểu số sống ở vùng núi phía Bắc."
+     },
+     {
+      "en": "The school teaches children from ethnic minority groups.",
+      "vi": "Ngôi trường dạy trẻ em dân tộc thiểu số."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ethnic minorities"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ethnic minority group",
+    "vi": "nhóm dân tộc thiểu số"
+   },
+   {
+    "en": "ethnic minority people",
+    "vi": "đồng bào dân tộc thiểu số"
+   },
+   {
+    "en": "ethnic minority language",
+    "vi": "ngôn ngữ dân tộc thiểu số"
+   },
+   {
+    "en": "ethnic group",
+    "vi": "dân tộc"
+   }
+  ],
+  "usage_notes": [
+   "Việt Nam có 54 dân tộc: người Kinh là đa số (the Kinh majority), 53 dân tộc còn lại là thiểu số.",
+   "Làm tính từ trước danh từ: ethnic minority culture, ethnic minority children."
+  ],
+  "antonyms": [
+   "ethnic majority"
+  ],
+  "related": [
+   "ethnic",
+   "minority",
+   "stilt-house",
+   "brocade",
+   "traditional-costume"
+  ]
  }
 }

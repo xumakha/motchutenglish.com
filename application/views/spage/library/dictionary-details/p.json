@@ -42231,5 +42231,3699 @@
    "certain",
    "maybe"
   ]
+ },
+ "pick-at-random": {
+  "ipa": {
+   "uk": "/ˌpɪk ət ˈrændəm/",
+   "us": "/ˌpɪk ət ˈrændəm/"
+  },
+  "syllables": "pick at ran·dom",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nối âm: “pick at” đọc /pɪkət/; “at” rút thành /ət/.",
+   "“random” trọng âm ở âm đầu: RAN-dom."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "chọn ngẫu nhiên",
+    "definition": "Chọn mà không theo thứ tự, quy luật hay ý thích nào.",
+    "pattern": "pick something at random",
+    "examples": [
+     {
+      "en": "Pick a card at random.",
+      "vi": "Rút ngẫu nhiên một lá bài."
+     },
+     {
+      "en": "The teacher picked three pupils at random.",
+      "vi": "Cô giáo chọn ngẫu nhiên ba học sinh."
+     },
+     {
+      "en": "A ball is picked at random from the bag.",
+      "vi": "Một quả bóng được lấy ngẫu nhiên từ túi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "picked at random"
+   },
+   {
+    "label": "Tính từ liên quan",
+    "form": "random"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pick a number at random",
+    "vi": "chọn một số ngẫu nhiên"
+   },
+   {
+    "en": "chosen at random",
+    "vi": "được chọn ngẫu nhiên"
+   },
+   {
+    "en": "completely at random",
+    "vi": "hoàn toàn ngẫu nhiên"
+   }
+  ],
+  "usage_notes": [
+   "Trong câu, tân ngữ thường đứng giữa: pick a ball at random.",
+   "Có thể thay “pick” bằng “choose” hoặc “select”: choose at random."
+  ],
+  "confusables": [
+   {
+    "word": "random",
+    "note": "(tính từ) ngẫu nhiên; (lóng) linh tinh, lạ."
+   }
+  ],
+  "synonyms": [
+   "choose randomly"
+  ],
+  "related": [
+   "random",
+   "draw-lots",
+   "outcome"
+  ]
+ },
+ "perimeter": {
+  "ipa": {
+   "uk": "/pəˈrɪmɪtə/",
+   "us": "/pəˈrɪmətər/"
+  },
+  "syllables": "pe·rim·e·ter",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: pe-RIM-e-ter. Âm đầu đọc yếu /pə/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chu vi",
+    "definition": "Tổng độ dài các cạnh bao quanh một hình.",
+    "examples": [
+     {
+      "en": "Find the perimeter of the rectangle.",
+      "vi": "Tính chu vi hình chữ nhật."
+     },
+     {
+      "en": "The perimeter of a square is four times its side.",
+      "vi": "Chu vi hình vuông bằng bốn lần cạnh."
+     },
+     {
+      "en": "The garden has a perimeter of 40 metres.",
+      "vi": "Khu vườn có chu vi 40 mét."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vành đai, đường bao quanh",
+    "definition": "Đường ranh giới bao quanh một khu vực.",
+    "examples": [
+     {
+      "en": "A fence runs around the perimeter of the school.",
+      "vi": "Hàng rào chạy quanh khuôn viên trường."
+     },
+     {
+      "en": "Guards walk along the perimeter at night.",
+      "vi": "Bảo vệ đi tuần quanh vành đai ban đêm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "perimeters"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "find the perimeter",
+    "vi": "tính chu vi",
+    "example": "Find the perimeter of the triangle."
+   },
+   {
+    "en": "perimeter of a rectangle",
+    "vi": "chu vi hình chữ nhật",
+    "example": "The perimeter of a rectangle is 2 × (length + width)."
+   }
+  ],
+  "usage_notes": [
+   "Với hình tròn, chu vi gọi là \"circumference\".",
+   "Diện tích là \"area\", đừng nhầm với \"perimeter\"."
+  ],
+  "confusables": [
+   {
+    "word": "area",
+    "note": "diện tích."
+   },
+   {
+    "word": "circumference",
+    "note": "chu vi hình tròn."
+   }
+  ],
+  "related": [
+   "area",
+   "side",
+   "rectangle",
+   "square",
+   "circumference"
+  ]
+ },
+ "perpendicular": {
+  "ipa": {
+   "uk": "/ˌpɜːpənˈdɪkjələ/",
+   "us": "/ˌpɝːpənˈdɪkjələr/"
+  },
+  "syllables": "per·pen·dic·u·lar",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở âm tiết thứ ba: per-pen-DIC-u-lar.",
+   "Từ dài năm âm tiết; tập đọc chậm từng phần rồi nối lại."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "vuông góc",
+    "definition": "Tạo với một đường khác góc 90 độ.",
+    "pattern": "be perpendicular to + N",
+    "examples": [
+     {
+      "en": "Line AB is perpendicular to line CD.",
+      "vi": "Đường thẳng AB vuông góc với đường thẳng CD."
+     },
+     {
+      "en": "Draw two perpendicular lines.",
+      "vi": "Vẽ hai đường thẳng vuông góc."
+     },
+     {
+      "en": "The wall must be perpendicular to the floor.",
+      "vi": "Bức tường phải vuông góc với sàn nhà."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thẳng đứng, dốc đứng",
+    "definition": "Đứng thẳng lên, gần như thẳng đứng.",
+    "examples": [
+     {
+      "en": "The cliff is almost perpendicular.",
+      "vi": "Vách đá gần như dựng đứng."
+     },
+     {
+      "en": "Climbers went up the perpendicular rock face.",
+      "vi": "Người leo núi trèo lên vách đá dựng đứng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đường vuông góc",
+    "definition": "Đường thẳng tạo góc vuông với một đường khác.",
+    "examples": [
+     {
+      "en": "Draw a perpendicular from point A to the line.",
+      "vi": "Kẻ đường vuông góc từ điểm A xuống đường thẳng."
+     },
+     {
+      "en": "The perpendicular meets the base at point H.",
+      "vi": "Đường vuông góc cắt cạnh đáy tại điểm H."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "perpendicularly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "perpendicular lines",
+    "vi": "các đường thẳng vuông góc",
+    "example": "The streets form perpendicular lines."
+   },
+   {
+    "en": "perpendicular to",
+    "vi": "vuông góc với",
+    "example": "The ladder is perpendicular to the ground."
+   }
+  ],
+  "usage_notes": [
+   "Giới từ đi kèm là \"to\": perpendicular to, không dùng \"with\"."
+  ],
+  "confusables": [
+   {
+    "word": "parallel",
+    "note": "song song: hai đường không bao giờ cắt nhau."
+   }
+  ],
+  "antonyms": [
+   "parallel"
+  ],
+  "related": [
+   "right-angle",
+   "vertical",
+   "intersect",
+   "line-segment"
+  ]
+ },
+ "polygon": {
+  "ipa": {
+   "uk": "/ˈpɒlɪɡən/",
+   "us": "/ˈpɑːliɡɑːn/"
+  },
+  "syllables": "pol·y·gon",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: POL-y-gon. Giọng Anh âm cuối yếu /ɡən/, giọng Mỹ rõ /ɡɑːn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đa giác",
+    "definition": "Hình phẳng khép kín có ba cạnh thẳng trở lên.",
+    "examples": [
+     {
+      "en": "A triangle is a polygon with three sides.",
+      "vi": "Tam giác là đa giác có ba cạnh."
+     },
+     {
+      "en": "A circle is not a polygon.",
+      "vi": "Hình tròn không phải là đa giác."
+     },
+     {
+      "en": "Name each polygon by counting its sides.",
+      "vi": "Gọi tên từng đa giác bằng cách đếm số cạnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "polygons"
+   },
+   {
+    "label": "Tính từ",
+    "form": "polygonal",
+    "ipa": "/pəˈlɪɡənl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "regular polygon",
+    "vi": "đa giác đều",
+    "example": "A regular polygon has equal sides and angles."
+   },
+   {
+    "en": "irregular polygon",
+    "vi": "đa giác không đều",
+    "example": "This field is an irregular polygon."
+   }
+  ],
+  "usage_notes": [
+   "\"Poly-\" nghĩa là \"nhiều\", \"-gon\" là \"góc\"."
+  ],
+  "related": [
+   "triangle",
+   "quadrilateral",
+   "pentagon",
+   "hexagon",
+   "vertex"
+  ]
+ },
+ "proper-fraction": {
+  "ipa": {
+   "uk": "/ˌprɒpə ˈfrækʃn/",
+   "us": "/ˌprɑːpər ˈfrækʃn/"
+  },
+  "syllables": "prop·er frac·tion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Proper\" nhấn âm đầu: PROP-er; giọng Anh âm cuối /ə/ không có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phân số bé hơn 1 (phân số thực sự)",
+    "definition": "Phân số có tử số nhỏ hơn mẫu số.",
+    "examples": [
+     {
+      "en": "3/5 is a proper fraction.",
+      "vi": "3/5 là phân số bé hơn 1."
+     },
+     {
+      "en": "A proper fraction is less than one.",
+      "vi": "Phân số thực sự luôn nhỏ hơn 1."
+     },
+     {
+      "en": "Circle the proper fractions in the list.",
+      "vi": "Khoanh tròn các phân số bé hơn 1 trong danh sách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "proper fractions"
+   }
+  ],
+  "usage_notes": [
+   "Ngược lại là \"improper fraction\" (tử số lớn hơn hoặc bằng mẫu số)."
+  ],
+  "antonyms": [
+   "improper-fraction"
+  ],
+  "related": [
+   "fraction",
+   "numerator",
+   "denominator",
+   "unit-fraction"
+  ]
+ },
+ "percent": {
+  "ipa": {
+   "uk": "/pəˈsent/",
+   "us": "/pərˈsent/"
+  },
+  "syllables": "per·cent",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: per-CENT; âm đầu đọc yếu /pə/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phần trăm",
+    "definition": "Một phần trong một trăm, ký hiệu %.",
+    "examples": [
+     {
+      "en": "Fifty percent of the class are girls.",
+      "vi": "Năm mươi phần trăm lớp là nữ."
+     },
+     {
+      "en": "The shop has 20 percent off today.",
+      "vi": "Hôm nay cửa hàng giảm giá 20 phần trăm."
+     },
+     {
+      "en": "My phone battery is at 10 percent.",
+      "vi": "Pin điện thoại tôi còn 10 phần trăm."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "phần trăm (dùng như trạng từ)",
+    "definition": "Theo tỉ lệ bao nhiêu trên một trăm.",
+    "examples": [
+     {
+      "en": "Prices rose five percent last year.",
+      "vi": "Giá cả tăng năm phần trăm năm ngoái."
+     },
+     {
+      "en": "I agree with you one hundred percent.",
+      "vi": "Tôi đồng ý với bạn một trăm phần trăm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Biến thể",
+    "form": "per cent (Anh – Anh)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "100 percent",
+    "vi": "hoàn toàn",
+    "example": "I'm 100 percent sure."
+   },
+   {
+    "en": "percent off",
+    "vi": "giảm ... phần trăm",
+    "example": "Everything is 30 percent off."
+   },
+   {
+    "en": "percent of",
+    "vi": "... phần trăm của",
+    "example": "Ten percent of 200 is 20."
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh hay viết rời \"per cent\"; Anh – Mỹ viết liền \"percent\".",
+   "Luôn đi với một con số: 20 percent. Không có số thì dùng \"percentage\"."
+  ],
+  "confusables": [
+   {
+    "word": "percentage",
+    "note": "tỉ lệ phần trăm; dùng khi không có con số cụ thể."
+   }
+  ],
+  "related": [
+   "percentage",
+   "ratio",
+   "fraction",
+   "hundredth"
+  ]
+ },
+ "percentage": {
+  "ipa": {
+   "uk": "/pəˈsentɪdʒ/",
+   "us": "/pərˈsentɪdʒ/"
+  },
+  "syllables": "per·cent·age",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: per-CENT-age; đuôi \"-age\" đọc /ɪdʒ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tỉ số phần trăm, tỉ lệ",
+    "definition": "Lượng được tính theo phần trăm; tỉ lệ của một phần so với tổng thể.",
+    "examples": [
+     {
+      "en": "What percentage of the students wear glasses?",
+      "vi": "Bao nhiêu phần trăm học sinh đeo kính?"
+     },
+     {
+      "en": "A large percentage of Vietnamese people use motorbikes.",
+      "vi": "Phần lớn người Việt Nam dùng xe máy."
+     },
+     {
+      "en": "Write the fraction as a percentage.",
+      "vi": "Viết phân số dưới dạng tỉ số phần trăm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "percentages"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a high percentage",
+    "vi": "tỉ lệ cao",
+    "example": "A high percentage of students passed."
+   },
+   {
+    "en": "a small percentage",
+    "vi": "tỉ lệ nhỏ",
+    "example": "Only a small percentage of people agree."
+   },
+   {
+    "en": "as a percentage",
+    "vi": "dưới dạng phần trăm",
+    "example": "Give your answer as a percentage."
+   }
+  ],
+  "usage_notes": [
+   "Không đi với con số trực tiếp: nói \"20 percent\", không nói \"20 percentage\".",
+   "Động từ chia theo danh từ sau \"of\": a large percentage of the water is ..., of the students are ..."
+  ],
+  "confusables": [
+   {
+    "word": "percent",
+    "note": "phần trăm; đi sau một con số."
+   }
+  ],
+  "synonyms": [
+   "proportion",
+   "rate"
+  ],
+  "related": [
+   "percent",
+   "ratio",
+   "fraction"
+  ]
+ },
+ "plus": {
+  "ipa": {
+   "uk": "/plʌs/",
+   "us": "/plʌs/"
+  },
+  "syllables": "plus",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /plʌs/ với /ʌ/ như \"ă\" và /s/ cuối rõ; không đọc \"pơ-lút\"."
+  ],
+  "senses": [
+   {
+    "pos": "preposition",
+    "vi": "cộng",
+    "definition": "Dùng để cộng hai số.",
+    "examples": [
+     {
+      "en": "Two plus three equals five.",
+      "vi": "Hai cộng ba bằng năm."
+     },
+     {
+      "en": "What is ten plus seven?",
+      "vi": "Mười cộng bảy bằng bao nhiêu?"
+     },
+     {
+      "en": "The ticket costs 50,000 dong plus tax.",
+      "vi": "Vé giá 50 000 đồng cộng thuế."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "điểm cộng, lợi thế",
+    "definition": "Một điều tốt, có lợi.",
+    "examples": [
+     {
+      "en": "Speaking English is a big plus for this job.",
+      "vi": "Nói được tiếng Anh là điểm cộng lớn cho công việc này."
+     },
+     {
+      "en": "The hotel is near the beach, which is a plus.",
+      "vi": "Khách sạn gần biển, đó là một điểm cộng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "trên, hơn (cộng thêm)",
+    "definition": "Nhiều hơn số được nêu; hoặc dấu cộng sau điểm số.",
+    "examples": [
+     {
+      "en": "The film is for children aged 12 plus.",
+      "vi": "Phim dành cho trẻ từ 12 tuổi trở lên."
+     },
+     {
+      "en": "She got a B plus in English.",
+      "vi": "Cô ấy được điểm B cộng môn tiếng Anh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "pluses / plusses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "plus sign",
+    "vi": "dấu cộng",
+    "example": "Write the plus sign between the numbers."
+   },
+   {
+    "en": "a big plus",
+    "vi": "điểm cộng lớn",
+    "example": "Free parking is a big plus."
+   },
+   {
+    "en": "plus or minus",
+    "vi": "cộng trừ, xê dịch",
+    "example": "The result is 10, plus or minus 2."
+   }
+  ],
+  "usage_notes": [
+   "Ký hiệu \"+\" đọc là \"plus\". \"2 + 3 = 5\" đọc: two plus three equals (is) five."
+  ],
+  "antonyms": [
+   "minus"
+  ],
+  "related": [
+   "add",
+   "addition",
+   "sum",
+   "equals"
+  ]
+ },
+ "place-value": {
+  "ipa": {
+   "uk": "/ˌpleɪs ˈvæljuː/",
+   "us": "/ˌpleɪs ˈvæljuː/"
+  },
+  "syllables": "place val·ue",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Value\" đọc /ˈvæljuː/, nhấn âm đầu, \"u\" đọc /juː/ như \"diu\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giá trị theo vị trí",
+    "definition": "Giá trị của một chữ số tùy theo vị trí của nó trong số.",
+    "examples": [
+     {
+      "en": "Place value tells us what each digit is worth.",
+      "vi": "Giá trị theo vị trí cho biết mỗi chữ số đáng giá bao nhiêu."
+     },
+     {
+      "en": "In 352, the place value of 5 is 50.",
+      "vi": "Trong 352, chữ số 5 có giá trị là 50."
+     },
+     {
+      "en": "Use a place value chart to help you.",
+      "vi": "Dùng bảng hàng – lớp để hỗ trợ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "place value chart",
+    "vi": "bảng hàng – lớp",
+    "example": "Write the number in the place value chart."
+   }
+  ],
+  "usage_notes": [
+   "Các hàng: ones (đơn vị), tens (chục), hundreds (trăm), thousands (nghìn)."
+  ],
+  "related": [
+   "digit",
+   "ones-place",
+   "tens-place",
+   "hundreds-place",
+   "decimal-point"
+  ]
+ },
+ "prime-number": {
+  "ipa": {
+   "uk": "/ˌpraɪm ˈnʌmbə/",
+   "us": "/ˌpraɪm ˈnʌmbər/"
+  },
+  "syllables": "prime num·ber",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Prime\" đọc /praɪm/ như \"pờ-raim\" liền một nhịp; /m/ cuối khép môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số nguyên tố",
+    "definition": "Số tự nhiên lớn hơn 1, chỉ chia hết cho 1 và chính nó.",
+    "examples": [
+     {
+      "en": "7 is a prime number.",
+      "vi": "7 là số nguyên tố."
+     },
+     {
+      "en": "2 is the only even prime number.",
+      "vi": "2 là số nguyên tố chẵn duy nhất."
+     },
+     {
+      "en": "List all the prime numbers less than 20.",
+      "vi": "Liệt kê các số nguyên tố nhỏ hơn 20."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "prime numbers"
+   }
+  ],
+  "usage_notes": [
+   "Số 1 không phải là số nguyên tố.",
+   "Có thể nói gọn \"a prime\": 13 is a prime."
+  ],
+  "antonyms": [
+   "composite number"
+  ],
+  "related": [
+   "factor",
+   "multiple",
+   "odd-number"
+  ]
+ },
+ "positive-number": {
+  "ipa": {
+   "uk": "/ˌpɒzətɪv ˈnʌmbə/",
+   "us": "/ˌpɑːzətɪv ˈnʌmbər/"
+  },
+  "syllables": "pos·i·tive num·ber",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Positive\" nhấn âm đầu: POS-i-tive; \"s\" đọc /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số dương",
+    "definition": "Số lớn hơn 0.",
+    "examples": [
+     {
+      "en": "5 is a positive number.",
+      "vi": "5 là một số dương."
+     },
+     {
+      "en": "All positive numbers are greater than zero.",
+      "vi": "Mọi số dương đều lớn hơn 0."
+     },
+     {
+      "en": "Positive numbers are on the right of zero.",
+      "vi": "Số dương nằm bên phải số 0 trên trục số."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "positive numbers"
+   }
+  ],
+  "usage_notes": [
+   "Số 0 không âm cũng không dương."
+  ],
+  "antonyms": [
+   "negative-number"
+  ],
+  "related": [
+   "negative-number",
+   "plus",
+   "number-line"
+  ]
+ },
+ "papaya": {
+  "ipa": {
+   "uk": "/pəˈpaɪə/",
+   "us": "/pəˈpaɪə/"
+  },
+  "syllables": "pa·pa·ya",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: pa-PAI-a; âm đầu đọc yếu /pə/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả đu đủ",
+    "definition": "Quả dài, vỏ xanh hoặc vàng, ruột cam ngọt, nhiều hạt đen.",
+    "examples": [
+     {
+      "en": "Ripe papaya is sweet and soft.",
+      "vi": "Đu đủ chín ngọt và mềm."
+     },
+     {
+      "en": "My mum makes green papaya salad.",
+      "vi": "Mẹ tôi làm gỏi đu đủ."
+     },
+     {
+      "en": "There is a papaya tree in our garden.",
+      "vi": "Vườn nhà tôi có một cây đu đủ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "papayas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "green papaya salad",
+    "vi": "gỏi đu đủ",
+    "example": "Green papaya salad is spicy and sour."
+   },
+   {
+    "en": "ripe papaya",
+    "vi": "đu đủ chín",
+    "example": "Ripe papaya is good for digestion."
+   },
+   {
+    "en": "papaya tree",
+    "vi": "cây đu đủ",
+    "example": "The papaya tree has many fruits."
+   }
+  ],
+  "usage_notes": [
+   "Ở một số nước, đu đủ còn được gọi là \"pawpaw\"."
+  ],
+  "synonyms": [
+   "pawpaw"
+  ],
+  "related": [
+   "mango",
+   "avocado",
+   "melon",
+   "fruit"
+  ]
+ },
+ "plum": {
+  "ipa": {
+   "uk": "/plʌm/",
+   "us": "/plʌm/"
+  },
+  "syllables": "plum",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nguyên âm /ʌ/ ngắn, giống “ă” trong “lăm”: PLĂM.",
+   "Phát âm rõ cụm phụ âm /pl/, không chèn âm “p-ơ-l”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả mận",
+    "definition": "Quả tròn nhỏ, vỏ tím hoặc đỏ, có một hạt cứng, vị chua ngọt.",
+    "examples": [
+     {
+      "en": "Moc Chau plums are sold everywhere in May.",
+      "vi": "Tháng Năm đâu đâu cũng bán mận Mộc Châu."
+     },
+     {
+      "en": "This plum is still sour.",
+      "vi": "Quả mận này vẫn còn chua."
+     },
+     {
+      "en": "Grandpa planted a plum tree near the house.",
+      "vi": "Ông trồng một cây mận gần nhà."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "màu mận chín, tím đỏ",
+    "definition": "Có màu tím đỏ sẫm như quả mận chín.",
+    "examples": [
+     {
+      "en": "She painted her room plum.",
+      "vi": "Cô ấy sơn phòng màu tím mận."
+     },
+     {
+      "en": "He wore a plum tie.",
+      "vi": "Anh ấy đeo cà vạt màu tím mận."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "plums"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "plum tree",
+    "vi": "cây mận"
+   },
+   {
+    "en": "plum blossom",
+    "vi": "hoa mận",
+    "example": "Plum blossoms cover the hills in spring."
+   },
+   {
+    "en": "ripe plum",
+    "vi": "mận chín"
+   },
+   {
+    "en": "plum jam",
+    "vi": "mứt mận"
+   }
+  ],
+  "usage_notes": [
+   "“Mận” miền Nam (quả roi) là rose apple hoặc wax apple, không phải plum.",
+   "Mận khô là prune, không phải dried plum trong cách nói thông thường."
+  ],
+  "confusables": [
+   {
+    "word": "prune",
+    "note": "mận khô."
+   },
+   {
+    "word": "rose apple",
+    "note": "quả roi, mận miền Nam."
+   }
+  ],
+  "related": [
+   "prune",
+   "apricot",
+   "peach",
+   "cherry"
+  ]
+ },
+ "pomegranate": {
+  "ipa": {
+   "uk": "/ˈpɒmɪɡrænɪt/",
+   "us": "/ˈpɑːmɪɡrænɪt/"
+  },
+  "syllables": "pom·e·gran·ate",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Từ dài 4 âm tiết, trọng âm ở âm đầu: POM-i-gran-it.",
+   "Đuôi “-ate” ở đây đọc /ɪt/, không đọc “ây”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả lựu",
+    "definition": "Quả tròn vỏ đỏ dày, bên trong có rất nhiều hạt đỏ mọng.",
+    "examples": [
+     {
+      "en": "Pomegranates are full of red seeds.",
+      "vi": "Quả lựu có đầy hạt đỏ."
+     },
+     {
+      "en": "I drink pomegranate juice every morning.",
+      "vi": "Sáng nào tôi cũng uống nước ép lựu."
+     },
+     {
+      "en": "The pomegranate tree in our yard has orange flowers.",
+      "vi": "Cây lựu trong sân nhà tôi có hoa màu cam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pomegranates"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pomegranate juice",
+    "vi": "nước ép lựu"
+   },
+   {
+    "en": "pomegranate seeds",
+    "vi": "hạt lựu",
+    "example": "Sprinkle pomegranate seeds on the salad."
+   },
+   {
+    "en": "pomegranate tree",
+    "vi": "cây lựu"
+   }
+  ],
+  "usage_notes": [
+   "Phần ăn được của lựu gọi là seeds hoặc arils.",
+   "Đừng bỏ âm tiết giữa: không đọc “pom-gran”."
+  ],
+  "related": [
+   "fruit",
+   "seed",
+   "juice"
+  ]
+ },
+ "persimmon": {
+  "ipa": {
+   "uk": "/pəˈsɪmən/",
+   "us": "/pərˈsɪmən/"
+  },
+  "syllables": "per·sim·mon",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: pơ-SIM-mần.",
+   "Âm đầu /pə/ rất nhẹ, không đọc “pơ-sì”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả hồng",
+    "definition": "Quả màu cam, khi chín mềm và rất ngọt; có loại hồng giòn.",
+    "examples": [
+     {
+      "en": "Da Lat is famous for dried persimmons.",
+      "vi": "Đà Lạt nổi tiếng với hồng treo gió."
+     },
+     {
+      "en": "This persimmon is crunchy and sweet.",
+      "vi": "Quả hồng này giòn và ngọt."
+     },
+     {
+      "en": "Persimmons are in season in autumn.",
+      "vi": "Hồng vào mùa thu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "persimmons"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dried persimmons",
+    "vi": "hồng sấy, hồng treo gió"
+   },
+   {
+    "en": "ripe persimmon",
+    "vi": "hồng chín"
+   },
+   {
+    "en": "persimmon tree",
+    "vi": "cây hồng"
+   }
+  ],
+  "usage_notes": [
+   "Đừng dùng “pink” khi nói quả hồng: pink chỉ là màu hồng.",
+   "Hồng giòn có thể nói là crunchy persimmon."
+  ],
+  "confusables": [
+   {
+    "word": "pink",
+    "note": "màu hồng, không phải quả hồng."
+   },
+   {
+    "word": "rose",
+    "note": "hoa hồng."
+   }
+  ],
+  "related": [
+   "fruit",
+   "tangerine",
+   "apricot"
+  ]
+ },
+ "pistachio": {
+  "ipa": {
+   "uk": "/pɪˈstæʃiəʊ/",
+   "us": "/pɪˈstæʃioʊ/"
+  },
+  "syllables": "pis·ta·chi·o",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm thứ hai: pi-STA-shi-ô.",
+   "“ch” ở đây đọc /ʃ/, không đọc “ch”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt dẻ cười",
+    "definition": "Hạt nhỏ màu xanh trong vỏ nứt sẵn, vị bùi.",
+    "examples": [
+     {
+      "en": "Pistachios are a popular Tet snack.",
+      "vi": "Hạt dẻ cười là món ăn vặt Tết phổ biến."
+     },
+     {
+      "en": "Pistachio ice cream is light green.",
+      "vi": "Kem hạt dẻ cười có màu xanh nhạt."
+     },
+     {
+      "en": "Don't throw the pistachio shells on the floor.",
+      "vi": "Đừng vứt vỏ hạt dẻ cười xuống sàn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pistachios"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "salted pistachios",
+    "vi": "hạt dẻ cười rang muối"
+   },
+   {
+    "en": "pistachio ice cream",
+    "vi": "kem hạt dẻ cười"
+   },
+   {
+    "en": "pistachio shells",
+    "vi": "vỏ hạt dẻ cười"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều chỉ thêm “s”: pistachios.",
+   "Tên tiếng Việt “dẻ cười” vì vỏ nứt như đang cười; tiếng Anh không có nghĩa này."
+  ],
+  "confusables": [
+   {
+    "word": "chestnut",
+    "note": "hạt dẻ (hạt dẻ rang)."
+   }
+  ],
+  "related": [
+   "nut",
+   "chestnut",
+   "almond"
+  ]
+ },
+ "pecan": {
+  "ipa": {
+   "uk": "/ˈpiːkən/",
+   "us": "/pɪˈkɑːn/"
+  },
+  "syllables": "pe·can",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Giọng Anh: PII-kần; giọng Mỹ thường nhấn âm sau: pi-KAAN.",
+   "Không đọc “pê-can” theo mặt chữ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt hồ đào",
+    "definition": "Hạt dài vỏ nâu trơn, nhân nhăn giống óc chó nhưng ngọt hơn.",
+    "examples": [
+     {
+      "en": "Pecans taste a bit like walnuts.",
+      "vi": "Hồ đào có vị hơi giống óc chó."
+     },
+     {
+      "en": "My aunt baked a pecan pie.",
+      "vi": "Dì tôi nướng một chiếc bánh hồ đào."
+     },
+     {
+      "en": "Pecans are common in the southern US.",
+      "vi": "Hồ đào phổ biến ở miền Nam nước Mỹ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pecans"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pecan pie",
+    "vi": "bánh nướng hồ đào"
+   },
+   {
+    "en": "roasted pecans",
+    "vi": "hồ đào rang"
+   },
+   {
+    "en": "pecan nuts",
+    "vi": "hạt hồ đào"
+   }
+  ],
+  "usage_notes": [
+   "Ở Việt Nam đôi khi cũng gọi là “óc chó dài”; walnut là óc chó thường."
+  ],
+  "confusables": [
+   {
+    "word": "walnut",
+    "note": "óc chó, nhân to và hơi đắng hơn."
+   }
+  ],
+  "related": [
+   "nut",
+   "walnut",
+   "almond"
+  ]
+ },
+ "pumpkin-seed": {
+  "ipa": {
+   "uk": "/ˈpʌmpkɪn siːd/",
+   "us": "/ˈpʌmpkɪn siːd/"
+  },
+  "syllables": "pump·kin seed",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“pumpkin” nhấn âm đầu: PĂMP-kin; nhiều người đọc nuốt /p/ thứ hai.",
+   "“seed” /siːd/ kéo dài, có /d/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt bí",
+    "definition": "Hạt của quả bí ngô, thường rang lên ăn, nhất là dịp Tết.",
+    "examples": [
+     {
+      "en": "Grandma roasts pumpkin seeds for Tet.",
+      "vi": "Bà rang hạt bí để ăn Tết."
+     },
+     {
+      "en": "Pumpkin seeds are a healthy snack.",
+      "vi": "Hạt bí là món ăn vặt tốt cho sức khỏe."
+     },
+     {
+      "en": "He cracked pumpkin seeds with his teeth.",
+      "vi": "Anh ấy dùng răng tách hạt bí."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pumpkin seeds"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "roasted pumpkin seeds",
+    "vi": "hạt bí rang"
+   },
+   {
+    "en": "crack pumpkin seeds",
+    "vi": "cắn hạt bí"
+   },
+   {
+    "en": "a bowl of pumpkin seeds",
+    "vi": "một đĩa hạt bí"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều: pumpkin seeds.",
+   "Hạt bí đã bóc vỏ gọi là shelled pumpkin seeds."
+  ],
+  "related": [
+   "pumpkin",
+   "seed",
+   "sunflower seed"
+  ]
+ },
+ "peel": {
+  "ipa": {
+   "uk": "/piːl/",
+   "us": "/piːl/"
+  },
+  "syllables": "peel",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /iː/ dài, /l/ cuối là “l tối”: cong lưỡi về sau, nghe gần như “piu”.",
+   "Khác “pill” /pɪl/ (viên thuốc) với âm /ɪ/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vỏ (trái cây, củ)",
+    "definition": "Lớp vỏ ngoài của quả hoặc rau củ, nhất là cam, chanh, chuối.",
+    "examples": [
+     {
+      "en": "Don't throw orange peel on the street.",
+      "vi": "Đừng vứt vỏ cam ra đường."
+     },
+     {
+      "en": "Grandma dries tangerine peel to make tea.",
+      "vi": "Bà phơi vỏ quýt để pha trà."
+     },
+     {
+      "en": "He slipped on a banana peel.",
+      "vi": "Anh ấy trượt vỏ chuối."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "gọt vỏ, bóc vỏ",
+    "definition": "Lột hoặc gọt bỏ lớp vỏ ngoài.",
+    "examples": [
+     {
+      "en": "Can you peel the potatoes for me?",
+      "vi": "Con gọt khoai tây giúp mẹ nhé?"
+     },
+     {
+      "en": "She peeled a mango with a small knife.",
+      "vi": "Cô ấy gọt xoài bằng con dao nhỏ."
+     },
+     {
+      "en": "Peel the eggs after boiling them.",
+      "vi": "Bóc vỏ trứng sau khi luộc."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "bong, tróc",
+    "definition": "Lớp da, sơn hoặc nhãn tự bong ra từng mảng.",
+    "examples": [
+     {
+      "en": "My skin peeled after a day at Vung Tau beach.",
+      "vi": "Da tôi bong tróc sau một ngày ở biển Vũng Tàu."
+     },
+     {
+      "en": "The paint is peeling off the walls.",
+      "vi": "Sơn đang bong khỏi tường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "peels"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "peeled"
+   },
+   {
+    "label": "V-ing",
+    "form": "peeling"
+   },
+   {
+    "label": "Danh từ (dụng cụ)",
+    "form": "peeler"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "orange peel",
+    "vi": "vỏ cam"
+   },
+   {
+    "en": "banana peel",
+    "vi": "vỏ chuối"
+   },
+   {
+    "en": "peel an apple",
+    "vi": "gọt táo",
+    "example": "Mum peeled an apple for me."
+   },
+   {
+    "en": "peel off",
+    "vi": "bóc ra, lột ra",
+    "example": "Peel off the sticker carefully."
+   },
+   {
+    "en": "potato peeler",
+    "vi": "dao bào vỏ"
+   }
+  ],
+  "usage_notes": [
+   "Peel dùng cho vỏ mỏng bóc hoặc gọt được; vỏ cứng (dừa, hạt) là shell, vỏ dưa hấu là rind.",
+   "“Gọt vỏ” và “bóc vỏ” tiếng Anh đều dùng peel."
+  ],
+  "confusables": [
+   {
+    "word": "skin",
+    "note": "vỏ mỏng (nho, cà chua) hoặc da người."
+   },
+   {
+    "word": "shell",
+    "note": "vỏ cứng của hạt, trứng."
+   },
+   {
+    "word": "pill",
+    "note": "viên thuốc."
+   }
+  ],
+  "related": [
+   "skin",
+   "shell",
+   "rind",
+   "knife"
+  ]
+ },
+ "prune": {
+  "ipa": {
+   "uk": "/pruːn/",
+   "us": "/pruːn/"
+  },
+  "syllables": "prune",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc PRUUN, /uː/ dài; cụm /pr/ đọc liền.",
+   "Chữ “e” cuối câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mận khô",
+    "definition": "Quả mận đã sấy khô, màu đen, vị ngọt, tốt cho tiêu hóa.",
+    "examples": [
+     {
+      "en": "Prunes are good for digestion.",
+      "vi": "Mận khô tốt cho tiêu hóa."
+     },
+     {
+      "en": "Grandpa eats a few prunes every morning.",
+      "vi": "Ông ăn vài quả mận khô mỗi sáng."
+     },
+     {
+      "en": "She bought prune juice at the supermarket.",
+      "vi": "Cô ấy mua nước ép mận khô ở siêu thị."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tỉa (cành)",
+    "definition": "Cắt bớt cành, lá để cây khỏe và đẹp hơn.",
+    "examples": [
+     {
+      "en": "Dad prunes the roses every spring.",
+      "vi": "Bố tỉa cành hoa hồng mỗi mùa xuân."
+     },
+     {
+      "en": "We need to prune this tree.",
+      "vi": "Chúng ta cần tỉa cái cây này."
+     },
+     {
+      "en": "Prune the old branches before Tet.",
+      "vi": "Tỉa cành già trước Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "prunes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "pruned"
+   },
+   {
+    "label": "V-ing",
+    "form": "pruning"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "prune juice",
+    "vi": "nước ép mận khô"
+   },
+   {
+    "en": "prune a tree",
+    "vi": "tỉa cây"
+   },
+   {
+    "en": "prune back",
+    "vi": "cắt tỉa bớt",
+    "example": "Prune back the bushes in winter."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ prune là mận đã sấy; mận tươi là plum.",
+   "Động từ prune cũng dùng nghĩa bóng: cắt giảm bớt (prune costs)."
+  ],
+  "confusables": [
+   {
+    "word": "plum",
+    "note": "mận tươi."
+   },
+   {
+    "word": "raisin",
+    "note": "nho khô."
+   }
+  ],
+  "synonyms": [
+   "trim"
+  ],
+  "related": [
+   "plum",
+   "dried fruit",
+   "raisin"
+  ]
+ },
+ "paper-lantern": {
+  "ipa": {
+   "uk": "/ˌpeɪpə ˈlæntən/",
+   "us": "/ˌpeɪpər ˈlæntərn/"
+  },
+  "syllables": "pa·per lan·tern",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở “lantern”; “paper” đọc PÂY-pơ, /p/ bật hơi.",
+   "“lantern” đọc /ˈlæntən/ (Anh) hoặc /ˈlæntərn/ (Mỹ), trọng âm ở âm đầu LAN-tơn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đèn lồng giấy",
+    "definition": "Đèn lồng làm bằng giấy căng trên khung, thắp nến hoặc bóng điện bên trong.",
+    "examples": [
+     {
+      "en": "Hoi An is famous for its paper lanterns.",
+      "vi": "Hội An nổi tiếng với đèn lồng giấy."
+     },
+     {
+      "en": "We hung paper lanterns in the yard.",
+      "vi": "Chúng tôi treo đèn lồng giấy trong sân."
+     },
+     {
+      "en": "Be careful: a paper lantern can catch fire.",
+      "vi": "Cẩn thận, đèn lồng giấy có thể bắt lửa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "paper lanterns"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hang paper lanterns",
+    "vi": "treo đèn lồng giấy"
+   },
+   {
+    "en": "colourful paper lanterns",
+    "vi": "đèn lồng giấy nhiều màu"
+   },
+   {
+    "en": "light a paper lantern",
+    "vi": "thắp đèn lồng giấy"
+   }
+  ],
+  "usage_notes": [
+   "Đèn lồng Hội An thường làm bằng lụa (silk lantern); đèn giấy gọi là paper lantern.",
+   "Đèn trời (thả bay lên) là sky lantern."
+  ],
+  "confusables": [
+   {
+    "word": "sky lantern",
+    "note": "đèn trời, thả bay lên."
+   },
+   {
+    "word": "silk lantern",
+    "note": "đèn lồng lụa."
+   }
+  ],
+  "related": [
+   "lantern",
+   "silk lantern",
+   "Hoi An"
+  ]
+ },
+ "pomelo-dog": {
+  "ipa": {
+   "uk": "/ˈpɒmələʊ dɒɡ/",
+   "us": "/ˈpɑːməloʊ dɔːɡ/"
+  },
+  "syllables": "pom·e·lo dog",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“pomelo” nhấn âm đầu: POM-mơ-lâu.",
+   "“dog” có /ɡ/ cuối rung."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chó bưởi",
+    "definition": "Con chó làm từ múi bưởi, mắt bằng hạt nhãn hoặc đinh hương, bày trên mâm cỗ Trung thu.",
+    "examples": [
+     {
+      "en": "Mum made a cute pomelo dog for the fruit tray.",
+      "vi": "Mẹ làm một con chó bưởi dễ thương cho mâm cỗ."
+     },
+     {
+      "en": "The pomelo dog has longan seeds for eyes.",
+      "vi": "Con chó bưởi có mắt là hạt nhãn."
+     },
+     {
+      "en": "Making a pomelo dog takes patience.",
+      "vi": "Làm chó bưởi cần sự kiên nhẫn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pomelo dogs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "make a pomelo dog",
+    "vi": "làm chó bưởi"
+   },
+   {
+    "en": "decorate the fruit tray",
+    "vi": "trang trí mâm cỗ"
+   }
+  ],
+  "usage_notes": [
+   "Đây là cách dịch mô tả, người bản xứ có thể chưa biết; nên giải thích thêm: a dog made from pomelo segments."
+  ],
+  "related": [
+   "pomelo",
+   "fruit tray",
+   "segment",
+   "Mid-Autumn Festival"
+  ]
+ },
+ "projector": {
+  "ipa": {
+   "uk": "/prəˈdʒektə/",
+   "us": "/prəˈdʒektər/"
+  },
+  "syllables": "pro·jec·tor",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm hai: prơ-JEK-tơ.",
+   "Âm đầu /prə/ rất nhẹ, không đọc “prô”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy chiếu",
+    "definition": "Thiết bị chiếu hình ảnh, bài giảng lên màn hoặc tường.",
+    "examples": [
+     {
+      "en": "The teacher used a projector to show the video.",
+      "vi": "Cô giáo dùng máy chiếu để chiếu video."
+     },
+     {
+      "en": "The projector isn't working.",
+      "vi": "Máy chiếu không hoạt động."
+     },
+     {
+      "en": "Turn off the lights so we can see the projector screen.",
+      "vi": "Tắt đèn để nhìn rõ màn chiếu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "projectors"
+   },
+   {
+    "label": "Động từ",
+    "form": "project"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "projector screen",
+    "vi": "màn chiếu"
+   },
+   {
+    "en": "turn on the projector",
+    "vi": "bật máy chiếu"
+   },
+   {
+    "en": "connect to the projector",
+    "vi": "kết nối máy chiếu"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ project (dự án) nhấn âm đầu; động từ project (chiếu) nhấn âm sau, cùng gốc với projector."
+  ],
+  "related": [
+   "screen",
+   "presentation",
+   "slide",
+   "laptop"
+  ]
+ },
+ "poster": {
+  "ipa": {
+   "uk": "/ˈpəʊstə/",
+   "us": "/ˈpoʊstər/"
+  },
+  "syllables": "post·er",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu là nguyên âm đôi /əʊ/: PÂU-stơ, không đọc “pót-tơ”.",
+   "Giọng Mỹ có /r/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áp phích, tranh treo tường",
+    "definition": "Tờ giấy lớn có hình và chữ để trang trí, quảng cáo hoặc thông báo.",
+    "examples": [
+     {
+      "en": "He has a football poster on his bedroom wall.",
+      "vi": "Cậu ấy dán áp phích bóng đá trên tường phòng ngủ."
+     },
+     {
+      "en": "Our group made a poster about saving water.",
+      "vi": "Nhóm chúng tôi làm áp phích về tiết kiệm nước."
+     },
+     {
+      "en": "Posters for the concert are all over the city.",
+      "vi": "Áp phích buổi hòa nhạc dán khắp thành phố."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người đăng bài (trên mạng)",
+    "definition": "Người viết bài trên diễn đàn, mạng xã hội.",
+    "examples": [
+     {
+      "en": "The poster deleted the comment later.",
+      "vi": "Người đăng sau đó đã xóa bình luận."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "posters"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put up a poster",
+    "vi": "dán áp phích",
+    "example": "Let's put up a poster in the classroom."
+   },
+   {
+    "en": "film poster",
+    "vi": "áp phích phim"
+   },
+   {
+    "en": "make a poster",
+    "vi": "làm áp phích"
+   },
+   {
+    "en": "poster competition",
+    "vi": "cuộc thi vẽ tranh cổ động"
+   }
+  ],
+  "usage_notes": [
+   "Dán áp phích là put up a poster; gỡ xuống là take down.",
+   "Tranh cổ động trong trường hay gọi là poster."
+  ],
+  "related": [
+   "picture",
+   "sign",
+   "notice",
+   "advertisement"
+  ]
+ },
+ "physics": {
+  "ipa": {
+   "uk": "/ˈfɪzɪks/",
+   "us": "/ˈfɪzɪks/"
+  },
+  "syllables": "phys·ics",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“ph” đọc /f/, “y” đọc /ɪ/, “s” giữa đọc /z/: FI-ziks.",
+   "Âm cuối /ks/ phải rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môn vật lý",
+    "definition": "Môn khoa học về vật chất, năng lượng, lực, ánh sáng, âm thanh.",
+    "examples": [
+     {
+      "en": "Physics is difficult but interesting.",
+      "vi": "Vật lý khó nhưng thú vị."
+     },
+     {
+      "en": "He wants to study physics at university.",
+      "vi": "Anh ấy muốn học vật lý ở đại học."
+     },
+     {
+      "en": "Our physics teacher showed us how a magnet works.",
+      "vi": "Thầy vật lý chỉ cho chúng tôi cách nam châm hoạt động."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "physical"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "physicist"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "physics exam",
+    "vi": "bài thi vật lý"
+   },
+   {
+    "en": "physics teacher",
+    "vi": "giáo viên vật lý"
+   },
+   {
+    "en": "laws of physics",
+    "vi": "các định luật vật lý"
+   }
+  ],
+  "usage_notes": [
+   "Physics có “s” nhưng là danh từ số ít: Physics is hard (không dùng are).",
+   "Nhà vật lý là physicist; physician là bác sĩ."
+  ],
+  "confusables": [
+   {
+    "word": "physician",
+    "note": "bác sĩ."
+   },
+   {
+    "word": "physical",
+    "note": "thuộc về cơ thể; thuộc vật lý."
+   }
+  ],
+  "related": [
+   "chemistry",
+   "biology",
+   "science",
+   "maths"
+  ]
+ },
+ "physical-education": {
+  "ipa": {
+   "uk": "/ˌfɪzɪkl edʒuˈkeɪʃn/",
+   "us": "/ˌfɪzɪkl edʒuˈkeɪʃn/"
+  },
+  "syllables": "phys·i·cal ed·u·ca·tion",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở “ca” của education: e-dzu-KÂY-shần.",
+   "Thường viết tắt PE, đọc /ˌpiː ˈiː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môn thể dục",
+    "definition": "Môn học về vận động, thể thao trong trường.",
+    "examples": [
+     {
+      "en": "We have physical education twice a week.",
+      "vi": "Chúng tôi học thể dục hai buổi một tuần."
+     },
+     {
+      "en": "Don't forget your trainers for PE.",
+      "vi": "Đừng quên giày thể thao cho giờ thể dục nhé."
+     },
+     {
+      "en": "In PE today, we played football.",
+      "vi": "Giờ thể dục hôm nay chúng tôi đá bóng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "PE"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "PE lesson",
+    "vi": "giờ thể dục"
+   },
+   {
+    "en": "PE teacher",
+    "vi": "giáo viên thể dục"
+   },
+   {
+    "en": "PE kit",
+    "vi": "đồ thể dục"
+   }
+  ],
+  "usage_notes": [
+   "Văn nói gần như luôn dùng PE.",
+   "Bài thể dục buổi sáng là morning exercises, không phải PE."
+  ],
+  "confusables": [
+   {
+    "word": "exercise",
+    "note": "bài tập; vận động."
+   }
+  ],
+  "synonyms": [
+   "PE"
+  ],
+  "related": [
+   "sport",
+   "exercise",
+   "sports day"
+  ]
+ },
+ "paragraph": {
+  "ipa": {
+   "uk": "/ˈpærəɡrɑːf/",
+   "us": "/ˈpærəɡræf/"
+  },
+  "syllables": "par·a·graph",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: PA-rơ-graf.",
+   "“ph” cuối đọc /f/; Anh /ɑː/ dài, Mỹ /æ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đoạn văn",
+    "definition": "Một phần của bài viết, bắt đầu bằng dòng mới, nói về một ý.",
+    "examples": [
+     {
+      "en": "Write a paragraph about your family.",
+      "vi": "Viết một đoạn văn về gia đình em."
+     },
+     {
+      "en": "Read the second paragraph again.",
+      "vi": "Đọc lại đoạn thứ hai."
+     },
+     {
+      "en": "Each paragraph should have one main idea.",
+      "vi": "Mỗi đoạn văn nên có một ý chính."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "paragraphs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "write a paragraph",
+    "vi": "viết một đoạn văn"
+   },
+   {
+    "en": "the first paragraph",
+    "vi": "đoạn đầu"
+   },
+   {
+    "en": "opening paragraph",
+    "vi": "đoạn mở bài"
+   },
+   {
+    "en": "a short paragraph",
+    "vi": "đoạn văn ngắn"
+   }
+  ],
+  "usage_notes": [
+   "Dùng in: in the first paragraph.",
+   "Câu chủ đề của đoạn là topic sentence."
+  ],
+  "related": [
+   "sentence",
+   "essay",
+   "text",
+   "topic sentence"
+  ]
+ },
+ "presentation": {
+  "ipa": {
+   "uk": "/ˌpreznˈteɪʃn/",
+   "us": "/ˌpriːzenˈteɪʃn/"
+  },
+  "syllables": "pres·en·ta·tion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm chính ở “ta”: pre-zần-TÂY-shần.",
+   "Chữ “s” đọc /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bài thuyết trình",
+    "definition": "Việc trình bày một chủ đề trước người nghe, thường kèm slide.",
+    "examples": [
+     {
+      "en": "I have to give a presentation in English tomorrow.",
+      "vi": "Mai tôi phải thuyết trình bằng tiếng Anh."
+     },
+     {
+      "en": "Her presentation was clear and interesting.",
+      "vi": "Bài thuyết trình của cô ấy rõ ràng và thú vị."
+     },
+     {
+      "en": "Our group is preparing a presentation about Ha Long Bay.",
+      "vi": "Nhóm chúng tôi đang chuẩn bị bài thuyết trình về vịnh Hạ Long."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự trao tặng; cách trình bày",
+    "definition": "Việc trao giải thưởng; hoặc cách bày biện, trình bày một thứ.",
+    "examples": [
+     {
+      "en": "The prize presentation is at 3 p.m.",
+      "vi": "Lễ trao giải lúc 3 giờ chiều."
+     },
+     {
+      "en": "Good food needs good presentation.",
+      "vi": "Món ăn ngon cần cách bày trí đẹp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "presentations"
+   },
+   {
+    "label": "Động từ",
+    "form": "present"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "give a presentation",
+    "vi": "thuyết trình"
+   },
+   {
+    "en": "make a presentation",
+    "vi": "thuyết trình"
+   },
+   {
+    "en": "PowerPoint presentation",
+    "vi": "bài thuyết trình PowerPoint"
+   },
+   {
+    "en": "presentation skills",
+    "vi": "kỹ năng thuyết trình"
+   }
+  ],
+  "usage_notes": [
+   "Dùng give hoặc make a presentation, không dùng do a presentation trong văn trang trọng (văn nói vẫn gặp)."
+  ],
+  "related": [
+   "present",
+   "slide",
+   "projector",
+   "speech"
+  ]
+ },
+ "prince": {
+  "ipa": {
+   "uk": "/prɪns/",
+   "us": "/prɪns/"
+  },
+  "syllables": "prince",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn; kết thúc /ns/: PRINS.",
+   "Khác “prints” và “princess” /ˌprɪnˈses/ (Anh)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hoàng tử",
+    "definition": "Con trai của vua hoặc nữ hoàng; người nam trong hoàng tộc.",
+    "examples": [
+     {
+      "en": "The prince fell in love with Cinderella.",
+      "vi": "Hoàng tử phải lòng cô bé Lọ Lem."
+     },
+     {
+      "en": "Prince William is the son of King Charles.",
+      "vi": "Hoàng tử William là con của vua Charles."
+     },
+     {
+      "en": "The little girl dreams of meeting a prince.",
+      "vi": "Cô bé mơ gặp một hoàng tử."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ông hoàng, thân vương",
+    "definition": "Người cai trị một xứ nhỏ, hoặc người giỏi nhất trong một lĩnh vực.",
+    "examples": [
+     {
+      "en": "He is called the prince of pop music.",
+      "vi": "Anh ấy được gọi là ông hoàng nhạc pop."
+     },
+     {
+      "en": "Monaco is ruled by a prince.",
+      "vi": "Monaco do một vị thân vương cai trị."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "princes"
+   },
+   {
+    "label": "Giống cái",
+    "form": "princess"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "crown prince",
+    "vi": "thái tử"
+   },
+   {
+    "en": "Prince Charming",
+    "vi": "hoàng tử bạch mã"
+   },
+   {
+    "en": "a handsome prince",
+    "vi": "hoàng tử đẹp trai"
+   },
+   {
+    "en": "the little prince",
+    "vi": "hoàng tử bé"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa khi đi với tên: Prince Harry.",
+   "Hoàng tử bạch mã trong mơ là Prince Charming."
+  ],
+  "confusables": [
+   {
+    "word": "princess",
+    "note": "công chúa."
+   },
+   {
+    "word": "king",
+    "note": "vua."
+   }
+  ],
+  "related": [
+   "princess",
+   "king",
+   "queen",
+   "castle",
+   "palace"
+  ]
+ },
+ "palace": {
+  "ipa": {
+   "uk": "/ˈpæləs/",
+   "us": "/ˈpæləs/"
+  },
+  "syllables": "pal·ace",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: PA-lớs; âm cuối /əs/ rất nhẹ.",
+   "Không đọc “pa-lây”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cung điện",
+    "definition": "Tòa nhà lớn, sang trọng nơi vua, hoàng hậu hoặc tổng thống sống.",
+    "examples": [
+     {
+      "en": "Buckingham Palace is in London.",
+      "vi": "Cung điện Buckingham ở London."
+     },
+     {
+      "en": "The emperor lived in a palace in Hue.",
+      "vi": "Hoàng đế sống trong cung điện ở Huế."
+     },
+     {
+      "en": "The palace has hundreds of rooms.",
+      "vi": "Cung điện có hàng trăm phòng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cung (tòa nhà lớn công cộng)",
+    "definition": "Tên gọi một số tòa nhà lớn dùng cho văn hóa, thể thao.",
+    "examples": [
+     {
+      "en": "The concert is at the Youth Culture Palace.",
+      "vi": "Buổi hòa nhạc diễn ra ở Cung Văn hóa Thanh niên."
+     },
+     {
+      "en": "We visited the Children's Palace.",
+      "vi": "Chúng tôi đến Cung Thiếu nhi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "palaces"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "royal palace",
+    "vi": "hoàng cung"
+   },
+   {
+    "en": "Presidential Palace",
+    "vi": "Phủ Chủ tịch, Dinh Tổng thống"
+   },
+   {
+    "en": "Independence Palace",
+    "vi": "Dinh Độc Lập"
+   },
+   {
+    "en": "palace gate",
+    "vi": "cổng cung điện"
+   }
+  ],
+  "usage_notes": [
+   "Dinh Độc Lập là Independence Palace.",
+   "Palace không có tường thành phòng thủ như castle."
+  ],
+  "confusables": [
+   {
+    "word": "castle",
+    "note": "lâu đài, pháo đài."
+   }
+  ],
+  "related": [
+   "king",
+   "queen",
+   "castle",
+   "throne"
+  ]
+ },
+ "phoenix": {
+  "ipa": {
+   "uk": "/ˈfiːnɪks/",
+   "us": "/ˈfiːnɪks/"
+  },
+  "syllables": "phoe·nix",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“ph” đọc /f/, “oe” đọc /iː/: FII-niks.",
+   "Âm cuối /ks/ rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phượng hoàng",
+    "definition": "Loài chim huyền thoại tự thiêu rồi tái sinh từ tro tàn; trong văn hóa Á Đông là biểu tượng cao quý.",
+    "examples": [
+     {
+      "en": "The phoenix rose from the ashes.",
+      "vi": "Phượng hoàng tái sinh từ đống tro tàn."
+     },
+     {
+      "en": "Dragons and phoenixes are painted on the temple roof.",
+      "vi": "Rồng và phượng được vẽ trên mái đình."
+     },
+     {
+      "en": "The phoenix is a symbol of the queen in Vietnam.",
+      "vi": "Ở Việt Nam, phượng hoàng là biểu tượng của hoàng hậu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "phoenixes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rise like a phoenix",
+    "vi": "vực dậy như phượng hoàng",
+    "example": "The team rose like a phoenix after losing."
+   },
+   {
+    "en": "dragon and phoenix",
+    "vi": "long phụng"
+   },
+   {
+    "en": "rise from the ashes",
+    "vi": "tái sinh từ tro tàn"
+   }
+  ],
+  "usage_notes": [
+   "Hoa phượng (phượng vĩ) là flame tree hoặc royal poinciana, không phải phoenix."
+  ],
+  "confusables": [
+   {
+    "word": "flame tree",
+    "note": "cây phượng vĩ."
+   }
+  ],
+  "related": [
+   "dragon",
+   "unicorn",
+   "bird",
+   "legend"
+  ]
+ },
+ "pirate": {
+  "ipa": {
+   "uk": "/ˈpaɪrət/",
+   "us": "/ˈpaɪrət/"
+  },
+  "syllables": "pi·rate",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: PAI-rət; chữ “i” đọc /aɪ/ “ai”.",
+   "Âm cuối /rət/ đọc nhẹ, không đọc “rết”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cướp biển, hải tặc",
+    "definition": "Kẻ đi tàu để tấn công và cướp tàu khác trên biển.",
+    "examples": [
+     {
+      "en": "The pirates buried their treasure on an island.",
+      "vi": "Bọn cướp biển chôn kho báu trên một hòn đảo."
+     },
+     {
+      "en": "My son wants to be a pirate for Halloween.",
+      "vi": "Con trai tôi muốn hóa trang thành cướp biển dịp Halloween."
+     },
+     {
+      "en": "Pirates attacked the cargo ship.",
+      "vi": "Hải tặc tấn công con tàu chở hàng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "sao chép lậu, vi phạm bản quyền",
+    "definition": "Sao chép và phân phối phim, nhạc, phần mềm mà không được phép.",
+    "examples": [
+     {
+      "en": "It's illegal to pirate films.",
+      "vi": "Sao chép lậu phim là phạm pháp."
+     },
+     {
+      "en": "He downloaded a pirated copy of the game.",
+      "vi": "Anh ấy tải bản lậu của trò chơi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lậu (bản sao trái phép)",
+    "definition": "Được sao chép trái phép, không có bản quyền.",
+    "examples": [
+     {
+      "en": "Don't buy pirate DVDs.",
+      "vi": "Đừng mua đĩa DVD lậu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pirates"
+   },
+   {
+    "label": "Danh từ",
+    "form": "piracy",
+    "ipa": "/ˈpaɪrəsi/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "pirated"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pirate ship",
+    "vi": "tàu cướp biển",
+    "example": "The kids played on a pirate ship."
+   },
+   {
+    "en": "pirate captain",
+    "vi": "thuyền trưởng cướp biển"
+   },
+   {
+    "en": "pirated software",
+    "vi": "phần mềm lậu",
+    "example": "Pirated software can contain viruses."
+   },
+   {
+    "en": "pirate copy",
+    "vi": "bản sao lậu"
+   }
+  ],
+  "usage_notes": [
+   "Hành vi vi phạm bản quyền gọi là “piracy”: software piracy, online piracy.",
+   "“Phim lậu” thường nói “pirated movies”."
+  ],
+  "confusables": [
+   {
+    "word": "private",
+    "note": "riêng tư; chính tả gần giống."
+   },
+   {
+    "word": "parrot",
+    "note": "con vẹt, thường xuất hiện cùng cướp biển trong truyện."
+   }
+  ],
+  "related": [
+   "treasure",
+   "ship",
+   "island",
+   "piracy",
+   "captain"
+  ]
+ },
+ "potion": {
+  "ipa": {
+   "uk": "/ˈpəʊʃn/",
+   "us": "/ˈpoʊʃn/"
+  },
+  "syllables": "po·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /ˈpəʊʃn/: “PÂU-sần”; đuôi “-tion” là /ʃn/.",
+   "Nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuốc thần, thuốc phép",
+    "definition": "Thứ nước có phép thuật hoặc thuốc nước có tác dụng đặc biệt.",
+    "examples": [
+     {
+      "en": "The witch made a potion in her pot.",
+      "vi": "Mụ phù thủy nấu thuốc phép trong nồi."
+     },
+     {
+      "en": "He drank the potion and fell asleep.",
+      "vi": "Anh ta uống thuốc thần rồi ngủ thiếp đi."
+     },
+     {
+      "en": "She mixed a love potion for the prince.",
+      "vi": "Cô ấy pha bùa yêu cho hoàng tử."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "potions"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "magic potion",
+    "vi": "thuốc thần"
+   },
+   {
+    "en": "love potion",
+    "vi": "bùa yêu, thuốc tình"
+   },
+   {
+    "en": "make a potion",
+    "vi": "pha chế thuốc phép"
+   },
+   {
+    "en": "drink a potion",
+    "vi": "uống thuốc thần"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng trong truyện cổ tích và trò chơi; thuốc thật thì dùng “medicine”."
+  ],
+  "confusables": [
+   {
+    "word": "portion",
+    "note": "phần, suất ăn; đọc /ˈpɔːʃn/."
+   },
+   {
+    "word": "lotion",
+    "note": "kem dưỡng da dạng lỏng."
+   }
+  ],
+  "related": [
+   "witch",
+   "magic",
+   "spell",
+   "cauldron"
+  ]
+ },
+ "poisoned-apple": {
+  "ipa": {
+   "uk": "/ˌpɔɪzənd ˈæpl/",
+   "us": "/ˌpɔɪzənd ˈæpl/"
+  },
+  "syllables": "poi·soned ap·ple",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“poisoned” đọc /ˈpɔɪzənd/ “POI-zənd”, “s” là /z/.",
+   "“apple” /ˈæpl/ với /æ/ mở rộng miệng, cuối /pl/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả táo độc",
+    "definition": "Quả táo có tẩm thuốc độc, nổi tiếng trong truyện Bạch Tuyết.",
+    "examples": [
+     {
+      "en": "Snow White ate the poisoned apple and fell asleep.",
+      "vi": "Bạch Tuyết ăn quả táo độc rồi ngủ mê."
+     },
+     {
+      "en": "The evil queen gave her a poisoned apple.",
+      "vi": "Mụ hoàng hậu độc ác đưa cho cô quả táo độc."
+     },
+     {
+      "en": "The poisoned apple looked red and delicious.",
+      "vi": "Quả táo độc trông đỏ mọng và ngon lành."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "món quà/lời đề nghị có bẫy (nghĩa bóng)",
+    "definition": "Thứ trông hấp dẫn nhưng mang lại rắc rối.",
+    "examples": [
+     {
+      "en": "That cheap loan was a poisoned apple.",
+      "vi": "Khoản vay rẻ đó là một cái bẫy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "poisoned apples"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bite the poisoned apple",
+    "vi": "cắn quả táo độc"
+   },
+   {
+    "en": "poisoned chalice",
+    "vi": "chén rượu độc: việc nhìn có vẻ tốt nhưng đầy rắc rối"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa bóng “thứ đẹp đẽ có bẫy” tiếng Anh hay dùng “poisoned chalice” hơn."
+  ],
+  "related": [
+   "poison",
+   "apple",
+   "snow white",
+   "magic-mirror",
+   "witch"
+  ]
+ },
+ "pr": {
+  "ipa": {
+   "uk": "/ˌpiː ˈɑː/",
+   "us": "/ˌpiː ˈɑːr/"
+  },
+  "syllables": "P·R",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc “pi – a”: /ˌpiː ˈɑː/, nhấn chữ R.",
+   "Giọng Mỹ có /r/ cuối rõ: /ˌpiː ˈɑːr/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "quan hệ công chúng (PR)",
+    "definition": "Viết tắt của Public Relations: hoạt động xây dựng hình ảnh tốt cho công ty hoặc cá nhân.",
+    "examples": [
+     {
+      "en": "She works in PR for a fashion brand.",
+      "vi": "Cô ấy làm PR cho một thương hiệu thời trang."
+     },
+     {
+      "en": "The concert was good PR for the city.",
+      "vi": "Buổi hòa nhạc là cách quảng bá tốt cho thành phố."
+     },
+     {
+      "en": "The company hired a PR agency.",
+      "vi": "Công ty thuê một công ty truyền thông."
+     }
+    ]
+   },
+   {
+    "pos": "abbreviation",
+    "vi": "kỷ lục cá nhân (PR)",
+    "definition": "Viết tắt của personal record (hay personal best) trong thể thao.",
+    "examples": [
+     {
+      "en": "I set a new PR in the 5 km run.",
+      "vi": "Tôi lập kỷ lục cá nhân mới ở cự ly 5 km."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Public Relations"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "PR campaign",
+    "vi": "chiến dịch PR"
+   },
+   {
+    "en": "PR agency",
+    "vi": "công ty quan hệ công chúng"
+   },
+   {
+    "en": "good PR",
+    "vi": "hình ảnh tốt, quảng bá tốt"
+   },
+   {
+    "en": "bad PR",
+    "vi": "tiếng xấu"
+   },
+   {
+    "en": "PR manager",
+    "vi": "trưởng phòng PR"
+   }
+  ],
+  "usage_notes": [
+   "Người Việt hay dùng “PR” như động từ (“PR sản phẩm”); tiếng Anh thì nói “promote”.",
+   "PR không giống quảng cáo trả tiền (advertising)."
+  ],
+  "confusables": [
+   {
+    "word": "advertising",
+    "note": "quảng cáo trả tiền."
+   },
+   {
+    "word": "marketing",
+    "note": "tiếp thị, rộng hơn PR."
+   }
+  ],
+  "synonyms": [
+   "public relations",
+   "publicity"
+  ],
+  "related": [
+   "marketing",
+   "advertising",
+   "media",
+   "brand"
+  ]
+ },
+ "pm": {
+  "ipa": {
+   "uk": "/ˌpiː ˈem/",
+   "us": "/ˌpiː ˈem/"
+  },
+  "syllables": "P·M",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “pi – em” /ˌpiː ˈem/.",
+   "Chữ P bật hơi mạnh, không đọc “bi”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "giờ chiều, tối (p.m.)",
+    "definition": "Viết tắt của post meridiem (tiếng Latin): dùng sau giờ, từ trưa đến nửa đêm.",
+    "examples": [
+     {
+      "en": "The meeting starts at 2 p.m.",
+      "vi": "Cuộc họp bắt đầu lúc 2 giờ chiều."
+     },
+     {
+      "en": "The restaurant closes at 10 pm.",
+      "vi": "Nhà hàng đóng cửa lúc 10 giờ tối."
+     },
+     {
+      "en": "I finish work at 5:30 p.m.",
+      "vi": "Tôi tan làm lúc 5 giờ 30 chiều."
+     }
+    ]
+   },
+   {
+    "pos": "abbreviation",
+    "vi": "thủ tướng (PM)",
+    "definition": "Viết tắt của Prime Minister.",
+    "examples": [
+     {
+      "en": "The PM visited Da Nang yesterday.",
+      "vi": "Thủ tướng đã đến thăm Đà Nẵng hôm qua."
+     }
+    ]
+   },
+   {
+    "pos": "abbreviation",
+    "vi": "quản lý dự án; tin nhắn riêng (PM)",
+    "definition": "Viết tắt của project manager; hoặc private message (nhắn riêng).",
+    "examples": [
+     {
+      "en": "Our PM sends a weekly update.",
+      "vi": "Quản lý dự án gửi cập nhật mỗi tuần."
+     },
+     {
+      "en": "PM me for the price.",
+      "vi": "Nhắn riêng cho tôi để biết giá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Cách viết khác",
+    "form": "p.m. / PM / pm"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "3 p.m.",
+    "vi": "3 giờ chiều"
+   },
+   {
+    "en": "12 p.m.",
+    "vi": "12 giờ trưa"
+   },
+   {
+    "en": "PM me",
+    "vi": "nhắn riêng cho tôi"
+   }
+  ],
+  "usage_notes": [
+   "Không nói “3 p.m. in the afternoon”: thừa ý.",
+   "“PM me” (nhắn riêng) giống “inbox” mà người Việt hay dùng; tiếng Anh dùng “DM me” hoặc “message me”."
+  ],
+  "confusables": [
+   {
+    "word": "am",
+    "note": "giờ sáng, trước 12 giờ trưa."
+   }
+  ],
+  "related": [
+   "am",
+   "afternoon",
+   "evening",
+   "dm"
+  ]
+ },
+ "pdf": {
+  "ipa": {
+   "uk": "/ˌpiː ˌdiː ˈef/",
+   "us": "/ˌpiː ˌdiː ˈef/"
+  },
+  "syllables": "P·D·F",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “pi – đi – ép” /ˌpiː diː ˈef/.",
+   "Chữ F cuối đọc /ef/, không đọc “phờ”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "tệp PDF, định dạng tài liệu di động (PDF)",
+    "definition": "Viết tắt của portable document format: định dạng tệp giữ nguyên bố cục khi mở trên mọi thiết bị.",
+    "examples": [
+     {
+      "en": "Please send the contract as a PDF.",
+      "vi": "Vui lòng gửi hợp đồng dưới dạng PDF."
+     },
+     {
+      "en": "I saved the file as a PDF.",
+      "vi": "Tôi đã lưu tệp thành PDF."
+     },
+     {
+      "en": "You can download the PDF from our website.",
+      "vi": "Bạn có thể tải tệp PDF từ trang web của chúng tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Portable Document Format"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "PDFs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "PDF file",
+    "vi": "tệp PDF"
+   },
+   {
+    "en": "save as PDF",
+    "vi": "lưu dưới dạng PDF"
+   },
+   {
+    "en": "convert to PDF",
+    "vi": "chuyển sang PDF"
+   },
+   {
+    "en": "open a PDF",
+    "vi": "mở tệp PDF"
+   }
+  ],
+  "usage_notes": [
+   "Viết “a PDF” vì P đọc /piː/.",
+   "Hay dùng như danh từ đếm được: two PDFs."
+  ],
+  "related": [
+   "file",
+   "document",
+   "download",
+   "email"
+  ]
+ },
+ "pic": {
+  "ipa": {
+   "uk": "/pɪk/",
+   "us": "/pɪk/"
+  },
+  "syllables": "pic",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“pic” (ảnh) đọc /pɪk/ như “pích”; PIC (người phụ trách) đọc từng chữ /ˌpiː aɪ ˈsiː/.",
+   "Âm /p/ đầu bật hơi mạnh."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ảnh, bức ảnh (khẩu ngữ)",
+    "definition": "Cách nói tắt thân mật của “picture”.",
+    "examples": [
+     {
+      "en": "Send me the pics from the trip!",
+      "vi": "Gửi mình ảnh chuyến đi nhé!"
+     },
+     {
+      "en": "Nice pic! Where was it taken?",
+      "vi": "Ảnh đẹp đấy! Chụp ở đâu vậy?"
+     },
+     {
+      "en": "She posted a pic of her pho on Instagram.",
+      "vi": "Cô ấy đăng ảnh bát phở lên Instagram."
+     }
+    ]
+   },
+   {
+    "pos": "abbreviation",
+    "vi": "người phụ trách (PIC)",
+    "definition": "Viết tắt của person in charge: người chịu trách nhiệm chính cho một việc (đọc từng chữ).",
+    "examples": [
+     {
+      "en": "Who is the PIC for this project?",
+      "vi": "Ai là người phụ trách dự án này?"
+     },
+     {
+      "en": "Please contact the PIC if you have questions.",
+      "vi": "Có thắc mắc xin liên hệ người phụ trách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pics"
+   },
+   {
+    "label": "Dạng đầy đủ",
+    "form": "picture / person in charge"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "post a pic",
+    "vi": "đăng ảnh"
+   },
+   {
+    "en": "profile pic",
+    "vi": "ảnh đại diện"
+   },
+   {
+    "en": "take a pic",
+    "vi": "chụp ảnh"
+   },
+   {
+    "en": "the PIC of the project",
+    "vi": "người phụ trách dự án"
+   }
+  ],
+  "usage_notes": [
+   "“pic” chỉ dùng trong văn nói, tin nhắn; văn viết dùng “photo” hoặc “picture”.",
+   "PIC (người phụ trách) phổ biến trong công ty ở châu Á; người bản xứ hay nói “the person in charge” hoặc “owner”."
+  ],
+  "synonyms": [
+   "photo",
+   "picture"
+  ],
+  "related": [
+   "photo",
+   "picture",
+   "selfie",
+   "manager"
+  ]
+ },
+ "po": {
+  "ipa": {
+   "uk": "/ˌpiː ˈəʊ/",
+   "us": "/ˌpiː ˈoʊ/"
+  },
+  "syllables": "P·O",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “pi – âu” /ˌpiː ˈəʊ/.",
+   "Giọng Mỹ: /ˌpiː ˈoʊ/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "đơn đặt hàng (PO)",
+    "definition": "Viết tắt của purchase order: văn bản bên mua gửi bên bán để chính thức đặt hàng.",
+    "examples": [
+     {
+      "en": "Please send us the PO before delivery.",
+      "vi": "Vui lòng gửi đơn đặt hàng trước khi giao."
+     },
+     {
+      "en": "The PO number is on the invoice.",
+      "vi": "Số PO có trên hóa đơn."
+     },
+     {
+      "en": "We received a large PO from Japan.",
+      "vi": "Chúng tôi nhận được đơn hàng lớn từ Nhật."
+     }
+    ]
+   },
+   {
+    "pos": "abbreviation",
+    "vi": "bưu điện; hòm thư (PO)",
+    "definition": "Viết tắt của post office; thường gặp trong “PO Box” (hòm thư bưu điện).",
+    "examples": [
+     {
+      "en": "Send it to PO Box 123.",
+      "vi": "Gửi đến hòm thư số 123."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "purchase order / post office"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "POs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "issue a PO",
+    "vi": "phát hành đơn đặt hàng"
+   },
+   {
+    "en": "PO number",
+    "vi": "số PO"
+   },
+   {
+    "en": "PO Box",
+    "vi": "hòm thư bưu điện"
+   }
+  ],
+  "usage_notes": [
+   "Quy trình thường gặp: báo giá (quotation) → đơn đặt hàng (PO) → hóa đơn (invoice)."
+  ],
+  "related": [
+   "order",
+   "invoice",
+   "supplier",
+   "quotation"
+  ]
+ },
+ "pos": {
+  "ipa": {
+   "uk": "/ˌpiː ˌəʊ ˈes/",
+   "us": "/ˌpiː ˌoʊ ˈes/"
+  },
+  "syllables": "P·O·S",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “pi – âu – ét” /ˌpiː əʊ ˈes/, không đọc như từ “pót”.",
+   "Giọng Mỹ: /ˌpiː oʊ ˈes/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "máy tính tiền, điểm bán hàng (POS)",
+    "definition": "Viết tắt của point of sale: nơi và thiết bị thanh toán khi bán hàng, như máy quẹt thẻ.",
+    "examples": [
+     {
+      "en": "Pay by card at the POS machine.",
+      "vi": "Thanh toán bằng thẻ ở máy POS."
+     },
+     {
+      "en": "The café uses a POS system on a tablet.",
+      "vi": "Quán cà phê dùng phần mềm bán hàng trên máy tính bảng."
+     },
+     {
+      "en": "The POS is down, so we only take cash.",
+      "vi": "Máy tính tiền bị lỗi nên chúng tôi chỉ nhận tiền mặt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "point of sale"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "POS machine",
+    "vi": "máy POS, máy quẹt thẻ"
+   },
+   {
+    "en": "POS system",
+    "vi": "hệ thống bán hàng"
+   },
+   {
+    "en": "POS terminal",
+    "vi": "thiết bị POS"
+   }
+  ],
+  "usage_notes": [
+   "Máy quẹt thẻ còn gọi là “card machine” hoặc “card reader”."
+  ],
+  "synonyms": [
+   "card machine",
+   "checkout"
+  ],
+  "related": [
+   "payment",
+   "card",
+   "cashier",
+   "receipt"
+  ]
+ },
+ "ps": {
+  "ipa": {
+   "uk": "/ˌpiː ˈes/",
+   "us": "/ˌpiː ˈes/"
+  },
+  "syllables": "P·S",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “pi – ét” /ˌpiː ˈes/.",
+   "Chữ P bật hơi mạnh."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "tái bút (P.S.)",
+    "definition": "Viết tắt của postscript: lời viết thêm ở cuối thư sau chữ ký.",
+    "examples": [
+     {
+      "en": "P.S. Don't forget to call Grandma.",
+      "vi": "T.B. Đừng quên gọi điện cho bà nhé."
+     },
+     {
+      "en": "She added a PS at the end of the letter.",
+      "vi": "Cô ấy viết thêm một dòng tái bút cuối thư."
+     },
+     {
+      "en": "P.S. I miss you.",
+      "vi": "Tái bút: Anh nhớ em."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "postscript"
+   },
+   {
+    "label": "Cách viết khác",
+    "form": "P.S. / PS"
+   },
+   {
+    "label": "Tái bút lần hai",
+    "form": "P.P.S."
+   }
+  ],
+  "collocations": [
+   {
+    "en": "add a PS",
+    "vi": "viết thêm tái bút"
+   },
+   {
+    "en": "P.P.S.",
+    "vi": "tái bút lần hai"
+   }
+  ],
+  "usage_notes": [
+   "Viết ở cuối thư hoặc email, sau chữ ký; Anh hay viết PS, Mỹ hay viết P.S.",
+   "Viết “a PS” vì P đọc /piː/."
+  ],
+  "related": [
+   "letter",
+   "email",
+   "signature",
+   "btw"
+  ]
+ },
+ "pin": {
+  "ipa": {
+   "uk": "/pɪn/",
+   "us": "/pɪn/"
+  },
+  "syllables": "pin",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /pɪn/ ngắn, âm /p/ bật hơi: “pin”; khác “pen” /pen/.",
+   "Mã PIN đọc như một từ /pɪn/, không đọc từng chữ."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "mã PIN, mã số cá nhân (PIN)",
+    "definition": "Viết tắt của personal identification number: dãy số bí mật dùng khi rút tiền, mở khóa thẻ.",
+    "examples": [
+     {
+      "en": "Enter your PIN and press OK.",
+      "vi": "Nhập mã PIN rồi bấm OK."
+     },
+     {
+      "en": "Never tell anyone your PIN.",
+      "vi": "Đừng bao giờ cho ai biết mã PIN."
+     },
+     {
+      "en": "I forgot my PIN at the ATM.",
+      "vi": "Tôi quên mã PIN ở cây ATM."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đinh ghim, kim băng, huy hiệu cài",
+    "definition": "Que kim loại nhỏ có đầu nhọn để ghim; cũng là huy hiệu cài áo.",
+    "examples": [
+     {
+      "en": "She fixed the dress with a pin.",
+      "vi": "Cô ấy cố định chiếc váy bằng một cái ghim."
+     },
+     {
+      "en": "He wears a flag pin on his jacket.",
+      "vi": "Anh ấy cài huy hiệu lá cờ trên áo khoác."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "ghim, đính; ghim lên đầu",
+    "definition": "Gắn bằng ghim; hoặc ghim tin nhắn, bài đăng lên đầu.",
+    "pattern": "pin something to/on something",
+    "examples": [
+     {
+      "en": "Pin the notice on the board.",
+      "vi": "Ghim thông báo lên bảng."
+     },
+     {
+      "en": "I pinned the message in our group chat.",
+      "vi": "Tôi ghim tin nhắn trong nhóm chat."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pins"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "pinned"
+   },
+   {
+    "label": "V-ing",
+    "form": "pinning"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "PIN code",
+    "vi": "mã PIN"
+   },
+   {
+    "en": "enter your PIN",
+    "vi": "nhập mã PIN"
+   },
+   {
+    "en": "safety pin",
+    "vi": "kim băng"
+   },
+   {
+    "en": "pin a post",
+    "vi": "ghim bài đăng"
+   },
+   {
+    "en": "pin your hopes on",
+    "vi": "đặt hy vọng vào"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "pins and needles",
+    "vi": "cảm giác tê rần, kiến bò",
+    "example": "I've got pins and needles in my foot."
+   }
+  ],
+  "usage_notes": [
+   "“PIN number” bị coi là thừa (N đã là number) nhưng rất phổ biến.",
+   "“pin” trong tiếng Việt (cục pin) tiếng Anh là “battery”, không phải “pin”."
+  ],
+  "confusables": [
+   {
+    "word": "battery",
+    "note": "cục pin; người Việt hay nhầm với “pin”."
+   },
+   {
+    "word": "pen",
+    "note": "cây bút; /pen/."
+   }
+  ],
+  "related": [
+   "password",
+   "otp",
+   "atm",
+   "card",
+   "badge"
+  ]
+ },
+ "pottery-village": {
+  "ipa": {
+   "uk": "/ˈpɒtəri ˌvɪlɪdʒ/",
+   "us": "/ˈpɑːtəri ˌvɪlɪdʒ/"
+  },
+  "syllables": "pot·ter·y vil·lage",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“pottery” nhấn âm đầu: POT-ter-y; giọng Mỹ “tt” đọc gần /d/.",
+   "“village” /ˈvɪlɪdʒ/: kết thúc /dʒ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "làng gốm",
+    "definition": "Làng có nghề làm đồ gốm truyền thống.",
+    "examples": [
+     {
+      "en": "Bat Trang pottery village is near Hanoi.",
+      "vi": "Làng gốm Bát Tràng ở gần Hà Nội."
+     },
+     {
+      "en": "We made our own bowls at the pottery village.",
+      "vi": "Chúng tôi tự làm bát ở làng gốm."
+     },
+     {
+      "en": "Thanh Ha pottery village is close to Hoi An.",
+      "vi": "Làng gốm Thanh Hà ở gần Hội An."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pottery villages"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pottery wheel",
+    "vi": "bàn xoay làm gốm"
+   },
+   {
+    "en": "make pottery",
+    "vi": "làm gốm"
+   },
+   {
+    "en": "ceramic",
+    "vi": "gốm sứ"
+   },
+   {
+    "en": "kiln",
+    "vi": "lò nung"
+   }
+  ],
+  "usage_notes": [
+   "“pottery” vừa là đồ gốm vừa là nghề làm gốm, không đếm được.",
+   "Thợ gốm là “potter”."
+  ],
+  "related": [
+   "pottery",
+   "craft-village",
+   "clay",
+   "ceramic",
+   "potter"
+  ]
+ },
+ "phong-nha-cave": {
+  "ipa": {
+   "uk": "/ˌfɒŋ ˈnjɑː keɪv/"
+  },
+  "syllables": "Phong Nha Cave",
+  "level": "B2",
+  "pronunciation_tips": [
+   "IPA chỉ là ước lượng; người nước ngoài thường đọc “Phong Nha” gần “phong nha”. Bạn cứ đọc theo tiếng Việt.",
+   "“cave” /keɪv/: kết thúc /v/ rung, không đọc “kêu”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "động Phong Nha",
+    "definition": "Hang động nổi tiếng trong Vườn quốc gia Phong Nha – Kẻ Bàng, có sông ngầm và thạch nhũ đẹp.",
+    "examples": [
+     {
+      "en": "We went into Phong Nha Cave by boat.",
+      "vi": "Chúng tôi vào động Phong Nha bằng thuyền."
+     },
+     {
+      "en": "Phong Nha Cave has an underground river.",
+      "vi": "Động Phong Nha có một dòng sông ngầm."
+     },
+     {
+      "en": "The rocks in Phong Nha Cave have amazing shapes.",
+      "vi": "Thạch nhũ trong động Phong Nha có hình thù kỳ lạ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Phong Nha-Ke Bang National Park",
+    "vi": "Vườn quốc gia Phong Nha – Kẻ Bàng"
+   },
+   {
+    "en": "underground river",
+    "vi": "sông ngầm"
+   },
+   {
+    "en": "stalactites",
+    "vi": "thạch nhũ"
+   },
+   {
+    "en": "Son Doong Cave",
+    "vi": "hang Sơn Đoòng"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa cả cụm vì là tên riêng.",
+   "Hang (lớn) thường gọi “cave”; “grotto” là hang nhỏ, cảnh đẹp."
+  ],
+  "synonyms": [
+   "Phong Nha Grotto"
+  ],
+  "related": [
+   "cave",
+   "trang-an",
+   "heritage-site",
+   "national park"
+  ]
+ },
+ "proverb": {
+  "ipa": {
+   "uk": "/ˈprɒvɜːb/",
+   "us": "/ˈprɑːvɜːrb/"
+  },
+  "syllables": "prov·erb",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: PROV-erb. Âm /ɜː/ trong “-erb” giống “ơ” dài.",
+   "Âm /v/ phải cắn môi dưới, khác “b” cuối từ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tục ngữ, câu tục ngữ",
+    "definition": "Câu nói ngắn, quen thuộc trong dân gian, đúc kết kinh nghiệm hoặc lời khuyên.",
+    "examples": [
+     {
+      "en": "A Vietnamese proverb says: when you drink water, remember its source.",
+      "vi": "Tục ngữ Việt Nam có câu: uống nước nhớ nguồn."
+     },
+     {
+      "en": "As the proverb says, practice makes perfect.",
+      "vi": "Như tục ngữ có câu, có công mài sắt có ngày nên kim."
+     },
+     {
+      "en": "My grandmother often uses old proverbs.",
+      "vi": "Bà tôi hay dùng những câu tục ngữ xưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "proverbs"
+   },
+   {
+    "label": "Tính từ",
+    "form": "proverbial",
+    "ipa": "/prəˈvɜːbiəl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "as the proverb says",
+    "vi": "như tục ngữ có câu",
+    "example": "As the proverb says, time is money."
+   },
+   {
+    "en": "an old proverb",
+    "vi": "câu tục ngữ cổ"
+   },
+   {
+    "en": "Vietnamese proverb",
+    "vi": "tục ngữ Việt Nam"
+   },
+   {
+    "en": "proverbs and sayings",
+    "vi": "tục ngữ, thành ngữ"
+   }
+  ],
+  "usage_notes": [
+   "“Proverb” là cả câu hoàn chỉnh mang lời khuyên; “idiom” là cụm từ có nghĩa bóng (break the ice).",
+   "Tính từ “proverbial” thường dùng đùa: the proverbial needle in a haystack."
+  ],
+  "confusables": [
+   {
+    "word": "idiom",
+    "note": "thành ngữ, cụm từ nghĩa bóng, không nhất thiết là lời khuyên."
+   },
+   {
+    "word": "adverb",
+    "note": "trạng từ; phát âm gần giống."
+   }
+  ],
+  "synonyms": [
+   "saying",
+   "adage"
+  ],
+  "related": [
+   "idiom",
+   "saying",
+   "folk song",
+   "wisdom"
+  ]
+ },
+ "postpone": {
+  "ipa": {
+   "uk": "/pəˈspəʊn/",
+   "us": "/poʊˈspoʊn/"
+  },
+  "syllables": "post·pone",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: post-PONE. Chữ “t” thường gần như không đọc.",
+   "Âm cuối /əʊn/ là “âun”, không đọc “pôn”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "hoãn, dời lại",
+    "definition": "Dời một sự kiện hay việc sang thời điểm muộn hơn.",
+    "pattern": "postpone + N/V-ing · postpone something until/to + thời gian",
+    "examples": [
+     {
+      "en": "The meeting has been postponed until Friday.",
+      "vi": "Cuộc họp đã được dời đến thứ Sáu."
+     },
+     {
+      "en": "They postponed the wedding because of the storm.",
+      "vi": "Họ hoãn đám cưới vì bão."
+     },
+     {
+      "en": "Don't postpone going to the doctor.",
+      "vi": "Đừng trì hoãn việc đi khám bác sĩ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "postpones"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "postponed"
+   },
+   {
+    "label": "V-ing",
+    "form": "postponing"
+   },
+   {
+    "label": "Danh từ",
+    "form": "postponement"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "postpone a meeting",
+    "vi": "hoãn cuộc họp"
+   },
+   {
+    "en": "postpone until next week",
+    "vi": "dời sang tuần sau",
+    "example": "The trip was postponed until next week."
+   },
+   {
+    "en": "be postponed due to rain",
+    "vi": "bị hoãn vì mưa",
+    "example": "The match was postponed due to rain."
+   },
+   {
+    "en": "postpone indefinitely",
+    "vi": "hoãn vô thời hạn"
+   }
+  ],
+  "usage_notes": [
+   "Sau “postpone” dùng V-ing, không dùng to V: postpone leaving.",
+   "“Put off” cùng nghĩa, thân mật hơn; “cancel” là hủy hẳn."
+  ],
+  "confusables": [
+   {
+    "word": "cancel",
+    "note": "hủy hẳn, không diễn ra nữa."
+   },
+   {
+    "word": "delay",
+    "note": "làm chậm, trễ (thường ngoài ý muốn)."
+   }
+  ],
+  "synonyms": [
+   "put off",
+   "delay",
+   "reschedule"
+  ],
+  "antonyms": [
+   "bring forward"
+  ],
+  "related": [
+   "cancel-a-meeting",
+   "schedule",
+   "deadline"
+  ]
+ },
+ "pantry": {
+  "ipa": {
+   "uk": "/ˈpæntri/",
+   "us": "/ˈpæntri/"
+  },
+  "syllables": "pan·try",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: PAN-try. Âm /æ/ mở miệng rộng, giữa “a” và “e”.",
+   "Cụm /ntr/ đọc liền, không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng pha trà (văn phòng)",
+    "definition": "Khu nhỏ trong văn phòng để pha trà, cà phê, hâm đồ ăn.",
+    "examples": [
+     {
+      "en": "There is free coffee in the office pantry.",
+      "vi": "Phòng pha trà văn phòng có cà phê miễn phí."
+     },
+     {
+      "en": "We often chat in the pantry at lunchtime.",
+      "vi": "Chúng tôi hay trò chuyện ở phòng pha trà vào giờ trưa."
+     },
+     {
+      "en": "Please wash your cup before leaving the pantry.",
+      "vi": "Vui lòng rửa cốc trước khi rời phòng pha trà."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phòng chứa thức ăn, tủ đựng đồ khô",
+    "definition": "Phòng hoặc tủ nhỏ trong nhà để cất đồ ăn khô, gia vị.",
+    "examples": [
+     {
+      "en": "We keep rice and noodles in the pantry.",
+      "vi": "Chúng tôi cất gạo và mì trong tủ đựng đồ khô."
+     },
+     {
+      "en": "Is there any sugar left in the pantry?",
+      "vi": "Trong tủ đồ khô còn đường không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "pantries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "office pantry",
+    "vi": "phòng pha trà văn phòng"
+   },
+   {
+    "en": "in the pantry",
+    "vi": "trong phòng chứa đồ ăn"
+   },
+   {
+    "en": "stock the pantry",
+    "vi": "tích trữ đồ ăn",
+    "example": "We stocked the pantry before the storm."
+   },
+   {
+    "en": "food pantry",
+    "vi": "nơi phát thực phẩm miễn phí (Mỹ)"
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh, Mỹ “pantry” chủ yếu là nơi cất đồ ăn trong nhà; nghĩa “phòng pha trà văn phòng” phổ biến ở châu Á. Người bản xứ hay nói “office kitchen” hoặc “break room”.",
+   "Số nhiều đổi “y” thành “ies”: pantries."
+  ],
+  "synonyms": [
+   "larder",
+   "break room"
+  ],
+  "related": [
+   "kitchen",
+   "cupboard",
+   "coffee-break",
+   "water-cooler"
+  ]
  }
 }

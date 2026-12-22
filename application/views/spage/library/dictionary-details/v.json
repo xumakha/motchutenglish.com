@@ -7839,5 +7839,611 @@
    "show-of-hands",
    "most-popular"
   ]
+ },
+ "vertex": {
+  "ipa": {
+   "uk": "/ˈvɜːteks/",
+   "us": "/ˈvɝːteks/"
+  },
+  "syllables": "ver·tex",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VER-tex; /ɜː/ là âm \"ơ\" dài, không đọc \"ve\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đỉnh (của hình, góc)",
+    "definition": "Điểm mà hai hay nhiều cạnh gặp nhau.",
+    "examples": [
+     {
+      "en": "A triangle has three vertices.",
+      "vi": "Hình tam giác có ba đỉnh."
+     },
+     {
+      "en": "Label each vertex with a capital letter.",
+      "vi": "Ghi tên mỗi đỉnh bằng một chữ in hoa."
+     },
+     {
+      "en": "The vertex of the angle is point A.",
+      "vi": "Đỉnh của góc là điểm A."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đỉnh, chóp (điểm cao nhất)",
+    "definition": "Điểm cao nhất của một vật hay một hình.",
+    "examples": [
+     {
+      "en": "The vertex of the pyramid is very sharp.",
+      "vi": "Chóp của kim tự tháp rất nhọn."
+     },
+     {
+      "en": "Mark the vertex of the cone.",
+      "vi": "Đánh dấu đỉnh của hình nón."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vertices / vertexes",
+    "ipa": "/ˈvɜːtɪsiːz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "vertex of an angle",
+    "vi": "đỉnh của góc",
+    "example": "O is the vertex of the angle."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thông dụng trong toán là \"vertices\".",
+   "Với học sinh nhỏ, sách hay dùng \"corner\" thay cho \"vertex\"."
+  ],
+  "synonyms": [
+   "corner",
+   "apex"
+  ],
+  "related": [
+   "edge",
+   "face",
+   "angle",
+   "triangle"
+  ]
+ },
+ "villain": {
+  "ipa": {
+   "uk": "/ˈvɪlən/",
+   "us": "/ˈvɪlən/"
+  },
+  "syllables": "vil·lain",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /ˈvɪlən/: “VI-lơn”, đuôi “-ain” đọc yếu /ən/, không đọc “vi-len”.",
+   "Âm /v/ đầu phải chạm răng trên vào môi dưới, khác /b/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhân vật phản diện",
+    "definition": "Nhân vật xấu, độc ác chống lại nhân vật chính trong truyện, phim.",
+    "examples": [
+     {
+      "en": "The villain wants to rule the world.",
+      "vi": "Kẻ phản diện muốn thống trị thế giới."
+     },
+     {
+      "en": "Ly Thong is the villain in the story of Thach Sanh.",
+      "vi": "Lý Thông là nhân vật phản diện trong truyện Thạch Sanh."
+     },
+     {
+      "en": "He often plays villains in films.",
+      "vi": "Anh ấy thường đóng vai phản diện trong phim."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kẻ xấu, kẻ có tội",
+    "definition": "Người hoặc thứ bị coi là nguyên nhân gây ra vấn đề.",
+    "examples": [
+     {
+      "en": "Sugar is the real villain in this diet.",
+      "vi": "Đường mới là thủ phạm thật sự trong chế độ ăn này."
+     },
+     {
+      "en": "The police finally caught the villains.",
+      "vi": "Cuối cùng cảnh sát đã bắt được bọn tội phạm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "villains"
+   },
+   {
+    "label": "Tính từ",
+    "form": "villainous"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play the villain",
+    "vi": "đóng vai phản diện"
+   },
+   {
+    "en": "the main villain",
+    "vi": "trùm phản diện"
+   },
+   {
+    "en": "hero and villain",
+    "vi": "chính diện và phản diện"
+   },
+   {
+    "en": "the villain of the piece",
+    "vi": "kẻ chịu trách nhiệm chính cho chuyện xấu"
+   }
+  ],
+  "usage_notes": [
+   "Không nhầm chính tả với “village” (làng)."
+  ],
+  "confusables": [
+   {
+    "word": "village",
+    "note": "làng; chính tả gần giống."
+   },
+   {
+    "word": "villa",
+    "note": "biệt thự."
+   }
+  ],
+  "synonyms": [
+   "bad guy"
+  ],
+  "antonyms": [
+   "hero"
+  ],
+  "related": [
+   "hero",
+   "evil",
+   "superhero",
+   "monster"
+  ]
+ },
+ "vip": {
+  "ipa": {
+   "uk": "/ˌviː aɪ ˈpiː/",
+   "us": "/ˌviː aɪ ˈpiː/"
+  },
+  "syllables": "V·I·P",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “vi – ai – pi” /ˌviː aɪ ˈpiː/; không đọc như từ “víp”.",
+   "Chữ I đọc /aɪ/ “ai”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "nhân vật quan trọng, khách quý (VIP)",
+    "definition": "Viết tắt của very important person: người được đối xử đặc biệt.",
+    "examples": [
+     {
+      "en": "Several VIPs attended the opening ceremony.",
+      "vi": "Nhiều khách quý dự lễ khai trương."
+     },
+     {
+      "en": "We booked VIP tickets for the concert.",
+      "vi": "Chúng tôi đặt vé VIP cho buổi hòa nhạc."
+     },
+     {
+      "en": "The hotel treats every guest like a VIP.",
+      "vi": "Khách sạn đối đãi mọi khách như khách VIP."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "very important person"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "VIPs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "VIP room",
+    "vi": "phòng VIP"
+   },
+   {
+    "en": "VIP guest",
+    "vi": "khách VIP"
+   },
+   {
+    "en": "VIP treatment",
+    "vi": "sự đối đãi đặc biệt"
+   },
+   {
+    "en": "VIP lounge",
+    "vi": "phòng chờ hạng sang"
+   },
+   {
+    "en": "VIP ticket",
+    "vi": "vé VIP"
+   }
+  ],
+  "usage_notes": [
+   "Hay dùng như tính từ trước danh từ: VIP area, VIP pass.",
+   "Viết “a VIP” vì V đọc /viː/."
+  ],
+  "related": [
+   "guest",
+   "celebrity",
+   "ticket",
+   "lounge"
+  ]
+ },
+ "vat": {
+  "ipa": {
+   "uk": "/ˌviː ˌeɪ ˈtiː/",
+   "us": "/ˌviː ˌeɪ ˈtiː/"
+  },
+  "syllables": "V·A·T",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Thường đọc từng chữ “vi – ây – ti” /ˌviː eɪ ˈtiː/; ở Anh có người đọc /væt/.",
+   "Chữ V chạm răng trên vào môi dưới."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "thuế giá trị gia tăng (VAT)",
+    "definition": "Viết tắt của value-added tax: thuế cộng vào giá hàng hóa, dịch vụ.",
+    "examples": [
+     {
+      "en": "The price includes 10% VAT.",
+      "vi": "Giá đã bao gồm 10% thuế VAT."
+     },
+     {
+      "en": "Can I have a VAT invoice, please?",
+      "vi": "Cho tôi xin hóa đơn VAT được không?"
+     },
+     {
+      "en": "Prices are shown without VAT.",
+      "vi": "Giá hiển thị chưa gồm thuế VAT."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thùng lớn, bể chứa (vat)",
+    "definition": "Thùng hoặc bể lớn để chứa chất lỏng khi sản xuất; đọc /væt/.",
+    "examples": [
+     {
+      "en": "Fish sauce is made in large wooden vats.",
+      "vi": "Nước mắm được ủ trong những thùng gỗ lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "value-added tax"
+   },
+   {
+    "label": "Số nhiều (thùng)",
+    "form": "vats",
+    "ipa": "/væts/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "VAT invoice",
+    "vi": "hóa đơn VAT",
+    "example": "Please issue a VAT invoice for the company."
+   },
+   {
+    "en": "including VAT",
+    "vi": "đã gồm VAT"
+   },
+   {
+    "en": "excluding VAT",
+    "vi": "chưa gồm VAT"
+   },
+   {
+    "en": "VAT rate",
+    "vi": "thuế suất VAT"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt “incl. VAT” = đã gồm thuế, “excl. VAT” = chưa gồm thuế.",
+   "Ở Mỹ không dùng VAT mà có “sales tax”."
+  ],
+  "confusables": [
+   {
+    "word": "tax",
+    "note": "thuế nói chung."
+   }
+  ],
+  "related": [
+   "tax",
+   "invoice",
+   "price",
+   "bill"
+  ]
+ },
+ "vr": {
+  "ipa": {
+   "uk": "/ˌviː ˈɑː/",
+   "us": "/ˌviː ˈɑːr/"
+  },
+  "syllables": "V·R",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “vi – a” /ˌviː ˈɑː/.",
+   "Giọng Mỹ có /r/ cuối: /ˌviː ˈɑːr/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "thực tế ảo (VR)",
+    "definition": "Viết tắt của virtual reality: công nghệ tạo ra thế giới 3D mà người dùng như đang ở bên trong, thường qua kính đeo.",
+    "examples": [
+     {
+      "en": "I tried a VR game at the mall.",
+      "vi": "Tôi chơi thử trò chơi thực tế ảo ở trung tâm thương mại."
+     },
+     {
+      "en": "Put on the VR headset.",
+      "vi": "Đeo kính thực tế ảo vào đi."
+     },
+     {
+      "en": "Students visited the museum in VR.",
+      "vi": "Học sinh tham quan bảo tàng bằng thực tế ảo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "virtual reality"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "VR headset",
+    "vi": "kính thực tế ảo"
+   },
+   {
+    "en": "VR game",
+    "vi": "trò chơi thực tế ảo"
+   },
+   {
+    "en": "in VR",
+    "vi": "trong thực tế ảo"
+   }
+  ],
+  "usage_notes": [
+   "VR đưa bạn vào thế giới ảo hoàn toàn; AR thêm hình ảnh ảo vào thế giới thật."
+  ],
+  "confusables": [
+   {
+    "word": "AR",
+    "note": "thực tế tăng cường."
+   }
+  ],
+  "related": [
+   "ar",
+   "game",
+   "headset",
+   "3d"
+  ]
+ },
+ "village-festival": {
+  "ipa": {
+   "uk": "/ˈvɪlɪdʒ ˌfestɪvl/",
+   "us": "/ˈvɪlɪdʒ ˌfestɪvl/"
+  },
+  "syllables": "vil·lage fes·ti·val",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“village” /ˈvɪlɪdʒ/: đuôi /ɪdʒ/, không đọc “vi-lây”.",
+   "“festival” nhấn âm đầu: FES-ti-val; đuôi /vl/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lễ hội làng, hội làng",
+    "definition": "Lễ hội truyền thống hằng năm của một làng, thường gồm lễ cúng ở đình và các trò chơi.",
+    "examples": [
+     {
+      "en": "The village festival is held in the first lunar month.",
+      "vi": "Hội làng được tổ chức vào tháng Giêng âm lịch."
+     },
+     {
+      "en": "Everyone comes home for the village festival.",
+      "vi": "Ai cũng về quê dự hội làng."
+     },
+     {
+      "en": "There is wrestling and a boat race at the village festival.",
+      "vi": "Hội làng có đấu vật và đua thuyền."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "village festivals"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hold a village festival",
+    "vi": "tổ chức hội làng"
+   },
+   {
+    "en": "spring festival",
+    "vi": "lễ hội mùa xuân"
+   },
+   {
+    "en": "festival procession",
+    "vi": "lễ rước"
+   },
+   {
+    "en": "communal house",
+    "vi": "đình làng"
+   }
+  ],
+  "usage_notes": [
+   "Phần lễ và phần hội có thể nói “the ceremony” và “the festivities”."
+  ],
+  "related": [
+   "festival",
+   "village",
+   "communal-house",
+   "folk-game",
+   "human-chess"
+  ]
+ },
+ "village-gate": {
+  "ipa": {
+   "uk": "/ˌvɪlɪdʒ ˈɡeɪt/",
+   "us": "/ˌvɪlɪdʒ ˈɡeɪt/"
+  },
+  "syllables": "vil·lage gate",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“village” đọc /ˈvɪlɪdʒ/: âm cuối là “ịch” nhẹ /ɪdʒ/, không đọc “vi-lây”.",
+   "“gate” /ɡeɪt/ có nguyên âm đôi “ây” và âm /t/ cuối dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cổng làng",
+    "definition": "Cổng xây ở lối vào làng, biểu tượng của làng quê Bắc Bộ.",
+    "examples": [
+     {
+      "en": "The old village gate is made of brick and stone.",
+      "vi": "Cổng làng cổ được xây bằng gạch và đá."
+     },
+     {
+      "en": "Children play under the banyan tree near the village gate.",
+      "vi": "Trẻ con chơi dưới gốc đa gần cổng làng."
+     },
+     {
+      "en": "The village gate of Duong Lam is very famous.",
+      "vi": "Cổng làng Đường Lâm rất nổi tiếng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "village gates"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "old village gate",
+    "vi": "cổng làng cổ"
+   },
+   {
+    "en": "at the village gate",
+    "vi": "ở cổng làng",
+    "example": "My grandmother waited for us at the village gate."
+   },
+   {
+    "en": "pass through the gate",
+    "vi": "đi qua cổng"
+   }
+  ],
+  "usage_notes": [
+   "Trong văn hóa Việt, cổng làng gắn với cây đa, giếng nước, sân đình; có thể giới thiệu: the gate at the entrance to a village.",
+   "Dùng giới từ “at” khi nói vị trí: at the village gate."
+  ],
+  "related": [
+   "village",
+   "gate",
+   "banyan tree",
+   "communal house",
+   "village-well"
+  ]
+ },
+ "village-well": {
+  "ipa": {
+   "uk": "/ˌvɪlɪdʒ ˈwel/",
+   "us": "/ˌvɪlɪdʒ ˈwel/"
+  },
+  "syllables": "vil·lage well",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“well” /wel/ có âm /l/ cuối, cong lưỡi lên chân răng; đừng đọc thành “oen”.",
+   "Nhấn nhẹ vào “WELL”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giếng làng",
+    "definition": "Giếng nước chung của làng, nơi người dân lấy nước và gặp gỡ nhau.",
+    "examples": [
+     {
+      "en": "Women used to wash clothes at the village well.",
+      "vi": "Ngày xưa phụ nữ giặt đồ ở giếng làng."
+     },
+     {
+      "en": "The village well is next to the communal house.",
+      "vi": "Giếng làng nằm cạnh đình làng."
+     },
+     {
+      "en": "Water from the village well is cool in summer.",
+      "vi": "Nước giếng làng mát vào mùa hè."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "village wells"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "draw water from a well",
+    "vi": "múc nước giếng",
+    "example": "She drew water from the village well."
+   },
+   {
+    "en": "an old stone well",
+    "vi": "giếng đá cổ"
+   },
+   {
+    "en": "banyan tree, village well and communal house",
+    "vi": "cây đa, giếng nước, sân đình"
+   }
+  ],
+  "usage_notes": [
+   "“Well” danh từ là cái giếng; đừng nhầm với “well” trạng từ (tốt, giỏi).",
+   "“Draw water” là cách nói tự nhiên cho “múc nước, kéo nước” từ giếng."
+  ],
+  "related": [
+   "well",
+   "village",
+   "village-gate",
+   "banyan tree",
+   "water"
+  ]
  }
 }

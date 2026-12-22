@@ -9268,5 +9268,1342 @@
    "overhead",
    "expense"
   ]
+ },
+ "outcome": {
+  "ipa": {
+   "uk": "/ˈaʊtkʌm/",
+   "us": "/ˈaʊtkʌm/"
+  },
+  "syllables": "out·come",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: OUT-come; /t/ thường nuốt trước /k/.",
+   "“come” đọc /kʌm/ như “căm”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kết quả (cuối cùng)",
+    "definition": "Kết quả cuối cùng của một sự việc, cuộc thi, cuộc thảo luận.",
+    "examples": [
+     {
+      "en": "We're waiting for the outcome of the exam.",
+      "vi": "Chúng tôi đang chờ kết quả kỳ thi."
+     },
+     {
+      "en": "The outcome of the match was a surprise.",
+      "vi": "Kết quả trận đấu thật bất ngờ."
+     },
+     {
+      "en": "Nobody knows the outcome yet.",
+      "vi": "Chưa ai biết kết quả thế nào."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kết quả có thể xảy ra (xác suất)",
+    "definition": "Một trong những kết quả có thể có của phép thử như tung xu, gieo xúc xắc.",
+    "examples": [
+     {
+      "en": "Rolling a dice has six possible outcomes.",
+      "vi": "Gieo xúc xắc có sáu kết quả có thể xảy ra."
+     },
+     {
+      "en": "List all the outcomes of tossing two coins.",
+      "vi": "Liệt kê tất cả kết quả khi tung hai đồng xu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "outcomes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "possible outcome",
+    "vi": "kết quả có thể xảy ra"
+   },
+   {
+    "en": "final outcome",
+    "vi": "kết quả cuối cùng"
+   },
+   {
+    "en": "positive outcome",
+    "vi": "kết quả tích cực"
+   },
+   {
+    "en": "the outcome of",
+    "vi": "kết quả của"
+   }
+  ],
+  "usage_notes": [
+   "“Outcome” trang trọng hơn “result”, hay dùng trong học thuật và tin tức.",
+   "Trong toán xác suất, “outcome” là từng kết quả riêng lẻ của một phép thử."
+  ],
+  "confusables": [
+   {
+    "word": "income",
+    "note": "thu nhập; cấu trúc từ tương tự."
+   },
+   {
+    "word": "result",
+    "note": "kết quả (thông dụng hơn)."
+   }
+  ],
+  "synonyms": [
+   "result",
+   "consequence",
+   "end"
+  ],
+  "antonyms": [
+   "cause"
+  ],
+  "related": [
+   "result",
+   "probability",
+   "possible"
+  ]
+ },
+ "obtuse-angle": {
+  "ipa": {
+   "uk": "/əbˌtjuːs ˈæŋɡl/",
+   "us": "/əbˌtuːs ˈæŋɡl/"
+  },
+  "syllables": "ob·tuse an·gle",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Obtuse\" nhấn âm thứ hai: ob-TUSE; kết thúc bằng /s/, không phải /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "góc tù",
+    "definition": "Góc lớn hơn 90 độ và nhỏ hơn 180 độ.",
+    "examples": [
+     {
+      "en": "An obtuse angle is bigger than a right angle.",
+      "vi": "Góc tù lớn hơn góc vuông."
+     },
+     {
+      "en": "The angle of 120 degrees is an obtuse angle.",
+      "vi": "Góc 120 độ là góc tù."
+     },
+     {
+      "en": "Can a triangle have two obtuse angles?",
+      "vi": "Một tam giác có thể có hai góc tù không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "obtuse angles"
+   }
+  ],
+  "usage_notes": [
+   "Một tam giác chỉ có thể có tối đa một góc tù."
+  ],
+  "antonyms": [
+   "acute-angle"
+  ],
+  "related": [
+   "right-angle",
+   "straight-angle",
+   "angle"
+  ]
+ },
+ "opposite-sides": {
+  "ipa": {
+   "uk": "/ˌɒpəzɪt ˈsaɪdz/",
+   "us": "/ˌɑːpəzət ˈsaɪdz/"
+  },
+  "syllables": "op·po·site sides",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Opposite\" nhấn âm đầu: OP-po-site; âm cuối /zɪt/, không đọc \"sai\".",
+   "\"Sides\" kết thúc /dz/, nhớ đọc rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "các cạnh đối diện",
+    "definition": "Hai cạnh nằm đối mặt nhau trong một hình, không có chung đỉnh.",
+    "examples": [
+     {
+      "en": "Opposite sides of a rectangle are equal.",
+      "vi": "Các cạnh đối diện của hình chữ nhật bằng nhau."
+     },
+     {
+      "en": "A parallelogram has two pairs of parallel opposite sides.",
+      "vi": "Hình bình hành có hai cặp cạnh đối song song."
+     },
+     {
+      "en": "Measure the opposite sides of the table.",
+      "vi": "Đo các cạnh đối diện của mặt bàn."
+     }
+    ]
+   },
+   {
+    "pos": "phrase",
+    "vi": "hai phía đối diện, hai bên",
+    "definition": "Hai bên đối nhau của một con đường, dòng sông hay cuộc tranh luận.",
+    "examples": [
+     {
+      "en": "They live on opposite sides of the river.",
+      "vi": "Họ sống ở hai bên bờ sông."
+     },
+     {
+      "en": "The two teams sat on opposite sides of the room.",
+      "vi": "Hai đội ngồi ở hai phía đối diện của căn phòng."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trong hình học, \"opposite sides\" luôn dùng số nhiều."
+  ],
+  "related": [
+   "parallel",
+   "rectangle",
+   "parallelogram",
+   "quadrilateral"
+  ]
+ },
+ "one-third": {
+  "ipa": {
+   "uk": "/ˌwʌn ˈθɜːd/",
+   "us": "/ˌwʌn ˈθɝːd/"
+  },
+  "syllables": "one third",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Third\" bắt đầu bằng /θ/: đặt lưỡi giữa hai răng, thổi hơi; không đọc thành \"tớt\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "một phần ba",
+    "definition": "Một trong ba phần bằng nhau của một tổng thể (1/3).",
+    "examples": [
+     {
+      "en": "One third of the class are boys.",
+      "vi": "Một phần ba lớp là nam."
+     },
+     {
+      "en": "Cut the cake into thirds and take one third.",
+      "vi": "Cắt bánh thành ba phần và lấy một phần."
+     },
+     {
+      "en": "One third of 12 is 4.",
+      "vi": "Một phần ba của 12 là 4."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Có thể nói \"one third\" hoặc \"a third\".",
+   "Khi viết số, có thể thêm gạch nối: one-third."
+  ],
+  "related": [
+   "two-thirds",
+   "one-fifth",
+   "fraction",
+   "third"
+  ]
+ },
+ "one-fifth": {
+  "ipa": {
+   "uk": "/ˌwʌn ˈfɪfθ/",
+   "us": "/ˌwʌn ˈfɪfθ/"
+  },
+  "syllables": "one fifth",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Fifth\" có cụm phụ âm khó /fθ/: môi chạm răng (f) rồi đưa lưỡi ra giữa răng (th)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "một phần năm",
+    "definition": "Một trong năm phần bằng nhau (1/5), bằng 20%.",
+    "examples": [
+     {
+      "en": "One fifth of 20 is 4.",
+      "vi": "Một phần năm của 20 là 4."
+     },
+     {
+      "en": "One fifth of the cake is left.",
+      "vi": "Còn lại một phần năm cái bánh."
+     },
+     {
+      "en": "Colour one fifth of the shape.",
+      "vi": "Tô màu một phần năm hình."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Cũng nói \"a fifth\".",
+   "Phân số ứng với số thập phân 0.2 và 20%."
+  ],
+  "related": [
+   "two-fifths",
+   "one-sixth",
+   "one-third",
+   "fraction"
+  ]
+ },
+ "one-sixth": {
+  "ipa": {
+   "uk": "/ˌwʌn ˈsɪksθ/",
+   "us": "/ˌwʌn ˈsɪksθ/"
+  },
+  "syllables": "one sixth",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Sixth\" kết thúc /ksθ/: đọc /k/, /s/ rồi đưa lưỡi ra giữa răng cho /θ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "một phần sáu",
+    "definition": "Một trong sáu phần bằng nhau của một tổng thể (1/6).",
+    "examples": [
+     {
+      "en": "One sixth of 18 is 3.",
+      "vi": "Một phần sáu của 18 là 3."
+     },
+     {
+      "en": "Each child got one sixth of the cake.",
+      "vi": "Mỗi đứa trẻ được một phần sáu cái bánh."
+     },
+     {
+      "en": "One sixth of the circle is red.",
+      "vi": "Một phần sáu hình tròn được tô đỏ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Cũng nói \"a sixth\"."
+  ],
+  "related": [
+   "one-fifth",
+   "one-eighth",
+   "fraction"
+  ]
+ },
+ "one-eighth": {
+  "ipa": {
+   "uk": "/ˌwʌn ˈeɪtθ/",
+   "us": "/ˌwʌn ˈeɪtθ/"
+  },
+  "syllables": "one eighth",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Eighth\" đọc /eɪtθ/: âm /t/ rất nhẹ rồi chuyển ngay sang /θ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "một phần tám",
+    "definition": "Một trong tám phần bằng nhau (1/8), bằng 0,125.",
+    "examples": [
+     {
+      "en": "One eighth of 16 is 2.",
+      "vi": "Một phần tám của 16 là 2."
+     },
+     {
+      "en": "Cut the pizza into eight slices and take one eighth.",
+      "vi": "Cắt pizza thành tám miếng và lấy một phần tám."
+     },
+     {
+      "en": "One eighth equals 0.125.",
+      "vi": "Một phần tám bằng 0,125."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Chính tả: \"eighth\" chỉ có một chữ \"t\" nhưng có \"h\" ở cuối.",
+   "Cũng nói \"an eighth\" (dùng \"an\" vì bắt đầu bằng nguyên âm)."
+  ],
+  "related": [
+   "one-sixth",
+   "one-fifth",
+   "fraction"
+  ]
+ },
+ "one-and-a-half": {
+  "ipa": {
+   "uk": "/ˌwʌn ən ə ˈhɑːf/",
+   "us": "/ˌwʌn ən ə ˈhæf/"
+  },
+  "syllables": "one and a half",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc nối thành một nhịp: \"wun-nə-nə-HALF\"; \"and\" và \"a\" đều đọc yếu.",
+   "\"Half\" có \"l\" câm."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "một rưỡi (1,5)",
+    "definition": "Một cộng một nửa, tức 1,5.",
+    "examples": [
+     {
+      "en": "I drank one and a half litres of water.",
+      "vi": "Tôi đã uống một lít rưỡi nước."
+     },
+     {
+      "en": "The film lasts one and a half hours.",
+      "vi": "Bộ phim dài một tiếng rưỡi."
+     },
+     {
+      "en": "Add one and a half cups of rice.",
+      "vi": "Cho vào một chén rưỡi gạo."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "one and a half times",
+    "vi": "gấp rưỡi",
+    "example": "This box is one and a half times bigger."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ theo sau ở số nhiều: one and a half hours (không nói \"hour\").",
+   "Có thể nói \"an hour and a half\" với cùng nghĩa."
+  ],
+  "related": [
+   "half",
+   "mixed-number",
+   "half-an-hour"
+  ]
+ },
+ "order-fractions": {
+  "ipa": {
+   "uk": "/ˌɔːdə ˈfrækʃnz/",
+   "us": "/ˌɔːrdər ˈfrækʃnz/"
+  },
+  "syllables": "or·der frac·tions",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Order\" đọc /ˈɔːdə/ (Anh), /ˈɔːrdər/ (Mỹ), nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "sắp xếp phân số",
+    "definition": "Xếp các phân số theo thứ tự từ bé đến lớn hoặc từ lớn đến bé.",
+    "examples": [
+     {
+      "en": "Order the fractions from smallest to largest.",
+      "vi": "Sắp xếp các phân số từ bé đến lớn."
+     },
+     {
+      "en": "To order fractions, first compare them.",
+      "vi": "Để sắp xếp phân số, trước hết hãy so sánh chúng."
+     },
+     {
+      "en": "Can you order these fractions: 1/2, 1/4, 3/4?",
+      "vi": "Bạn sắp xếp được các phân số 1/2, 1/4, 3/4 không?"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in ascending order",
+    "vi": "theo thứ tự tăng dần",
+    "example": "Write the fractions in ascending order."
+   },
+   {
+    "en": "in descending order",
+    "vi": "theo thứ tự giảm dần",
+    "example": "Put the numbers in descending order."
+   }
+  ],
+  "usage_notes": [
+   "\"Order\" ở đây là động từ (sắp xếp), không phải \"gọi món\"."
+  ],
+  "related": [
+   "compare-fractions",
+   "ascending",
+   "descending",
+   "fraction"
+  ]
+ },
+ "out-of": {
+  "ipa": {
+   "uk": "/ˈaʊt əv/",
+   "us": "/ˈaʊt əv/"
+  },
+  "syllables": "out of",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc nối thành /ˈaʊtəv/; giọng Mỹ \"t\" giữa hai nguyên âm thường đọc như /d/ nhẹ: \"ao-đờv\"."
+  ],
+  "senses": [
+   {
+    "pos": "preposition",
+    "vi": "trong số",
+    "definition": "Chỉ một phần của tổng số.",
+    "pattern": "số + out of + tổng số",
+    "examples": [
+     {
+      "en": "Eight out of ten students passed.",
+      "vi": "Tám trong số mười học sinh đã đỗ."
+     },
+     {
+      "en": "I got 9 out of 10 on the test.",
+      "vi": "Tôi được 9 trên 10 điểm bài kiểm tra."
+     },
+     {
+      "en": "Three out of four people like coffee.",
+      "vi": "Ba trong bốn người thích cà phê."
+     }
+    ]
+   },
+   {
+    "pos": "preposition",
+    "vi": "ra khỏi",
+    "definition": "Chuyển động từ bên trong ra bên ngoài.",
+    "examples": [
+     {
+      "en": "She ran out of the room.",
+      "vi": "Cô ấy chạy ra khỏi phòng."
+     },
+     {
+      "en": "Take the books out of your bag.",
+      "vi": "Lấy sách ra khỏi cặp."
+     }
+    ]
+   },
+   {
+    "pos": "preposition",
+    "vi": "hết, cạn",
+    "definition": "Không còn gì (run out of / be out of).",
+    "pattern": "be/run out of + N",
+    "examples": [
+     {
+      "en": "We are out of milk.",
+      "vi": "Nhà mình hết sữa rồi."
+     },
+     {
+      "en": "My phone ran out of battery.",
+      "vi": "Điện thoại của tôi hết pin."
+     }
+    ]
+   },
+   {
+    "pos": "preposition",
+    "vi": "vì, do (động cơ)",
+    "definition": "Chỉ lý do làm việc gì.",
+    "examples": [
+     {
+      "en": "He asked out of curiosity.",
+      "vi": "Anh ấy hỏi vì tò mò."
+     },
+     {
+      "en": "She helped me out of kindness.",
+      "vi": "Cô ấy giúp tôi vì lòng tốt."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "out of order",
+    "vi": "hỏng, không hoạt động",
+    "example": "The lift is out of order."
+   },
+   {
+    "en": "out of date",
+    "vi": "lỗi thời, hết hạn",
+    "example": "This map is out of date."
+   },
+   {
+    "en": "run out of",
+    "vi": "hết, cạn",
+    "example": "We ran out of time."
+   },
+   {
+    "en": "out of breath",
+    "vi": "hụt hơi",
+    "example": "I was out of breath after running."
+   }
+  ],
+  "usage_notes": [
+   "Điểm số kiểu Việt Nam \"9/10\" nói là \"9 out of 10\".",
+   "Không dùng \"out of\" sau \"go outside\"; nói \"go out of the house\" hoặc \"go outside\"."
+  ],
+  "antonyms": [
+   "into"
+  ],
+  "related": [
+   "fraction",
+   "percent",
+   "ratio"
+  ]
+ },
+ "ones-place": {
+  "ipa": {
+   "uk": "/ˈwʌnz pleɪs/",
+   "us": "/ˈwʌnz pleɪs/"
+  },
+  "syllables": "ones place",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Ones\" đọc /wʌnz/ giống \"wins\" nhưng với âm /ʌ/; chữ \"o\" đầu đọc thành /w/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hàng đơn vị",
+    "definition": "Vị trí chữ số ở bên phải cùng của số tự nhiên.",
+    "examples": [
+     {
+      "en": "In 47, the digit 7 is in the ones place.",
+      "vi": "Trong 47, chữ số 7 ở hàng đơn vị."
+     },
+     {
+      "en": "Which digit is in the ones place?",
+      "vi": "Chữ số nào ở hàng đơn vị?"
+     },
+     {
+      "en": "Start adding from the ones place.",
+      "vi": "Bắt đầu cộng từ hàng đơn vị."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh hay nói \"units\" (units column) thay cho \"ones\"."
+  ],
+  "synonyms": [
+   "units place"
+  ],
+  "related": [
+   "tens-place",
+   "hundreds-place",
+   "place-value",
+   "digit"
+  ]
+ },
+ "odd-number": {
+  "ipa": {
+   "uk": "/ˌɒd ˈnʌmbə/",
+   "us": "/ˌɑːd ˈnʌmbər/"
+  },
+  "syllables": "odd num·ber",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Odd\" giọng Anh /ɒd/ tròn môi; giọng Mỹ /ɑːd/ như \"a\" mở rộng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số lẻ",
+    "definition": "Số không chia hết cho 2.",
+    "examples": [
+     {
+      "en": "1, 3 and 5 are odd numbers.",
+      "vi": "1, 3 và 5 là số lẻ."
+     },
+     {
+      "en": "Odd numbers end in 1, 3, 5, 7 or 9.",
+      "vi": "Số lẻ có tận cùng là 1, 3, 5, 7 hoặc 9."
+     },
+     {
+      "en": "Circle all the odd numbers.",
+      "vi": "Khoanh tròn tất cả các số lẻ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "odd numbers"
+   }
+  ],
+  "usage_notes": [
+   "\"Odd\" một mình còn có nghĩa \"kỳ lạ\": an odd man (người kỳ quặc)."
+  ],
+  "antonyms": [
+   "even-number"
+  ],
+  "related": [
+   "even-number",
+   "remainder"
+  ]
+ },
+ "olive": {
+  "ipa": {
+   "uk": "/ˈɒlɪv/",
+   "us": "/ˈɑːlɪv/"
+  },
+  "syllables": "ol·ive",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: O-liv; âm cuối /v/ phải rung môi, không đọc “ô-liu”.",
+   "Giọng Mỹ đọc âm đầu như “a”: /ˈɑːlɪv/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả ô liu",
+    "definition": "Quả nhỏ màu xanh hoặc đen, dùng ăn hoặc ép dầu.",
+    "examples": [
+     {
+      "en": "I don't like the taste of olives.",
+      "vi": "Tôi không thích vị ô liu."
+     },
+     {
+      "en": "She put black olives on the pizza.",
+      "vi": "Cô ấy cho ô liu đen lên bánh pizza."
+     },
+     {
+      "en": "Olive trees grow well in Italy and Spain.",
+      "vi": "Cây ô liu mọc tốt ở Ý và Tây Ban Nha."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "màu xanh ô liu",
+    "definition": "Có màu xanh lục ngả vàng nâu như quả ô liu.",
+    "examples": [
+     {
+      "en": "He bought an olive jacket.",
+      "vi": "Anh ấy mua một chiếc áo khoác màu xanh ô liu."
+     },
+     {
+      "en": "Soldiers often wear olive green.",
+      "vi": "Lính thường mặc màu xanh ô liu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "olives"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "olive oil",
+    "vi": "dầu ô liu",
+    "example": "Cook the vegetables in olive oil."
+   },
+   {
+    "en": "black olives",
+    "vi": "ô liu đen"
+   },
+   {
+    "en": "green olives",
+    "vi": "ô liu xanh"
+   },
+   {
+    "en": "olive green",
+    "vi": "xanh ô liu"
+   },
+   {
+    "en": "olive branch",
+    "vi": "cành ô liu (biểu tượng hòa bình)"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "hold out an olive branch",
+    "vi": "chìa cành ô liu, đề nghị làm lành",
+    "example": "After the fight, she held out an olive branch."
+   }
+  ],
+  "usage_notes": [
+   "Ô liu ở Việt Nam (trám) khác ô liu châu Âu, nhưng tiếng Anh vẫn hay gọi chung là olive.",
+   "Âm cuối là /v/, không phải /u/: đọc ÔL-ivv."
+  ],
+  "related": [
+   "olive oil",
+   "fruit",
+   "green"
+  ]
+ },
+ "ogre": {
+  "ipa": {
+   "uk": "/ˈəʊɡə(r)/",
+   "us": "/ˈoʊɡər/"
+  },
+  "syllables": "o·gre",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc /ˈəʊɡə/ như “âu-gơ”, không đọc “ô-gờ-rơ”: chữ “re” cuối đọc /ə/.",
+   "Nhấn âm đầu: O-gre."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chằn tinh, quỷ khổng lồ ăn thịt người",
+    "definition": "Quái vật to lớn, xấu xí trong truyện cổ tích, thường ăn thịt người.",
+    "examples": [
+     {
+      "en": "The ogre lived in a castle on the hill.",
+      "vi": "Con chằn tinh sống trong tòa lâu đài trên đồi."
+     },
+     {
+      "en": "Shrek is a famous green ogre.",
+      "vi": "Shrek là một chằn tinh màu xanh nổi tiếng."
+     },
+     {
+      "en": "Thach Sanh killed the ogre to save the village.",
+      "vi": "Thạch Sanh giết chằn tinh để cứu dân làng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người hung dữ, đáng sợ",
+    "definition": "Người rất nghiêm khắc, cáu kỉnh khiến người khác sợ.",
+    "examples": [
+     {
+      "en": "Our old boss was a real ogre.",
+      "vi": "Sếp cũ của chúng tôi đúng là một ông kẹ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ogres"
+   },
+   {
+    "label": "Giống cái",
+    "form": "ogress"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a terrible ogre",
+    "vi": "con chằn tinh khủng khiếp"
+   },
+   {
+    "en": "kill the ogre",
+    "vi": "giết chằn tinh"
+   }
+  ],
+  "usage_notes": [
+   "Trong truyện Thạch Sanh, “chằn tinh” thường dịch là “ogre” hoặc “python monster”.",
+   "Dùng cho người là cách nói phóng đại, hơi xúc phạm."
+  ],
+  "confusables": [
+   {
+    "word": "troll",
+    "note": "quỷ núi trong truyện Bắc Âu."
+   },
+   {
+    "word": "giant",
+    "note": "người khổng lồ, không nhất thiết độc ác."
+   }
+  ],
+  "synonyms": [
+   "monster",
+   "giant"
+  ],
+  "related": [
+   "giant",
+   "troll",
+   "monster",
+   "goblin"
+  ]
+ },
+ "once-upon-a-time": {
+  "ipa": {
+   "uk": "/ˌwʌns əˌpɒn ə ˈtaɪm/",
+   "us": "/ˌwʌns əˌpɑːn ə ˈtaɪm/"
+  },
+  "syllables": "once up·on a time",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“once” đọc /wʌns/ “quắn-s”, bắt đầu bằng âm /w/ dù viết chữ “o”.",
+   "Nối âm: “upon a” thành /əˈpɒnə/; nhấn mạnh “TIME”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "ngày xửa ngày xưa",
+    "definition": "Câu mở đầu quen thuộc của truyện cổ tích.",
+    "examples": [
+     {
+      "en": "Once upon a time, there lived a poor fisherman.",
+      "vi": "Ngày xửa ngày xưa, có một ông lão đánh cá nghèo."
+     },
+     {
+      "en": "Once upon a time, there was a beautiful princess.",
+      "vi": "Ngày xửa ngày xưa, có một nàng công chúa xinh đẹp."
+     },
+     {
+      "en": "Every story Grandma told began with once upon a time.",
+      "vi": "Chuyện nào bà kể cũng mở đầu bằng “ngày xửa ngày xưa”."
+     }
+    ]
+   },
+   {
+    "pos": "phrase",
+    "vi": "đã có thời, hồi trước",
+    "definition": "Cách nói hoài niệm về một thời đã qua.",
+    "examples": [
+     {
+      "en": "Once upon a time, this street was full of rice fields.",
+      "vi": "Hồi trước, con phố này toàn là ruộng lúa."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "once upon a time, there was/lived",
+    "vi": "ngày xửa ngày xưa, có..."
+   }
+  ],
+  "usage_notes": [
+   "Cấu trúc kể chuyện: Once upon a time, there was/lived + nhân vật, dùng thì quá khứ đơn.",
+   "Kết thúc cổ tích tương ứng là “and they lived happily ever after”."
+  ],
+  "synonyms": [
+   "long ago",
+   "a long time ago"
+  ],
+  "related": [
+   "happily-ever-after",
+   "fairy-tale",
+   "story",
+   "legend"
+  ]
+ },
+ "ooo": {
+  "ipa": {
+   "uk": "/ˌəʊ ˌəʊ ˈəʊ/",
+   "us": "/ˌoʊ ˌoʊ ˈoʊ/"
+  },
+  "syllables": "O·O·O",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “âu – âu – âu” /ˌəʊ əʊ ˈəʊ/; nhiều người nói luôn “out of office”.",
+   "Giọng Mỹ: /ˌoʊ oʊ ˈoʊ/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "vắng mặt, không ở văn phòng (OOO)",
+    "definition": "Viết tắt của out of office: đang nghỉ phép hoặc đi công tác, không làm việc.",
+    "examples": [
+     {
+      "en": "I'll be OOO until Monday.",
+      "vi": "Tôi sẽ vắng mặt đến thứ Hai."
+     },
+     {
+      "en": "She's OOO this week for Tet.",
+      "vi": "Tuần này cô ấy nghỉ Tết."
+     },
+     {
+      "en": "Set your OOO message before your holiday.",
+      "vi": "Hãy cài tin nhắn vắng mặt trước kỳ nghỉ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "out of office"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "OOO message",
+    "vi": "thư trả lời tự động khi vắng mặt"
+   },
+   {
+    "en": "out-of-office reply",
+    "vi": "thư trả lời tự động"
+   },
+   {
+    "en": "be OOO",
+    "vi": "đang vắng mặt"
+   }
+  ],
+  "usage_notes": [
+   "Hay dùng trong email, lịch làm việc chung (calendar) và Slack.",
+   "Thư tự động thường viết: “I'm currently out of the office with limited access to email.”"
+  ],
+  "related": [
+   "leave",
+   "holiday",
+   "email",
+   "eod",
+   "wfh"
+  ]
+ },
+ "okr": {
+  "ipa": {
+   "uk": "/ˌəʊ keɪ ˈɑː(r)/",
+   "us": "/ˌoʊ keɪ ˈɑːr/"
+  },
+  "syllables": "O·K·R",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “âu – kây – a” /ˌəʊ keɪ ˈɑː/.",
+   "Giọng Mỹ: /ˌoʊ keɪ ˈɑːr/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "mục tiêu và kết quả then chốt (OKR)",
+    "definition": "Viết tắt của objectives and key results: phương pháp đặt mục tiêu và đo kết quả trong công ty.",
+    "examples": [
+     {
+      "en": "Our team sets OKRs every quarter.",
+      "vi": "Nhóm chúng tôi đặt OKR mỗi quý."
+     },
+     {
+      "en": "This project supports our main OKR.",
+      "vi": "Dự án này phục vụ OKR chính của chúng ta."
+     },
+     {
+      "en": "Each OKR has three key results.",
+      "vi": "Mỗi OKR có ba kết quả then chốt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "objectives and key results"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "OKRs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "set OKRs",
+    "vi": "đặt OKR"
+   },
+   {
+    "en": "quarterly OKRs",
+    "vi": "OKR theo quý"
+   },
+   {
+    "en": "team OKRs",
+    "vi": "OKR của nhóm"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an OKR” vì O đọc /əʊ/.",
+   "KPI đo hiệu suất công việc thường xuyên; OKR tập trung mục tiêu cần đạt trong kỳ."
+  ],
+  "confusables": [
+   {
+    "word": "KPI",
+    "note": "chỉ số đánh giá hiệu suất."
+   }
+  ],
+  "related": [
+   "kpi",
+   "goal",
+   "objective",
+   "target"
+  ]
+ },
+ "otp": {
+  "ipa": {
+   "uk": "/ˌəʊ ˌtiː ˈpiː/",
+   "us": "/ˌoʊ ˌtiː ˈpiː/"
+  },
+  "syllables": "O·T·P",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “âu – ti – pi” /ˌəʊ tiː ˈpiː/.",
+   "Giọng Mỹ: /ˌoʊ tiː ˈpiː/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "mã xác thực dùng một lần (OTP)",
+    "definition": "Viết tắt của one-time password: mã số gửi qua tin nhắn hoặc ứng dụng, chỉ dùng một lần để xác nhận.",
+    "examples": [
+     {
+      "en": "Enter the OTP sent to your phone.",
+      "vi": "Nhập mã OTP được gửi về điện thoại."
+     },
+     {
+      "en": "Never share your OTP with anyone.",
+      "vi": "Không bao giờ chia sẻ mã OTP với bất kỳ ai."
+     },
+     {
+      "en": "The OTP expires after two minutes.",
+      "vi": "Mã OTP hết hạn sau hai phút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "one-time password"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "OTP code",
+    "vi": "mã OTP"
+   },
+   {
+    "en": "enter the OTP",
+    "vi": "nhập mã OTP"
+   },
+   {
+    "en": "receive an OTP",
+    "vi": "nhận mã OTP"
+   },
+   {
+    "en": "verification code",
+    "vi": "mã xác minh"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an OTP” vì O đọc /əʊ/.",
+   "Kẻ lừa đảo thường xin mã OTP; ngân hàng không bao giờ hỏi mã này."
+  ],
+  "synonyms": [
+   "verification code"
+  ],
+  "related": [
+   "password",
+   "sms",
+   "bank",
+   "security",
+   "pin"
+  ]
+ },
+ "ot": {
+  "ipa": {
+   "uk": "/ˌəʊ ˈtiː/",
+   "us": "/ˌoʊ ˈtiː/"
+  },
+  "syllables": "O·T",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “âu – ti” /ˌəʊ ˈtiː/.",
+   "Giọng Mỹ: /ˌoʊ ˈtiː/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "làm thêm giờ, tăng ca (OT)",
+    "definition": "Viết tắt của overtime: thời gian làm việc ngoài giờ quy định, thường được trả thêm tiền.",
+    "examples": [
+     {
+      "en": "We did OT every night before Tet.",
+      "vi": "Trước Tết tối nào chúng tôi cũng tăng ca."
+     },
+     {
+      "en": "OT is paid at 150% of the normal rate.",
+      "vi": "Làm thêm giờ được trả 150% lương thường."
+     },
+     {
+      "en": "I have to do OT this weekend.",
+      "vi": "Cuối tuần này tôi phải làm thêm giờ."
+     }
+    ]
+   },
+   {
+    "pos": "abbreviation",
+    "vi": "hiệp phụ (OT)",
+    "definition": "Viết tắt của overtime trong thể thao Mỹ (bóng rổ, khúc côn cầu).",
+    "examples": [
+     {
+      "en": "The game went into OT.",
+      "vi": "Trận đấu bước vào hiệp phụ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "overtime"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do OT",
+    "vi": "làm thêm giờ"
+   },
+   {
+    "en": "OT pay",
+    "vi": "tiền làm thêm giờ"
+   },
+   {
+    "en": "work overtime",
+    "vi": "làm thêm giờ"
+   },
+   {
+    "en": "unpaid overtime",
+    "vi": "làm thêm không lương"
+   }
+  ],
+  "usage_notes": [
+   "Viết đầy đủ “overtime” trong văn bản trang trọng; nói “work overtime”, không nói “make OT”.",
+   "“tăng ca” trong nhà máy là “overtime shift”."
+  ],
+  "synonyms": [
+   "overtime"
+  ],
+  "related": [
+   "overtime",
+   "salary",
+   "shift",
+   "work"
+  ]
+ },
+ "one-pillar-pagoda": {
+  "ipa": {
+   "uk": "/ˌwʌn ˌpɪlə pəˈɡəʊdə/",
+   "us": "/ˌwʌn ˌpɪlər pəˈɡoʊdə/"
+  },
+  "syllables": "One Pil·lar Pa·go·da",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“pagoda” nhấn âm hai: pa-GO-da /pəˈɡəʊdə/.",
+   "“pillar” /ˈpɪlə/: PI-lơ, không đọc “pi-la”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chùa Một Cột",
+    "definition": "Ngôi chùa ở Hà Nội dựng trên một cột đá giữa hồ sen, xây năm 1049 thời vua Lý Thái Tông.",
+    "examples": [
+     {
+      "en": "The One Pillar Pagoda looks like a lotus flower.",
+      "vi": "Chùa Một Cột trông giống một bông sen."
+     },
+     {
+      "en": "The One Pillar Pagoda is near Ho Chi Minh Mausoleum.",
+      "vi": "Chùa Một Cột ở gần Lăng Chủ tịch Hồ Chí Minh."
+     },
+     {
+      "en": "It was first built in 1049.",
+      "vi": "Chùa được xây lần đầu năm 1049."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lotus pond",
+    "vi": "hồ sen"
+   },
+   {
+    "en": "stone pillar",
+    "vi": "cột đá"
+   },
+   {
+    "en": "Ho Chi Minh Mausoleum",
+    "vi": "Lăng Chủ tịch Hồ Chí Minh"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa và dùng “the”: the One Pillar Pagoda.",
+   "Tên Hán Việt là Diên Hựu tự."
+  ],
+  "related": [
+   "pagoda",
+   "temple-of-literature",
+   "hoan-kiem-lake",
+   "lotus",
+   "heritage-site"
+  ]
+ },
+ "office-building": {
+  "ipa": {
+   "uk": "/ˈɒfɪs ˌbɪldɪŋ/",
+   "us": "/ˈɑːfɪs ˌbɪldɪŋ/"
+  },
+  "syllables": "of·fice build·ing",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“office” nhấn âm đầu: OF-fice /ˈɒfɪs/, âm cuối /s/ rõ.",
+   "“building” chữ “u” câm: /ˈbɪldɪŋ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tòa nhà văn phòng",
+    "definition": "Tòa nhà gồm các văn phòng cho công ty thuê làm việc.",
+    "examples": [
+     {
+      "en": "My company is on the 12th floor of this office building.",
+      "vi": "Công ty tôi ở tầng 12 tòa nhà văn phòng này."
+     },
+     {
+      "en": "Many new office buildings are in District 1.",
+      "vi": "Nhiều tòa nhà văn phòng mới ở Quận 1."
+     },
+     {
+      "en": "The office building has a coffee shop downstairs.",
+      "vi": "Tòa nhà văn phòng có quán cà phê ở tầng dưới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "office buildings"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "high-rise office building",
+    "vi": "tòa văn phòng cao tầng"
+   },
+   {
+    "en": "office tower",
+    "vi": "tòa tháp văn phòng"
+   },
+   {
+    "en": "lobby of the office building",
+    "vi": "sảnh tòa nhà"
+   }
+  ],
+  "usage_notes": [
+   "Tòa rất cao gọi là “office tower” hoặc “skyscraper”.",
+   "Dùng “in” hoặc “on the … floor of”: on the 5th floor of the office building."
+  ],
+  "synonyms": [
+   "office block",
+   "office tower"
+  ],
+  "related": [
+   "office",
+   "building",
+   "lift",
+   "swipe-card",
+   "skyscraper"
+  ]
  }
 }

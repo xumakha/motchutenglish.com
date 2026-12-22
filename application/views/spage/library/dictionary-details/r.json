@@ -25076,5 +25076,1714 @@
    "data-table",
    "result"
   ]
+ },
+ "roll-the-dice": {
+  "ipa": {
+   "uk": "/ˌrəʊl ðə ˈdaɪs/",
+   "us": "/ˌroʊl ðə ˈdaɪs/"
+  },
+  "syllables": "roll the dice",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“roll” có /əʊ/ (Anh) hay /oʊ/ (Mỹ) và /l/ cuối; không đọc “rôn”.",
+   "“dice” đọc /daɪs/, kết thúc /s/ (không phải /z/)."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "gieo xúc xắc",
+    "definition": "Thả hoặc lăn xúc xắc để được một số ngẫu nhiên, thường trong trò chơi.",
+    "examples": [
+     {
+      "en": "Roll the dice and move your counter.",
+      "vi": "Gieo xúc xắc rồi di chuyển quân cờ của bạn."
+     },
+     {
+      "en": "It's your turn to roll the dice.",
+      "vi": "Đến lượt bạn gieo xúc xắc."
+     },
+     {
+      "en": "Roll the dice 30 times and record each number.",
+      "vi": "Gieo xúc xắc 30 lần và ghi lại từng số."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "rolled the dice"
+   },
+   {
+    "label": "V-ing",
+    "form": "rolling the dice"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "roll a six",
+    "vi": "gieo được số sáu",
+    "example": "You need to roll a six to start."
+   },
+   {
+    "en": "roll a double",
+    "vi": "gieo được đôi (hai xúc xắc cùng số)"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "roll the dice (nghĩa bóng)",
+    "vi": "liều một phen, thử vận may",
+    "example": "I decided to roll the dice and start my own shop."
+   }
+  ],
+  "usage_notes": [
+   "“Dice” vốn là số nhiều của “die”, nhưng ngày nay “dice” dùng cả cho số ít: a dice.",
+   "Cũng nói “throw the dice”."
+  ],
+  "confusables": [
+   {
+    "word": "die",
+    "note": "(số ít trang trọng của dice) con xúc xắc; cũng là động từ “chết”."
+   }
+  ],
+  "synonyms": [
+   "throw the dice"
+  ],
+  "related": [
+   "dice",
+   "spinner",
+   "outcome",
+   "toss-a-coin"
+  ]
+ },
+ "right-angle": {
+  "ipa": {
+   "uk": "/ˈraɪt ˌæŋɡl/",
+   "us": "/ˈraɪt ˌæŋɡl/"
+  },
+  "syllables": "right an·gle",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Angle\" đọc /ˈæŋɡl/ có /g/ rõ, khác \"ankle\" /ˈæŋkl/ (mắt cá chân)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "góc vuông",
+    "definition": "Góc bằng 90 độ.",
+    "examples": [
+     {
+      "en": "A square has four right angles.",
+      "vi": "Hình vuông có bốn góc vuông."
+     },
+     {
+      "en": "The two roads meet at a right angle.",
+      "vi": "Hai con đường gặp nhau thành góc vuông."
+     },
+     {
+      "en": "Use a set square to check right angles.",
+      "vi": "Dùng ê-ke để kiểm tra góc vuông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "right angles"
+   },
+   {
+    "label": "Tính từ",
+    "form": "right-angled"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at a right angle",
+    "vi": "thành góc vuông",
+    "example": "The line crosses the road at a right angle."
+   },
+   {
+    "en": "form a right angle",
+    "vi": "tạo thành góc vuông",
+    "example": "The two sides form a right angle."
+   }
+  ],
+  "usage_notes": [
+   "\"Right\" ở đây là \"vuông\", không phải \"bên phải\".",
+   "Người Mỹ cũng viết \"right angle\"; tam giác vuông là \"right triangle\" (Mỹ) hoặc \"right-angled triangle\" (Anh)."
+  ],
+  "confusables": [
+   {
+    "word": "ankle",
+    "note": "mắt cá chân, phát âm gần giống \"angle\"."
+   }
+  ],
+  "related": [
+   "acute-angle",
+   "obtuse-angle",
+   "straight-angle",
+   "perpendicular"
+  ]
+ },
+ "radius": {
+  "ipa": {
+   "uk": "/ˈreɪdiəs/",
+   "us": "/ˈreɪdiəs/"
+  },
+  "syllables": "ra·di·us",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ \"a\" đọc /eɪ/: RAY-di-us, không đọc \"ra-đi-út\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bán kính",
+    "definition": "Đoạn thẳng từ tâm đến một điểm trên đường tròn, hoặc độ dài của nó.",
+    "examples": [
+     {
+      "en": "The radius of the circle is 3 cm.",
+      "vi": "Bán kính hình tròn là 3 cm."
+     },
+     {
+      "en": "The diameter is twice the radius.",
+      "vi": "Đường kính gấp đôi bán kính."
+     },
+     {
+      "en": "Draw a circle with a radius of 4 cm.",
+      "vi": "Vẽ hình tròn bán kính 4 cm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phạm vi, bán kính (khu vực)",
+    "definition": "Khu vực tính từ một điểm ra mọi hướng.",
+    "examples": [
+     {
+      "en": "There are three schools within a radius of 2 km.",
+      "vi": "Có ba trường học trong bán kính 2 km."
+     },
+     {
+      "en": "The shop delivers within a 5 km radius.",
+      "vi": "Cửa hàng giao hàng trong bán kính 5 km."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "radii / radiuses",
+    "ipa": "/ˈreɪdiaɪ/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "within a radius of",
+    "vi": "trong phạm vi bán kính",
+    "example": "No houses stand within a radius of 1 km."
+   },
+   {
+    "en": "radius of a circle",
+    "vi": "bán kính hình tròn",
+    "example": "Measure the radius of the circle."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều trong toán thường là \"radii\".",
+   "Ký hiệu: r."
+  ],
+  "related": [
+   "diameter",
+   "circumference",
+   "circle",
+   "centre"
+  ]
+ },
+ "right-angled-triangle": {
+  "ipa": {
+   "uk": "/ˌraɪt æŋɡld ˈtraɪæŋɡl/",
+   "us": "/ˌraɪt æŋɡld ˈtraɪæŋɡl/"
+  },
+  "syllables": "right-an·gled tri·an·gle",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Angled\" kết thúc bằng /ld/: đọc /ˈæŋɡld/, đừng bỏ âm /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tam giác vuông",
+    "definition": "Tam giác có một góc vuông (90 độ).",
+    "examples": [
+     {
+      "en": "A right-angled triangle has one right angle.",
+      "vi": "Tam giác vuông có một góc vuông."
+     },
+     {
+      "en": "Fold the square to make two right-angled triangles.",
+      "vi": "Gấp hình vuông để được hai tam giác vuông."
+     },
+     {
+      "en": "The longest side of a right-angled triangle is the hypotenuse.",
+      "vi": "Cạnh dài nhất của tam giác vuông là cạnh huyền."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "right-angled triangles"
+   },
+   {
+    "label": "Cách nói Mỹ",
+    "form": "right triangle"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh: \"right-angled triangle\"; Anh – Mỹ: \"right triangle\"."
+  ],
+  "related": [
+   "right-angle",
+   "equilateral-triangle",
+   "isosceles-triangle",
+   "hypotenuse"
+  ]
+ },
+ "rotate": {
+  "ipa": {
+   "uk": "/rəʊˈteɪt/",
+   "us": "/ˈroʊteɪt/"
+  },
+  "syllables": "ro·tate",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Giọng Anh nhấn âm thứ hai ro-TATE; giọng Mỹ thường nhấn âm đầu RO-tate."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "xoay, quay",
+    "definition": "Quay tròn quanh một tâm hoặc một trục.",
+    "pattern": "rotate + N + (by) + số độ",
+    "examples": [
+     {
+      "en": "The Earth rotates once every 24 hours.",
+      "vi": "Trái Đất tự quay một vòng mỗi 24 giờ."
+     },
+     {
+      "en": "Rotate the shape 90 degrees clockwise.",
+      "vi": "Xoay hình 90 độ theo chiều kim đồng hồ."
+     },
+     {
+      "en": "The fan blades rotate very fast.",
+      "vi": "Cánh quạt quay rất nhanh."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "luân phiên, thay phiên",
+    "definition": "Thay nhau làm một việc hoặc đổi vị trí theo lượt.",
+    "examples": [
+     {
+      "en": "We rotate cleaning duties every week.",
+      "vi": "Chúng tôi luân phiên trực nhật mỗi tuần."
+     },
+     {
+      "en": "Farmers rotate crops to keep the soil healthy.",
+      "vi": "Nông dân luân canh để giữ đất tốt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "rotated"
+   },
+   {
+    "label": "V-ing",
+    "form": "rotating"
+   },
+   {
+    "label": "Danh từ",
+    "form": "rotation",
+    "ipa": "/rəʊˈteɪʃn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rotate clockwise",
+    "vi": "xoay theo chiều kim đồng hồ",
+    "example": "Rotate the triangle clockwise."
+   },
+   {
+    "en": "rotate 90 degrees",
+    "vi": "xoay 90 độ",
+    "example": "Rotate the picture 90 degrees."
+   },
+   {
+    "en": "rotate around",
+    "vi": "quay quanh",
+    "example": "The Moon rotates around the Earth."
+   }
+  ],
+  "usage_notes": [
+   "Trong thiên văn, \"rotate\" là tự quay quanh trục; \"orbit/revolve\" là quay quanh vật khác."
+  ],
+  "synonyms": [
+   "turn",
+   "spin",
+   "revolve"
+  ],
+  "related": [
+   "clockwise",
+   "anticlockwise",
+   "quarter-turn",
+   "half-turn"
+  ]
+ },
+ "reflection": {
+  "ipa": {
+   "uk": "/rɪˈflekʃn/",
+   "us": "/rɪˈflekʃn/"
+  },
+  "syllables": "re·flec·tion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: re-FLEC-tion; \"-tion\" đọc /ʃn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình phản chiếu, bóng (trong gương, mặt nước)",
+    "definition": "Hình ảnh thấy được trong gương hoặc trên mặt nước.",
+    "examples": [
+     {
+      "en": "I saw my reflection in the window.",
+      "vi": "Tôi thấy bóng mình trong cửa kính."
+     },
+     {
+      "en": "The reflection of the pagoda is on the lake.",
+      "vi": "Bóng ngôi chùa in trên mặt hồ."
+     },
+     {
+      "en": "The cat looked at its reflection in the mirror.",
+      "vi": "Con mèo nhìn hình phản chiếu của nó trong gương."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phép đối xứng (trục)",
+    "definition": "Trong toán, phép biến hình lật một hình qua một đường thẳng.",
+    "examples": [
+     {
+      "en": "Draw the reflection of the shape in the mirror line.",
+      "vi": "Vẽ hình đối xứng của hình qua trục."
+     },
+     {
+      "en": "A reflection flips a shape over a line.",
+      "vi": "Phép đối xứng lật hình qua một đường thẳng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự suy ngẫm, phản ánh",
+    "definition": "Việc suy nghĩ kỹ; hoặc điều cho thấy bản chất của cái gì.",
+    "examples": [
+     {
+      "en": "After some reflection, she changed her mind.",
+      "vi": "Sau khi suy nghĩ, cô ấy đổi ý."
+     },
+     {
+      "en": "Your grades are a reflection of your hard work.",
+      "vi": "Điểm số phản ánh sự chăm chỉ của bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "reflections"
+   },
+   {
+    "label": "Động từ",
+    "form": "reflect",
+    "ipa": "/rɪˈflekt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "see your reflection",
+    "vi": "thấy bóng mình",
+    "example": "She saw her reflection in the water."
+   },
+   {
+    "en": "on reflection",
+    "vi": "nghĩ kỹ lại thì",
+    "example": "On reflection, I think you are right."
+   },
+   {
+    "en": "a reflection of",
+    "vi": "sự phản ánh của",
+    "example": "The film is a reflection of modern life."
+   }
+  ],
+  "usage_notes": [
+   "\"On reflection\" là cụm trang trọng, dùng để nói mình đã nghĩ lại."
+  ],
+  "related": [
+   "mirror",
+   "symmetry",
+   "line-of-symmetry",
+   "reflect"
+  ]
+ },
+ "ratio": {
+  "ipa": {
+   "uk": "/ˈreɪʃiəʊ/",
+   "us": "/ˈreɪʃioʊ/"
+  },
+  "syllables": "ra·ti·o",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /ˈreɪʃiəʊ/: \"ti\" đọc thành /ʃi/ như \"si\" uốn lưỡi, không đọc \"ra-ti-ô\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tỉ số, tỉ lệ",
+    "definition": "Mối quan hệ về lượng giữa hai số, viết dạng a : b.",
+    "examples": [
+     {
+      "en": "The ratio of boys to girls is 2 to 3.",
+      "vi": "Tỉ số giữa nam và nữ là 2 : 3."
+     },
+     {
+      "en": "Mix rice and water in a ratio of 1 to 2.",
+      "vi": "Trộn gạo và nước theo tỉ lệ 1 : 2."
+     },
+     {
+      "en": "Write the ratio in its simplest form.",
+      "vi": "Viết tỉ số ở dạng tối giản."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ratios"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the ratio of",
+    "vi": "theo tỉ lệ",
+    "example": "The money was shared in the ratio of 3 to 1."
+   },
+   {
+    "en": "ratio of A to B",
+    "vi": "tỉ số của A so với B",
+    "example": "What is the ratio of red to blue?"
+   },
+   {
+    "en": "teacher-student ratio",
+    "vi": "tỉ lệ giáo viên trên học sinh",
+    "example": "The school has a low teacher-student ratio."
+   }
+  ],
+  "usage_notes": [
+   "\"2 : 3\" đọc là \"two to three\"."
+  ],
+  "synonyms": [
+   "proportion",
+   "rate"
+  ],
+  "related": [
+   "percentage",
+   "fraction",
+   "map-scale"
+  ]
+ },
+ "remainder": {
+  "ipa": {
+   "uk": "/rɪˈmeɪndə/",
+   "us": "/rɪˈmeɪndər/"
+  },
+  "syllables": "re·main·der",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: re-MAIN-der; \"ai\" đọc /eɪ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số dư",
+    "definition": "Phần còn lại khi một số không chia hết cho số khác.",
+    "examples": [
+     {
+      "en": "17 divided by 5 is 3, remainder 2.",
+      "vi": "17 chia 5 được 3, dư 2."
+     },
+     {
+      "en": "There is no remainder in this division.",
+      "vi": "Phép chia này không có số dư."
+     },
+     {
+      "en": "The remainder must be smaller than the divisor.",
+      "vi": "Số dư phải nhỏ hơn số chia."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phần còn lại",
+    "definition": "Phần còn lại sau khi đã dùng hoặc lấy đi một phần.",
+    "examples": [
+     {
+      "en": "I spent the remainder of the day at home.",
+      "vi": "Tôi ở nhà suốt phần còn lại của ngày."
+     },
+     {
+      "en": "The remainder of the students went home.",
+      "vi": "Số học sinh còn lại đã về nhà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "remainders"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the remainder of",
+    "vi": "phần còn lại của",
+    "example": "She stayed for the remainder of the year."
+   },
+   {
+    "en": "with a remainder of",
+    "vi": "có số dư là",
+    "example": "25 ÷ 4 = 6 with a remainder of 1."
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt trong phép chia là \"r\": 17 ÷ 5 = 3 r 2."
+  ],
+  "synonyms": [
+   "rest"
+  ],
+  "related": [
+   "division",
+   "quotient",
+   "divide"
+  ]
+ },
+ "round-a-number": {
+  "ipa": {
+   "uk": "/ˌraʊnd ə ˈnʌmbə/",
+   "us": "/ˌraʊnd ə ˈnʌmbər/"
+  },
+  "syllables": "round a num·ber",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Round\" có /aʊ/ như \"ao\" và /nd/ cuối; nối với \"a\": /raʊndə/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "làm tròn số",
+    "definition": "Đổi một số thành số gần nhất dễ dùng hơn, như hàng chục, hàng trăm.",
+    "examples": [
+     {
+      "en": "Round the number 47 to the nearest ten.",
+      "vi": "Làm tròn số 47 đến hàng chục."
+     },
+     {
+      "en": "When you round a number, look at the next digit.",
+      "vi": "Khi làm tròn số, hãy nhìn chữ số bên phải."
+     },
+     {
+      "en": "Round 3.68 to one decimal place.",
+      "vi": "Làm tròn 3,68 đến một chữ số thập phân."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "round up",
+    "vi": "làm tròn lên",
+    "example": "Round 45 up to 50."
+   },
+   {
+    "en": "round down",
+    "vi": "làm tròn xuống",
+    "example": "Round 42 down to 40."
+   },
+   {
+    "en": "to the nearest ten",
+    "vi": "đến hàng chục gần nhất",
+    "example": "Round 68 to the nearest ten."
+   }
+  ],
+  "usage_notes": [
+   "Quy tắc: chữ số bên phải từ 5 trở lên thì làm tròn lên, dưới 5 thì làm tròn xuống."
+  ],
+  "related": [
+   "whole-number",
+   "estimate",
+   "place-value",
+   "decimal"
+  ]
+ },
+ "raspberry": {
+  "ipa": {
+   "uk": "/ˈrɑːzbəri/",
+   "us": "/ˈræzberi/"
+  },
+  "syllables": "rasp·ber·ry",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ “p” câm: đọc RAZ-bơ-ri, không có âm /p/.",
+   "Chữ “s” đọc /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả mâm xôi",
+    "definition": "Quả mọng nhỏ màu đỏ, gồm nhiều hạt nhỏ, vị chua ngọt.",
+    "examples": [
+     {
+      "en": "We picked raspberries on a farm in Da Lat.",
+      "vi": "Chúng tôi hái mâm xôi ở một nông trại ở Đà Lạt."
+     },
+     {
+      "en": "Raspberries go well with yogurt.",
+      "vi": "Mâm xôi ăn kèm sữa chua rất hợp."
+     },
+     {
+      "en": "She ordered a raspberry smoothie.",
+      "vi": "Cô ấy gọi một ly sinh tố mâm xôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "raspberries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "raspberry jam",
+    "vi": "mứt mâm xôi"
+   },
+   {
+    "en": "fresh raspberries",
+    "vi": "mâm xôi tươi"
+   },
+   {
+    "en": "raspberry smoothie",
+    "vi": "sinh tố mâm xôi"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều đổi “y” thành “ies”: raspberries.",
+   "Cụm “blow a raspberry” là thè lưỡi thổi phì phì để trêu, văn nói thân mật."
+  ],
+  "confusables": [
+   {
+    "word": "blackberry",
+    "note": "quả mâm xôi đen."
+   },
+   {
+    "word": "strawberry",
+    "note": "dâu tây."
+   }
+  ],
+  "related": [
+   "berry",
+   "blackberry",
+   "strawberry",
+   "blueberry"
+  ]
+ },
+ "raisin": {
+  "ipa": {
+   "uk": "/ˈreɪzn/",
+   "us": "/ˈreɪzn/"
+  },
+  "syllables": "rai·sin",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: RÂY-zn; “s” đọc /z/.",
+   "Âm tiết thứ hai gần như không có nguyên âm, đọc /zn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nho khô",
+    "definition": "Quả nho đã phơi hoặc sấy khô, vị ngọt.",
+    "examples": [
+     {
+      "en": "My son likes raisins in his bread.",
+      "vi": "Con trai tôi thích bánh mì có nho khô."
+     },
+     {
+      "en": "Put a handful of raisins in the cake.",
+      "vi": "Cho một nắm nho khô vào bánh."
+     },
+     {
+      "en": "Raisins are a healthy snack for children.",
+      "vi": "Nho khô là món ăn vặt tốt cho trẻ em."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "raisins"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a handful of raisins",
+    "vi": "một nắm nho khô"
+   },
+   {
+    "en": "raisin bread",
+    "vi": "bánh mì nho khô"
+   },
+   {
+    "en": "raisin cookies",
+    "vi": "bánh quy nho khô"
+   }
+  ],
+  "usage_notes": [
+   "Raisin chỉ dùng cho nho khô, không dùng cho mận khô (prune).",
+   "Đừng nhầm với “reason” /ˈriːzn/ (lý do): nguyên âm đầu khác."
+  ],
+  "confusables": [
+   {
+    "word": "reason",
+    "note": "lý do, phát âm /ˈriːzn/."
+   },
+   {
+    "word": "grape",
+    "note": "nho tươi."
+   }
+  ],
+  "related": [
+   "grape",
+   "dried fruit",
+   "prune"
+  ]
+ },
+ "rose-apple": {
+  "ipa": {
+   "uk": "/ˈrəʊz æpl/",
+   "us": "/ˈroʊz æpl/"
+  },
+  "syllables": "rose ap·ple",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở “rose”; “s” trong rose đọc /z/.",
+   "“apple” đọc /ˈæpl/, âm /l/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả roi, quả mận (miền Nam)",
+    "definition": "Quả hình chuông, vỏ đỏ hoặc xanh, giòn, nhiều nước.",
+    "examples": [
+     {
+      "en": "Rose apples are crunchy and refreshing.",
+      "vi": "Quả roi giòn và mát."
+     },
+     {
+      "en": "In the South, people call rose apples “mận”.",
+      "vi": "Ở miền Nam, người ta gọi quả roi là mận."
+     },
+     {
+      "en": "We dipped rose apples in chilli salt.",
+      "vi": "Chúng tôi chấm roi với muối ớt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rose apples"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "red rose apples",
+    "vi": "roi đỏ, mận đỏ"
+   },
+   {
+    "en": "rose apple tree",
+    "vi": "cây roi"
+   },
+   {
+    "en": "dip in chilli salt",
+    "vi": "chấm muối ớt"
+   }
+  ],
+  "usage_notes": [
+   "Nhiều người cũng gọi quả này là wax apple hoặc water apple.",
+   "Đây không phải plum (mận Bắc)."
+  ],
+  "confusables": [
+   {
+    "word": "plum",
+    "note": "mận Bắc, quả tròn có hạt cứng."
+   }
+  ],
+  "synonyms": [
+   "wax apple"
+  ],
+  "related": [
+   "fruit",
+   "tropical fruit",
+   "apple"
+  ]
+ },
+ "ripe": {
+  "ipa": {
+   "uk": "/raɪp/",
+   "us": "/raɪp/"
+  },
+  "syllables": "ripe",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc RAI-p, âm /p/ cuối mím môi dứt khoát.",
+   "Chữ “e” cuối câm; khác “rip” /rɪp/ (xé)."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "chín (quả, hạt)",
+    "definition": "Đã phát triển đủ, mềm và ngọt, sẵn sàng để ăn hoặc thu hoạch.",
+    "examples": [
+     {
+      "en": "These mangoes are ripe and sweet.",
+      "vi": "Những quả xoài này đã chín và ngọt."
+     },
+     {
+      "en": "Wait until the bananas are ripe.",
+      "vi": "Đợi chuối chín đã."
+     },
+     {
+      "en": "The rice is ripe, so farmers start harvesting.",
+      "vi": "Lúa đã chín nên nông dân bắt đầu gặt."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chín muồi, đến lúc",
+    "definition": "Đã sẵn sàng hoặc đã đến thời điểm cho việc gì.",
+    "pattern": "ripe for + N",
+    "examples": [
+     {
+      "en": "The time is ripe for change.",
+      "vi": "Đã đến lúc thay đổi."
+     },
+     {
+      "en": "The town is ripe for tourism.",
+      "vi": "Thị trấn đã sẵn sàng để phát triển du lịch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "riper"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "ripest"
+   },
+   {
+    "label": "Động từ",
+    "form": "ripen"
+   },
+   {
+    "label": "Danh từ",
+    "form": "ripeness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ripe fruit",
+    "vi": "quả chín"
+   },
+   {
+    "en": "fully ripe",
+    "vi": "chín hẳn"
+   },
+   {
+    "en": "ripe mango",
+    "vi": "xoài chín"
+   },
+   {
+    "en": "ripe for",
+    "vi": "chín muồi cho",
+    "example": "The market is ripe for new ideas."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a ripe old age",
+    "vi": "sống đến tuổi rất cao",
+    "example": "She lived to a ripe old age."
+   }
+  ],
+  "usage_notes": [
+   "Ripe chỉ dùng cho quả, hạt chín tự nhiên; thức ăn “chín” do nấu là cooked.",
+   "Trái nghĩa: unripe hoặc green (còn xanh)."
+  ],
+  "confusables": [
+   {
+    "word": "cooked",
+    "note": "chín (do nấu), như cooked rice."
+   },
+   {
+    "word": "rip",
+    "note": "xé rách."
+   }
+  ],
+  "antonyms": [
+   "unripe",
+   "green"
+  ],
+  "related": [
+   "ripen",
+   "rotten",
+   "juicy",
+   "fruit"
+  ]
+ },
+ "rotten": {
+  "ipa": {
+   "uk": "/ˈrɒtn/",
+   "us": "/ˈrɑːtn/"
+  },
+  "syllables": "rot·ten",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm tiết thứ hai không có nguyên âm rõ: ROT-n, /t/ bật qua mũi.",
+   "Giọng Mỹ đọc âm đầu như “a”: /ˈrɑːtn/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thối, hỏng, mục",
+    "definition": "Đã bị hư, phân hủy, có mùi khó chịu, không dùng được.",
+    "examples": [
+     {
+      "en": "This apple is rotten inside.",
+      "vi": "Quả táo này bị thối bên trong."
+     },
+     {
+      "en": "Throw away the rotten eggs.",
+      "vi": "Vứt mấy quả trứng thối đi."
+     },
+     {
+      "en": "The old bridge has rotten wood.",
+      "vi": "Cây cầu cũ có gỗ đã mục."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tồi tệ, tệ hại (thân mật)",
+    "definition": "Rất xấu, khó chịu; dùng trong văn nói.",
+    "examples": [
+     {
+      "en": "I feel rotten today.",
+      "vi": "Hôm nay tôi thấy người khó chịu quá."
+     },
+     {
+      "en": "What rotten luck!",
+      "vi": "Xui xẻo thật!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "rot"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rotten fruit",
+    "vi": "trái cây thối"
+   },
+   {
+    "en": "rotten egg",
+    "vi": "trứng thối"
+   },
+   {
+    "en": "rotten teeth",
+    "vi": "răng sâu, răng hỏng"
+   },
+   {
+    "en": "smell rotten",
+    "vi": "có mùi thối"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a rotten apple",
+    "vi": "con sâu làm rầu nồi canh",
+    "example": "One rotten apple can spoil the whole team."
+   }
+  ],
+  "usage_notes": [
+   "Thực phẩm “hỏng” nói chung có thể dùng bad hoặc gone off; rotten nhấn mạnh thối rữa.",
+   "Sữa hỏng thường nói sour milk, không nói rotten milk."
+  ],
+  "confusables": [
+   {
+    "word": "ripe",
+    "note": "chín."
+   },
+   {
+    "word": "rusty",
+    "note": "gỉ sét (kim loại)."
+   }
+  ],
+  "synonyms": [
+   "bad",
+   "spoiled",
+   "decayed"
+  ],
+  "antonyms": [
+   "fresh"
+  ],
+  "related": [
+   "rot",
+   "ripe",
+   "smell"
+  ]
+ },
+ "repeat": {
+  "ipa": {
+   "uk": "/rɪˈpiːt/",
+   "us": "/rɪˈpiːt/"
+  },
+  "syllables": "re·peat",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm âm sau: ri-PIIT, /iː/ dài.",
+   "Âm /t/ cuối phải nghe rõ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nhắc lại, lặp lại",
+    "definition": "Nói hoặc làm lại điều gì lần nữa.",
+    "examples": [
+     {
+      "en": "Listen and repeat after me.",
+      "vi": "Nghe và nhắc lại theo cô."
+     },
+     {
+      "en": "Could you repeat that, please?",
+      "vi": "Bạn nhắc lại được không?"
+     },
+     {
+      "en": "Don't repeat the same mistake.",
+      "vi": "Đừng lặp lại lỗi cũ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "học lại, lưu ban",
+    "definition": "Học lại một lớp hoặc khóa học.",
+    "examples": [
+     {
+      "en": "He had to repeat a year at school.",
+      "vi": "Cậu ấy phải ở lại lớp một năm."
+     },
+     {
+      "en": "She repeated the course and passed.",
+      "vi": "Cô ấy học lại khóa đó và đã đậu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự lặp lại; chương trình phát lại",
+    "definition": "Việc xảy ra lại; chương trình truyền hình được chiếu lại.",
+    "examples": [
+     {
+      "en": "We don't want a repeat of last year's flood.",
+      "vi": "Chúng tôi không muốn trận lụt năm ngoái lặp lại."
+     },
+     {
+      "en": "There are lots of repeats on TV in summer.",
+      "vi": "Mùa hè ti vi chiếu lại nhiều chương trình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "repeats"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "repeated"
+   },
+   {
+    "label": "V-ing",
+    "form": "repeating"
+   },
+   {
+    "label": "Danh từ",
+    "form": "repetition"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "repeatedly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "repeat after me",
+    "vi": "nhắc lại theo tôi"
+   },
+   {
+    "en": "repeat a mistake",
+    "vi": "lặp lại lỗi"
+   },
+   {
+    "en": "repeat a year",
+    "vi": "ở lại lớp"
+   },
+   {
+    "en": "repeat customer",
+    "vi": "khách quen quay lại"
+   }
+  ],
+  "usage_notes": [
+   "Không nói “repeat again” vì repeat đã có nghĩa là làm lại.",
+   "Để nhờ nhắc lại lịch sự: Could you say that again, please? hoặc Pardon?"
+  ],
+  "synonyms": [
+   "say again",
+   "redo"
+  ],
+  "related": [
+   "repetition",
+   "again",
+   "copy"
+  ]
+ },
+ "royal-guard": {
+  "ipa": {
+   "uk": "/ˌrɔɪəl ˈɡɑːd/",
+   "us": "/ˌrɔɪəl ˈɡɑːrd/"
+  },
+  "syllables": "roy·al guard",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“royal” đọc ROI-ơl; /l/ cuối nhẹ.",
+   "“guard” chữ “u” câm: /ɡɑːd/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lính gác hoàng gia, ngự lâm quân",
+    "definition": "Người lính bảo vệ vua, hoàng tộc hoặc cung điện.",
+    "examples": [
+     {
+      "en": "Royal guards stand outside Buckingham Palace.",
+      "vi": "Lính gác hoàng gia đứng ngoài cung điện Buckingham."
+     },
+     {
+      "en": "Tourists love the changing of the royal guard.",
+      "vi": "Du khách thích xem lễ đổi gác hoàng gia."
+     },
+     {
+      "en": "The royal guard did not move or smile.",
+      "vi": "Người lính gác hoàng gia không cử động cũng không cười."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "royal guards"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "changing of the guard",
+    "vi": "lễ đổi gác"
+   },
+   {
+    "en": "stand guard",
+    "vi": "đứng gác"
+   },
+   {
+    "en": "palace guard",
+    "vi": "lính gác cung điện"
+   }
+  ],
+  "usage_notes": [
+   "Guard đọc /ɡɑːd/, chữ “u” không phát âm."
+  ],
+  "related": [
+   "guard",
+   "soldier",
+   "palace",
+   "king",
+   "knight"
+  ]
+ },
+ "rescue": {
+  "ipa": {
+   "uk": "/ˈreskjuː/",
+   "us": "/ˈreskjuː/"
+  },
+  "syllables": "res·cue",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: RES-kiu; “cue” đọc /kjuː/ “kiu”.",
+   "Không đọc “rét-cuê”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "giải cứu, cứu",
+    "definition": "Cứu ai đó thoát khỏi nguy hiểm hoặc tình huống xấu.",
+    "pattern": "rescue somebody from something",
+    "examples": [
+     {
+      "en": "The prince rescued the princess from the tower.",
+      "vi": "Hoàng tử giải cứu công chúa khỏi tòa tháp."
+     },
+     {
+      "en": "Fishermen rescued five people from the sea.",
+      "vi": "Ngư dân cứu được năm người trên biển."
+     },
+     {
+      "en": "Firefighters rescued a cat from the roof.",
+      "vi": "Lính cứu hỏa cứu một con mèo trên mái nhà."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cuộc giải cứu, sự cứu hộ",
+    "definition": "Hành động cứu người khỏi nguy hiểm.",
+    "examples": [
+     {
+      "en": "The rescue took six hours.",
+      "vi": "Cuộc giải cứu kéo dài sáu tiếng."
+     },
+     {
+      "en": "A neighbour came to my rescue.",
+      "vi": "Một người hàng xóm đã đến giúp tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "rescued"
+   },
+   {
+    "label": "V-ing",
+    "form": "rescuing"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "rescuer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rescue team",
+    "vi": "đội cứu hộ",
+    "example": "The rescue team arrived quickly."
+   },
+   {
+    "en": "come to the rescue",
+    "vi": "đến cứu giúp"
+   },
+   {
+    "en": "rescue operation",
+    "vi": "chiến dịch cứu hộ"
+   },
+   {
+    "en": "rescue dog",
+    "vi": "chó cứu hộ; chó được cứu nuôi"
+   },
+   {
+    "en": "search and rescue",
+    "vi": "tìm kiếm cứu nạn"
+   }
+  ],
+  "usage_notes": [
+   "“rescue” nhấn mạnh việc cứu khỏi nguy hiểm trước mắt; “save” dùng rộng hơn (cứu, tiết kiệm, lưu).",
+   "Đi với “from”: rescue somebody from a fire."
+  ],
+  "confusables": [
+   {
+    "word": "save",
+    "note": "cứu; cũng là tiết kiệm, lưu file."
+   }
+  ],
+  "synonyms": [
+   "save",
+   "free"
+  ],
+  "related": [
+   "save",
+   "help",
+   "danger",
+   "hero"
+  ]
+ },
+ "roi": {
+  "ipa": {
+   "uk": "/ˌɑː ˌəʊ ˈaɪ/",
+   "us": "/ˌɑːr ˌoʊ ˈaɪ/"
+  },
+  "syllables": "R·O·I",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “a – âu – ai” /ˌɑːr əʊ ˈaɪ/, không đọc như từ “roi”.",
+   "Nhấn chữ I cuối."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "tỷ suất hoàn vốn (ROI)",
+    "definition": "Viết tắt của return on investment: lợi nhuận thu được so với số tiền đã đầu tư.",
+    "examples": [
+     {
+      "en": "The campaign had a high ROI.",
+      "vi": "Chiến dịch có tỷ suất hoàn vốn cao."
+     },
+     {
+      "en": "We need to measure the ROI of our ads.",
+      "vi": "Chúng ta cần đo hiệu quả đầu tư của quảng cáo."
+     },
+     {
+      "en": "Training staff gives a good ROI.",
+      "vi": "Đào tạo nhân viên mang lại lợi ích xứng đáng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "return on investment"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "high ROI",
+    "vi": "tỷ suất hoàn vốn cao"
+   },
+   {
+    "en": "measure ROI",
+    "vi": "đo ROI"
+   },
+   {
+    "en": "calculate ROI",
+    "vi": "tính ROI"
+   },
+   {
+    "en": "ROI on something",
+    "vi": "lợi nhuận từ khoản đầu tư vào"
+   }
+  ],
+  "usage_notes": [
+   "ROI thường tính bằng phần trăm: lợi nhuận chia vốn đầu tư.",
+   "Đi với giới từ “on”: the ROI on marketing."
+  ],
+  "related": [
+   "investment",
+   "profit",
+   "kpi",
+   "revenue"
+  ]
+ },
+ "rsvp": {
+  "ipa": {
+   "uk": "/ˌɑː ˌes ˌviː ˈpiː/",
+   "us": "/ˌɑːr ˌes ˌviː ˈpiː/"
+  },
+  "syllables": "R·S·V·P",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “a – ét – vi – pi” /ˌɑːr es viː ˈpiː/.",
+   "Phân biệt V /viː/ và P /piː/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "xin hồi âm, xác nhận tham dự (RSVP)",
+    "definition": "Viết tắt của tiếng Pháp répondez s'il vous plaît: đề nghị người được mời báo có đến hay không.",
+    "examples": [
+     {
+      "en": "Please RSVP by 10 May.",
+      "vi": "Vui lòng xác nhận tham dự trước ngày 10 tháng 5."
+     },
+     {
+      "en": "Only half of the guests have RSVPed.",
+      "vi": "Mới có một nửa khách xác nhận tham dự."
+     },
+     {
+      "en": "The wedding invitation says RSVP.",
+      "vi": "Thiệp cưới có ghi xin hồi âm."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "xác nhận tham dự",
+    "definition": "Trả lời lời mời là có đến hay không.",
+    "pattern": "RSVP to + sự kiện",
+    "examples": [
+     {
+      "en": "Did you RSVP to the party?",
+      "vi": "Bạn đã xác nhận đi dự tiệc chưa?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "RSVPed / RSVP'd"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "RSVP by + ngày",
+    "vi": "xác nhận trước ngày"
+   },
+   {
+    "en": "RSVP card",
+    "vi": "thiệp hồi âm"
+   },
+   {
+    "en": "RSVP to an invitation",
+    "vi": "hồi âm lời mời"
+   }
+  ],
+  "usage_notes": [
+   "Về lý thuyết “Please RSVP” bị thừa vì RSVP đã có nghĩa “xin vui lòng trả lời”, nhưng thực tế câu này rất phổ biến.",
+   "Hay gặp trên thiệp cưới, thiệp mời sự kiện."
+  ],
+  "related": [
+   "invitation",
+   "wedding",
+   "party",
+   "guest"
+  ]
+ },
+ "rice-terraces": {
+  "ipa": {
+   "uk": "/ˈraɪs ˌterəsɪz/",
+   "us": "/ˈraɪs ˌterəsɪz/"
+  },
+  "syllables": "rice ter·ra·ces",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“terraces” nhấn âm đầu: TE-ra-ses; đuôi /sɪz/ thêm một âm tiết.",
+   "“rice” /raɪs/ kết thúc /s/, khác “rise” /raɪz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ruộng bậc thang",
+    "definition": "Những thửa ruộng lúa xếp thành bậc trên sườn đồi núi.",
+    "examples": [
+     {
+      "en": "The rice terraces in Mu Cang Chai are stunning.",
+      "vi": "Ruộng bậc thang ở Mù Cang Chải đẹp ngỡ ngàng."
+     },
+     {
+      "en": "The best time to see the rice terraces is September.",
+      "vi": "Thời điểm đẹp nhất ngắm ruộng bậc thang là tháng Chín."
+     },
+     {
+      "en": "Farmers built these rice terraces by hand.",
+      "vi": "Nông dân tự tay làm nên những thửa ruộng bậc thang này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "rice terrace"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "golden rice terraces",
+    "vi": "ruộng bậc thang mùa lúa chín"
+   },
+   {
+    "en": "terraced fields",
+    "vi": "ruộng bậc thang"
+   },
+   {
+    "en": "Sa Pa rice terraces",
+    "vi": "ruộng bậc thang Sa Pa"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều “rice terraces”; cũng nói “terraced rice fields”.",
+   "“terrace” còn là sân hiên, ban công rộng."
+  ],
+  "synonyms": [
+   "terraced fields",
+   "terraced rice fields"
+  ],
+  "related": [
+   "rice",
+   "field",
+   "mountain",
+   "farmer",
+   "ethnic-minority"
+  ]
+ },
+ "remind": {
+  "ipa": {
+   "uk": "/rɪˈmaɪnd/",
+   "us": "/rɪˈmaɪnd/"
+  },
+  "syllables": "re·mind",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: re-MIND. “mind” đọc /maɪnd/ có /nd/ cuối.",
+   "Âm đầu /rɪ/ ngắn, không đọc “ri” dài."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nhắc, nhắc nhở",
+    "definition": "Làm cho ai nhớ điều cần làm hoặc điều đã biết.",
+    "pattern": "remind someone to V · remind someone about/of something · remind someone that…",
+    "examples": [
+     {
+      "en": "Please remind me to call my mum tonight.",
+      "vi": "Nhắc mình tối nay gọi cho mẹ nhé."
+     },
+     {
+      "en": "The teacher reminded us about the test.",
+      "vi": "Cô giáo nhắc chúng tôi về bài kiểm tra."
+     },
+     {
+      "en": "My phone reminds me to drink water.",
+      "vi": "Điện thoại nhắc tôi uống nước."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm nhớ đến, gợi nhớ",
+    "definition": "Khiến ai nghĩ đến một người hoặc điều gì vì giống nhau.",
+    "pattern": "remind someone of something/someone",
+    "examples": [
+     {
+      "en": "This song reminds me of my hometown.",
+      "vi": "Bài hát này làm tôi nhớ quê."
+     },
+     {
+      "en": "You remind me of your father.",
+      "vi": "Con làm bác nhớ đến bố con."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "reminds"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "reminded"
+   },
+   {
+    "label": "V-ing",
+    "form": "reminding"
+   },
+   {
+    "label": "Danh từ",
+    "form": "reminder",
+    "ipa": "/rɪˈmaɪndə/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "remind someone to do",
+    "vi": "nhắc ai làm gì"
+   },
+   {
+    "en": "remind someone of",
+    "vi": "gợi cho ai nhớ đến"
+   },
+   {
+    "en": "gentle reminder",
+    "vi": "lời nhắc nhẹ nhàng",
+    "example": "Just a gentle reminder about tomorrow's meeting."
+   },
+   {
+    "en": "send a reminder",
+    "vi": "gửi lời nhắc"
+   }
+  ],
+  "usage_notes": [
+   "Phân biệt “remember” (tự nhớ) và “remind” (nhắc người khác nhớ): Remind me = Hãy nhắc tôi.",
+   "“Remind of” là gợi nhớ vì giống nhau; “remind about” là nhắc một việc cần làm."
+  ],
+  "confusables": [
+   {
+    "word": "remember",
+    "note": "nhớ (chính mình nhớ), không có tân ngữ là người được nhắc."
+   }
+  ],
+  "related": [
+   "reminder",
+   "remember",
+   "memory",
+   "to-do-list"
+  ]
  }
 }

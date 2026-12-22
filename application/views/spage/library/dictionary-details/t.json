@@ -35758,5 +35758,2339 @@
    "coin",
    "tail"
   ]
+ },
+ "tonne": {
+  "ipa": {
+   "uk": "/tʌn/",
+   "us": "/tʌn/"
+  },
+  "syllables": "tonne",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /tʌn/ như “tăn”, giống hệt “ton”; chữ “ne” cuối câm.",
+   "Không đọc “tôn” hay “tôn-nơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tấn",
+    "definition": "Đơn vị đo khối lượng trong hệ mét, bằng 1.000 ki-lô-gam (viết tắt t).",
+    "examples": [
+     {
+      "en": "The truck can carry five tonnes of rice.",
+      "vi": "Xe tải có thể chở năm tấn gạo."
+     },
+     {
+      "en": "An adult elephant weighs about four tonnes.",
+      "vi": "Một con voi trưởng thành nặng khoảng bốn tấn."
+     },
+     {
+      "en": "Vietnam exports millions of tonnes of coffee.",
+      "vi": "Việt Nam xuất khẩu hàng triệu tấn cà phê."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tonnes"
+   },
+   {
+    "label": "Biến thể",
+    "form": "metric ton"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "t"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tonnes of",
+    "vi": "... tấn",
+    "example": "ten tonnes of steel"
+   },
+   {
+    "en": "per tonne",
+    "vi": "mỗi tấn"
+   },
+   {
+    "en": "a ten-tonne truck",
+    "vi": "xe tải mười tấn"
+   }
+  ],
+  "usage_notes": [
+   "“Tonne” (hệ mét, 1.000 kg) khác “ton” (tấn Anh/Mỹ, khoảng 907–1.016 kg) dù đọc giống nhau.",
+   "Văn nói “tons of” còn nghĩa là “rất nhiều”: tons of homework."
+  ],
+  "confusables": [
+   {
+    "word": "ton",
+    "note": "tấn kiểu Anh/Mỹ; cũng dùng nghĩa “rất nhiều”."
+   },
+   {
+    "word": "tone",
+    "note": "giọng, tông; phát âm /təʊn/."
+   }
+  ],
+  "synonyms": [
+   "metric ton"
+  ],
+  "related": [
+   "kilogram",
+   "weight",
+   "ton"
+  ]
+ },
+ "tell-the-time": {
+  "ipa": {
+   "uk": "/ˌtel ðə ˈtaɪm/",
+   "us": "/ˌtel ðə ˈtaɪm/"
+  },
+  "syllables": "tell the time",
+  "level": "A1",
+  "pronunciation_tips": [
+   "\"The\" đọc yếu /ðə/, đặt đầu lưỡi giữa hai răng, không đọc thành \"đờ\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "xem giờ, biết đọc giờ",
+    "definition": "Nhìn đồng hồ và nói được bây giờ là mấy giờ.",
+    "examples": [
+     {
+      "en": "My little brother is learning to tell the time.",
+      "vi": "Em trai tôi đang học xem giờ."
+     },
+     {
+      "en": "Can you tell the time on this clock?",
+      "vi": "Bạn có đọc được giờ trên đồng hồ này không?"
+     },
+     {
+      "en": "Children learn to tell the time in grade two.",
+      "vi": "Học sinh học xem đồng hồ ở lớp hai."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "told the time"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh: \"tell the time\"; Anh – Mỹ hay nói \"tell time\" (không có \"the\").",
+   "Muốn hỏi giờ người khác, dùng \"Can you tell me the time?\" chứ không phải \"tell the time\"."
+  ],
+  "related": [
+   "what-time",
+   "clock",
+   "hour-hand",
+   "minute-hand"
+  ]
+ },
+ "tangram": {
+  "ipa": {
+   "uk": "/ˈtæŋɡræm/",
+   "us": "/ˈtæŋɡræm/"
+  },
+  "syllables": "tan·gram",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: TAN-gram; \"n\" trước \"g\" đọc /ŋ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bộ xếp hình trí uẩn (tangram)",
+    "definition": "Trò chơi gồm bảy mảnh hình học ghép thành nhiều hình khác nhau.",
+    "examples": [
+     {
+      "en": "A tangram has seven pieces.",
+      "vi": "Bộ trí uẩn có bảy mảnh."
+     },
+     {
+      "en": "We made a cat with the tangram pieces.",
+      "vi": "Chúng tôi xếp hình con mèo bằng các mảnh trí uẩn."
+     },
+     {
+      "en": "Tangram puzzles help children learn shapes.",
+      "vi": "Trò xếp hình trí uẩn giúp trẻ học về các hình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tangrams"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tangram puzzle",
+    "vi": "câu đố xếp hình tangram",
+    "example": "Can you solve this tangram puzzle?"
+   },
+   {
+    "en": "tangram pieces",
+    "vi": "các mảnh tangram",
+    "example": "Put the tangram pieces back in the box."
+   }
+  ],
+  "usage_notes": [
+   "Bộ tangram gồm 5 tam giác, 1 hình vuông và 1 hình bình hành."
+  ],
+  "related": [
+   "puzzle",
+   "shape",
+   "triangle",
+   "parallelogram"
+  ]
+ },
+ "trace": {
+  "ipa": {
+   "uk": "/treɪs/",
+   "us": "/treɪs/"
+  },
+  "syllables": "trace",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /treɪs/ với /s/ cuối; cụm /tr/ đọc liền, không chèn \"tơ\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đồ theo, vẽ theo nét",
+    "definition": "Đặt giấy mỏng lên hình rồi vẽ theo đường nét bên dưới.",
+    "examples": [
+     {
+      "en": "Trace the shape onto tracing paper.",
+      "vi": "Đồ hình lên giấy can."
+     },
+     {
+      "en": "Children trace the letters to practise writing.",
+      "vi": "Trẻ em tô theo nét chữ để tập viết."
+     },
+     {
+      "en": "Trace the outline of your hand.",
+      "vi": "Vẽ theo viền bàn tay của bạn."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tìm ra, lần theo dấu vết",
+    "definition": "Tìm ai hoặc cái gì bằng cách lần theo thông tin.",
+    "examples": [
+     {
+      "en": "Police traced the stolen motorbike.",
+      "vi": "Cảnh sát đã lần ra chiếc xe máy bị trộm."
+     },
+     {
+      "en": "She traced her family history back to Nam Dinh.",
+      "vi": "Cô ấy truy nguồn gốc gia đình về tận Nam Định."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dấu vết, vết tích",
+    "definition": "Dấu hiệu nhỏ cho thấy ai đó hay cái gì đã từng ở đó.",
+    "examples": [
+     {
+      "en": "There was no trace of the cat.",
+      "vi": "Không thấy dấu vết nào của con mèo."
+     },
+     {
+      "en": "The thief left without a trace.",
+      "vi": "Tên trộm biến mất không để lại dấu vết."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "một chút, lượng rất nhỏ",
+    "definition": "Lượng rất nhỏ, khó nhận thấy.",
+    "examples": [
+     {
+      "en": "I heard a trace of sadness in her voice.",
+      "vi": "Tôi nghe thấy chút buồn trong giọng cô ấy."
+     },
+     {
+      "en": "The water had traces of salt.",
+      "vi": "Nước có lẫn một chút muối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "traces"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "traced"
+   },
+   {
+    "label": "V-ing",
+    "form": "tracing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "without a trace",
+    "vi": "không dấu vết",
+    "example": "The ship disappeared without a trace."
+   },
+   {
+    "en": "trace back to",
+    "vi": "truy về, có nguồn gốc từ",
+    "example": "This custom traces back to the 15th century."
+   },
+   {
+    "en": "tracing paper",
+    "vi": "giấy can",
+    "example": "Put tracing paper over the map."
+   },
+   {
+    "en": "a trace of",
+    "vi": "một chút",
+    "example": "There was a trace of a smile on his face."
+   }
+  ],
+  "usage_notes": [
+   "Trong toán, \"trace\" là đồ hình để kiểm tra phép quay, phép đối xứng."
+  ],
+  "related": [
+   "draw",
+   "copy",
+   "outline",
+   "track"
+  ]
+ },
+ "two-thirds": {
+  "ipa": {
+   "uk": "/ˌtuː ˈθɜːdz/",
+   "us": "/ˌtuː ˈθɝːdz/"
+  },
+  "syllables": "two thirds",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Cuối từ là cụm /θ/ + /dz/; đọc chậm \"thơ-dz\" rồi nhanh dần."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hai phần ba",
+    "definition": "Hai trong ba phần bằng nhau của một tổng thể (2/3).",
+    "examples": [
+     {
+      "en": "Two thirds of the students walk to school.",
+      "vi": "Hai phần ba học sinh đi bộ đến trường."
+     },
+     {
+      "en": "Fill the glass two thirds full.",
+      "vi": "Rót đầy hai phần ba cốc."
+     },
+     {
+      "en": "Two thirds of 9 is 6.",
+      "vi": "Hai phần ba của 9 là 6."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Tử số lớn hơn 1 thì mẫu số thêm \"s\": two thirds.",
+   "Động từ chia theo danh từ sau \"of\": two thirds of the water is ..., two thirds of the students are ..."
+  ],
+  "related": [
+   "one-third",
+   "three-quarters",
+   "fraction"
+  ]
+ },
+ "three-quarters": {
+  "ipa": {
+   "uk": "/ˌθriː ˈkwɔːtəz/",
+   "us": "/ˌθriː ˈkwɔːrtərz/"
+  },
+  "syllables": "three quar·ters",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Three\" bắt đầu bằng /θr/, đặt lưỡi giữa răng rồi chuyển nhanh sang /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ba phần tư",
+    "definition": "Ba trong bốn phần bằng nhau, tức 3/4 hay 75%.",
+    "examples": [
+     {
+      "en": "Three quarters of the pizza is gone.",
+      "vi": "Ba phần tư cái pizza đã hết."
+     },
+     {
+      "en": "The bottle is three quarters full.",
+      "vi": "Cái chai đầy ba phần tư."
+     },
+     {
+      "en": "Three quarters of an hour is 45 minutes.",
+      "vi": "Ba phần tư giờ là 45 phút."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Có thể nói \"three fourths\" nhưng \"three quarters\" phổ biến hơn.",
+   "Mẫu số 4 thường gọi là \"quarter\" chứ không gọi \"fourth\" trong tiếng Anh – Anh."
+  ],
+  "related": [
+   "quarter",
+   "one-third",
+   "two-thirds",
+   "fraction"
+  ]
+ },
+ "two-fifths": {
+  "ipa": {
+   "uk": "/ˌtuː ˈfɪfθs/",
+   "us": "/ˌtuː ˈfɪfθs/"
+  },
+  "syllables": "two fifths",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Fifths\" có ba phụ âm cuối /fθs/; người bản ngữ đôi khi đọc lướt thành /fɪfs/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hai phần năm",
+    "definition": "Hai trong năm phần bằng nhau (2/5), bằng 40%.",
+    "examples": [
+     {
+      "en": "Two fifths of the pupils like football.",
+      "vi": "Hai phần năm học sinh thích bóng đá."
+     },
+     {
+      "en": "Two fifths of 10 is 4.",
+      "vi": "Hai phần năm của 10 là 4."
+     },
+     {
+      "en": "Shade two fifths of the rectangle.",
+      "vi": "Tô màu hai phần năm hình chữ nhật."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Mẫu số ở số nhiều thêm \"s\": fifths.",
+   "Hai phần năm bằng 0.4 hay 40%."
+  ],
+  "related": [
+   "one-fifth",
+   "three-quarters",
+   "fraction"
+  ]
+ },
+ "tenth": {
+  "ipa": {
+   "uk": "/tenθ/",
+   "us": "/tenθ/"
+  },
+  "syllables": "tenth",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm cuối /nθ/: đọc /n/ rồi đưa lưỡi ra giữa hai răng thổi hơi; không đọc thành \"ten\" hay \"tent\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "một phần mười, hàng phần mười",
+    "definition": "Một trong mười phần bằng nhau; vị trí chữ số đầu tiên sau dấu phẩy.",
+    "examples": [
+     {
+      "en": "One tenth is written 0.1.",
+      "vi": "Một phần mười viết là 0,1."
+     },
+     {
+      "en": "In 3.7, the digit 7 is in the tenths place.",
+      "vi": "Trong 3,7, chữ số 7 ở hàng phần mười."
+     },
+     {
+      "en": "A tenth of the students are absent.",
+      "vi": "Một phần mười học sinh vắng mặt."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thứ mười",
+    "definition": "Đứng ở vị trí số 10.",
+    "examples": [
+     {
+      "en": "Today is my tenth birthday.",
+      "vi": "Hôm nay là sinh nhật lần thứ mười của tôi."
+     },
+     {
+      "en": "We live on the tenth floor.",
+      "vi": "Chúng tôi sống ở tầng mười."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tenths"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tenths place",
+    "vi": "hàng phần mười",
+    "example": "Which digit is in the tenths place?"
+   },
+   {
+    "en": "a tenth of",
+    "vi": "một phần mười của",
+    "example": "A tenth of 50 is 5."
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt số thứ tự: 10th."
+  ],
+  "related": [
+   "hundredth",
+   "thousandth",
+   "decimal",
+   "ten"
+  ]
+ },
+ "thousandth": {
+  "ipa": {
+   "uk": "/ˈθaʊzndθ/",
+   "us": "/ˈθaʊzndθ/"
+  },
+  "syllables": "thou·sandth",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Từ có /θ/ ở cả đầu và cuối: đặt lưỡi giữa răng ở cả hai chỗ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "một phần nghìn, hàng phần nghìn",
+    "definition": "Một trong một nghìn phần bằng nhau; chữ số thứ ba sau dấu phẩy.",
+    "examples": [
+     {
+      "en": "One thousandth is written 0.001.",
+      "vi": "Một phần nghìn viết là 0,001."
+     },
+     {
+      "en": "In 2.345, the digit 5 is in the thousandths place.",
+      "vi": "Trong 2,345, chữ số 5 ở hàng phần nghìn."
+     },
+     {
+      "en": "A millimetre is a thousandth of a metre.",
+      "vi": "Một mi-li-mét bằng một phần nghìn mét."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thứ một nghìn",
+    "definition": "Đứng ở vị trí số 1000.",
+    "examples": [
+     {
+      "en": "She was the thousandth visitor today.",
+      "vi": "Cô ấy là vị khách thứ một nghìn hôm nay."
+     },
+     {
+      "en": "Our shop sold its thousandth bike.",
+      "vi": "Cửa hàng của chúng tôi bán được chiếc xe đạp thứ một nghìn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "thousandths"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "thousandths place",
+    "vi": "hàng phần nghìn",
+    "example": "Which digit is in the thousandths place?"
+   }
+  ],
+  "usage_notes": [
+   "Tiền tố \"milli-\" nghĩa là một phần nghìn: millimetre, millilitre."
+  ],
+  "related": [
+   "tenth",
+   "hundredth",
+   "decimal",
+   "thousand"
+  ]
+ },
+ "times": {
+  "ipa": {
+   "uk": "/taɪmz/",
+   "us": "/taɪmz/"
+  },
+  "syllables": "times",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm cuối là /mz/ (âm \"z\" rung), không đọc /s/."
+  ],
+  "senses": [
+   {
+    "pos": "preposition",
+    "vi": "nhân",
+    "definition": "Dùng để nhân hai số.",
+    "examples": [
+     {
+      "en": "Three times four is twelve.",
+      "vi": "Ba nhân bốn bằng mười hai."
+     },
+     {
+      "en": "What is six times seven?",
+      "vi": "Sáu nhân bảy bằng bao nhiêu?"
+     },
+     {
+      "en": "Learn your times tables by heart.",
+      "vi": "Học thuộc bảng cửu chương nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lần",
+    "definition": "Số lần một việc xảy ra (số nhiều của time).",
+    "examples": [
+     {
+      "en": "I have been to Hue three times.",
+      "vi": "Tôi đã đến Huế ba lần."
+     },
+     {
+      "en": "Brush your teeth two times a day.",
+      "vi": "Đánh răng hai lần mỗi ngày."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "gấp ... lần",
+    "definition": "Dùng để so sánh mức độ lớn hơn bao nhiêu lần.",
+    "pattern": "số + times + as + adj + as / số + times + adj-er + than",
+    "examples": [
+     {
+      "en": "Her house is three times bigger than mine.",
+      "vi": "Nhà cô ấy to gấp ba nhà tôi."
+     },
+     {
+      "en": "This phone costs five times as much.",
+      "vi": "Chiếc điện thoại này đắt gấp năm lần."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thời kỳ, thời buổi",
+    "definition": "Một giai đoạn trong lịch sử hoặc cuộc sống.",
+    "examples": [
+     {
+      "en": "Times are hard for many families.",
+      "vi": "Thời buổi khó khăn với nhiều gia đình."
+     },
+     {
+      "en": "In ancient times, people used an abacus.",
+      "vi": "Thời xưa, người ta dùng bàn tính."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "times table",
+    "vi": "bảng cửu chương",
+    "example": "Do you know the seven times table?"
+   },
+   {
+    "en": "many times",
+    "vi": "nhiều lần",
+    "example": "I've told you many times."
+   },
+   {
+    "en": "at times",
+    "vi": "đôi khi",
+    "example": "At times I feel lonely."
+   },
+   {
+    "en": "three times a week",
+    "vi": "ba lần một tuần",
+    "example": "I go swimming three times a week."
+   }
+  ],
+  "usage_notes": [
+   "\"Once\" (một lần), \"twice\" (hai lần) thường dùng thay \"one time\", \"two times\".",
+   "Ký hiệu \"×\" đọc là \"times\" hoặc \"multiplied by\"."
+  ],
+  "related": [
+   "multiply",
+   "multiplication",
+   "divided-by",
+   "equals"
+  ]
+ },
+ "tens-place": {
+  "ipa": {
+   "uk": "/ˈtenz pleɪs/",
+   "us": "/ˈtenz pleɪs/"
+  },
+  "syllables": "tens place",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Tens\" kết thúc /nz/, âm \"z\" rung; đừng đọc thành \"tenth\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hàng chục",
+    "definition": "Vị trí chữ số thứ hai tính từ phải sang của số tự nhiên.",
+    "examples": [
+     {
+      "en": "In 83, the digit 8 is in the tens place.",
+      "vi": "Trong 83, chữ số 8 ở hàng chục."
+     },
+     {
+      "en": "Carry one to the tens place.",
+      "vi": "Nhớ một sang hàng chục."
+     },
+     {
+      "en": "What digit is in the tens place of 509?",
+      "vi": "Chữ số hàng chục của 509 là gì?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Không nhầm với \"tenths place\" (hàng phần mười, sau dấu phẩy)."
+  ],
+  "confusables": [
+   {
+    "word": "tenths place",
+    "note": "hàng phần mười."
+   }
+  ],
+  "related": [
+   "ones-place",
+   "hundreds-place",
+   "place-value"
+  ]
+ },
+ "tangerine": {
+  "ipa": {
+   "uk": "/ˌtændʒəˈriːn/",
+   "us": "/ˌtændʒəˈriːn/"
+  },
+  "syllables": "tan·ge·rine",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm cuối: tan-giơ-RIIN, âm /iː/ kéo dài.",
+   "Chữ “g” đọc /dʒ/, không đọc “g” cứng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả quýt",
+    "definition": "Loại quả họ cam, nhỏ, vỏ mỏng dễ bóc, vị ngọt.",
+    "examples": [
+     {
+      "en": "Tangerines are easy to peel.",
+      "vi": "Quýt rất dễ bóc vỏ."
+     },
+     {
+      "en": "We put tangerines on the altar at Tet.",
+      "vi": "Chúng tôi bày quýt lên bàn thờ ngày Tết."
+     },
+     {
+      "en": "This tangerine is sweet and juicy.",
+      "vi": "Quả quýt này ngọt và mọng nước."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "màu cam đỏ, màu quýt",
+    "definition": "Có màu cam đậm như vỏ quýt.",
+    "examples": [
+     {
+      "en": "She wore a tangerine dress to the party.",
+      "vi": "Cô ấy mặc váy màu cam quýt đi dự tiệc."
+     },
+     {
+      "en": "The sky turned tangerine at sunset.",
+      "vi": "Lúc hoàng hôn bầu trời chuyển màu cam đỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tangerines"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "peel a tangerine",
+    "vi": "bóc quýt",
+    "example": "Can you peel a tangerine for me?"
+   },
+   {
+    "en": "tangerine tree",
+    "vi": "cây quýt"
+   },
+   {
+    "en": "tangerine juice",
+    "vi": "nước quýt"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh còn dùng mandarin hoặc clementine cho các loại quýt tương tự; tangerine là từ phổ biến nhất.",
+   "Cây quất cảnh ngày Tết là kumquat tree, không phải tangerine tree."
+  ],
+  "confusables": [
+   {
+    "word": "orange",
+    "note": "quả cam: thường to hơn, vỏ dày hơn."
+   },
+   {
+    "word": "kumquat",
+    "note": "quả quất, tắc: rất nhỏ, vị chua."
+   }
+  ],
+  "synonyms": [
+   "mandarin"
+  ],
+  "related": [
+   "orange",
+   "kumquat",
+   "citrus",
+   "peel"
+  ]
+ },
+ "tamarind": {
+  "ipa": {
+   "uk": "/ˈtæmərɪnd/",
+   "us": "/ˈtæmərɪnd/"
+  },
+  "syllables": "tam·a·rind",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: TAM-mơ-rind.",
+   "Âm cuối có /nd/, đừng bỏ /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả me",
+    "definition": "Quả dạng quả đậu màu nâu, cơm chua ngọt, dùng nấu ăn hoặc làm mứt.",
+    "examples": [
+     {
+      "en": "We cook sour soup with tamarind.",
+      "vi": "Chúng tôi nấu canh chua với me."
+     },
+     {
+      "en": "Kids in Saigon love tamarind candy.",
+      "vi": "Trẻ em Sài Gòn mê kẹo me."
+     },
+     {
+      "en": "There is an old tamarind tree in front of the school.",
+      "vi": "Trước cổng trường có một cây me già."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tamarinds"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tamarind sauce",
+    "vi": "nước sốt me",
+    "example": "Crab with tamarind sauce is delicious."
+   },
+   {
+    "en": "tamarind tree",
+    "vi": "cây me"
+   },
+   {
+    "en": "tamarind juice",
+    "vi": "nước me"
+   }
+  ],
+  "usage_notes": [
+   "Khi nói gia vị hay phần cơm me, thường dùng không đếm được: a little tamarind.",
+   "Cua rang me là crab with tamarind sauce."
+  ],
+  "related": [
+   "sour",
+   "fruit",
+   "sauce"
+  ]
+ },
+ "tropical-fruit": {
+  "ipa": {
+   "uk": "/ˌtrɒpɪkl ˈfruːt/",
+   "us": "/ˌtrɑːpɪkl ˈfruːt/"
+  },
+  "syllables": "trop·i·cal fruit",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“tropical” nhấn âm đầu: TROP-pi-cồl; trọng âm cả cụm ở “fruit”.",
+   "Không đọc “tro-pi-can”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trái cây nhiệt đới",
+    "definition": "Những loại quả mọc ở vùng khí hậu nóng như xoài, sầu riêng, chôm chôm.",
+    "examples": [
+     {
+      "en": "Vietnam has many kinds of tropical fruit.",
+      "vi": "Việt Nam có rất nhiều loại trái cây nhiệt đới."
+     },
+     {
+      "en": "Tourists love trying tropical fruits at Ben Thanh Market.",
+      "vi": "Du khách thích thử trái cây nhiệt đới ở chợ Bến Thành."
+     },
+     {
+      "en": "Mango is my favourite tropical fruit.",
+      "vi": "Xoài là loại trái cây nhiệt đới tôi thích nhất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tropical fruits"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "exotic tropical fruit",
+    "vi": "trái cây nhiệt đới lạ"
+   },
+   {
+    "en": "tropical fruit salad",
+    "vi": "salad trái cây nhiệt đới"
+   },
+   {
+    "en": "tropical fruit market",
+    "vi": "chợ trái cây nhiệt đới"
+   }
+  ],
+  "usage_notes": [
+   "Nói chung chung dùng không đếm được: tropical fruit; khi nói nhiều loại khác nhau có thể dùng tropical fruits."
+  ],
+  "related": [
+   "fruit",
+   "mango",
+   "durian",
+   "jackfruit"
+  ]
+ },
+ "toy-drum": {
+  "ipa": {
+   "uk": "/ˌtɔɪ ˈdrʌm/",
+   "us": "/ˌtɔɪ ˈdrʌm/"
+  },
+  "syllables": "toy drum",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“toy” có nguyên âm đôi /ɔɪ/: TOI.",
+   "“drum” đọc DRĂM, /m/ cuối ngậm môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trống đồ chơi",
+    "definition": "Chiếc trống nhỏ cho trẻ em chơi, như trống bỏi, trống da ếch.",
+    "examples": [
+     {
+      "en": "My little brother got a toy drum for the festival.",
+      "vi": "Em trai tôi được tặng một chiếc trống đồ chơi dịp Trung thu."
+     },
+     {
+      "en": "The toy drum makes a loud noise.",
+      "vi": "Chiếc trống đồ chơi kêu rất to."
+     },
+     {
+      "en": "Children beat their toy drums in the lantern parade.",
+      "vi": "Trẻ em đánh trống đồ chơi trong đoàn rước đèn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "toy drums"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play a toy drum",
+    "vi": "chơi trống"
+   },
+   {
+    "en": "beat a toy drum",
+    "vi": "đánh trống đồ chơi"
+   },
+   {
+    "en": "rattle drum",
+    "vi": "trống bỏi"
+   }
+  ],
+  "usage_notes": [
+   "Trống bỏi (trống lắc có hai hạt) gọi là rattle drum hoặc pellet drum."
+  ],
+  "related": [
+   "drum",
+   "toy",
+   "beat the drum",
+   "lantern parade"
+  ]
+ },
+ "throne": {
+  "ipa": {
+   "uk": "/θrəʊn/",
+   "us": "/θroʊn/"
+  },
+  "syllables": "throne",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“th” đọc /θ/: lưỡi giữa răng, thổi hơi, không đọc “th” như “thờ” tiếng Việt.",
+   "Phát âm giống “thrown”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngai vàng; ngôi vua",
+    "definition": "Chiếc ghế đặc biệt của vua; cũng là vị trí, quyền lực của vua.",
+    "examples": [
+     {
+      "en": "The king sat on a golden throne.",
+      "vi": "Nhà vua ngồi trên ngai vàng."
+     },
+     {
+      "en": "The prince will take the throne one day.",
+      "vi": "Một ngày nào đó hoàng tử sẽ lên ngôi."
+     },
+     {
+      "en": "Visitors can see the throne in Thai Hoa Palace.",
+      "vi": "Du khách có thể xem ngai vàng ở điện Thái Hòa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "thrones"
+   },
+   {
+    "label": "Động từ",
+    "form": "enthrone"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the throne",
+    "vi": "trên ngai vàng, đang trị vì"
+   },
+   {
+    "en": "come to the throne",
+    "vi": "lên ngôi"
+   },
+   {
+    "en": "heir to the throne",
+    "vi": "người kế vị"
+   },
+   {
+    "en": "golden throne",
+    "vi": "ngai vàng"
+   }
+  ],
+  "usage_notes": [
+   "Lên ngôi: come to / take / ascend the throne.",
+   "Đồng âm với thrown (quá khứ phân từ của throw)."
+  ],
+  "confusables": [
+   {
+    "word": "thrown",
+    "note": "bị ném, đọc giống throne."
+   }
+  ],
+  "related": [
+   "king",
+   "queen",
+   "crown",
+   "palace"
+  ]
+ },
+ "troll": {
+  "ipa": {
+   "uk": "/trəʊl/",
+   "us": "/troʊl/"
+  },
+  "syllables": "troll",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /trəʊl/ như “trâul”, không đọc “trôn” hay “tron”.",
+   "Âm /l/ cuối cong lưỡi lên, nghe gần “-ồ” nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quỷ núi, quỷ lùn xấu xí",
+    "definition": "Sinh vật xấu xí, to lớn hoặc lùn trong truyện dân gian Bắc Âu, hay sống dưới cầu hoặc trong hang.",
+    "examples": [
+     {
+      "en": "A troll lived under the bridge.",
+      "vi": "Một con quỷ núi sống dưới gầm cầu."
+     },
+     {
+      "en": "The troll wanted to eat the three goats.",
+      "vi": "Con quỷ muốn ăn thịt ba con dê."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kẻ phá đám, “anh hùng bàn phím”",
+    "definition": "Người cố tình đăng bình luận gây sự trên mạng để chọc tức người khác.",
+    "examples": [
+     {
+      "en": "Don't reply to that troll in the comments.",
+      "vi": "Đừng trả lời kẻ phá đám trong phần bình luận."
+     },
+     {
+      "en": "The page was full of trolls after the match.",
+      "vi": "Sau trận đấu, trang đó toàn người vào gây sự."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chọc phá, cà khịa trên mạng",
+    "definition": "Cố ý bình luận khiêu khích để người khác nổi giận.",
+    "examples": [
+     {
+      "en": "Some fans trolled the losing team online.",
+      "vi": "Một số cổ động viên cà khịa đội thua trên mạng."
+     },
+     {
+      "en": "Stop trolling and say something useful.",
+      "vi": "Thôi chọc phá đi, nói điều gì có ích đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "trolls"
+   },
+   {
+    "label": "V-ing",
+    "form": "trolling"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "trolled"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "internet troll",
+    "vi": "kẻ phá đám trên mạng",
+    "example": "Ignore the internet trolls."
+   },
+   {
+    "en": "feed the trolls",
+    "vi": "đáp lời kẻ phá đám (làm chúng hăng thêm)",
+    "example": "Don't feed the trolls."
+   },
+   {
+    "en": "troll under the bridge",
+    "vi": "con quỷ dưới gầm cầu"
+   }
+  ],
+  "usage_notes": [
+   "Ở Việt Nam, “troll” trên mạng thường hiểu là “chọc, cà khịa” cho vui; tiếng Anh nhấn mạnh ý cố tình gây hấn.",
+   "Nghĩa gốc là sinh vật trong truyện cổ tích Na Uy, Thụy Điển."
+  ],
+  "confusables": [
+   {
+    "word": "trawl",
+    "note": "lưới vét, đánh lưới; đọc /trɔːl/."
+   },
+   {
+    "word": "goblin",
+    "note": "yêu tinh nhỏ, tinh ranh."
+   }
+  ],
+  "related": [
+   "goblin",
+   "ogre",
+   "giant",
+   "comment",
+   "internet"
+  ]
+ },
+ "treasure": {
+  "ipa": {
+   "uk": "/ˈtreʒə(r)/",
+   "us": "/ˈtreʒər/"
+  },
+  "syllables": "trea·sure",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“s” đọc /ʒ/ (như “gi” nhẹ, rung): TRE-zhơ; không đọc “tre-sơ”.",
+   "“ea” đọc /e/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kho báu, của cải quý",
+    "definition": "Vàng bạc, châu báu được cất giấu hoặc tìm thấy.",
+    "examples": [
+     {
+      "en": "The pirates hid their treasure on an island.",
+      "vi": "Bọn cướp biển giấu kho báu trên một hòn đảo."
+     },
+     {
+      "en": "The boys dreamed of finding buried treasure.",
+      "vi": "Mấy cậu bé mơ tìm thấy kho báu bị chôn giấu."
+     },
+     {
+      "en": "They found treasure at the bottom of the sea.",
+      "vi": "Họ tìm thấy kho báu dưới đáy biển."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "báu vật, của quý",
+    "definition": "Đồ vật có giá trị lớn về văn hóa, nghệ thuật hoặc người rất quý giá.",
+    "examples": [
+     {
+      "en": "The museum has many national treasures.",
+      "vi": "Bảo tàng có nhiều bảo vật quốc gia."
+     },
+     {
+      "en": "This old photo is my greatest treasure.",
+      "vi": "Tấm ảnh cũ này là báu vật lớn nhất của tôi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "trân trọng, quý giá",
+    "definition": "Coi điều gì đó là rất quý và giữ gìn cẩn thận.",
+    "examples": [
+     {
+      "en": "I treasure every moment with my grandparents.",
+      "vi": "Tôi trân trọng từng khoảnh khắc bên ông bà."
+     },
+     {
+      "en": "She treasures the letters from her father.",
+      "vi": "Cô ấy nâng niu những lá thư của bố."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "treasures"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "treasured"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "treasurer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "buried treasure",
+    "vi": "kho báu chôn giấu"
+   },
+   {
+    "en": "treasure hunt",
+    "vi": "trò chơi truy tìm kho báu",
+    "example": "The kids had a treasure hunt in the garden."
+   },
+   {
+    "en": "national treasure",
+    "vi": "bảo vật quốc gia"
+   },
+   {
+    "en": "hidden treasure",
+    "vi": "kho báu ẩn giấu"
+   },
+   {
+    "en": "treasure the memories",
+    "vi": "trân trọng kỷ niệm"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “kho báu” thường không đếm được: find treasure; nghĩa “báu vật” đếm được: national treasures.",
+   "Động từ “treasure” mạnh và tình cảm hơn “value”."
+  ],
+  "confusables": [
+   {
+    "word": "measure",
+    "note": "đo lường; cùng âm /ʒ/ ở giữa."
+   },
+   {
+    "word": "pleasure",
+    "note": "niềm vui; cùng vần /eʒə/."
+   }
+  ],
+  "synonyms": [
+   "riches",
+   "fortune",
+   "cherish"
+  ],
+  "related": [
+   "treasure-chest",
+   "treasure-map",
+   "pirate",
+   "gold",
+   "jewel"
+  ]
+ },
+ "treasure-chest": {
+  "ipa": {
+   "uk": "/ˈtreʒə tʃest/",
+   "us": "/ˈtreʒər tʃest/"
+  },
+  "syllables": "trea·sure chest",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“chest” đọc /tʃest/, “ch” như “ch” bật hơi, kết thúc /st/.",
+   "Nhấn chính vào “TREA-sure”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rương kho báu",
+    "definition": "Chiếc rương lớn đựng vàng bạc, châu báu.",
+    "examples": [
+     {
+      "en": "The pirates opened the treasure chest.",
+      "vi": "Bọn cướp biển mở chiếc rương kho báu."
+     },
+     {
+      "en": "The treasure chest was full of gold coins.",
+      "vi": "Rương kho báu đầy tiền vàng."
+     },
+     {
+      "en": "We found a treasure chest at the end of the game.",
+      "vi": "Chúng tôi tìm được rương báu ở cuối màn chơi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kho tàng (nghĩa bóng)",
+    "definition": "Nơi chứa rất nhiều thứ quý giá, thú vị.",
+    "examples": [
+     {
+      "en": "This library is a treasure chest of old books.",
+      "vi": "Thư viện này là kho tàng sách cổ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "treasure chests"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "open the treasure chest",
+    "vi": "mở rương báu"
+   },
+   {
+    "en": "a treasure chest of something",
+    "vi": "kho tàng cái gì"
+   }
+  ],
+  "usage_notes": [
+   "“chest” còn có nghĩa “ngực”; trong cụm này là “cái rương”."
+  ],
+  "synonyms": [
+   "treasure box"
+  ],
+  "related": [
+   "treasure",
+   "treasure-map",
+   "pirate",
+   "gold-coin",
+   "golden-key"
+  ]
+ },
+ "treasure-map": {
+  "ipa": {
+   "uk": "/ˈtreʒə mæp/",
+   "us": "/ˈtreʒər mæp/"
+  },
+  "syllables": "trea·sure map",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“map” đọc /mæp/ với /æ/ mở rộng miệng, khép môi ở /p/ cuối.",
+   "Nhấn chính vào “TREA-sure”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bản đồ kho báu",
+    "definition": "Bản đồ chỉ nơi cất giấu kho báu.",
+    "examples": [
+     {
+      "en": "The old treasure map showed a big X on an island.",
+      "vi": "Tấm bản đồ kho báu cũ có dấu X lớn trên một hòn đảo."
+     },
+     {
+      "en": "We drew a treasure map for the school game.",
+      "vi": "Chúng tôi vẽ bản đồ kho báu cho trò chơi ở trường."
+     },
+     {
+      "en": "The pirate lost his treasure map.",
+      "vi": "Tên cướp biển làm mất bản đồ kho báu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "treasure maps"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "follow the treasure map",
+    "vi": "đi theo bản đồ kho báu"
+   },
+   {
+    "en": "X marks the spot",
+    "vi": "dấu X đánh dấu chỗ giấu kho báu"
+   }
+  ],
+  "related": [
+   "treasure",
+   "treasure-chest",
+   "pirate",
+   "map",
+   "island"
+  ]
+ },
+ "time-machine": {
+  "ipa": {
+   "uk": "/ˈtaɪm məˌʃiːn/",
+   "us": "/ˈtaɪm məˌʃiːn/"
+  },
+  "syllables": "time ma·chine",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“machine” nhấn âm thứ hai: mə-SHEEN; “ch” đọc /ʃ/.",
+   "Không đọc “ma-chin”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cỗ máy thời gian",
+    "definition": "Cỗ máy tưởng tượng giúp người ta đi về quá khứ hoặc tới tương lai.",
+    "examples": [
+     {
+      "en": "Doraemon uses a time machine in his desk drawer.",
+      "vi": "Doraemon dùng cỗ máy thời gian trong ngăn kéo bàn."
+     },
+     {
+      "en": "If I had a time machine, I'd visit ancient Hanoi.",
+      "vi": "Nếu có cỗ máy thời gian, tôi sẽ thăm Thăng Long xưa."
+     },
+     {
+      "en": "The film is about a scientist who builds a time machine.",
+      "vi": "Bộ phim kể về nhà khoa học chế tạo cỗ máy thời gian."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "time machines"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "build a time machine",
+    "vi": "chế tạo cỗ máy thời gian"
+   },
+   {
+    "en": "time travel",
+    "vi": "du hành thời gian"
+   },
+   {
+    "en": "go back in time",
+    "vi": "quay ngược thời gian",
+    "example": "I wish I could go back in time."
+   }
+  ],
+  "related": [
+   "time",
+   "machine",
+   "future",
+   "past",
+   "time travel"
+  ]
+ },
+ "turn-into": {
+  "ipa": {
+   "uk": "/ˈtɜːn ˌɪntuː/",
+   "us": "/ˈtɜːrn ˌɪntuː/"
+  },
+  "syllables": "turn in·to",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“turn” đọc /tɜːn/: âm “ơ” dài; giọng Mỹ có /r/.",
+   "Nối âm: “turn into” thành “tơ-nin-tu”."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "biến thành, trở thành",
+    "definition": "Thay đổi để trở thành một thứ khác.",
+    "pattern": "turn into + N",
+    "examples": [
+     {
+      "en": "The frog turned into a handsome prince.",
+      "vi": "Con ếch biến thành một chàng hoàng tử đẹp trai."
+     },
+     {
+      "en": "Water turns into ice at zero degrees.",
+      "vi": "Nước biến thành đá ở không độ."
+     },
+     {
+      "en": "The small café turned into a famous restaurant.",
+      "vi": "Quán cà phê nhỏ trở thành nhà hàng nổi tiếng."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "biến ai/cái gì thành",
+    "definition": "Làm cho ai hoặc vật gì đổi thành thứ khác.",
+    "pattern": "turn somebody/something into + N",
+    "examples": [
+     {
+      "en": "The witch turned the prince into a frog.",
+      "vi": "Mụ phù thủy biến hoàng tử thành con ếch."
+     },
+     {
+      "en": "They turned the old house into a homestay.",
+      "vi": "Họ biến ngôi nhà cũ thành homestay."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "rẽ vào",
+    "definition": "Đổi hướng để đi vào một con đường, lối vào.",
+    "examples": [
+     {
+      "en": "Turn into the second alley on the left.",
+      "vi": "Rẽ vào con hẻm thứ hai bên trái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "turned into"
+   },
+   {
+    "label": "V-ing",
+    "form": "turning into"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "turns into"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "turn into a nightmare",
+    "vi": "biến thành ác mộng"
+   },
+   {
+    "en": "turn into reality",
+    "vi": "thành hiện thực"
+   },
+   {
+    "en": "turn into a frog",
+    "vi": "biến thành ếch"
+   }
+  ],
+  "usage_notes": [
+   "Hai cấu trúc: A turns into B (A tự biến) và X turns A into B (X biến A thành B).",
+   "Gần nghĩa “become” nhưng nhấn mạnh sự biến đổi rõ rệt."
+  ],
+  "confusables": [
+   {
+    "word": "turn in",
+    "note": "nộp bài; đi ngủ."
+   },
+   {
+    "word": "turn out",
+    "note": "hóa ra là."
+   }
+  ],
+  "synonyms": [
+   "become",
+   "change into",
+   "transform"
+  ],
+  "related": [
+   "become",
+   "magic",
+   "change",
+   "cast-a-spell"
+  ]
+ },
+ "tbd": {
+  "ipa": {
+   "uk": "/ˌtiː ˌbiː ˈdiː/",
+   "us": "/ˌtiː ˌbiː ˈdiː/"
+  },
+  "syllables": "T·B·D",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ti – bi – đi” /ˌtiː biː ˈdiː/.",
+   "Phân biệt rõ B /b/ và D /d/, đừng đọc lẫn."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "chưa chốt, sẽ xác định sau (TBD)",
+    "definition": "Viết tắt của to be determined (hoặc to be decided): thông tin chưa quyết định.",
+    "examples": [
+     {
+      "en": "Date: TBD.",
+      "vi": "Ngày: sẽ thông báo sau."
+     },
+     {
+      "en": "The venue is still TBD.",
+      "vi": "Địa điểm vẫn chưa chốt."
+     },
+     {
+      "en": "The price of the new phone is TBD.",
+      "vi": "Giá chiếc điện thoại mới chưa được công bố."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "to be determined / to be decided"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "time TBD",
+    "vi": "giờ chưa xác định"
+   },
+   {
+    "en": "location TBD",
+    "vi": "địa điểm chưa xác định"
+   }
+  ],
+  "usage_notes": [
+   "Hay xuất hiện trong lịch, kế hoạch, thông báo sự kiện.",
+   "Tương tự: TBA (to be announced) = sẽ được thông báo sau."
+  ],
+  "synonyms": [
+   "TBA",
+   "TBC"
+  ],
+  "related": [
+   "plan",
+   "schedule",
+   "decide",
+   "eta"
+  ]
+ },
+ "traditional-costume": {
+  "ipa": {
+   "uk": "/trəˌdɪʃənl ˈkɒstjuːm/",
+   "us": "/trəˌdɪʃənl ˈkɑːstuːm/"
+  },
+  "syllables": "tra·di·tion·al cos·tume",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“traditional” nhấn âm hai: tra-DI-tion-al.",
+   "“costume” nhấn âm đầu: COS-tume; Anh /tjuːm/, Mỹ /tuːm/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trang phục truyền thống",
+    "definition": "Quần áo đặc trưng của một dân tộc hay vùng miền, thường mặc dịp lễ hội.",
+    "examples": [
+     {
+      "en": "The ao dai is Vietnam's traditional costume.",
+      "vi": "Áo dài là trang phục truyền thống của Việt Nam."
+     },
+     {
+      "en": "H'Mong girls wear their traditional costumes at the market.",
+      "vi": "Các cô gái H'Mông mặc trang phục truyền thống đi chợ."
+     },
+     {
+      "en": "Students wore traditional costumes for the school festival.",
+      "vi": "Học sinh mặc trang phục truyền thống trong lễ hội của trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "traditional costumes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear a traditional costume",
+    "vi": "mặc trang phục truyền thống"
+   },
+   {
+    "en": "national costume",
+    "vi": "quốc phục"
+   },
+   {
+    "en": "in traditional dress",
+    "vi": "trong trang phục truyền thống"
+   }
+  ],
+  "usage_notes": [
+   "Cũng nói “traditional dress” hoặc “national costume”.",
+   "“costume” còn nghĩa là đồ hóa trang: a Halloween costume."
+  ],
+  "synonyms": [
+   "traditional dress",
+   "national costume"
+  ],
+  "related": [
+   "ao-dai",
+   "conical-hat",
+   "brocade",
+   "ethnic-minority",
+   "costume"
+  ]
+ },
+ "temple-of-literature": {
+  "ipa": {
+   "uk": "/ˌtempl əv ˈlɪtrətʃə(r)/",
+   "us": "/ˌtempl əv ˈlɪtərətʃər/"
+  },
+  "syllables": "Tem·ple of Lit·er·a·ture",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“literature” nhấn âm đầu: LIT-ra-chơ; giọng Anh thường nuốt một âm: /ˈlɪtrətʃə/.",
+   "“of” đọc yếu /əv/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Văn Miếu",
+    "definition": "Văn Miếu – Quốc Tử Giám ở Hà Nội, xây năm 1070 thờ Khổng Tử, nơi có trường đại học đầu tiên của Việt Nam.",
+    "examples": [
+     {
+      "en": "The Temple of Literature was built in 1070.",
+      "vi": "Văn Miếu được xây năm 1070."
+     },
+     {
+      "en": "Students visit the Temple of Literature before exams.",
+      "vi": "Học sinh đến Văn Miếu trước kỳ thi."
+     },
+     {
+      "en": "The stone steles at the Temple of Literature list doctors' names.",
+      "vi": "Bia đá ở Văn Miếu khắc tên các tiến sĩ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Imperial Academy",
+    "vi": "Quốc Tử Giám"
+   },
+   {
+    "en": "doctors' steles",
+    "vi": "bia tiến sĩ"
+   },
+   {
+    "en": "first university",
+    "vi": "trường đại học đầu tiên"
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết hoa và có “the”: the Temple of Literature.",
+   "Đầy đủ: Temple of Literature – Imperial Academy (Văn Miếu – Quốc Tử Giám)."
+  ],
+  "related": [
+   "temple",
+   "literature",
+   "one-pillar-pagoda",
+   "hoan-kiem-lake",
+   "heritage-site"
+  ]
+ },
+ "trang-an": {
+  "ipa": {
+   "uk": "/ˌtræŋ ˈæn/"
+  },
+  "syllables": "Trang An",
+  "level": "B2",
+  "pronunciation_tips": [
+   "IPA chỉ là ước lượng cách người nước ngoài đọc; bạn cứ đọc “Tràng An” như tiếng Việt.",
+   "Viết không dấu trong văn bản tiếng Anh: Trang An."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Tràng An",
+    "definition": "Quần thể danh thắng ở Ninh Bình với núi đá vôi, hang động và sông nước, Di sản Thế giới kép từ năm 2014.",
+    "examples": [
+     {
+      "en": "We took a boat trip through the caves of Trang An.",
+      "vi": "Chúng tôi đi thuyền qua các hang động ở Tràng An."
+     },
+     {
+      "en": "Trang An is often called Ha Long Bay on land.",
+      "vi": "Tràng An thường được gọi là Hạ Long trên cạn."
+     },
+     {
+      "en": "Some scenes of a Hollywood film were shot in Trang An.",
+      "vi": "Một số cảnh phim Hollywood được quay ở Tràng An."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Trang An Scenic Landscape Complex",
+    "vi": "Quần thể danh thắng Tràng An"
+   },
+   {
+    "en": "boat trip",
+    "vi": "chuyến đi thuyền"
+   },
+   {
+    "en": "limestone mountains",
+    "vi": "núi đá vôi"
+   }
+  ],
+  "usage_notes": [
+   "Tên chính thức với UNESCO: Trang An Landscape Complex.",
+   "Cụm “Ha Long Bay on land” rất hay dùng trong giới thiệu du lịch."
+  ],
+  "related": [
+   "heritage-site",
+   "cave",
+   "boat",
+   "limestone",
+   "phong-nha-cave"
+  ]
+ },
+ "tube-house": {
+  "ipa": {
+   "uk": "/ˈtjuːb haʊs/",
+   "us": "/ˈtuːb haʊs/"
+  },
+  "syllables": "tube house",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“tube” giọng Anh là /tjuːb/ (“tiu-b”), giọng Mỹ là /tuːb/ (“tu-b”); nhớ bật âm /b/ cuối nhẹ.",
+   "Nhấn vào “TUBE”: TUBE house."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà ống",
+    "definition": "Kiểu nhà phố hẹp và sâu, nhiều tầng, rất phổ biến ở các thành phố Việt Nam.",
+    "examples": [
+     {
+      "en": "Most families in Hanoi live in tube houses.",
+      "vi": "Phần lớn gia đình ở Hà Nội sống trong nhà ống."
+     },
+     {
+      "en": "Our tube house is only four metres wide.",
+      "vi": "Nhà ống của chúng tôi chỉ rộng bốn mét."
+     },
+     {
+      "en": "The ground floor of the tube house is a small shop.",
+      "vi": "Tầng trệt của căn nhà ống là một cửa hàng nhỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tube houses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "narrow tube house",
+    "vi": "nhà ống hẹp"
+   },
+   {
+    "en": "four-storey tube house",
+    "vi": "nhà ống bốn tầng",
+    "example": "They built a four-storey tube house."
+   },
+   {
+    "en": "shophouse",
+    "vi": "nhà phố kết hợp kinh doanh"
+   }
+  ],
+  "usage_notes": [
+   "Người nước ngoài còn gọi là “narrow house” hoặc “shophouse” nếu tầng dưới dùng để buôn bán.",
+   "Nói “live in a tube house”, không dùng “at”."
+  ],
+  "related": [
+   "house",
+   "townhouse",
+   "shophouse",
+   "storey",
+   "alley"
+  ]
+ },
+ "team-leader": {
+  "ipa": {
+   "uk": "/ˈtiːm ˌliːdə/",
+   "us": "/ˈtiːm ˌliːdər/"
+  },
+  "syllables": "team lead·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“team” /tiːm/ có âm “i” dài, kết thúc bằng /m/ ngậm môi.",
+   "Nhấn vào TEAM; “leader” /ˈliːdə/ không đọc “li-đơ” cụt mà kéo dài “li”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trưởng nhóm",
+    "definition": "Người phụ trách và điều phối một nhóm làm việc.",
+    "examples": [
+     {
+      "en": "Our team leader checks our work every Friday.",
+      "vi": "Trưởng nhóm kiểm tra công việc của chúng tôi mỗi thứ Sáu."
+     },
+     {
+      "en": "She was promoted to team leader last year.",
+      "vi": "Năm ngoái cô ấy được thăng chức trưởng nhóm."
+     },
+     {
+      "en": "Please ask your team leader before taking leave.",
+      "vi": "Hãy hỏi trưởng nhóm trước khi xin nghỉ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "team leaders"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "be promoted to team leader",
+    "vi": "được lên trưởng nhóm"
+   },
+   {
+    "en": "report to the team leader",
+    "vi": "báo cáo với trưởng nhóm",
+    "example": "All staff report to the team leader."
+   },
+   {
+    "en": "act as team leader",
+    "vi": "làm trưởng nhóm tạm thời"
+   }
+  ],
+  "usage_notes": [
+   "Trong công ty, “team leader” thường dưới “manager” (quản lý).",
+   "Viết tắt hay gặp trong tin tuyển dụng: TL."
+  ],
+  "synonyms": [
+   "team lead",
+   "supervisor"
+  ],
+  "related": [
+   "leader",
+   "manager",
+   "team",
+   "department",
+   "colleague"
+  ]
+ },
+ "task": {
+  "ipa": {
+   "uk": "/tɑːsk/",
+   "us": "/tæsk/"
+  },
+  "syllables": "task",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Giọng Anh /tɑːsk/ (a dài như “tát-sk”), giọng Mỹ /tæsk/.",
+   "Cụm phụ âm cuối /sk/ phải đọc đủ, không bỏ âm /k/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhiệm vụ, công việc",
+    "definition": "Một việc cụ thể cần làm, nhất là việc được giao.",
+    "examples": [
+     {
+      "en": "My first task today is to reply to all emails.",
+      "vi": "Việc đầu tiên hôm nay của tôi là trả lời hết email."
+     },
+     {
+      "en": "The teacher gave each group a different task.",
+      "vi": "Cô giáo giao cho mỗi nhóm một nhiệm vụ khác nhau."
+     },
+     {
+      "en": "Cleaning the fridge is not an easy task.",
+      "vi": "Dọn tủ lạnh không phải việc dễ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "giao nhiệm vụ",
+    "definition": "Giao cho ai một việc cụ thể (thường ở dạng bị động).",
+    "pattern": "be tasked with + N/V-ing",
+    "examples": [
+     {
+      "en": "I was tasked with planning the company trip.",
+      "vi": "Tôi được giao lên kế hoạch cho chuyến du lịch công ty."
+     },
+     {
+      "en": "The team is tasked with finding new customers.",
+      "vi": "Nhóm được giao nhiệm vụ tìm khách hàng mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tasks"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "tasked"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "complete a task",
+    "vi": "hoàn thành nhiệm vụ",
+    "example": "She completed the task in one hour."
+   },
+   {
+    "en": "difficult task",
+    "vi": "nhiệm vụ khó"
+   },
+   {
+    "en": "give someone a task",
+    "vi": "giao việc cho ai"
+   },
+   {
+    "en": "daily tasks",
+    "vi": "công việc hằng ngày"
+   },
+   {
+    "en": "task force",
+    "vi": "nhóm đặc nhiệm, tổ công tác"
+   }
+  ],
+  "usage_notes": [
+   "“Task” là một việc cụ thể; “work” là công việc nói chung và không đếm được.",
+   "Động từ hay đi với “task”: do, complete, carry out, finish."
+  ],
+  "confusables": [
+   {
+    "word": "job",
+    "note": "nghề nghiệp, công việc làm; cũng có thể là một việc cụ thể."
+   },
+   {
+    "word": "test",
+    "note": "bài kiểm tra; phát âm khác."
+   }
+  ],
+  "synonyms": [
+   "job",
+   "duty",
+   "assignment"
+  ],
+  "related": [
+   "to-do-list",
+   "deadline",
+   "workload",
+   "multitask",
+   "project"
+  ]
+ },
+ "to-do-list": {
+  "ipa": {
+   "uk": "/təˈduː lɪst/",
+   "us": "/təˈduː lɪst/"
+  },
+  "syllables": "to-do list",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn vào “DO”: to-DO list. “to” đọc nhẹ /tə/.",
+   "“list” có cụm /st/ cuối, đừng bỏ /t/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "danh sách việc cần làm",
+    "definition": "Danh sách những việc mình định làm, thường gạch đi khi xong.",
+    "examples": [
+     {
+      "en": "I write a to-do list every morning.",
+      "vi": "Sáng nào tôi cũng viết danh sách việc cần làm."
+     },
+     {
+      "en": "Buying Tet gifts is on my to-do list.",
+      "vi": "Mua quà Tết nằm trong danh sách việc cần làm của tôi."
+     },
+     {
+      "en": "My to-do list is too long this week.",
+      "vi": "Danh sách việc cần làm tuần này của tôi dài quá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "to-do lists"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "make a to-do list",
+    "vi": "lập danh sách việc cần làm"
+   },
+   {
+    "en": "on my to-do list",
+    "vi": "trong danh sách việc cần làm"
+   },
+   {
+    "en": "tick off",
+    "vi": "đánh dấu đã xong",
+    "example": "I ticked off three things on my to-do list."
+   },
+   {
+    "en": "cross off",
+    "vi": "gạch đi"
+   }
+  ],
+  "usage_notes": [
+   "Viết có gạch nối “to-do”; số nhiều “to-do lists”.",
+   "“Things to do” cũng có nghĩa tương tự, thân mật hơn."
+  ],
+  "synonyms": [
+   "checklist"
+  ],
+  "related": [
+   "task",
+   "planner",
+   "agenda",
+   "deadline",
+   "reminder"
+  ]
+ },
+ "team-building": {
+  "ipa": {
+   "uk": "/ˈtiːm ˌbɪldɪŋ/",
+   "us": "/ˈtiːm ˌbɪldɪŋ/"
+  },
+  "syllables": "team build·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn vào TEAM; chữ “u” trong “building” câm: /ˈbɪldɪŋ/ đọc “biu-đinh”.",
+   "Âm /l/ trong “building” nên đọc nhẹ, đừng bỏ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hoạt động gắn kết đội ngũ",
+    "definition": "Các trò chơi, hoạt động giúp nhân viên hiểu nhau và làm việc nhóm tốt hơn.",
+    "examples": [
+     {
+      "en": "Our company does team building at the beach every summer.",
+      "vi": "Công ty tôi tổ chức team building ở biển mỗi mùa hè."
+     },
+     {
+      "en": "Team building helps new staff make friends.",
+      "vi": "Hoạt động gắn kết giúp nhân viên mới kết bạn."
+     },
+     {
+      "en": "The team-building games were tiring but fun.",
+      "vi": "Các trò chơi team building mệt nhưng vui."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "team-building activity",
+    "vi": "hoạt động team building",
+    "example": "We did a team-building activity in Vung Tau."
+   },
+   {
+    "en": "team-building exercise",
+    "vi": "bài tập gắn kết nhóm"
+   },
+   {
+    "en": "team-building trip",
+    "vi": "chuyến đi team building"
+   }
+  ],
+  "usage_notes": [
+   "Khi đứng trước danh từ thường viết có gạch nối: team-building games.",
+   "Danh từ không đếm được; không nói “a team building” mà nói “a team-building event”."
+  ],
+  "related": [
+   "team",
+   "company-trip",
+   "teamwork",
+   "colleague",
+   "activity"
+  ]
+ },
+ "take-notes": {
+  "ipa": {
+   "uk": "/ˌteɪk ˈnəʊts/",
+   "us": "/ˌteɪk ˈnoʊts/"
+  },
+  "syllables": "take notes",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“notes” /nəʊts/ có nguyên âm đôi “âu” và cụm /ts/ cuối như “tx”.",
+   "Nhấn vào NOTES."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "ghi chép",
+    "definition": "Viết lại nhanh những ý chính khi nghe giảng, họp hoặc đọc.",
+    "pattern": "take notes (on something)",
+    "examples": [
+     {
+      "en": "Please take notes during the meeting.",
+      "vi": "Vui lòng ghi chép trong cuộc họp."
+     },
+     {
+      "en": "I take notes on my laptop in class.",
+      "vi": "Tôi ghi bài bằng laptop trong lớp."
+     },
+     {
+      "en": "She took notes while the doctor was talking.",
+      "vi": "Cô ấy ghi lại khi bác sĩ đang nói."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "took notes"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "taken notes"
+   },
+   {
+    "label": "V-ing",
+    "form": "taking notes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take notes on",
+    "vi": "ghi chép về",
+    "example": "Take notes on the main points."
+   },
+   {
+    "en": "take careful notes",
+    "vi": "ghi chép cẩn thận"
+   },
+   {
+    "en": "make a note of",
+    "vi": "ghi lại (một điều)",
+    "example": "Make a note of the date."
+   },
+   {
+    "en": "notebook",
+    "vi": "sổ ghi chép"
+   }
+  ],
+  "usage_notes": [
+   "Dùng động từ “take”, không nói “write notes” trong ngữ cảnh nghe giảng (dù vẫn hiểu được).",
+   "“Take a note” (số ít) là ghi nhanh một điều; “minutes” là biên bản cuộc họp."
+  ],
+  "synonyms": [
+   "note down",
+   "jot down"
+  ],
+  "related": [
+   "note",
+   "notebook",
+   "minutes",
+   "meeting",
+   "lecture"
+  ]
  }
 }

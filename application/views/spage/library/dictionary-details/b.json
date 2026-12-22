@@ -40997,5 +40997,1910 @@
    "pictogram",
    "axis"
   ]
+ },
+ "balance-scale": {
+  "ipa": {
+   "uk": "/ˈbæləns skeɪl/",
+   "us": "/ˈbæləns skeɪl/"
+  },
+  "syllables": "bal·ance scale",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“balance” trọng âm ở âm đầu: BAL-ance; kết thúc /ns/.",
+   "“scale” có cụm /sk/ và /eɪ/: /skeɪl/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cân đĩa, cân thăng bằng",
+    "definition": "Loại cân có hai đĩa treo hai bên, so khối lượng bằng cách làm cân thăng bằng.",
+    "examples": [
+     {
+      "en": "Put the apple on one side of the balance scale.",
+      "vi": "Đặt quả táo lên một bên đĩa cân."
+     },
+     {
+      "en": "The balance scale tips down on the heavier side.",
+      "vi": "Cân đĩa nghiêng xuống phía nặng hơn."
+     },
+     {
+      "en": "We used a balance scale in maths class.",
+      "vi": "Chúng tôi dùng cân đĩa trong giờ toán."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "balance scales"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "weigh on a balance scale",
+    "vi": "cân bằng cân đĩa"
+   },
+   {
+    "en": "the scale balances",
+    "vi": "cân thăng bằng"
+   }
+  ],
+  "usage_notes": [
+   "Cũng gọi là “balance” hoặc “pan balance”; ở Anh còn nói “scales”.",
+   "Cân đồng hồ hoặc cân điện tử gọi chung là “scales”."
+  ],
+  "confusables": [
+   {
+    "word": "scales",
+    "note": "cái cân (nói chung)."
+   },
+   {
+    "word": "balance",
+    "note": "sự thăng bằng; số dư tài khoản."
+   }
+  ],
+  "synonyms": [
+   "balance",
+   "pan balance"
+  ],
+  "related": [
+   "kilogram",
+   "gram",
+   "weigh",
+   "scale"
+  ]
+ },
+ "below-zero": {
+  "ipa": {
+   "uk": "/bɪˌləʊ ˈzɪərəʊ/",
+   "us": "/bɪˌloʊ ˈzɪroʊ/"
+  },
+  "syllables": "be·low ze·ro",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“below” trọng âm ở âm thứ hai: be-LOW.",
+   "“zero” đọc /ˈzɪərəʊ/: âm đầu /z/ rung, không đọc “xê-rô”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "dưới không độ, âm độ",
+    "definition": "Nhiệt độ thấp hơn 0 độ, rất lạnh.",
+    "examples": [
+     {
+      "en": "It was five degrees below zero in Moscow.",
+      "vi": "Ở Moscow âm năm độ."
+     },
+     {
+      "en": "Sometimes it falls below zero on Mau Son mountain.",
+      "vi": "Đôi khi trên núi Mẫu Sơn nhiệt độ xuống dưới không độ."
+     },
+     {
+      "en": "Water freezes when it's below zero.",
+      "vi": "Nước đóng băng khi dưới không độ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fall/drop below zero",
+    "vi": "xuống dưới không độ"
+   },
+   {
+    "en": "... degrees below zero",
+    "vi": "âm ... độ",
+    "example": "ten degrees below zero"
+   },
+   {
+    "en": "well below zero",
+    "vi": "thấp hơn nhiều so với 0 độ"
+   }
+  ],
+  "usage_notes": [
+   "“Minus five degrees” và “five degrees below zero” cùng nghĩa: −5°.",
+   "Có thể nói ngắn “below freezing”."
+  ],
+  "confusables": [
+   {
+    "word": "below freezing",
+    "note": "dưới mức đóng băng (đồng nghĩa)."
+   },
+   {
+    "word": "sub-zero",
+    "note": "(tính từ) dưới 0 độ: sub-zero temperatures."
+   }
+  ],
+  "synonyms": [
+   "below freezing",
+   "sub-zero"
+  ],
+  "antonyms": [
+   "above zero"
+  ],
+  "related": [
+   "degree-celsius",
+   "temperature",
+   "freeze"
+  ]
+ },
+ "base": {
+  "ipa": {
+   "uk": "/beɪs/",
+   "us": "/beɪs/"
+  },
+  "syllables": "base",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /beɪs/ với /s/ cuối, không đọc /z/; khác \"bass\" (cá vược) /bæs/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đáy, cạnh đáy",
+    "definition": "Cạnh hoặc mặt ở dưới cùng của một hình.",
+    "examples": [
+     {
+      "en": "The base of the triangle is 6 cm.",
+      "vi": "Cạnh đáy của tam giác là 6 cm."
+     },
+     {
+      "en": "Area of a triangle equals base times height divided by two.",
+      "vi": "Diện tích tam giác bằng đáy nhân chiều cao chia hai."
+     },
+     {
+      "en": "The cylinder has a circular base.",
+      "vi": "Hình trụ có đáy hình tròn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chân, phần dưới cùng",
+    "definition": "Phần thấp nhất của một vật, nơi nó đứng hay được đặt.",
+    "examples": [
+     {
+      "en": "The lamp has a heavy base.",
+      "vi": "Cây đèn có chân đế nặng."
+     },
+     {
+      "en": "We camped at the base of the mountain.",
+      "vi": "Chúng tôi cắm trại dưới chân núi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "căn cứ, trụ sở",
+    "definition": "Nơi một tổ chức đặt trụ sở hoặc nơi quân đội đóng quân.",
+    "examples": [
+     {
+      "en": "The company has its base in Ho Chi Minh City.",
+      "vi": "Công ty đặt trụ sở ở TP. Hồ Chí Minh."
+     },
+     {
+      "en": "Soldiers returned to the base.",
+      "vi": "Binh lính quay về căn cứ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "dựa vào, đặt cơ sở trên",
+    "definition": "Lấy cái gì làm nền tảng cho một ý tưởng hay câu chuyện.",
+    "pattern": "be based on + N",
+    "examples": [
+     {
+      "en": "The film is based on a true story.",
+      "vi": "Bộ phim dựa trên một câu chuyện có thật."
+     },
+     {
+      "en": "Our plan is based on last year's results.",
+      "vi": "Kế hoạch của chúng tôi dựa trên kết quả năm ngoái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bases",
+    "ipa": "/ˈbeɪsɪz/"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "based"
+   },
+   {
+    "label": "Tính từ",
+    "form": "basic"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "based on",
+    "vi": "dựa trên",
+    "example": "The story is based on real events."
+   },
+   {
+    "en": "military base",
+    "vi": "căn cứ quân sự",
+    "example": "There is a military base near the coast."
+   },
+   {
+    "en": "at the base of",
+    "vi": "ở chân của",
+    "example": "There is a lake at the base of the hill."
+   },
+   {
+    "en": "customer base",
+    "vi": "lượng khách hàng",
+    "example": "The shop has a large customer base."
+   }
+  ],
+  "usage_notes": [
+   "Hay gặp nhất ở dạng bị động \"be based on\"; không nói \"base in\" với nghĩa dựa vào.",
+   "\"Bases\" (số nhiều của base) đọc /ˈbeɪsɪz/; còn \"bases\" số nhiều của \"basis\" đọc /ˈbeɪsiːz/."
+  ],
+  "confusables": [
+   {
+    "word": "basis",
+    "note": "cơ sở, nền tảng (trừu tượng): on a daily basis."
+   },
+   {
+    "word": "bass",
+    "note": "âm trầm /beɪs/ hoặc cá vược /bæs/."
+   }
+  ],
+  "synonyms": [
+   "bottom",
+   "foundation"
+  ],
+  "antonyms": [
+   "top"
+  ],
+  "related": [
+   "height",
+   "triangle",
+   "area",
+   "vertex"
+  ]
+ },
+ "bracket": {
+  "ipa": {
+   "uk": "/ˈbrækɪt/",
+   "us": "/ˈbrækɪt/"
+  },
+  "syllables": "brack·et",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: BRACK-et; cụm /br/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dấu ngoặc",
+    "definition": "Ký hiệu ( ) hoặc [ ] dùng để nhóm số hay chữ.",
+    "examples": [
+     {
+      "en": "Work out the sum in brackets first.",
+      "vi": "Tính phép tính trong ngoặc trước."
+     },
+     {
+      "en": "Put the word in brackets.",
+      "vi": "Đặt từ đó trong ngoặc."
+     },
+     {
+      "en": "Close the bracket at the end.",
+      "vi": "Đóng ngoặc ở cuối."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nhóm, khung (tuổi, thu nhập)",
+    "definition": "Một nhóm người hoặc vật nằm trong một khoảng nhất định.",
+    "examples": [
+     {
+      "en": "This game is for the 6 to 10 age bracket.",
+      "vi": "Trò chơi này dành cho nhóm tuổi 6 đến 10."
+     },
+     {
+      "en": "They are in a high income bracket.",
+      "vi": "Họ thuộc nhóm thu nhập cao."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giá đỡ, ke",
+    "definition": "Miếng kim loại hay gỗ gắn vào tường để đỡ kệ.",
+    "examples": [
+     {
+      "en": "Fix the shelf with two metal brackets.",
+      "vi": "Cố định kệ bằng hai thanh ke sắt."
+     },
+     {
+      "en": "The TV hangs on a wall bracket.",
+      "vi": "Ti vi treo trên giá đỡ gắn tường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "brackets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in brackets",
+    "vi": "trong ngoặc",
+    "example": "Write the answer in brackets."
+   },
+   {
+    "en": "square brackets",
+    "vi": "ngoặc vuông",
+    "example": "Use square brackets for this note."
+   },
+   {
+    "en": "age bracket",
+    "vi": "nhóm tuổi",
+    "example": "Most players are in the 18 to 25 age bracket."
+   },
+   {
+    "en": "open/close a bracket",
+    "vi": "mở/đóng ngoặc",
+    "example": "Don't forget to close the bracket."
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh: \"brackets\" = ngoặc tròn ( ); Anh – Mỹ gọi ngoặc tròn là \"parentheses\" và \"brackets\" là ngoặc vuông [ ]."
+  ],
+  "synonyms": [
+   "parenthesis"
+  ],
+  "related": [
+   "parentheses",
+   "order of operations"
+  ]
+ },
+ "blueberry": {
+  "ipa": {
+   "uk": "/ˈbluːbəri/",
+   "us": "/ˈbluːberi/"
+  },
+  "syllables": "blue·ber·ry",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: BLUE-ber-ry; giọng Anh âm giữa đọc yếu /bər/, giọng Mỹ rõ /ber/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả việt quất",
+    "definition": "Quả nhỏ, tròn, màu xanh tím đậm, vị ngọt chua.",
+    "examples": [
+     {
+      "en": "Blueberries grow well in Lam Dong.",
+      "vi": "Việt quất trồng tốt ở Lâm Đồng."
+     },
+     {
+      "en": "I put blueberries in my yoghurt.",
+      "vi": "Tôi cho việt quất vào sữa chua."
+     },
+     {
+      "en": "She baked blueberry muffins.",
+      "vi": "Cô ấy nướng bánh muffin việt quất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "blueberries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "blueberry muffin",
+    "vi": "bánh muffin việt quất",
+    "example": "I had a blueberry muffin for breakfast."
+   },
+   {
+    "en": "blueberry jam",
+    "vi": "mứt việt quất",
+    "example": "Spread some blueberry jam on the bread."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều đổi \"y\" thành \"ies\": blueberries."
+  ],
+  "related": [
+   "strawberry",
+   "cherry",
+   "raspberry",
+   "fruit"
+  ]
+ },
+ "blackberry": {
+  "ipa": {
+   "uk": "/ˈblækbəri/",
+   "us": "/ˈblækberi/"
+  },
+  "syllables": "black·ber·ry",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở “black”; giọng Anh đọc “-berry” rất nhẹ /bəri/.",
+   "Âm /k/ cuối “black” nối liền sang /b/, không ngắt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả mâm xôi đen",
+    "definition": "Quả mọng màu tím đen, gồm nhiều hạt nhỏ, mọc trên bụi có gai.",
+    "examples": [
+     {
+      "en": "Blackberries stain your fingers purple.",
+      "vi": "Mâm xôi đen làm ngón tay bị tím."
+     },
+     {
+      "en": "She made a blackberry pie.",
+      "vi": "Cô ấy làm một chiếc bánh nướng mâm xôi đen."
+     },
+     {
+      "en": "Wild blackberries grow along the road.",
+      "vi": "Mâm xôi đen dại mọc dọc đường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "blackberries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pick blackberries",
+    "vi": "hái mâm xôi đen",
+    "example": "Let's pick blackberries this afternoon."
+   },
+   {
+    "en": "blackberry jam",
+    "vi": "mứt mâm xôi đen"
+   },
+   {
+    "en": "blackberry bush",
+    "vi": "bụi mâm xôi đen"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa BlackBerry là tên hãng điện thoại, khác với tên quả.",
+   "Số nhiều: blackberries."
+  ],
+  "confusables": [
+   {
+    "word": "raspberry",
+    "note": "mâm xôi đỏ."
+   },
+   {
+    "word": "mulberry",
+    "note": "quả dâu tằm, nhìn khá giống nhưng dài hơn."
+   }
+  ],
+  "related": [
+   "berry",
+   "raspberry",
+   "mulberry",
+   "blueberry"
+  ]
+ },
+ "bunch": {
+  "ipa": {
+   "uk": "/bʌntʃ/",
+   "us": "/bʌntʃ/"
+  },
+  "syllables": "bunch",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nguyên âm /ʌ/ như “ă”: BĂNCH.",
+   "Âm cuối /ntʃ/: đọc rõ /n/ rồi bật “ch”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chùm, nải, buồng; bó",
+    "definition": "Nhiều quả hoặc bông hoa mọc hoặc buộc chung với nhau.",
+    "examples": [
+     {
+      "en": "She bought a bunch of bananas at the market.",
+      "vi": "Cô ấy mua một nải chuối ở chợ."
+     },
+     {
+      "en": "He gave his mum a bunch of flowers.",
+      "vi": "Anh ấy tặng mẹ một bó hoa."
+     },
+     {
+      "en": "This bunch of grapes is very sweet.",
+      "vi": "Chùm nho này rất ngọt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nhóm, đám (người); nhiều",
+    "definition": "Một nhóm người hoặc một số lượng lớn, văn nói thân mật.",
+    "examples": [
+     {
+      "en": "My classmates are a friendly bunch.",
+      "vi": "Bạn cùng lớp tôi là một nhóm rất thân thiện."
+     },
+     {
+      "en": "I have a bunch of homework tonight.",
+      "vi": "Tối nay tôi có cả đống bài tập."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "túm lại, chụm lại",
+    "definition": "Gom hoặc tụ lại sát nhau.",
+    "examples": [
+     {
+      "en": "The kids bunched together under the umbrella.",
+      "vi": "Bọn trẻ chụm lại dưới chiếc ô."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bunches"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "bunched"
+   },
+   {
+    "label": "V-ing",
+    "form": "bunching"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bunch of bananas",
+    "vi": "một nải chuối"
+   },
+   {
+    "en": "a bunch of flowers",
+    "vi": "một bó hoa"
+   },
+   {
+    "en": "a bunch of grapes",
+    "vi": "một chùm nho"
+   },
+   {
+    "en": "a bunch of keys",
+    "vi": "một chùm chìa khóa"
+   },
+   {
+    "en": "a bunch of friends",
+    "vi": "một nhóm bạn"
+   }
+  ],
+  "usage_notes": [
+   "Bunch dùng cho cả nải chuối, chùm nho, bó hoa, chùm chìa khóa; tiếng Việt dùng nhiều lượng từ khác nhau.",
+   "“a bunch of + danh từ số nhiều” trong văn nói nghĩa là “nhiều”: a bunch of questions."
+  ],
+  "confusables": [
+   {
+    "word": "bundle",
+    "note": "bó, gói buộc lại cho dễ mang, như a bundle of sticks."
+   },
+   {
+    "word": "lunch",
+    "note": "bữa trưa, vần với bunch."
+   }
+  ],
+  "synonyms": [
+   "cluster",
+   "bouquet",
+   "group"
+  ],
+  "related": [
+   "banana",
+   "grape",
+   "flower",
+   "bundle"
+  ]
+ },
+ "berry": {
+  "ipa": {
+   "uk": "/ˈberi/",
+   "us": "/ˈberi/"
+  },
+  "syllables": "ber·ry",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc BÉ-ri, âm /e/ ngắn; giống hệt “bury” /ˈberi/ (chôn).",
+   "Chữ “rr” chỉ đọc một âm /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả mọng",
+    "definition": "Loại quả nhỏ, mềm, nhiều nước, như dâu, việt quất, mâm xôi.",
+    "examples": [
+     {
+      "en": "Birds love to eat wild berries.",
+      "vi": "Chim rất thích ăn quả mọng dại."
+     },
+     {
+      "en": "Don't eat berries you don't know.",
+      "vi": "Đừng ăn những quả mọng mà con không biết."
+     },
+     {
+      "en": "She topped her yogurt with fresh berries.",
+      "vi": "Cô ấy rắc quả mọng tươi lên sữa chua."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "berries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fresh berries",
+    "vi": "quả mọng tươi"
+   },
+   {
+    "en": "wild berries",
+    "vi": "quả mọng dại"
+   },
+   {
+    "en": "mixed berries",
+    "vi": "các loại quả mọng trộn"
+   },
+   {
+    "en": "pick berries",
+    "vi": "hái quả mọng"
+   }
+  ],
+  "usage_notes": [
+   "Berry thường làm thành phần trong tên quả: strawberry, blueberry, raspberry.",
+   "Số nhiều đổi “y” thành “ies”: berries."
+  ],
+  "confusables": [
+   {
+    "word": "bury",
+    "note": "chôn, đọc giống hệt berry."
+   }
+  ],
+  "related": [
+   "strawberry",
+   "blueberry",
+   "raspberry",
+   "fruit"
+  ]
+ },
+ "baked-mooncake": {
+  "ipa": {
+   "uk": "/ˌbeɪkt ˈmuːnkeɪk/",
+   "us": "/ˌbeɪkt ˈmuːnkeɪk/"
+  },
+  "syllables": "baked moon·cake",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“baked” chỉ một âm tiết /beɪkt/, đuôi -ed đọc /t/.",
+   "Trọng âm ở “moon”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bánh nướng",
+    "definition": "Bánh Trung thu có vỏ nướng vàng nâu, thường nhân thập cẩm hoặc đậu xanh.",
+    "examples": [
+     {
+      "en": "I prefer baked mooncakes to snow skin ones.",
+      "vi": "Tôi thích bánh nướng hơn bánh dẻo."
+     },
+     {
+      "en": "This baked mooncake has a salted egg yolk inside.",
+      "vi": "Chiếc bánh nướng này có trứng muối bên trong."
+     },
+     {
+      "en": "Baked mooncakes go well with hot tea.",
+      "vi": "Bánh nướng ăn với trà nóng rất hợp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "baked mooncakes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "mixed nut baked mooncake",
+    "vi": "bánh nướng thập cẩm"
+   },
+   {
+    "en": "a box of baked mooncakes",
+    "vi": "một hộp bánh nướng"
+   },
+   {
+    "en": "cut a baked mooncake",
+    "vi": "cắt bánh nướng"
+   }
+  ],
+  "usage_notes": [
+   "Đây là cách dịch mô tả để phân biệt với bánh dẻo (snow skin mooncake)."
+  ],
+  "confusables": [
+   {
+    "word": "snow skin mooncake",
+    "note": "bánh dẻo."
+   }
+  ],
+  "related": [
+   "mooncake",
+   "snow skin mooncake",
+   "filling",
+   "salted egg yolk"
+  ]
+ },
+ "beat-the-drum": {
+  "ipa": {
+   "uk": "/ˌbiːt ðə ˈdrʌm/",
+   "us": "/ˌbiːt ðə ˈdrʌm/"
+  },
+  "syllables": "beat the drum",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“beat” có /iː/ dài, khác “bit” /ɪ/.",
+   "“drum” có cụm /dr/ và nguyên âm /ʌ/: DRĂM."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đánh trống",
+    "definition": "Dùng dùi gõ vào mặt trống tạo nhịp.",
+    "examples": [
+     {
+      "en": "He beats the drum for the lion dance.",
+      "vi": "Anh ấy đánh trống cho đội múa lân."
+     },
+     {
+      "en": "The kids beat their toy drums all night.",
+      "vi": "Bọn trẻ đánh trống đồ chơi suốt đêm."
+     },
+     {
+      "en": "Someone beat the drum to start the festival.",
+      "vi": "Có người đánh trống khai hội."
+     }
+    ]
+   },
+   {
+    "pos": "idiom",
+    "vi": "cổ vũ, ra sức quảng bá",
+    "definition": "Ủng hộ, cổ động nhiệt tình cho một ý tưởng hay việc gì (thường: beat the drum for).",
+    "pattern": "beat the drum for + N",
+    "examples": [
+     {
+      "en": "She is beating the drum for green energy.",
+      "vi": "Cô ấy đang ra sức cổ động cho năng lượng xanh."
+     },
+     {
+      "en": "The school beats the drum for reading books.",
+      "vi": "Nhà trường tích cực cổ vũ việc đọc sách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "beat the drum"
+   },
+   {
+    "label": "V-ing",
+    "form": "beating the drum"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play the drums",
+    "vi": "chơi trống (nhạc cụ)"
+   },
+   {
+    "en": "drumbeat",
+    "vi": "tiếng trống"
+   },
+   {
+    "en": "drumsticks",
+    "vi": "dùi trống"
+   }
+  ],
+  "usage_notes": [
+   "Quá khứ của beat vẫn là beat; quá khứ phân từ là beaten.",
+   "Trống trong ban nhạc thường dùng play the drums."
+  ],
+  "related": [
+   "drum",
+   "toy drum",
+   "lion dance",
+   "drumstick"
+  ]
+ },
+ "bamboo-frame": {
+  "ipa": {
+   "uk": "/bæmˌbuː ˈfreɪm/",
+   "us": "/bæmˌbuː ˈfreɪm/"
+  },
+  "syllables": "bam·boo frame",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“bamboo” nhấn âm sau: bam-BUU.",
+   "“frame” có /fr/ liền và /m/ cuối ngậm môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khung tre",
+    "definition": "Khung làm bằng nan tre, dùng làm sườn đèn lồng, diều, nhà.",
+    "examples": [
+     {
+      "en": "First, make a bamboo frame for the lantern.",
+      "vi": "Trước hết, làm khung tre cho chiếc đèn."
+     },
+     {
+      "en": "The kite has a light bamboo frame.",
+      "vi": "Con diều có khung tre nhẹ."
+     },
+     {
+      "en": "Tie the bamboo frame with thin wire.",
+      "vi": "Buộc khung tre bằng dây thép mảnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bamboo frames"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "build a bamboo frame",
+    "vi": "dựng khung tre"
+   },
+   {
+    "en": "bamboo strips",
+    "vi": "nan tre"
+   },
+   {
+    "en": "cover the frame with paper",
+    "vi": "dán giấy lên khung"
+   }
+  ],
+  "usage_notes": [
+   "Nan tre là bamboo strips."
+  ],
+  "related": [
+   "bamboo",
+   "frame",
+   "star lantern",
+   "kite"
+  ]
+ },
+ "blackboard": {
+  "ipa": {
+   "uk": "/ˈblækbɔːd/",
+   "us": "/ˈblækbɔːrd/"
+  },
+  "syllables": "black·board",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở “black”.",
+   "“board” /bɔːd/, âm /d/ cuối rõ; giọng Mỹ có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bảng đen",
+    "definition": "Bảng màu đen hoặc xanh thẫm để viết bằng phấn.",
+    "examples": [
+     {
+      "en": "The teacher wrote the date on the blackboard.",
+      "vi": "Cô giáo viết ngày lên bảng đen."
+     },
+     {
+      "en": "Can you clean the blackboard, please?",
+      "vi": "Em lau bảng giúp cô nhé?"
+     },
+     {
+      "en": "Many village schools still use blackboards.",
+      "vi": "Nhiều trường làng vẫn dùng bảng đen."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "blackboards"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "write on the blackboard",
+    "vi": "viết lên bảng"
+   },
+   {
+    "en": "clean the blackboard",
+    "vi": "lau bảng"
+   },
+   {
+    "en": "go to the blackboard",
+    "vi": "lên bảng"
+   }
+  ],
+  "usage_notes": [
+   "Dùng giới từ on: on the blackboard.",
+   "Bảng màu xanh ở Việt Nam vẫn có thể gọi là blackboard hoặc chalkboard."
+  ],
+  "synonyms": [
+   "chalkboard"
+  ],
+  "related": [
+   "chalk",
+   "whiteboard",
+   "board",
+   "classroom"
+  ]
+ },
+ "biology": {
+  "ipa": {
+   "uk": "/baɪˈɒlədʒi/",
+   "us": "/baɪˈɑːlədʒi/"
+  },
+  "syllables": "bi·ol·o·gy",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm thứ hai: bai-O-lơ-dzi.",
+   "Âm đầu /baɪ/ đọc “bai”, không đọc “bi”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môn sinh học",
+    "definition": "Môn khoa học về sự sống của người, động vật và thực vật.",
+    "examples": [
+     {
+      "en": "In biology, we learn about plants and animals.",
+      "vi": "Trong môn sinh, chúng tôi học về thực vật và động vật."
+     },
+     {
+      "en": "She wants to be a biology teacher.",
+      "vi": "Cô ấy muốn làm giáo viên sinh."
+     },
+     {
+      "en": "We looked at leaves under a microscope in biology class.",
+      "vi": "Giờ sinh chúng tôi soi lá dưới kính hiển vi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "biological"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "biologist"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "biology class",
+    "vi": "giờ sinh"
+   },
+   {
+    "en": "marine biology",
+    "vi": "sinh học biển"
+   },
+   {
+    "en": "biology textbook",
+    "vi": "sách giáo khoa sinh"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng mạo từ khi nói tên môn: I like biology."
+  ],
+  "related": [
+   "physics",
+   "chemistry",
+   "science",
+   "plant",
+   "cell"
+  ]
+ },
+ "broomstick": {
+  "ipa": {
+   "uk": "/ˈbruːmstɪk/",
+   "us": "/ˈbruːmstɪk/"
+  },
+  "syllables": "broom·stick",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: BROOM-stick; “oo” là /uː/ dài.",
+   "Cụm /mst/ ở giữa đọc liền, không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chổi bay (của phù thủy)",
+    "definition": "Cây chổi cán dài mà phù thủy cưỡi để bay trong truyện.",
+    "examples": [
+     {
+      "en": "The witch flew across the moon on her broomstick.",
+      "vi": "Mụ phù thủy cưỡi chổi bay qua mặt trăng."
+     },
+     {
+      "en": "Harry learned to ride a broomstick.",
+      "vi": "Harry học cưỡi chổi bay."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cán chổi",
+    "definition": "Phần cán dài của cây chổi quét nhà.",
+    "examples": [
+     {
+      "en": "The broomstick is broken, so I can't sweep the yard.",
+      "vi": "Cán chổi bị gãy nên tôi không quét sân được."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "broomsticks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ride a broomstick",
+    "vi": "cưỡi chổi bay"
+   },
+   {
+    "en": "fly on a broomstick",
+    "vi": "bay trên chổi"
+   }
+  ],
+  "usage_notes": [
+   "Chổi thường dùng để quét nhà là “broom”; “broomstick” hay đi với hình ảnh phù thủy."
+  ],
+  "confusables": [
+   {
+    "word": "broom",
+    "note": "cây chổi nói chung."
+   }
+  ],
+  "related": [
+   "broom",
+   "witch",
+   "magic",
+   "halloween"
+  ]
+ },
+ "beanstalk": {
+  "ipa": {
+   "uk": "/ˈbiːnstɔːk/",
+   "us": "/ˈbiːnstɔːk/"
+  },
+  "syllables": "bean·stalk",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Chữ “l” trong “stalk” câm: /stɔːk/ “stóoc”.",
+   "Nhấn âm đầu: BEAN-stalk."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây đậu, thân cây đậu (cây đậu thần)",
+    "definition": "Thân cây đậu; trong truyện cổ tích là cây đậu khổng lồ cao tới mây.",
+    "examples": [
+     {
+      "en": "Jack climbed up the beanstalk.",
+      "vi": "Jack trèo lên cây đậu thần."
+     },
+     {
+      "en": "The beanstalk grew up into the clouds.",
+      "vi": "Cây đậu mọc cao vút lên tận mây."
+     },
+     {
+      "en": "He cut down the beanstalk with an axe.",
+      "vi": "Cậu chặt đổ cây đậu bằng rìu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "beanstalks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "climb the beanstalk",
+    "vi": "trèo lên cây đậu"
+   },
+   {
+    "en": "Jack and the Beanstalk",
+    "vi": "Jack và cây đậu thần"
+   },
+   {
+    "en": "giant beanstalk",
+    "vi": "cây đậu khổng lồ"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Việt dịch “cây đậu thần” nhưng từ gốc chỉ có nghĩa “thân cây đậu”; “thần” đến từ hạt đậu thần (magic beans)."
+  ],
+  "related": [
+   "magic-bean",
+   "giant",
+   "golden-egg",
+   "fairy-tale"
+  ]
+ },
+ "beast": {
+  "ipa": {
+   "uk": "/biːst/",
+   "us": "/biːst/"
+  },
+  "syllables": "beast",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /biːst/ với /iː/ dài; khác “best” /best/.",
+   "Giữ cụm /st/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quái thú, con thú",
+    "definition": "Con vật to lớn, hung dữ hoặc nguy hiểm; trong truyện là quái vật.",
+    "examples": [
+     {
+      "en": "Beauty fell in love with the Beast.",
+      "vi": "Người đẹp đem lòng yêu Quái thú."
+     },
+     {
+      "en": "A wild beast attacked the village.",
+      "vi": "Một con thú dữ tấn công ngôi làng."
+     },
+     {
+      "en": "The hunters followed the beast into the forest.",
+      "vi": "Thợ săn đuổi theo con thú vào rừng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kẻ tàn bạo, kẻ thô lỗ",
+    "definition": "Người hành xử độc ác, thô bạo.",
+    "examples": [
+     {
+      "en": "Only a beast would hurt a child.",
+      "vi": "Chỉ kẻ tàn bạo mới làm hại trẻ con."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thứ khủng, “quái vật” (khẩu ngữ)",
+    "definition": "Thứ rất lớn, mạnh hoặc khó; cũng dùng khen người cực giỏi.",
+    "examples": [
+     {
+      "en": "This exam is a real beast.",
+      "vi": "Bài thi này đúng là khó khủng khiếp."
+     },
+     {
+      "en": "He's a beast in the gym.",
+      "vi": "Anh ấy tập gym cực khủng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "beasts"
+   },
+   {
+    "label": "Tính từ",
+    "form": "beastly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wild beast",
+    "vi": "thú dữ"
+   },
+   {
+    "en": "Beauty and the Beast",
+    "vi": "Người đẹp và Quái thú"
+   },
+   {
+    "en": "beast of burden",
+    "vi": "súc vật kéo, thồ"
+   },
+   {
+    "en": "a different beast",
+    "vi": "một chuyện hoàn toàn khác"
+   }
+  ],
+  "usage_notes": [
+   "“beast” thường mang sắc thái hung dữ hơn “animal”."
+  ],
+  "confusables": [
+   {
+    "word": "best",
+    "note": "tốt nhất; /best/ nguyên âm ngắn."
+   },
+   {
+    "word": "breast",
+    "note": "ngực."
+   }
+  ],
+  "synonyms": [
+   "monster",
+   "creature",
+   "animal"
+  ],
+  "related": [
+   "monster",
+   "animal",
+   "beauty",
+   "creature"
+  ]
+ },
+ "bcc": {
+  "ipa": {
+   "uk": "/ˌbiː ˌsiː ˈsiː/",
+   "us": "/ˌbiː ˌsiː ˈsiː/"
+  },
+  "syllables": "B·C·C",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “bi – xi – xi” /ˌbiː siː ˈsiː/.",
+   "Chữ B đọc /biː/, khác V /viː/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "gửi kèm ẩn, đồng gửi ẩn (BCC)",
+    "definition": "Viết tắt của blind carbon copy: người nhận trong ô này nhận email nhưng người khác không thấy địa chỉ của họ.",
+    "examples": [
+     {
+      "en": "Use BCC when emailing many customers.",
+      "vi": "Dùng BCC khi gửi email cho nhiều khách hàng."
+     },
+     {
+      "en": "I BCC'd my boss so the client wouldn't know.",
+      "vi": "Tôi BCC sếp để khách hàng không biết."
+     },
+     {
+      "en": "Put all the addresses in the BCC field.",
+      "vi": "Hãy để tất cả địa chỉ ở ô BCC."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "blind carbon copy"
+   },
+   {
+    "label": "Quá khứ (động từ)",
+    "form": "BCC'd"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "BCC field",
+    "vi": "ô BCC"
+   },
+   {
+    "en": "BCC someone",
+    "vi": "gửi ẩn cho ai"
+   },
+   {
+    "en": "To, CC and BCC",
+    "vi": "ô Đến, CC và BCC"
+   }
+  ],
+  "usage_notes": [
+   "Dùng BCC để bảo vệ địa chỉ email của người nhận khi gửi hàng loạt.",
+   "Người trong BCC không nên “reply all” vì sẽ lộ ra họ cũng nhận thư."
+  ],
+  "confusables": [
+   {
+    "word": "CC",
+    "note": "gửi kèm công khai, mọi người đều thấy."
+   }
+  ],
+  "related": [
+   "cc",
+   "email",
+   "reply",
+   "privacy"
+  ]
+ },
+ "btw": {
+  "ipa": {
+   "uk": "/ˌbiː ˌtiː ˈdʌbljuː/",
+   "us": "/ˌbiː ˌtiː ˈdʌbljuː/"
+  },
+  "syllables": "B·T·W",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Thường không đọc từng chữ mà nói luôn “by the way” /ˌbaɪ ðə ˈweɪ/.",
+   "“the” đọc yếu /ðə/, đầu lưỡi giữa hai răng."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "nhân tiện, à mà (BTW)",
+    "definition": "Viết tắt của by the way: dùng khi chuyển sang chuyện khác hoặc thêm thông tin, chủ yếu trong tin nhắn.",
+    "examples": [
+     {
+      "en": "BTW, are you free tonight?",
+      "vi": "À mà tối nay bạn rảnh không?"
+     },
+     {
+      "en": "BTW, I loved your photos from Da Lat.",
+      "vi": "Nhân tiện, mình rất thích ảnh Đà Lạt của bạn."
+     },
+     {
+      "en": "Thanks for the gift, btw!",
+      "vi": "À, cảm ơn món quà nhé!"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "by the way"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "oh btw",
+    "vi": "à mà"
+   },
+   {
+    "en": "by the way",
+    "vi": "nhân tiện"
+   }
+  ],
+  "usage_notes": [
+   "Chỉ dùng trong tin nhắn, chat, email thân mật; văn nói thì nói đầy đủ “by the way”.",
+   "Có thể đặt đầu hoặc cuối câu."
+  ],
+  "synonyms": [
+   "incidentally"
+  ],
+  "related": [
+   "fyi",
+   "dm",
+   "message",
+   "chat"
+  ]
+ },
+ "bamboo-flute": {
+  "ipa": {
+   "uk": "/ˌbæmˈbuː fluːt/",
+   "us": "/ˌbæmˈbuː fluːt/"
+  },
+  "syllables": "bam·boo flute",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“bamboo” nhấn âm sau: bam-BOO.",
+   "“flute” /fluːt/: cụm /fl/ liền, /uː/ dài, /t/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sáo trúc",
+    "definition": "Ống sáo làm bằng trúc hoặc tre, thổi ngang hoặc thổi dọc.",
+    "examples": [
+     {
+      "en": "The boy played the bamboo flute on the buffalo's back.",
+      "vi": "Cậu bé thổi sáo trúc trên lưng trâu."
+     },
+     {
+      "en": "My uncle can play the bamboo flute.",
+      "vi": "Chú tôi biết thổi sáo trúc."
+     },
+     {
+      "en": "The sound of the bamboo flute is very gentle.",
+      "vi": "Tiếng sáo trúc rất êm dịu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bamboo flutes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play the bamboo flute",
+    "vi": "thổi sáo trúc"
+   },
+   {
+    "en": "flute player",
+    "vi": "người thổi sáo"
+   }
+  ],
+  "usage_notes": [
+   "Chơi nhạc cụ dùng “play the + nhạc cụ”: play the flute."
+  ],
+  "related": [
+   "flute",
+   "bamboo",
+   "monochord",
+   "folk-song",
+   "music"
+  ]
+ },
+ "bamboo-dance": {
+  "ipa": {
+   "uk": "/bæmˈbuː dɑːns/",
+   "us": "/bæmˈbuː dæns/"
+  },
+  "syllables": "bam·boo dance",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“bamboo” nhấn âm sau: bam-BOO.",
+   "“dance”: Anh /dɑːns/, Mỹ /dæns/; kết thúc /ns/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "múa sạp",
+    "definition": "Điệu múa dân gian, người múa nhảy qua những cây tre được gõ mở ra khép vào theo nhịp.",
+    "examples": [
+     {
+      "en": "The students performed a bamboo dance at the festival.",
+      "vi": "Học sinh biểu diễn múa sạp trong lễ hội."
+     },
+     {
+      "en": "Tourists joined the bamboo dance in the village.",
+      "vi": "Du khách cùng tham gia múa sạp ở bản."
+     },
+     {
+      "en": "You must jump at the right time in the bamboo dance.",
+      "vi": "Khi múa sạp, bạn phải nhảy đúng nhịp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bamboo dances"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "perform a bamboo dance",
+    "vi": "biểu diễn múa sạp"
+   },
+   {
+    "en": "bamboo poles",
+    "vi": "những cây sạp tre"
+   },
+   {
+    "en": "folk dance",
+    "vi": "múa dân gian"
+   }
+  ],
+  "usage_notes": [
+   "Múa sạp là điệu múa của người Thái, Mường ở Tây Bắc."
+  ],
+  "related": [
+   "dance",
+   "bamboo",
+   "folk-game",
+   "ethnic-minority",
+   "village-festival"
+  ]
+ },
+ "brocade": {
+  "ipa": {
+   "uk": "/brəˈkeɪd/",
+   "us": "/broʊˈkeɪd/"
+  },
+  "syllables": "bro·cade",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm sau: bro-CADE /brəˈkeɪd/.",
+   "Âm cuối /d/ nhẹ, không đọc “bờ-rô-kết”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thổ cẩm; gấm",
+    "definition": "Vải dệt có hoa văn nổi; ở Việt Nam thường chỉ vải thổ cẩm nhiều màu của các dân tộc thiểu số.",
+    "examples": [
+     {
+      "en": "H'Mong women weave colourful brocade.",
+      "vi": "Phụ nữ H'Mông dệt thổ cẩm nhiều màu sắc."
+     },
+     {
+      "en": "I bought a brocade bag in Sa Pa.",
+      "vi": "Tôi mua một chiếc túi thổ cẩm ở Sa Pa."
+     },
+     {
+      "en": "The king's robe was made of gold brocade.",
+      "vi": "Long bào của vua được may bằng gấm thêu kim tuyến."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "brocade weaving",
+    "vi": "dệt thổ cẩm"
+   },
+   {
+    "en": "brocade bag",
+    "vi": "túi thổ cẩm"
+   },
+   {
+    "en": "brocade fabric",
+    "vi": "vải thổ cẩm"
+   },
+   {
+    "en": "hand-woven brocade",
+    "vi": "thổ cẩm dệt tay"
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh, “brocade” gốc là vải gấm sang trọng có hoa văn nổi; người Việt dùng để dịch “thổ cẩm”.",
+   "Không đếm được khi chỉ chất liệu: made of brocade."
+  ],
+  "related": [
+   "silk-weaving",
+   "ethnic-minority",
+   "traditional-costume",
+   "fabric",
+   "weave"
+  ]
+ },
+ "bronze-drum": {
+  "ipa": {
+   "uk": "/ˌbrɒnz ˈdrʌm/",
+   "us": "/ˌbrɑːnz ˈdrʌm/"
+  },
+  "syllables": "bronze drum",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“bronze” có âm /z/ cuối rung, không đọc thành “brôn”; “drum” /drʌm/ với âm /ʌ/ ngắn như “ă”.",
+   "Nhấn vào “DRUM”: bronze DRUM."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trống đồng",
+    "definition": "Nhạc khí bằng đồng có hoa văn chạm khắc, tiêu biểu là trống đồng Đông Sơn của người Việt cổ.",
+    "examples": [
+     {
+      "en": "The Ngoc Lu bronze drum is a national treasure.",
+      "vi": "Trống đồng Ngọc Lũ là bảo vật quốc gia."
+     },
+     {
+      "en": "Bronze drums show scenes of daily life in ancient Vietnam.",
+      "vi": "Trống đồng khắc họa cảnh sinh hoạt của người Việt cổ."
+     },
+     {
+      "en": "You can see a bronze drum at the History Museum in Hanoi.",
+      "vi": "Bạn có thể xem trống đồng ở Bảo tàng Lịch sử tại Hà Nội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bronze drums"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Dong Son bronze drum",
+    "vi": "trống đồng Đông Sơn",
+    "example": "The Dong Son bronze drum is over 2,000 years old."
+   },
+   {
+    "en": "beat a bronze drum",
+    "vi": "đánh trống đồng"
+   },
+   {
+    "en": "the face of the drum",
+    "vi": "mặt trống",
+    "example": "A star is carved in the centre of the face of the drum."
+   }
+  ],
+  "usage_notes": [
+   "Khi giới thiệu với người nước ngoài, có thể nói thêm: an ancient drum made of bronze from the Dong Son culture.",
+   "“Bronze” ở đây là đồng thiếc (hợp kim), khác với “copper” là đồng nguyên chất."
+  ],
+  "related": [
+   "bronze",
+   "drum",
+   "museum",
+   "heritage",
+   "artefact"
+  ]
+ },
+ "basket-weaving": {
+  "ipa": {
+   "uk": "/ˈbɑːskɪt ˌwiːvɪŋ/",
+   "us": "/ˈbæskɪt ˌwiːvɪŋ/"
+  },
+  "syllables": "bas·ket weav·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“basket” giọng Anh đọc /ˈbɑːskɪt/ (a dài), giọng Mỹ /ˈbæskɪt/; nhấn âm đầu BAS.",
+   "“weaving” /ˈwiːvɪŋ/: môi tròn ở /w/, âm /v/ cắn môi dưới, không đọc thành “uy-binh”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đan lát, nghề đan rổ rá",
+    "definition": "Việc hoặc nghề đan tre, mây, cói thành rổ, rá, giỏ và đồ dùng khác.",
+    "examples": [
+     {
+      "en": "Basket weaving is a traditional craft in many villages.",
+      "vi": "Đan lát là nghề truyền thống ở nhiều làng quê."
+     },
+     {
+      "en": "My grandfather taught me basket weaving with bamboo strips.",
+      "vi": "Ông tôi dạy tôi đan rổ bằng nan tre."
+     },
+     {
+      "en": "Tourists can try basket weaving in Phu Vinh village.",
+      "vi": "Du khách có thể thử đan lát ở làng Phú Vinh."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bamboo basket weaving",
+    "vi": "đan lát tre",
+    "example": "Bamboo basket weaving needs patient hands."
+   },
+   {
+    "en": "basket weaving village",
+    "vi": "làng nghề đan lát"
+   },
+   {
+    "en": "rattan and bamboo",
+    "vi": "mây tre",
+    "example": "This shop sells rattan and bamboo products."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được, chỉ nghề hoặc hoạt động; không nói “a basket weaving”.",
+   "Động từ tương ứng là “weave a basket” (đan một cái rổ)."
+  ],
+  "related": [
+   "basket",
+   "weave",
+   "bamboo",
+   "rattan",
+   "handicraft",
+   "craft-village"
+  ]
+ },
+ "bamboo-hedge": {
+  "ipa": {
+   "uk": "/bæmˌbuː ˈhedʒ/",
+   "us": "/bæmˌbuː ˈhedʒ/"
+  },
+  "syllables": "bam·boo hedge",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“bamboo” nhấn âm thứ hai: bam-BOO /bæmˈbuː/.",
+   "“hedge” /hedʒ/ kết thúc bằng âm /dʒ/ như “chơ” nhẹ, không bỏ âm cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lũy tre, hàng rào tre",
+    "definition": "Hàng tre trồng dày quanh làng hoặc vườn, vừa làm rào vừa che chắn.",
+    "examples": [
+     {
+      "en": "A green bamboo hedge surrounds the whole village.",
+      "vi": "Lũy tre xanh bao quanh cả ngôi làng."
+     },
+     {
+      "en": "Birds sing in the bamboo hedge every morning.",
+      "vi": "Chim hót trên lũy tre mỗi sáng."
+     },
+     {
+      "en": "The bamboo hedge is a symbol of the Vietnamese countryside.",
+      "vi": "Lũy tre là biểu tượng của làng quê Việt Nam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "bamboo hedges"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "green bamboo hedge",
+    "vi": "lũy tre xanh"
+   },
+   {
+    "en": "behind the bamboo hedge",
+    "vi": "sau lũy tre",
+    "example": "The small house is hidden behind the bamboo hedge."
+   },
+   {
+    "en": "bamboo grove",
+    "vi": "bụi tre, rặng tre"
+   }
+  ],
+  "usage_notes": [
+   "“Hedge” thường là hàng rào cây xanh; với lũy tre làng có thể nói “bamboo hedge” hoặc “bamboo grove”.",
+   "Câu “lũy tre làng” trong văn có thể dịch “the bamboo hedges around the village”."
+  ],
+  "related": [
+   "bamboo",
+   "hedge",
+   "village",
+   "countryside",
+   "village-gate"
+  ]
+ },
+ "brainstorm": {
+  "ipa": {
+   "uk": "/ˈbreɪnstɔːm/",
+   "us": "/ˈbreɪnstɔːrm/"
+  },
+  "syllables": "brain·storm",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: BRAIN-storm. “brain” có nguyên âm đôi “ây” và /n/ cuối.",
+   "Cụm /st/ đầu âm tiết hai đọc liền, không chèn “ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "động não, cùng nghĩ ý tưởng",
+    "definition": "Cùng nhau đưa ra thật nhiều ý tưởng trong thời gian ngắn để giải quyết vấn đề.",
+    "pattern": "brainstorm + N (ideas, names, ways)",
+    "examples": [
+     {
+      "en": "Let's brainstorm some names for the new product.",
+      "vi": "Hãy cùng nghĩ vài cái tên cho sản phẩm mới."
+     },
+     {
+      "en": "The class brainstormed ideas for the school trip.",
+      "vi": "Cả lớp cùng góp ý tưởng cho chuyến đi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "buổi động não, buổi bàn ý tưởng",
+    "definition": "Một buổi ngắn mọi người cùng đưa ra ý tưởng.",
+    "examples": [
+     {
+      "en": "We had a quick brainstorm before the meeting.",
+      "vi": "Chúng tôi có buổi bàn ý tưởng nhanh trước cuộc họp."
+     },
+     {
+      "en": "The best idea came from the brainstorm.",
+      "vi": "Ý tưởng hay nhất đến từ buổi động não."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "brainstorms"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "brainstormed"
+   },
+   {
+    "label": "V-ing / Danh từ",
+    "form": "brainstorming"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "brainstorm ideas",
+    "vi": "nghĩ ra ý tưởng"
+   },
+   {
+    "en": "brainstorming session",
+    "vi": "buổi động não",
+    "example": "We have a brainstorming session every Monday."
+   },
+   {
+    "en": "brainstorm solutions",
+    "vi": "nghĩ cách giải quyết"
+   },
+   {
+    "en": "come up with ideas",
+    "vi": "nảy ra ý tưởng"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ hay dùng nhất là “brainstorming” (không đếm được) hoặc “brainstorming session”.",
+   "Không cần giới từ sau động từ: brainstorm ideas, không nói “brainstorm about ideas”."
+  ],
+  "related": [
+   "idea",
+   "discuss",
+   "meeting",
+   "creative",
+   "flip-chart"
+  ]
  }
 }

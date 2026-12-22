@@ -24129,5 +24129,1913 @@
    "toss-a-coin",
    "coin"
   ]
+ },
+ "hectare": {
+  "ipa": {
+   "uk": "/ˈhekteə/",
+   "us": "/ˈhekter/"
+  },
+  "syllables": "hec·tare",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: HEC-tare; âm cuối /teə/ (Anh) hoặc /ter/ (Mỹ).",
+   "Cụm /kt/ đọc rõ, không đọc “héc-ta” như tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "héc-ta",
+    "definition": "Đơn vị đo diện tích đất, bằng 10.000 mét vuông (viết tắt ha).",
+    "examples": [
+     {
+      "en": "The farm covers 20 hectares.",
+      "vi": "Trang trại rộng 20 héc-ta."
+     },
+     {
+      "en": "My uncle grows coffee on two hectares of land.",
+      "vi": "Chú tôi trồng cà phê trên hai héc-ta đất."
+     },
+     {
+      "en": "One hectare equals 10,000 square metres.",
+      "vi": "Một héc-ta bằng 10.000 mét vuông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hectares"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "ha"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hectares of land",
+    "vi": "... héc-ta đất"
+   },
+   {
+    "en": "per hectare",
+    "vi": "mỗi héc-ta",
+    "example": "rice yield per hectare"
+   }
+  ],
+  "usage_notes": [
+   "Dùng cho diện tích đất đai, ruộng, rừng.",
+   "Ở Anh, Mỹ, người ta cũng hay dùng “acre” (≈0,4 ha)."
+  ],
+  "confusables": [
+   {
+    "word": "acre",
+    "note": "mẫu Anh (≈0,4 ha)."
+   }
+  ],
+  "related": [
+   "square-metre",
+   "area",
+   "farm"
+  ]
+ },
+ "half-past": {
+  "ipa": {
+   "uk": "/ˌhɑːf ˈpɑːst/",
+   "us": "/ˌhæf ˈpæst/"
+  },
+  "syllables": "half past",
+  "level": "A1",
+  "pronunciation_tips": [
+   "\"Half\" có \"l\" câm: /hɑːf/ (Anh), /hæf/ (Mỹ).",
+   "\"Past\" giọng Anh có /ɑː/ dài; giọng Mỹ là /æ/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "rưỡi (giờ + 30 phút)",
+    "definition": "Cách nói giờ: 30 phút sau một giờ chẵn.",
+    "pattern": "half past + giờ",
+    "examples": [
+     {
+      "en": "It's half past seven.",
+      "vi": "Bây giờ là bảy giờ rưỡi."
+     },
+     {
+      "en": "School starts at half past six.",
+      "vi": "Trường bắt đầu học lúc sáu giờ rưỡi."
+     },
+     {
+      "en": "Let's meet at half past four.",
+      "vi": "Mình gặp nhau lúc bốn giờ rưỡi nhé."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at half past",
+    "vi": "lúc ... rưỡi",
+    "example": "The film starts at half past eight."
+   }
+  ],
+  "usage_notes": [
+   "Giờ đứng sau \"half past\": half past nine = 9:30.",
+   "Trong tiếng Anh – Anh thân mật, người ta còn nói \"half nine\" để chỉ 9:30; không nhầm thành 8:30."
+  ],
+  "confusables": [
+   {
+    "word": "quarter past",
+    "note": "giờ mười lăm (giờ + 15 phút)."
+   }
+  ],
+  "related": [
+   "quarter-past",
+   "quarter-to",
+   "o'clock",
+   "what-time"
+  ]
+ },
+ "hour-hand": {
+  "ipa": {
+   "uk": "/ˈaʊə hænd/",
+   "us": "/ˈaʊər hænd/"
+  },
+  "syllables": "hour hand",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ \"h\" trong \"hour\" câm: đọc /ˈaʊə/, giống \"our\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kim giờ",
+    "definition": "Kim ngắn trên đồng hồ, chỉ số giờ.",
+    "examples": [
+     {
+      "en": "The hour hand is short.",
+      "vi": "Kim giờ thì ngắn."
+     },
+     {
+      "en": "The hour hand is between two and three.",
+      "vi": "Kim giờ nằm giữa số hai và số ba."
+     },
+     {
+      "en": "Draw the hour hand pointing at five.",
+      "vi": "Vẽ kim giờ chỉ vào số năm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hour hands"
+   }
+  ],
+  "usage_notes": [
+   "Lúc giờ rưỡi, kim giờ nằm giữa hai số, không chỉ thẳng vào số nào."
+  ],
+  "confusables": [
+   {
+    "word": "our",
+    "note": "của chúng tôi: phát âm giống \"hour\"."
+   }
+  ],
+  "related": [
+   "minute-hand",
+   "clock",
+   "o'clock",
+   "tell-the-time"
+  ]
+ },
+ "half-an-hour": {
+  "ipa": {
+   "uk": "/ˌhɑːf ən ˈaʊə/",
+   "us": "/ˌhæf ən ˈaʊər/"
+  },
+  "syllables": "half an hour",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc nối \"half an\" thành /hɑːfən/; \"hour\" có h câm, nên dùng \"an\" chứ không dùng \"a\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nửa tiếng, ba mươi phút",
+    "definition": "Khoảng thời gian 30 phút.",
+    "examples": [
+     {
+      "en": "I walk to school in half an hour.",
+      "vi": "Tôi đi bộ đến trường mất nửa tiếng."
+     },
+     {
+      "en": "The cake needs half an hour in the oven.",
+      "vi": "Bánh cần nướng trong nửa tiếng."
+     },
+     {
+      "en": "Wait for me. I'll be back in half an hour.",
+      "vi": "Đợi mình nhé. Nửa tiếng nữa mình về."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in half an hour",
+    "vi": "trong/sau nửa tiếng nữa",
+    "example": "The bus will come in half an hour."
+   },
+   {
+    "en": "for half an hour",
+    "vi": "trong suốt nửa tiếng",
+    "example": "We waited for half an hour."
+   }
+  ],
+  "usage_notes": [
+   "Người Mỹ còn nói \"a half hour\" với cùng nghĩa.",
+   "Không nói \"a half of hour\"; đúng là \"half an hour\"."
+  ],
+  "related": [
+   "quarter-of-an-hour",
+   "hour",
+   "half-past",
+   "how-long"
+  ]
+ },
+ "how-long": {
+  "ipa": {
+   "uk": "/ˌhaʊ ˈlɒŋ/",
+   "us": "/ˌhaʊ ˈlɔːŋ/"
+  },
+  "syllables": "how long",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm cuối /ŋ/ của \"long\" đọc bằng mũi, không bật thêm /g/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bao lâu",
+    "definition": "Hỏi về độ dài thời gian.",
+    "pattern": "How long + does it take (+ to V)? / How long have you + V3?",
+    "examples": [
+     {
+      "en": "How long does it take to get to school?",
+      "vi": "Đến trường mất bao lâu?"
+     },
+     {
+      "en": "How long have you lived in Da Nang?",
+      "vi": "Bạn sống ở Đà Nẵng bao lâu rồi?"
+     },
+     {
+      "en": "How long is the film?",
+      "vi": "Bộ phim dài bao lâu?"
+     }
+    ]
+   },
+   {
+    "pos": "phrase",
+    "vi": "dài bao nhiêu",
+    "definition": "Hỏi về chiều dài của một vật.",
+    "examples": [
+     {
+      "en": "How long is this river?",
+      "vi": "Con sông này dài bao nhiêu?"
+     },
+     {
+      "en": "How long is your ruler?",
+      "vi": "Thước kẻ của bạn dài bao nhiêu?"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "how long does it take",
+    "vi": "mất bao lâu",
+    "example": "How long does it take to cook rice?"
+   },
+   {
+    "en": "how long ago",
+    "vi": "cách đây bao lâu",
+    "example": "How long ago did you move here?"
+   }
+  ],
+  "usage_notes": [
+   "Với thì hiện tại hoàn thành: \"How long have you studied English?\" (học được bao lâu rồi).",
+   "Trả lời bằng \"for + khoảng thời gian\" hoặc \"since + mốc thời gian\"."
+  ],
+  "related": [
+   "how-far",
+   "how-much",
+   "what-time",
+   "how-tall"
+  ]
+ },
+ "hourglass": {
+  "ipa": {
+   "uk": "/ˈaʊəɡlɑːs/",
+   "us": "/ˈaʊərɡlæs/"
+  },
+  "syllables": "hour·glass",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Hour\" h câm: đọc như \"our-glass\". Nhấn vào âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồng hồ cát",
+    "definition": "Dụng cụ đo thời gian bằng cát chảy từ bầu trên xuống bầu dưới.",
+    "examples": [
+     {
+      "en": "The sand in the hourglass ran out.",
+      "vi": "Cát trong đồng hồ cát đã chảy hết."
+     },
+     {
+      "en": "Turn the hourglass over to start the game.",
+      "vi": "Lật đồng hồ cát lại để bắt đầu trò chơi."
+     },
+     {
+      "en": "This hourglass measures three minutes.",
+      "vi": "Đồng hồ cát này đo được ba phút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hourglasses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "turn over the hourglass",
+    "vi": "lật đồng hồ cát",
+    "example": "She turned over the hourglass."
+   }
+  ],
+  "usage_notes": [
+   "\"Hourglass figure\" dùng để tả dáng người thon eo."
+  ],
+  "synonyms": [
+   "sand timer"
+  ],
+  "related": [
+   "stopwatch",
+   "clock",
+   "sand"
+  ]
+ },
+ "how-much": {
+  "ipa": {
+   "uk": "/ˌhaʊ ˈmʌtʃ/",
+   "us": "/ˌhaʊ ˈmʌtʃ/"
+  },
+  "syllables": "how much",
+  "level": "A1",
+  "pronunciation_tips": [
+   "\"Much\" có âm /ʌ/ ngắn như \"ă\", kết thúc /tʃ/ bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bao nhiêu tiền",
+    "definition": "Hỏi giá của một món đồ.",
+    "pattern": "How much is/are + N? / How much does + N + cost?",
+    "examples": [
+     {
+      "en": "How much is this T-shirt?",
+      "vi": "Cái áo phông này bao nhiêu tiền?"
+     },
+     {
+      "en": "How much are the mangoes?",
+      "vi": "Xoài bao nhiêu tiền?"
+     },
+     {
+      "en": "How much does a bus ticket cost?",
+      "vi": "Vé xe buýt giá bao nhiêu?"
+     }
+    ]
+   },
+   {
+    "pos": "phrase",
+    "vi": "bao nhiêu (danh từ không đếm được)",
+    "definition": "Hỏi số lượng của thứ không đếm được.",
+    "pattern": "How much + N không đếm được",
+    "examples": [
+     {
+      "en": "How much water do you drink a day?",
+      "vi": "Mỗi ngày bạn uống bao nhiêu nước?"
+     },
+     {
+      "en": "How much time do we have?",
+      "vi": "Chúng ta còn bao nhiêu thời gian?"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "how much is it",
+    "vi": "cái này bao nhiêu",
+    "example": "How much is it in total?"
+   },
+   {
+    "en": "how much does it cost",
+    "vi": "giá bao nhiêu",
+    "example": "How much does it cost to fix?"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ đếm được dùng \"how many\": how many books.",
+   "\"How much are the apples?\" dùng \"are\" vì apples số nhiều."
+  ],
+  "confusables": [
+   {
+    "word": "how many",
+    "note": "bao nhiêu, dùng với danh từ đếm được số nhiều."
+   }
+  ],
+  "related": [
+   "price",
+   "cost",
+   "how-many-more",
+   "count-money"
+  ]
+ },
+ "how-heavy": {
+  "ipa": {
+   "uk": "/ˌhaʊ ˈhevi/",
+   "us": "/ˌhaʊ ˈhevi/"
+  },
+  "syllables": "how heav·y",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Heavy\" đọc /ˈhevi/, âm \"ea\" là /e/ ngắn, không đọc \"hi-vi\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nặng bao nhiêu",
+    "definition": "Hỏi về cân nặng của vật hoặc người.",
+    "examples": [
+     {
+      "en": "How heavy is your school bag?",
+      "vi": "Cặp sách của bạn nặng bao nhiêu?"
+     },
+     {
+      "en": "How heavy is this watermelon?",
+      "vi": "Quả dưa hấu này nặng bao nhiêu?"
+     },
+     {
+      "en": "How heavy is the baby now?",
+      "vi": "Bây giờ em bé nặng bao nhiêu?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Cũng có thể hỏi \"How much does it weigh?\"; về người, \"What's your weight?\".",
+   "Trả lời: \"It's 3 kilograms.\" hoặc \"It weighs 3 kilograms.\""
+  ],
+  "related": [
+   "weight",
+   "heavy",
+   "kilogram",
+   "how-tall"
+  ]
+ },
+ "how-tall": {
+  "ipa": {
+   "uk": "/ˌhaʊ ˈtɔːl/",
+   "us": "/ˌhaʊ ˈtɔːl/"
+  },
+  "syllables": "how tall",
+  "level": "A1",
+  "pronunciation_tips": [
+   "\"Tall\" có /ɔː/ dài và /l/ cuối; đừng đọc thành \"tô\" cụt."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "cao bao nhiêu",
+    "definition": "Hỏi chiều cao của người, cây hoặc tòa nhà.",
+    "examples": [
+     {
+      "en": "How tall are you?",
+      "vi": "Bạn cao bao nhiêu?"
+     },
+     {
+      "en": "How tall is Landmark 81?",
+      "vi": "Tòa Landmark 81 cao bao nhiêu?"
+     },
+     {
+      "en": "How tall is your father?",
+      "vi": "Bố bạn cao bao nhiêu?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trả lời: \"I'm 1.5 metres tall.\" (đọc: one metre fifty).",
+   "Với núi thường dùng \"How high is ...?\"."
+  ],
+  "confusables": [
+   {
+    "word": "how high",
+    "note": "cao bao nhiêu, dùng cho núi, độ cao so với mặt đất."
+   }
+  ],
+  "related": [
+   "tall",
+   "height",
+   "how-heavy",
+   "how-long"
+  ]
+ },
+ "how-far": {
+  "ipa": {
+   "uk": "/ˌhaʊ ˈfɑː/",
+   "us": "/ˌhaʊ ˈfɑːr/"
+  },
+  "syllables": "how far",
+  "level": "A1",
+  "pronunciation_tips": [
+   "\"Far\" giọng Anh không đọc /r/; giọng Mỹ cuộn lưỡi nhẹ /r/ ở cuối."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bao xa",
+    "definition": "Hỏi về khoảng cách.",
+    "pattern": "How far is it from A to B?",
+    "examples": [
+     {
+      "en": "How far is it from here to the station?",
+      "vi": "Từ đây đến ga bao xa?"
+     },
+     {
+      "en": "How far do you live from school?",
+      "vi": "Nhà bạn cách trường bao xa?"
+     },
+     {
+      "en": "How far is Hue from Da Nang?",
+      "vi": "Huế cách Đà Nẵng bao xa?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trả lời: \"It's about 2 kilometres.\" hoặc \"It's a ten-minute walk.\"",
+   "Dùng \"it\" làm chủ ngữ giả: \"How far is it?\""
+  ],
+  "related": [
+   "distance",
+   "how-long",
+   "far",
+   "near"
+  ]
+ },
+ "half-turn": {
+  "ipa": {
+   "uk": "/ˌhɑːf ˈtɜːn/",
+   "us": "/ˌhæf ˈtɝːn/"
+  },
+  "syllables": "half turn",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Half\" có \"l\" câm: /hɑːf/ (Anh), /hæf/ (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nửa vòng (quay 180 độ)",
+    "definition": "Phép quay bằng nửa vòng tròn, tức 180 độ.",
+    "examples": [
+     {
+      "en": "A half turn is 180 degrees.",
+      "vi": "Quay nửa vòng là 180 độ."
+     },
+     {
+      "en": "After a half turn, you face the opposite way.",
+      "vi": "Sau khi quay nửa vòng, bạn quay mặt về hướng ngược lại."
+     },
+     {
+      "en": "Rotate the picture a half turn.",
+      "vi": "Xoay bức tranh nửa vòng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "half turns"
+   }
+  ],
+  "usage_notes": [
+   "Quay nửa vòng thì theo chiều nào cũng cho cùng kết quả."
+  ],
+  "related": [
+   "quarter-turn",
+   "straight-angle",
+   "rotate"
+  ]
+ },
+ "hundredth": {
+  "ipa": {
+   "uk": "/ˈhʌndrədθ/",
+   "us": "/ˈhʌndrədθ/"
+  },
+  "syllables": "hun·dredth",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đuôi /dθ/ khó: bật /d/ rất nhẹ rồi chuyển ngay sang /θ/.",
+   "Nhấn âm đầu: HUN-dredth."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "một phần trăm, hàng phần trăm",
+    "definition": "Một trong một trăm phần bằng nhau; chữ số thứ hai sau dấu phẩy.",
+    "examples": [
+     {
+      "en": "One hundredth is written 0.01.",
+      "vi": "Một phần trăm viết là 0,01."
+     },
+     {
+      "en": "In 4.56, the digit 6 is in the hundredths place.",
+      "vi": "Trong 4,56, chữ số 6 ở hàng phần trăm."
+     },
+     {
+      "en": "He won by a hundredth of a second.",
+      "vi": "Anh ấy thắng cách biệt một phần trăm giây."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thứ một trăm",
+    "definition": "Đứng ở vị trí số 100.",
+    "examples": [
+     {
+      "en": "The school celebrated its hundredth anniversary.",
+      "vi": "Trường kỷ niệm 100 năm thành lập."
+     },
+     {
+      "en": "This is my hundredth lesson on the app.",
+      "vi": "Đây là bài học thứ một trăm của tôi trên ứng dụng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hundredths"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hundredths place",
+    "vi": "hàng phần trăm",
+    "example": "Round to the hundredths place."
+   },
+   {
+    "en": "a hundredth of a second",
+    "vi": "một phần trăm giây",
+    "example": "The race was won by a hundredth of a second."
+   }
+  ],
+  "usage_notes": [
+   "Không nhầm \"one hundredth\" (0,01) với \"one percent\" (1%), dù giá trị bằng nhau."
+  ],
+  "related": [
+   "tenth",
+   "thousandth",
+   "percent",
+   "decimal"
+  ]
+ },
+ "hundreds-place": {
+  "ipa": {
+   "uk": "/ˈhʌndrədz pleɪs/",
+   "us": "/ˈhʌndrədz pleɪs/"
+  },
+  "syllables": "hun·dreds place",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Hundreds\" kết thúc bằng /dz/, nối liền với \"place\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hàng trăm",
+    "definition": "Vị trí chữ số thứ ba tính từ phải sang của số tự nhiên.",
+    "examples": [
+     {
+      "en": "In 652, the digit 6 is in the hundreds place.",
+      "vi": "Trong 652, chữ số 6 ở hàng trăm."
+     },
+     {
+      "en": "Round the number to the hundreds place.",
+      "vi": "Làm tròn số đến hàng trăm."
+     },
+     {
+      "en": "Zero is in the hundreds place of 1,045.",
+      "vi": "Chữ số 0 ở hàng trăm của 1 045."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Không nhầm với \"hundredths place\" (hàng phần trăm, sau dấu phẩy)."
+  ],
+  "confusables": [
+   {
+    "word": "hundredths place",
+    "note": "hàng phần trăm."
+   }
+  ],
+  "related": [
+   "tens-place",
+   "ones-place",
+   "place-value"
+  ]
+ },
+ "halve": {
+  "ipa": {
+   "uk": "/hɑːv/",
+   "us": "/hæv/"
+  },
+  "syllables": "halve",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ \"l\" câm: /hɑːv/ (Anh), /hæv/ (Mỹ). Kết thúc /v/, khác \"half\" kết thúc /f/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "chia đôi, giảm một nửa",
+    "definition": "Chia thành hai phần bằng nhau hoặc làm giảm còn một nửa.",
+    "examples": [
+     {
+      "en": "Halve 10 and you get 5.",
+      "vi": "Chia đôi 10 thì được 5."
+     },
+     {
+      "en": "Halve the mango and remove the seed.",
+      "vi": "Bổ đôi quả xoài và bỏ hạt."
+     },
+     {
+      "en": "The price was halved in the sale.",
+      "vi": "Giá được giảm một nửa trong đợt khuyến mãi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "halved"
+   },
+   {
+    "label": "V-ing",
+    "form": "halving"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "halves"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "halve the price",
+    "vi": "giảm giá một nửa",
+    "example": "The shop halved the price of shoes."
+   },
+   {
+    "en": "cut in half",
+    "vi": "cắt đôi",
+    "example": "Cut the orange in half."
+   }
+  ],
+  "usage_notes": [
+   "\"Halve\" là động từ; \"half\" là danh từ/tính từ.",
+   "\"Halves\" vừa là số nhiều của \"half\" vừa là ngôi 3 số ít của \"halve\"."
+  ],
+  "confusables": [
+   {
+    "word": "half",
+    "note": "một nửa (danh từ); /f/ cuối."
+   },
+   {
+    "word": "have",
+    "note": "có; giọng Mỹ \"halve\" đọc giống \"have\"."
+   }
+  ],
+  "antonyms": [
+   "double"
+  ],
+  "related": [
+   "half",
+   "double",
+   "divide"
+  ]
+ },
+ "how-many-more": {
+  "ipa": {
+   "uk": "/ˌhaʊ meni ˈmɔː/",
+   "us": "/ˌhaʊ meni ˈmɔːr/"
+  },
+  "syllables": "how man·y more",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Many\" đọc /ˈmeni/, chữ \"a\" là /e/; nhấn vào \"MORE\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "thêm bao nhiêu, nhiều hơn bao nhiêu",
+    "definition": "Hỏi về số lượng cần thêm, hoặc chênh lệch giữa hai số.",
+    "examples": [
+     {
+      "en": "How many more pencils do you need?",
+      "vi": "Bạn cần thêm bao nhiêu cây bút chì?"
+     },
+     {
+      "en": "Lan has 8 sweets and Nam has 5. How many more does Lan have?",
+      "vi": "Lan có 8 cái kẹo, Nam có 5. Lan nhiều hơn mấy cái?"
+     },
+     {
+      "en": "How many more days until Tet?",
+      "vi": "Còn bao nhiêu ngày nữa đến Tết?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trong bài toán, \"how many more\" thường là dấu hiệu làm phép trừ.",
+   "Với danh từ không đếm được, dùng \"how much more\": how much more water?"
+  ],
+  "related": [
+   "how-much",
+   "subtract",
+   "word-problem",
+   "altogether"
+  ]
+ },
+ "hazelnut": {
+  "ipa": {
+   "uk": "/ˈheɪzlnʌt/",
+   "us": "/ˈheɪzlnʌt/"
+  },
+  "syllables": "ha·zel·nut",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: HÂY-zl-nắt; “z” rung.",
+   "Âm /l/ giữa từ đọc nhẹ, nối với /n/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt phỉ",
+    "definition": "Hạt tròn nhỏ, vỏ nâu bóng, vị thơm bùi, hay dùng trong sô-cô-la.",
+    "examples": [
+     {
+      "en": "This chocolate has hazelnuts inside.",
+      "vi": "Thanh sô-cô-la này có hạt phỉ bên trong."
+     },
+     {
+      "en": "I ordered a hazelnut latte.",
+      "vi": "Tôi gọi một ly latte hạt phỉ."
+     },
+     {
+      "en": "Hazelnuts are often roasted before eating.",
+      "vi": "Hạt phỉ thường được rang trước khi ăn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "hazelnuts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hazelnut chocolate",
+    "vi": "sô-cô-la hạt phỉ"
+   },
+   {
+    "en": "hazelnut latte",
+    "vi": "latte hạt phỉ"
+   },
+   {
+    "en": "roasted hazelnuts",
+    "vi": "hạt phỉ rang"
+   }
+  ],
+  "usage_notes": [
+   "Màu mắt hazel là màu nâu vàng nhạt, cùng gốc từ."
+  ],
+  "related": [
+   "nut",
+   "walnut",
+   "almond",
+   "chocolate"
+  ]
+ },
+ "hang-lanterns": {
+  "ipa": {
+   "uk": "/ˌhæŋ ˈlæntənz/",
+   "us": "/ˌhæŋ ˈlæntərnz/"
+  },
+  "syllables": "hang lan·terns",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“hang” kết thúc bằng /ŋ/, không bật “g”.",
+   "Đuôi “-s” đọc /z/: LAN-tơnz."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "treo đèn lồng",
+    "definition": "Treo đèn lồng lên cao để trang trí nhà cửa, đường phố.",
+    "pattern": "hang lanterns + on/in/along + nơi chốn",
+    "examples": [
+     {
+      "en": "People hang lanterns in front of their houses.",
+      "vi": "Mọi người treo đèn lồng trước nhà."
+     },
+     {
+      "en": "We hung lanterns along the corridor.",
+      "vi": "Chúng tôi treo đèn lồng dọc hành lang."
+     },
+     {
+      "en": "The shops hang red lanterns for Tet.",
+      "vi": "Các cửa hàng treo đèn lồng đỏ đón Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "hung lanterns"
+   },
+   {
+    "label": "V-ing",
+    "form": "hanging lanterns"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hang lanterns on trees",
+    "vi": "treo đèn lên cây"
+   },
+   {
+    "en": "hang red lanterns",
+    "vi": "treo đèn lồng đỏ"
+   },
+   {
+    "en": "hang up decorations",
+    "vi": "treo đồ trang trí"
+   }
+  ],
+  "usage_notes": [
+   "Hang (treo đồ vật) có quá khứ hung; hanged chỉ dùng cho nghĩa treo cổ.",
+   "Có thể nói hang up lanterns."
+  ],
+  "related": [
+   "hang",
+   "lantern",
+   "decorate",
+   "lantern street"
+  ]
+ },
+ "headteacher": {
+  "ipa": {
+   "uk": "/ˌhedˈtiːtʃə/"
+  },
+  "syllables": "head·teach·er",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc hed-TII-chơ; /d/ cuối “head” nối nhẹ sang /t/.",
+   "“teacher” có /iː/ dài và “ch” /tʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hiệu trưởng (trường phổ thông)",
+    "definition": "Người đứng đầu một trường tiểu học hoặc trung học.",
+    "examples": [
+     {
+      "en": "The headteacher gave a speech on the first day of school.",
+      "vi": "Thầy hiệu trưởng phát biểu trong ngày khai giảng."
+     },
+     {
+      "en": "If you're late again, you'll see the headteacher.",
+      "vi": "Nếu đi muộn nữa em sẽ phải gặp cô hiệu trưởng."
+     },
+     {
+      "en": "Our headteacher knows every student's name.",
+      "vi": "Thầy hiệu trưởng biết tên từng học sinh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "headteachers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the headteacher's office",
+    "vi": "phòng hiệu trưởng"
+   },
+   {
+    "en": "deputy headteacher",
+    "vi": "hiệu phó"
+   },
+   {
+    "en": "send to the headteacher",
+    "vi": "gửi lên hiệu trưởng"
+   }
+  ],
+  "usage_notes": [
+   "Đây là từ Anh – Anh; tiếng Mỹ dùng principal.",
+   "Còn viết head teacher hoặc nói ngắn là the head."
+  ],
+  "confusables": [
+   {
+    "word": "homeroom teacher",
+    "note": "giáo viên chủ nhiệm (Mỹ); Anh dùng form teacher."
+   }
+  ],
+  "synonyms": [
+   "principal",
+   "head"
+  ],
+  "related": [
+   "teacher",
+   "school",
+   "class monitor"
+  ]
+ },
+ "hero": {
+  "ipa": {
+   "uk": "/ˈhɪərəʊ/",
+   "us": "/ˈhɪroʊ/"
+  },
+  "syllables": "he·ro",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /ˈhɪərəʊ/: “hia-râu”, không đọc “hê-rô”.",
+   "Nhấn âm đầu; chữ “h” phải bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "anh hùng, người hùng",
+    "definition": "Người được ngưỡng mộ vì lòng dũng cảm hoặc việc làm tốt đẹp.",
+    "examples": [
+     {
+      "en": "The firefighter became a hero after saving the child.",
+      "vi": "Người lính cứu hỏa trở thành anh hùng sau khi cứu đứa bé."
+     },
+     {
+      "en": "Tran Hung Dao is a national hero of Vietnam.",
+      "vi": "Trần Hưng Đạo là anh hùng dân tộc Việt Nam."
+     },
+     {
+      "en": "My dad is my hero.",
+      "vi": "Bố là người hùng của tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nhân vật chính (nam)",
+    "definition": "Nhân vật chính, thường là người tốt, trong truyện hay phim.",
+    "examples": [
+     {
+      "en": "The hero of the story is a poor woodcutter.",
+      "vi": "Nhân vật chính của truyện là một chàng tiều phu nghèo."
+     },
+     {
+      "en": "In the end, the hero marries the princess.",
+      "vi": "Cuối cùng, chàng nhân vật chính cưới công chúa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "heroes"
+   },
+   {
+    "label": "Tính từ",
+    "form": "heroic",
+    "ipa": "/həˈrəʊɪk/"
+   },
+   {
+    "label": "Danh từ (giống cái)",
+    "form": "heroine",
+    "ipa": "/ˈherəʊɪn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "national hero",
+    "vi": "anh hùng dân tộc"
+   },
+   {
+    "en": "war hero",
+    "vi": "anh hùng chiến tranh"
+   },
+   {
+    "en": "local hero",
+    "vi": "người hùng của địa phương"
+   },
+   {
+    "en": "a hero to somebody",
+    "vi": "người hùng trong mắt ai",
+    "example": "He is a hero to many young players."
+   },
+   {
+    "en": "unsung hero",
+    "vi": "người hùng thầm lặng",
+    "example": "Nurses are the unsung heroes of the hospital."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều là “heroes” (thêm -es).",
+   "Nhân vật chính là nữ dùng “heroine”; ngày nay “hero” cũng dùng cho cả nữ."
+  ],
+  "confusables": [
+   {
+    "word": "heroin",
+    "note": "ma túy heroin; đọc giống “heroine”."
+   },
+   {
+    "word": "villain",
+    "note": "kẻ phản diện, đối lập với hero."
+   }
+  ],
+  "antonyms": [
+   "villain",
+   "coward"
+  ],
+  "related": [
+   "superhero",
+   "brave",
+   "courage",
+   "legend"
+  ]
+ },
+ "happily-ever-after": {
+  "ipa": {
+   "uk": "/ˌhæpɪli ˌevər ˈɑːftə(r)/",
+   "us": "/ˌhæpɪli ˌevər ˈæftər/"
+  },
+  "syllables": "hap·pi·ly ev·er af·ter",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nối âm “ever after” thành /evərˈɑːftə/; nhấn vào “AF-ter”.",
+   "“after”: Anh /ɑː/ dài, Mỹ /æ/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "hạnh phúc mãi mãi về sau",
+    "definition": "Câu kết quen thuộc của truyện cổ tích, nghĩa là sống hạnh phúc trọn đời.",
+    "examples": [
+     {
+      "en": "The prince and the princess lived happily ever after.",
+      "vi": "Hoàng tử và công chúa sống hạnh phúc mãi mãi về sau."
+     },
+     {
+      "en": "Tam and the king lived happily ever after.",
+      "vi": "Tấm và nhà vua sống hạnh phúc trọn đời."
+     },
+     {
+      "en": "Real life is not always happily ever after.",
+      "vi": "Đời thực không phải lúc nào cũng có hậu như cổ tích."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái kết có hậu",
+    "definition": "Kết cục hạnh phúc trọn vẹn (thường viết happily-ever-after hoặc happy ever after).",
+    "examples": [
+     {
+      "en": "Everyone wants their happily ever after.",
+      "vi": "Ai cũng mong có cái kết có hậu cho riêng mình."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "live happily ever after",
+    "vi": "sống hạnh phúc mãi mãi"
+   },
+   {
+    "en": "a happy ending",
+    "vi": "kết thúc có hậu"
+   }
+  ],
+  "usage_notes": [
+   "Luôn đi với “live”: and they lived happily ever after.",
+   "Tiếng Anh – Anh còn nói “happy ever after”."
+  ],
+  "related": [
+   "once-upon-a-time",
+   "fairy-tale",
+   "happy ending",
+   "prince",
+   "princess"
+  ]
+ },
+ "hr": {
+  "ipa": {
+   "uk": "/ˌeɪtʃ ˈɑː/",
+   "us": "/ˌeɪtʃ ˈɑːr/"
+  },
+  "syllables": "H·R",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc “ây-ch – a”: /ˌeɪtʃ ˈɑː/; chữ H là /eɪtʃ/, không đọc “hát”.",
+   "Giọng Mỹ: /ˌeɪtʃ ˈɑːr/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "bộ phận nhân sự (HR)",
+    "definition": "Viết tắt của Human Resources: phòng ban lo tuyển dụng, lương, phúc lợi và quản lý nhân viên.",
+    "examples": [
+     {
+      "en": "Please send your CV to HR.",
+      "vi": "Vui lòng gửi CV cho phòng nhân sự."
+     },
+     {
+      "en": "She works in HR at a bank.",
+      "vi": "Cô ấy làm nhân sự ở một ngân hàng."
+     },
+     {
+      "en": "HR will contact you about the interview.",
+      "vi": "Phòng nhân sự sẽ liên hệ với bạn về buổi phỏng vấn."
+     }
+    ]
+   },
+   {
+    "pos": "abbreviation",
+    "vi": "giờ (hr)",
+    "definition": "Viết tắt của “hour”, thường viết thường: hr, hrs.",
+    "examples": [
+     {
+      "en": "The flight takes 2 hrs.",
+      "vi": "Chuyến bay mất 2 tiếng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Human Resources"
+   },
+   {
+    "label": "Viết tắt của hour",
+    "form": "hr / hrs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "HR department",
+    "vi": "phòng nhân sự"
+   },
+   {
+    "en": "HR manager",
+    "vi": "trưởng phòng nhân sự",
+    "example": "The HR manager interviewed me."
+   },
+   {
+    "en": "work in HR",
+    "vi": "làm nhân sự"
+   },
+   {
+    "en": "HR policy",
+    "vi": "chính sách nhân sự"
+   },
+   {
+    "en": "contact HR",
+    "vi": "liên hệ phòng nhân sự"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an HR manager” vì H đọc /eɪtʃ/ bắt đầu bằng nguyên âm.",
+   "Thường dùng không có “the”: talk to HR, send it to HR."
+  ],
+  "synonyms": [
+   "human resources",
+   "personnel"
+  ],
+  "related": [
+   "recruitment",
+   "salary",
+   "interview",
+   "cv",
+   "jd"
+  ]
+ },
+ "html": {
+  "ipa": {
+   "uk": "/ˌeɪtʃ ˌtiː ˌem ˈel/",
+   "us": "/ˌeɪtʃ ˌtiː ˌem ˈel/"
+  },
+  "syllables": "H·T·M·L",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ây-ch – ti – em – eo” /ˌeɪtʃ tiː em ˈel/.",
+   "Chữ H là /eɪtʃ/, nên viết “an HTML file”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "ngôn ngữ đánh dấu siêu văn bản (HTML)",
+    "definition": "Viết tắt của HyperText Markup Language: ngôn ngữ dùng để tạo cấu trúc trang web.",
+    "examples": [
+     {
+      "en": "I learned HTML to build my first website.",
+      "vi": "Tôi học HTML để làm trang web đầu tiên."
+     },
+     {
+      "en": "HTML and CSS are the basics of web design.",
+      "vi": "HTML và CSS là nền tảng thiết kế web."
+     },
+     {
+      "en": "Save the page as an HTML file.",
+      "vi": "Lưu trang thành tệp HTML."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "HyperText Markup Language"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "HTML code",
+    "vi": "mã HTML"
+   },
+   {
+    "en": "HTML tag",
+    "vi": "thẻ HTML"
+   },
+   {
+    "en": "HTML file",
+    "vi": "tệp HTML"
+   },
+   {
+    "en": "write HTML",
+    "vi": "viết HTML"
+   }
+  ],
+  "usage_notes": [
+   "HTML là ngôn ngữ đánh dấu, không phải ngôn ngữ lập trình theo nghĩa chặt.",
+   "Thường đi cùng CSS và JavaScript."
+  ],
+  "related": [
+   "css",
+   "website",
+   "code",
+   "url",
+   "javascript"
+  ]
+ },
+ "hq": {
+  "ipa": {
+   "uk": "/ˌeɪtʃ ˈkjuː/",
+   "us": "/ˌeɪtʃ ˈkjuː/"
+  },
+  "syllables": "H·Q",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ây-ch – kiu” /ˌeɪtʃ ˈkjuː/.",
+   "Viết “an HQ” hoặc dùng “the HQ”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "trụ sở chính (HQ)",
+    "definition": "Viết tắt của headquarters: văn phòng chính, nơi điều hành của công ty hay tổ chức.",
+    "examples": [
+     {
+      "en": "Our HQ is in Ho Chi Minh City.",
+      "vi": "Trụ sở chính của chúng tôi ở TP. Hồ Chí Minh."
+     },
+     {
+      "en": "The new HQ has twenty floors.",
+      "vi": "Trụ sở mới có hai mươi tầng."
+     },
+     {
+      "en": "I need to go to HQ for a meeting.",
+      "vi": "Tôi phải lên trụ sở chính họp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "headquarters"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "company HQ",
+    "vi": "trụ sở công ty"
+   },
+   {
+    "en": "regional HQ",
+    "vi": "trụ sở khu vực"
+   },
+   {
+    "en": "head office",
+    "vi": "trụ sở chính"
+   }
+  ],
+  "usage_notes": [
+   "“headquarters” có “s” nhưng có thể dùng động từ số ít hoặc số nhiều."
+  ],
+  "confusables": [
+   {
+    "word": "branch",
+    "note": "chi nhánh."
+   }
+  ],
+  "synonyms": [
+   "headquarters",
+   "head office"
+  ],
+  "related": [
+   "headquarters",
+   "branch",
+   "office",
+   "company"
+  ]
+ },
+ "heritage-site": {
+  "ipa": {
+   "uk": "/ˈherɪtɪdʒ saɪt/",
+   "us": "/ˈherɪtɪdʒ saɪt/"
+  },
+  "syllables": "her·i·tage site",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“heritage” nhấn âm đầu: HE-ri-tij; đuôi “-age” đọc /ɪdʒ/, không đọc “ây-giơ”.",
+   "“site” /saɪt/ đọc giống “sight”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "di sản, khu di tích",
+    "definition": "Địa điểm có giá trị lịch sử, văn hóa hoặc thiên nhiên được bảo vệ.",
+    "examples": [
+     {
+      "en": "Hoi An is a World Heritage Site.",
+      "vi": "Hội An là Di sản Thế giới."
+     },
+     {
+      "en": "Vietnam has several UNESCO World Heritage Sites.",
+      "vi": "Việt Nam có nhiều Di sản Thế giới được UNESCO công nhận."
+     },
+     {
+      "en": "Please don't litter at the heritage site.",
+      "vi": "Vui lòng không xả rác tại khu di tích."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "heritage sites"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "World Heritage Site",
+    "vi": "Di sản Thế giới"
+   },
+   {
+    "en": "UNESCO heritage site",
+    "vi": "di sản UNESCO"
+   },
+   {
+    "en": "protect a heritage site",
+    "vi": "bảo vệ di sản"
+   },
+   {
+    "en": "cultural heritage",
+    "vi": "di sản văn hóa"
+   },
+   {
+    "en": "intangible heritage",
+    "vi": "di sản phi vật thể"
+   }
+  ],
+  "usage_notes": [
+   "“heritage” là di sản nói chung (không đếm được); một địa điểm cụ thể là “a heritage site”.",
+   "Không nhầm “site” (địa điểm) với “sight” (cảnh) hay “cite” (trích dẫn)."
+  ],
+  "confusables": [
+   {
+    "word": "sight",
+    "note": "cảnh, thị giác; đọc giống “site”."
+   }
+  ],
+  "related": [
+   "heritage",
+   "hoi-an-ancient-town",
+   "imperial-city",
+   "citadel",
+   "unesco"
+  ]
+ },
+ "hoi-an-ancient-town": {
+  "ipa": {
+   "uk": "/ˌhɔɪ ˈæn ˌeɪnʃənt ˈtaʊn/"
+  },
+  "syllables": "Hoi An an·cient town",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Người nước ngoài thường đọc “Hoi An” là /ˌhɔɪ ˈæn/; bạn cứ đọc theo tiếng Việt.",
+   "“ancient” /ˈeɪnʃənt/: âm đầu “ÂYN”, không đọc “an-xi-ần”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phố cổ Hội An",
+    "definition": "Khu đô thị cổ ở Quảng Nam, từng là thương cảng sầm uất, Di sản Thế giới từ năm 1999.",
+    "examples": [
+     {
+      "en": "Hoi An Ancient Town is famous for its lanterns.",
+      "vi": "Phố cổ Hội An nổi tiếng với đèn lồng."
+     },
+     {
+      "en": "We walked around Hoi An Ancient Town at night.",
+      "vi": "Chúng tôi dạo quanh phố cổ Hội An vào buổi tối."
+     },
+     {
+      "en": "The Japanese Bridge is in Hoi An Ancient Town.",
+      "vi": "Chùa Cầu nằm trong phố cổ Hội An."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Japanese Covered Bridge",
+    "vi": "Chùa Cầu"
+   },
+   {
+    "en": "lantern festival",
+    "vi": "lễ hội đèn lồng"
+   },
+   {
+    "en": "old town",
+    "vi": "phố cổ"
+   },
+   {
+    "en": "World Heritage Site",
+    "vi": "Di sản Thế giới"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa cả cụm vì là tên riêng; người nước ngoài thường chỉ nói “Hoi An Old Town”.",
+   "“ancient” trang trọng hơn “old”."
+  ],
+  "synonyms": [
+   "Hoi An Old Town"
+  ],
+  "related": [
+   "heritage-site",
+   "lantern",
+   "ancient",
+   "old town"
+  ]
+ },
+ "hoan-kiem-lake": {
+  "ipa": {
+   "uk": "/ˌhwɑːn ˌkiːəm ˈleɪk/"
+  },
+  "syllables": "Hoan Kiem Lake",
+  "level": "B1",
+  "pronunciation_tips": [
+   "IPA chỉ là ước lượng; người nước ngoài thường đọc “Hoan Kiem” gần “hoan kiêm”. Bạn cứ đọc theo tiếng Việt.",
+   "“lake” /leɪk/: nguyên âm đôi /eɪ/, kết thúc /k/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hồ Hoàn Kiếm, hồ Gươm",
+    "definition": "Hồ nước ở trung tâm Hà Nội, gắn với truyền thuyết vua Lê Lợi trả gươm cho Rùa Vàng.",
+    "examples": [
+     {
+      "en": "Hoan Kiem Lake is in the heart of Hanoi.",
+      "vi": "Hồ Hoàn Kiếm nằm ở trung tâm Hà Nội."
+     },
+     {
+      "en": "We walked around Hoan Kiem Lake on Sunday.",
+      "vi": "Chủ nhật chúng tôi đi dạo quanh hồ Hoàn Kiếm."
+     },
+     {
+      "en": "The Turtle Tower stands in the middle of Hoan Kiem Lake.",
+      "vi": "Tháp Rùa đứng giữa hồ Hoàn Kiếm."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Lake of the Returned Sword",
+    "vi": "hồ Hoàn Kiếm (tên dịch nghĩa)"
+   },
+   {
+    "en": "Turtle Tower",
+    "vi": "Tháp Rùa"
+   },
+   {
+    "en": "The Huc Bridge",
+    "vi": "cầu Thê Húc"
+   },
+   {
+    "en": "walking street",
+    "vi": "phố đi bộ"
+   }
+  ],
+  "usage_notes": [
+   "Tên dịch nghĩa: “the Lake of the Returned Sword” hoặc “Sword Lake”.",
+   "Không cần “the” trước “Hoan Kiem Lake”."
+  ],
+  "synonyms": [
+   "Sword Lake"
+  ],
+  "related": [
+   "lake",
+   "legend",
+   "temple-of-literature",
+   "one-pillar-pagoda"
+  ]
+ },
+ "human-chess": {
+  "ipa": {
+   "uk": "/ˌhjuːmən ˈtʃes/",
+   "us": "/ˌhjuːmən ˈtʃes/"
+  },
+  "syllables": "hu·man chess",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“human” /ˈhjuːmən/: “HIU-mần”, chữ “h” bật hơi.",
+   "“chess” /tʃes/: kết thúc /s/, không đọc “chét”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cờ người",
+    "definition": "Trò chơi cờ tướng trên sân lớn, mỗi quân cờ là một người thật đứng trên bàn cờ.",
+    "examples": [
+     {
+      "en": "Human chess is played at many spring festivals.",
+      "vi": "Cờ người được chơi ở nhiều lễ hội mùa xuân."
+     },
+     {
+      "en": "Young people dress as chess pieces in human chess.",
+      "vi": "Nam thanh nữ tú hóa trang làm quân cờ trong cờ người."
+     },
+     {
+      "en": "We watched a human chess game in the temple yard.",
+      "vi": "Chúng tôi xem một ván cờ người ở sân đền."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play human chess",
+    "vi": "chơi cờ người"
+   },
+   {
+    "en": "Chinese chess",
+    "vi": "cờ tướng"
+   },
+   {
+    "en": "chess piece",
+    "vi": "quân cờ"
+   }
+  ],
+  "usage_notes": [
+   "Cờ tướng là “Chinese chess” hoặc “xiangqi”; cờ vua là “chess”."
+  ],
+  "related": [
+   "chess",
+   "folk-game",
+   "village-festival",
+   "festival"
+  ]
+ },
+ "hospitality": {
+  "ipa": {
+   "uk": "/ˌhɒspɪˈtæləti/",
+   "us": "/ˌhɑːspɪˈtæləti/"
+  },
+  "syllables": "hos·pi·tal·i·ty",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm rơi vào âm thứ ba: hos-pi-TAL-i-ty. Đừng nhấn như “hospital” (HOS-pi-tal).",
+   "Giọng Mỹ âm /t/ trong “-ty” thường đọc nhẹ thành âm giống /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lòng hiếu khách",
+    "definition": "Sự tiếp đón khách ân cần, nồng hậu.",
+    "examples": [
+     {
+      "en": "Thank you for your warm hospitality.",
+      "vi": "Cảm ơn sự tiếp đón nồng hậu của bạn."
+     },
+     {
+      "en": "Vietnamese people are famous for their hospitality.",
+      "vi": "Người Việt nổi tiếng hiếu khách."
+     },
+     {
+      "en": "The villagers showed us great hospitality.",
+      "vi": "Dân làng tiếp đón chúng tôi rất chu đáo."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ngành nhà hàng – khách sạn",
+    "definition": "Ngành dịch vụ phục vụ khách như khách sạn, nhà hàng, du lịch.",
+    "examples": [
+     {
+      "en": "My sister works in hospitality in Da Nang.",
+      "vi": "Chị tôi làm ngành nhà hàng – khách sạn ở Đà Nẵng."
+     },
+     {
+      "en": "He is studying hospitality management.",
+      "vi": "Anh ấy đang học quản trị nhà hàng – khách sạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "hospitable",
+    "ipa": "/hɒˈspɪtəbl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "warm hospitality",
+    "vi": "sự hiếu khách nồng hậu"
+   },
+   {
+    "en": "thank someone for their hospitality",
+    "vi": "cảm ơn ai đã tiếp đón",
+    "example": "We thanked our hosts for their hospitality."
+   },
+   {
+    "en": "hospitality industry",
+    "vi": "ngành dịch vụ lưu trú, ăn uống",
+    "example": "Tourism helps the hospitality industry grow."
+   },
+   {
+    "en": "hospitality management",
+    "vi": "quản trị nhà hàng – khách sạn"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: không nói “a hospitality”.",
+   "Tính từ là “hospitable” (hiếu khách); trái nghĩa “inhospitable”."
+  ],
+  "confusables": [
+   {
+    "word": "hospital",
+    "note": "bệnh viện; cùng gốc nhưng nghĩa khác hẳn."
+   },
+   {
+    "word": "hostility",
+    "note": "sự thù địch; nghĩa gần như ngược lại."
+   }
+  ],
+  "synonyms": [
+   "friendliness",
+   "welcome"
+  ],
+  "antonyms": [
+   "hostility"
+  ],
+  "related": [
+   "hospitable",
+   "host",
+   "guest",
+   "tourism",
+   "hotel"
+  ]
+ },
+ "hand-in-a-report": {
+  "ipa": {
+   "uk": "/ˌhænd ɪn ə rɪˈpɔːt/",
+   "us": "/ˌhænd ɪn ə rɪˈpɔːrt/"
+  },
+  "syllables": "hand in a re·port",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nối âm: “hand in a” đọc liền /hændɪnə/.",
+   "“report” nhấn âm thứ hai: re-PORT."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nộp báo cáo",
+    "definition": "Đưa bản báo cáo đã hoàn thành cho cấp trên hoặc giáo viên.",
+    "pattern": "hand in a report (to someone) · hand a report in",
+    "examples": [
+     {
+      "en": "I have to hand in a report by Friday.",
+      "vi": "Tôi phải nộp báo cáo trước thứ Sáu."
+     },
+     {
+      "en": "Every team must hand in a monthly report.",
+      "vi": "Mỗi nhóm phải nộp báo cáo hàng tháng."
+     },
+     {
+      "en": "He handed in his report two days late.",
+      "vi": "Anh ấy nộp báo cáo trễ hai ngày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "handed in a report"
+   },
+   {
+    "label": "V-ing",
+    "form": "handing in a report"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hand in on time",
+    "vi": "nộp đúng hạn",
+    "example": "Please hand in your report on time."
+   },
+   {
+    "en": "monthly report",
+    "vi": "báo cáo tháng"
+   },
+   {
+    "en": "write a report",
+    "vi": "viết báo cáo"
+   },
+   {
+    "en": "submit a report",
+    "vi": "nộp báo cáo (trang trọng)"
+   }
+  ],
+  "usage_notes": [
+   "“Hand in” là cụm động từ tách được: hand the report in / hand it in (với đại từ phải tách).",
+   "“Submit” trang trọng hơn, hay dùng trong email công việc."
+  ],
+  "synonyms": [
+   "submit a report",
+   "turn in a report"
+  ],
+  "related": [
+   "report",
+   "deadline",
+   "hand in",
+   "task"
+  ]
  }
 }

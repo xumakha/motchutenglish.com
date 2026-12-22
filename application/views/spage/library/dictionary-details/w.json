@@ -20777,8 +20777,8 @@
  },
  "wedding-invitation": {
   "ipa": {
-   "uk": "/ˈwedɪŋ ɪnvɪˌteɪʃn/",
-   "us": "/ˈwedɪŋ ɪnvɪˌteɪʃn/"
+   "uk": "/ˈwedɪŋ ˌɪnvɪˈteɪʃn/",
+   "us": "/ˈwedɪŋ ˌɪnvɪˈteɪʃn/"
   },
   "syllables": "wed·ding in·vi·ta·tion",
   "level": "B1",
@@ -20989,6 +20989,1391 @@
    "photo",
    "wedding",
    "photographer"
+  ]
+ },
+ "what-time": {
+  "ipa": {
+   "uk": "/ˌwɒt ˈtaɪm/",
+   "us": "/ˌwʌt ˈtaɪm/"
+  },
+  "syllables": "what time",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Hai âm /t/ đứng cạnh nhau nên chỉ bật một lần: \"wha-time\".",
+   "Câu hỏi có từ để hỏi thì xuống giọng ở cuối."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "mấy giờ",
+    "definition": "Dùng để hỏi giờ hiện tại hoặc thời điểm một việc xảy ra.",
+    "pattern": "What time + is it? / What time + do/does + S + V?",
+    "examples": [
+     {
+      "en": "What time is it?",
+      "vi": "Mấy giờ rồi?"
+     },
+     {
+      "en": "What time do you get up?",
+      "vi": "Bạn dậy lúc mấy giờ?"
+     },
+     {
+      "en": "What time does the train leave?",
+      "vi": "Tàu chạy lúc mấy giờ?"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "what time is it",
+    "vi": "mấy giờ rồi",
+    "example": "Excuse me, what time is it?"
+   },
+   {
+    "en": "at what time",
+    "vi": "vào lúc mấy giờ",
+    "example": "At what time does the shop open?"
+   }
+  ],
+  "usage_notes": [
+   "Trả lời bằng \"It's ...\" (It's seven o'clock) hoặc \"At ...\" (At seven).",
+   "Lịch sự hơn khi hỏi người lạ: \"Do you have the time?\" hoặc \"Could you tell me the time?\"."
+  ],
+  "related": [
+   "tell-the-time",
+   "o'clock",
+   "half-past",
+   "how-long"
+  ]
+ },
+ "whole": {
+  "ipa": {
+   "uk": "/həʊl/",
+   "us": "/hoʊl/"
+  },
+  "syllables": "whole",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ \"w\" câm: đọc /həʊl/, giống hệt \"hole\" (cái lỗ)."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "cả, toàn bộ",
+    "definition": "Đầy đủ, không thiếu phần nào.",
+    "pattern": "the/a whole + N",
+    "examples": [
+     {
+      "en": "I ate the whole pizza.",
+      "vi": "Tôi ăn hết cả cái pizza."
+     },
+     {
+      "en": "She spent the whole day studying.",
+      "vi": "Cô ấy dành cả ngày để học."
+     },
+     {
+      "en": "The whole class went to Ha Long Bay.",
+      "vi": "Cả lớp đã đi Vịnh Hạ Long."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tổng thể, một đơn vị (cái nguyên)",
+    "definition": "Một vật hoàn chỉnh; trong toán là đơn vị 1 được chia thành các phần.",
+    "examples": [
+     {
+      "en": "Two halves make a whole.",
+      "vi": "Hai nửa hợp thành một cái nguyên."
+     },
+     {
+      "en": "Four quarters make one whole.",
+      "vi": "Bốn phần tư hợp thành một đơn vị."
+     },
+     {
+      "en": "The team works as a whole.",
+      "vi": "Cả đội làm việc như một khối thống nhất."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nguyên, nguyên vẹn",
+    "definition": "Không bị cắt, chia hay vỡ.",
+    "examples": [
+     {
+      "en": "The snake swallowed the egg whole.",
+      "vi": "Con rắn nuốt chửng nguyên quả trứng."
+     },
+     {
+      "en": "Buy a whole fish at the market.",
+      "vi": "Mua nguyên con cá ở chợ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "wholly",
+    "ipa": "/ˈhəʊlli/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the whole time",
+    "vi": "suốt thời gian",
+    "example": "He talked the whole time."
+   },
+   {
+    "en": "as a whole",
+    "vi": "nói chung, xét toàn bộ",
+    "example": "The country as a whole is growing."
+   },
+   {
+    "en": "on the whole",
+    "vi": "nhìn chung",
+    "example": "On the whole, it was a good trip."
+   },
+   {
+    "en": "whole number",
+    "vi": "số tự nhiên, số nguyên",
+    "example": "7 is a whole number."
+   }
+  ],
+  "usage_notes": [
+   "Vị trí: \"the whole day\" (không nói \"the all day\"); \"all day\" thì không có \"the\".",
+   "Trước danh từ không đếm được thường dùng \"all\": all the water, không nói \"the whole water\"."
+  ],
+  "confusables": [
+   {
+    "word": "hole",
+    "note": "cái lỗ; phát âm giống hệt \"whole\"."
+   },
+   {
+    "word": "all",
+    "note": "tất cả; vị trí và cách dùng khác \"whole\"."
+   }
+  ],
+  "synonyms": [
+   "entire",
+   "complete",
+   "full"
+  ],
+  "antonyms": [
+   "part",
+   "partial"
+  ],
+  "related": [
+   "half",
+   "fraction",
+   "whole-number"
+  ]
+ },
+ "whole-number": {
+  "ipa": {
+   "uk": "/ˌhəʊl ˈnʌmbə/",
+   "us": "/ˌhoʊl ˈnʌmbər/"
+  },
+  "syllables": "whole num·ber",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Whole\" có \"w\" câm: /həʊl/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số tự nhiên (số nguyên không âm)",
+    "definition": "Số không có phần thập phân hay phân số: 0, 1, 2, 3...",
+    "examples": [
+     {
+      "en": "7 is a whole number, but 7.5 is not.",
+      "vi": "7 là số tự nhiên, còn 7,5 thì không."
+     },
+     {
+      "en": "Round the answer to the nearest whole number.",
+      "vi": "Làm tròn kết quả đến số tự nhiên gần nhất."
+     },
+     {
+      "en": "Write all the whole numbers between 3 and 8.",
+      "vi": "Viết tất cả các số tự nhiên từ 3 đến 8."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "whole numbers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "nearest whole number",
+    "vi": "số tự nhiên gần nhất",
+    "example": "Round 4.6 to the nearest whole number."
+   }
+  ],
+  "usage_notes": [
+   "Trong một số sách, \"whole number\" còn được hiểu là số nguyên (cả số âm); ở tiểu học Việt Nam thường dịch là số tự nhiên."
+  ],
+  "related": [
+   "decimal",
+   "fraction",
+   "integer",
+   "round-a-number"
+  ]
+ },
+ "word-problem": {
+  "ipa": {
+   "uk": "/ˈwɜːd ˌprɒbləm/",
+   "us": "/ˈwɝːd ˌprɑːbləm/"
+  },
+  "syllables": "word prob·lem",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Word\" đọc /wɜːd/ với âm \"ơ\" dài; khác \"ward\" /wɔːd/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bài toán có lời văn",
+    "definition": "Bài toán được viết bằng lời, mô tả một tình huống cần tính toán.",
+    "examples": [
+     {
+      "en": "Read the word problem carefully.",
+      "vi": "Đọc kỹ bài toán có lời văn."
+     },
+     {
+      "en": "This word problem is about buying fruit.",
+      "vi": "Bài toán này nói về việc mua hoa quả."
+     },
+     {
+      "en": "Underline the key numbers in the word problem.",
+      "vi": "Gạch chân các số quan trọng trong đề bài."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "word problems"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "solve a word problem",
+    "vi": "giải bài toán có lời văn",
+    "example": "Can you solve this word problem?"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh còn gọi là \"story problem\" hoặc \"worded problem\"."
+  ],
+  "synonyms": [
+   "story problem"
+  ],
+  "related": [
+   "show-your-working",
+   "work-out",
+   "how-many-more"
+  ]
+ },
+ "work-out": {
+  "ipa": {
+   "uk": "/ˌwɜːk ˈaʊt/",
+   "us": "/ˌwɝːk ˈaʊt/"
+  },
+  "syllables": "work out",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc nối: /wɜːkaʊt/ như \"wơ-kao\"; động từ nhấn vào \"OUT\", còn danh từ \"workout\" nhấn vào \"WORK\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "tính ra, tìm ra",
+    "definition": "Tính toán để có kết quả, hoặc suy nghĩ để tìm ra lời giải.",
+    "pattern": "work out + N / work out + wh-",
+    "examples": [
+     {
+      "en": "Work out the answer in your head.",
+      "vi": "Tính nhẩm ra đáp án."
+     },
+     {
+      "en": "Can you work out how much we spent?",
+      "vi": "Bạn tính xem chúng ta đã tiêu bao nhiêu?"
+     },
+     {
+      "en": "I can't work out this puzzle.",
+      "vi": "Tôi không giải được câu đố này."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "tập thể dục",
+    "definition": "Tập luyện thể thao để khỏe mạnh.",
+    "examples": [
+     {
+      "en": "I work out at the gym three times a week.",
+      "vi": "Tôi tập gym ba lần mỗi tuần."
+     },
+     {
+      "en": "She works out every morning in the park.",
+      "vi": "Cô ấy tập thể dục mỗi sáng ở công viên."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "diễn ra tốt đẹp, ổn thỏa",
+    "definition": "Kết thúc hoặc phát triển theo hướng tốt.",
+    "examples": [
+     {
+      "en": "Don't worry. Everything will work out.",
+      "vi": "Đừng lo, mọi chuyện sẽ ổn thôi."
+     },
+     {
+      "en": "Their plan didn't work out.",
+      "vi": "Kế hoạch của họ không thành."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "worked out"
+   },
+   {
+    "label": "Danh từ",
+    "form": "workout",
+    "ipa": "/ˈwɜːkaʊt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "work out the answer",
+    "vi": "tìm ra đáp án",
+    "example": "Work out the answer and check it."
+   },
+   {
+    "en": "work out how",
+    "vi": "tìm ra cách",
+    "example": "We need to work out how to get there."
+   },
+   {
+    "en": "work out at the gym",
+    "vi": "tập ở phòng gym",
+    "example": "He works out at the gym after work."
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh hằng ngày, nghĩa \"tập thể dục\" rất phổ biến; trong toán, \"work out\" là tính ra kết quả.",
+   "Có thể tách: work it out (không nói \"work out it\")."
+  ],
+  "synonyms": [
+   "calculate",
+   "solve",
+   "figure out",
+   "exercise"
+  ],
+  "related": [
+   "show-your-working",
+   "word-problem",
+   "workout"
+  ]
+ },
+ "walnut": {
+  "ipa": {
+   "uk": "/ˈwɔːlnʌt/",
+   "us": "/ˈwɔːlnʌt/"
+  },
+  "syllables": "wal·nut",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm đầu /wɔːl/ giống “war” + /l/: WOL-nắt.",
+   "Âm cuối /t/ dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả óc chó; gỗ óc chó",
+    "definition": "Hạt có vỏ cứng, nhân nhăn như bộ não; cũng chỉ gỗ cây óc chó màu nâu.",
+    "examples": [
+     {
+      "en": "Walnuts look like tiny brains.",
+      "vi": "Quả óc chó trông như bộ não tí hon."
+     },
+     {
+      "en": "My mum adds walnuts to the salad.",
+      "vi": "Mẹ tôi cho óc chó vào món salad."
+     },
+     {
+      "en": "This table is made of walnut.",
+      "vi": "Chiếc bàn này làm bằng gỗ óc chó."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "walnuts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "crack a walnut",
+    "vi": "đập vỡ quả óc chó",
+    "example": "You need a tool to crack a walnut."
+   },
+   {
+    "en": "walnut milk",
+    "vi": "sữa óc chó"
+   },
+   {
+    "en": "walnut tree",
+    "vi": "cây óc chó"
+   }
+  ],
+  "usage_notes": [
+   "Khi chỉ gỗ thì không đếm được: made of walnut."
+  ],
+  "related": [
+   "nut",
+   "almond",
+   "hazelnut",
+   "pecan"
+  ]
+ },
+ "watch-the-moon": {
+  "ipa": {
+   "uk": "/ˌwɒtʃ ðə ˈmuːn/",
+   "us": "/ˌwɑːtʃ ðə ˈmuːn/"
+  },
+  "syllables": "watch the moon",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“the” trước phụ âm đọc /ðə/, lưỡi đặt giữa răng.",
+   "“moon” /muːn/ kéo dài, trọng âm câu ở đây."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "ngắm trăng",
+    "definition": "Ngồi nhìn và thưởng thức ánh trăng, nhất là đêm rằm Trung thu.",
+    "examples": [
+     {
+      "en": "We sat on the roof to watch the moon.",
+      "vi": "Chúng tôi ngồi trên mái nhà ngắm trăng."
+     },
+     {
+      "en": "Families eat mooncakes and watch the moon together.",
+      "vi": "Các gia đình ăn bánh trung thu và ngắm trăng cùng nhau."
+     },
+     {
+      "en": "The moon is brightest on the fifteenth night.",
+      "vi": "Trăng sáng nhất vào đêm rằm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "watched the moon"
+   },
+   {
+    "label": "V-ing",
+    "form": "watching the moon"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "full moon",
+    "vi": "trăng tròn"
+   },
+   {
+    "en": "moonlight",
+    "vi": "ánh trăng"
+   },
+   {
+    "en": "admire the moon",
+    "vi": "thưởng trăng"
+   }
+  ],
+  "usage_notes": [
+   "Có thể nói admire the moon (trang trọng hơn) hoặc moon-watching (danh từ).",
+   "Không dùng see the moon cho nghĩa ngắm: see chỉ là nhìn thấy."
+  ],
+  "related": [
+   "moon",
+   "full moon",
+   "Mid-Autumn Festival",
+   "mooncake"
+  ]
+ },
+ "watch-the-lion-dance": {
+  "ipa": {
+   "uk": "/ˌwɒtʃ ðə ˈlaɪən dɑːns/",
+   "us": "/ˌwɑːtʃ ðə ˈlaɪən dæns/"
+  },
+  "syllables": "watch the li·on dance",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“watch the” nối /tʃ/ sang /ð/: đừng bỏ âm “the”.",
+   "“dance” Anh /dɑːns/, Mỹ /dæns/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "xem múa lân",
+    "definition": "Đi xem tiết mục múa lân, nhất là dịp Trung thu và Tết.",
+    "examples": [
+     {
+      "en": "Let's go out and watch the lion dance.",
+      "vi": "Ra ngoài xem múa lân đi."
+     },
+     {
+      "en": "Children cheered as they watched the lion dance.",
+      "vi": "Trẻ em reo hò khi xem múa lân."
+     },
+     {
+      "en": "We watched the lion dance in front of the shop.",
+      "vi": "Chúng tôi xem múa lân trước cửa hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "watched the lion dance"
+   },
+   {
+    "label": "V-ing",
+    "form": "watching the lion dance"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "perform a lion dance",
+    "vi": "biểu diễn múa lân"
+   },
+   {
+    "en": "lion dance troupe",
+    "vi": "đội múa lân"
+   }
+  ],
+  "usage_notes": [
+   "Lion dance có thể đếm được khi nói từng màn: two lion dances."
+  ],
+  "related": [
+   "lion dance",
+   "lion dancer",
+   "beat the drum",
+   "festival"
+  ]
+ },
+ "whiteboard": {
+  "ipa": {
+   "uk": "/ˈwaɪtbɔːd/",
+   "us": "/ˈwaɪtbɔːrd/"
+  },
+  "syllables": "white·board",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở “white”; “wh” đọc /w/.",
+   "/t/ cuối “white” gần như nuốt trước /b/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bảng trắng",
+    "definition": "Bảng mặt trắng, viết bằng bút lông và lau được.",
+    "examples": [
+     {
+      "en": "Our classroom has a new whiteboard.",
+      "vi": "Lớp tôi có bảng trắng mới."
+     },
+     {
+      "en": "Please don't write on the whiteboard with a pen.",
+      "vi": "Đừng viết lên bảng trắng bằng bút bi."
+     },
+     {
+      "en": "The teacher drew a map on the whiteboard.",
+      "vi": "Cô giáo vẽ bản đồ lên bảng trắng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "whiteboards"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "whiteboard marker",
+    "vi": "bút lông bảng"
+   },
+   {
+    "en": "interactive whiteboard",
+    "vi": "bảng tương tác"
+   },
+   {
+    "en": "wipe the whiteboard",
+    "vi": "lau bảng trắng"
+   }
+  ],
+  "usage_notes": [
+   "Bút dùng cho bảng trắng là whiteboard marker, không dùng chalk."
+  ],
+  "related": [
+   "blackboard",
+   "marker",
+   "board",
+   "classroom"
+  ]
+ },
+ "witch": {
+  "ipa": {
+   "uk": "/wɪtʃ/",
+   "us": "/wɪtʃ/"
+  },
+  "syllables": "witch",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn, kết thúc bằng /tʃ/: UYCH.",
+   "Phát âm giống “which”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mụ phù thủy",
+    "definition": "Người phụ nữ có phép thuật, thường độc ác, trong truyện cổ tích.",
+    "examples": [
+     {
+      "en": "The witch gave Snow White a poisoned apple.",
+      "vi": "Mụ phù thủy đưa cho Bạch Tuyết quả táo độc."
+     },
+     {
+      "en": "Witches fly on broomsticks.",
+      "vi": "Phù thủy bay trên cán chổi."
+     },
+     {
+      "en": "She dressed as a witch for Halloween.",
+      "vi": "Cô ấy hóa trang thành phù thủy dịp Halloween."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "witches"
+   },
+   {
+    "label": "Danh từ",
+    "form": "witchcraft"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a wicked witch",
+    "vi": "mụ phù thủy độc ác"
+   },
+   {
+    "en": "witch's hat",
+    "vi": "mũ phù thủy"
+   },
+   {
+    "en": "witch's broom",
+    "vi": "chổi phù thủy"
+   },
+   {
+    "en": "cast a spell",
+    "vi": "yểm bùa"
+   }
+  ],
+  "usage_notes": [
+   "Witch thường là nữ; phù thủy nam là wizard hoặc warlock.",
+   "Đồng âm với which (nào, cái nào)."
+  ],
+  "confusables": [
+   {
+    "word": "which",
+    "note": "nào, cái nào; đọc giống witch."
+   },
+   {
+    "word": "wizard",
+    "note": "pháp sư, phù thủy nam."
+   }
+  ],
+  "related": [
+   "wizard",
+   "magic",
+   "spell",
+   "broomstick",
+   "Halloween"
+  ]
+ },
+ "wizard": {
+  "ipa": {
+   "uk": "/ˈwɪzəd/",
+   "us": "/ˈwɪzərd/"
+  },
+  "syllables": "wiz·ard",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: UY-zợd; “z” rung.",
+   "Âm cuối /əd/ nhẹ, không đọc “uy-zát”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "pháp sư, phù thủy (nam)",
+    "definition": "Người đàn ông có phép thuật trong truyện cổ tích.",
+    "examples": [
+     {
+      "en": "Harry Potter is a young wizard.",
+      "vi": "Harry Potter là một phù thủy trẻ."
+     },
+     {
+      "en": "The old wizard had a long white beard.",
+      "vi": "Lão pháp sư có bộ râu trắng dài."
+     },
+     {
+      "en": "The wizard turned the frog into a prince.",
+      "vi": "Pháp sư biến con ếch thành hoàng tử."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người tài giỏi, thiên tài",
+    "definition": "Người rất giỏi một việc gì đó.",
+    "examples": [
+     {
+      "en": "She's a wizard at maths.",
+      "vi": "Cô ấy là thiên tài toán học."
+     },
+     {
+      "en": "He's a computer wizard.",
+      "vi": "Anh ấy là phù thủy máy tính."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trình hướng dẫn cài đặt (tin học)",
+    "definition": "Chương trình hướng dẫn người dùng làm từng bước.",
+    "examples": [
+     {
+      "en": "Follow the setup wizard to install the app.",
+      "vi": "Làm theo trình hướng dẫn để cài ứng dụng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "wizards"
+   },
+   {
+    "label": "Danh từ",
+    "form": "wizardry"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a powerful wizard",
+    "vi": "pháp sư quyền năng"
+   },
+   {
+    "en": "computer wizard",
+    "vi": "người cực giỏi máy tính"
+   },
+   {
+    "en": "wizard at",
+    "vi": "giỏi về",
+    "example": "He's a wizard at football."
+   },
+   {
+    "en": "setup wizard",
+    "vi": "trình cài đặt"
+   }
+  ],
+  "usage_notes": [
+   "Wizard at + N: rất giỏi về việc gì."
+  ],
+  "confusables": [
+   {
+    "word": "witch",
+    "note": "phù thủy nữ."
+   },
+   {
+    "word": "magician",
+    "note": "ảo thuật gia."
+   }
+  ],
+  "related": [
+   "witch",
+   "magic",
+   "spell",
+   "magician"
+  ]
+ },
+ "woodcutter": {
+  "ipa": {
+   "uk": "/ˈwʊdkʌtə(r)/",
+   "us": "/ˈwʊdkʌtər/"
+  },
+  "syllables": "wood·cut·ter",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: WOOD-cutter; “wood” đọc /wʊd/ ngắn.",
+   "Giọng Mỹ “tt” giữa đọc gần /d/: “cấ-đơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người tiều phu, người đốn củi",
+    "definition": "Người làm nghề chặt cây, đốn củi trong rừng.",
+    "examples": [
+     {
+      "en": "A poor woodcutter lived near the forest.",
+      "vi": "Có một chàng tiều phu nghèo sống gần khu rừng."
+     },
+     {
+      "en": "The woodcutter dropped his axe into the river.",
+      "vi": "Người tiều phu đánh rơi chiếc rìu xuống sông."
+     },
+     {
+      "en": "The woodcutter saved Little Red Riding Hood.",
+      "vi": "Bác tiều phu đã cứu cô bé Quàng Khăn Đỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "woodcutters"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a poor woodcutter",
+    "vi": "chàng tiều phu nghèo"
+   },
+   {
+    "en": "the woodcutter's axe",
+    "vi": "chiếc rìu của người tiều phu"
+   },
+   {
+    "en": "cut wood",
+    "vi": "đốn củi",
+    "example": "He went into the forest to cut wood."
+   }
+  ],
+  "usage_notes": [
+   "Từ này chủ yếu gặp trong truyện cổ tích; ngày nay người làm nghề chặt cây thường gọi “logger” hoặc “lumberjack”."
+  ],
+  "synonyms": [
+   "lumberjack",
+   "logger"
+  ],
+  "related": [
+   "axe",
+   "forest",
+   "wood",
+   "fairy-tale"
+  ]
+ },
+ "wings": {
+  "ipa": {
+   "uk": "/wɪŋz/",
+   "us": "/wɪŋz/"
+  },
+  "syllables": "wings",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Kết thúc bằng /ŋz/: âm “ng” rồi /z/ rung; không đọc “uynh”.",
+   "Chữ “w” tròn môi như “quy” bỏ “q”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đôi cánh",
+    "definition": "Bộ phận giúp chim, côn trùng, máy bay hay thiên thần bay.",
+    "examples": [
+     {
+      "en": "The bird spread its wings and flew away.",
+      "vi": "Con chim dang cánh bay đi."
+     },
+     {
+      "en": "The fairy has shiny silver wings.",
+      "vi": "Cô tiên có đôi cánh bạc lấp lánh."
+     },
+     {
+      "en": "A butterfly's wings are very thin.",
+      "vi": "Cánh bướm rất mỏng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cánh gà (món ăn)",
+    "definition": "Phần cánh của gà dùng làm món ăn.",
+    "examples": [
+     {
+      "en": "We ordered spicy chicken wings.",
+      "vi": "Chúng tôi gọi món cánh gà cay."
+     },
+     {
+      "en": "These wings are fried with fish sauce.",
+      "vi": "Cánh gà này chiên nước mắm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hậu trường hai bên sân khấu",
+    "definition": "Khu vực khuất hai bên sân khấu, nơi diễn viên chờ ra diễn (the wings).",
+    "examples": [
+     {
+      "en": "The singer waited in the wings.",
+      "vi": "Ca sĩ chờ trong cánh gà sân khấu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "wing",
+    "ipa": "/wɪŋ/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "winged",
+    "ipa": "/wɪŋd/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "spread its wings",
+    "vi": "dang cánh"
+   },
+   {
+    "en": "flap its wings",
+    "vi": "vỗ cánh",
+    "example": "The duck flapped its wings."
+   },
+   {
+    "en": "chicken wings",
+    "vi": "cánh gà"
+   },
+   {
+    "en": "angel wings",
+    "vi": "đôi cánh thiên thần"
+   },
+   {
+    "en": "clip somebody's wings",
+    "vi": "hạn chế tự do của ai"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "spread your wings",
+    "vi": "tự lập, bay nhảy, thử điều mới",
+    "example": "After university, she moved to Saigon to spread her wings."
+   },
+   {
+    "en": "waiting in the wings",
+    "vi": "sẵn sàng chờ cơ hội thay thế",
+    "example": "Two young players are waiting in the wings."
+   },
+   {
+    "en": "take somebody under your wing",
+    "vi": "che chở, dìu dắt ai",
+    "example": "The manager took me under her wing."
+   }
+  ],
+  "usage_notes": [
+   "“wings” là số nhiều của “wing”; con chim có “a pair of wings”.",
+   "“cánh gà” sân khấu tiếng Anh cũng là “the wings”, trùng với tiếng Việt."
+  ],
+  "confusables": [
+   {
+    "word": "wins",
+    "note": "thắng (ngôi 3); đọc /wɪnz/, không có /ŋ/."
+   }
+  ],
+  "related": [
+   "wing",
+   "fly",
+   "bird",
+   "feather",
+   "angel"
+  ]
+ },
+ "wfh": {
+  "ipa": {
+   "uk": "/ˌdʌbljuː ˌef ˈeɪtʃ/",
+   "us": "/ˌdʌbljuː ˌef ˈeɪtʃ/"
+  },
+  "syllables": "W·F·H",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “đắp-bồ-liu – ép – ây-ch” /ˌdʌbljuː ef ˈeɪtʃ/; nói nhanh thì nói luôn “work from home”.",
+   "Chữ W dài ba âm tiết."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "làm việc tại nhà (WFH)",
+    "definition": "Viết tắt của work from home hoặc working from home.",
+    "examples": [
+     {
+      "en": "I'm WFH today because of the rain.",
+      "vi": "Hôm nay tôi làm việc ở nhà vì trời mưa."
+     },
+     {
+      "en": "Our company allows WFH on Fridays.",
+      "vi": "Công ty chúng tôi cho làm ở nhà vào thứ Sáu."
+     },
+     {
+      "en": "WFH saves me two hours of traffic.",
+      "vi": "Làm ở nhà giúp tôi đỡ hai tiếng kẹt xe."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "work from home / working from home"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "WFH day",
+    "vi": "ngày làm ở nhà"
+   },
+   {
+    "en": "WFH policy",
+    "vi": "chính sách làm việc tại nhà"
+   },
+   {
+    "en": "work remotely",
+    "vi": "làm việc từ xa"
+   }
+  ],
+  "usage_notes": [
+   "Dùng trong tin nhắn và email nội bộ; văn bản chính thức dùng “remote work” hoặc “work from home”.",
+   "Kiểu kết hợp văn phòng và ở nhà gọi là “hybrid work”."
+  ],
+  "synonyms": [
+   "remote work"
+  ],
+  "related": [
+   "remote",
+   "office",
+   "ooo",
+   "hybrid"
+  ]
+ },
+ "water-puppetry": {
+  "ipa": {
+   "uk": "/ˈwɔːtə ˌpʌpɪtri/",
+   "us": "/ˈwɔːtər ˌpʌpɪtri/"
+  },
+  "syllables": "wa·ter pup·pet·ry",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“puppetry” nhấn âm đầu: PUP-pet-ry; /ʌ/ như “ắ”.",
+   "“water” giọng Mỹ đọc “t” gần /d/: WOA-đơ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "múa rối nước",
+    "definition": "Loại hình sân khấu dân gian Việt Nam, con rối được điều khiển trên mặt nước.",
+    "examples": [
+     {
+      "en": "Water puppetry began in the Red River Delta.",
+      "vi": "Múa rối nước ra đời ở đồng bằng sông Hồng."
+     },
+     {
+      "en": "We watched a water puppetry show in Hanoi.",
+      "vi": "Chúng tôi xem một buổi múa rối nước ở Hà Nội."
+     },
+     {
+      "en": "Water puppetry tells stories of village life.",
+      "vi": "Múa rối nước kể chuyện đời sống làng quê."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "water puppet show",
+    "vi": "buổi diễn múa rối nước"
+   },
+   {
+    "en": "water puppet theatre",
+    "vi": "nhà hát múa rối nước"
+   },
+   {
+    "en": "traditional water puppetry",
+    "vi": "múa rối nước truyền thống"
+   }
+  ],
+  "usage_notes": [
+   "“puppetry” là nghệ thuật múa rối (không đếm được); một buổi diễn gọi là “a water puppet show”.",
+   "Con rối là “puppet”, người điều khiển là “puppeteer”."
+  ],
+  "related": [
+   "puppet",
+   "theatre",
+   "folk-song",
+   "cheo",
+   "village-festival"
+  ]
+ },
+ "wood-carving": {
+  "ipa": {
+   "uk": "/ˈwʊd ˌkɑːvɪŋ/",
+   "us": "/ˈwʊd ˌkɑːrvɪŋ/"
+  },
+  "syllables": "wood carv·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“carving” /ˈkɑːvɪŋ/: /ɑː/ dài, /v/ chạm răng môi.",
+   "“wood” /wʊd/ ngắn, đọc giống “would”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghề chạm khắc gỗ",
+    "definition": "Nghệ thuật hoặc công việc khắc, đục gỗ thành hoa văn, tượng.",
+    "examples": [
+     {
+      "en": "Kim Bong village is famous for wood carving.",
+      "vi": "Làng Kim Bồng nổi tiếng với nghề chạm khắc gỗ."
+     },
+     {
+      "en": "Wood carving takes years to learn.",
+      "vi": "Phải mất nhiều năm mới học được nghề chạm gỗ."
+     },
+     {
+      "en": "He has done wood carving since he was a boy.",
+      "vi": "Ông ấy làm nghề chạm khắc gỗ từ khi còn nhỏ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đồ gỗ chạm khắc, tác phẩm khắc gỗ",
+    "definition": "Một vật, bức tượng được khắc từ gỗ (đếm được).",
+    "examples": [
+     {
+      "en": "The communal house has beautiful wood carvings.",
+      "vi": "Ngôi đình có những mảng chạm khắc gỗ tuyệt đẹp."
+     },
+     {
+      "en": "She bought a wood carving of a dragon.",
+      "vi": "Cô ấy mua một tác phẩm khắc gỗ hình rồng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "wood carvings"
+   },
+   {
+    "label": "Động từ",
+    "form": "carve",
+    "ipa": "/kɑːv/"
+   },
+   {
+    "label": "Người làm nghề",
+    "form": "woodcarver"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wood carving village",
+    "vi": "làng nghề chạm khắc gỗ"
+   },
+   {
+    "en": "carve wood",
+    "vi": "chạm khắc gỗ"
+   },
+   {
+    "en": "intricate carvings",
+    "vi": "chạm khắc tinh xảo"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa nghề không đếm được; nghĩa tác phẩm đếm được: two wood carvings.",
+   "Có thể viết liền “woodcarving”."
+  ],
+  "synonyms": [
+   "woodcarving"
+  ],
+  "related": [
+   "carve",
+   "craft-village",
+   "lacquerware",
+   "communal-house",
+   "wood"
+  ]
+ },
+ "water-cooler": {
+  "ipa": {
+   "uk": "/ˈwɔːtə ˌkuːlə/",
+   "us": "/ˈwɑːt̬ər ˌkuːlər/"
+  },
+  "syllables": "wa·ter cool·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“water” giọng Anh /ˈwɔːtə/, giọng Mỹ âm /t/ đọc nhẹ như /d/: “oa-đơ”.",
+   "“cooler” /ˈkuːlə/ có “u” dài, nhấn vào WA-ter."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây nước nóng lạnh, bình nước uống",
+    "definition": "Máy đặt bình nước lớn, cho nước uống lạnh hoặc nóng ở văn phòng, trường học.",
+    "examples": [
+     {
+      "en": "The water cooler is next to the lift.",
+      "vi": "Cây nước nóng lạnh ở cạnh thang máy."
+     },
+     {
+      "en": "Can you change the bottle on the water cooler?",
+      "vi": "Bạn thay bình nước trên cây nước được không?"
+     },
+     {
+      "en": "I fill my bottle at the water cooler every hour.",
+      "vi": "Cứ mỗi giờ tôi lại rót đầy chai ở cây nước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "water coolers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "water-cooler chat",
+    "vi": "chuyện phiếm nơi công sở",
+    "example": "The news spread through water-cooler chat."
+   },
+   {
+    "en": "water-cooler gossip",
+    "vi": "tin đồn trong văn phòng"
+   },
+   {
+    "en": "change the water bottle",
+    "vi": "thay bình nước"
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh, “water-cooler” dùng như tính từ chỉ chuyện tán gẫu ở văn phòng: water-cooler talk.",
+   "Máy lọc nước gia đình thường gọi là “water purifier” hoặc “water dispenser”."
+  ],
+  "synonyms": [
+   "water dispenser"
+  ],
+  "related": [
+   "water",
+   "pantry",
+   "water-bottle",
+   "office"
+  ]
+ },
+ "workload": {
+  "ipa": {
+   "uk": "/ˈwɜːkləʊd/",
+   "us": "/ˈwɜːrkloʊd/"
+  },
+  "syllables": "work·load",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: WORK-load. “work” /wɜːk/ là “ơ” dài, khác “walk” /wɔːk/.",
+   "“load” /ləʊd/ có “âu” và /d/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khối lượng công việc",
+    "definition": "Lượng việc một người hay một nhóm phải làm trong một khoảng thời gian.",
+    "examples": [
+     {
+      "en": "My workload is very heavy before Tet.",
+      "vi": "Trước Tết khối lượng công việc của tôi rất nặng."
+     },
+     {
+      "en": "The new staff will reduce our workload.",
+      "vi": "Nhân viên mới sẽ giảm bớt việc cho chúng tôi."
+     },
+     {
+      "en": "Teachers have a big workload at the end of term.",
+      "vi": "Giáo viên rất nhiều việc vào cuối kỳ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "workloads"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "heavy workload",
+    "vi": "khối lượng công việc nặng"
+   },
+   {
+    "en": "reduce the workload",
+    "vi": "giảm khối lượng công việc"
+   },
+   {
+    "en": "manage your workload",
+    "vi": "sắp xếp công việc"
+   },
+   {
+    "en": "increase in workload",
+    "vi": "sự tăng khối lượng công việc",
+    "example": "There was a big increase in workload this month."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “heavy/light” hoặc “big/small” với workload, không dùng “many/much workload”.",
+   "Thường đi với tính từ sở hữu: my workload, their workload."
+  ],
+  "related": [
+   "work",
+   "task",
+   "deadline",
+   "overtime",
+   "multitask"
   ]
  }
 }

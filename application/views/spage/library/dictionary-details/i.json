@@ -11231,5 +11231,679 @@
    "unlikely",
    "certain"
   ]
+ },
+ "isosceles-triangle": {
+  "ipa": {
+   "uk": "/aɪˌsɒsəliːz ˈtraɪæŋɡl/",
+   "us": "/aɪˌsɑːsəliːz ˈtraɪæŋɡl/"
+  },
+  "syllables": "i·sos·ce·les tri·an·gle",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"Isosceles\" đọc /aɪˈsɒsəliːz/: âm đầu \"ai\", nhấn âm thứ hai \"SOS\", \"c\" đọc /s/.",
+   "Từ này hay bị đọc sai; tập theo nhịp: ai-SOS-sơ-liz."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tam giác cân",
+    "definition": "Tam giác có hai cạnh bằng nhau.",
+    "examples": [
+     {
+      "en": "An isosceles triangle has two equal sides.",
+      "vi": "Tam giác cân có hai cạnh bằng nhau."
+     },
+     {
+      "en": "The two base angles of an isosceles triangle are equal.",
+      "vi": "Hai góc ở đáy của tam giác cân bằng nhau."
+     },
+     {
+      "en": "The roof looks like an isosceles triangle.",
+      "vi": "Mái nhà trông giống một tam giác cân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "isosceles triangles"
+   }
+  ],
+  "usage_notes": [
+   "\"Isosceles\" không đổi dạng ở số nhiều; chỉ \"triangle\" thêm \"s\"."
+  ],
+  "confusables": [
+   {
+    "word": "equilateral triangle",
+    "note": "tam giác đều: ba cạnh bằng nhau."
+   }
+  ],
+  "related": [
+   "equilateral-triangle",
+   "right-angled-triangle",
+   "triangle"
+  ]
+ },
+ "intersect": {
+  "ipa": {
+   "uk": "/ˌɪntəˈsekt/",
+   "us": "/ˌɪntərˈsekt/"
+  },
+  "syllables": "in·ter·sect",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm cuối: in-ter-SECT; cụm /kt/ cuối đọc gọn, không bỏ /t/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "cắt nhau, giao nhau",
+    "definition": "Hai đường gặp nhau và cắt qua nhau tại một điểm.",
+    "pattern": "intersect (at + điểm)",
+    "examples": [
+     {
+      "en": "The two lines intersect at point O.",
+      "vi": "Hai đường thẳng cắt nhau tại điểm O."
+     },
+     {
+      "en": "The roads intersect near the market.",
+      "vi": "Hai con đường giao nhau gần chợ."
+     },
+     {
+      "en": "Parallel lines never intersect.",
+      "vi": "Các đường thẳng song song không bao giờ cắt nhau."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "giao thoa, chồng lên nhau",
+    "definition": "Có phần chung, gặp nhau ở một số điểm (ý tưởng, lĩnh vực).",
+    "examples": [
+     {
+      "en": "Art and science often intersect.",
+      "vi": "Nghệ thuật và khoa học thường giao thoa với nhau."
+     },
+     {
+      "en": "Our interests intersect in music.",
+      "vi": "Sở thích của chúng tôi gặp nhau ở âm nhạc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "intersected"
+   },
+   {
+    "label": "V-ing",
+    "form": "intersecting"
+   },
+   {
+    "label": "Danh từ",
+    "form": "intersection",
+    "ipa": "/ˌɪntəˈsekʃn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "intersect at a point",
+    "vi": "cắt nhau tại một điểm",
+    "example": "The diagonals intersect at a point."
+   },
+   {
+    "en": "intersecting lines",
+    "vi": "các đường cắt nhau",
+    "example": "Draw two intersecting lines."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ \"intersection\" còn có nghĩa là ngã tư, giao lộ."
+  ],
+  "synonyms": [
+   "cross",
+   "meet"
+  ],
+  "related": [
+   "perpendicular",
+   "parallel",
+   "intersection",
+   "line-segment"
+  ]
+ },
+ "improper-fraction": {
+  "ipa": {
+   "uk": "/ɪmˌprɒpə ˈfrækʃn/",
+   "us": "/ɪmˌprɑːpər ˈfrækʃn/"
+  },
+  "syllables": "im·prop·er frac·tion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Improper\" nhấn âm thứ hai: im-PROP-er."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phân số lớn hơn hoặc bằng 1",
+    "definition": "Phân số có tử số lớn hơn hoặc bằng mẫu số.",
+    "examples": [
+     {
+      "en": "7/4 is an improper fraction.",
+      "vi": "7/4 là phân số lớn hơn 1."
+     },
+     {
+      "en": "Change the improper fraction into a mixed number.",
+      "vi": "Đổi phân số lớn hơn 1 thành hỗn số."
+     },
+     {
+      "en": "5/5 is also an improper fraction.",
+      "vi": "5/5 cũng là phân số loại này (bằng 1)."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "improper fractions"
+   }
+  ],
+  "usage_notes": [
+   "Dùng mạo từ \"an\" vì \"improper\" bắt đầu bằng nguyên âm: an improper fraction."
+  ],
+  "antonyms": [
+   "proper-fraction"
+  ],
+  "related": [
+   "mixed-number",
+   "fraction",
+   "numerator"
+  ]
+ },
+ "invisible": {
+  "ipa": {
+   "uk": "/ɪnˈvɪzəbl/",
+   "us": "/ɪnˈvɪzəbl/"
+  },
+  "syllables": "in·vis·i·ble",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: in-VIS-i-ble; “s” đọc /z/.",
+   "Đuôi “-ble” đọc /bl/, không đọc “bồ”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "vô hình, tàng hình",
+    "definition": "Không thể nhìn thấy bằng mắt.",
+    "examples": [
+     {
+      "en": "The magic cloak made him invisible.",
+      "vi": "Chiếc áo choàng thần khiến anh ta tàng hình."
+     },
+     {
+      "en": "Air is invisible, but we can feel it.",
+      "vi": "Không khí vô hình nhưng ta cảm nhận được."
+     },
+     {
+      "en": "If I were invisible, I would go to the cinema for free.",
+      "vi": "Nếu tàng hình, tôi sẽ đi xem phim miễn phí."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "bị phớt lờ, không được để ý",
+    "definition": "Không được người khác chú ý hay coi trọng.",
+    "examples": [
+     {
+      "en": "At the party, I felt invisible.",
+      "vi": "Ở bữa tiệc, tôi thấy mình như người vô hình."
+     },
+     {
+      "en": "Cleaners often feel invisible at work.",
+      "vi": "Nhân viên vệ sinh thường thấy mình bị lờ đi nơi làm việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "invisibility",
+    "ipa": "/ɪnˌvɪzəˈbɪləti/"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "invisibly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "invisible to the naked eye",
+    "vi": "mắt thường không thấy được",
+    "example": "Germs are invisible to the naked eye."
+   },
+   {
+    "en": "become invisible",
+    "vi": "trở nên tàng hình"
+   },
+   {
+    "en": "invisible ink",
+    "vi": "mực vô hình"
+   },
+   {
+    "en": "invisibility cloak",
+    "vi": "áo choàng tàng hình"
+   }
+  ],
+  "usage_notes": [
+   "Tiền tố “in-” mang nghĩa phủ định: visible (nhìn thấy được) → invisible."
+  ],
+  "synonyms": [
+   "unseen",
+   "hidden"
+  ],
+  "antonyms": [
+   "visible"
+  ],
+  "related": [
+   "visible",
+   "magic-ring",
+   "cloak",
+   "ghost"
+  ]
+ },
+ "ipo": {
+  "ipa": {
+   "uk": "/ˌaɪ ˌpiː ˈəʊ/",
+   "us": "/ˌaɪ ˌpiː ˈoʊ/"
+  },
+  "syllables": "I·P·O",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ai – pi – âu” /ˌaɪ piː ˈəʊ/.",
+   "Viết “an IPO” vì I đọc /aɪ/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "phát hành cổ phiếu lần đầu ra công chúng (IPO)",
+    "definition": "Viết tắt của initial public offering: lần đầu công ty bán cổ phiếu cho công chúng và lên sàn chứng khoán.",
+    "examples": [
+     {
+      "en": "The company plans an IPO next year.",
+      "vi": "Công ty dự định IPO vào năm sau."
+     },
+     {
+      "en": "Its IPO raised 200 million dollars.",
+      "vi": "Đợt IPO huy động được 200 triệu đô la."
+     },
+     {
+      "en": "Many investors bought shares at the IPO.",
+      "vi": "Nhiều nhà đầu tư mua cổ phiếu trong đợt IPO."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "initial public offering"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "IPOs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go public",
+    "vi": "lên sàn, niêm yết",
+    "example": "The start-up went public last month."
+   },
+   {
+    "en": "launch an IPO",
+    "vi": "tiến hành IPO"
+   },
+   {
+    "en": "IPO price",
+    "vi": "giá IPO"
+   }
+  ],
+  "usage_notes": [
+   "“go public” là cách nói thông dụng cho việc IPO."
+  ],
+  "related": [
+   "stock",
+   "share",
+   "investor",
+   "stock market"
+  ]
+ },
+ "it": {
+  "ipa": {
+   "uk": "/ˌaɪ ˈtiː/",
+   "us": "/ˌaɪ ˈtiː/"
+  },
+  "syllables": "I·T",
+  "level": "A2",
+  "pronunciation_tips": [
+   "IT (công nghệ thông tin) đọc từng chữ: “ai – ti” /ˌaɪ ˈtiː/.",
+   "Đại từ “it” đọc /ɪt/ ngắn, gần “ít”; đừng kéo dài thành “iit”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "công nghệ thông tin (IT)",
+    "definition": "Viết tắt của information technology: ngành và bộ phận lo máy tính, mạng, phần mềm.",
+    "examples": [
+     {
+      "en": "My brother works in IT.",
+      "vi": "Anh tôi làm trong ngành công nghệ thông tin."
+     },
+     {
+      "en": "Call IT if your computer doesn't work.",
+      "vi": "Gọi bộ phận IT nếu máy tính không chạy."
+     },
+     {
+      "en": "She studies IT at university.",
+      "vi": "Cô ấy học công nghệ thông tin ở đại học."
+     }
+    ]
+   },
+   {
+    "pos": "pronoun",
+    "vi": "nó, cái đó",
+    "definition": "Đại từ thay cho vật, con vật, sự việc đã nhắc đến; cũng làm chủ ngữ giả.",
+    "examples": [
+     {
+      "en": "I lost my key, but I found it later.",
+      "vi": "Tôi làm mất chìa khóa nhưng sau đó tìm thấy nó."
+     },
+     {
+      "en": "It is raining in Hue.",
+      "vi": "Ở Huế trời đang mưa."
+     },
+     {
+      "en": "It's nice to meet you.",
+      "vi": "Rất vui được gặp bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "information technology"
+   },
+   {
+    "label": "Sở hữu (đại từ)",
+    "form": "its",
+    "ipa": "/ɪts/"
+   },
+   {
+    "label": "Rút gọn",
+    "form": "it's = it is / it has"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "IT department",
+    "vi": "phòng IT"
+   },
+   {
+    "en": "IT support",
+    "vi": "hỗ trợ kỹ thuật IT"
+   },
+   {
+    "en": "IT engineer",
+    "vi": "kỹ sư công nghệ thông tin"
+   },
+   {
+    "en": "work in IT",
+    "vi": "làm ngành IT"
+   },
+   {
+    "en": "it's time to",
+    "vi": "đến lúc phải"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an IT engineer” vì I đọc /aɪ/.",
+   "“its” (của nó) không có dấu nháy; “it's” là viết tắt của “it is/it has”."
+  ],
+  "confusables": [
+   {
+    "word": "its / it's",
+    "note": "của nó / nó là: lỗi chính tả rất phổ biến."
+   }
+  ],
+  "related": [
+   "computer",
+   "software",
+   "technology",
+   "developer"
+  ]
+ },
+ "iot": {
+  "ipa": {
+   "uk": "/ˌaɪ ˌəʊ ˈtiː/",
+   "us": "/ˌaɪ ˌoʊ ˈtiː/"
+  },
+  "syllables": "I·O·T",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ai – âu – ti” /ˌaɪ əʊ ˈtiː/.",
+   "Viết hoa I và T, chữ o thường: IoT."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "Internet vạn vật (IoT)",
+    "definition": "Viết tắt của Internet of Things: mạng lưới các thiết bị như đèn, tủ lạnh, camera được kết nối Internet.",
+    "examples": [
+     {
+      "en": "Smart homes use IoT devices.",
+      "vi": "Nhà thông minh dùng các thiết bị IoT."
+     },
+     {
+      "en": "This IoT sensor checks the water level.",
+      "vi": "Cảm biến IoT này đo mực nước."
+     },
+     {
+      "en": "IoT helps farmers watch their fields from a phone.",
+      "vi": "IoT giúp nông dân theo dõi ruộng qua điện thoại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Internet of Things"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "IoT device",
+    "vi": "thiết bị IoT"
+   },
+   {
+    "en": "IoT platform",
+    "vi": "nền tảng IoT"
+   },
+   {
+    "en": "smart home",
+    "vi": "nhà thông minh"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng với “the” khi viết đầy đủ: the Internet of Things."
+  ],
+  "related": [
+   "internet",
+   "smart home",
+   "sensor",
+   "ai"
+  ]
+ },
+ "imperial-city": {
+  "ipa": {
+   "uk": "/ɪmˌpɪəriəl ˈsɪti/",
+   "us": "/ɪmˌpɪriəl ˈsɪti/"
+  },
+  "syllables": "im·pe·ri·al ci·ty",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“imperial” nhấn âm hai: im-PE-ri-al /ɪmˈpɪəriəl/.",
+   "“city” /ˈsɪti/: giọng Mỹ “t” đọc gần /d/: SI-đi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kinh thành, hoàng thành",
+    "definition": "Khu thành nơi vua và triều đình sinh sống, làm việc; nổi tiếng nhất ở Việt Nam là Kinh thành Huế.",
+    "examples": [
+     {
+      "en": "The Imperial City of Hue was built in the 19th century.",
+      "vi": "Kinh thành Huế được xây vào thế kỷ 19."
+     },
+     {
+      "en": "We spent a whole day exploring the Imperial City.",
+      "vi": "Chúng tôi dành cả ngày khám phá Đại Nội."
+     },
+     {
+      "en": "Thang Long Imperial City is in the centre of Hanoi.",
+      "vi": "Hoàng thành Thăng Long nằm ở trung tâm Hà Nội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "imperial cities"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Hue Imperial City",
+    "vi": "Kinh thành Huế, Đại Nội"
+   },
+   {
+    "en": "Forbidden Purple City",
+    "vi": "Tử Cấm Thành"
+   },
+   {
+    "en": "Thang Long Imperial Citadel",
+    "vi": "Hoàng thành Thăng Long"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa khi là tên riêng: the Imperial City (of Hue).",
+   "Hoàng thành Thăng Long chính thức là “Imperial Citadel of Thang Long”."
+  ],
+  "confusables": [
+   {
+    "word": "citadel",
+    "note": "thành lũy, thành cổ."
+   }
+  ],
+  "related": [
+   "citadel",
+   "emperor",
+   "palace",
+   "heritage-site",
+   "king"
+  ]
+ },
+ "inbox": {
+  "ipa": {
+   "uk": "/ˈɪnbɒks/",
+   "us": "/ˈɪnbɑːks/"
+  },
+  "syllables": "in·box",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: IN-box. Âm cuối /ks/ đọc rõ “kx”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hộp thư đến",
+    "definition": "Nơi chứa email hoặc tin nhắn mới nhận.",
+    "examples": [
+     {
+      "en": "I have 200 unread emails in my inbox.",
+      "vi": "Tôi có 200 email chưa đọc trong hộp thư đến."
+     },
+     {
+      "en": "Check your inbox for the confirmation email.",
+      "vi": "Hãy kiểm tra hộp thư đến để thấy email xác nhận."
+     },
+     {
+      "en": "My inbox is full after the holiday.",
+      "vi": "Hộp thư đến của tôi đầy sau kỳ nghỉ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khay giấy tờ đến",
+    "definition": "Khay trên bàn làm việc để giấy tờ cần xử lý (Anh thường gọi in-tray).",
+    "examples": [
+     {
+      "en": "Put the letters in my inbox, please.",
+      "vi": "Làm ơn để thư vào khay giấy tờ của tôi."
+     },
+     {
+      "en": "There's a pile of forms in her inbox.",
+      "vi": "Có một chồng giấy tờ trong khay của cô ấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "inboxes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "check your inbox",
+    "vi": "kiểm tra hộp thư"
+   },
+   {
+    "en": "full inbox",
+    "vi": "hộp thư đầy"
+   },
+   {
+    "en": "clear your inbox",
+    "vi": "dọn hộp thư"
+   },
+   {
+    "en": "land in your inbox",
+    "vi": "đến hộp thư của bạn",
+    "example": "The report landed in my inbox this morning."
+   }
+  ],
+  "usage_notes": [
+   "Đối lập với “outbox” (hộp thư đi) và “sent” (thư đã gửi); thư rác nằm ở “spam” hoặc “junk”.",
+   "Dùng giới từ “in”: in my inbox."
+  ],
+  "antonyms": [
+   "outbox"
+  ],
+  "related": [
+   "email",
+   "spam",
+   "attachment",
+   "send-an-email",
+   "reply"
+  ]
  }
 }

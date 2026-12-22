@@ -25245,5 +25245,3044 @@
    "favourite",
    "vote"
   ]
+ },
+ "metre": {
+  "ipa": {
+   "uk": "/ˈmiːtə/",
+   "us": "/ˈmiːtər/"
+  },
+  "syllables": "me·tre",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: MEE-tre; /iː/ dài, không đọc “mét”.",
+   "Giọng Mỹ đọc /t/ như “đ” nhẹ: MEE-đơr."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mét",
+    "definition": "Đơn vị đo độ dài, bằng 100 xăng-ti-mét (viết tắt m).",
+    "examples": [
+     {
+      "en": "The classroom is eight metres long.",
+      "vi": "Lớp học dài tám mét."
+     },
+     {
+      "en": "I can swim 50 metres.",
+      "vi": "Tôi bơi được 50 mét."
+     },
+     {
+      "en": "One metre equals 100 centimetres.",
+      "vi": "Một mét bằng 100 xăng-ti-mét."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "metres"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "meter"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "m"
+   },
+   {
+    "label": "Tính từ",
+    "form": "metric"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "square metre",
+    "vi": "mét vuông"
+   },
+   {
+    "en": "cubic metre",
+    "vi": "mét khối"
+   },
+   {
+    "en": "metres long/wide/high",
+    "vi": "dài/rộng/cao ... mét",
+    "example": "The wall is two metres high."
+   },
+   {
+    "en": "100-metre race",
+    "vi": "cuộc đua 100 mét"
+   }
+  ],
+  "usage_notes": [
+   "Viết Anh “metre”, Mỹ “meter”; “meter” còn là đồng hồ đo (taxi meter).",
+   "Khi số đo đứng trước danh từ dùng gạch nối và số ít: a 10-metre rope."
+  ],
+  "confusables": [
+   {
+    "word": "meter",
+    "note": "đồng hồ đo (điện, nước, taxi)."
+   },
+   {
+    "word": "mile",
+    "note": "dặm (≈1,6 km)."
+   }
+  ],
+  "related": [
+   "centimetre",
+   "kilometre",
+   "millimetre",
+   "length"
+  ]
+ },
+ "millimetre": {
+  "ipa": {
+   "uk": "/ˈmɪlɪmiːtə/",
+   "us": "/ˈmɪlɪmiːtər/"
+  },
+  "syllables": "mil·li·me·tre",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: MIL-li-me-tre.",
+   "Hai chữ “l” chỉ đọc một âm /l/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mi-li-mét",
+    "definition": "Đơn vị đo độ dài, bằng một phần nghìn mét (viết tắt mm).",
+    "examples": [
+     {
+      "en": "The screen is only 7 millimetres thick.",
+      "vi": "Màn hình chỉ dày 7 mi-li-mét."
+     },
+     {
+      "en": "There are ten millimetres in a centimetre.",
+      "vi": "Một xăng-ti-mét có mười mi-li-mét."
+     },
+     {
+      "en": "Rainfall was 50 millimetres yesterday.",
+      "vi": "Hôm qua lượng mưa là 50 mi-li-mét."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "millimetres"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "millimeter"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "mm"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a few millimetres",
+    "vi": "vài mi-li-mét"
+   },
+   {
+    "en": "millimetres of rain",
+    "vi": "mi-li-mét lượng mưa"
+   }
+  ],
+  "usage_notes": [
+   "Tiền tố “milli-” = một phần nghìn (millilitre, millisecond).",
+   "Cách viết Mỹ: millimeter."
+  ],
+  "confusables": [
+   {
+    "word": "millilitre",
+    "note": "mi-li-lít (thể tích)."
+   }
+  ],
+  "related": [
+   "centimetre",
+   "metre",
+   "ruler"
+  ]
+ },
+ "millilitre": {
+  "ipa": {
+   "uk": "/ˈmɪliliːtə/",
+   "us": "/ˈmɪliliːtər/"
+  },
+  "syllables": "mil·li·li·tre",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: MIL-li-li-tre.",
+   "Âm “li” cuối có /iː/ dài: -LEE-tə."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mi-li-lít",
+    "definition": "Đơn vị đo thể tích, bằng một phần nghìn lít (viết tắt ml).",
+    "examples": [
+     {
+      "en": "Take 5 millilitres of the medicine.",
+      "vi": "Uống 5 mi-li-lít thuốc."
+     },
+     {
+      "en": "A can of Coke holds 330 millilitres.",
+      "vi": "Một lon Coca chứa 330 mi-li-lít."
+     },
+     {
+      "en": "There are 1,000 millilitres in a litre.",
+      "vi": "Một lít có 1.000 mi-li-lít."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "millilitres"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "milliliter"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "ml"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "millilitres of",
+    "vi": "... mi-li-lít",
+    "example": "250 millilitres of milk"
+   }
+  ],
+  "usage_notes": [
+   "1 ml = 1 cm³.",
+   "Thường gặp trên nhãn đồ uống, thuốc: 500 ml."
+  ],
+  "confusables": [
+   {
+    "word": "millimetre",
+    "note": "mi-li-mét (độ dài)."
+   }
+  ],
+  "related": [
+   "litre",
+   "capacity",
+   "measuring-jug"
+  ]
+ },
+ "measuring-jug": {
+  "ipa": {
+   "uk": "/ˈmeʒərɪŋ dʒʌɡ/",
+   "us": "/ˈmeʒərɪŋ dʒʌɡ/"
+  },
+  "syllables": "meas·ur·ing jug",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“measuring” có âm /ʒ/ (như “gi” nhẹ, rung) giữa từ: MEZH-ur-ing.",
+   "“jug” đọc /dʒʌɡ/ như “jăg”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ca đong, cốc đong",
+    "definition": "Bình có vạch chia để đo thể tích chất lỏng.",
+    "examples": [
+     {
+      "en": "Fill the measuring jug to 500 millilitres.",
+      "vi": "Đổ vào ca đong đến vạch 500 mi-li-lít."
+     },
+     {
+      "en": "Use a measuring jug to add the water.",
+      "vi": "Dùng ca đong để thêm nước."
+     },
+     {
+      "en": "Read the scale on the measuring jug.",
+      "vi": "Đọc vạch chia trên ca đong."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "measuring jugs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fill a measuring jug",
+    "vi": "đổ đầy ca đong"
+   },
+   {
+    "en": "read the measuring jug",
+    "vi": "đọc vạch ca đong"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Mỹ thường gọi là “measuring cup”.",
+   "Khi đọc vạch, mắt nhìn ngang mặt nước để chính xác."
+  ],
+  "confusables": [
+   {
+    "word": "jar",
+    "note": "lọ, hũ."
+   },
+   {
+    "word": "measuring cup",
+    "note": "cốc đong (Mỹ)."
+   }
+  ],
+  "synonyms": [
+   "measuring cup"
+  ],
+  "related": [
+   "litre",
+   "millilitre",
+   "capacity",
+   "measure"
+  ]
+ },
+ "map-scale": {
+  "ipa": {
+   "uk": "/ˈmæp skeɪl/",
+   "us": "/ˈmæp skeɪl/"
+  },
+  "syllables": "map scale",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn vào \"map\"; \"scale\" có nguyên âm đôi /eɪ/, đọc như \"x-kêu\" liền một nhịp."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tỉ lệ bản đồ",
+    "definition": "Tỉ số cho biết khoảng cách trên bản đồ ứng với bao nhiêu ngoài thực tế.",
+    "examples": [
+     {
+      "en": "The map scale is 1 to 100,000.",
+      "vi": "Tỉ lệ bản đồ là 1 : 100 000."
+     },
+     {
+      "en": "Use the map scale to find the real distance.",
+      "vi": "Dùng tỉ lệ bản đồ để tính khoảng cách thật."
+     },
+     {
+      "en": "On this map scale, 1 cm stands for 5 km.",
+      "vi": "Với tỉ lệ bản đồ này, 1 cm ứng với 5 km."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "map scales"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "scale of a map",
+    "vi": "tỉ lệ của bản đồ",
+    "example": "What is the scale of this map?"
+   },
+   {
+    "en": "to scale",
+    "vi": "đúng tỉ lệ",
+    "example": "The drawing is not to scale."
+   },
+   {
+    "en": "scale drawing",
+    "vi": "bản vẽ theo tỉ lệ",
+    "example": "We made a scale drawing of our classroom."
+   }
+  ],
+  "usage_notes": [
+   "Tỉ lệ \"1 : 1000\" đọc là \"one to one thousand\"."
+  ],
+  "related": [
+   "map",
+   "scale",
+   "distance",
+   "ratio"
+  ]
+ },
+ "minute-hand": {
+  "ipa": {
+   "uk": "/ˈmɪnɪt hænd/",
+   "us": "/ˈmɪnɪt hænd/"
+  },
+  "syllables": "min·ute hand",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Minute\" (phút) đọc /ˈmɪnɪt/, nhấn âm đầu; khác với \"minute\" (rất nhỏ) /maɪˈnjuːt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kim phút",
+    "definition": "Kim dài trên đồng hồ, chỉ số phút.",
+    "examples": [
+     {
+      "en": "The minute hand is longer than the hour hand.",
+      "vi": "Kim phút dài hơn kim giờ."
+     },
+     {
+      "en": "The minute hand is pointing at twelve.",
+      "vi": "Kim phút đang chỉ vào số mười hai."
+     },
+     {
+      "en": "Watch the minute hand move slowly.",
+      "vi": "Hãy nhìn kim phút chạy chầm chậm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "minute hands"
+   }
+  ],
+  "usage_notes": [
+   "Khi kim phút chỉ số 12, ta nói giờ chẵn: \"It's three o'clock\"."
+  ],
+  "related": [
+   "hour-hand",
+   "second hand",
+   "clock",
+   "watch"
+  ]
+ },
+ "midpoint": {
+  "ipa": {
+   "uk": "/ˈmɪdpɔɪnt/",
+   "us": "/ˈmɪdpɔɪnt/"
+  },
+  "syllables": "mid·point",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: MID-point; /ɔɪ/ đọc như \"oi\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trung điểm",
+    "definition": "Điểm nằm chính giữa một đoạn thẳng.",
+    "examples": [
+     {
+      "en": "M is the midpoint of line segment AB.",
+      "vi": "M là trung điểm của đoạn thẳng AB."
+     },
+     {
+      "en": "Find the midpoint and mark it with a dot.",
+      "vi": "Tìm trung điểm và đánh dấu bằng một chấm."
+     },
+     {
+      "en": "The midpoint divides the segment into two equal parts.",
+      "vi": "Trung điểm chia đoạn thẳng thành hai phần bằng nhau."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "điểm giữa (thời gian, quá trình)",
+    "definition": "Thời điểm ở giữa một sự kiện hay quá trình.",
+    "examples": [
+     {
+      "en": "We reached the midpoint of the school year.",
+      "vi": "Chúng tôi đã đi được nửa năm học."
+     },
+     {
+      "en": "Hue is near the midpoint of the trip.",
+      "vi": "Huế nằm gần chặng giữa của chuyến đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "midpoints"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "midpoint of a line segment",
+    "vi": "trung điểm của đoạn thẳng",
+    "example": "Mark the midpoint of the line segment."
+   }
+  ],
+  "usage_notes": [
+   "Viết liền một từ: midpoint."
+  ],
+  "synonyms": [
+   "middle",
+   "centre"
+  ],
+  "related": [
+   "line-segment",
+   "half",
+   "centre"
+  ]
+ },
+ "measure-an-angle": {
+  "ipa": {
+   "uk": "/ˌmeʒər ən ˈæŋɡl/",
+   "us": "/ˌmeʒər ən ˈæŋɡl/"
+  },
+  "syllables": "meas·ure an an·gle",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Measure\" đọc /ˈmeʒə/, âm /ʒ/ giống \"giơ\" nhẹ, không đọc \"mét-sơ\".",
+   "Nối \"an angle\" thành /ənˈæŋɡl/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đo góc",
+    "definition": "Dùng thước đo góc để xác định số độ của một góc.",
+    "examples": [
+     {
+      "en": "Use a protractor to measure an angle.",
+      "vi": "Dùng thước đo góc để đo góc."
+     },
+     {
+      "en": "Can you measure this angle for me?",
+      "vi": "Bạn đo giúp mình góc này được không?"
+     },
+     {
+      "en": "First we learn to measure an angle in degrees.",
+      "vi": "Trước tiên ta học đo góc bằng độ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "measured an angle"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "use a protractor",
+    "vi": "dùng thước đo góc",
+    "example": "Use a protractor to check your answer."
+   }
+  ],
+  "usage_notes": [
+   "Đơn vị đo góc là \"degree\" (độ), viết tắt bằng ký hiệu °."
+  ],
+  "related": [
+   "protractor",
+   "degree",
+   "angle",
+   "right-angle"
+  ]
+ },
+ "mixed-number": {
+  "ipa": {
+   "uk": "/ˌmɪkst ˈnʌmbə/",
+   "us": "/ˌmɪkst ˈnʌmbər/"
+  },
+  "syllables": "mixed num·ber",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Mixed\" kết thúc bằng /kst/: đọc /mɪkst/, không đọc \"mích-xét\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hỗn số",
+    "definition": "Số gồm một phần nguyên và một phân số, như 2 1/2.",
+    "examples": [
+     {
+      "en": "2 1/2 is a mixed number.",
+      "vi": "2 1/2 là một hỗn số."
+     },
+     {
+      "en": "Write 9/4 as a mixed number.",
+      "vi": "Viết 9/4 dưới dạng hỗn số."
+     },
+     {
+      "en": "A mixed number has a whole part and a fraction part.",
+      "vi": "Hỗn số có phần nguyên và phần phân số."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mixed numbers"
+   }
+  ],
+  "usage_notes": [
+   "2 1/2 đọc là \"two and a half\"; 3 1/4 đọc \"three and a quarter\"."
+  ],
+  "synonyms": [
+   "mixed fraction"
+  ],
+  "related": [
+   "improper-fraction",
+   "whole-number",
+   "fraction"
+  ]
+ },
+ "multiply-fractions": {
+  "ipa": {
+   "uk": "/ˌmʌltɪplaɪ ˈfrækʃnz/",
+   "us": "/ˌmʌltəplaɪ ˈfrækʃnz/"
+  },
+  "syllables": "mul·ti·ply frac·tions",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Multiply\" nhấn âm đầu: MUL-ti-ply; âm cuối /aɪ/ như \"ai\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nhân phân số",
+    "definition": "Nhân hai phân số với nhau: tử nhân tử, mẫu nhân mẫu.",
+    "examples": [
+     {
+      "en": "To multiply fractions, multiply the tops and the bottoms.",
+      "vi": "Để nhân phân số, lấy tử nhân tử, mẫu nhân mẫu."
+     },
+     {
+      "en": "Multiply fractions: 1/2 times 1/3 equals 1/6.",
+      "vi": "Nhân phân số: 1/2 nhân 1/3 bằng 1/6."
+     },
+     {
+      "en": "You don't need a common denominator to multiply fractions.",
+      "vi": "Nhân phân số không cần quy đồng mẫu số."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Khi đọc phép tính, dùng \"times\" hoặc \"multiplied by\": one half times one third."
+  ],
+  "related": [
+   "add-fractions",
+   "subtract-fractions",
+   "multiply",
+   "fraction-of-a-number"
+  ]
+ },
+ "minus": {
+  "ipa": {
+   "uk": "/ˈmaɪnəs/",
+   "us": "/ˈmaɪnəs/"
+  },
+  "syllables": "mi·nus",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ \"i\" đọc /aɪ/ như \"ai\": MAI-nus, không đọc \"mi-nút\"."
+  ],
+  "senses": [
+   {
+    "pos": "preposition",
+    "vi": "trừ",
+    "definition": "Dùng để trừ một số khỏi số khác.",
+    "examples": [
+     {
+      "en": "Ten minus four equals six.",
+      "vi": "Mười trừ bốn bằng sáu."
+     },
+     {
+      "en": "What is twenty minus eight?",
+      "vi": "Hai mươi trừ tám bằng bao nhiêu?"
+     },
+     {
+      "en": "Your salary minus tax is your take-home pay.",
+      "vi": "Lương trừ thuế là số tiền thực nhận."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "âm (dưới không)",
+    "definition": "Nhỏ hơn 0, nhất là khi nói về nhiệt độ.",
+    "examples": [
+     {
+      "en": "It was minus five degrees in Sa Pa.",
+      "vi": "Ở Sa Pa nhiệt độ xuống âm năm độ."
+     },
+     {
+      "en": "Minus three is less than zero.",
+      "vi": "Âm ba nhỏ hơn không."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "điểm trừ, bất lợi",
+    "definition": "Một điều không tốt.",
+    "examples": [
+     {
+      "en": "The long journey is a minus.",
+      "vi": "Đường đi xa là một điểm trừ."
+     },
+     {
+      "en": "Let's list the pluses and minuses.",
+      "vi": "Hãy liệt kê điểm cộng và điểm trừ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "minuses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "minus sign",
+    "vi": "dấu trừ",
+    "example": "Don't forget the minus sign."
+   },
+   {
+    "en": "minus degrees",
+    "vi": "độ âm",
+    "example": "It was minus ten degrees in Moscow."
+   },
+   {
+    "en": "pluses and minuses",
+    "vi": "ưu và nhược điểm",
+    "example": "Every plan has its pluses and minuses."
+   }
+  ],
+  "usage_notes": [
+   "Ký hiệu \"−\" đọc là \"minus\". Khi nói số âm, có thể dùng \"minus\" hoặc \"negative\": −5 = minus five."
+  ],
+  "antonyms": [
+   "plus"
+  ],
+  "related": [
+   "subtract",
+   "subtraction",
+   "negative-number",
+   "equals"
+  ]
+ },
+ "multiply": {
+  "ipa": {
+   "uk": "/ˈmʌltɪplaɪ/",
+   "us": "/ˈmʌltəplaɪ/"
+  },
+  "syllables": "mul·ti·ply",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: MUL-ti-ply; âm cuối là /aɪ/ như \"ai\", khác \"multiple\" /ˈmʌltɪpl/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nhân",
+    "definition": "Thực hiện phép nhân.",
+    "pattern": "multiply A by B",
+    "examples": [
+     {
+      "en": "Multiply 6 by 4.",
+      "vi": "Nhân 6 với 4."
+     },
+     {
+      "en": "If you multiply 5 by 3, you get 15.",
+      "vi": "Lấy 5 nhân 3 thì được 15."
+     },
+     {
+      "en": "Multiply the length by the width to find the area.",
+      "vi": "Nhân chiều dài với chiều rộng để tính diện tích."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tăng lên nhiều lần, sinh sôi",
+    "definition": "Tăng nhanh về số lượng.",
+    "examples": [
+     {
+      "en": "Bacteria multiply quickly in warm food.",
+      "vi": "Vi khuẩn sinh sôi nhanh trong thức ăn ấm."
+     },
+     {
+      "en": "Our problems multiplied after the storm.",
+      "vi": "Rắc rối của chúng tôi tăng lên nhiều sau cơn bão."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "multiplied"
+   },
+   {
+    "label": "V-ing",
+    "form": "multiplying"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "multiplies"
+   },
+   {
+    "label": "Danh từ",
+    "form": "multiplication",
+    "ipa": "/ˌmʌltɪplɪˈkeɪʃn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "multiply by",
+    "vi": "nhân với",
+    "example": "Multiply the number by ten."
+   }
+  ],
+  "usage_notes": [
+   "Giới từ đi kèm là \"by\": multiply 3 by 4 (không dùng \"with\")."
+  ],
+  "confusables": [
+   {
+    "word": "multiple",
+    "note": "bội số; danh từ/tính từ, cách đọc khác."
+   }
+  ],
+  "antonyms": [
+   "divide"
+  ],
+  "related": [
+   "times",
+   "multiplication",
+   "product",
+   "multiple"
+  ]
+ },
+ "multiplication": {
+  "ipa": {
+   "uk": "/ˌmʌltɪplɪˈkeɪʃn/",
+   "us": "/ˌmʌltəplɪˈkeɪʃn/"
+  },
+  "syllables": "mul·ti·pli·ca·tion",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở \"CA\": mul-ti-pli-CA-tion; trọng âm phụ ở \"MUL\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phép nhân",
+    "definition": "Phép tính nhân các số với nhau.",
+    "examples": [
+     {
+      "en": "We learn multiplication in grade two.",
+      "vi": "Chúng tôi học phép nhân ở lớp hai."
+     },
+     {
+      "en": "Multiplication is repeated addition.",
+      "vi": "Phép nhân là phép cộng lặp lại."
+     },
+     {
+      "en": "Practise your multiplication every day.",
+      "vi": "Luyện phép nhân mỗi ngày nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự tăng lên nhiều lần",
+    "definition": "Sự sinh sôi hoặc tăng nhanh về số lượng.",
+    "examples": [
+     {
+      "en": "Heat speeds up the multiplication of germs.",
+      "vi": "Nhiệt độ cao làm vi trùng sinh sôi nhanh hơn."
+     },
+     {
+      "en": "The multiplication of cells helps the body grow.",
+      "vi": "Sự nhân lên của tế bào giúp cơ thể lớn lên."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "multiplication table",
+    "vi": "bảng cửu chương",
+    "example": "Learn the multiplication table by heart."
+   },
+   {
+    "en": "multiplication sign",
+    "vi": "dấu nhân",
+    "example": "The multiplication sign looks like an x."
+   }
+  ],
+  "usage_notes": [
+   "Kết quả của phép nhân là \"product\" (tích)."
+  ],
+  "antonyms": [
+   "division"
+  ],
+  "related": [
+   "multiply",
+   "times",
+   "product",
+   "division"
+  ]
+ },
+ "missing-number": {
+  "ipa": {
+   "uk": "/ˌmɪsɪŋ ˈnʌmbə/",
+   "us": "/ˌmɪsɪŋ ˈnʌmbər/"
+  },
+  "syllables": "miss·ing num·ber",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Missing\" kết thúc /ŋ/ bằng mũi, không bật /g/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số còn thiếu",
+    "definition": "Số bị để trống trong dãy số hoặc phép tính cần tìm.",
+    "examples": [
+     {
+      "en": "Find the missing number: 5 + ? = 12.",
+      "vi": "Tìm số còn thiếu: 5 + ? = 12."
+     },
+     {
+      "en": "Write the missing numbers in the boxes.",
+      "vi": "Viết các số còn thiếu vào ô trống."
+     },
+     {
+      "en": "What is the missing number in 2, 4, _, 8?",
+      "vi": "Số còn thiếu trong dãy 2, 4, _, 8 là gì?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "missing numbers"
+   }
+  ],
+  "usage_notes": [
+   "Đề bài hay viết \"Fill in the missing numbers\" (điền số còn thiếu)."
+  ],
+  "related": [
+   "number-line",
+   "skip-count",
+   "word-problem"
+  ]
+ },
+ "multiple": {
+  "ipa": {
+   "uk": "/ˈmʌltɪpl/",
+   "us": "/ˈmʌltəpl/"
+  },
+  "syllables": "mul·ti·ple",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: MUL-ti-ple; âm cuối /pl/, khác \"multiply\" có /aɪ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bội số",
+    "definition": "Số chia hết cho một số khác.",
+    "examples": [
+     {
+      "en": "12 is a multiple of 3.",
+      "vi": "12 là bội số của 3."
+     },
+     {
+      "en": "List the first five multiples of 4.",
+      "vi": "Liệt kê năm bội số đầu tiên của 4."
+     },
+     {
+      "en": "The lowest common multiple of 2 and 3 is 6.",
+      "vi": "Bội chung nhỏ nhất của 2 và 3 là 6."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nhiều, đa",
+    "definition": "Có nhiều phần hoặc nhiều thứ khác nhau.",
+    "examples": [
+     {
+      "en": "He has multiple jobs.",
+      "vi": "Anh ấy làm nhiều việc."
+     },
+     {
+      "en": "This is a multiple-choice test.",
+      "vi": "Đây là bài thi trắc nghiệm."
+     },
+     {
+      "en": "She suffered multiple injuries.",
+      "vi": "Cô ấy bị nhiều vết thương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "multiples"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "multiple of",
+    "vi": "bội số của",
+    "example": "20 is a multiple of 5."
+   },
+   {
+    "en": "common multiple",
+    "vi": "bội chung",
+    "example": "Find a common multiple of 4 and 6."
+   },
+   {
+    "en": "multiple choice",
+    "vi": "trắc nghiệm",
+    "example": "The exam has multiple choice questions."
+   },
+   {
+    "en": "multiple times",
+    "vi": "nhiều lần",
+    "example": "I called him multiple times."
+   }
+  ],
+  "usage_notes": [
+   "Ngoài toán học, \"multiple\" là tính từ rất hay gặp với nghĩa \"nhiều\"."
+  ],
+  "confusables": [
+   {
+    "word": "multiply",
+    "note": "nhân (động từ)."
+   },
+   {
+    "word": "factor",
+    "note": "ước số: ngược với bội số."
+   }
+  ],
+  "related": [
+   "factor",
+   "multiply",
+   "skip-count",
+   "prime-number"
+  ]
+ },
+ "melon": {
+  "ipa": {
+   "uk": "/ˈmelən/",
+   "us": "/ˈmelən/"
+  },
+  "syllables": "mel·on",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: MEL-on; âm sau đọc yếu /lən/, không đọc \"mê-lông\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dưa (dưa lưới, dưa vàng...)",
+    "definition": "Quả to, vỏ cứng, ruột ngọt và nhiều nước.",
+    "examples": [
+     {
+      "en": "This melon is very sweet.",
+      "vi": "Quả dưa này rất ngọt."
+     },
+     {
+      "en": "We had melon for dessert.",
+      "vi": "Chúng tôi ăn dưa tráng miệng."
+     },
+     {
+      "en": "Cantaloupe is a kind of melon.",
+      "vi": "Dưa lưới là một loại dưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "melons"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a slice of melon",
+    "vi": "một miếng dưa",
+    "example": "Would you like a slice of melon?"
+   },
+   {
+    "en": "ripe melon",
+    "vi": "dưa chín",
+    "example": "Choose a ripe melon at the market."
+   }
+  ],
+  "usage_notes": [
+   "Dưa hấu là \"watermelon\"; dưa lưới là \"cantaloupe\"; dưa bở/dưa vàng thường gọi chung là \"melon\".",
+   "Dưa chuột (dưa leo) là \"cucumber\", không phải \"melon\"."
+  ],
+  "confusables": [
+   {
+    "word": "watermelon",
+    "note": "dưa hấu."
+   },
+   {
+    "word": "lemon",
+    "note": "chanh vàng; chính tả dễ nhầm."
+   }
+  ],
+  "related": [
+   "watermelon",
+   "cantaloupe",
+   "fruit",
+   "papaya"
+  ]
+ },
+ "mulberry": {
+  "ipa": {
+   "uk": "/ˈmʌlbəri/",
+   "us": "/ˈmʌlberi/"
+  },
+  "syllables": "mul·ber·ry",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: MĂL-bơ-ri; âm /l/ cuối âm tiết đầu cần đọc nhẹ.",
+   "Giọng Mỹ đọc “-berry” rõ hơn: /ˈberi/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả dâu tằm; cây dâu",
+    "definition": "Quả mọng nhỏ, dài, màu đỏ hoặc tím đen; lá cây dâu dùng nuôi tằm.",
+    "examples": [
+     {
+      "en": "Silkworms eat mulberry leaves.",
+      "vi": "Tằm ăn lá dâu."
+     },
+     {
+      "en": "My grandma makes mulberry syrup in summer.",
+      "vi": "Mùa hè bà tôi ngâm siro dâu tằm."
+     },
+     {
+      "en": "Ripe mulberries are almost black.",
+      "vi": "Dâu tằm chín gần như màu đen."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mulberries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "mulberry leaves",
+    "vi": "lá dâu"
+   },
+   {
+    "en": "mulberry tree",
+    "vi": "cây dâu tằm"
+   },
+   {
+    "en": "mulberry syrup",
+    "vi": "siro dâu tằm"
+   }
+  ],
+  "usage_notes": [
+   "Không nhầm với dâu tây (strawberry): dâu tằm là mulberry.",
+   "Số nhiều: mulberries."
+  ],
+  "confusables": [
+   {
+    "word": "strawberry",
+    "note": "dâu tây."
+   },
+   {
+    "word": "blackberry",
+    "note": "mâm xôi đen, quả tròn hơn."
+   }
+  ],
+  "related": [
+   "silkworm",
+   "berry",
+   "blackberry",
+   "strawberry"
+  ]
+ },
+ "macadamia": {
+  "ipa": {
+   "uk": "/ˌmækəˈdeɪmiə/",
+   "us": "/ˌmækəˈdeɪmiə/"
+  },
+  "syllables": "mac·a·da·mi·a",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở “da”: mác-cơ-ĐÂY-mi-ơ.",
+   "Không đọc “mắc-ca-đa-mi-a” từng chữ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt mắc ca",
+    "definition": "Hạt tròn vỏ rất cứng, nhân trắng béo, vị bùi.",
+    "examples": [
+     {
+      "en": "Macadamias are grown in the Central Highlands.",
+      "vi": "Mắc ca được trồng ở Tây Nguyên."
+     },
+     {
+      "en": "Macadamia nuts are quite expensive.",
+      "vi": "Hạt mắc ca khá đắt."
+     },
+     {
+      "en": "She gave me a jar of macadamia nuts.",
+      "vi": "Cô ấy tặng tôi một hũ hạt mắc ca."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "macadamias"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "macadamia nuts",
+    "vi": "hạt mắc ca"
+   },
+   {
+    "en": "macadamia tree",
+    "vi": "cây mắc ca"
+   },
+   {
+    "en": "crack macadamias",
+    "vi": "tách vỏ mắc ca"
+   }
+  ],
+  "usage_notes": [
+   "Thường nói macadamia nut(s). Tên tiếng Việt “mắc ca” lấy từ âm đầu của từ này."
+  ],
+  "related": [
+   "nut",
+   "cashew",
+   "almond"
+  ]
+ },
+ "make-a-lantern": {
+  "ipa": {
+   "uk": "/ˌmeɪk ə ˈlæntən/",
+   "us": "/ˌmeɪk ə ˈlæntərn/"
+  },
+  "syllables": "make a lan·tern",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“make a” nối liền: MÂY-kơ.",
+   "Trọng âm câu rơi vào “lantern”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "làm đèn lồng",
+    "definition": "Tự tay làm một chiếc đèn lồng, thường bằng tre, giấy, vỏ lon hay chai nhựa.",
+    "pattern": "make a lantern (out of / from + vật liệu)",
+    "examples": [
+     {
+      "en": "Let's make a lantern for the Mid-Autumn Festival.",
+      "vi": "Mình làm đèn lồng cho Trung thu đi."
+     },
+     {
+      "en": "Grandpa taught me how to make a lantern from bamboo.",
+      "vi": "Ông dạy tôi làm đèn lồng từ tre."
+     },
+     {
+      "en": "We made a lantern out of a plastic bottle.",
+      "vi": "Chúng tôi làm đèn lồng từ chai nhựa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "made a lantern"
+   },
+   {
+    "label": "V-ing",
+    "form": "making a lantern"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "make a lantern from bamboo",
+    "vi": "làm đèn từ tre"
+   },
+   {
+    "en": "make a lantern out of paper",
+    "vi": "làm đèn từ giấy"
+   },
+   {
+    "en": "lantern-making contest",
+    "vi": "cuộc thi làm đèn lồng"
+   }
+  ],
+  "usage_notes": [
+   "Nói chất liệu dùng out of hoặc from: make a lantern out of cans."
+  ],
+  "related": [
+   "lantern",
+   "lantern maker",
+   "bamboo frame",
+   "cellophane"
+  ]
+ },
+ "mooncake-mould": {
+  "ipa": {
+   "uk": "/ˈmuːnkeɪk məʊld/",
+   "us": "/ˈmuːnkeɪk moʊld/"
+  },
+  "syllables": "moon·cake mould",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“mould” đọc /məʊld/ như “mâu-ld”, chữ “u” câm.",
+   "Trọng âm ở “moon”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khuôn bánh Trung thu",
+    "definition": "Khuôn gỗ hoặc nhựa dùng để ép bánh Trung thu thành hình và in hoa văn.",
+    "examples": [
+     {
+      "en": "Grandma still uses an old wooden mooncake mould.",
+      "vi": "Bà vẫn dùng chiếc khuôn bánh trung thu bằng gỗ cũ."
+     },
+     {
+      "en": "Press the dough firmly into the mooncake mould.",
+      "vi": "Ấn mạnh bột vào khuôn bánh."
+     },
+     {
+      "en": "I bought a plastic mooncake mould online.",
+      "vi": "Tôi mua một chiếc khuôn bánh trung thu bằng nhựa trên mạng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mooncake moulds"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "mooncake mold"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wooden mooncake mould",
+    "vi": "khuôn bánh bằng gỗ"
+   },
+   {
+    "en": "press into a mould",
+    "vi": "ấn vào khuôn"
+   }
+  ],
+  "usage_notes": [
+   "Anh viết mould, Mỹ viết mold; mould còn có nghĩa là nấm mốc."
+  ],
+  "related": [
+   "mould",
+   "mooncake",
+   "baked mooncake",
+   "dough"
+  ]
+ },
+ "moon-lady": {
+  "ipa": {
+   "uk": "/ˈmuːn leɪdi/",
+   "us": "/ˈmuːn leɪdi/"
+  },
+  "syllables": "moon la·dy",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở “moon”, /uː/ kéo dài.",
+   "“lady” đọc LÂY-đi, /d/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chị Hằng (Hằng Nga)",
+    "definition": "Nàng tiên sống trên cung trăng trong truyền thuyết Trung thu.",
+    "examples": [
+     {
+      "en": "Children believe the Moon Lady lives on the moon.",
+      "vi": "Trẻ em tin rằng chị Hằng sống trên cung trăng."
+     },
+     {
+      "en": "Grandma told us the story of the Moon Lady.",
+      "vi": "Bà kể cho chúng tôi nghe chuyện chị Hằng."
+     },
+     {
+      "en": "The Moon Lady has a jade rabbit as a friend.",
+      "vi": "Chị Hằng có thỏ ngọc làm bạn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the legend of the Moon Lady",
+    "vi": "truyền thuyết chị Hằng"
+   },
+   {
+    "en": "the Moon Lady and Moon Boy",
+    "vi": "chị Hằng và chú Cuội"
+   }
+  ],
+  "usage_notes": [
+   "Thường viết hoa như tên riêng: the Moon Lady. Tên khác: Chang'e (Hằng Nga)."
+  ],
+  "synonyms": [
+   "Chang'e"
+  ],
+  "related": [
+   "moon",
+   "moon palace",
+   "moon rabbit",
+   "Moon Boy"
+  ]
+ },
+ "moon-boy": {
+  "ipa": {
+   "uk": "/ˈmuːn bɔɪ/",
+   "us": "/ˈmuːn bɔɪ/"
+  },
+  "syllables": "Moon Boy",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“boy” có nguyên âm đôi /ɔɪ/: BOI.",
+   "Trọng âm ở “moon”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chú Cuội",
+    "definition": "Nhân vật trong truyện dân gian Việt Nam, ngồi gốc cây đa trên cung trăng.",
+    "examples": [
+     {
+      "en": "Moon Boy sits under a banyan tree on the moon.",
+      "vi": "Chú Cuội ngồi gốc cây đa trên cung trăng."
+     },
+     {
+      "en": "Kids look for Moon Boy in the full moon.",
+      "vi": "Bọn trẻ tìm chú Cuội trên mặt trăng tròn."
+     },
+     {
+      "en": "Moon Boy is famous for telling lies.",
+      "vi": "Chú Cuội nổi tiếng nói dối."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the story of Moon Boy",
+    "vi": "sự tích chú Cuội"
+   },
+   {
+    "en": "Moon Boy and the banyan tree",
+    "vi": "chú Cuội và cây đa"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa như tên riêng. Đây là cách dịch thông dụng; một số sách giữ nguyên tên “Cuội”.",
+   "Câu “nói dối như Cuội” có thể diễn đạt là lie like Moon Boy, nhưng người bản xứ không biết thành ngữ này."
+  ],
+  "related": [
+   "moon",
+   "Moon Lady",
+   "banyan tree",
+   "Mid-Autumn Festival"
+  ]
+ },
+ "moon-rabbit": {
+  "ipa": {
+   "uk": "/ˈmuːn ræbɪt/",
+   "us": "/ˈmuːn ræbɪt/"
+  },
+  "syllables": "moon rab·bit",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“rabbit” nhấn âm đầu RAB-bit, /æ/ mở rộng.",
+   "Trọng âm cụm ở “moon”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thỏ ngọc",
+    "definition": "Con thỏ trắng sống trên cung trăng cùng chị Hằng trong truyền thuyết.",
+    "examples": [
+     {
+      "en": "Some people see a moon rabbit on the full moon.",
+      "vi": "Có người thấy hình thỏ ngọc trên mặt trăng tròn."
+     },
+     {
+      "en": "The moon rabbit lives with the Moon Lady.",
+      "vi": "Thỏ ngọc sống cùng chị Hằng."
+     },
+     {
+      "en": "My lantern is shaped like the moon rabbit.",
+      "vi": "Đèn lồng của tôi có hình thỏ ngọc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "moon rabbits"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "jade rabbit",
+    "vi": "thỏ ngọc (tên khác)"
+   },
+   {
+    "en": "rabbit lantern",
+    "vi": "đèn hình con thỏ"
+   }
+  ],
+  "usage_notes": [
+   "Còn gọi là jade rabbit."
+  ],
+  "synonyms": [
+   "jade rabbit"
+  ],
+  "related": [
+   "rabbit",
+   "Moon Lady",
+   "moon palace"
+  ]
+ },
+ "moon-palace": {
+  "ipa": {
+   "uk": "/ˈmuːn pæləs/",
+   "us": "/ˈmuːn pæləs/"
+  },
+  "syllables": "moon pal·ace",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“palace” nhấn âm đầu PA-lớs, âm cuối /əs/ nhẹ.",
+   "Trọng âm cụm ở “moon”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cung trăng, cung Quảng",
+    "definition": "Cung điện trên mặt trăng nơi chị Hằng ở, theo truyền thuyết.",
+    "examples": [
+     {
+      "en": "The Moon Lady lives in the moon palace.",
+      "vi": "Chị Hằng sống ở cung trăng."
+     },
+     {
+      "en": "The kids dreamed of flying to the moon palace.",
+      "vi": "Bọn trẻ mơ được bay lên cung trăng."
+     },
+     {
+      "en": "The story says the moon palace is cold and lonely.",
+      "vi": "Chuyện kể rằng cung trăng lạnh lẽo và cô đơn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fly to the moon palace",
+    "vi": "bay lên cung trăng"
+   },
+   {
+    "en": "the legend of the moon palace",
+    "vi": "truyền thuyết cung trăng"
+   }
+  ],
+  "usage_notes": [
+   "Đây là khái niệm truyền thuyết, không phải thuật ngữ thiên văn."
+  ],
+  "related": [
+   "moon",
+   "palace",
+   "Moon Lady",
+   "moon rabbit"
+  ]
+ },
+ "magician": {
+  "ipa": {
+   "uk": "/məˈdʒɪʃn/",
+   "us": "/məˈdʒɪʃn/"
+  },
+  "syllables": "ma·gi·cian",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm hai: mơ-DZI-shần.",
+   "Đuôi “-cian” đọc /ʃn/, giống “-tion”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ảo thuật gia",
+    "definition": "Người biểu diễn các trò ảo thuật để mua vui.",
+    "examples": [
+     {
+      "en": "The magician pulled a rabbit out of his hat.",
+      "vi": "Ảo thuật gia lôi con thỏ ra từ chiếc mũ."
+     },
+     {
+      "en": "We hired a magician for my son's birthday party.",
+      "vi": "Chúng tôi thuê ảo thuật gia cho tiệc sinh nhật con trai."
+     },
+     {
+      "en": "A good magician never tells his secrets.",
+      "vi": "Ảo thuật gia giỏi không bao giờ tiết lộ bí mật."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phù thủy, pháp sư (trong truyện)",
+    "definition": "Người có phép thuật thật trong truyện cổ.",
+    "examples": [
+     {
+      "en": "The magician put the princess to sleep.",
+      "vi": "Lão phù thủy khiến công chúa chìm vào giấc ngủ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "magicians"
+   },
+   {
+    "label": "Danh từ",
+    "form": "magic"
+   },
+   {
+    "label": "Tính từ",
+    "form": "magical"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "magic trick",
+    "vi": "trò ảo thuật"
+   },
+   {
+    "en": "magic show",
+    "vi": "buổi biểu diễn ảo thuật"
+   },
+   {
+    "en": "perform a trick",
+    "vi": "biểu diễn trò ảo thuật"
+   }
+  ],
+  "usage_notes": [
+   "Ngày nay magician chủ yếu là ảo thuật gia trên sân khấu; phù thủy trong truyện thường dùng wizard."
+  ],
+  "confusables": [
+   {
+    "word": "wizard",
+    "note": "pháp sư, phù thủy trong truyện."
+   }
+  ],
+  "related": [
+   "magic",
+   "trick",
+   "wizard",
+   "show"
+  ]
+ },
+ "mermaid": {
+  "ipa": {
+   "uk": "/ˈmɜːmeɪd/",
+   "us": "/ˈmɜːrmeɪd/"
+  },
+  "syllables": "mer·maid",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /ɜː/ giống “ơ” kéo dài: MƠƠ-mâyd.",
+   "“maid” đọc /meɪd/, /d/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nàng tiên cá",
+    "definition": "Sinh vật trong truyện có thân trên là người phụ nữ, đuôi là cá.",
+    "examples": [
+     {
+      "en": "The Little Mermaid is a famous fairy tale.",
+      "vi": "Nàng tiên cá là truyện cổ tích nổi tiếng."
+     },
+     {
+      "en": "The mermaid sang beautifully under the sea.",
+      "vi": "Nàng tiên cá hát rất hay dưới biển."
+     },
+     {
+      "en": "My daughter wants a mermaid costume.",
+      "vi": "Con gái tôi muốn một bộ đồ tiên cá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mermaids"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "The Little Mermaid",
+    "vi": "Nàng tiên cá"
+   },
+   {
+    "en": "mermaid tail",
+    "vi": "đuôi tiên cá"
+   },
+   {
+    "en": "mermaid costume",
+    "vi": "trang phục tiên cá"
+   }
+  ],
+  "usage_notes": [
+   "Người cá nam gọi là merman."
+  ],
+  "related": [
+   "fairy tale",
+   "sea",
+   "fairy",
+   "sea monster"
+  ]
+ },
+ "monster": {
+  "ipa": {
+   "uk": "/ˈmɒnstə/",
+   "us": "/ˈmɑːnstər/"
+  },
+  "syllables": "mon·ster",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: MON-stơ.",
+   "Cụm /nst/ đọc liền, không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quái vật",
+    "definition": "Sinh vật to lớn, xấu xí, đáng sợ trong truyện hoặc phim.",
+    "examples": [
+     {
+      "en": "My son thinks there's a monster under his bed.",
+      "vi": "Con trai tôi nghĩ dưới gầm giường có quái vật."
+     },
+     {
+      "en": "The monster had three heads.",
+      "vi": "Con quái vật có ba cái đầu."
+     },
+     {
+      "en": "We watched a monster movie last night.",
+      "vi": "Tối qua chúng tôi xem một bộ phim quái vật."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kẻ tàn ác; đứa trẻ quậy (đùa)",
+    "definition": "Người rất độc ác; hoặc (đùa) đứa trẻ nghịch ngợm.",
+    "examples": [
+     {
+      "en": "Only a monster could hurt a child.",
+      "vi": "Chỉ có kẻ ác mới làm hại trẻ con."
+     },
+     {
+      "en": "Come here, you little monster!",
+      "vi": "Lại đây nào, đồ quỷ nhỏ!"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "khổng lồ (thân mật)",
+    "definition": "Cực lớn.",
+    "examples": [
+     {
+      "en": "We ate a monster burger.",
+      "vi": "Chúng tôi ăn một chiếc burger khổng lồ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "monsters"
+   },
+   {
+    "label": "Tính từ",
+    "form": "monstrous"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a scary monster",
+    "vi": "quái vật đáng sợ"
+   },
+   {
+    "en": "monster movie",
+    "vi": "phim quái vật"
+   },
+   {
+    "en": "sea monster",
+    "vi": "thủy quái"
+   },
+   {
+    "en": "little monster",
+    "vi": "đứa trẻ quậy"
+   }
+  ],
+  "usage_notes": [
+   "Gọi trẻ con là little monster mang tính trêu đùa, trìu mến."
+  ],
+  "related": [
+   "ghost",
+   "dragon",
+   "giant",
+   "sea monster"
+  ]
+ },
+ "magic": {
+  "ipa": {
+   "uk": "/ˈmædʒɪk/",
+   "us": "/ˈmædʒɪk/"
+  },
+  "syllables": "ma·gic",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: MA-gic; “a” là /æ/ mở rộng miệng.",
+   "“g” đọc /dʒ/: “MÉ-dzích”, không đọc “ma-gích”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phép thuật, ma thuật",
+    "definition": "Sức mạnh siêu nhiên làm những điều không thể xảy ra.",
+    "examples": [
+     {
+      "en": "The witch used magic to turn him into a frog.",
+      "vi": "Mụ phù thủy dùng phép thuật biến anh ta thành ếch."
+     },
+     {
+      "en": "Do you believe in magic?",
+      "vi": "Bạn có tin vào phép thuật không?"
+     },
+     {
+      "en": "Harry Potter goes to a school of magic.",
+      "vi": "Harry Potter học ở một trường phép thuật."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ảo thuật",
+    "definition": "Trò biểu diễn khéo tay làm người xem tưởng điều lạ có thật.",
+    "examples": [
+     {
+      "en": "The clown did some magic at the party.",
+      "vi": "Chú hề làm vài trò ảo thuật ở bữa tiệc."
+     },
+     {
+      "en": "My uncle can do card magic.",
+      "vi": "Chú tôi biết làm ảo thuật với bài."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thần kỳ, có phép màu",
+    "definition": "Có phép thuật hoặc đem lại kết quả tuyệt vời như có phép.",
+    "examples": [
+     {
+      "en": "Please is a magic word.",
+      "vi": "“Làm ơn” là một từ thần kỳ."
+     },
+     {
+      "en": "There's no magic pill for losing weight.",
+      "vi": "Không có viên thuốc thần nào giúp giảm cân cả."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "magical",
+    "ipa": "/ˈmædʒɪkl/"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "magician",
+    "ipa": "/məˈdʒɪʃn/"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "magically"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "magic trick",
+    "vi": "trò ảo thuật",
+    "example": "He showed us a magic trick."
+   },
+   {
+    "en": "black magic",
+    "vi": "tà thuật, bùa ngải"
+   },
+   {
+    "en": "like magic",
+    "vi": "như có phép màu",
+    "example": "The pain disappeared like magic."
+   },
+   {
+    "en": "magic show",
+    "vi": "buổi biểu diễn ảo thuật"
+   },
+   {
+    "en": "work magic",
+    "vi": "tạo hiệu quả kỳ diệu",
+    "example": "A little rest can work magic."
+   }
+  ],
+  "usage_notes": [
+   "“magic” là danh từ không đếm được: không nói “a magic”; nói “a magic trick”.",
+   "“magic” (tính từ) đứng trước danh từ: magic wand; “magical” nghĩa là huyền ảo, tuyệt đẹp: a magical evening."
+  ],
+  "confusables": [
+   {
+    "word": "magical",
+    "note": "huyền diệu, kỳ ảo (miêu tả cảm giác)."
+   },
+   {
+    "word": "magician",
+    "note": "ảo thuật gia, pháp sư."
+   }
+  ],
+  "synonyms": [
+   "sorcery",
+   "witchcraft"
+  ],
+  "related": [
+   "wizard",
+   "witch",
+   "spell",
+   "magic-wand",
+   "magician"
+  ]
+ },
+ "magic-wand": {
+  "ipa": {
+   "uk": "/ˌmædʒɪk ˈwɒnd/",
+   "us": "/ˌmædʒɪk ˈwɑːnd/"
+  },
+  "syllables": "ma·gic wand",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“wand” đọc /wɒnd/ (Anh) hoặc /wɑːnd/ (Mỹ), không đọc “oen”.",
+   "Giữ âm /d/ cuối của “wand”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đũa thần, đũa phép",
+    "definition": "Chiếc gậy nhỏ mà phù thủy hoặc bà tiên dùng để làm phép.",
+    "examples": [
+     {
+      "en": "The fairy waved her magic wand.",
+      "vi": "Bà tiên vẫy cây đũa thần."
+     },
+     {
+      "en": "With one touch of the magic wand, the pumpkin became a coach.",
+      "vi": "Chỉ một cái chạm đũa thần, quả bí ngô biến thành cỗ xe."
+     },
+     {
+      "en": "There is no magic wand to fix traffic jams.",
+      "vi": "Không có cây đũa thần nào giải quyết được nạn kẹt xe."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "magic wands"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wave a magic wand",
+    "vi": "vẫy đũa thần",
+    "example": "I can't just wave a magic wand and fix everything."
+   },
+   {
+    "en": "a touch of the wand",
+    "vi": "một cái chạm đũa thần"
+   }
+  ],
+  "usage_notes": [
+   "Hay dùng nghĩa bóng: “There's no magic wand” = không có giải pháp thần kỳ nào.",
+   "Thường gọi ngắn là “wand”."
+  ],
+  "synonyms": [
+   "wand"
+  ],
+  "related": [
+   "magic",
+   "fairy",
+   "witch",
+   "wizard",
+   "spell"
+  ]
+ },
+ "magic-lamp": {
+  "ipa": {
+   "uk": "/ˌmædʒɪk ˈlæmp/",
+   "us": "/ˌmædʒɪk ˈlæmp/"
+  },
+  "syllables": "ma·gic lamp",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“lamp” đọc /læmp/ với /æ/ mở rộng miệng và /mp/ cuối khép môi.",
+   "Nhấn vào “LAMP”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây đèn thần",
+    "definition": "Cây đèn có thần đèn sống bên trong, trong truyện Aladdin.",
+    "examples": [
+     {
+      "en": "Aladdin rubbed the magic lamp.",
+      "vi": "Aladdin xoa cây đèn thần."
+     },
+     {
+      "en": "A genie lived inside the magic lamp.",
+      "vi": "Một vị thần sống bên trong cây đèn thần."
+     },
+     {
+      "en": "The evil wizard wanted the magic lamp for himself.",
+      "vi": "Lão phù thủy độc ác muốn chiếm cây đèn thần."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "magic lamps"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rub the lamp",
+    "vi": "xoa cây đèn"
+   },
+   {
+    "en": "genie of the lamp",
+    "vi": "thần đèn"
+   },
+   {
+    "en": "Aladdin and the magic lamp",
+    "vi": "Aladdin và cây đèn thần"
+   }
+  ],
+  "usage_notes": [
+   "Truyện tiếng Việt “Aladdin và cây đèn thần” trong tiếng Anh là “Aladdin and the Magic Lamp”."
+  ],
+  "related": [
+   "genie",
+   "wish",
+   "magic",
+   "magic-carpet"
+  ]
+ },
+ "magic-carpet": {
+  "ipa": {
+   "uk": "/ˌmædʒɪk ˈkɑːpɪt/",
+   "us": "/ˌmædʒɪk ˈkɑːrpɪt/"
+  },
+  "syllables": "ma·gic car·pet",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“carpet” nhấn âm đầu: CAR-pit; âm cuối /pɪt/ nhẹ.",
+   "Giọng Mỹ có /r/: /ˈkɑːrpɪt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thảm bay",
+    "definition": "Tấm thảm có phép thuật bay được, chở người đi khắp nơi.",
+    "examples": [
+     {
+      "en": "Aladdin flew over the city on a magic carpet.",
+      "vi": "Aladdin bay qua thành phố trên tấm thảm bay."
+     },
+     {
+      "en": "I wish I had a magic carpet to avoid traffic.",
+      "vi": "Ước gì tôi có thảm bay để khỏi kẹt xe."
+     },
+     {
+      "en": "The magic carpet took them to a faraway land.",
+      "vi": "Thảm bay đưa họ đến một vùng đất xa xôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "magic carpets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ride a magic carpet",
+    "vi": "cưỡi thảm bay"
+   },
+   {
+    "en": "magic carpet ride",
+    "vi": "chuyến bay trên thảm thần"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Việt gọi “thảm bay”; tiếng Anh nhất định có “magic”, không nói “flying carpet” thì vẫn hiểu nhưng ít dùng hơn."
+  ],
+  "synonyms": [
+   "flying carpet"
+  ],
+  "related": [
+   "magic-lamp",
+   "genie",
+   "magic",
+   "fly"
+  ]
+ },
+ "magic-mirror": {
+  "ipa": {
+   "uk": "/ˌmædʒɪk ˈmɪrə(r)/",
+   "us": "/ˌmædʒɪk ˈmɪrər/"
+  },
+  "syllables": "ma·gic mir·ror",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“mirror” đọc /ˈmɪrə/ “MI-rơ”, nhấn âm đầu; không đọc “mi-rô”.",
+   "Giọng Mỹ có /r/ cuối: /ˈmɪrər/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gương thần",
+    "definition": "Chiếc gương có phép thuật biết nói hoặc cho thấy những điều bí mật.",
+    "examples": [
+     {
+      "en": "Mirror, mirror on the wall, who is the fairest of them all?",
+      "vi": "Gương kia ngự ở trên tường, ai xinh đẹp nhất?"
+     },
+     {
+      "en": "The queen asked her magic mirror every day.",
+      "vi": "Ngày nào hoàng hậu cũng hỏi gương thần."
+     },
+     {
+      "en": "The magic mirror always told the truth.",
+      "vi": "Gương thần luôn nói sự thật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "magic mirrors"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ask the magic mirror",
+    "vi": "hỏi gương thần"
+   },
+   {
+    "en": "look into the mirror",
+    "vi": "nhìn vào gương"
+   }
+  ],
+  "usage_notes": [
+   "Gương thần nổi tiếng nhất là trong truyện “Snow White” (Bạch Tuyết)."
+  ],
+  "related": [
+   "mirror",
+   "queen",
+   "snow white",
+   "magic",
+   "poisoned-apple"
+  ]
+ },
+ "magic-ring": {
+  "ipa": {
+   "uk": "/ˌmædʒɪk ˈrɪŋ/",
+   "us": "/ˌmædʒɪk ˈrɪŋ/"
+  },
+  "syllables": "ma·gic ring",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“ring” kết thúc bằng /ŋ/ như “ng” tiếng Việt; không thêm /g/ bật ra.",
+   "Âm /r/ đầu cong lưỡi, không rung như “r” tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhẫn thần",
+    "definition": "Chiếc nhẫn có phép thuật, ví dụ giúp người đeo tàng hình hay biến hóa.",
+    "examples": [
+     {
+      "en": "The magic ring made him invisible.",
+      "vi": "Chiếc nhẫn thần khiến anh ta tàng hình."
+     },
+     {
+      "en": "She turned the magic ring three times and made a wish.",
+      "vi": "Cô ấy xoay nhẫn thần ba vòng rồi ước."
+     },
+     {
+      "en": "The dragon king gave him a magic ring.",
+      "vi": "Long vương tặng chàng một chiếc nhẫn thần."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "magic rings"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear a magic ring",
+    "vi": "đeo nhẫn thần"
+   },
+   {
+    "en": "the power of the ring",
+    "vi": "sức mạnh của chiếc nhẫn"
+   }
+  ],
+  "usage_notes": [
+   "Trong truyện Việt Nam, chiếc nhẫn của Long Vương thường dịch là “magic ring”."
+  ],
+  "related": [
+   "ring",
+   "magic",
+   "invisible",
+   "jewel"
+  ]
+ },
+ "magic-bean": {
+  "ipa": {
+   "uk": "/ˌmædʒɪk ˈbiːn/",
+   "us": "/ˌmædʒɪk ˈbiːn/"
+  },
+  "syllables": "ma·gic bean",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“bean” có /iː/ dài: “biin”; đừng đọc ngắn thành “bin” (thùng rác).",
+   "Nhấn vào “BEAN”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt đậu thần",
+    "definition": "Hạt đậu có phép thuật, mọc thành cây đậu khổng lồ trong truyện Jack và cây đậu thần.",
+    "examples": [
+     {
+      "en": "Jack sold the cow for some magic beans.",
+      "vi": "Jack đổi con bò lấy mấy hạt đậu thần."
+     },
+     {
+      "en": "His mother threw the magic beans out of the window.",
+      "vi": "Mẹ cậu ném mấy hạt đậu thần ra ngoài cửa sổ."
+     },
+     {
+      "en": "The magic beans grew into a giant beanstalk overnight.",
+      "vi": "Chỉ một đêm, hạt đậu thần mọc thành cây đậu khổng lồ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "magic beans"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "plant the magic beans",
+    "vi": "trồng hạt đậu thần"
+   },
+   {
+    "en": "a handful of magic beans",
+    "vi": "một nắm đậu thần"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng ở số nhiều “magic beans”; nghĩa bóng chỉ lời hứa hão, món hàng vô giá trị."
+  ],
+  "related": [
+   "beanstalk",
+   "bean",
+   "giant",
+   "golden-egg"
+  ]
+ },
+ "moral": {
+  "ipa": {
+   "uk": "/ˈmɒrəl/",
+   "us": "/ˈmɔːrəl/"
+  },
+  "syllables": "mor·al",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: MO-ral; giọng Mỹ /ˈmɔːrəl/.",
+   "Đừng nhầm với “morale” /məˈrɑːl/ nhấn âm sau."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bài học (rút ra từ câu chuyện)",
+    "definition": "Bài học về cách cư xử đúng mà câu chuyện muốn truyền đạt.",
+    "pattern": "the moral of the story is...",
+    "examples": [
+     {
+      "en": "The moral of the story is: don't be greedy.",
+      "vi": "Bài học của câu chuyện là: đừng tham lam."
+     },
+     {
+      "en": "Every fable has a moral.",
+      "vi": "Truyện ngụ ngôn nào cũng có bài học."
+     },
+     {
+      "en": "What's the moral of Tam Cam?",
+      "vi": "Truyện Tấm Cám dạy ta điều gì?"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thuộc về đạo đức",
+    "definition": "Liên quan đến đúng sai, tốt xấu trong cách sống.",
+    "examples": [
+     {
+      "en": "Teachers should be moral examples for students.",
+      "vi": "Thầy cô nên là tấm gương đạo đức cho học sinh."
+     },
+     {
+      "en": "It's a moral question, not a legal one.",
+      "vi": "Đó là vấn đề đạo đức, không phải pháp lý."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đạo đức, phẩm hạnh (morals)",
+    "definition": "Những nguyên tắc về đúng sai của một người (dùng số nhiều).",
+    "examples": [
+     {
+      "en": "He is a man of good morals.",
+      "vi": "Ông ấy là người có đạo đức tốt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "morals"
+   },
+   {
+    "label": "Danh từ",
+    "form": "morality",
+    "ipa": "/məˈræləti/"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "morally"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the moral of the story",
+    "vi": "bài học của câu chuyện"
+   },
+   {
+    "en": "moral support",
+    "vi": "sự động viên tinh thần",
+    "example": "My friends came for moral support."
+   },
+   {
+    "en": "moral values",
+    "vi": "giá trị đạo đức"
+   },
+   {
+    "en": "moral duty",
+    "vi": "bổn phận đạo đức"
+   },
+   {
+    "en": "moral education",
+    "vi": "giáo dục đạo đức"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa danh từ “bài học” thường đi với “the moral of the story/fable”.",
+   "Tính từ “moral” rất thông dụng: moral support, moral values."
+  ],
+  "confusables": [
+   {
+    "word": "morale",
+    "note": "tinh thần, sĩ khí; đọc /məˈrɑːl/."
+   },
+   {
+    "word": "mortal",
+    "note": "phải chết, người trần."
+   }
+  ],
+  "synonyms": [
+   "lesson",
+   "ethical"
+  ],
+  "antonyms": [
+   "immoral"
+  ],
+  "related": [
+   "lesson",
+   "fable",
+   "ethics",
+   "fairy-tale"
+  ]
+ },
+ "mc": {
+  "ipa": {
+   "uk": "/ˌem ˈsiː/",
+   "us": "/ˌem ˈsiː/"
+  },
+  "syllables": "M·C",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “em – xi” /ˌem ˈsiː/.",
+   "Không đọc “em – xê”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "người dẫn chương trình (MC)",
+    "definition": "Viết tắt của master of ceremonies: người dẫn dắt sự kiện, lễ cưới, chương trình.",
+    "examples": [
+     {
+      "en": "My cousin was the MC at our wedding.",
+      "vi": "Anh họ tôi làm MC đám cưới của chúng tôi."
+     },
+     {
+      "en": "The MC introduced the next singer.",
+      "vi": "MC giới thiệu ca sĩ tiếp theo."
+     },
+     {
+      "en": "She works as an MC for TV shows.",
+      "vi": "Cô ấy làm MC cho các chương trình truyền hình."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "dẫn chương trình",
+    "definition": "Làm người dẫn cho một sự kiện (khẩu ngữ, viết MC hoặc emcee).",
+    "examples": [
+     {
+      "en": "Who will MC the year-end party?",
+      "vi": "Ai sẽ dẫn chương trình tiệc tất niên?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "master of ceremonies"
+   },
+   {
+    "label": "Cách viết khác",
+    "form": "emcee"
+   },
+   {
+    "label": "Quá khứ (động từ)",
+    "form": "MCed / emceed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wedding MC",
+    "vi": "MC đám cưới"
+   },
+   {
+    "en": "event MC",
+    "vi": "MC sự kiện"
+   },
+   {
+    "en": "act as MC",
+    "vi": "làm MC"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an MC” vì M đọc /em/.",
+   "MC trên truyền hình thường gọi là “host” hoặc “presenter”; trong nhạc rap, MC là người rap."
+  ],
+  "synonyms": [
+   "host",
+   "presenter",
+   "emcee"
+  ],
+  "related": [
+   "host",
+   "event",
+   "wedding",
+   "show"
+  ]
+ },
+ "mba": {
+  "ipa": {
+   "uk": "/ˌem ˌbiː ˈeɪ/",
+   "us": "/ˌem ˌbiː ˈeɪ/"
+  },
+  "syllables": "M·B·A",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “em – bi – ây” /ˌem biː ˈeɪ/.",
+   "Viết “an MBA” vì M đọc /em/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "thạc sĩ quản trị kinh doanh (MBA)",
+    "definition": "Viết tắt của Master of Business Administration: bằng thạc sĩ về quản lý doanh nghiệp.",
+    "examples": [
+     {
+      "en": "She is doing an MBA in Singapore.",
+      "vi": "Cô ấy đang học MBA ở Singapore."
+     },
+     {
+      "en": "He got his MBA after five years of work.",
+      "vi": "Anh ấy lấy bằng MBA sau năm năm đi làm."
+     },
+     {
+      "en": "An MBA can help you become a manager.",
+      "vi": "Bằng MBA có thể giúp bạn trở thành quản lý."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Master of Business Administration"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "MBAs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do an MBA",
+    "vi": "học MBA"
+   },
+   {
+    "en": "MBA degree",
+    "vi": "bằng MBA"
+   },
+   {
+    "en": "MBA program",
+    "vi": "chương trình MBA"
+   },
+   {
+    "en": "MBA student",
+    "vi": "học viên MBA"
+   }
+  ],
+  "usage_notes": [
+   "Nói “do/study an MBA” hoặc “get an MBA”.",
+   "Thạc sĩ nói chung là “master's degree”."
+  ],
+  "related": [
+   "master",
+   "degree",
+   "business",
+   "university",
+   "manager"
+  ]
+ },
+ "monochord": {
+  "ipa": {
+   "uk": "/ˈmɒnəkɔːd/",
+   "us": "/ˈmɑːnəkɔːrd/"
+  },
+  "syllables": "mon·o·chord",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: MON-o-chord; “ch” đọc /k/.",
+   "Không đọc “mô-nô-chót”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đàn bầu, đàn độc huyền",
+    "definition": "Nhạc cụ một dây truyền thống của Việt Nam, có cần đàn uốn để đổi cao độ.",
+    "examples": [
+     {
+      "en": "The monochord has only one string.",
+      "vi": "Đàn bầu chỉ có một dây."
+     },
+     {
+      "en": "She played a folk song on the monochord.",
+      "vi": "Cô ấy chơi một bài dân ca bằng đàn bầu."
+     },
+     {
+      "en": "The sound of the monochord is soft and sad.",
+      "vi": "Tiếng đàn bầu nhẹ nhàng và buồn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "monochords"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play the monochord",
+    "vi": "chơi đàn bầu"
+   },
+   {
+    "en": "dan bau",
+    "vi": "đàn bầu (tên gọi tiếng Việt)"
+   },
+   {
+    "en": "one-stringed instrument",
+    "vi": "nhạc cụ một dây"
+   }
+  ],
+  "usage_notes": [
+   "“monochord” là tên chung cho nhạc cụ một dây; nói về đàn bầu nên thêm “Vietnamese” hoặc dùng tên “dan bau”.",
+   "Tiền tố “mono-” nghĩa là một."
+  ],
+  "synonyms": [
+   "dan bau"
+  ],
+  "related": [
+   "bamboo-flute",
+   "folk-song",
+   "instrument",
+   "string"
+  ]
+ },
+ "my-son-sanctuary": {
+  "ipa": {
+   "uk": "/ˌmiː ˈsɒn ˈsæŋktʃuəri/"
+  },
+  "syllables": "My Son sanc·tu·ar·y",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“My Son” người nước ngoài thường đọc gần “mi sơn”; IPA chỉ là ước lượng, bạn cứ đọc “Mỹ Sơn” như tiếng Việt.",
+   "“sanctuary” /ˈsæŋktʃuəri/ nhấn âm đầu SANC; giọng Mỹ đọc /ˈsæŋktʃueri/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thánh địa Mỹ Sơn",
+    "definition": "Quần thể đền tháp Chăm Pa cổ ở Quảng Nam, Di sản Văn hóa Thế giới từ năm 1999.",
+    "examples": [
+     {
+      "en": "My Son Sanctuary is about 40 kilometres from Hoi An.",
+      "vi": "Thánh địa Mỹ Sơn cách Hội An khoảng 40 cây số."
+     },
+     {
+      "en": "The Cham people built the towers at My Son Sanctuary.",
+      "vi": "Người Chăm đã xây các tháp ở thánh địa Mỹ Sơn."
+     },
+     {
+      "en": "We visited My Son Sanctuary early to avoid the heat.",
+      "vi": "Chúng tôi đi Mỹ Sơn từ sớm để tránh nắng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Cham towers",
+    "vi": "tháp Chăm",
+    "example": "The Cham towers are made of red brick."
+   },
+   {
+    "en": "World Heritage Site",
+    "vi": "Di sản Thế giới"
+   },
+   {
+    "en": "Hindu temple",
+    "vi": "đền Ấn Độ giáo"
+   }
+  ],
+  "usage_notes": [
+   "Tên riêng nên viết hoa cả cụm; thường không dùng “the”. Có thể nói ngắn “My Son”.",
+   "“Sanctuary” ở đây là thánh địa; nghĩa thường gặp khác là khu bảo tồn (bird sanctuary)."
+  ],
+  "related": [
+   "sanctuary",
+   "temple",
+   "tower",
+   "heritage",
+   "hoi-an-ancient-town"
+  ]
+ },
+ "mekong-delta": {
+  "ipa": {
+   "uk": "/ˌmiːkɒŋ ˈdeltə/"
+  },
+  "syllables": "Me·kong Del·ta",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“Mekong” người Anh hay đọc /ˌmiːˈkɒŋ/, người Mỹ hay đọc /ˌmeɪˈkɔːŋ/; bạn có thể đọc “Mê Kông” gần như tiếng Việt.",
+   "“delta” /ˈdeltə/: nhấn DEL, âm /t/ rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồng bằng sông Cửu Long, miền Tây",
+    "definition": "Vùng châu thổ nơi sông Mê Kông đổ ra biển ở miền Nam Việt Nam.",
+    "examples": [
+     {
+      "en": "The Mekong Delta is called the rice bowl of Vietnam.",
+      "vi": "Đồng bằng sông Cửu Long được gọi là vựa lúa của Việt Nam."
+     },
+     {
+      "en": "We visited a floating market in the Mekong Delta.",
+      "vi": "Chúng tôi tham quan chợ nổi ở miền Tây."
+     },
+     {
+      "en": "Life in the Mekong Delta follows the rivers.",
+      "vi": "Cuộc sống ở miền Tây gắn với sông nước."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "floating market",
+    "vi": "chợ nổi",
+    "example": "Cai Rang is a famous floating market."
+   },
+   {
+    "en": "in the Mekong Delta",
+    "vi": "ở đồng bằng sông Cửu Long"
+   },
+   {
+    "en": "rice bowl",
+    "vi": "vựa lúa"
+   },
+   {
+    "en": "Mekong River",
+    "vi": "sông Mê Kông"
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng “the”: the Mekong Delta, the Mekong River.",
+   "“Miền Tây” khi nói với người nước ngoài thường dịch là “the Mekong Delta”, không dịch “the West”."
+  ],
+  "related": [
+   "delta",
+   "river",
+   "floating market",
+   "rice",
+   "don-ca-tai-tu"
+  ]
+ },
+ "mentor": {
+  "ipa": {
+   "uk": "/ˈmentɔː/",
+   "us": "/ˈmentɔːr/"
+  },
+  "syllables": "men·tor",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: MEN-tor. Âm cuối /ɔː/ là “o” dài, giọng Mỹ có thêm /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người hướng dẫn, người kèm cặp",
+    "definition": "Người có kinh nghiệm hướng dẫn, chỉ bảo người ít kinh nghiệm hơn trong học tập hoặc công việc.",
+    "examples": [
+     {
+      "en": "Every new employee gets a mentor for three months.",
+      "vi": "Mỗi nhân viên mới có một người kèm cặp trong ba tháng."
+     },
+     {
+      "en": "My first boss was also my mentor.",
+      "vi": "Sếp đầu tiên cũng là người dẫn dắt tôi."
+     },
+     {
+      "en": "A good mentor helps you avoid mistakes.",
+      "vi": "Một người hướng dẫn giỏi giúp bạn tránh sai lầm."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "hướng dẫn, kèm cặp",
+    "definition": "Giúp đỡ và chỉ bảo ai đó trong thời gian dài.",
+    "examples": [
+     {
+      "en": "She mentors young teachers at her school.",
+      "vi": "Cô ấy kèm cặp các giáo viên trẻ ở trường."
+     },
+     {
+      "en": "He was mentored by a famous chef.",
+      "vi": "Anh ấy được một đầu bếp nổi tiếng dìu dắt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mentors"
+   },
+   {
+    "label": "V-ing",
+    "form": "mentoring"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "mentored"
+   },
+   {
+    "label": "Danh từ (người được kèm)",
+    "form": "mentee",
+    "ipa": "/menˈtiː/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "act as a mentor",
+    "vi": "đóng vai trò người hướng dẫn"
+   },
+   {
+    "en": "mentoring programme",
+    "vi": "chương trình kèm cặp",
+    "example": "The company has a mentoring programme for new staff."
+   },
+   {
+    "en": "find a mentor",
+    "vi": "tìm người dẫn dắt"
+   },
+   {
+    "en": "mentor and mentee",
+    "vi": "người hướng dẫn và người được hướng dẫn"
+   }
+  ],
+  "usage_notes": [
+   "“Mentor” thường là quan hệ lâu dài, mang tính dẫn dắt sự nghiệp; “tutor” là gia sư dạy kiến thức cụ thể.",
+   "Danh từ chỉ việc kèm cặp là “mentoring” (không đếm được)."
+  ],
+  "confusables": [
+   {
+    "word": "tutor",
+    "note": "gia sư, người dạy kèm môn học."
+   },
+   {
+    "word": "monitor",
+    "note": "lớp trưởng; màn hình; theo dõi."
+   }
+  ],
+  "synonyms": [
+   "adviser",
+   "guide",
+   "coach"
+  ],
+  "related": [
+   "mentee",
+   "coach",
+   "trainee",
+   "training",
+   "team-leader"
+  ]
+ },
+ "meeting-room": {
+  "ipa": {
+   "uk": "/ˈmiːtɪŋ ruːm/",
+   "us": "/ˈmiːtɪŋ ruːm/"
+  },
+  "syllables": "meet·ing room",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn vào MEET: MEET-ing room. Âm /iː/ dài.",
+   "“room” /ruːm/ có “u” dài, ngậm môi ở /m/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng họp",
+    "definition": "Phòng trong công ty dùng để họp hoặc tiếp khách.",
+    "examples": [
+     {
+      "en": "The meeting is in meeting room 3 on the fifth floor.",
+      "vi": "Cuộc họp ở phòng họp số 3 tầng năm."
+     },
+     {
+      "en": "Can you book a meeting room for tomorrow morning?",
+      "vi": "Bạn đặt giúp phòng họp cho sáng mai được không?"
+     },
+     {
+      "en": "The meeting room has a big screen and a projector.",
+      "vi": "Phòng họp có màn hình lớn và máy chiếu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "meeting rooms"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "book a meeting room",
+    "vi": "đặt phòng họp"
+   },
+   {
+    "en": "in the meeting room",
+    "vi": "trong phòng họp"
+   },
+   {
+    "en": "the meeting room is free",
+    "vi": "phòng họp đang trống",
+    "example": "Is the meeting room free at 2 p.m.?"
+   },
+   {
+    "en": "conference room",
+    "vi": "phòng hội nghị"
+   }
+  ],
+  "usage_notes": [
+   "“Conference room” thường dùng cho phòng họp lớn hơn; “boardroom” là phòng họp hội đồng quản trị.",
+   "Dùng “book” hoặc “reserve” khi đặt phòng."
+  ],
+  "synonyms": [
+   "conference room"
+  ],
+  "related": [
+   "meeting",
+   "agenda",
+   "projector",
+   "boardroom",
+   "office"
+  ]
+ },
+ "maternity-leave": {
+  "ipa": {
+   "uk": "/məˈtɜːnəti liːv/",
+   "us": "/məˈtɜːrnət̬i liːv/"
+  },
+  "syllables": "ma·ter·ni·ty leave",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: ma-TER-ni-ty. Âm /ɜː/ là “ơ” dài.",
+   "Âm đầu /mə/ đọc rất nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghỉ thai sản",
+    "definition": "Thời gian người mẹ được nghỉ làm trước và sau khi sinh con.",
+    "examples": [
+     {
+      "en": "In Vietnam, maternity leave is six months.",
+      "vi": "Ở Việt Nam, nghỉ thai sản là sáu tháng."
+     },
+     {
+      "en": "My manager is on maternity leave until June.",
+      "vi": "Quản lý của tôi nghỉ thai sản đến tháng Sáu."
+     },
+     {
+      "en": "She returned to work after maternity leave.",
+      "vi": "Cô ấy đi làm lại sau kỳ nghỉ thai sản."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on maternity leave",
+    "vi": "đang nghỉ thai sản"
+   },
+   {
+    "en": "go on maternity leave",
+    "vi": "bắt đầu nghỉ thai sản"
+   },
+   {
+    "en": "paid maternity leave",
+    "vi": "nghỉ thai sản có lương"
+   },
+   {
+    "en": "paternity leave",
+    "vi": "nghỉ chăm vợ sinh (cho bố)"
+   }
+  ],
+  "usage_notes": [
+   "Nghỉ của người bố gọi là “paternity leave”; gọi chung cho cả hai là “parental leave”.",
+   "Không đếm được, dùng với “on”: be on maternity leave."
+  ],
+  "related": [
+   "leave",
+   "paternity leave",
+   "sick-leave",
+   "annual-leave",
+   "baby"
+  ]
  }
 }

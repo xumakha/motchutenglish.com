@@ -19991,5 +19991,1658 @@
    "total",
    "divide"
   ]
+ },
+ "acute-angle": {
+  "ipa": {
+   "uk": "/əˌkjuːt ˈæŋɡl/",
+   "us": "/əˌkjuːt ˈæŋɡl/"
+  },
+  "syllables": "a·cute an·gle",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Acute\" nhấn âm thứ hai: a-CUTE /əˈkjuːt/, giống \"a cute\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "góc nhọn",
+    "definition": "Góc nhỏ hơn 90 độ.",
+    "examples": [
+     {
+      "en": "An acute angle is less than 90 degrees.",
+      "vi": "Góc nhọn nhỏ hơn 90 độ."
+     },
+     {
+      "en": "Draw an acute angle of 45 degrees.",
+      "vi": "Vẽ một góc nhọn 45 độ."
+     },
+     {
+      "en": "All three angles in this triangle are acute angles.",
+      "vi": "Cả ba góc của tam giác này đều là góc nhọn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "acute angles"
+   }
+  ],
+  "usage_notes": [
+   "\"Acute\" còn nghĩa là cấp tính (bệnh) hoặc sâu sắc, nhạy bén."
+  ],
+  "antonyms": [
+   "obtuse-angle"
+  ],
+  "related": [
+   "right-angle",
+   "straight-angle",
+   "angle",
+   "degree"
+  ]
+ },
+ "arc": {
+  "ipa": {
+   "uk": "/ɑːk/",
+   "us": "/ɑːrk/"
+  },
+  "syllables": "arc",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc giống \"ark\" (con thuyền): /ɑːk/; giọng Mỹ có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cung tròn",
+    "definition": "Một phần của đường tròn.",
+    "examples": [
+     {
+      "en": "Draw an arc with your compass.",
+      "vi": "Dùng com-pa vẽ một cung tròn."
+     },
+     {
+      "en": "The arc is part of the circle.",
+      "vi": "Cung tròn là một phần của đường tròn."
+     },
+     {
+      "en": "Measure the length of the arc.",
+      "vi": "Đo độ dài cung tròn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đường cong, hình vòng cung",
+    "definition": "Đường cong giống một phần của vòng tròn.",
+    "examples": [
+     {
+      "en": "The ball flew through the air in an arc.",
+      "vi": "Quả bóng bay vòng cung trong không trung."
+     },
+     {
+      "en": "A rainbow forms an arc across the sky.",
+      "vi": "Cầu vồng tạo thành vòng cung trên bầu trời."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "arcs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in an arc",
+    "vi": "theo hình vòng cung",
+    "example": "The chairs were set in an arc."
+   }
+  ],
+  "usage_notes": [
+   "Không nhầm với \"arch\" (mái vòm, cổng vòm)."
+  ],
+  "confusables": [
+   {
+    "word": "arch",
+    "note": "vòm, cổng vòm."
+   },
+   {
+    "word": "ark",
+    "note": "con thuyền lớn (Noah's ark); phát âm giống \"arc\"."
+   }
+  ],
+  "synonyms": [
+   "curve"
+  ],
+  "related": [
+   "circle",
+   "radius",
+   "compass"
+  ]
+ },
+ "anticlockwise": {
+  "ipa": {
+   "uk": "/ˌæntiˈklɒkwaɪz/",
+   "us": "/ˌæntiˈklɑːkwaɪz/"
+  },
+  "syllables": "an·ti·clock·wise",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm chính ở \"clock\": an-ti-CLOCK-wise; \"anti\" đọc /ˈænti/."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "ngược chiều kim đồng hồ",
+    "definition": "Quay theo hướng ngược với kim đồng hồ.",
+    "examples": [
+     {
+      "en": "Turn the tap anticlockwise to open it.",
+      "vi": "Vặn vòi ngược chiều kim đồng hồ để mở."
+     },
+     {
+      "en": "Rotate the shape a quarter turn anticlockwise.",
+      "vi": "Xoay hình một phần tư vòng ngược chiều kim đồng hồ."
+     },
+     {
+      "en": "Runners go anticlockwise around the track.",
+      "vi": "Vận động viên chạy ngược chiều kim đồng hồ quanh đường đua."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "ngược chiều kim đồng hồ",
+    "definition": "Có hướng quay ngược kim đồng hồ.",
+    "examples": [
+     {
+      "en": "Draw an anticlockwise arrow.",
+      "vi": "Vẽ một mũi tên ngược chiều kim đồng hồ."
+     },
+     {
+      "en": "It was an anticlockwise turn.",
+      "vi": "Đó là một vòng quay ngược chiều kim đồng hồ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Cách nói Mỹ",
+    "form": "counterclockwise"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "turn anticlockwise",
+    "vi": "quay ngược chiều kim đồng hồ",
+    "example": "Turn the knob anticlockwise."
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh dùng \"anticlockwise\"; Anh – Mỹ dùng \"counterclockwise\"."
+  ],
+  "synonyms": [
+   "counterclockwise"
+  ],
+  "antonyms": [
+   "clockwise"
+  ],
+  "related": [
+   "rotate",
+   "quarter-turn",
+   "half-turn"
+  ]
+ },
+ "add-fractions": {
+  "ipa": {
+   "uk": "/ˌæd ˈfrækʃnz/",
+   "us": "/ˌæd ˈfrækʃnz/"
+  },
+  "syllables": "add frac·tions",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Add\" có /æ/ mở rộng miệng, kết thúc /d/ nối vào \"fractions\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "cộng phân số",
+    "definition": "Tính tổng của hai hay nhiều phân số.",
+    "examples": [
+     {
+      "en": "To add fractions, the denominators must be the same.",
+      "vi": "Để cộng phân số, mẫu số phải giống nhau."
+     },
+     {
+      "en": "Add fractions: 1/5 plus 2/5 equals 3/5.",
+      "vi": "Cộng phân số: 1/5 cộng 2/5 bằng 3/5."
+     },
+     {
+      "en": "Today we will learn to add fractions.",
+      "vi": "Hôm nay chúng ta học cộng phân số."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Khi cộng phân số cùng mẫu, chỉ cộng tử số, giữ nguyên mẫu số."
+  ],
+  "related": [
+   "subtract-fractions",
+   "multiply-fractions",
+   "common-denominator",
+   "add"
+  ]
+ },
+ "add": {
+  "ipa": {
+   "uk": "/æd/",
+   "us": "/æd/"
+  },
+  "syllables": "add",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /æd/ với miệng mở rộng; phát âm giống \"ad\" (quảng cáo)."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "cộng",
+    "definition": "Tính tổng của các số.",
+    "pattern": "add A to B / add A and B / add up + N",
+    "examples": [
+     {
+      "en": "Add 5 and 7.",
+      "vi": "Cộng 5 với 7."
+     },
+     {
+      "en": "If you add 3 to 9, you get 12.",
+      "vi": "Lấy 9 cộng 3 thì được 12."
+     },
+     {
+      "en": "Add up all the numbers in the list.",
+      "vi": "Cộng tất cả các số trong danh sách."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thêm vào",
+    "definition": "Cho thêm cái gì vào một thứ khác.",
+    "examples": [
+     {
+      "en": "Add a little salt to the soup.",
+      "vi": "Cho thêm chút muối vào canh."
+     },
+     {
+      "en": "Can I add your name to the list?",
+      "vi": "Mình thêm tên bạn vào danh sách nhé?"
+     },
+     {
+      "en": "Add some ice to the coffee.",
+      "vi": "Cho thêm ít đá vào cà phê."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nói thêm",
+    "definition": "Nói thêm một điều sau khi đã nói.",
+    "examples": [
+     {
+      "en": "\"And don't be late,\" she added.",
+      "vi": "\"Và đừng đến muộn,\" cô ấy nói thêm."
+     },
+     {
+      "en": "I have nothing to add.",
+      "vi": "Tôi không có gì để nói thêm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "added"
+   },
+   {
+    "label": "V-ing",
+    "form": "adding"
+   },
+   {
+    "label": "Danh từ",
+    "form": "addition",
+    "ipa": "/əˈdɪʃn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "add up",
+    "vi": "cộng lại; hợp lý",
+    "example": "His story doesn't add up."
+   },
+   {
+    "en": "add to",
+    "vi": "làm tăng thêm",
+    "example": "The rain added to our problems."
+   },
+   {
+    "en": "add salt",
+    "vi": "nêm muối",
+    "example": "Add salt to taste."
+   },
+   {
+    "en": "add a friend",
+    "vi": "thêm bạn (mạng xã hội)",
+    "example": "She added me as a friend on Facebook."
+   }
+  ],
+  "usage_notes": [
+   "\"Add up\" nghĩa bóng là \"hợp lý, khớp\": It doesn't add up (chuyện này không hợp lý)."
+  ],
+  "confusables": [
+   {
+    "word": "ad",
+    "note": "quảng cáo; phát âm giống \"add\"."
+   }
+  ],
+  "synonyms": [
+   "sum",
+   "plus"
+  ],
+  "antonyms": [
+   "subtract",
+   "remove"
+  ],
+  "related": [
+   "addition",
+   "plus",
+   "sum"
+  ]
+ },
+ "addition": {
+  "ipa": {
+   "uk": "/əˈdɪʃn/",
+   "us": "/əˈdɪʃn/"
+  },
+  "syllables": "ad·di·tion",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: ad-DI-tion; âm đầu đọc yếu /ə/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phép cộng",
+    "definition": "Phép tính tìm tổng của các số.",
+    "examples": [
+     {
+      "en": "We are learning addition and subtraction.",
+      "vi": "Chúng tôi đang học phép cộng và phép trừ."
+     },
+     {
+      "en": "Do these addition problems.",
+      "vi": "Làm các bài toán cộng này."
+     },
+     {
+      "en": "Addition is the first operation children learn.",
+      "vi": "Phép cộng là phép tính đầu tiên trẻ học."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự thêm vào; người/vật mới thêm",
+    "definition": "Việc thêm vào hoặc thứ được thêm vào.",
+    "examples": [
+     {
+      "en": "The new library is a great addition to the school.",
+      "vi": "Thư viện mới là sự bổ sung tuyệt vời cho trường."
+     },
+     {
+      "en": "They welcomed a new addition to the family.",
+      "vi": "Gia đình họ vừa có thêm thành viên mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "additions"
+   },
+   {
+    "label": "Tính từ",
+    "form": "additional",
+    "ipa": "/əˈdɪʃənl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in addition",
+    "vi": "ngoài ra",
+    "example": "In addition, there is a swimming pool."
+   },
+   {
+    "en": "in addition to",
+    "vi": "ngoài ... ra",
+    "example": "In addition to English, she speaks French."
+   },
+   {
+    "en": "addition sign",
+    "vi": "dấu cộng",
+    "example": "Draw an addition sign."
+   }
+  ],
+  "usage_notes": [
+   "\"In addition to\" theo sau bởi danh từ hoặc V-ing, không theo sau bởi động từ nguyên mẫu."
+  ],
+  "confusables": [
+   {
+    "word": "edition",
+    "note": "ấn bản (sách, báo); phát âm gần giống."
+   }
+  ],
+  "antonyms": [
+   "subtraction"
+  ],
+  "related": [
+   "add",
+   "plus",
+   "sum",
+   "subtraction"
+  ]
+ },
+ "altogether": {
+  "ipa": {
+   "uk": "/ˌɔːltəˈɡeðə/",
+   "us": "/ˌɔːltəˈɡeðər/"
+  },
+  "syllables": "al·to·geth·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở \"GETH\": al-to-GETH-er; \"th\" là /ð/ rung."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "tất cả, tổng cộng",
+    "definition": "Tính gộp tất cả lại.",
+    "examples": [
+     {
+      "en": "How many apples are there altogether?",
+      "vi": "Tổng cộng có bao nhiêu quả táo?"
+     },
+     {
+      "en": "That's 150,000 dong altogether.",
+      "vi": "Tổng cộng là 150 000 đồng."
+     },
+     {
+      "en": "There are 35 students altogether.",
+      "vi": "Có tất cả 35 học sinh."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "hoàn toàn",
+    "definition": "Hoàn toàn, trọn vẹn.",
+    "examples": [
+     {
+      "en": "I'm not altogether sure.",
+      "vi": "Tôi không hoàn toàn chắc chắn."
+     },
+     {
+      "en": "He stopped smoking altogether.",
+      "vi": "Anh ấy bỏ thuốc hẳn."
+     },
+     {
+      "en": "That's an altogether different story.",
+      "vi": "Đó là một chuyện hoàn toàn khác."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "nhìn chung, nói chung",
+    "definition": "Xét về mọi mặt.",
+    "examples": [
+     {
+      "en": "Altogether, it was a good day.",
+      "vi": "Nhìn chung, đó là một ngày tốt đẹp."
+     },
+     {
+      "en": "Altogether, the trip went well.",
+      "vi": "Nói chung, chuyến đi suôn sẻ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trong bài toán, \"altogether\" thường là dấu hiệu cần làm phép cộng.",
+   "\"Altogether\" (viết liền) khác \"all together\" (tất cả cùng nhau): Let's sing all together."
+  ],
+  "confusables": [
+   {
+    "word": "all together",
+    "note": "tất cả cùng nhau, cùng một lúc."
+   }
+  ],
+  "synonyms": [
+   "in total",
+   "completely",
+   "entirely"
+  ],
+  "related": [
+   "sum",
+   "total",
+   "add"
+  ]
+ },
+ "abacus": {
+  "ipa": {
+   "uk": "/ˈæbəkəs/",
+   "us": "/ˈæbəkəs/"
+  },
+  "syllables": "ab·a·cus",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: AB-a-cus; hai âm sau đọc yếu /əkəs/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bàn tính",
+    "definition": "Dụng cụ có các hạt trượt trên thanh, dùng để đếm và tính toán.",
+    "examples": [
+     {
+      "en": "My grandfather still uses an abacus.",
+      "vi": "Ông tôi vẫn dùng bàn tính."
+     },
+     {
+      "en": "Children learn mental maths with an abacus.",
+      "vi": "Trẻ em học tính nhẩm bằng bàn tính."
+     },
+     {
+      "en": "Move the beads on the abacus to add.",
+      "vi": "Gạt các hạt trên bàn tính để làm phép cộng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "abacuses / abaci",
+    "ipa": "/ˈæbəkəsɪz/"
+   }
+  ],
+  "usage_notes": [
+   "Ở Việt Nam, học \"toán trí tuệ\" (abacus mental arithmetic) khá phổ biến với trẻ em."
+  ],
+  "related": [
+   "count",
+   "calculator",
+   "bead"
+  ]
+ },
+ "avocado": {
+  "ipa": {
+   "uk": "/ˌævəˈkɑːdəʊ/",
+   "us": "/ˌævəˈkɑːdoʊ/"
+  },
+  "syllables": "av·o·ca·do",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ ba: a-vo-CA-do."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả bơ",
+    "definition": "Quả hình quả lê, vỏ xanh hoặc tím, ruột vàng xanh và béo, hạt to.",
+    "examples": [
+     {
+      "en": "Avocado smoothies are popular in Vietnam.",
+      "vi": "Sinh tố bơ rất phổ biến ở Việt Nam."
+     },
+     {
+      "en": "Dak Lak is famous for its avocados.",
+      "vi": "Đắk Lắk nổi tiếng với bơ."
+     },
+     {
+      "en": "This avocado is not ripe yet.",
+      "vi": "Quả bơ này chưa chín."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "avocados"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "avocado smoothie",
+    "vi": "sinh tố bơ",
+    "example": "Can I have an avocado smoothie, please?"
+   },
+   {
+    "en": "ripe avocado",
+    "vi": "bơ chín",
+    "example": "A ripe avocado feels soft."
+   },
+   {
+    "en": "avocado toast",
+    "vi": "bánh mì nướng phết bơ (quả)",
+    "example": "She eats avocado toast every morning."
+   }
+  ],
+  "usage_notes": [
+   "\"Bơ\" (quả) là \"avocado\"; \"bơ\" (làm từ sữa) là \"butter\"."
+  ],
+  "confusables": [
+   {
+    "word": "butter",
+    "note": "bơ làm từ sữa."
+   }
+  ],
+  "related": [
+   "fruit",
+   "mango",
+   "papaya",
+   "smoothie"
+  ]
+ },
+ "apricot": {
+  "ipa": {
+   "uk": "/ˈeɪprɪkɒt/",
+   "us": "/ˈæprɪkɑːt/"
+  },
+  "syllables": "a·pri·cot",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu.",
+   "Giọng Anh đọc âm đầu là /eɪ/ (ây); giọng Mỹ hay đọc /æ/ (e mở)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả mơ",
+    "definition": "Quả nhỏ màu vàng cam, vỏ có lông mịn, có một hạt.",
+    "examples": [
+     {
+      "en": "Apricots are often dried and sold as snacks.",
+      "vi": "Mơ thường được sấy khô và bán làm đồ ăn vặt."
+     },
+     {
+      "en": "My mum makes apricot jam every summer.",
+      "vi": "Mẹ tôi làm mứt mơ mỗi mùa hè."
+     },
+     {
+      "en": "The apricot tree has white flowers.",
+      "vi": "Cây mơ có hoa trắng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "màu mơ, cam nhạt",
+    "definition": "Có màu cam vàng nhạt như quả mơ.",
+    "examples": [
+     {
+      "en": "The baby's room is painted apricot.",
+      "vi": "Phòng em bé được sơn màu cam nhạt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "apricots"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dried apricots",
+    "vi": "mơ sấy",
+    "example": "Dried apricots are good for snacks."
+   },
+   {
+    "en": "apricot jam",
+    "vi": "mứt mơ"
+   },
+   {
+    "en": "apricot tree",
+    "vi": "cây mơ"
+   }
+  ],
+  "usage_notes": [
+   "Hoa mơ ở chùa Hương là apricot blossom.",
+   "“Mơ” muối, ô mai mơ có thể diễn tả là salted apricot."
+  ],
+  "confusables": [
+   {
+    "word": "peach",
+    "note": "quả đào: to hơn, mọng nước hơn."
+   }
+  ],
+  "related": [
+   "peach",
+   "plum",
+   "fruit"
+  ]
+ },
+ "almond": {
+  "ipa": {
+   "uk": "/ˈɑːmənd/",
+   "us": "/ˈɑːmənd/"
+  },
+  "syllables": "al·mond",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Ở giọng Anh, chữ “l” câm: AA-mần.",
+   "Nhiều người Mỹ đọc có “l”: /ˈɑːlmənd/ hoặc /ˈælmənd/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạnh nhân",
+    "definition": "Hạt dẹt hình bầu dục, vỏ nâu, vị bùi; dùng ăn hoặc làm sữa, bánh.",
+    "examples": [
+     {
+      "en": "Almonds are good for your heart.",
+      "vi": "Hạnh nhân tốt cho tim."
+     },
+     {
+      "en": "She drinks almond milk instead of cow's milk.",
+      "vi": "Cô ấy uống sữa hạnh nhân thay sữa bò."
+     },
+     {
+      "en": "Sprinkle some almonds on the cake.",
+      "vi": "Rắc ít hạnh nhân lên bánh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "almonds"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "almond milk",
+    "vi": "sữa hạnh nhân"
+   },
+   {
+    "en": "roasted almonds",
+    "vi": "hạnh nhân rang"
+   },
+   {
+    "en": "sliced almonds",
+    "vi": "hạnh nhân lát"
+   },
+   {
+    "en": "almond cookies",
+    "vi": "bánh quy hạnh nhân"
+   }
+  ],
+  "usage_notes": [
+   "Mắt hình hạnh nhân là almond-shaped eyes."
+  ],
+  "related": [
+   "nut",
+   "walnut",
+   "cashew",
+   "hazelnut"
+  ]
+ },
+ "absent": {
+  "ipa": {
+   "uk": "/ˈæbsənt/",
+   "us": "/ˈæbsənt/"
+  },
+  "syllables": "ab·sent",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Tính từ nhấn âm đầu: AB-sần.",
+   "Động từ absent (oneself) nhấn âm sau /æbˈsent/, ít dùng."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "vắng mặt, nghỉ (học, làm)",
+    "definition": "Không có mặt ở nơi đáng lẽ phải có mặt.",
+    "examples": [
+     {
+      "en": "Who is absent today?",
+      "vi": "Hôm nay ai vắng?"
+     },
+     {
+      "en": "Nam was absent from school because he was sick.",
+      "vi": "Nam nghỉ học vì bị ốm."
+     },
+     {
+      "en": "She has been absent from work for three days.",
+      "vi": "Cô ấy nghỉ làm đã ba ngày."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lơ đãng, không tập trung",
+    "definition": "Có vẻ như đang nghĩ chuyện khác.",
+    "examples": [
+     {
+      "en": "He gave me an absent look.",
+      "vi": "Anh ấy nhìn tôi lơ đãng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "absence"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "absently"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "absent from school",
+    "vi": "nghỉ học"
+   },
+   {
+    "en": "absent from work",
+    "vi": "nghỉ làm"
+   },
+   {
+    "en": "absent without permission",
+    "vi": "vắng không phép"
+   }
+  ],
+  "usage_notes": [
+   "Đi với giới từ from: absent from class, không dùng absent in.",
+   "Trái nghĩa: present (có mặt). Khi điểm danh học sinh trả lời: Present!"
+  ],
+  "confusables": [
+   {
+    "word": "absence",
+    "note": "danh từ: sự vắng mặt."
+   }
+  ],
+  "antonyms": [
+   "present"
+  ],
+  "related": [
+   "absence",
+   "attendance",
+   "sick"
+  ]
+ },
+ "armour": {
+  "ipa": {
+   "uk": "/ˈɑːmə/",
+   "us": "/ˈɑːrmər/"
+  },
+  "syllables": "ar·mour",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: AA-mơ.",
+   "Viết Anh armour, Mỹ armor; phát âm giống nhau trừ /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áo giáp",
+    "definition": "Bộ đồ bằng kim loại mà chiến binh xưa mặc để bảo vệ cơ thể.",
+    "examples": [
+     {
+      "en": "The knight wore a suit of armour.",
+      "vi": "Hiệp sĩ mặc một bộ áo giáp."
+     },
+     {
+      "en": "Armour was very heavy to wear.",
+      "vi": "Mặc áo giáp rất nặng."
+     },
+     {
+      "en": "The museum has a display of old armour.",
+      "vi": "Bảo tàng trưng bày áo giáp cổ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lớp vỏ bảo vệ; xe bọc thép",
+    "definition": "Lớp vỏ cứng bảo vệ động vật hoặc xe quân sự.",
+    "examples": [
+     {
+      "en": "A turtle's shell is its armour.",
+      "vi": "Mai rùa là áo giáp của nó."
+     },
+     {
+      "en": "The tank has thick armour.",
+      "vi": "Xe tăng có lớp thép dày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Cách viết Mỹ",
+    "form": "armor"
+   },
+   {
+    "label": "Tính từ",
+    "form": "armoured"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a suit of armour",
+    "vi": "một bộ áo giáp"
+   },
+   {
+    "en": "body armour",
+    "vi": "áo chống đạn"
+   },
+   {
+    "en": "in armour",
+    "vi": "mặc áo giáp"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a chink in somebody's armour",
+    "vi": "điểm yếu của ai",
+    "example": "His temper is the chink in his armour."
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: a suit of armour, không nói “an armour”."
+  ],
+  "related": [
+   "knight",
+   "shield",
+   "sword",
+   "helmet"
+  ]
+ },
+ "asap": {
+  "ipa": {
+   "uk": "/ˌeɪ es eɪ ˈpiː/",
+   "us": "/ˌeɪ es eɪ ˈpiː/"
+  },
+  "syllables": "A·S·A·P",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Có hai cách đọc: từng chữ /ˌeɪ es eɪ ˈpiː/ hoặc như một từ /ˈeɪsæp/ “ÂY-sép”.",
+   "Khi viết email, thường viết hoa: ASAP."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "càng sớm càng tốt (ASAP)",
+    "definition": "Viết tắt của as soon as possible: yêu cầu làm gì đó thật nhanh.",
+    "examples": [
+     {
+      "en": "Please reply ASAP.",
+      "vi": "Vui lòng trả lời càng sớm càng tốt."
+     },
+     {
+      "en": "I need the report ASAP.",
+      "vi": "Tôi cần bản báo cáo gấp."
+     },
+     {
+      "en": "Call me back ASAP, it's urgent.",
+      "vi": "Gọi lại cho tôi sớm nhé, việc gấp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "as soon as possible"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "reply ASAP",
+    "vi": "trả lời sớm nhất"
+   },
+   {
+    "en": "fix it ASAP",
+    "vi": "sửa ngay"
+   },
+   {
+    "en": "as soon as possible",
+    "vi": "càng sớm càng tốt"
+   }
+  ],
+  "usage_notes": [
+   "ASAP nghe khá gấp và có thể thiếu lịch sự với sếp, khách hàng; nên viết “at your earliest convenience” hoặc nêu hạn cụ thể.",
+   "Dùng trong email, tin nhắn công việc; không dùng trong văn bản trang trọng."
+  ],
+  "synonyms": [
+   "right away",
+   "immediately",
+   "urgently"
+  ],
+  "related": [
+   "urgent",
+   "deadline",
+   "eod",
+   "email"
+  ]
+ },
+ "am": {
+  "ipa": {
+   "uk": "/ˌeɪ ˈem/",
+   "us": "/ˌeɪ ˈem/"
+  },
+  "syllables": "A·M",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“a.m.” đọc từng chữ: “ây – em” /ˌeɪ ˈem/.",
+   "Khi là động từ “am” (I am) đọc /æm/, thường rút gọn I'm /aɪm/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "giờ sáng, trước 12 giờ trưa (a.m.)",
+    "definition": "Viết tắt của ante meridiem (tiếng Latin): dùng sau giờ, từ nửa đêm đến trưa.",
+    "examples": [
+     {
+      "en": "The shop opens at 7 a.m.",
+      "vi": "Cửa hàng mở cửa lúc 7 giờ sáng."
+     },
+     {
+      "en": "My flight leaves at 5:30 am.",
+      "vi": "Chuyến bay của tôi cất cánh lúc 5 giờ 30 sáng."
+     },
+     {
+      "en": "He called me at 2 a.m.",
+      "vi": "Anh ấy gọi cho tôi lúc 2 giờ sáng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "là, thì, ở (dạng của be với I)",
+    "definition": "Dạng hiện tại của động từ “be” đi với chủ ngữ “I”.",
+    "pattern": "I am / I'm + N/adj/V-ing",
+    "examples": [
+     {
+      "en": "I am a student.",
+      "vi": "Tôi là học sinh."
+     },
+     {
+      "en": "I am at home now.",
+      "vi": "Bây giờ tôi đang ở nhà."
+     },
+     {
+      "en": "I'm not hungry.",
+      "vi": "Tôi không đói."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Cách viết khác",
+    "form": "a.m. / AM / am"
+   },
+   {
+    "label": "Dạng rút gọn (động từ)",
+    "form": "I'm"
+   },
+   {
+    "label": "Phủ định (động từ)",
+    "form": "I am not / I'm not"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "7 a.m.",
+    "vi": "7 giờ sáng"
+   },
+   {
+    "en": "in the early hours",
+    "vi": "lúc rạng sáng"
+   },
+   {
+    "en": "I'm sorry",
+    "vi": "tôi xin lỗi"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng “a.m.” cùng “in the morning” hay “o'clock”: nói “7 a.m.” hoặc “7 o'clock in the morning”.",
+   "12 giờ trưa là “12 p.m.” hoặc “noon”; 12 giờ đêm là “12 a.m.” hoặc “midnight”.",
+   "Động từ “am” chỉ đi với “I”; không nói “he am”."
+  ],
+  "confusables": [
+   {
+    "word": "pm",
+    "note": "giờ chiều tối, sau 12 giờ trưa."
+   },
+   {
+    "word": "is / are",
+    "note": "các dạng khác của be."
+   }
+  ],
+  "related": [
+   "pm",
+   "be",
+   "morning",
+   "o'clock"
+  ]
+ },
+ "ai": {
+  "ipa": {
+   "uk": "/ˌeɪ ˈaɪ/",
+   "us": "/ˌeɪ ˈaɪ/"
+  },
+  "syllables": "A·I",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ây – ai” /ˌeɪ ˈaɪ/.",
+   "Không đọc “a-i” theo kiểu tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "trí tuệ nhân tạo (AI)",
+    "definition": "Viết tắt của artificial intelligence: khả năng của máy tính làm những việc cần trí thông minh như hiểu ngôn ngữ, nhận diện hình ảnh.",
+    "examples": [
+     {
+      "en": "AI can translate English into Vietnamese.",
+      "vi": "AI có thể dịch tiếng Anh sang tiếng Việt."
+     },
+     {
+      "en": "Many students use AI to check their writing.",
+      "vi": "Nhiều học sinh dùng AI để kiểm tra bài viết."
+     },
+     {
+      "en": "This camera uses AI to recognise faces.",
+      "vi": "Máy ảnh này dùng AI để nhận diện khuôn mặt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "artificial intelligence"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "AI tool",
+    "vi": "công cụ AI"
+   },
+   {
+    "en": "AI model",
+    "vi": "mô hình AI"
+   },
+   {
+    "en": "generative AI",
+    "vi": "AI tạo sinh"
+   },
+   {
+    "en": "AI-powered",
+    "vi": "dùng AI, chạy bằng AI",
+    "example": "an AI-powered chatbot"
+   },
+   {
+    "en": "use AI",
+    "vi": "sử dụng AI"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an AI” vì A đọc /eɪ/: an AI assistant.",
+   "Thường dùng không đếm được: AI is changing education."
+  ],
+  "synonyms": [
+   "artificial intelligence"
+  ],
+  "related": [
+   "artificial-intelligence",
+   "ai-tool",
+   "ai-model",
+   "robot",
+   "gpu"
+  ]
+ },
+ "ar": {
+  "ipa": {
+   "uk": "/ˌeɪ ˈɑː/",
+   "us": "/ˌeɪ ˈɑːr/"
+  },
+  "syllables": "A·R",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ây – a” /ˌeɪ ˈɑː/.",
+   "Giọng Mỹ: /ˌeɪ ˈɑːr/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "thực tế tăng cường (AR)",
+    "definition": "Viết tắt của augmented reality: công nghệ chồng hình ảnh ảo lên khung cảnh thật qua camera điện thoại hoặc kính.",
+    "examples": [
+     {
+      "en": "This app uses AR to show furniture in your room.",
+      "vi": "Ứng dụng này dùng AR để đặt thử đồ nội thất trong phòng bạn."
+     },
+     {
+      "en": "Pokémon GO is a famous AR game.",
+      "vi": "Pokémon GO là trò chơi thực tế tăng cường nổi tiếng."
+     },
+     {
+      "en": "Try on glasses with AR before buying.",
+      "vi": "Thử kính bằng AR trước khi mua."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "augmented reality"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "AR app",
+    "vi": "ứng dụng AR"
+   },
+   {
+    "en": "AR filter",
+    "vi": "bộ lọc AR"
+   },
+   {
+    "en": "AR glasses",
+    "vi": "kính AR"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an AR app” vì A đọc /eɪ/.",
+   "AR giữ thế giới thật và thêm hình ảnh ảo; VR thay hẳn bằng thế giới ảo."
+  ],
+  "confusables": [
+   {
+    "word": "VR",
+    "note": "thực tế ảo."
+   }
+  ],
+  "related": [
+   "vr",
+   "app",
+   "camera",
+   "game"
+  ]
+ },
+ "agenda": {
+  "ipa": {
+   "uk": "/əˈdʒendə/",
+   "us": "/əˈdʒendə/"
+  },
+  "syllables": "a·gen·da",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: a-GEN-da. Âm đầu /ə/ rất nhẹ.",
+   "“g” đọc là /dʒ/ (“giơ”), không đọc “ga”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chương trình họp, nội dung cuộc họp",
+    "definition": "Danh sách các vấn đề sẽ bàn trong một cuộc họp.",
+    "examples": [
+     {
+      "en": "What's on the agenda for today's meeting?",
+      "vi": "Cuộc họp hôm nay bàn những nội dung gì?"
+     },
+     {
+      "en": "Please send the agenda before Monday.",
+      "vi": "Vui lòng gửi chương trình họp trước thứ Hai."
+     },
+     {
+      "en": "The budget is the first item on the agenda.",
+      "vi": "Ngân sách là mục đầu tiên trong chương trình họp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kế hoạch, việc cần ưu tiên",
+    "definition": "Những việc ai đó dự định làm hoặc coi là quan trọng.",
+    "examples": [
+     {
+      "en": "Clean air is high on the city's agenda.",
+      "vi": "Không khí sạch là ưu tiên hàng đầu của thành phố."
+     },
+     {
+      "en": "I think he has a hidden agenda.",
+      "vi": "Tôi nghĩ anh ta có ý đồ riêng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "agendas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the agenda",
+    "vi": "trong chương trình họp",
+    "example": "Three topics are on the agenda."
+   },
+   {
+    "en": "set the agenda",
+    "vi": "đặt ra chương trình, định hướng"
+   },
+   {
+    "en": "item on the agenda",
+    "vi": "mục trong chương trình họp"
+   },
+   {
+    "en": "hidden agenda",
+    "vi": "ý đồ ngầm, mục đích giấu kín",
+    "example": "Be careful, she may have a hidden agenda."
+   },
+   {
+    "en": "top of the agenda",
+    "vi": "ưu tiên hàng đầu"
+   }
+  ],
+  "usage_notes": [
+   "Dùng giới từ “on”: on the agenda, không nói “in the agenda”.",
+   "“Agenda” không có nghĩa là sổ lịch hẹn trong tiếng Anh; sổ ghi lịch là “diary” (Anh) hoặc “planner”."
+  ],
+  "confusables": [
+   {
+    "word": "diary",
+    "note": "sổ ghi lịch hẹn, nhật ký; người Việt hay gọi nhầm là “agenda”."
+   }
+  ],
+  "synonyms": [
+   "schedule",
+   "programme",
+   "plan"
+  ],
+  "related": [
+   "meeting",
+   "minutes",
+   "item",
+   "meeting-room",
+   "to-do-list"
+  ]
+ },
+ "answer-the-phone": {
+  "ipa": {
+   "uk": "/ˌɑːnsə ðə ˈfəʊn/",
+   "us": "/ˌænsər ðə ˈfoʊn/"
+  },
+  "syllables": "an·swer the phone",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “w” trong “answer” câm: /ˈɑːnsə/, đọc “an-xơ”.",
+   "“phone” /fəʊn/: âm /f/ môi răng, nguyên âm “âu”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nghe máy, trả lời điện thoại",
+    "definition": "Nhấc máy khi điện thoại đổ chuông.",
+    "examples": [
+     {
+      "en": "Can you answer the phone? I'm cooking.",
+      "vi": "Con nghe máy giúp mẹ được không? Mẹ đang nấu ăn."
+     },
+     {
+      "en": "Nobody answered the phone at the office.",
+      "vi": "Không ai nghe máy ở văn phòng."
+     },
+     {
+      "en": "The receptionist answers the phone politely.",
+      "vi": "Lễ tân trả lời điện thoại rất lịch sự."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "answered the phone"
+   },
+   {
+    "label": "V-ing",
+    "form": "answering the phone"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pick up the phone",
+    "vi": "nhấc máy",
+    "example": "He didn't pick up the phone."
+   },
+   {
+    "en": "the phone is ringing",
+    "vi": "điện thoại đang reo"
+   },
+   {
+    "en": "hang up",
+    "vi": "cúp máy"
+   },
+   {
+    "en": "take a message",
+    "vi": "ghi lại lời nhắn",
+    "example": "She's out. Can I take a message?"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng giới từ: answer the phone, không nói “answer to the phone”.",
+   "“Pick up” thân mật hơn và cũng phổ biến."
+  ],
+  "synonyms": [
+   "pick up the phone"
+  ],
+  "antonyms": [
+   "hang up"
+  ],
+  "related": [
+   "phone",
+   "call",
+   "receptionist",
+   "voicemail"
+  ]
+ },
+ "annual-leave": {
+  "ipa": {
+   "uk": "/ˌænjuəl ˈliːv/",
+   "us": "/ˌænjuəl ˈliːv/"
+  },
+  "syllables": "an·nu·al leave",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“annual” /ˈænjuəl/ có ba âm tiết, nhấn AN; đừng đọc “a-nu-an”.",
+   "“leave” /liːv/ âm “i” dài, kết thúc /v/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghỉ phép năm",
+    "definition": "Số ngày nghỉ có lương mà nhân viên được hưởng mỗi năm.",
+    "examples": [
+     {
+      "en": "I have 12 days of annual leave this year.",
+      "vi": "Năm nay tôi có 12 ngày phép."
+     },
+     {
+      "en": "She used her annual leave to visit Phu Quoc.",
+      "vi": "Cô ấy dùng phép năm để đi Phú Quốc."
+     },
+     {
+      "en": "Can I take annual leave next week?",
+      "vi": "Tuần sau tôi xin nghỉ phép được không?"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on annual leave",
+    "vi": "đang nghỉ phép"
+   },
+   {
+    "en": "take annual leave",
+    "vi": "nghỉ phép"
+   },
+   {
+    "en": "annual leave entitlement",
+    "vi": "số ngày phép được hưởng"
+   },
+   {
+    "en": "request annual leave",
+    "vi": "xin nghỉ phép",
+    "example": "Request annual leave two weeks in advance."
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: “days of annual leave”, không nói “annual leaves”.",
+   "Người Mỹ hay nói “vacation days” hoặc “PTO” (paid time off)."
+  ],
+  "synonyms": [
+   "holiday",
+   "vacation days",
+   "paid time off"
+  ],
+  "related": [
+   "leave",
+   "sick-leave",
+   "maternity-leave",
+   "holiday"
+  ]
+ },
+ "attachment": {
+  "ipa": {
+   "uk": "/əˈtætʃmənt/",
+   "us": "/əˈtætʃmənt/"
+  },
+  "syllables": "at·tach·ment",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: at-TACH-ment. Âm /tʃ/ như “ch”.",
+   "Âm cuối /mənt/ nhẹ, không đọc “men”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tệp đính kèm",
+    "definition": "File gửi kèm theo email hoặc tin nhắn.",
+    "examples": [
+     {
+      "en": "Please see the attachment for more details.",
+      "vi": "Vui lòng xem tệp đính kèm để biết thêm chi tiết."
+     },
+     {
+      "en": "I can't open the attachment you sent.",
+      "vi": "Tôi không mở được tệp đính kèm bạn gửi."
+     },
+     {
+      "en": "You forgot to add the attachment.",
+      "vi": "Bạn quên đính kèm tệp rồi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự gắn bó, tình cảm",
+    "definition": "Tình cảm thân thiết với một người, nơi chốn hay vật.",
+    "examples": [
+     {
+      "en": "She has a strong attachment to her hometown.",
+      "vi": "Cô ấy rất gắn bó với quê nhà."
+     },
+     {
+      "en": "Children form an attachment to their parents early.",
+      "vi": "Trẻ hình thành sự gắn bó với bố mẹ từ sớm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đồ gắn thêm, phụ kiện",
+    "definition": "Bộ phận lắp thêm vào máy để làm việc khác.",
+    "examples": [
+     {
+      "en": "This vacuum cleaner has many attachments.",
+      "vi": "Máy hút bụi này có nhiều đầu gắn kèm."
+     },
+     {
+      "en": "Use the brush attachment for the sofa.",
+      "vi": "Dùng đầu chổi gắn kèm để hút ghế sofa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "attachments"
+   },
+   {
+    "label": "Động từ",
+    "form": "attach",
+    "ipa": "/əˈtætʃ/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "email attachment",
+    "vi": "tệp đính kèm email"
+   },
+   {
+    "en": "open an attachment",
+    "vi": "mở tệp đính kèm"
+   },
+   {
+    "en": "send as an attachment",
+    "vi": "gửi dưới dạng tệp đính kèm",
+    "example": "I'll send the photos as an attachment."
+   },
+   {
+    "en": "attachment to",
+    "vi": "sự gắn bó với"
+   }
+  ],
+  "usage_notes": [
+   "Trong email: “Please find attached…” hoặc “I've attached…” là cách nói phổ biến.",
+   "Cẩn thận với tệp đính kèm lạ: có thể chứa virus."
+  ],
+  "related": [
+   "attach",
+   "email",
+   "file",
+   "send-an-email",
+   "inbox"
+  ]
  }
 }

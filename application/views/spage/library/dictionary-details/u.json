@@ -4840,5 +4840,595 @@
    "possible",
    "certain"
   ]
+ },
+ "unit-square": {
+  "ipa": {
+   "uk": "/ˌjuːnɪt ˈskweə/",
+   "us": "/ˌjuːnɪt ˈskwer/"
+  },
+  "syllables": "u·nit square",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Unit\" đọc /ˈjuːnɪt/ với âm \"ju\" như \"diu\"; \"square\" bắt đầu bằng /skw/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ô vuông đơn vị",
+    "definition": "Hình vuông có cạnh dài 1 đơn vị, dùng để đo diện tích.",
+    "examples": [
+     {
+      "en": "Count the unit squares to find the area.",
+      "vi": "Đếm số ô vuông đơn vị để tìm diện tích."
+     },
+     {
+      "en": "Each unit square is 1 square centimetre.",
+      "vi": "Mỗi ô vuông đơn vị là 1 xăng-ti-mét vuông."
+     },
+     {
+      "en": "The rectangle is made of 12 unit squares.",
+      "vi": "Hình chữ nhật gồm 12 ô vuông đơn vị."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "unit squares"
+   }
+  ],
+  "usage_notes": [
+   "Diện tích đo bằng số ô vuông đơn vị phủ kín hình."
+  ],
+  "related": [
+   "area",
+   "square",
+   "square centimetre",
+   "grid"
+  ]
+ },
+ "unit-fraction": {
+  "ipa": {
+   "uk": "/ˌjuːnɪt ˈfrækʃn/",
+   "us": "/ˌjuːnɪt ˈfrækʃn/"
+  },
+  "syllables": "u·nit frac·tion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Fraction\" đọc /ˈfrækʃn/, \"-tion\" là /ʃn/, không đọc \"tiôn\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phân số có tử số là 1",
+    "definition": "Phân số có tử số bằng 1, như 1/2, 1/3, 1/4.",
+    "examples": [
+     {
+      "en": "1/4 is a unit fraction.",
+      "vi": "1/4 là phân số có tử số bằng 1."
+     },
+     {
+      "en": "Write three unit fractions.",
+      "vi": "Viết ba phân số có tử số là 1."
+     },
+     {
+      "en": "The bigger the denominator, the smaller the unit fraction.",
+      "vi": "Mẫu số càng lớn thì phân số tử 1 càng nhỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "unit fractions"
+   }
+  ],
+  "usage_notes": [
+   "Sách tiếng Việt không có tên riêng cho loại phân số này nên thường dịch là \"phân số có tử số là 1\"."
+  ],
+  "related": [
+   "fraction",
+   "numerator",
+   "proper-fraction",
+   "one-third"
+  ]
+ },
+ "unequal-parts": {
+  "ipa": {
+   "uk": "/ʌnˌiːkwəl ˈpɑːts/",
+   "us": "/ʌnˌiːkwəl ˈpɑːrts/"
+  },
+  "syllables": "un·e·qual parts",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Unequal\" nhấn âm thứ hai: un-E-qual."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phần không bằng nhau",
+    "definition": "Các phần có kích thước khác nhau.",
+    "examples": [
+     {
+      "en": "This circle is cut into unequal parts.",
+      "vi": "Hình tròn này được cắt thành các phần không bằng nhau."
+     },
+     {
+      "en": "Unequal parts cannot show halves.",
+      "vi": "Các phần không bằng nhau thì không thể hiện được một nửa."
+     },
+     {
+      "en": "Tick the shapes with unequal parts.",
+      "vi": "Đánh dấu các hình có phần không bằng nhau."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Tiền tố \"un-\" mang nghĩa phủ định: equal → unequal."
+  ],
+  "antonyms": [
+   "equal-parts"
+  ],
+  "related": [
+   "equal-parts",
+   "fraction"
+  ]
+ },
+ "unripe": {
+  "ipa": {
+   "uk": "/ʌnˈraɪp/",
+   "us": "/ʌnˈraɪp/"
+  },
+  "syllables": "un·ripe",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở “ripe”: ăn-RAIP.",
+   "Âm /p/ cuối mím môi rõ."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "còn xanh, chưa chín",
+    "definition": "Chưa phát triển đủ để ăn, thường cứng và chua.",
+    "examples": [
+     {
+      "en": "Unripe mangoes are sour but crunchy.",
+      "vi": "Xoài xanh chua nhưng giòn."
+     },
+     {
+      "en": "Don't eat unripe bananas.",
+      "vi": "Đừng ăn chuối chưa chín."
+     },
+     {
+      "en": "Vietnamese people dip unripe guava in chilli salt.",
+      "vi": "Người Việt chấm ổi xanh với muối ớt."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "unripe fruit",
+    "vi": "quả xanh, quả chưa chín"
+   },
+   {
+    "en": "unripe mango",
+    "vi": "xoài xanh"
+   },
+   {
+    "en": "unripe papaya",
+    "vi": "đu đủ xanh",
+    "example": "Unripe papaya is used in salad."
+   }
+  ],
+  "usage_notes": [
+   "Trong văn nói, người ta hay dùng green: green mango, green papaya.",
+   "Thức ăn chưa nấu chín là raw hoặc undercooked, không phải unripe."
+  ],
+  "confusables": [
+   {
+    "word": "raw",
+    "note": "sống, chưa nấu."
+   }
+  ],
+  "synonyms": [
+   "green"
+  ],
+  "antonyms": [
+   "ripe"
+  ],
+  "related": [
+   "ripe",
+   "sour",
+   "fruit"
+  ]
+ },
+ "unicorn": {
+  "ipa": {
+   "uk": "/ˈjuːnɪkɔːn/",
+   "us": "/ˈjuːnɪkɔːrn/"
+  },
+  "syllables": "u·ni·corn",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Bắt đầu bằng âm /juː/ (iu) nên dùng “a unicorn”, không phải “an”.",
+   "Trọng âm âm đầu: IU-ni-con."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kỳ lân (ngựa một sừng)",
+    "definition": "Con ngựa trắng huyền thoại có một chiếc sừng trên trán.",
+    "examples": [
+     {
+      "en": "My little sister loves unicorns.",
+      "vi": "Em gái tôi mê kỳ lân."
+     },
+     {
+      "en": "The unicorn has a long horn on its head.",
+      "vi": "Kỳ lân có một chiếc sừng dài trên đầu."
+     },
+     {
+      "en": "She has a pink unicorn backpack.",
+      "vi": "Cô bé có chiếc ba lô kỳ lân màu hồng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "công ty kỳ lân",
+    "definition": "Công ty khởi nghiệp được định giá trên một tỷ đô la.",
+    "examples": [
+     {
+      "en": "VNG became Vietnam's first unicorn.",
+      "vi": "VNG trở thành kỳ lân đầu tiên của Việt Nam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "unicorns"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a white unicorn",
+    "vi": "kỳ lân trắng"
+   },
+   {
+    "en": "unicorn horn",
+    "vi": "sừng kỳ lân"
+   },
+   {
+    "en": "tech unicorn",
+    "vi": "kỳ lân công nghệ"
+   },
+   {
+    "en": "unicorn startup",
+    "vi": "công ty khởi nghiệp kỳ lân"
+   }
+  ],
+  "usage_notes": [
+   "Kỳ lân phương Đông (con lân trong múa lân) khác unicorn phương Tây.",
+   "Dùng a unicorn vì âm đầu là /j/."
+  ],
+  "related": [
+   "horse",
+   "horn",
+   "dragon",
+   "phoenix",
+   "magic"
+  ]
+ },
+ "url": {
+  "ipa": {
+   "uk": "/ˌjuː ˌɑː ˈel/",
+   "us": "/ˌjuː ˌɑːr ˈel/"
+  },
+  "syllables": "U·R·L",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “iu – a – eo” /ˌjuː ɑːr ˈel/; nhiều người đọc /ɜːl/ như “earl”.",
+   "Chữ U đọc /juː/ “iu”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "địa chỉ trang web, đường dẫn (URL)",
+    "definition": "Viết tắt của uniform resource locator: địa chỉ của một trang trên Internet.",
+    "examples": [
+     {
+      "en": "Copy the URL and send it to me.",
+      "vi": "Sao chép đường dẫn rồi gửi cho tôi."
+     },
+     {
+      "en": "Type the URL into the address bar.",
+      "vi": "Gõ địa chỉ web vào thanh địa chỉ."
+     },
+     {
+      "en": "The URL of our site is easy to remember.",
+      "vi": "Địa chỉ trang web của chúng tôi dễ nhớ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "uniform resource locator"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "URLs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "copy the URL",
+    "vi": "sao chép đường dẫn"
+   },
+   {
+    "en": "paste the URL",
+    "vi": "dán đường dẫn"
+   },
+   {
+    "en": "enter a URL",
+    "vi": "nhập địa chỉ web"
+   },
+   {
+    "en": "short URL",
+    "vi": "đường dẫn rút gọn"
+   }
+  ],
+  "usage_notes": [
+   "Viết “a URL” (đọc từng chữ, U = /juː/ phụ âm).",
+   "Văn nói hằng ngày thường dùng “link” hoặc “web address”."
+  ],
+  "synonyms": [
+   "link",
+   "web address"
+  ],
+  "related": [
+   "website",
+   "link",
+   "browser",
+   "html"
+  ]
+ },
+ "usb": {
+  "ipa": {
+   "uk": "/ˌjuː ˌes ˈbiː/",
+   "us": "/ˌjuː ˌes ˈbiː/"
+  },
+  "syllables": "U·S·B",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “iu – ét – bi” /ˌjuː es ˈbiː/.",
+   "Không đọc “u-ét-bê”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "chuẩn kết nối USB, cổng USB",
+    "definition": "Viết tắt của Universal Serial Bus: chuẩn cổng cắm để nối thiết bị với máy tính, sạc điện.",
+    "examples": [
+     {
+      "en": "Plug the cable into the USB port.",
+      "vi": "Cắm dây vào cổng USB."
+     },
+     {
+      "en": "My phone charges with a USB-C cable.",
+      "vi": "Điện thoại tôi sạc bằng cáp USB-C."
+     },
+     {
+      "en": "This laptop has three USB ports.",
+      "vi": "Laptop này có ba cổng USB."
+     }
+    ]
+   },
+   {
+    "pos": "abbreviation",
+    "vi": "USB (thiết bị lưu trữ)",
+    "definition": "Cách gọi tắt chiếc USB lưu dữ liệu (USB stick, flash drive).",
+    "examples": [
+     {
+      "en": "I saved my slides on a USB.",
+      "vi": "Tôi lưu bài trình chiếu vào USB."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Universal Serial Bus"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "USB port",
+    "vi": "cổng USB"
+   },
+   {
+    "en": "USB cable",
+    "vi": "cáp USB"
+   },
+   {
+    "en": "USB stick",
+    "vi": "thẻ nhớ USB"
+   },
+   {
+    "en": "flash drive",
+    "vi": "ổ USB"
+   },
+   {
+    "en": "USB-C",
+    "vi": "chuẩn USB-C"
+   }
+  ],
+  "usage_notes": [
+   "Chiếc USB lưu dữ liệu tiếng Anh thường gọi “USB stick”, “flash drive” (Mỹ) hoặc “memory stick” (Anh).",
+   "Viết “a USB” vì U đọc /juː/."
+  ],
+  "synonyms": [
+   "flash drive",
+   "memory stick"
+  ],
+  "related": [
+   "port",
+   "cable",
+   "charger",
+   "computer"
+  ]
+ },
+ "ui": {
+  "ipa": {
+   "uk": "/ˌjuː ˈaɪ/",
+   "us": "/ˌjuː ˈaɪ/"
+  },
+  "syllables": "U·I",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “iu – ai” /ˌjuː ˈaɪ/.",
+   "Không đọc “u-i”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "giao diện người dùng (UI)",
+    "definition": "Viết tắt của user interface: phần màn hình, nút bấm, menu mà người dùng nhìn và thao tác.",
+    "examples": [
+     {
+      "en": "The app has a clean and simple UI.",
+      "vi": "Ứng dụng có giao diện gọn gàng, đơn giản."
+     },
+     {
+      "en": "She is a UI designer at a tech company.",
+      "vi": "Cô ấy là nhà thiết kế giao diện ở một công ty công nghệ."
+     },
+     {
+      "en": "The new UI is hard to use.",
+      "vi": "Giao diện mới khó dùng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "user interface"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "UI design",
+    "vi": "thiết kế giao diện"
+   },
+   {
+    "en": "UI designer",
+    "vi": "nhà thiết kế UI"
+   },
+   {
+    "en": "UI/UX",
+    "vi": "giao diện và trải nghiệm người dùng"
+   }
+  ],
+  "usage_notes": [
+   "UI là phần nhìn thấy; UX là cảm giác, trải nghiệm khi dùng. Hai từ hay đi cùng: UI/UX.",
+   "Viết “a UI designer” vì U đọc /juː/."
+  ],
+  "confusables": [
+   {
+    "word": "UX",
+    "note": "trải nghiệm người dùng."
+   }
+  ],
+  "synonyms": [
+   "interface"
+  ],
+  "related": [
+   "ux",
+   "design",
+   "app",
+   "website",
+   "css"
+  ]
+ },
+ "ux": {
+  "ipa": {
+   "uk": "/ˌjuː ˈeks/",
+   "us": "/ˌjuː ˈeks/"
+  },
+  "syllables": "U·X",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “iu – éc-s” /ˌjuː ˈeks/.",
+   "Chữ X đọc /eks/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "trải nghiệm người dùng (UX)",
+    "definition": "Viết tắt của user experience: cảm nhận chung của người dùng khi sử dụng sản phẩm, ứng dụng.",
+    "examples": [
+     {
+      "en": "Good UX keeps users coming back.",
+      "vi": "Trải nghiệm người dùng tốt khiến người dùng quay lại."
+     },
+     {
+      "en": "We tested the app to improve its UX.",
+      "vi": "Chúng tôi thử nghiệm ứng dụng để cải thiện trải nghiệm."
+     },
+     {
+      "en": "He wants to become a UX designer.",
+      "vi": "Anh ấy muốn trở thành nhà thiết kế UX."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "user experience"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "UX design",
+    "vi": "thiết kế trải nghiệm"
+   },
+   {
+    "en": "UX research",
+    "vi": "nghiên cứu người dùng"
+   },
+   {
+    "en": "UX designer",
+    "vi": "nhà thiết kế UX"
+   },
+   {
+    "en": "improve UX",
+    "vi": "cải thiện trải nghiệm"
+   }
+  ],
+  "usage_notes": [
+   "Một ứng dụng có thể đẹp (UI tốt) nhưng khó dùng (UX kém)."
+  ],
+  "confusables": [
+   {
+    "word": "UI",
+    "note": "giao diện người dùng."
+   }
+  ],
+  "related": [
+   "ui",
+   "design",
+   "user",
+   "app"
+  ]
  }
 }

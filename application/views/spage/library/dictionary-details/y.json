@@ -3209,5 +3209,129 @@
    "meow",
    "howl"
   ]
+ },
+ "young-green-rice": {
+  "ipa": {
+   "uk": "/ˌjʌŋ ɡriːn ˈraɪs/",
+   "us": "/ˌjʌŋ ɡriːn ˈraɪs/"
+  },
+  "syllables": "young green rice",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“young” đọc /jʌŋ/, kết thúc bằng /ŋ/, không bật “g”.",
+   "Trọng âm ở “rice”, /s/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cốm",
+    "definition": "Hạt lúa nếp non rang rồi giã dẹt, màu xanh, thơm, đặc sản mùa thu Hà Nội.",
+    "examples": [
+     {
+      "en": "Vong village is famous for young green rice.",
+      "vi": "Làng Vòng nổi tiếng với cốm."
+     },
+     {
+      "en": "Young green rice is wrapped in lotus leaves.",
+      "vi": "Cốm được gói trong lá sen."
+     },
+     {
+      "en": "In autumn, Hanoians eat young green rice with bananas.",
+      "vi": "Mùa thu, người Hà Nội ăn cốm với chuối."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "young green rice cake",
+    "vi": "bánh cốm"
+   },
+   {
+    "en": "wrapped in lotus leaves",
+    "vi": "gói trong lá sen"
+   }
+  ],
+  "usage_notes": [
+   "Đây là cách dịch mô tả; nhiều tài liệu giữ nguyên “com” hoặc dịch green rice flakes.",
+   "Không đếm được: some young green rice."
+  ],
+  "synonyms": [
+   "green rice flakes"
+  ],
+  "related": [
+   "rice",
+   "sticky rice",
+   "lotus",
+   "autumn"
+  ]
+ },
+ "year-end-party": {
+  "ipa": {
+   "uk": "/ˌjɪər end ˈpɑːti/",
+   "us": "/ˌjɪr end ˈpɑːrt̬i/"
+  },
+  "syllables": "year-end par·ty",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“year” /jɪə/ bắt đầu bằng âm “i” lướt, khác “ear” /ɪə/.",
+   "Nối âm “year-end” /jɪərend/; nhấn PAR-ty."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiệc tất niên",
+    "definition": "Bữa tiệc cuối năm của công ty, cơ quan để tổng kết và cảm ơn nhân viên.",
+    "examples": [
+     {
+      "en": "Our year-end party is at a hotel this year.",
+      "vi": "Năm nay tiệc tất niên công ty tổ chức ở khách sạn."
+     },
+     {
+      "en": "The boss gave out awards at the year-end party.",
+      "vi": "Sếp trao giải thưởng tại tiệc tất niên."
+     },
+     {
+      "en": "Everyone sang karaoke at the year-end party.",
+      "vi": "Mọi người hát karaoke ở tiệc tất niên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "year-end parties"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "company year-end party",
+    "vi": "tiệc tất niên công ty"
+   },
+   {
+    "en": "hold a year-end party",
+    "vi": "tổ chức tiệc tất niên"
+   },
+   {
+    "en": "lucky draw",
+    "vi": "bốc thăm trúng thưởng",
+    "example": "There's a lucky draw at the year-end party."
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh, Mỹ thường gọi là “Christmas party” hoặc “holiday party”; ở Việt Nam tiệc tất niên gắn với Tết âm lịch.",
+   "Viết có gạch nối “year-end” khi đứng trước danh từ."
+  ],
+  "synonyms": [
+   "end-of-year party"
+  ],
+  "related": [
+   "party",
+   "company-trip",
+   "farewell-party",
+   "Tet",
+   "bonus"
+  ]
  }
 }

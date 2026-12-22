@@ -29274,5 +29274,1734 @@
    "like",
    "prefer"
   ]
+ },
+ "fair": {
+  "ipa": {
+   "uk": "/feə/",
+   "us": "/fer/"
+  },
+  "syllables": "fair",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /feə/ (Anh) hoặc /fer/ (Mỹ), giống hệt “fare” (tiền vé).",
+   "Âm đầu /f/ chạm răng trên vào môi dưới, không đọc “phe-a”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "công bằng",
+    "definition": "Đối xử ngang nhau với mọi người, đúng luật lệ.",
+    "examples": [
+     {
+      "en": "It's not fair! He got more than me.",
+      "vi": "Không công bằng! Bạn ấy được nhiều hơn con."
+     },
+     {
+      "en": "The teacher is fair to all students.",
+      "vi": "Cô giáo công bằng với mọi học sinh."
+     },
+     {
+      "en": "A fair dice has an equal chance for each number.",
+      "vi": "Xúc xắc công bằng có khả năng ngang nhau cho mỗi số."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(tóc) vàng hoe; (da) trắng",
+    "definition": "Có màu sáng.",
+    "examples": [
+     {
+      "en": "She has fair hair and blue eyes.",
+      "vi": "Cô ấy có tóc vàng và mắt xanh."
+     },
+     {
+      "en": "People with fair skin burn easily.",
+      "vi": "Người da trắng dễ bị cháy nắng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "khá, tạm được",
+    "definition": "Ở mức trung bình, không tốt lắm cũng không tệ.",
+    "examples": [
+     {
+      "en": "His English is fair, but it could be better.",
+      "vi": "Tiếng Anh của anh ấy tạm được, nhưng có thể tốt hơn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hội chợ, triển lãm",
+    "definition": "Sự kiện có gian hàng, trò chơi hoặc trưng bày sản phẩm.",
+    "examples": [
+     {
+      "en": "We went to the book fair in Hanoi.",
+      "vi": "Chúng tôi đi hội sách ở Hà Nội."
+     },
+     {
+      "en": "There's a job fair at the university.",
+      "vi": "Có hội chợ việc làm ở trường đại học."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "fairer"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "fairest"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "fairly"
+   },
+   {
+    "label": "Danh từ",
+    "form": "fairness"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "unfair"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "it's not fair",
+    "vi": "không công bằng"
+   },
+   {
+    "en": "fair play",
+    "vi": "chơi đẹp, công bằng"
+   },
+   {
+    "en": "fair price",
+    "vi": "giá hợp lý"
+   },
+   {
+    "en": "fair hair / skin",
+    "vi": "tóc vàng / da trắng"
+   },
+   {
+    "en": "book fair",
+    "vi": "hội sách"
+   },
+   {
+    "en": "job fair",
+    "vi": "hội chợ việc làm"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "fair enough",
+    "vi": "được thôi, hợp lý",
+    "example": "You're tired? Fair enough, let's stop."
+   }
+  ],
+  "usage_notes": [
+   "“Fairly” thường nghĩa là “khá”: fairly easy = khá dễ.",
+   "Trong xác suất, “fair” (xúc xắc, đồng xu, vòng quay) = mọi kết quả có khả năng như nhau."
+  ],
+  "confusables": [
+   {
+    "word": "fare",
+    "note": "tiền vé (xe, tàu); phát âm giống hệt."
+   },
+   {
+    "word": "fairy",
+    "note": "nàng tiên."
+   }
+  ],
+  "synonyms": [
+   "just",
+   "equal",
+   "reasonable"
+  ],
+  "antonyms": [
+   "unfair",
+   "biased"
+  ],
+  "related": [
+   "fairness",
+   "equal",
+   "even-chance"
+  ]
+ },
+ "flat-shape": {
+  "ipa": {
+   "uk": "/ˌflæt ˈʃeɪp/",
+   "us": "/ˌflæt ˈʃeɪp/"
+  },
+  "syllables": "flat shape",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Flat\" có /æ/ mở rộng miệng; \"shape\" bắt đầu bằng /ʃ/ như \"s\" uốn lưỡi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình phẳng",
+    "definition": "Hình hai chiều, chỉ có chiều dài và chiều rộng.",
+    "examples": [
+     {
+      "en": "A circle is a flat shape.",
+      "vi": "Hình tròn là một hình phẳng."
+     },
+     {
+      "en": "Name three flat shapes in the classroom.",
+      "vi": "Kể tên ba hình phẳng trong lớp học."
+     },
+     {
+      "en": "Flat shapes have sides and corners.",
+      "vi": "Hình phẳng có cạnh và góc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "flat shapes"
+   }
+  ],
+  "usage_notes": [
+   "Còn gọi là \"2D shape\" (đọc: two-D shape)."
+  ],
+  "synonyms": [
+   "2D shape",
+   "plane shape"
+  ],
+  "antonyms": [
+   "solid-shape"
+  ],
+  "related": [
+   "circle",
+   "square",
+   "triangle",
+   "polygon"
+  ]
+ },
+ "fraction-of-a-number": {
+  "ipa": {
+   "uk": "/ˌfrækʃn əv ə ˈnʌmbə/",
+   "us": "/ˌfrækʃn əv ə ˈnʌmbər/"
+  },
+  "syllables": "frac·tion of a num·ber",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc nối \"of a\" thành /əvə/, rất nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "phân số của một số",
+    "definition": "Một phần của một số cho trước, ví dụ 1/3 của 12.",
+    "examples": [
+     {
+      "en": "To find a fraction of a number, divide then multiply.",
+      "vi": "Để tìm phân số của một số, chia rồi nhân."
+     },
+     {
+      "en": "Two thirds of 15 is a fraction of a number.",
+      "vi": "Hai phần ba của 15 là bài toán phân số của một số."
+     },
+     {
+      "en": "Today we practise finding a fraction of a number.",
+      "vi": "Hôm nay ta luyện tìm phân số của một số."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trong bài toán, \"of\" thường nghĩa là nhân: 1/4 of 20 = 1/4 × 20 = 5."
+  ],
+  "related": [
+   "fraction",
+   "multiply-fractions",
+   "one-third",
+   "out-of"
+  ]
+ },
+ "factor": {
+  "ipa": {
+   "uk": "/ˈfæktə/",
+   "us": "/ˈfæktər/"
+  },
+  "syllables": "fac·tor",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FAC-tor; cụm /kt/ ở giữa đọc gọn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "yếu tố, nhân tố",
+    "definition": "Một trong những điều góp phần gây ra kết quả.",
+    "examples": [
+     {
+      "en": "Price is an important factor when buying a phone.",
+      "vi": "Giá là yếu tố quan trọng khi mua điện thoại."
+     },
+     {
+      "en": "Many factors affect your health.",
+      "vi": "Nhiều yếu tố ảnh hưởng đến sức khỏe của bạn."
+     },
+     {
+      "en": "Luck was a factor in our win.",
+      "vi": "May mắn là một yếu tố giúp chúng tôi thắng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ước số, thừa số",
+    "definition": "Số chia hết một số khác; số được nhân với số khác.",
+    "examples": [
+     {
+      "en": "The factors of 6 are 1, 2, 3 and 6.",
+      "vi": "Các ước của 6 là 1, 2, 3 và 6."
+     },
+     {
+      "en": "3 is a factor of 12.",
+      "vi": "3 là ước số của 12."
+     },
+     {
+      "en": "In 4 × 5 = 20, 4 and 5 are factors.",
+      "vi": "Trong 4 × 5 = 20, 4 và 5 là thừa số."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hệ số, chỉ số",
+    "definition": "Con số cho biết mức độ (như chỉ số chống nắng).",
+    "examples": [
+     {
+      "en": "Use sunscreen with a high factor.",
+      "vi": "Dùng kem chống nắng có chỉ số cao."
+     },
+     {
+      "en": "Prices rose by a factor of three.",
+      "vi": "Giá tăng gấp ba lần."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "factors"
+   },
+   {
+    "label": "Động từ",
+    "form": "factor (in)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "key factor",
+    "vi": "yếu tố then chốt",
+    "example": "Hard work is a key factor in success."
+   },
+   {
+    "en": "factor of",
+    "vi": "ước số của",
+    "example": "5 is a factor of 25."
+   },
+   {
+    "en": "common factor",
+    "vi": "ước chung",
+    "example": "The highest common factor of 8 and 12 is 4."
+   },
+   {
+    "en": "by a factor of",
+    "vi": "gấp ... lần",
+    "example": "Sales increased by a factor of ten."
+   }
+  ],
+  "usage_notes": [
+   "Trong toán tiếng Việt, \"factor\" dịch là \"ước\" (6 có các ước 1, 2, 3, 6) hoặc \"thừa số\" (trong phép nhân).",
+   "Ngoài lớp học, nghĩa phổ biến nhất là \"yếu tố\"."
+  ],
+  "confusables": [
+   {
+    "word": "multiple",
+    "note": "bội số: ngược với ước số."
+   }
+  ],
+  "synonyms": [
+   "element",
+   "cause",
+   "divisor"
+  ],
+  "related": [
+   "multiple",
+   "prime-number",
+   "multiply"
+  ]
+ },
+ "fig": {
+  "ipa": {
+   "uk": "/fɪɡ/",
+   "us": "/fɪɡ/"
+  },
+  "syllables": "fig",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nguyên âm /ɪ/ ngắn; âm cuối /ɡ/ phải rung nhẹ, khác “fit”.",
+   "Không đọc thành “phích”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả sung, quả vả",
+    "definition": "Quả mềm hình giọt nước, ruột có nhiều hạt nhỏ, vị ngọt.",
+    "examples": [
+     {
+      "en": "Fresh figs are soft and sweet.",
+      "vi": "Quả vả tươi mềm và ngọt."
+     },
+     {
+      "en": "There is a big fig tree near the pagoda.",
+      "vi": "Gần chùa có một cây sung to."
+     },
+     {
+      "en": "She bought a box of dried figs.",
+      "vi": "Cô ấy mua một hộp vả sấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "figs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fig tree",
+    "vi": "cây sung, cây vả"
+   },
+   {
+    "en": "dried figs",
+    "vi": "vả sấy"
+   },
+   {
+    "en": "fresh figs",
+    "vi": "vả tươi"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh không phân biệt sung và vả: cả hai đều là fig.",
+   "Cụm “not care a fig” nghĩa là chẳng quan tâm chút nào, nhưng hiện nay ít dùng."
+  ],
+  "related": [
+   "fruit",
+   "date",
+   "olive"
+  ]
+ },
+ "fruit-basket": {
+  "ipa": {
+   "uk": "/ˈfruːt bɑːskɪt/",
+   "us": "/ˈfruːt bæskɪt/"
+  },
+  "syllables": "fruit bas·ket",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở “fruit”; “basket” Anh /ˈbɑːskɪt/, Mỹ /ˈbæskɪt/.",
+   "Âm /t/ cuối “fruit” nhẹ, nối sang /b/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giỏ trái cây",
+    "definition": "Giỏ đựng hoặc giỏ quà gồm nhiều loại trái cây.",
+    "examples": [
+     {
+      "en": "We brought a fruit basket to visit Grandma in hospital.",
+      "vi": "Chúng tôi mang giỏ trái cây vào viện thăm bà."
+     },
+     {
+      "en": "The fruit basket on the table is empty.",
+      "vi": "Giỏ trái cây trên bàn trống rồi."
+     },
+     {
+      "en": "She ordered a fruit basket as a Tet gift.",
+      "vi": "Cô ấy đặt một giỏ trái cây làm quà Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fruit baskets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a gift fruit basket",
+    "vi": "giỏ trái cây quà tặng"
+   },
+   {
+    "en": "send a fruit basket",
+    "vi": "gửi giỏ trái cây"
+   },
+   {
+    "en": "fill the fruit basket",
+    "vi": "đổ đầy giỏ trái cây"
+   }
+  ],
+  "usage_notes": [
+   "Không thêm “s” vào fruit: fruit basket, không nói fruits basket.",
+   "Mâm ngũ quả ngày Tết thường dịch là five-fruit tray, không phải fruit basket."
+  ],
+  "confusables": [
+   {
+    "word": "fruit tray",
+    "note": "mâm, khay trái cây."
+   }
+  ],
+  "related": [
+   "fruit",
+   "basket",
+   "gift",
+   "fruit tray"
+  ]
+ },
+ "fruit-tree": {
+  "ipa": {
+   "uk": "/ˈfruːt triː/",
+   "us": "/ˈfruːt triː/"
+  },
+  "syllables": "fruit tree",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở “fruit”; /t/ cuối “fruit” gần như nuốt trước “tree”.",
+   "“tree” đọc /triː/, cụm /tr/ liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây ăn quả",
+    "definition": "Cây được trồng để lấy quả ăn.",
+    "examples": [
+     {
+      "en": "My uncle has a big fruit tree garden in Ben Tre.",
+      "vi": "Chú tôi có vườn cây ăn quả lớn ở Bến Tre."
+     },
+     {
+      "en": "We planted three fruit trees behind the house.",
+      "vi": "Chúng tôi trồng ba cây ăn quả sau nhà."
+     },
+     {
+      "en": "Fruit trees need lots of water in the dry season.",
+      "vi": "Cây ăn quả cần nhiều nước vào mùa khô."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fruit trees"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "plant a fruit tree",
+    "vi": "trồng cây ăn quả"
+   },
+   {
+    "en": "fruit tree garden",
+    "vi": "vườn cây ăn quả"
+   },
+   {
+    "en": "prune fruit trees",
+    "vi": "tỉa cây ăn quả"
+   }
+  ],
+  "usage_notes": [
+   "Vườn cây ăn trái thường gọi là orchard.",
+   "Fruit không thêm “s”: fruit trees."
+  ],
+  "related": [
+   "orchard",
+   "fruit",
+   "tree",
+   "garden"
+  ]
+ },
+ "filling": {
+  "ipa": {
+   "uk": "/ˈfɪlɪŋ/",
+   "us": "/ˈfɪlɪŋ/"
+  },
+  "syllables": "fill·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn ở cả hai âm tiết; kết thúc bằng /ŋ/, không bật “g”.",
+   "Khác “feeling” /ˈfiːlɪŋ/ (cảm giác) có /iː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhân (bánh)",
+    "definition": "Phần bên trong bánh, kẹo hoặc món cuộn.",
+    "examples": [
+     {
+      "en": "What filling do you like in your mooncake?",
+      "vi": "Bạn thích bánh trung thu nhân gì?"
+     },
+     {
+      "en": "This cake has a green bean filling.",
+      "vi": "Chiếc bánh này nhân đậu xanh."
+     },
+     {
+      "en": "The filling of the spring rolls is pork and mushroom.",
+      "vi": "Nhân nem có thịt lợn và nấm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chỗ trám răng",
+    "definition": "Chất được bác sĩ nha khoa trám vào lỗ sâu răng.",
+    "examples": [
+     {
+      "en": "I had a filling at the dentist yesterday.",
+      "vi": "Hôm qua tôi đi nha sĩ trám răng."
+     },
+     {
+      "en": "One of my fillings fell out.",
+      "vi": "Một chỗ trám răng của tôi bị bong ra."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "no bụng, chắc dạ",
+    "definition": "(Món ăn) làm người ăn thấy no nhanh.",
+    "examples": [
+     {
+      "en": "Sticky rice is very filling.",
+      "vi": "Xôi ăn rất no."
+     },
+     {
+      "en": "This soup is light but filling.",
+      "vi": "Món súp này nhẹ nhưng ăn vẫn no."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fillings"
+   },
+   {
+    "label": "Động từ",
+    "form": "fill"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lotus seed filling",
+    "vi": "nhân hạt sen"
+   },
+   {
+    "en": "mixed nut filling",
+    "vi": "nhân thập cẩm"
+   },
+   {
+    "en": "green bean filling",
+    "vi": "nhân đậu xanh"
+   },
+   {
+    "en": "have a filling",
+    "vi": "trám răng"
+   }
+  ],
+  "usage_notes": [
+   "Nhân bánh dùng filling; “nhân” trong nghĩa nhân vật hay nhân cách là từ khác hoàn toàn.",
+   "Tính từ filling nghĩa là ăn no, rất hay dùng khi nói về món ăn."
+  ],
+  "confusables": [
+   {
+    "word": "feeling",
+    "note": "cảm giác, đọc /ˈfiːlɪŋ/."
+   }
+  ],
+  "related": [
+   "fill",
+   "mooncake",
+   "stuffing",
+   "dentist"
+  ]
+ },
+ "fruit-tray": {
+  "ipa": {
+   "uk": "/ˈfruːt treɪ/",
+   "us": "/ˈfruːt treɪ/"
+  },
+  "syllables": "fruit tray",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở “fruit”; “tray” có cụm /tr/ liền và nguyên âm đôi /eɪ/.",
+   "Đừng nhầm “tray” /treɪ/ với “tree” /triː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mâm hoa quả, mâm cỗ Trung thu",
+    "definition": "Mâm bày hoa quả, bánh kẹo để cúng hoặc phá cỗ, nhất là đêm Trung thu và ngày Tết.",
+    "examples": [
+     {
+      "en": "Mum arranged a beautiful fruit tray for the Mid-Autumn Festival.",
+      "vi": "Mẹ bày một mâm cỗ Trung thu thật đẹp."
+     },
+     {
+      "en": "The children enjoyed the fruit tray under the full moon.",
+      "vi": "Bọn trẻ phá cỗ dưới trăng rằm."
+     },
+     {
+      "en": "We put a fruit tray on the altar at Tet.",
+      "vi": "Ngày Tết chúng tôi đặt mâm ngũ quả lên bàn thờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fruit trays"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "arrange a fruit tray",
+    "vi": "bày mâm cỗ, bày mâm quả"
+   },
+   {
+    "en": "five-fruit tray",
+    "vi": "mâm ngũ quả"
+   },
+   {
+    "en": "Mid-Autumn fruit tray",
+    "vi": "mâm cỗ Trung thu"
+   }
+  ],
+  "usage_notes": [
+   "“Phá cỗ” có thể diễn đạt là enjoy the fruit tray hoặc have the Mid-Autumn feast.",
+   "Mâm ngũ quả ngày Tết là five-fruit tray."
+  ],
+  "confusables": [
+   {
+    "word": "fruit basket",
+    "note": "giỏ trái cây."
+   }
+  ],
+  "related": [
+   "fruit",
+   "tray",
+   "pomelo dog",
+   "mooncake"
+  ]
+ },
+ "fairy": {
+  "ipa": {
+   "uk": "/ˈfeəri/",
+   "us": "/ˈferi/"
+  },
+  "syllables": "fair·y",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /feə/ (Anh) như “phe-ơ”, Mỹ /fer/: FE-ri.",
+   "Khác “ferry” /ˈferi/ (phà) trong giọng Anh; giọng Mỹ gần như giống nhau."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nàng tiên, bà tiên",
+    "definition": "Sinh vật nhỏ bé có phép thuật, thường có cánh, trong truyện cổ tích.",
+    "examples": [
+     {
+      "en": "A fairy helped Tam become beautiful again.",
+      "vi": "Bà tiên giúp Tấm trở lại xinh đẹp."
+     },
+     {
+      "en": "The little girl dressed up as a fairy.",
+      "vi": "Cô bé hóa trang thành nàng tiên."
+     },
+     {
+      "en": "The fairy waved her magic wand.",
+      "vi": "Nàng tiên vẫy cây đũa thần."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fairies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fairy tale",
+    "vi": "truyện cổ tích",
+    "example": "Cinderella is my favourite fairy tale."
+   },
+   {
+    "en": "fairy lights",
+    "vi": "đèn nháy trang trí"
+   },
+   {
+    "en": "tooth fairy",
+    "vi": "tiên răng"
+   },
+   {
+    "en": "fairy wings",
+    "vi": "cánh tiên"
+   }
+  ],
+  "usage_notes": [
+   "Truyện cổ tích là fairy tale hoặc fairy story.",
+   "“Ông Bụt” trong truyện Việt thường dịch là Buddha hoặc a fairy godfather."
+  ],
+  "confusables": [
+   {
+    "word": "ferry",
+    "note": "phà."
+   },
+   {
+    "word": "fair",
+    "note": "hội chợ; công bằng."
+   }
+  ],
+  "related": [
+   "fairy tale",
+   "fairy godmother",
+   "elf",
+   "magic",
+   "witch"
+  ]
+ },
+ "fairy-godmother": {
+  "ipa": {
+   "uk": "/ˌfeəri ˈɡɒdmʌðə/",
+   "us": "/ˌferi ˈɡɑːdmʌðər/"
+  },
+  "syllables": "fair·y god·moth·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm chính ở “god”: phe-ri GOD-mơ-đơ.",
+   "“th” trong mother là /ð/, rung lưỡi giữa răng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bà tiên (đỡ đầu)",
+    "definition": "Bà tiên trong truyện cổ tích dùng phép thuật giúp đỡ nhân vật chính.",
+    "examples": [
+     {
+      "en": "Cinderella's fairy godmother turned a pumpkin into a coach.",
+      "vi": "Bà tiên biến quả bí thành cỗ xe cho Lọ Lem."
+     },
+     {
+      "en": "The fairy godmother granted her three wishes.",
+      "vi": "Bà tiên ban cho cô ba điều ước."
+     },
+     {
+      "en": "I wish I had a fairy godmother to help with my homework.",
+      "vi": "Ước gì có bà tiên giúp tôi làm bài tập."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người ra tay giúp đỡ",
+    "definition": "Người giúp ai đó bất ngờ và rất nhiều, như có phép màu.",
+    "examples": [
+     {
+      "en": "My aunt was my fairy godmother when I moved to Hanoi.",
+      "vi": "Dì tôi như bà tiên giúp đỡ tôi khi tôi chuyển ra Hà Nội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fairy godmothers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "grant a wish",
+    "vi": "ban điều ước"
+   },
+   {
+    "en": "magic wand",
+    "vi": "đũa thần"
+   },
+   {
+    "en": "like a fairy godmother",
+    "vi": "như một bà tiên"
+   }
+  ],
+  "usage_notes": [
+   "Trong truyện Việt, “ông Bụt” và “bà Tiên” thường giữ vai trò giống fairy godmother."
+  ],
+  "related": [
+   "fairy",
+   "godmother",
+   "magic",
+   "wish"
+  ]
+ },
+ "fairy-dust": {
+  "ipa": {
+   "uk": "/ˈfeəri dʌst/",
+   "us": "/ˈferi dʌst/"
+  },
+  "syllables": "fai·ry dust",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“fairy” đọc /ˈfeəri/ “PHE-ri”, không đọc “phai-ri”.",
+   "“dust” /dʌst/ với /ʌ/ như “ắ”, giữ /st/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bụi tiên",
+    "definition": "Thứ bụi lấp lánh có phép thuật của các nàng tiên, giúp người ta bay hoặc biến hóa.",
+    "examples": [
+     {
+      "en": "Tinker Bell sprinkled fairy dust on the children.",
+      "vi": "Tinker Bell rắc bụi tiên lên bọn trẻ."
+     },
+     {
+      "en": "With a little fairy dust, Peter could fly.",
+      "vi": "Chỉ cần chút bụi tiên, Peter có thể bay."
+     },
+     {
+      "en": "The cake was covered in sparkly fairy dust.",
+      "vi": "Chiếc bánh được rắc kim tuyến lấp lánh như bụi tiên."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sprinkle fairy dust",
+    "vi": "rắc bụi tiên"
+   },
+   {
+    "en": "a pinch of fairy dust",
+    "vi": "một nhúm bụi tiên"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được; nghĩa bóng chỉ thứ tạo hiệu ứng kỳ diệu nhưng không thật."
+  ],
+  "related": [
+   "fairy",
+   "magic",
+   "wings",
+   "sparkle"
+  ]
+ },
+ "fairy-tale": {
+  "ipa": {
+   "uk": "/ˈfeəri teɪl/",
+   "us": "/ˈferi teɪl/"
+  },
+  "syllables": "fai·ry tale",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“fairy” đọc /ˈfeəri/ “PHE-ri”; “tale” /teɪl/ đọc giống “tail”.",
+   "Nhấn vào “FAI-ry”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "truyện cổ tích",
+    "definition": "Câu chuyện cho trẻ em có phép thuật, tiên, phù thủy và thường kết thúc có hậu.",
+    "examples": [
+     {
+      "en": "My grandmother told me fairy tales every night.",
+      "vi": "Tối nào bà cũng kể chuyện cổ tích cho tôi."
+     },
+     {
+      "en": "Tam Cam is a famous Vietnamese fairy tale.",
+      "vi": "Tấm Cám là truyện cổ tích Việt Nam nổi tiếng."
+     },
+     {
+      "en": "Most fairy tales have a happy ending.",
+      "vi": "Phần lớn truyện cổ tích đều có kết thúc có hậu."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "như trong cổ tích",
+    "definition": "Đẹp, lãng mạn, hạnh phúc như chuyện cổ tích (thường viết fairy-tale trước danh từ).",
+    "examples": [
+     {
+      "en": "They had a fairy-tale wedding by the sea.",
+      "vi": "Họ có đám cưới đẹp như cổ tích bên bờ biển."
+     },
+     {
+      "en": "It was a fairy-tale ending for the team.",
+      "vi": "Đó là cái kết như mơ cho cả đội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fairy tales"
+   },
+   {
+    "label": "Tính từ ghép",
+    "form": "fairy-tale"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "read a fairy tale",
+    "vi": "đọc truyện cổ tích"
+   },
+   {
+    "en": "fairy-tale ending",
+    "vi": "kết thúc có hậu như cổ tích"
+   },
+   {
+    "en": "fairy-tale castle",
+    "vi": "lâu đài như trong cổ tích"
+   },
+   {
+    "en": "classic fairy tales",
+    "vi": "truyện cổ tích kinh điển"
+   }
+  ],
+  "usage_notes": [
+   "Có thể viết “fairytale” (liền); khi làm tính từ trước danh từ thường có gạch nối: a fairy-tale romance.",
+   "“tale” (câu chuyện) khác “tail” (cái đuôi) về chính tả dù đọc giống nhau."
+  ],
+  "confusables": [
+   {
+    "word": "legend",
+    "note": "truyền thuyết, gắn với nhân vật/sự kiện lịch sử."
+   },
+   {
+    "word": "fable",
+    "note": "truyện ngụ ngôn, thường có con vật và bài học."
+   }
+  ],
+  "synonyms": [
+   "fairy story",
+   "folk tale"
+  ],
+  "related": [
+   "once-upon-a-time",
+   "happily-ever-after",
+   "princess",
+   "legend",
+   "storybook"
+  ]
+ },
+ "flying-horse": {
+  "ipa": {
+   "uk": "/ˌflaɪɪŋ ˈhɔːs/",
+   "us": "/ˌflaɪɪŋ ˈhɔːrs/"
+  },
+  "syllables": "fly·ing horse",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“flying” /ˈflaɪɪŋ/: “PHLAI-ing”, hai âm tiết.",
+   "“horse” /hɔːs/: chữ “h” bật hơi, cuối là /s/ chứ không /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngựa có cánh, ngựa bay",
+    "definition": "Con ngựa trong thần thoại có cánh và bay được, như Pegasus.",
+    "examples": [
+     {
+      "en": "Pegasus is a famous flying horse in Greek myths.",
+      "vi": "Pegasus là con ngựa có cánh nổi tiếng trong thần thoại Hy Lạp."
+     },
+     {
+      "en": "The hero rode a flying horse over the mountains.",
+      "vi": "Người anh hùng cưỡi ngựa bay vượt qua núi."
+     },
+     {
+      "en": "Saint Giong rode an iron horse into the sky.",
+      "vi": "Thánh Gióng cưỡi ngựa sắt bay về trời."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "flying horses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ride a flying horse",
+    "vi": "cưỡi ngựa bay"
+   },
+   {
+    "en": "winged horse",
+    "vi": "ngựa có cánh"
+   }
+  ],
+  "usage_notes": [
+   "Ngựa có cánh còn gọi là “winged horse” hoặc tên riêng “Pegasus”.",
+   "Ngựa sắt của Thánh Gióng tiếng Anh thường dịch là “iron horse”."
+  ],
+  "synonyms": [
+   "winged horse",
+   "Pegasus"
+  ],
+  "related": [
+   "horse",
+   "wings",
+   "legend",
+   "unicorn"
+  ]
+ },
+ "fyi": {
+  "ipa": {
+   "uk": "/ˌef ˌwaɪ ˈaɪ/",
+   "us": "/ˌef ˌwaɪ ˈaɪ/"
+  },
+  "syllables": "F·Y·I",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ép – oai – ai” /ˌef waɪ ˈaɪ/, nhấn chữ I cuối.",
+   "Chữ Y đọc /waɪ/ “oai”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "xin báo để bạn biết (FYI)",
+    "definition": "Viết tắt của for your information: dùng khi chia sẻ thông tin, không cần người nhận làm gì.",
+    "examples": [
+     {
+      "en": "FYI, the meeting has moved to 3 pm.",
+      "vi": "Thông báo để mọi người biết, cuộc họp dời sang 3 giờ chiều."
+     },
+     {
+      "en": "I'm forwarding this email to you FYI.",
+      "vi": "Tôi chuyển tiếp email này để anh nắm thông tin."
+     },
+     {
+      "en": "FYI, the office will close early on Friday.",
+      "vi": "Lưu ý, văn phòng sẽ đóng cửa sớm vào thứ Sáu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "for your information"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "just FYI",
+    "vi": "chỉ để bạn biết thôi"
+   },
+   {
+    "en": "forward FYI",
+    "vi": "chuyển tiếp để biết"
+   }
+  ],
+  "usage_notes": [
+   "Thường đặt ở đầu câu, theo sau là dấu phẩy: FYI, ...",
+   "Nói “for your information” bằng giọng mạnh có thể nghe hơi gắt, như muốn sửa lưng người khác."
+  ],
+  "related": [
+   "btw",
+   "cc",
+   "email",
+   "asap"
+  ]
+ },
+ "faq": {
+  "ipa": {
+   "uk": "/ˌef eɪ ˈkjuː/",
+   "us": "/ˌef eɪ ˈkjuː/"
+  },
+  "syllables": "F·A·Q",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ép – ây – kiu” /ˌef eɪ ˈkjuː/; một số người đọc như từ /fæk/.",
+   "Chữ Q đọc /kjuː/ “kiu”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "câu hỏi thường gặp (FAQ)",
+    "definition": "Viết tắt của frequently asked questions: danh sách câu hỏi hay gặp kèm câu trả lời.",
+    "examples": [
+     {
+      "en": "Please read the FAQ before contacting us.",
+      "vi": "Vui lòng đọc mục câu hỏi thường gặp trước khi liên hệ."
+     },
+     {
+      "en": "The FAQ page explains how to pay.",
+      "vi": "Trang câu hỏi thường gặp giải thích cách thanh toán."
+     },
+     {
+      "en": "Your question is answered in our FAQs.",
+      "vi": "Câu hỏi của bạn đã có trong phần FAQ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "frequently asked questions"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "FAQs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "FAQ page",
+    "vi": "trang câu hỏi thường gặp"
+   },
+   {
+    "en": "FAQ section",
+    "vi": "mục hỏi đáp"
+   },
+   {
+    "en": "check the FAQs",
+    "vi": "xem phần câu hỏi thường gặp"
+   }
+  ],
+  "usage_notes": [
+   "Viết “an FAQ” nếu đọc từng chữ (F = /ef/), “a FAQ” nếu đọc /fæk/; trên web thường chỉ dùng “the FAQ(s)”."
+  ],
+  "related": [
+   "question",
+   "website",
+   "help",
+   "support"
+  ]
+ },
+ "fdi": {
+  "ipa": {
+   "uk": "/ˌef ˌdiː ˈaɪ/",
+   "us": "/ˌef ˌdiː ˈaɪ/"
+  },
+  "syllables": "F·D·I",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “ép – đi – ai” /ˌef diː ˈaɪ/.",
+   "Nhấn chữ I cuối."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "đầu tư trực tiếp nước ngoài (FDI)",
+    "definition": "Viết tắt của foreign direct investment: tiền nước ngoài đầu tư trực tiếp vào nhà máy, doanh nghiệp trong nước.",
+    "examples": [
+     {
+      "en": "Vietnam attracts a lot of FDI.",
+      "vi": "Việt Nam thu hút nhiều vốn FDI."
+     },
+     {
+      "en": "FDI in electronics has grown fast.",
+      "vi": "FDI vào ngành điện tử tăng nhanh."
+     },
+     {
+      "en": "She works for an FDI company in Bac Ninh.",
+      "vi": "Cô ấy làm cho một công ty FDI ở Bắc Ninh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "foreign direct investment"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "attract FDI",
+    "vi": "thu hút FDI"
+   },
+   {
+    "en": "FDI inflows",
+    "vi": "dòng vốn FDI"
+   },
+   {
+    "en": "FDI enterprise",
+    "vi": "doanh nghiệp FDI"
+   }
+  ],
+  "usage_notes": [
+   "“công ty FDI” trong tiếng Anh tự nhiên hơn là “foreign-invested company”.",
+   "Viết “an FDI company” vì F đọc /ef/."
+  ],
+  "related": [
+   "investment",
+   "gdp",
+   "economy",
+   "factory"
+  ]
+ },
+ "folk-song": {
+  "ipa": {
+   "uk": "/ˈfəʊk sɒŋ/",
+   "us": "/ˈfoʊk sɔːŋ/"
+  },
+  "syllables": "folk song",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ “l” trong “folk” câm: /fəʊk/ “phâuk”.",
+   "“song” kết thúc bằng /ŋ/, không bật /g/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bài dân ca",
+    "definition": "Bài hát truyền thống của một vùng, dân tộc, được truyền miệng qua nhiều đời.",
+    "examples": [
+     {
+      "en": "My grandmother sings folk songs to the kids.",
+      "vi": "Bà tôi hát dân ca cho bọn trẻ nghe."
+     },
+     {
+      "en": "Each region of Vietnam has its own folk songs.",
+      "vi": "Mỗi vùng miền Việt Nam có những bài dân ca riêng."
+     },
+     {
+      "en": "We learned a Nghe Tinh folk song at school.",
+      "vi": "Chúng tôi học một bài dân ca Nghệ Tĩnh ở trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "folk songs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "traditional folk song",
+    "vi": "bài dân ca truyền thống"
+   },
+   {
+    "en": "sing a folk song",
+    "vi": "hát dân ca"
+   },
+   {
+    "en": "folk music",
+    "vi": "nhạc dân gian"
+   },
+   {
+    "en": "lullaby",
+    "vi": "bài hát ru"
+   }
+  ],
+  "usage_notes": [
+   "“folk” nghĩa là thuộc về dân gian: folk music, folk dance, folk tale, folk-game."
+  ],
+  "synonyms": [
+   "traditional song"
+  ],
+  "related": [
+   "folk",
+   "quan-ho-singing",
+   "lullaby",
+   "ca-tru",
+   "folk-game"
+  ]
+ },
+ "floating-market": {
+  "ipa": {
+   "uk": "/ˌfləʊtɪŋ ˈmɑːkɪt/",
+   "us": "/ˌfloʊtɪŋ ˈmɑːrkɪt/"
+  },
+  "syllables": "float·ing mar·ket",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“floating” /ˈfləʊtɪŋ/: “PHLÂU-ting”; giọng Mỹ “t” đọc gần /d/.",
+   "“market” nhấn âm đầu: MAR-kit."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chợ nổi",
+    "definition": "Chợ họp trên sông, người mua bán trên thuyền, đặc trưng của miền Tây Nam Bộ.",
+    "examples": [
+     {
+      "en": "Cai Rang is the biggest floating market in Can Tho.",
+      "vi": "Cái Răng là chợ nổi lớn nhất Cần Thơ."
+     },
+     {
+      "en": "You must get up early to visit the floating market.",
+      "vi": "Bạn phải dậy sớm để đi chợ nổi."
+     },
+     {
+      "en": "Sellers hang their goods on a pole at the floating market.",
+      "vi": "Ở chợ nổi, người bán treo hàng trên cây bẹo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "floating markets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "visit a floating market",
+    "vi": "đi chợ nổi"
+   },
+   {
+    "en": "Mekong Delta",
+    "vi": "đồng bằng sông Cửu Long"
+   },
+   {
+    "en": "boat seller",
+    "vi": "người bán hàng trên thuyền"
+   }
+  ],
+  "usage_notes": [
+   "Cây bẹo (cây sào treo hàng) có thể giải thích là “a pole to show what is for sale”."
+  ],
+  "related": [
+   "market",
+   "boat",
+   "river",
+   "mekong",
+   "float"
+  ]
+ },
+ "folk-game": {
+  "ipa": {
+   "uk": "/ˈfəʊk ɡeɪm/",
+   "us": "/ˈfoʊk ɡeɪm/"
+  },
+  "syllables": "folk game",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ “l” trong “folk” câm: /fəʊk/.",
+   "“game” /ɡeɪm/ với nguyên âm đôi /eɪ/, khép môi ở /m/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trò chơi dân gian",
+    "definition": "Trò chơi truyền thống được truyền qua nhiều thế hệ, như kéo co, ô ăn quan, nhảy dây.",
+    "examples": [
+     {
+      "en": "Tug of war is a popular folk game.",
+      "vi": "Kéo co là trò chơi dân gian phổ biến."
+     },
+     {
+      "en": "Children play folk games at the Mid-Autumn Festival.",
+      "vi": "Trẻ em chơi trò chơi dân gian vào Tết Trung thu."
+     },
+     {
+      "en": "Our school holds a folk game day every spring.",
+      "vi": "Trường tôi tổ chức ngày hội trò chơi dân gian mỗi mùa xuân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "folk games"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "traditional folk game",
+    "vi": "trò chơi dân gian truyền thống"
+   },
+   {
+    "en": "tug of war",
+    "vi": "kéo co"
+   },
+   {
+    "en": "blind man's buff",
+    "vi": "bịt mắt bắt dê"
+   },
+   {
+    "en": "play folk games",
+    "vi": "chơi trò chơi dân gian"
+   }
+  ],
+  "usage_notes": [
+   "Cũng nói “traditional game”."
+  ],
+  "synonyms": [
+   "traditional game"
+  ],
+  "related": [
+   "folk-song",
+   "human-chess",
+   "bamboo-dance",
+   "village-festival",
+   "game"
+  ]
+ },
+ "folk-dance": {
+  "ipa": {
+   "uk": "/ˈfəʊk dɑːns/",
+   "us": "/ˈfoʊk dæns/"
+  },
+  "syllables": "folk dance",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ “l” trong “folk” câm: đọc /fəʊk/ như “phâuk”, không đọc “phôn-k”.",
+   "“dance” giọng Anh /dɑːns/, giọng Mỹ /dæns/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "múa dân gian, điệu múa dân gian",
+    "definition": "Điệu múa truyền thống của một dân tộc hay vùng miền.",
+    "examples": [
+     {
+      "en": "Students performed a folk dance at the school festival.",
+      "vi": "Học sinh biểu diễn múa dân gian ở lễ hội trường."
+     },
+     {
+      "en": "The bamboo dance is a popular folk dance in Vietnam.",
+      "vi": "Múa sạp là điệu múa dân gian phổ biến ở Việt Nam."
+     },
+     {
+      "en": "Each ethnic group has its own folk dances.",
+      "vi": "Mỗi dân tộc có những điệu múa dân gian riêng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "folk dances"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "perform a folk dance",
+    "vi": "biểu diễn múa dân gian"
+   },
+   {
+    "en": "traditional folk dance",
+    "vi": "điệu múa dân gian truyền thống"
+   },
+   {
+    "en": "folk music",
+    "vi": "nhạc dân gian",
+    "example": "They danced to folk music."
+   },
+   {
+    "en": "folk song",
+    "vi": "dân ca"
+   }
+  ],
+  "usage_notes": [
+   "Đếm được khi nói một điệu múa (a folk dance); có thể dùng chung chỉ loại hình (She studies folk dance).",
+   "“Folk” còn ghép với nhiều từ: folk song, folk tale, folk art."
+  ],
+  "related": [
+   "dance",
+   "folk",
+   "folk song",
+   "traditional",
+   "festival"
+  ]
+ },
+ "farewell-party": {
+  "ipa": {
+   "uk": "/ˌfeəˈwel ˌpɑːti/",
+   "us": "/ˌferˈwel ˌpɑːrt̬i/"
+  },
+  "syllables": "fare·well par·ty",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“farewell” nhấn âm thứ hai: fare-WELL; “fare” đọc /feə/ như “phe-ơ”.",
+   "“party” giọng Mỹ âm /t/ đọc nhẹ gần /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiệc chia tay",
+    "definition": "Bữa tiệc tổ chức để tạm biệt người sắp nghỉ việc, chuyển đi hoặc đi xa.",
+    "examples": [
+     {
+      "en": "We had a farewell party for Mr Nam on Friday.",
+      "vi": "Thứ Sáu chúng tôi tổ chức tiệc chia tay anh Nam."
+     },
+     {
+      "en": "She cried at her farewell party.",
+      "vi": "Cô ấy khóc trong tiệc chia tay của mình."
+     },
+     {
+      "en": "Let's throw a farewell party before you go abroad.",
+      "vi": "Tổ chức tiệc chia tay trước khi bạn đi nước ngoài nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "farewell parties"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "throw a farewell party",
+    "vi": "tổ chức tiệc chia tay"
+   },
+   {
+    "en": "farewell gift",
+    "vi": "quà chia tay"
+   },
+   {
+    "en": "say farewell",
+    "vi": "nói lời tạm biệt"
+   },
+   {
+    "en": "leaving party",
+    "vi": "tiệc chia tay (Anh, thân mật)"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay nói “leaving party” hoặc “leaving do” trong văn nói.",
+   "Dùng “for”: a farewell party for someone."
+  ],
+  "synonyms": [
+   "leaving party",
+   "send-off"
+  ],
+  "antonyms": [
+   "welcome party"
+  ],
+  "related": [
+   "farewell",
+   "party",
+   "goodbye",
+   "year-end-party"
+  ]
+ },
+ "feedback": {
+  "ipa": {
+   "uk": "/ˈfiːdbæk/",
+   "us": "/ˈfiːdbæk/"
+  },
+  "syllables": "feed·back",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FEED-back. “feed” có “i” dài, /d/ cuối nối nhẹ sang /b/.",
+   "“back” /bæk/ mở miệng rộng, /k/ cuối dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhận xét, góp ý",
+    "definition": "Ý kiến về việc ai đó đã làm, để họ biết chỗ tốt và chỗ cần sửa.",
+    "examples": [
+     {
+      "en": "Thank you for your feedback on my report.",
+      "vi": "Cảm ơn anh đã góp ý cho bản báo cáo của tôi."
+     },
+     {
+      "en": "The teacher gives feedback after every test.",
+      "vi": "Cô giáo nhận xét sau mỗi bài kiểm tra."
+     },
+     {
+      "en": "We got a lot of positive feedback from customers.",
+      "vi": "Chúng tôi nhận được nhiều phản hồi tích cực từ khách hàng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng rít (âm thanh)",
+    "definition": "Tiếng hú, rít khó chịu khi micro bắt lại âm từ loa.",
+    "examples": [
+     {
+      "en": "There was loud feedback from the microphone.",
+      "vi": "Micro phát ra tiếng rít to."
+     },
+     {
+      "en": "Move the mic away from the speaker to stop the feedback.",
+      "vi": "Đưa micro ra xa loa để hết tiếng rít."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "give feedback",
+    "vi": "góp ý, nhận xét",
+    "example": "Can you give me some feedback?"
+   },
+   {
+    "en": "get feedback",
+    "vi": "nhận phản hồi"
+   },
+   {
+    "en": "positive feedback",
+    "vi": "phản hồi tích cực"
+   },
+   {
+    "en": "negative feedback",
+    "vi": "phản hồi tiêu cực"
+   },
+   {
+    "en": "feedback on",
+    "vi": "nhận xét về"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: không nói “a feedback” hay “feedbacks”; nói “some feedback” hoặc “a piece of feedback”.",
+   "Giới từ đi kèm: feedback on/about something, feedback from someone."
+  ],
+  "synonyms": [
+   "comments",
+   "response",
+   "review"
+  ],
+  "related": [
+   "comment",
+   "review",
+   "opinion",
+   "survey",
+   "mentor"
+  ]
  }
 }

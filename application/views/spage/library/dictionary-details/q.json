@@ -1531,5 +1531,793 @@
    "collect-data",
    "question"
   ]
+ },
+ "quarter-past": {
+  "ipa": {
+   "uk": "/ˌkwɔːtə ˈpɑːst/",
+   "us": "/ˌkwɔːrtər ˈpæst/"
+  },
+  "syllables": "quar·ter past",
+  "level": "A1",
+  "pronunciation_tips": [
+   "\"Quarter\" đọc /ˈkwɔːtə/, âm \"qu\" là /kw/; giọng Mỹ thường đọc \"t\" thành âm bật nhẹ giống /d/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "giờ mười lăm (giờ + 15 phút)",
+    "definition": "Cách nói giờ: 15 phút sau một giờ chẵn.",
+    "pattern": "(a) quarter past + giờ",
+    "examples": [
+     {
+      "en": "It's quarter past three.",
+      "vi": "Bây giờ là ba giờ mười lăm."
+     },
+     {
+      "en": "The bus leaves at a quarter past eight.",
+      "vi": "Xe buýt chạy lúc tám giờ mười lăm."
+     },
+     {
+      "en": "I get up at quarter past six.",
+      "vi": "Tôi dậy lúc sáu giờ mười lăm."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Có thể nói \"a quarter past\" hoặc \"quarter past\"; cả hai đều đúng.",
+   "Người Mỹ còn dùng \"quarter after\": quarter after three = 3:15."
+  ],
+  "confusables": [
+   {
+    "word": "quarter to",
+    "note": "kém mười lăm (15 phút trước giờ chẵn)."
+   }
+  ],
+  "related": [
+   "half-past",
+   "quarter-to",
+   "quarter-of-an-hour"
+  ]
+ },
+ "quarter-to": {
+  "ipa": {
+   "uk": "/ˌkwɔːtə ˈtuː/",
+   "us": "/ˌkwɔːrtər ˈtuː/"
+  },
+  "syllables": "quar·ter to",
+  "level": "A1",
+  "pronunciation_tips": [
+   "\"To\" ở cuối câu giờ thường đọc yếu /tə/: quarter to nine /ˌkwɔːtə tə ˈnaɪn/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "kém mười lăm",
+    "definition": "Cách nói giờ: còn 15 phút nữa là đến giờ chẵn.",
+    "pattern": "(a) quarter to + giờ",
+    "examples": [
+     {
+      "en": "It's quarter to ten.",
+      "vi": "Bây giờ là mười giờ kém mười lăm."
+     },
+     {
+      "en": "The class ends at a quarter to five.",
+      "vi": "Lớp học kết thúc lúc năm giờ kém mười lăm."
+     },
+     {
+      "en": "I arrived at quarter to seven.",
+      "vi": "Tôi đến lúc bảy giờ kém mười lăm."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Quarter to nine = 8:45, không phải 9:15.",
+   "Người Mỹ còn nói \"quarter of\" hoặc \"quarter till\" với cùng nghĩa."
+  ],
+  "confusables": [
+   {
+    "word": "quarter past",
+    "note": "giờ mười lăm (giờ + 15 phút)."
+   }
+  ],
+  "related": [
+   "quarter-past",
+   "half-past",
+   "o'clock"
+  ]
+ },
+ "quarter-of-an-hour": {
+  "ipa": {
+   "uk": "/ˌkwɔːtər əv ən ˈaʊə/",
+   "us": "/ˌkwɔːrtər əv ən ˈaʊər/"
+  },
+  "syllables": "quar·ter of an hour",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc nối \"quarter of an\" thành một chuỗi, \"of\" yếu /əv/; \"hour\" h câm."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "mười lăm phút",
+    "definition": "Một phần tư giờ, tức 15 phút.",
+    "examples": [
+     {
+      "en": "The break lasts a quarter of an hour.",
+      "vi": "Giờ ra chơi kéo dài mười lăm phút."
+     },
+     {
+      "en": "It takes a quarter of an hour to cook the noodles.",
+      "vi": "Nấu mì mất mười lăm phút."
+     },
+     {
+      "en": "He was a quarter of an hour late.",
+      "vi": "Anh ấy đến trễ mười lăm phút."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in a quarter of an hour",
+    "vi": "sau mười lăm phút nữa",
+    "example": "Dinner will be ready in a quarter of an hour."
+   }
+  ],
+  "usage_notes": [
+   "Thường có \"a\" phía trước: a quarter of an hour.",
+   "Trong giao tiếp, người ta hay nói đơn giản \"fifteen minutes\"."
+  ],
+  "related": [
+   "half-an-hour",
+   "quarter-past",
+   "quarter-to"
+  ]
+ },
+ "quadrilateral": {
+  "ipa": {
+   "uk": "/ˌkwɒdrɪˈlætərəl/",
+   "us": "/ˌkwɑːdrəˈlætərəl/"
+  },
+  "syllables": "quad·ri·lat·er·al",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở âm tiết thứ ba: quad-ri-LAT-er-al.",
+   "\"Qua\" đọc /kwɒ/, giống \"quốt\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình tứ giác",
+    "definition": "Hình phẳng có bốn cạnh và bốn góc.",
+    "examples": [
+     {
+      "en": "A square is a special quadrilateral.",
+      "vi": "Hình vuông là một tứ giác đặc biệt."
+     },
+     {
+      "en": "Draw a quadrilateral with no right angles.",
+      "vi": "Vẽ một tứ giác không có góc vuông."
+     },
+     {
+      "en": "The angles of a quadrilateral add up to 360 degrees.",
+      "vi": "Tổng các góc của tứ giác bằng 360 độ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "có bốn cạnh",
+    "definition": "Có hình dạng gồm bốn cạnh.",
+    "examples": [
+     {
+      "en": "The field has a quadrilateral shape.",
+      "vi": "Cánh đồng có hình tứ giác."
+     },
+     {
+      "en": "This is a quadrilateral tile.",
+      "vi": "Đây là viên gạch hình tứ giác."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quadrilaterals"
+   }
+  ],
+  "usage_notes": [
+   "Hình vuông, hình chữ nhật, hình thoi, hình bình hành, hình thang đều là quadrilateral."
+  ],
+  "related": [
+   "square",
+   "rectangle",
+   "rhombus",
+   "trapezium",
+   "polygon"
+  ]
+ },
+ "quarter-turn": {
+  "ipa": {
+   "uk": "/ˌkwɔːtə ˈtɜːn/",
+   "us": "/ˌkwɔːrtər ˈtɝːn/"
+  },
+  "syllables": "quar·ter turn",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Turn\" có /ɜː/ như \"ơ\" dài; giọng Mỹ cuộn lưỡi /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "một phần tư vòng (quay 90 độ)",
+    "definition": "Phép quay bằng một phần tư vòng tròn, tức 90 độ.",
+    "examples": [
+     {
+      "en": "Make a quarter turn to the right.",
+      "vi": "Quay một phần tư vòng sang phải."
+     },
+     {
+      "en": "A quarter turn is the same as 90 degrees.",
+      "vi": "Quay một phần tư vòng bằng 90 độ."
+     },
+     {
+      "en": "Give the shape a quarter turn clockwise.",
+      "vi": "Xoay hình một phần tư vòng theo chiều kim đồng hồ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quarter turns"
+   }
+  ],
+  "usage_notes": [
+   "Bốn lần \"quarter turn\" là một vòng đầy đủ (full turn)."
+  ],
+  "related": [
+   "half-turn",
+   "right-angle",
+   "rotate",
+   "clockwise"
+  ]
+ },
+ "quotient": {
+  "ipa": {
+   "uk": "/ˈkwəʊʃnt/",
+   "us": "/ˈkwoʊʃnt/"
+  },
+  "syllables": "quo·tient",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /ˈkwəʊʃnt/: \"ti\" đọc /ʃ/, hai âm tiết KWO-shnt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thương (kết quả phép chia)",
+    "definition": "Kết quả khi chia một số cho số khác.",
+    "examples": [
+     {
+      "en": "In 12 ÷ 3 = 4, the quotient is 4.",
+      "vi": "Trong 12 : 3 = 4, thương là 4."
+     },
+     {
+      "en": "Find the quotient and the remainder.",
+      "vi": "Tìm thương và số dư."
+     },
+     {
+      "en": "The quotient of 20 and 5 is 4.",
+      "vi": "Thương của 20 và 5 là 4."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chỉ số, mức độ",
+    "definition": "Mức đo của một phẩm chất (dùng trong IQ, EQ).",
+    "examples": [
+     {
+      "en": "IQ stands for intelligence quotient.",
+      "vi": "IQ là viết tắt của chỉ số thông minh."
+     },
+     {
+      "en": "Emotional quotient is important at work.",
+      "vi": "Chỉ số cảm xúc quan trọng trong công việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quotients"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "intelligence quotient",
+    "vi": "chỉ số thông minh (IQ)",
+    "example": "His intelligence quotient is very high."
+   }
+  ],
+  "usage_notes": [
+   "Phân biệt: sum (tổng), difference (hiệu), product (tích), quotient (thương)."
+  ],
+  "related": [
+   "division",
+   "divide",
+   "remainder",
+   "product"
+  ]
+ },
+ "quiz": {
+  "ipa": {
+   "uk": "/kwɪz/",
+   "us": "/kwɪz/"
+  },
+  "syllables": "quiz",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“qu” đọc /kw/, môi tròn; âm cuối /z/ rung.",
+   "Không đọc “kuýt”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "câu đố, cuộc thi đố vui",
+    "definition": "Trò chơi hoặc cuộc thi trả lời câu hỏi kiến thức.",
+    "examples": [
+     {
+      "en": "Let's do a quiz about animals.",
+      "vi": "Mình làm câu đố về động vật nhé."
+     },
+     {
+      "en": "Our team won the English quiz.",
+      "vi": "Đội chúng tôi thắng cuộc thi đố vui tiếng Anh."
+     },
+     {
+      "en": "I love watching quiz shows on TV.",
+      "vi": "Tôi thích xem gameshow đố vui trên ti vi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bài kiểm tra nhanh",
+    "definition": "Bài kiểm tra ngắn trên lớp.",
+    "examples": [
+     {
+      "en": "We have a vocabulary quiz every Friday.",
+      "vi": "Thứ Sáu nào cũng có bài kiểm tra từ vựng."
+     },
+     {
+      "en": "The teacher gave us a pop quiz.",
+      "vi": "Cô giáo kiểm tra bất ngờ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "hỏi dồn, kiểm tra miệng",
+    "definition": "Hỏi ai nhiều câu hỏi.",
+    "examples": [
+     {
+      "en": "My mum quizzed me about my new friend.",
+      "vi": "Mẹ hỏi dồn tôi về người bạn mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quizzes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "quizzed"
+   },
+   {
+    "label": "V-ing",
+    "form": "quizzing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "quiz show",
+    "vi": "gameshow đố vui"
+   },
+   {
+    "en": "pop quiz",
+    "vi": "kiểm tra bất ngờ"
+   },
+   {
+    "en": "do a quiz",
+    "vi": "làm câu đố, làm bài kiểm tra"
+   },
+   {
+    "en": "online quiz",
+    "vi": "câu đố trực tuyến"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều và quá khứ gấp đôi “z”: quizzes, quizzed.",
+   "Quiz ngắn và nhẹ hơn test hoặc exam."
+  ],
+  "confusables": [
+   {
+    "word": "test",
+    "note": "bài kiểm tra (dài hơn)."
+   },
+   {
+    "word": "exam",
+    "note": "kỳ thi."
+   }
+  ],
+  "related": [
+   "test",
+   "exam",
+   "question",
+   "game"
+  ]
+ },
+ "queen": {
+  "ipa": {
+   "uk": "/kwiːn/",
+   "us": "/kwiːn/"
+  },
+  "syllables": "queen",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“qu” đọc /kw/, môi tròn; /iː/ dài: KWIIN.",
+   "Không đọc “quin” ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nữ hoàng",
+    "definition": "Người phụ nữ đứng đầu một vương quốc.",
+    "examples": [
+     {
+      "en": "Queen Elizabeth II ruled for seventy years.",
+      "vi": "Nữ hoàng Elizabeth II trị vì bảy mươi năm."
+     },
+     {
+      "en": "The queen gave a speech on TV.",
+      "vi": "Nữ hoàng phát biểu trên truyền hình."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hoàng hậu",
+    "definition": "Vợ của vua.",
+    "examples": [
+     {
+      "en": "The king and queen had three children.",
+      "vi": "Nhà vua và hoàng hậu có ba người con."
+     },
+     {
+      "en": "Snow White's stepmother was a wicked queen.",
+      "vi": "Mẹ kế của Bạch Tuyết là một hoàng hậu độc ác."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nữ hoàng (người giỏi nhất); quân hậu; ong chúa",
+    "definition": "Người phụ nữ nổi bật nhất trong một lĩnh vực; quân hậu trong cờ; con ong hoặc kiến chúa.",
+    "examples": [
+     {
+      "en": "She is the queen of K-pop.",
+      "vi": "Cô ấy là nữ hoàng K-pop."
+     },
+     {
+      "en": "The queen is the strongest piece in chess.",
+      "vi": "Quân hậu là quân mạnh nhất trong cờ vua."
+     },
+     {
+      "en": "The queen bee lays all the eggs.",
+      "vi": "Ong chúa đẻ tất cả trứng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "queens"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "queen bee",
+    "vi": "ong chúa"
+   },
+   {
+    "en": "beauty queen",
+    "vi": "hoa hậu"
+   },
+   {
+    "en": "drama queen",
+    "vi": "người hay làm quá"
+   },
+   {
+    "en": "queen-size bed",
+    "vi": "giường cỡ lớn (vừa)"
+   },
+   {
+    "en": "the Snow Queen",
+    "vi": "Bà chúa tuyết"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh dùng chung queen cho nữ hoàng và hoàng hậu; ngữ cảnh cho biết nghĩa nào.",
+   "Viết hoa khi đi với tên: Queen Victoria."
+  ],
+  "confusables": [
+   {
+    "word": "princess",
+    "note": "công chúa."
+   },
+   {
+    "word": "empress",
+    "note": "nữ hoàng đế, hoàng hậu của hoàng đế."
+   }
+  ],
+  "related": [
+   "king",
+   "princess",
+   "crown",
+   "throne",
+   "palace"
+  ]
+ },
+ "quest": {
+  "ipa": {
+   "uk": "/kwest/",
+   "us": "/kwest/"
+  },
+  "syllables": "quest",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“qu” đọc /kw/: “qoét-st”; giữ /st/ cuối.",
+   "Không đọc “kết” hay “quét”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cuộc truy tìm, hành trình tìm kiếm",
+    "definition": "Chuyến đi dài và khó khăn để tìm một thứ quý giá hoặc đạt một mục tiêu.",
+    "examples": [
+     {
+      "en": "The prince set out on a quest to find the magic sword.",
+      "vi": "Hoàng tử lên đường đi tìm thanh gươm thần."
+     },
+     {
+      "en": "Their quest for the treasure took ten years.",
+      "vi": "Cuộc truy tìm kho báu của họ kéo dài mười năm."
+     },
+     {
+      "en": "Life is a quest for happiness.",
+      "vi": "Cuộc đời là hành trình đi tìm hạnh phúc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nhiệm vụ (trong trò chơi)",
+    "definition": "Nhiệm vụ người chơi phải hoàn thành để nhận thưởng trong trò chơi điện tử.",
+    "examples": [
+     {
+      "en": "I finished the last quest and got a new sword.",
+      "vi": "Tôi hoàn thành nhiệm vụ cuối và nhận thanh kiếm mới."
+     },
+     {
+      "en": "This game has over a hundred quests.",
+      "vi": "Trò chơi này có hơn một trăm nhiệm vụ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quests"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "quest for something",
+    "vi": "cuộc tìm kiếm cái gì",
+    "example": "the quest for knowledge"
+   },
+   {
+    "en": "go on a quest",
+    "vi": "lên đường tìm kiếm"
+   },
+   {
+    "en": "set out on a quest",
+    "vi": "khởi hành chuyến truy tìm"
+   },
+   {
+    "en": "side quest",
+    "vi": "nhiệm vụ phụ (trò chơi)"
+   }
+  ],
+  "usage_notes": [
+   "Đi với giới từ “for”: a quest for truth, in quest of = để tìm kiếm (trang trọng)."
+  ],
+  "confusables": [
+   {
+    "word": "question",
+    "note": "câu hỏi; cùng gốc nhưng nghĩa khác."
+   },
+   {
+    "word": "request",
+    "note": "lời đề nghị."
+   }
+  ],
+  "synonyms": [
+   "search",
+   "mission",
+   "journey"
+  ],
+  "related": [
+   "adventure",
+   "hero",
+   "treasure",
+   "mission"
+  ]
+ },
+ "qa": {
+  "ipa": {
+   "uk": "/ˌkjuː ˈeɪ/",
+   "us": "/ˌkjuː ˈeɪ/"
+  },
+  "syllables": "Q·A",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “kiu – ây” /ˌkjuː ˈeɪ/.",
+   "Chữ Q đọc /kjuː/, không đọc “quy”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "đảm bảo chất lượng (QA)",
+    "definition": "Viết tắt của quality assurance: công việc kiểm tra để sản phẩm, phần mềm đạt chất lượng.",
+    "examples": [
+     {
+      "en": "He works as a QA engineer.",
+      "vi": "Anh ấy làm kỹ sư kiểm thử chất lượng."
+     },
+     {
+      "en": "The app is still in QA.",
+      "vi": "Ứng dụng vẫn đang trong giai đoạn kiểm tra chất lượng."
+     },
+     {
+      "en": "Our QA team found ten bugs.",
+      "vi": "Nhóm QA tìm ra mười lỗi."
+     }
+    ]
+   },
+   {
+    "pos": "abbreviation",
+    "vi": "hỏi đáp (Q&A)",
+    "definition": "Viết tắt của questions and answers, thường viết Q&A.",
+    "examples": [
+     {
+      "en": "There will be a Q&A after the talk.",
+      "vi": "Sẽ có phần hỏi đáp sau buổi nói chuyện."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "quality assurance"
+   },
+   {
+    "label": "Hỏi đáp",
+    "form": "Q&A"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "QA team",
+    "vi": "nhóm đảm bảo chất lượng"
+   },
+   {
+    "en": "QA tester",
+    "vi": "người kiểm thử"
+   },
+   {
+    "en": "QA engineer",
+    "vi": "kỹ sư QA"
+   },
+   {
+    "en": "QA and QC",
+    "vi": "đảm bảo và kiểm soát chất lượng"
+   }
+  ],
+  "usage_notes": [
+   "QA (đảm bảo chất lượng, phòng ngừa lỗi) khác QC (quality control: kiểm tra phát hiện lỗi ở sản phẩm).",
+   "Trong ngành phần mềm ở Việt Nam, “QA” thường chỉ người kiểm thử (tester)."
+  ],
+  "confusables": [
+   {
+    "word": "QC",
+    "note": "quality control: kiểm soát chất lượng."
+   }
+  ],
+  "related": [
+   "quality",
+   "tester",
+   "bug",
+   "sop"
+  ]
+ },
+ "quan-ho-singing": {
+  "ipa": {
+   "uk": "/ˌkwɑːn ˈhəʊ ˌsɪŋɪŋ/"
+  },
+  "syllables": "quan ho sing·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "IPA chỉ là ước lượng cách người nước ngoài đọc “quan ho”; bạn cứ đọc “quan họ” như tiếng Việt.",
+   "“singing” /ˈsɪŋɪŋ/: hai âm /ŋ/, không bật /g/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hát quan họ",
+    "definition": "Lối hát giao duyên đối đáp nam nữ của vùng Kinh Bắc (Bắc Ninh), di sản văn hóa phi vật thể của nhân loại.",
+    "examples": [
+     {
+      "en": "Quan ho singing comes from Bac Ninh.",
+      "vi": "Hát quan họ bắt nguồn từ Bắc Ninh."
+     },
+     {
+      "en": "Quan ho singing is a UNESCO heritage.",
+      "vi": "Hát quan họ là di sản được UNESCO công nhận."
+     },
+     {
+      "en": "Men and women take turns in quan ho singing.",
+      "vi": "Trong hát quan họ, nam nữ hát đối đáp với nhau."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "quan ho folk songs",
+    "vi": "dân ca quan họ"
+   },
+   {
+    "en": "Bac Ninh quan ho",
+    "vi": "quan họ Bắc Ninh"
+   },
+   {
+    "en": "call-and-response singing",
+    "vi": "lối hát đối đáp"
+   }
+  ],
+  "usage_notes": [
+   "Trong văn bản tiếng Anh thường viết “Quan ho” hoặc “Quan họ”, kèm giải thích “a style of call-and-response folk singing”."
+  ],
+  "related": [
+   "folk-song",
+   "ca-tru",
+   "cheo",
+   "village-festival",
+   "heritage-site"
+  ]
  }
 }

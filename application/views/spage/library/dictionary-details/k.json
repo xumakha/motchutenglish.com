@@ -5457,5 +5457,744 @@
    "get-back-together",
    "have-an-argument"
   ]
+ },
+ "kilometre": {
+  "ipa": {
+   "uk": "/ˈkɪləmiːtə/",
+   "us": "/kɪˈlɑːmɪtər/"
+  },
+  "syllables": "ki·lo·me·tre",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Anh thường nhấn âm đầu: KI-lo-me-tre; Mỹ thường nhấn âm thứ hai: ki-LO-me-ter.",
+   "Không đọc “ki-lô-mét” kiểu tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ki-lô-mét",
+    "definition": "Đơn vị đo độ dài, bằng 1.000 mét (viết tắt km).",
+    "examples": [
+     {
+      "en": "Hanoi is about 1,700 kilometres from Ho Chi Minh City.",
+      "vi": "Hà Nội cách TP.HCM khoảng 1.700 ki-lô-mét."
+     },
+     {
+      "en": "I live two kilometres from school.",
+      "vi": "Nhà tôi cách trường hai cây số."
+     },
+     {
+      "en": "We drove at 60 kilometres an hour.",
+      "vi": "Chúng tôi lái xe 60 ki-lô-mét một giờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kilometres"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "kilometer"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "km"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kilometres per hour",
+    "vi": "ki-lô-mét mỗi giờ (km/h)"
+   },
+   {
+    "en": "square kilometre",
+    "vi": "ki-lô-mét vuông"
+   },
+   {
+    "en": "a few kilometres away",
+    "vi": "cách vài cây số"
+   }
+  ],
+  "usage_notes": [
+   "Người Việt hay nói “cây số”; tiếng Anh dùng “kilometre”, văn nói có thể rút gọn “k” hoặc “klick” (lóng).",
+   "Mỹ thường dùng dặm (mile) thay vì km."
+  ],
+  "confusables": [
+   {
+    "word": "mile",
+    "note": "dặm, khoảng 1,6 km."
+   }
+  ],
+  "related": [
+   "metre",
+   "mile",
+   "distance"
+  ]
+ },
+ "kilogram": {
+  "ipa": {
+   "uk": "/ˈkɪləɡræm/",
+   "us": "/ˈkɪləɡræm/"
+  },
+  "syllables": "ki·lo·gram",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KI-lo-gram; âm cuối /ɡræm/ có /æ/ mở.",
+   "Viết tắt “kg”, văn nói hay dùng “kilo”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ki-lô-gam, cân",
+    "definition": "Đơn vị đo khối lượng, bằng 1.000 gam (viết tắt kg).",
+    "examples": [
+     {
+      "en": "I bought two kilograms of rice.",
+      "vi": "Tôi mua hai cân gạo."
+     },
+     {
+      "en": "The baby weighs four kilograms.",
+      "vi": "Em bé nặng bốn ki-lô-gam."
+     },
+     {
+      "en": "Mangoes are 40,000 dong a kilogram.",
+      "vi": "Xoài giá 40.000 đồng một cân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kilograms"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "kg"
+   },
+   {
+    "label": "Dạng ngắn",
+    "form": "kilo"
+   },
+   {
+    "label": "Biến thể Anh",
+    "form": "kilogramme"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a kilogram of",
+    "vi": "một cân ...",
+    "example": "a kilogram of pork"
+   },
+   {
+    "en": "per kilogram",
+    "vi": "mỗi ki-lô-gam"
+   },
+   {
+    "en": "weigh ... kilograms",
+    "vi": "nặng ... cân",
+    "example": "My bag weighs ten kilograms."
+   }
+  ],
+  "usage_notes": [
+   "Người Việt nói “cân”, tiếng Anh nói “kilo” hoặc “kilogram”, không dịch là “scale” (cái cân).",
+   "Dùng “of” trước danh từ: two kilos of beef."
+  ],
+  "confusables": [
+   {
+    "word": "scale(s)",
+    "note": "cái cân."
+   },
+   {
+    "word": "pound",
+    "note": "pao (≈0,45 kg)."
+   }
+  ],
+  "synonyms": [
+   "kilo"
+  ],
+  "related": [
+   "gram",
+   "tonne",
+   "weight",
+   "balance-scale"
+  ]
+ },
+ "kilometres-per-hour": {
+  "ipa": {
+   "uk": "/kɪˌlɒmɪtəz pər ˈaʊə/",
+   "us": "/kɪˌlɑːmətərz pər ˈaʊər/"
+  },
+  "syllables": "ki·lo·me·tres per hour",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Hour\" bắt đầu bằng âm câm \"h\": đọc /ˈaʊə/, nên đứng trước là \"an hour\".",
+   "\"Kilometre\" có hai cách nhấn: KI-lo-me-tre hoặc ki-LO-me-tre; cả hai đều được chấp nhận."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ki-lô-mét một giờ (km/h)",
+    "definition": "Đơn vị đo vận tốc: số ki-lô-mét đi được trong một giờ.",
+    "examples": [
+     {
+      "en": "The motorbike is going at 40 kilometres per hour.",
+      "vi": "Xe máy đang chạy 40 ki-lô-mét một giờ."
+     },
+     {
+      "en": "The speed limit here is 60 kilometres per hour.",
+      "vi": "Tốc độ tối đa ở đây là 60 km/h."
+     },
+     {
+      "en": "A cyclist rides at 15 kilometres per hour.",
+      "vi": "Một người đi xe đạp với vận tốc 15 km/h."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "km/h; kph"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "kilometers per hour"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at 50 kilometres per hour",
+    "vi": "với vận tốc 50 km/h",
+    "example": "The bus travels at 50 kilometres per hour."
+   },
+   {
+    "en": "miles per hour",
+    "vi": "dặm một giờ (mph)",
+    "example": "In the UK, speed is shown in miles per hour."
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt km/h thường đọc đầy đủ là \"kilometres per hour\", không đánh vần từng chữ.",
+   "Anh – Anh viết \"kilometres\", Anh – Mỹ viết \"kilometers\"."
+  ],
+  "related": [
+   "speed",
+   "distance",
+   "kilometre",
+   "hour"
+  ]
+ },
+ "kiwi": {
+  "ipa": {
+   "uk": "/ˈkiːwiː/",
+   "us": "/ˈkiːwiː/"
+  },
+  "syllables": "ki·wi",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KEE-wee; cả hai âm /iː/ đều dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả kiwi",
+    "definition": "Quả có vỏ nâu, có lông, ruột xanh với nhiều hạt đen nhỏ.",
+    "examples": [
+     {
+      "en": "Kiwis are rich in vitamin C.",
+      "vi": "Kiwi giàu vitamin C."
+     },
+     {
+      "en": "Cut the kiwi in half and eat it with a spoon.",
+      "vi": "Bổ đôi quả kiwi rồi ăn bằng thìa."
+     },
+     {
+      "en": "I added some kiwi to the fruit salad.",
+      "vi": "Tôi cho thêm kiwi vào món salad trái cây."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chim kiwi",
+    "definition": "Loài chim không bay được, sống ở New Zealand.",
+    "examples": [
+     {
+      "en": "The kiwi is a symbol of New Zealand.",
+      "vi": "Chim kiwi là biểu tượng của New Zealand."
+     },
+     {
+      "en": "A kiwi cannot fly.",
+      "vi": "Chim kiwi không bay được."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người New Zealand (thân mật)",
+    "definition": "Cách gọi thân mật người New Zealand.",
+    "examples": [
+     {
+      "en": "My English teacher is a Kiwi.",
+      "vi": "Thầy dạy tiếng Anh của tôi là người New Zealand."
+     },
+     {
+      "en": "The Kiwis won the rugby match.",
+      "vi": "Đội New Zealand thắng trận bóng bầu dục."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kiwis"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kiwi fruit",
+    "vi": "quả kiwi",
+    "example": "Kiwi fruit can be green or golden."
+   }
+  ],
+  "usage_notes": [
+   "Với nghĩa \"người New Zealand\", viết hoa: Kiwi.",
+   "Tên đầy đủ của quả là \"kiwi fruit\" hoặc \"kiwifruit\"."
+  ],
+  "related": [
+   "fruit",
+   "mango",
+   "dragon-fruit",
+   "avocado"
+  ]
+ },
+ "kumquat": {
+  "ipa": {
+   "uk": "/ˈkʌmkwɒt/",
+   "us": "/ˈkʌmkwɑːt/"
+  },
+  "syllables": "kum·quat",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: KĂM-quot.",
+   "“qu” đọc /kw/, môi tròn lại."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả quất, quả tắc",
+    "definition": "Quả họ cam rất nhỏ, vỏ ăn được, vị chua.",
+    "examples": [
+     {
+      "en": "Many families buy a kumquat tree for Tet.",
+      "vi": "Nhiều gia đình mua cây quất chơi Tết."
+     },
+     {
+      "en": "She squeezed a kumquat into her tea.",
+      "vi": "Cô ấy vắt một quả tắc vào trà."
+     },
+     {
+      "en": "Kumquat juice is cool in summer.",
+      "vi": "Nước tắc rất mát vào mùa hè."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kumquats"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kumquat tree",
+    "vi": "cây quất",
+    "example": "The kumquat tree is full of fruit."
+   },
+   {
+    "en": "kumquat juice",
+    "vi": "nước tắc, nước quất"
+   },
+   {
+    "en": "candied kumquat",
+    "vi": "mứt quất"
+   }
+  ],
+  "usage_notes": [
+   "Quất (miền Bắc) và tắc (miền Nam) thường được dịch chung là kumquat; tắc đúng ra là calamansi.",
+   "Cây quất ngày Tết là biểu tượng may mắn."
+  ],
+  "confusables": [
+   {
+    "word": "tangerine",
+    "note": "quả quýt, to và ngọt hơn."
+   },
+   {
+    "word": "lime",
+    "note": "chanh xanh."
+   }
+  ],
+  "related": [
+   "tangerine",
+   "lime",
+   "lemon",
+   "Tet"
+  ]
+ },
+ "kindergarten": {
+  "ipa": {
+   "uk": "/ˈkɪndəɡɑːtn/",
+   "us": "/ˈkɪndərɡɑːrtn/"
+  },
+  "syllables": "kin·der·gar·ten",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: KIN-đơ-ga-tn.",
+   "Viết “-ten” chứ không phải “-den”, đọc /tn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trường mẫu giáo",
+    "definition": "Trường hoặc lớp dành cho trẻ nhỏ trước khi vào tiểu học.",
+    "examples": [
+     {
+      "en": "My daughter goes to kindergarten near our house.",
+      "vi": "Con gái tôi học mẫu giáo gần nhà."
+     },
+     {
+      "en": "Children in kindergarten learn through play.",
+      "vi": "Trẻ mẫu giáo học qua trò chơi."
+     },
+     {
+      "en": "He was very shy at kindergarten.",
+      "vi": "Hồi mẫu giáo cậu bé rất nhút nhát."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kindergartens"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to kindergarten",
+    "vi": "đi học mẫu giáo"
+   },
+   {
+    "en": "kindergarten teacher",
+    "vi": "cô giáo mẫu giáo"
+   },
+   {
+    "en": "in kindergarten",
+    "vi": "đang học mẫu giáo"
+   }
+  ],
+  "usage_notes": [
+   "Ở Mỹ kindergarten là lớp dành cho trẻ 5–6 tuổi trước lớp 1; Anh thường dùng nursery school hoặc preschool.",
+   "Nói đi học không dùng mạo từ: go to kindergarten."
+  ],
+  "synonyms": [
+   "preschool",
+   "nursery school"
+  ],
+  "related": [
+   "school",
+   "primary school",
+   "teacher"
+  ]
+ },
+ "king": {
+  "ipa": {
+   "uk": "/kɪŋ/",
+   "us": "/kɪŋ/"
+  },
+  "syllables": "king",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Kết thúc bằng /ŋ/ như “ng” tiếng Việt, không bật “g”.",
+   "Âm /ɪ/ ngắn: KING, không đọc “kinh”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vua",
+    "definition": "Người đàn ông đứng đầu một vương quốc.",
+    "examples": [
+     {
+      "en": "King Ly Thai To moved the capital to Thang Long.",
+      "vi": "Vua Lý Thái Tổ dời đô về Thăng Long."
+     },
+     {
+      "en": "The king lived in a big palace.",
+      "vi": "Nhà vua sống trong một cung điện lớn."
+     },
+     {
+      "en": "Long ago, a kind king ruled this land.",
+      "vi": "Ngày xưa có một vị vua nhân từ cai trị vùng đất này."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ông vua (người giỏi nhất); quân vua (cờ, bài)",
+    "definition": "Người hoặc vật đứng đầu một lĩnh vực; quân cờ hoặc lá bài vua.",
+    "examples": [
+     {
+      "en": "The lion is the king of the jungle.",
+      "vi": "Sư tử là chúa sơn lâm."
+     },
+     {
+      "en": "Protect your king in chess.",
+      "vi": "Hãy bảo vệ quân vua khi chơi cờ."
+     },
+     {
+      "en": "I have the king of hearts.",
+      "vi": "Tôi có lá K cơ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kings"
+   },
+   {
+    "label": "Danh từ",
+    "form": "kingdom"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the King of",
+    "vi": "vua của"
+   },
+   {
+    "en": "king of the jungle",
+    "vi": "chúa sơn lâm"
+   },
+   {
+    "en": "king-size bed",
+    "vi": "giường cỡ lớn"
+   },
+   {
+    "en": "Hung Kings",
+    "vi": "các vua Hùng",
+    "example": "Hung Kings' Commemoration Day is a holiday."
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa khi đi với tên hoặc chỉ một vị vua cụ thể: King Charles, the King.",
+   "Vợ vua là queen."
+  ],
+  "confusables": [
+   {
+    "word": "emperor",
+    "note": "hoàng đế, cai trị một đế quốc."
+   },
+   {
+    "word": "queen",
+    "note": "nữ hoàng; hoàng hậu."
+   }
+  ],
+  "related": [
+   "queen",
+   "kingdom",
+   "throne",
+   "crown",
+   "palace"
+  ]
+ },
+ "kingdom": {
+  "ipa": {
+   "uk": "/ˈkɪŋdəm/",
+   "us": "/ˈkɪŋdəm/"
+  },
+  "syllables": "king·dom",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: KING-đầm.",
+   "/ŋ/ cuối “king” nối liền với /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vương quốc",
+    "definition": "Đất nước do vua hoặc nữ hoàng cai trị.",
+    "examples": [
+     {
+      "en": "The United Kingdom has a king.",
+      "vi": "Vương quốc Anh có vua."
+     },
+     {
+      "en": "Long ago, there was a small kingdom by the sea.",
+      "vi": "Ngày xưa có một vương quốc nhỏ bên bờ biển."
+     },
+     {
+      "en": "The king ruled his kingdom wisely.",
+      "vi": "Nhà vua trị vì vương quốc một cách sáng suốt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giới (sinh vật)",
+    "definition": "Nhóm lớn trong phân loại sinh vật.",
+    "examples": [
+     {
+      "en": "Animals and plants belong to different kingdoms.",
+      "vi": "Động vật và thực vật thuộc các giới khác nhau."
+     },
+     {
+      "en": "The lion is called the king of the animal kingdom.",
+      "vi": "Sư tử được gọi là vua của thế giới động vật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kingdoms"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the United Kingdom",
+    "vi": "Vương quốc Anh"
+   },
+   {
+    "en": "animal kingdom",
+    "vi": "giới động vật"
+   },
+   {
+    "en": "a magic kingdom",
+    "vi": "vương quốc phép thuật"
+   },
+   {
+    "en": "rule a kingdom",
+    "vi": "cai trị vương quốc"
+   }
+  ],
+  "usage_notes": [
+   "The United Kingdom (UK) gồm Anh, Scotland, xứ Wales và Bắc Ireland."
+  ],
+  "related": [
+   "king",
+   "queen",
+   "empire",
+   "castle"
+  ]
+ },
+ "knight": {
+  "ipa": {
+   "uk": "/naɪt/",
+   "us": "/naɪt/"
+  },
+  "syllables": "knight",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ “k” và “gh” câm: đọc NAIT, giống hệt “night”.",
+   "Âm /t/ cuối dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hiệp sĩ",
+    "definition": "Chiến binh thời trung cổ cưỡi ngựa, mặc áo giáp, phục vụ nhà vua.",
+    "examples": [
+     {
+      "en": "The brave knight saved the princess.",
+      "vi": "Chàng hiệp sĩ dũng cảm cứu công chúa."
+     },
+     {
+      "en": "Knights wore heavy armour.",
+      "vi": "Hiệp sĩ mặc áo giáp nặng."
+     },
+     {
+      "en": "My son wants to be a knight in the school play.",
+      "vi": "Con trai tôi muốn đóng vai hiệp sĩ trong vở kịch của trường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quân mã (cờ vua); tước hiệp sĩ",
+    "definition": "Quân cờ hình đầu ngựa; hoặc người được vua Anh phong tước Sir.",
+    "examples": [
+     {
+      "en": "The knight moves in an L shape.",
+      "vi": "Quân mã đi hình chữ L."
+     },
+     {
+      "en": "He was made a knight for his work in medicine.",
+      "vi": "Ông được phong tước hiệp sĩ vì đóng góp cho y học."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "phong tước hiệp sĩ",
+    "definition": "Ban tước hiệp sĩ cho ai.",
+    "examples": [
+     {
+      "en": "The singer was knighted by the King.",
+      "vi": "Nam ca sĩ được nhà vua phong tước hiệp sĩ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "knights"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "knighted"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a brave knight",
+    "vi": "hiệp sĩ dũng cảm"
+   },
+   {
+    "en": "knight in shining armour",
+    "vi": "hiệp sĩ áo giáp sáng ngời, người đến giải cứu"
+   },
+   {
+    "en": "knights of the Round Table",
+    "vi": "các hiệp sĩ Bàn Tròn"
+   }
+  ],
+  "usage_notes": [
+   "Đồng âm với night (ban đêm): nhìn chính tả để phân biệt.",
+   "Người được phong tước gọi là Sir + tên."
+  ],
+  "confusables": [
+   {
+    "word": "night",
+    "note": "ban đêm, đọc giống knight."
+   }
+  ],
+  "related": [
+   "armour",
+   "sword",
+   "shield",
+   "castle",
+   "king"
+  ]
  }
 }

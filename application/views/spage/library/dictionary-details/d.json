@@ -25116,5 +25116,1890 @@
    "collect-data",
    "tally-chart"
   ]
+ },
+ "draw-lots": {
+  "ipa": {
+   "uk": "/ˌdrɔː ˈlɒts/",
+   "us": "/ˌdrɑː ˈlɑːts/"
+  },
+  "syllables": "draw lots",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“draw” đọc /drɔː/ (Anh), không có âm /w/ cuối; giọng Mỹ /drɑː/.",
+   "“lots” kết thúc /ts/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bốc thăm, rút thăm",
+    "definition": "Rút ngẫu nhiên giấy, que... để quyết định ai được chọn hoặc làm gì.",
+    "pattern": "draw lots (for something / to + V)",
+    "examples": [
+     {
+      "en": "We drew lots to choose the team captain.",
+      "vi": "Chúng tôi bốc thăm để chọn đội trưởng."
+     },
+     {
+      "en": "Let's draw lots to see who cleans the room.",
+      "vi": "Bốc thăm xem ai dọn phòng nhé."
+     },
+     {
+      "en": "The teams drew lots for the first match.",
+      "vi": "Các đội bốc thăm cho trận đấu đầu tiên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "drew lots"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "drawn lots"
+   },
+   {
+    "label": "V-ing",
+    "form": "drawing lots"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "draw lots for",
+    "vi": "bốc thăm để chọn",
+    "example": "They drew lots for the prize."
+   },
+   {
+    "en": "decide by drawing lots",
+    "vi": "quyết định bằng cách bốc thăm"
+   }
+  ],
+  "usage_notes": [
+   "Động từ bất quy tắc: draw – drew – drawn.",
+   "Danh từ “draw” cũng có nghĩa là lễ bốc thăm (World Cup draw) hoặc trận hòa."
+  ],
+  "confusables": [
+   {
+    "word": "lottery",
+    "note": "xổ số."
+   },
+   {
+    "word": "lots of",
+    "note": "nhiều (không liên quan đến bốc thăm)."
+   }
+  ],
+  "synonyms": [
+   "pick at random"
+  ],
+  "related": [
+   "pick-at-random",
+   "lottery",
+   "fair"
+  ]
+ },
+ "decimetre": {
+  "ipa": {
+   "uk": "/ˈdesɪmiːtə/",
+   "us": "/ˈdesɪmiːtər/"
+  },
+  "syllables": "dec·i·me·tre",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: DES-i-me-tre; chữ “c” đọc /s/.",
+   "Âm “me” có /iː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đề-xi-mét",
+    "definition": "Đơn vị đo độ dài, bằng một phần mười mét (viết tắt dm).",
+    "examples": [
+     {
+      "en": "One decimetre equals ten centimetres.",
+      "vi": "Một đề-xi-mét bằng mười xăng-ti-mét."
+     },
+     {
+      "en": "The book is about three decimetres long.",
+      "vi": "Quyển sách dài khoảng ba đề-xi-mét."
+     },
+     {
+      "en": "Convert 5 decimetres into centimetres.",
+      "vi": "Đổi 5 đề-xi-mét ra xăng-ti-mét."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "decimetres"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "decimeter"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "dm"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cubic decimetre",
+    "vi": "đề-xi-mét khối (bằng 1 lít)"
+   },
+   {
+    "en": "square decimetre",
+    "vi": "đề-xi-mét vuông"
+   }
+  ],
+  "usage_notes": [
+   "Đơn vị này dùng nhiều trong sách toán Việt Nam nhưng ít gặp trong đời sống ở Anh, Mỹ.",
+   "1 dm³ = 1 lít."
+  ],
+  "confusables": [
+   {
+    "word": "decimal",
+    "note": "số thập phân."
+   },
+   {
+    "word": "centimetre",
+    "note": "xăng-ti-mét."
+   }
+  ],
+  "related": [
+   "metre",
+   "centimetre",
+   "litre"
+  ]
+ },
+ "degree-celsius": {
+  "ipa": {
+   "uk": "/dɪˌɡriː ˈselsiəs/",
+   "us": "/dɪˌɡriː ˈselsiəs/"
+  },
+  "syllables": "de·gree Cel·si·us",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“degree” trọng âm ở âm thứ hai: de-GREE.",
+   "“Celsius” đọc /ˈselsiəs/: SEL-si-ợs, chữ “c” đầu là /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "độ C",
+    "definition": "Đơn vị đo nhiệt độ; nước đóng băng ở 0 °C và sôi ở 100 °C.",
+    "examples": [
+     {
+      "en": "It's 35 degrees Celsius in Saigon today.",
+      "vi": "Hôm nay Sài Gòn 35 độ C."
+     },
+     {
+      "en": "Water boils at 100 degrees Celsius.",
+      "vi": "Nước sôi ở 100 độ C."
+     },
+     {
+      "en": "The temperature fell to 5 degrees Celsius in Sa Pa.",
+      "vi": "Nhiệt độ ở Sa Pa giảm xuống 5 độ C."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "degrees Celsius"
+   },
+   {
+    "label": "Ký hiệu",
+    "form": "°C"
+   },
+   {
+    "label": "Tên khác",
+    "form": "degree centigrade"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "... degrees Celsius",
+    "vi": "... độ C"
+   },
+   {
+    "en": "below zero degrees Celsius",
+    "vi": "dưới 0 độ C"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thêm “s” vào “degree”, không vào “Celsius”: 30 degrees Celsius.",
+   "Mỹ dùng độ F (Fahrenheit); 0 °C = 32 °F."
+  ],
+  "confusables": [
+   {
+    "word": "Fahrenheit",
+    "note": "độ F."
+   }
+  ],
+  "synonyms": [
+   "degree centigrade"
+  ],
+  "related": [
+   "temperature",
+   "thermometer",
+   "below-zero"
+  ]
+ },
+ "distance": {
+  "ipa": {
+   "uk": "/ˈdɪstəns/",
+   "us": "/ˈdɪstəns/"
+  },
+  "syllables": "dis·tance",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: DIS-tance; âm sau đọc yếu /təns/.",
+   "Đừng đọc âm cuối thành \"tan\"; kết thúc bằng /s/ rõ ràng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khoảng cách, quãng đường",
+    "definition": "Độ dài giữa hai điểm hoặc hai nơi.",
+    "examples": [
+     {
+      "en": "The distance from Hanoi to Hai Phong is about 120 km.",
+      "vi": "Quãng đường từ Hà Nội đến Hải Phòng khoảng 120 km."
+     },
+     {
+      "en": "What is the distance between the two towns?",
+      "vi": "Khoảng cách giữa hai thị trấn là bao nhiêu?"
+     },
+     {
+      "en": "Distance equals speed times time.",
+      "vi": "Quãng đường bằng vận tốc nhân thời gian."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đằng xa, phía xa",
+    "definition": "Nơi ở xa người nhìn (in the distance).",
+    "examples": [
+     {
+      "en": "We could see the mountains in the distance.",
+      "vi": "Chúng tôi nhìn thấy dãy núi ở đằng xa."
+     },
+     {
+      "en": "I heard a dog barking in the distance.",
+      "vi": "Tôi nghe tiếng chó sủa ở phía xa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự xa cách, khoảng cách (tình cảm)",
+    "definition": "Cảm giác không gần gũi giữa người với người.",
+    "examples": [
+     {
+      "en": "There was some distance between the two friends.",
+      "vi": "Giữa hai người bạn đã có chút xa cách."
+     },
+     {
+      "en": "Keep your distance from strangers online.",
+      "vi": "Hãy giữ khoảng cách với người lạ trên mạng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "distances"
+   },
+   {
+    "label": "Tính từ",
+    "form": "distant",
+    "ipa": "/ˈdɪstənt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "long distance",
+    "vi": "đường dài, xa",
+    "example": "She takes a long-distance bus to Hue."
+   },
+   {
+    "en": "in the distance",
+    "vi": "ở đằng xa",
+    "example": "A boat appeared in the distance."
+   },
+   {
+    "en": "walking distance",
+    "vi": "khoảng cách đi bộ được",
+    "example": "The market is within walking distance."
+   },
+   {
+    "en": "keep your distance",
+    "vi": "giữ khoảng cách",
+    "example": "Keep your distance from the fire."
+   },
+   {
+    "en": "a short distance",
+    "vi": "một quãng ngắn",
+    "example": "The school is a short distance from my house."
+   }
+  ],
+  "usage_notes": [
+   "Hỏi khoảng cách thường dùng \"How far is it?\" hơn là \"What is the distance?\" trong giao tiếp.",
+   "Dùng giới từ \"between\" hai điểm, hoặc \"from A to B\"."
+  ],
+  "synonyms": [
+   "length",
+   "space",
+   "gap"
+  ],
+  "related": [
+   "speed",
+   "far",
+   "near",
+   "kilometre",
+   "how-far"
+  ]
+ },
+ "diameter": {
+  "ipa": {
+   "uk": "/daɪˈæmɪtə/",
+   "us": "/daɪˈæmətər/"
+  },
+  "syllables": "di·am·e·ter",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: di-AM-e-ter. Âm đầu là /daɪ/ như \"đai\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đường kính",
+    "definition": "Đoạn thẳng đi qua tâm, nối hai điểm trên đường tròn, hoặc độ dài của nó.",
+    "examples": [
+     {
+      "en": "The diameter of this plate is 20 cm.",
+      "vi": "Đường kính cái đĩa này là 20 cm."
+     },
+     {
+      "en": "The diameter is two times the radius.",
+      "vi": "Đường kính bằng hai lần bán kính."
+     },
+     {
+      "en": "Measure the diameter of the coin.",
+      "vi": "Đo đường kính đồng xu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "diameters"
+   },
+   {
+    "label": "Tính từ",
+    "form": "diametric"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in diameter",
+    "vi": "về đường kính",
+    "example": "The pizza is 30 cm in diameter."
+   },
+   {
+    "en": "diameter of a circle",
+    "vi": "đường kính hình tròn",
+    "example": "Draw the diameter of the circle."
+   }
+  ],
+  "usage_notes": [
+   "Cách nói thông dụng: \"X cm in diameter\" (có đường kính X cm).",
+   "Ký hiệu: d."
+  ],
+  "related": [
+   "radius",
+   "circumference",
+   "circle",
+   "centre"
+  ]
+ },
+ "denominator": {
+  "ipa": {
+   "uk": "/dɪˈnɒmɪneɪtə/",
+   "us": "/dɪˈnɑːməneɪtər/"
+  },
+  "syllables": "de·nom·i·na·tor",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: de-NOM-i-na-tor."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mẫu số",
+    "definition": "Số viết phía dưới gạch ngang của phân số, cho biết tổng thể được chia thành mấy phần.",
+    "examples": [
+     {
+      "en": "In 2/5, the denominator is 5.",
+      "vi": "Trong phân số 2/5, mẫu số là 5."
+     },
+     {
+      "en": "The denominator cannot be zero.",
+      "vi": "Mẫu số không thể bằng 0."
+     },
+     {
+      "en": "Fractions with the same denominator are easy to add.",
+      "vi": "Các phân số cùng mẫu số thì cộng dễ dàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "denominators"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "common denominator",
+    "vi": "mẫu số chung",
+    "example": "Find a common denominator first."
+   },
+   {
+    "en": "lowest common denominator",
+    "vi": "mẫu số chung nhỏ nhất",
+    "example": "The lowest common denominator of 1/2 and 1/3 is 6."
+   }
+  ],
+  "usage_notes": [
+   "\"The lowest common denominator\" còn được dùng bóng nghĩa: mức thấp nhất mà ai cũng chấp nhận được."
+  ],
+  "confusables": [
+   {
+    "word": "numerator",
+    "note": "tử số: số ở trên gạch phân số."
+   }
+  ],
+  "antonyms": [
+   "numerator"
+  ],
+  "related": [
+   "numerator",
+   "fraction",
+   "common-denominator"
+  ]
+ },
+ "decimal": {
+  "ipa": {
+   "uk": "/ˈdesɪml/",
+   "us": "/ˈdesɪml/"
+  },
+  "syllables": "dec·i·mal",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: DEC-i-mal; chữ \"c\" đọc /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số thập phân",
+    "definition": "Số có dấu phẩy thập phân, như 2,5 hay 0,75.",
+    "examples": [
+     {
+      "en": "Write 1/2 as a decimal.",
+      "vi": "Viết 1/2 dưới dạng số thập phân."
+     },
+     {
+      "en": "0.75 is a decimal.",
+      "vi": "0,75 là một số thập phân."
+     },
+     {
+      "en": "Round the decimal to one decimal place.",
+      "vi": "Làm tròn số thập phân đến một chữ số sau dấu phẩy."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thập phân, hệ mười",
+    "definition": "Dựa trên hệ đếm cơ số 10.",
+    "examples": [
+     {
+      "en": "Vietnam uses the decimal system for money.",
+      "vi": "Việt Nam dùng hệ thập phân cho tiền tệ."
+     },
+     {
+      "en": "The metre is a decimal unit.",
+      "vi": "Mét là đơn vị theo hệ thập phân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "decimals"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "decimal point",
+    "vi": "dấu thập phân",
+    "example": "Put the decimal point in the right place."
+   },
+   {
+    "en": "decimal place",
+    "vi": "chữ số sau dấu phẩy",
+    "example": "Give the answer to two decimal places."
+   },
+   {
+    "en": "decimal number",
+    "vi": "số thập phân",
+    "example": "Add the two decimal numbers."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh dùng dấu chấm cho số thập phân (2.5), còn tiếng Việt dùng dấu phẩy (2,5)."
+  ],
+  "related": [
+   "decimal-point",
+   "decimal-fraction",
+   "tenth",
+   "hundredth",
+   "fraction"
+  ]
+ },
+ "decimal-point": {
+  "ipa": {
+   "uk": "/ˌdesɪml ˈpɔɪnt/",
+   "us": "/ˌdesɪml ˈpɔɪnt/"
+  },
+  "syllables": "dec·i·mal point",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Point\" có /ɔɪ/ như \"oi\" và /nt/ cuối, đừng bỏ /t/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dấu phẩy (trong số thập phân)",
+    "definition": "Dấu ngăn phần nguyên và phần thập phân của một số.",
+    "examples": [
+     {
+      "en": "Put the decimal point between the 3 and the 5.",
+      "vi": "Đặt dấu thập phân giữa số 3 và số 5."
+     },
+     {
+      "en": "Move the decimal point two places to the right.",
+      "vi": "Dời dấu phẩy sang phải hai chữ số."
+     },
+     {
+      "en": "Line up the decimal points before you add.",
+      "vi": "Đặt thẳng hàng các dấu phẩy trước khi cộng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "decimal points"
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh dấu này là dấu chấm và đọc là \"point\": 3.5 = \"three point five\".",
+   "Các chữ số sau dấu đọc từng số một: 2.25 = \"two point two five\"."
+  ],
+  "related": [
+   "decimal",
+   "point",
+   "place-value"
+  ]
+ },
+ "decimal-fraction": {
+  "ipa": {
+   "uk": "/ˌdesɪml ˈfrækʃn/",
+   "us": "/ˌdesɪml ˈfrækʃn/"
+  },
+  "syllables": "dec·i·mal frac·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn \"DEC\" và \"FRAC\"; \"-tion\" đọc /ʃn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phân số thập phân",
+    "definition": "Phân số có mẫu số là 10, 100, 1000...",
+    "examples": [
+     {
+      "en": "3/10 is a decimal fraction.",
+      "vi": "3/10 là phân số thập phân."
+     },
+     {
+      "en": "Write 7/100 as a decimal fraction.",
+      "vi": "Viết 7/100 dưới dạng phân số thập phân."
+     },
+     {
+      "en": "Decimal fractions are easy to change into decimals.",
+      "vi": "Phân số thập phân dễ đổi thành số thập phân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "decimal fractions"
+   }
+  ],
+  "usage_notes": [
+   "Trong một số sách tiếng Anh, \"decimal fraction\" cũng chỉ phần sau dấu phẩy của số thập phân."
+  ],
+  "related": [
+   "decimal",
+   "fraction",
+   "tenth",
+   "hundredth"
+  ]
+ },
+ "divided-by": {
+  "ipa": {
+   "uk": "/dɪˈvaɪdɪd baɪ/",
+   "us": "/dɪˈvaɪdɪd baɪ/"
+  },
+  "syllables": "di·vid·ed by",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Divided\" nhấn âm giữa: di-VI-ded; đuôi \"-ed\" đọc /ɪd/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "chia cho",
+    "definition": "Dùng khi đọc phép chia.",
+    "examples": [
+     {
+      "en": "Twelve divided by three is four.",
+      "vi": "Mười hai chia cho ba bằng bốn."
+     },
+     {
+      "en": "What is twenty divided by five?",
+      "vi": "Hai mươi chia năm bằng bao nhiêu?"
+     },
+     {
+      "en": "Any number divided by one is the same number.",
+      "vi": "Số nào chia cho một cũng bằng chính nó."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Ký hiệu \"÷\" hoặc \"/\" đọc là \"divided by\".",
+   "Đừng nói \"divided for\"; giới từ đúng là \"by\"."
+  ],
+  "related": [
+   "divide",
+   "division",
+   "times",
+   "quotient"
+  ]
+ },
+ "divide": {
+  "ipa": {
+   "uk": "/dɪˈvaɪd/",
+   "us": "/dɪˈvaɪd/"
+  },
+  "syllables": "di·vide",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: di-VIDE; âm đầu /dɪ/ đọc nhẹ, không đọc \"đai\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "chia (phép chia)",
+    "definition": "Thực hiện phép chia một số cho số khác.",
+    "pattern": "divide A by B",
+    "examples": [
+     {
+      "en": "Divide 20 by 4.",
+      "vi": "Lấy 20 chia cho 4."
+     },
+     {
+      "en": "If you divide 15 by 3, you get 5.",
+      "vi": "Lấy 15 chia 3 thì được 5."
+     },
+     {
+      "en": "Divide the total by the number of people.",
+      "vi": "Chia tổng số cho số người."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chia ra, phân chia",
+    "definition": "Tách một tổng thể thành nhiều phần hoặc nhóm.",
+    "pattern": "divide + N + into + số phần",
+    "examples": [
+     {
+      "en": "The teacher divided the class into four groups.",
+      "vi": "Cô giáo chia lớp thành bốn nhóm."
+     },
+     {
+      "en": "Divide the cake into eight pieces.",
+      "vi": "Chia bánh thành tám miếng."
+     },
+     {
+      "en": "The river divides the city in two.",
+      "vi": "Con sông chia thành phố làm đôi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "gây chia rẽ",
+    "definition": "Làm cho mọi người bất đồng ý kiến.",
+    "examples": [
+     {
+      "en": "The issue divided the family.",
+      "vi": "Vấn đề đó làm gia đình chia rẽ."
+     },
+     {
+      "en": "Opinions are divided on this plan.",
+      "vi": "Ý kiến về kế hoạch này còn chia rẽ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "divided"
+   },
+   {
+    "label": "V-ing",
+    "form": "dividing"
+   },
+   {
+    "label": "Danh từ",
+    "form": "division",
+    "ipa": "/dɪˈvɪʒn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "divide by",
+    "vi": "chia cho",
+    "example": "Divide the number by two."
+   },
+   {
+    "en": "divide into",
+    "vi": "chia thành",
+    "example": "Divide the students into pairs."
+   },
+   {
+    "en": "divide equally",
+    "vi": "chia đều",
+    "example": "Divide the money equally."
+   }
+  ],
+  "usage_notes": [
+   "\"Divide A by B\" là A ÷ B; \"divide A into B parts\" là chia A thành B phần."
+  ],
+  "antonyms": [
+   "multiply",
+   "unite"
+  ],
+  "related": [
+   "divided-by",
+   "division",
+   "share-equally",
+   "quotient"
+  ]
+ },
+ "division": {
+  "ipa": {
+   "uk": "/dɪˈvɪʒn/",
+   "us": "/dɪˈvɪʒn/"
+  },
+  "syllables": "di·vi·sion",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: di-VI-sion; \"-sion\" đọc /ʒn/ (rung), không đọc /ʃn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phép chia",
+    "definition": "Phép tính chia một số cho số khác.",
+    "examples": [
+     {
+      "en": "Division is harder than multiplication.",
+      "vi": "Phép chia khó hơn phép nhân."
+     },
+     {
+      "en": "Do the division and check the remainder.",
+      "vi": "Làm phép chia rồi kiểm tra số dư."
+     },
+     {
+      "en": "Long division takes time.",
+      "vi": "Phép chia viết cột mất nhiều thời gian."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự phân chia",
+    "definition": "Việc chia thành phần hay nhóm.",
+    "examples": [
+     {
+      "en": "The division of the work was fair.",
+      "vi": "Việc phân chia công việc là công bằng."
+     },
+     {
+      "en": "There is a division of opinion in the class.",
+      "vi": "Cả lớp có sự chia rẽ ý kiến."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bộ phận, phòng ban; hạng đấu",
+    "definition": "Một bộ phận của tổ chức lớn, hoặc một hạng trong giải thể thao.",
+    "examples": [
+     {
+      "en": "She works in the sales division.",
+      "vi": "Cô ấy làm ở bộ phận kinh doanh."
+     },
+     {
+      "en": "The team plays in the first division.",
+      "vi": "Đội bóng thi đấu ở giải hạng nhất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "divisions"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "long division",
+    "vi": "phép chia viết cột",
+    "example": "We practised long division today."
+   },
+   {
+    "en": "division sign",
+    "vi": "dấu chia",
+    "example": "Write the division sign between the numbers."
+   },
+   {
+    "en": "division of labour",
+    "vi": "sự phân công lao động",
+    "example": "A clear division of labour helps the team."
+   }
+  ],
+  "usage_notes": [
+   "Trong phép chia: dividend (số bị chia), divisor (số chia), quotient (thương), remainder (số dư)."
+  ],
+  "antonyms": [
+   "multiplication"
+  ],
+  "related": [
+   "divide",
+   "divided-by",
+   "quotient",
+   "remainder"
+  ]
+ },
+ "digit": {
+  "ipa": {
+   "uk": "/ˈdɪdʒɪt/",
+   "us": "/ˈdɪdʒɪt/"
+  },
+  "syllables": "dig·it",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"G\" đọc /dʒ/: DI-jit, không đọc \"đi-ghít\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chữ số",
+    "definition": "Một trong các ký hiệu từ 0 đến 9 dùng để viết số.",
+    "examples": [
+     {
+      "en": "The number 345 has three digits.",
+      "vi": "Số 345 có ba chữ số."
+     },
+     {
+      "en": "Write the largest two-digit number.",
+      "vi": "Viết số lớn nhất có hai chữ số."
+     },
+     {
+      "en": "My phone number has ten digits.",
+      "vi": "Số điện thoại của tôi có mười chữ số."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ngón tay, ngón chân",
+    "definition": "Từ trang trọng chỉ ngón tay hoặc ngón chân.",
+    "examples": [
+     {
+      "en": "Humans have five digits on each hand.",
+      "vi": "Con người có năm ngón trên mỗi bàn tay."
+     },
+     {
+      "en": "The baby grabbed my digit.",
+      "vi": "Em bé nắm lấy ngón tay tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "digits"
+   },
+   {
+    "label": "Tính từ",
+    "form": "digital",
+    "ipa": "/ˈdɪdʒɪtl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "two-digit number",
+    "vi": "số có hai chữ số",
+    "example": "Write a two-digit number."
+   },
+   {
+    "en": "double digits",
+    "vi": "số có hai chữ số, trên 10",
+    "example": "Prices rose by double digits."
+   },
+   {
+    "en": "last digit",
+    "vi": "chữ số cuối",
+    "example": "The last digit of 128 is 8."
+   }
+  ],
+  "usage_notes": [
+   "\"Digit\" là ký hiệu (chữ số), còn \"number\" là số được tạo từ các chữ số."
+  ],
+  "confusables": [
+   {
+    "word": "number",
+    "note": "số; được tạo nên từ một hoặc nhiều chữ số."
+   }
+  ],
+  "related": [
+   "number",
+   "place-value",
+   "ones-place",
+   "tens-place"
+  ]
+ },
+ "double": {
+  "ipa": {
+   "uk": "/ˈdʌbl/",
+   "us": "/ˈdʌbl/"
+  },
+  "syllables": "dou·ble",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Ou\" đọc /ʌ/ như \"ă\": DUB-bl, không đọc \"đâu-bồ\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "gấp đôi, nhân đôi",
+    "definition": "Làm cho lớn gấp hai lần.",
+    "examples": [
+     {
+      "en": "Double 6 and you get 12.",
+      "vi": "Gấp đôi 6 thì được 12."
+     },
+     {
+      "en": "The price of pork has doubled.",
+      "vi": "Giá thịt lợn đã tăng gấp đôi."
+     },
+     {
+      "en": "Our class size doubled this year.",
+      "vi": "Sĩ số lớp tôi tăng gấp đôi năm nay."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "đôi, kép",
+    "definition": "Gồm hai phần giống nhau, hoặc dành cho hai người.",
+    "examples": [
+     {
+      "en": "I'd like a double room, please.",
+      "vi": "Cho tôi một phòng đôi."
+     },
+     {
+      "en": "Her phone number has a double five.",
+      "vi": "Số điện thoại của cô ấy có hai số năm liền nhau."
+     },
+     {
+      "en": "The shop has double doors.",
+      "vi": "Cửa hàng có cửa hai cánh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "gấp đôi; người giống hệt",
+    "definition": "Lượng gấp hai lần; hoặc người trông giống hệt người khác.",
+    "examples": [
+     {
+      "en": "He paid double for the ticket.",
+      "vi": "Anh ấy trả gấp đôi tiền vé."
+     },
+     {
+      "en": "She is the double of her mother.",
+      "vi": "Cô ấy giống mẹ như đúc."
+     }
+    ]
+   },
+   {
+    "pos": "determiner",
+    "vi": "gấp đôi (trước cụm danh từ)",
+    "definition": "Gấp hai lần lượng được nói đến.",
+    "examples": [
+     {
+      "en": "He earns double my salary.",
+      "vi": "Anh ấy kiếm gấp đôi lương tôi."
+     },
+     {
+      "en": "This box holds double the amount.",
+      "vi": "Hộp này chứa được gấp đôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "doubled"
+   },
+   {
+    "label": "V-ing",
+    "form": "doubling"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "doubly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "double room",
+    "vi": "phòng đôi",
+    "example": "We booked a double room in Nha Trang."
+   },
+   {
+    "en": "double the size",
+    "vi": "to gấp đôi",
+    "example": "The new school is double the size."
+   },
+   {
+    "en": "double-check",
+    "vi": "kiểm tra lại",
+    "example": "Double-check your answers."
+   },
+   {
+    "en": "double bed",
+    "vi": "giường đôi",
+    "example": "The room has a double bed."
+   }
+  ],
+  "usage_notes": [
+   "Khi đọc số điện thoại, \"55\" thường đọc là \"double five\".",
+   "\"Double\" (gấp đôi) dùng như động từ không cần \"by two\"."
+  ],
+  "synonyms": [
+   "twice"
+  ],
+  "antonyms": [
+   "halve",
+   "single"
+  ],
+  "related": [
+   "halve",
+   "twice",
+   "multiply",
+   "half"
+  ]
+ },
+ "dragon-fruit": {
+  "ipa": {
+   "uk": "/ˈdræɡən fruːt/",
+   "us": "/ˈdræɡən fruːt/"
+  },
+  "syllables": "drag·on fruit",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Dragon\" nhấn âm đầu: DRAG-on; \"fruit\" đọc /fruːt/, chữ \"i\" câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả thanh long",
+    "definition": "Quả có vỏ hồng đỏ, có tai xanh, ruột trắng hoặc đỏ với hạt đen nhỏ.",
+    "examples": [
+     {
+      "en": "Binh Thuan is famous for dragon fruit.",
+      "vi": "Bình Thuận nổi tiếng với thanh long."
+     },
+     {
+      "en": "Red dragon fruit is sweeter than white.",
+      "vi": "Thanh long ruột đỏ ngọt hơn ruột trắng."
+     },
+     {
+      "en": "Vietnam exports a lot of dragon fruit.",
+      "vi": "Việt Nam xuất khẩu nhiều thanh long."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dragon fruits / dragon fruit"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "red-fleshed dragon fruit",
+    "vi": "thanh long ruột đỏ",
+    "example": "Red-fleshed dragon fruit can stain your hands."
+   },
+   {
+    "en": "dragon fruit smoothie",
+    "vi": "sinh tố thanh long",
+    "example": "A dragon fruit smoothie is bright pink."
+   }
+  ],
+  "usage_notes": [
+   "Khi nói chung về loại quả, \"dragon fruit\" thường dùng như danh từ không đếm được: I like dragon fruit.",
+   "Tên khác: \"pitaya\" hoặc \"pitahaya\"."
+  ],
+  "synonyms": [
+   "pitaya"
+  ],
+  "related": [
+   "kiwi",
+   "papaya",
+   "avocado",
+   "fruit"
+  ]
+ },
+ "dried-fruit": {
+  "ipa": {
+   "uk": "/ˌdraɪd ˈfruːt/",
+   "us": "/ˌdraɪd ˈfruːt/"
+  },
+  "syllables": "dried fruit",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“dried” chỉ một âm tiết /draɪd/, không đọc “drai-ơd”.",
+   "/d/ cuối “dried” nối nhẹ sang /f/; trọng âm ở “fruit”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trái cây sấy khô",
+    "definition": "Trái cây đã được phơi hoặc sấy cho mất nước để để lâu.",
+    "examples": [
+     {
+      "en": "Da Lat is famous for dried fruit.",
+      "vi": "Đà Lạt nổi tiếng với trái cây sấy."
+     },
+     {
+      "en": "I keep some dried fruit in my bag as a snack.",
+      "vi": "Tôi để ít trái cây sấy trong túi để ăn vặt."
+     },
+     {
+      "en": "Dried fruit makes a nice Tet gift.",
+      "vi": "Trái cây sấy là món quà Tết đẹp."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pack of dried fruit",
+    "vi": "một gói trái cây sấy"
+   },
+   {
+    "en": "mixed dried fruit",
+    "vi": "trái cây sấy thập cẩm"
+   },
+   {
+    "en": "dried fruit and nuts",
+    "vi": "trái cây sấy và các loại hạt"
+   }
+  ],
+  "usage_notes": [
+   "Thường không đếm được: some dried fruit, không nói “a dried fruit”.",
+   "Từng loại: dried mango, dried jackfruit, dried persimmons."
+  ],
+  "related": [
+   "raisin",
+   "prune",
+   "fruit",
+   "snack"
+  ]
+ },
+ "dough-figurine": {
+  "ipa": {
+   "uk": "/ˌdəʊ ˈfɪɡəriːn/"
+  },
+  "syllables": "dough fig·u·rine",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“dough” đọc /dəʊ/ như “đâu”, chữ “gh” câm.",
+   "“figurine” có /iː/ dài ở cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tò he",
+    "definition": "Con giống nhỏ nặn bằng bột gạo nhuộm màu, đồ chơi dân gian của trẻ em.",
+    "examples": [
+     {
+      "en": "An old man makes dough figurines at the market.",
+      "vi": "Một ông cụ nặn tò he ở chợ."
+     },
+     {
+      "en": "My son chose a dough figurine of Monkey King.",
+      "vi": "Con trai tôi chọn con tò he Tôn Ngộ Không."
+     },
+     {
+      "en": "Dough figurines come from Xuan La village.",
+      "vi": "Tò he có nguồn gốc từ làng Xuân La."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dough figurines"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "make dough figurines",
+    "vi": "nặn tò he"
+   },
+   {
+    "en": "colourful dough figurines",
+    "vi": "tò he nhiều màu"
+   }
+  ],
+  "usage_notes": [
+   "Đây là cách dịch mô tả; có thể nói thêm: colourful rice-dough toys.",
+   "“Nặn” là make hoặc shape."
+  ],
+  "related": [
+   "dough",
+   "toy",
+   "figurine",
+   "Mid-Autumn Festival"
+  ]
+ },
+ "dragon": {
+  "ipa": {
+   "uk": "/ˈdræɡən/",
+   "us": "/ˈdræɡən/"
+  },
+  "syllables": "drag·on",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: DRAG-gần; /æ/ mở rộng miệng.",
+   "Cụm /dr/ đọc liền, không đọc “đờ-ra-gông”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con rồng",
+    "definition": "Con vật huyền thoại to lớn, có vảy, biết bay và (trong truyện phương Tây) phun lửa.",
+    "examples": [
+     {
+      "en": "Vietnamese people are called children of the dragon.",
+      "vi": "Người Việt được gọi là con Rồng cháu Tiên."
+     },
+     {
+      "en": "The knight fought the dragon to save the princess.",
+      "vi": "Hiệp sĩ chiến đấu với con rồng để cứu công chúa."
+     },
+     {
+      "en": "The Dragon Bridge in Da Nang breathes fire at weekends.",
+      "vi": "Cầu Rồng ở Đà Nẵng phun lửa vào cuối tuần."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "Thìn (tuổi Rồng)",
+    "definition": "Con giáp thứ năm trong mười hai con giáp.",
+    "examples": [
+     {
+      "en": "My brother was born in the Year of the Dragon.",
+      "vi": "Em trai tôi sinh năm Thìn."
+     },
+     {
+      "en": "People born in the Year of the Dragon are said to be strong.",
+      "vi": "Người tuổi Thìn được cho là mạnh mẽ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dragons"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dragon dance",
+    "vi": "múa rồng"
+   },
+   {
+    "en": "dragon boat",
+    "vi": "thuyền rồng"
+   },
+   {
+    "en": "breathe fire",
+    "vi": "phun lửa",
+    "example": "The dragon breathed fire."
+   },
+   {
+    "en": "Year of the Dragon",
+    "vi": "năm Thìn"
+   }
+  ],
+  "usage_notes": [
+   "Rồng phương Tây thường dữ dằn; rồng phương Đông (Việt Nam) là biểu tượng may mắn, quyền lực.",
+   "Thanh long là dragon fruit."
+  ],
+  "related": [
+   "dragon fruit",
+   "phoenix",
+   "unicorn",
+   "knight",
+   "monster"
+  ]
+ },
+ "dungeon": {
+  "ipa": {
+   "uk": "/ˈdʌndʒən/",
+   "us": "/ˈdʌndʒən/"
+  },
+  "syllables": "dun·geon",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: ĐĂN-dzần.",
+   "“geon” đọc /dʒən/, không đọc “gi-ông”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hầm ngục",
+    "definition": "Phòng giam tối dưới lòng đất trong lâu đài thời xưa.",
+    "examples": [
+     {
+      "en": "The prisoner was locked in the dungeon.",
+      "vi": "Tù nhân bị nhốt trong hầm ngục."
+     },
+     {
+      "en": "The dungeon was dark and cold.",
+      "vi": "Hầm ngục tối tăm và lạnh lẽo."
+     },
+     {
+      "en": "In the game, you must escape from the dungeon.",
+      "vi": "Trong trò chơi, bạn phải thoát khỏi hầm ngục."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dungeons"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "locked in a dungeon",
+    "vi": "bị nhốt trong hầm ngục"
+   },
+   {
+    "en": "a dark dungeon",
+    "vi": "hầm ngục tối"
+   },
+   {
+    "en": "escape from the dungeon",
+    "vi": "thoát khỏi hầm ngục"
+   }
+  ],
+  "usage_notes": [
+   "Hay gặp trong truyện cổ tích và trò chơi điện tử (Dungeons & Dragons)."
+  ],
+  "confusables": [
+   {
+    "word": "prison",
+    "note": "nhà tù nói chung."
+   }
+  ],
+  "related": [
+   "castle",
+   "prison",
+   "prisoner",
+   "knight"
+  ]
+ },
+ "dwarf": {
+  "ipa": {
+   "uk": "/dwɔːf/",
+   "us": "/dwɔːrf/"
+  },
+  "syllables": "dwarf",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Cụm /dw/ đọc liền: DUOOF.",
+   "Âm /f/ cuối phải nghe rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chú lùn",
+    "definition": "Nhân vật nhỏ bé trong truyện cổ tích, thường sống trong núi, giỏi đào mỏ.",
+    "examples": [
+     {
+      "en": "Snow White lived with seven dwarfs.",
+      "vi": "Bạch Tuyết sống cùng bảy chú lùn."
+     },
+     {
+      "en": "The dwarfs worked in a mine.",
+      "vi": "Các chú lùn làm việc trong mỏ."
+     },
+     {
+      "en": "The dwarf had a long beard and a red hat.",
+      "vi": "Chú lùn có bộ râu dài và đội mũ đỏ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lùn, nhỏ (cây, loài)",
+    "definition": "Có kích thước nhỏ hơn bình thường so với loài cùng loại.",
+    "examples": [
+     {
+      "en": "We have a dwarf banana tree in a pot.",
+      "vi": "Chúng tôi có một cây chuối lùn trồng chậu."
+     },
+     {
+      "en": "Pluto is a dwarf planet.",
+      "vi": "Sao Diêm Vương là một hành tinh lùn."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm cho trông nhỏ bé",
+    "definition": "Lớn đến mức khiến vật khác trông nhỏ lại.",
+    "examples": [
+     {
+      "en": "The new tower dwarfs the old buildings.",
+      "vi": "Tòa tháp mới khiến các tòa nhà cũ trông nhỏ bé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "dwarfs / dwarves"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "dwarfed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the seven dwarfs",
+    "vi": "bảy chú lùn"
+   },
+   {
+    "en": "dwarf planet",
+    "vi": "hành tinh lùn"
+   },
+   {
+    "en": "dwarf tree",
+    "vi": "cây lùn, cây bonsai"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều: dwarfs (thông dụng) hoặc dwarves (hay gặp trong truyện giả tưởng).",
+   "Dùng dwarf để chỉ người thật có thể gây xúc phạm; nên nói a person of short stature."
+  ],
+  "antonyms": [
+   "giant"
+  ],
+  "related": [
+   "elf",
+   "giant",
+   "fairy tale",
+   "Snow White"
+  ]
+ },
+ "dm": {
+  "ipa": {
+   "uk": "/ˌdiː ˈem/",
+   "us": "/ˌdiː ˈem/"
+  },
+  "syllables": "D·M",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “đi – em” /ˌdiː ˈem/.",
+   "Chữ D đọc /diː/, không đọc “đê”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "tin nhắn riêng (DM)",
+    "definition": "Viết tắt của direct message: tin nhắn gửi riêng trên mạng xã hội.",
+    "examples": [
+     {
+      "en": "Send me a DM for more details.",
+      "vi": "Nhắn riêng cho tôi để biết thêm chi tiết."
+     },
+     {
+      "en": "I got a DM from a fan.",
+      "vi": "Tôi nhận được tin nhắn riêng từ một người hâm mộ."
+     },
+     {
+      "en": "Check your DMs!",
+      "vi": "Kiểm tra tin nhắn riêng đi!"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nhắn riêng, nhắn tin trực tiếp",
+    "definition": "Gửi tin nhắn riêng cho ai trên mạng xã hội.",
+    "pattern": "DM somebody",
+    "examples": [
+     {
+      "en": "DM me if you want to buy it.",
+      "vi": "Muốn mua thì nhắn riêng cho mình."
+     },
+     {
+      "en": "She DMed me on Instagram.",
+      "vi": "Cô ấy nhắn riêng cho tôi trên Instagram."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "direct message"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "DMed / DM'd"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "DMs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "send a DM",
+    "vi": "gửi tin nhắn riêng"
+   },
+   {
+    "en": "slide into somebody's DMs",
+    "vi": "nhắn làm quen, tán tỉnh ai"
+   },
+   {
+    "en": "check your DMs",
+    "vi": "xem tin nhắn riêng"
+   }
+  ],
+  "usage_notes": [
+   "Người Việt hay nói “inbox mình nhé”; tiếng Anh tự nhiên là “DM me” hoặc “message me”.",
+   "“inbox” trong tiếng Anh là hộp thư đến, ít dùng như động từ."
+  ],
+  "synonyms": [
+   "private message",
+   "PM"
+  ],
+  "related": [
+   "message",
+   "inbox",
+   "social media",
+   "chat"
+  ]
+ },
+ "dong-ho-painting": {
+  "ipa": {
+   "uk": "/ˌdɒŋ ˈhəʊ ˌpeɪntɪŋ/"
+  },
+  "syllables": "Dong Ho paint·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Người nước ngoài thường đọc “Dong Ho” là /ˌdɒŋ ˈhəʊ/; bạn cứ đọc “Đông Hồ” như tiếng Việt.",
+   "“painting” /ˈpeɪntɪŋ/: PÂYN-ting."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tranh Đông Hồ",
+    "definition": "Tranh khắc gỗ dân gian của làng Đông Hồ (Bắc Ninh), in trên giấy dó bằng màu tự nhiên.",
+    "examples": [
+     {
+      "en": "Dong Ho paintings are printed on do paper.",
+      "vi": "Tranh Đông Hồ được in trên giấy dó."
+     },
+     {
+      "en": "People used to hang Dong Ho paintings at Tet.",
+      "vi": "Ngày xưa người ta treo tranh Đông Hồ vào dịp Tết."
+     },
+     {
+      "en": "The Rat Wedding is a famous Dong Ho painting.",
+      "vi": "Đám cưới chuột là một bức tranh Đông Hồ nổi tiếng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Dong Ho paintings"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "folk painting",
+    "vi": "tranh dân gian"
+   },
+   {
+    "en": "woodblock print",
+    "vi": "tranh khắc gỗ"
+   },
+   {
+    "en": "do paper",
+    "vi": "giấy dó"
+   },
+   {
+    "en": "natural colours",
+    "vi": "màu tự nhiên"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa “Dong Ho” vì là tên làng.",
+   "Tiếng Anh hay giải thích là “Dong Ho woodblock prints” hoặc “Dong Ho folk paintings”."
+  ],
+  "related": [
+   "painting",
+   "folk-song",
+   "craft-village",
+   "woodcut",
+   "tet"
+  ]
+ },
+ "don-ca-tai-tu": {
+  "ipa": {
+   "uk": "/ˌdɒn ˌkɑː ˌtaɪ ˈtuː/"
+  },
+  "syllables": "don ca tai tu",
+  "level": "C1",
+  "pronunciation_tips": [
+   "IPA chỉ là ước lượng cách người nước ngoài đọc; khi giới thiệu, bạn cứ đọc “đờn ca tài tử” như tiếng Việt.",
+   "Viết không dấu trong văn bản tiếng Anh: don ca tai tu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đờn ca tài tử",
+    "definition": "Loại hình âm nhạc dân gian Nam Bộ, vừa đàn vừa hát, được UNESCO ghi danh năm 2013.",
+    "examples": [
+     {
+      "en": "Don ca tai tu is folk music from southern Vietnam.",
+      "vi": "Đờn ca tài tử là âm nhạc dân gian Nam Bộ."
+     },
+     {
+      "en": "We listened to don ca tai tu on a boat in Can Tho.",
+      "vi": "Chúng tôi nghe đờn ca tài tử trên thuyền ở Cần Thơ."
+     },
+     {
+      "en": "UNESCO recognised don ca tai tu in 2013.",
+      "vi": "UNESCO ghi danh đờn ca tài tử năm 2013."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "don ca tai tu performance",
+    "vi": "buổi biểu diễn đờn ca tài tử"
+   },
+   {
+    "en": "amateur musicians",
+    "vi": "người chơi nhạc tài tử",
+    "example": "Don ca tai tu was played by amateur musicians."
+   },
+   {
+    "en": "intangible cultural heritage",
+    "vi": "di sản văn hóa phi vật thể"
+   }
+  ],
+  "usage_notes": [
+   "Có thể giải thích cho người nước ngoài: southern Vietnamese amateur music, played and sung at gatherings.",
+   "Không đếm được, không dùng “a” trước tên loại hình."
+  ],
+  "related": [
+   "folk music",
+   "ca-tru",
+   "cai luong",
+   "mekong-delta",
+   "heritage"
+  ]
+ },
+ "discuss": {
+  "ipa": {
+   "uk": "/dɪˈskʌs/",
+   "us": "/dɪˈskʌs/"
+  },
+  "syllables": "dis·cuss",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: dis-CUSS. Âm /ʌ/ như “ă”.",
+   "Âm /s/ cuối phải rõ, không đọc “đi-xắc”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thảo luận, bàn bạc",
+    "definition": "Nói chuyện với người khác về một vấn đề để trao đổi ý kiến hoặc quyết định.",
+    "pattern": "discuss + N (không có about) · discuss something with someone",
+    "examples": [
+     {
+      "en": "We need to discuss the budget for next year.",
+      "vi": "Chúng ta cần bàn về ngân sách năm sau."
+     },
+     {
+      "en": "The students discussed the story in groups.",
+      "vi": "Học sinh thảo luận câu chuyện theo nhóm."
+     },
+     {
+      "en": "Let's discuss it over coffee.",
+      "vi": "Mình vừa uống cà phê vừa bàn chuyện đó nhé."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "bàn luận (trong bài viết)",
+    "definition": "Trình bày và phân tích một chủ đề trong sách, bài luận.",
+    "examples": [
+     {
+      "en": "This chapter discusses climate change in Vietnam.",
+      "vi": "Chương này bàn về biến đổi khí hậu ở Việt Nam."
+     },
+     {
+      "en": "Discuss both views and give your opinion.",
+      "vi": "Hãy bàn luận cả hai quan điểm và nêu ý kiến của bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "discusses"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "discussed"
+   },
+   {
+    "label": "V-ing",
+    "form": "discussing"
+   },
+   {
+    "label": "Danh từ",
+    "form": "discussion",
+    "ipa": "/dɪˈskʌʃn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "discuss a problem",
+    "vi": "bàn về một vấn đề"
+   },
+   {
+    "en": "discuss something with someone",
+    "vi": "bàn việc gì với ai",
+    "example": "I'll discuss it with my manager."
+   },
+   {
+    "en": "discuss in detail",
+    "vi": "thảo luận chi tiết"
+   },
+   {
+    "en": "have a discussion about",
+    "vi": "có cuộc thảo luận về"
+   }
+  ],
+  "usage_notes": [
+   "Lỗi rất hay gặp: “discuss about”. Đúng là “discuss the plan”, hoặc dùng danh từ: “a discussion about the plan”.",
+   "Trong đề IELTS, “Discuss both views” nghĩa là trình bày cả hai quan điểm."
+  ],
+  "confusables": [
+   {
+    "word": "argue",
+    "note": "tranh cãi, cãi nhau; mạnh hơn discuss."
+   },
+   {
+    "word": "talk about",
+    "note": "nói về; dùng được “about”, thân mật hơn."
+   }
+  ],
+  "synonyms": [
+   "talk about",
+   "debate",
+   "consider"
+  ],
+  "related": [
+   "discussion",
+   "meeting",
+   "brainstorm",
+   "agenda",
+   "opinion"
+  ]
  }
 }

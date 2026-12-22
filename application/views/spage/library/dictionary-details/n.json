@@ -11869,5 +11869,295 @@
    "bride",
    "groom"
   ]
+ },
+ "numerator": {
+  "ipa": {
+   "uk": "/ˈnjuːməreɪtə/",
+   "us": "/ˈnuːməreɪtər/"
+  },
+  "syllables": "nu·mer·a·tor",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: NU-mer-a-tor. Giọng Anh /njuː/ như \"niu\", giọng Mỹ /nuː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tử số",
+    "definition": "Số viết phía trên gạch ngang của phân số.",
+    "examples": [
+     {
+      "en": "In 3/4, the numerator is 3.",
+      "vi": "Trong phân số 3/4, tử số là 3."
+     },
+     {
+      "en": "The numerator tells how many parts we take.",
+      "vi": "Tử số cho biết ta lấy bao nhiêu phần."
+     },
+     {
+      "en": "Multiply the numerator and the denominator by 2.",
+      "vi": "Nhân cả tử số và mẫu số với 2."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "numerators"
+   }
+  ],
+  "usage_notes": [
+   "Mẹo nhớ: numerator ở trên (number of parts), denominator ở dưới (down)."
+  ],
+  "confusables": [
+   {
+    "word": "denominator",
+    "note": "mẫu số: số ở dưới gạch phân số."
+   }
+  ],
+  "antonyms": [
+   "denominator"
+  ],
+  "related": [
+   "denominator",
+   "fraction",
+   "proper-fraction"
+  ]
+ },
+ "number-line": {
+  "ipa": {
+   "uk": "/ˈnʌmbə laɪn/",
+   "us": "/ˈnʌmbər laɪn/"
+  },
+  "syllables": "num·ber line",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn vào \"NUM\"; giọng Anh \"number\" không đọc /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tia số, trục số",
+    "definition": "Đường thẳng có các số được đánh dấu cách đều nhau.",
+    "examples": [
+     {
+      "en": "Show 3 + 4 on the number line.",
+      "vi": "Biểu diễn 3 + 4 trên tia số."
+     },
+     {
+      "en": "Negative numbers are on the left of zero on the number line.",
+      "vi": "Số âm nằm bên trái số 0 trên trục số."
+     },
+     {
+      "en": "Use the number line to count back.",
+      "vi": "Dùng tia số để đếm lùi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "number lines"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on a number line",
+    "vi": "trên tia số",
+    "example": "Mark 1/2 on a number line."
+   }
+  ],
+  "usage_notes": [
+   "Ở tiểu học gọi là \"tia số\" (bắt đầu từ 0); khi có số âm thì là \"trục số\"."
+  ],
+  "related": [
+   "count-on",
+   "count-back",
+   "negative-number",
+   "skip-count"
+  ]
+ },
+ "negative-number": {
+  "ipa": {
+   "uk": "/ˌneɡətɪv ˈnʌmbə/",
+   "us": "/ˌneɡətɪv ˈnʌmbər/"
+  },
+  "syllables": "neg·a·tive num·ber",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Negative\" nhấn âm đầu: NEG-a-tive; đuôi \"-tive\" đọc /tɪv/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số âm",
+    "definition": "Số nhỏ hơn 0.",
+    "examples": [
+     {
+      "en": "−5 is a negative number.",
+      "vi": "−5 là một số âm."
+     },
+     {
+      "en": "Negative numbers are less than zero.",
+      "vi": "Số âm nhỏ hơn 0."
+     },
+     {
+      "en": "Temperatures in winter can be negative numbers.",
+      "vi": "Nhiệt độ mùa đông có thể là số âm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "negative numbers"
+   }
+  ],
+  "usage_notes": [
+   "−3 có thể đọc là \"minus three\" hoặc \"negative three\"."
+  ],
+  "antonyms": [
+   "positive-number"
+  ],
+  "related": [
+   "positive-number",
+   "minus",
+   "number-line"
+  ]
+ },
+ "nectarine": {
+  "ipa": {
+   "uk": "/ˈnektəriːn/",
+   "us": "/ˌnektəˈriːn/"
+  },
+  "syllables": "nec·tar·ine",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Giọng Anh nhấn âm đầu NEC-tơ-riin; giọng Mỹ thường nhấn âm cuối.",
+   "Âm cuối /riːn/ kéo dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả xuân đào",
+    "definition": "Một loại đào vỏ trơn bóng, không có lông.",
+    "examples": [
+     {
+      "en": "Nectarines look like peaches without fuzz.",
+      "vi": "Xuân đào trông như quả đào không có lông."
+     },
+     {
+      "en": "She bought a box of imported nectarines.",
+      "vi": "Cô ấy mua một hộp xuân đào nhập khẩu."
+     },
+     {
+      "en": "This nectarine is very juicy.",
+      "vi": "Quả xuân đào này rất mọng nước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nectarines"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ripe nectarine",
+    "vi": "xuân đào chín"
+   },
+   {
+    "en": "fresh nectarines",
+    "vi": "xuân đào tươi"
+   }
+  ],
+  "usage_notes": [
+   "Xuân đào là một giống của đào; nếu không cần phân biệt có thể gọi peach."
+  ],
+  "confusables": [
+   {
+    "word": "peach",
+    "note": "quả đào, vỏ có lông mịn."
+   }
+  ],
+  "related": [
+   "peach",
+   "apricot",
+   "plum"
+  ]
+ },
+ "nda": {
+  "ipa": {
+   "uk": "/ˌen ˌdiː ˈeɪ/",
+   "us": "/ˌen ˌdiː ˈeɪ/"
+  },
+  "syllables": "N·D·A",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “en – đi – ây” /ˌen diː ˈeɪ/.",
+   "Viết “an NDA” vì N đọc /en/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "thỏa thuận bảo mật thông tin (NDA)",
+    "definition": "Viết tắt của non-disclosure agreement: hợp đồng cam kết không tiết lộ thông tin bí mật.",
+    "examples": [
+     {
+      "en": "All new staff must sign an NDA.",
+      "vi": "Mọi nhân viên mới phải ký thỏa thuận bảo mật."
+     },
+     {
+      "en": "I can't talk about the project because of the NDA.",
+      "vi": "Tôi không thể nói về dự án vì đã ký NDA."
+     },
+     {
+      "en": "The client sent us an NDA before the meeting.",
+      "vi": "Khách hàng gửi chúng tôi NDA trước buổi họp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "non-disclosure agreement"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "NDAs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sign an NDA",
+    "vi": "ký thỏa thuận bảo mật"
+   },
+   {
+    "en": "break an NDA",
+    "vi": "vi phạm thỏa thuận bảo mật"
+   },
+   {
+    "en": "under NDA",
+    "vi": "đang bị ràng buộc bởi NDA"
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết “an NDA”, không phải “a NDA”."
+  ],
+  "synonyms": [
+   "confidentiality agreement"
+  ],
+  "related": [
+   "contract",
+   "confidential",
+   "agreement",
+   "secret"
+  ]
  }
 }

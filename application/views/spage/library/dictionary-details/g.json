@@ -18546,5 +18546,1457 @@
    "kiss-and-make-up",
    "forgive"
   ]
+ },
+ "graph": {
+  "ipa": {
+   "uk": "/ɡrɑːf/",
+   "us": "/ɡræf/"
+  },
+  "syllables": "graph",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“ph” đọc /f/; giọng Anh /ɡrɑːf/, giọng Mỹ /ɡræf/.",
+   "Cụm đầu /ɡr/ đọc liền, không chèn “gờ-ráp”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồ thị, biểu đồ",
+    "definition": "Hình vẽ biểu diễn mối liên hệ giữa các số liệu, thường có trục ngang và trục dọc.",
+    "examples": [
+     {
+      "en": "This graph shows how tall the plant grew.",
+      "vi": "Đồ thị này cho thấy cây đã cao lên thế nào."
+     },
+     {
+      "en": "Draw a graph of the results.",
+      "vi": "Vẽ biểu đồ kết quả."
+     },
+     {
+      "en": "Look at the graph on page 20.",
+      "vi": "Xem đồ thị ở trang 20."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "graphs"
+   },
+   {
+    "label": "Tính từ",
+    "form": "graphic"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "draw a graph",
+    "vi": "vẽ đồ thị"
+   },
+   {
+    "en": "line graph",
+    "vi": "biểu đồ đường"
+   },
+   {
+    "en": "bar graph",
+    "vi": "biểu đồ cột (Mỹ)"
+   },
+   {
+    "en": "the graph shows",
+    "vi": "đồ thị cho thấy"
+   },
+   {
+    "en": "graph paper",
+    "vi": "giấy kẻ ô vuông"
+   }
+  ],
+  "usage_notes": [
+   "“Graph” và “chart” thường dùng thay nhau; “graph” hay chỉ đồ thị có trục.",
+   "Đừng nhầm với “graft” hay “giraffe”."
+  ],
+  "confusables": [
+   {
+    "word": "chart",
+    "note": "biểu đồ (rộng hơn, gồm cả biểu đồ tròn)."
+   },
+   {
+    "word": "graphic",
+    "note": "đồ họa."
+   }
+  ],
+  "synonyms": [
+   "chart",
+   "diagram"
+  ],
+  "related": [
+   "bar-chart",
+   "line-graph",
+   "axis",
+   "chart"
+  ]
+ },
+ "gram": {
+  "ipa": {
+   "uk": "/ɡræm/",
+   "us": "/ɡræm/"
+  },
+  "syllables": "gram",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Cụm đầu /ɡr/ đọc liền; /æ/ mở rộng miệng như “e” bẹt.",
+   "Kết thúc /m/ ngậm môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gam",
+    "definition": "Đơn vị đo khối lượng, bằng một phần nghìn ki-lô-gam (viết tắt g).",
+    "examples": [
+     {
+      "en": "Add 200 grams of sugar.",
+      "vi": "Thêm 200 gam đường."
+     },
+     {
+      "en": "This letter weighs 20 grams.",
+      "vi": "Lá thư này nặng 20 gam."
+     },
+     {
+      "en": "There are 1,000 grams in a kilogram.",
+      "vi": "Một ki-lô-gam có 1.000 gam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "grams"
+   },
+   {
+    "label": "Biến thể Anh",
+    "form": "gramme"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "g"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "grams of",
+    "vi": "... gam",
+    "example": "100 grams of flour"
+   },
+   {
+    "en": "per 100 grams",
+    "vi": "trên mỗi 100 gam"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt “g” không thêm “s”: 500 g.",
+   "“Gramme” là cách viết Anh cũ, nay “gram” phổ biến hơn."
+  ],
+  "confusables": [
+   {
+    "word": "grammar",
+    "note": "ngữ pháp; dễ viết nhầm."
+   },
+   {
+    "word": "kilogram",
+    "note": "ki-lô-gam."
+   }
+  ],
+  "related": [
+   "kilogram",
+   "weight",
+   "measure"
+  ]
+ },
+ "greater-than": {
+  "ipa": {
+   "uk": "/ˈɡreɪtə ðən/",
+   "us": "/ˈɡreɪtər ðən/"
+  },
+  "syllables": "great·er than",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Than\" đọc yếu /ðən/; giọng Mỹ \"t\" trong \"greater\" đọc gần /d/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "lớn hơn",
+    "definition": "Có giá trị lớn hơn số khác; dùng khi đọc dấu \"lớn hơn\".",
+    "examples": [
+     {
+      "en": "Nine is greater than five.",
+      "vi": "Chín lớn hơn năm."
+     },
+     {
+      "en": "Write a number greater than 100.",
+      "vi": "Viết một số lớn hơn 100."
+     },
+     {
+      "en": "Is 3/4 greater than 2/3?",
+      "vi": "3/4 có lớn hơn 2/3 không?"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "greater than or equal to",
+    "vi": "lớn hơn hoặc bằng",
+    "example": "x is greater than or equal to 5."
+   }
+  ],
+  "usage_notes": [
+   "Trong toán dùng \"greater than\"; trong đời thường hay dùng \"more than\" hoặc \"bigger than\"."
+  ],
+  "antonyms": [
+   "less-than"
+  ],
+  "related": [
+   "less-than",
+   "equals",
+   "compare-fractions"
+  ]
+ },
+ "green-apple": {
+  "ipa": {
+   "uk": "/ˌɡriːn ˈæpl/",
+   "us": "/ˌɡriːn ˈæpl/"
+  },
+  "syllables": "green ap·ple",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở “apple”; nối /n/ của green sang /æ/: grii-NAP-pl.",
+   "“apple” có /æ/ mở rộng miệng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "táo xanh",
+    "definition": "Loại táo vỏ xanh, giòn, vị chua.",
+    "examples": [
+     {
+      "en": "Green apples are a bit sour.",
+      "vi": "Táo xanh hơi chua."
+     },
+     {
+      "en": "She likes green apples more than red ones.",
+      "vi": "Cô ấy thích táo xanh hơn táo đỏ."
+     },
+     {
+      "en": "I'll have a green apple juice, please.",
+      "vi": "Cho tôi một ly nước ép táo xanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "green apples"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "green apple juice",
+    "vi": "nước ép táo xanh"
+   },
+   {
+    "en": "sour green apple",
+    "vi": "táo xanh chua"
+   },
+   {
+    "en": "slice a green apple",
+    "vi": "thái táo xanh"
+   }
+  ],
+  "usage_notes": [
+   "Green apple là táo có vỏ xanh (như Granny Smith), không có nghĩa là táo chưa chín (unripe apple).",
+   "Táo ta của Việt Nam là jujube, không phải green apple."
+  ],
+  "confusables": [
+   {
+    "word": "jujube",
+    "note": "táo ta."
+   },
+   {
+    "word": "unripe apple",
+    "note": "táo chưa chín."
+   }
+  ],
+  "related": [
+   "apple",
+   "fruit",
+   "sour"
+  ]
+ },
+ "glowing": {
+  "ipa": {
+   "uk": "/ˈɡləʊɪŋ/",
+   "us": "/ˈɡloʊɪŋ/"
+  },
+  "syllables": "glow·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“glow” có nguyên âm đôi /əʊ/ (Anh) hoặc /oʊ/ (Mỹ): GLÂU-ing.",
+   "Cụm /ɡl/ đọc liền, không chèn “gờ-lờ”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "lung linh, sáng rực",
+    "definition": "Phát ra ánh sáng dịu, ấm áp.",
+    "examples": [
+     {
+      "en": "The street was full of glowing lanterns.",
+      "vi": "Con phố đầy những chiếc đèn lồng lung linh."
+     },
+     {
+      "en": "We sat by the glowing fire.",
+      "vi": "Chúng tôi ngồi bên đống lửa rực sáng."
+     },
+     {
+      "en": "Her eyes were glowing with joy.",
+      "vi": "Mắt cô ấy sáng lên vì vui sướng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "hồng hào, rạng rỡ",
+    "definition": "(Da, khuôn mặt) khỏe mạnh, tươi tắn.",
+    "examples": [
+     {
+      "en": "She has glowing skin.",
+      "vi": "Cô ấy có làn da hồng hào rạng rỡ."
+     },
+     {
+      "en": "He looked glowing after his holiday.",
+      "vi": "Sau kỳ nghỉ trông anh ấy rạng rỡ hẳn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "nồng nhiệt, hết lời (khen)",
+    "definition": "Khen ngợi rất nhiều.",
+    "examples": [
+     {
+      "en": "The film got glowing reviews.",
+      "vi": "Bộ phim nhận được những lời khen nồng nhiệt."
+     },
+     {
+      "en": "Her teacher wrote a glowing report.",
+      "vi": "Cô giáo viết nhận xét hết lời khen ngợi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "glow"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "glowingly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "glowing lanterns",
+    "vi": "đèn lồng lung linh"
+   },
+   {
+    "en": "glowing skin",
+    "vi": "làn da rạng rỡ"
+   },
+   {
+    "en": "glowing reviews",
+    "vi": "lời khen nồng nhiệt"
+   },
+   {
+    "en": "glowing report",
+    "vi": "nhận xét rất tốt"
+   }
+  ],
+  "usage_notes": [
+   "Glowing là ánh sáng dịu, ấm; ánh sáng chói gắt dùng bright hoặc shining."
+  ],
+  "synonyms": [
+   "shining",
+   "bright",
+   "radiant"
+  ],
+  "related": [
+   "glow",
+   "light",
+   "lantern"
+  ]
+ },
+ "globe": {
+  "ipa": {
+   "uk": "/ɡləʊb/",
+   "us": "/ɡloʊb/"
+  },
+  "syllables": "globe",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nguyên âm đôi /əʊ/ (Anh) hoặc /oʊ/ (Mỹ): GLÂUB.",
+   "Cụm /ɡl/ liền; /b/ cuối rung môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả địa cầu",
+    "definition": "Mô hình Trái Đất hình cầu có vẽ bản đồ.",
+    "examples": [
+     {
+      "en": "There is a globe on the teacher's desk.",
+      "vi": "Trên bàn giáo viên có một quả địa cầu."
+     },
+     {
+      "en": "Can you find Vietnam on the globe?",
+      "vi": "Em tìm được Việt Nam trên quả địa cầu không?"
+     },
+     {
+      "en": "He spun the globe and pointed at a country.",
+      "vi": "Cậu ấy quay quả địa cầu và chỉ vào một nước."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thế giới, Trái Đất (the globe)",
+    "definition": "Toàn thế giới.",
+    "examples": [
+     {
+      "en": "Tourists come from all over the globe.",
+      "vi": "Du khách đến từ khắp nơi trên thế giới."
+     },
+     {
+      "en": "She has travelled around the globe.",
+      "vi": "Cô ấy đã đi vòng quanh thế giới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "globes"
+   },
+   {
+    "label": "Tính từ",
+    "form": "global"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "around the globe",
+    "vi": "khắp thế giới"
+   },
+   {
+    "en": "all over the globe",
+    "vi": "khắp nơi trên thế giới"
+   },
+   {
+    "en": "spin the globe",
+    "vi": "quay quả địa cầu"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “thế giới” luôn có the: around the globe.",
+   "Tính từ global (toàn cầu) rất hay gặp: global warming."
+  ],
+  "synonyms": [
+   "world",
+   "earth"
+  ],
+  "related": [
+   "map",
+   "geography",
+   "world",
+   "global"
+  ]
+ },
+ "geography": {
+  "ipa": {
+   "uk": "/dʒiˈɒɡrəfi/",
+   "us": "/dʒiˈɑːɡrəfi/"
+  },
+  "syllables": "ge·og·ra·phy",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm thứ hai: dzi-O-grơ-phi.",
+   "“ph” đọc /f/; âm đầu là /dʒi/, không đọc “ghê”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môn địa lý",
+    "definition": "Môn học về Trái Đất, đất nước, khí hậu, dân cư.",
+    "examples": [
+     {
+      "en": "We have geography on Tuesday.",
+      "vi": "Thứ Ba chúng tôi có môn địa."
+     },
+     {
+      "en": "In geography, we learned about the Mekong Delta.",
+      "vi": "Trong giờ địa, chúng tôi học về đồng bằng sông Cửu Long."
+     },
+     {
+      "en": "She got a high mark in geography.",
+      "vi": "Cô ấy được điểm cao môn địa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "địa hình, cách bố trí",
+    "definition": "Đặc điểm tự nhiên của một vùng hoặc cách sắp xếp của một nơi.",
+    "examples": [
+     {
+      "en": "The geography of the north is mountainous.",
+      "vi": "Địa hình miền Bắc có nhiều núi."
+     },
+     {
+      "en": "I don't know the geography of this building yet.",
+      "vi": "Tôi chưa quen bố trí của tòa nhà này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "geographical"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "geographer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "geography lesson",
+    "vi": "giờ địa lý"
+   },
+   {
+    "en": "geography teacher",
+    "vi": "giáo viên địa"
+   },
+   {
+    "en": "physical geography",
+    "vi": "địa lý tự nhiên"
+   }
+  ],
+  "usage_notes": [
+   "Không dùng mạo từ khi nói tên môn: I like geography."
+  ],
+  "related": [
+   "map",
+   "globe",
+   "history",
+   "subject"
+  ]
+ },
+ "giant": {
+  "ipa": {
+   "uk": "/ˈdʒaɪənt/",
+   "us": "/ˈdʒaɪənt/"
+  },
+  "syllables": "gi·ant",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc DZAI-ợnt: “g” là /dʒ/, không đọc “gi-ăng”.",
+   "Âm cuối /nt/ đọc rõ /t/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người khổng lồ",
+    "definition": "Nhân vật to lớn hơn người thường rất nhiều trong truyện cổ tích.",
+    "examples": [
+     {
+      "en": "Jack climbed the beanstalk and met a giant.",
+      "vi": "Jack trèo lên cây đậu và gặp người khổng lồ."
+     },
+     {
+      "en": "The giant had very big feet.",
+      "vi": "Người khổng lồ có bàn chân rất to."
+     },
+     {
+      "en": "Thanh Giong grew into a giant.",
+      "vi": "Thánh Gióng lớn lên thành người khổng lồ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người khổng lồ (công ty, nhân vật lớn)",
+    "definition": "Công ty, tổ chức hoặc người rất lớn, quan trọng.",
+    "examples": [
+     {
+      "en": "Samsung is a tech giant.",
+      "vi": "Samsung là một gã khổng lồ công nghệ."
+     },
+     {
+      "en": "Nguyen Du is a giant of Vietnamese literature.",
+      "vi": "Nguyễn Du là tượng đài của văn học Việt Nam."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "khổng lồ, cực lớn",
+    "definition": "Rất to.",
+    "examples": [
+     {
+      "en": "We saw a giant panda at the zoo.",
+      "vi": "Chúng tôi thấy một con gấu trúc lớn ở sở thú."
+     },
+     {
+      "en": "There is a giant TV screen in the square.",
+      "vi": "Có một màn hình khổng lồ ở quảng trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "giants"
+   },
+   {
+    "label": "Tính từ",
+    "form": "gigantic"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a friendly giant",
+    "vi": "người khổng lồ thân thiện"
+   },
+   {
+    "en": "tech giant",
+    "vi": "gã khổng lồ công nghệ"
+   },
+   {
+    "en": "giant panda",
+    "vi": "gấu trúc lớn"
+   },
+   {
+    "en": "giant screen",
+    "vi": "màn hình khổng lồ"
+   }
+  ],
+  "usage_notes": [
+   "Tính từ giant đứng trước danh từ: a giant wave; không dùng sau động từ (không nói “it is giant”, nên nói huge)."
+  ],
+  "synonyms": [
+   "huge",
+   "enormous"
+  ],
+  "antonyms": [
+   "dwarf"
+  ],
+  "related": [
+   "huge",
+   "dwarf",
+   "monster"
+  ]
+ },
+ "ghost": {
+  "ipa": {
+   "uk": "/ɡəʊst/",
+   "us": "/ɡoʊst/"
+  },
+  "syllables": "ghost",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “h” câm: đọc /ɡəʊst/ như “gâust”, không phải “gơ-hốt”.",
+   "Cụm cuối /st/ phải đọc đủ, đừng nuốt mất /t/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con ma, hồn ma",
+    "definition": "Linh hồn người chết được cho là hiện ra trước người sống.",
+    "examples": [
+     {
+      "en": "My little brother is afraid of ghosts.",
+      "vi": "Em trai tôi sợ ma."
+     },
+     {
+      "en": "People say a ghost lives in that old house.",
+      "vi": "Người ta đồn có một hồn ma sống trong ngôi nhà cũ đó."
+     },
+     {
+      "en": "She told us a ghost story on the camping trip.",
+      "vi": "Cô ấy kể chuyện ma cho chúng tôi nghe trong chuyến cắm trại."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cắt liên lạc đột ngột, “bơ” ai đó",
+    "definition": "Bỗng dưng ngừng trả lời tin nhắn và biến mất, không giải thích (khẩu ngữ).",
+    "pattern": "ghost somebody",
+    "examples": [
+     {
+      "en": "He ghosted me after our second date.",
+      "vi": "Anh ta lặn mất tăm sau buổi hẹn thứ hai."
+     },
+     {
+      "en": "The company ghosted me after the interview.",
+      "vi": "Công ty đó im lặng luôn sau buổi phỏng vấn của tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ghosts"
+   },
+   {
+    "label": "Tính từ",
+    "form": "ghostly",
+    "ipa": "/ˈɡəʊstli/"
+   },
+   {
+    "label": "Quá khứ (động từ)",
+    "form": "ghosted"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ghost story",
+    "vi": "chuyện ma",
+    "example": "Grandma loves telling ghost stories."
+   },
+   {
+    "en": "see a ghost",
+    "vi": "thấy ma",
+    "example": "You look as if you've seen a ghost."
+   },
+   {
+    "en": "ghost town",
+    "vi": "thị trấn hoang vắng, “thành phố ma”",
+    "example": "The village became a ghost town after the flood."
+   },
+   {
+    "en": "haunted by a ghost",
+    "vi": "bị ma ám"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "look like you've seen a ghost",
+    "vi": "mặt tái mét vì sợ",
+    "example": "What's wrong? You look like you've seen a ghost."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa động từ “ghost” rất phổ biến trên mạng và trong giới trẻ, nhưng không dùng trong văn trang trọng.",
+   "Lễ hội Ma của phương Tây là Halloween; “Tháng cô hồn” có thể nói “Ghost Month”."
+  ],
+  "confusables": [
+   {
+    "word": "goat",
+    "note": "con dê; phát âm /ɡəʊt/ gần giống nhưng không có /s/."
+   }
+  ],
+  "synonyms": [
+   "spirit",
+   "phantom"
+  ],
+  "related": [
+   "haunted",
+   "spirit",
+   "monster",
+   "halloween",
+   "vampire"
+  ]
+ },
+ "goblin": {
+  "ipa": {
+   "uk": "/ˈɡɒblɪn/",
+   "us": "/ˈɡɑːblɪn/"
+  },
+  "syllables": "gob·lin",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: GOB-lin.",
+   "Giọng Anh /ɡɒb/ như “góp”, giọng Mỹ /ɡɑːb/ như “gáp”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "yêu tinh",
+    "definition": "Sinh vật nhỏ, xấu xí và tinh quái trong truyện cổ tích, hay làm hại hoặc trêu chọc con người.",
+    "examples": [
+     {
+      "en": "The goblins stole the king's gold.",
+      "vi": "Bọn yêu tinh đã đánh cắp vàng của nhà vua."
+     },
+     {
+      "en": "In the game, you fight goblins in a dark cave.",
+      "vi": "Trong trò chơi, bạn chiến đấu với yêu tinh trong hang tối."
+     },
+     {
+      "en": "The children dressed up as goblins.",
+      "vi": "Bọn trẻ hóa trang thành yêu tinh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "goblins"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "an evil goblin",
+    "vi": "con yêu tinh độc ác"
+   },
+   {
+    "en": "goblin king",
+    "vi": "vua yêu tinh"
+   },
+   {
+    "en": "a band of goblins",
+    "vi": "một đám yêu tinh",
+    "example": "A band of goblins attacked the village."
+   }
+  ],
+  "usage_notes": [
+   "Goblin thường nhỏ và tinh ranh; ogre và troll thường to lớn, ngu ngốc.",
+   "Hay gặp trong truyện giả tưởng và trò chơi điện tử."
+  ],
+  "confusables": [
+   {
+    "word": "gobble",
+    "note": "ăn ngấu nghiến; chính tả gần giống."
+   },
+   {
+    "word": "elf",
+    "note": "tiên, yêu tinh tai nhọn, thường hiền và khéo tay."
+   }
+  ],
+  "synonyms": [
+   "imp"
+  ],
+  "related": [
+   "troll",
+   "ogre",
+   "elf",
+   "dwarf",
+   "fairy"
+  ]
+ },
+ "genie": {
+  "ipa": {
+   "uk": "/ˈdʒiːni/",
+   "us": "/ˈdʒiːni/"
+  },
+  "syllables": "ge·nie",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Chữ “g” đọc /dʒ/: GIII-ni, không đọc “ghê-ni”.",
+   "Nhấn âm đầu, /iː/ kéo dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thần đèn",
+    "definition": "Vị thần trong truyện Ả Rập, sống trong cây đèn hoặc chai và thực hiện điều ước cho người giải thoát nó.",
+    "examples": [
+     {
+      "en": "The genie came out of the lamp.",
+      "vi": "Thần đèn hiện ra từ cây đèn."
+     },
+     {
+      "en": "Aladdin asked the genie for three wishes.",
+      "vi": "Aladdin xin thần đèn ba điều ước."
+     },
+     {
+      "en": "If you met a genie, what would you wish for?",
+      "vi": "Nếu gặp thần đèn, bạn sẽ ước gì?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "genies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "genie of the lamp",
+    "vi": "thần đèn",
+    "example": "The genie of the lamp granted his wish."
+   },
+   {
+    "en": "grant a wish",
+    "vi": "ban điều ước",
+    "example": "The genie can grant three wishes."
+   },
+   {
+    "en": "let the genie out of the bottle",
+    "vi": "để điều khó kiểm soát xảy ra"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "the genie is out of the bottle",
+    "vi": "chuyện đã xảy ra, không thể quay lại như cũ",
+    "example": "AI is everywhere now; the genie is out of the bottle."
+   }
+  ],
+  "usage_notes": [
+   "“Thần đèn” trong Aladdin là “the Genie”; cây đèn là “magic lamp”."
+  ],
+  "confusables": [
+   {
+    "word": "genius",
+    "note": "thiên tài; đọc /ˈdʒiːniəs/."
+   },
+   {
+    "word": "genre",
+    "note": "thể loại; đọc /ˈʒɒnrə/."
+   }
+  ],
+  "related": [
+   "magic-lamp",
+   "wish",
+   "magic",
+   "fairy"
+  ]
+ },
+ "golden-egg": {
+  "ipa": {
+   "uk": "/ˌɡəʊldən ˈeɡ/",
+   "us": "/ˌɡoʊldən ˈeɡ/"
+  },
+  "syllables": "gold·en egg",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“golden” đọc /ˈɡəʊldən/ “GÂUL-đần”, không đọc “gôn-đen”.",
+   "Nối âm “golden egg” thành “gâul-đə-neg”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả trứng vàng",
+    "definition": "Quả trứng bằng vàng do con ngỗng thần đẻ ra trong truyện cổ tích.",
+    "examples": [
+     {
+      "en": "The goose laid a golden egg every day.",
+      "vi": "Ngày nào con ngỗng cũng đẻ một quả trứng vàng."
+     },
+     {
+      "en": "The greedy man killed the goose to get all the golden eggs.",
+      "vi": "Lão tham lam giết con ngỗng để lấy hết trứng vàng."
+     },
+     {
+      "en": "Jack brought home a hen that laid golden eggs.",
+      "vi": "Jack mang về con gà mái đẻ trứng vàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "golden eggs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lay a golden egg",
+    "vi": "đẻ trứng vàng"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "kill the goose that lays the golden eggs",
+    "vi": "giết con gà đẻ trứng vàng (vì tham mà mất nguồn lợi)",
+    "example": "Raising prices too much would kill the goose that lays the golden eggs."
+   }
+  ],
+  "usage_notes": [
+   "Thành ngữ tiếng Anh dùng “goose” (ngỗng); tiếng Việt quen nói “con gà đẻ trứng vàng”."
+  ],
+  "related": [
+   "goose",
+   "gold",
+   "beanstalk",
+   "treasure"
+  ]
+ },
+ "golden-key": {
+  "ipa": {
+   "uk": "/ˌɡəʊldən ˈkiː/",
+   "us": "/ˌɡoʊldən ˈkiː/"
+  },
+  "syllables": "gold·en key",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“key” đọc /kiː/ “khii”, chữ “e-y” không đọc “kê”.",
+   "Nhấn vào “KEY”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chìa khóa vàng",
+    "definition": "Chiếc chìa khóa bằng vàng; nghĩa bóng là bí quyết giúp mở ra thành công.",
+    "examples": [
+     {
+      "en": "The princess hid the golden key under her pillow.",
+      "vi": "Công chúa giấu chiếc chìa khóa vàng dưới gối."
+     },
+     {
+      "en": "Only the golden key could open the secret door.",
+      "vi": "Chỉ chìa khóa vàng mới mở được cánh cửa bí mật."
+     },
+     {
+      "en": "Reading is the golden key to learning.",
+      "vi": "Đọc sách là chìa khóa vàng để học tập."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "golden keys"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the key to success",
+    "vi": "chìa khóa thành công",
+    "example": "Hard work is the key to success."
+   },
+   {
+    "en": "open with a golden key",
+    "vi": "mở bằng chìa khóa vàng"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa bóng thường chỉ nói “the key to + danh từ”; “golden key” mang sắc thái văn chương."
+  ],
+  "related": [
+   "key",
+   "gold",
+   "treasure-chest",
+   "secret"
+  ]
+ },
+ "gold-coin": {
+  "ipa": {
+   "uk": "/ˌɡəʊld ˈkɔɪn/",
+   "us": "/ˌɡoʊld ˈkɔɪn/"
+  },
+  "syllables": "gold coin",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“coin” đọc /kɔɪn/ “coi-n”, nguyên âm đôi /ɔɪ/ như “oi”.",
+   "Âm /d/ cuối “gold” nối nhẹ sang “coin”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồng tiền vàng",
+    "definition": "Đồng xu làm bằng vàng.",
+    "examples": [
+     {
+      "en": "The chest was full of gold coins.",
+      "vi": "Chiếc rương đầy những đồng tiền vàng."
+     },
+     {
+      "en": "The king gave him a bag of gold coins.",
+      "vi": "Nhà vua thưởng anh ta một túi tiền vàng."
+     },
+     {
+      "en": "My grandfather collects old gold coins.",
+      "vi": "Ông tôi sưu tầm tiền vàng cổ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "gold coins"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bag of gold coins",
+    "vi": "một túi tiền vàng"
+   },
+   {
+    "en": "chocolate gold coins",
+    "vi": "kẹo sô-cô-la hình đồng vàng"
+   },
+   {
+    "en": "ancient gold coin",
+    "vi": "đồng tiền vàng cổ"
+   }
+  ],
+  "usage_notes": [
+   "Nói “gold coin” (vàng thật) hoặc “golden coin” (màu vàng, hơi văn chương); “gold coin” phổ biến hơn."
+  ],
+  "related": [
+   "coin",
+   "gold",
+   "treasure",
+   "treasure-chest",
+   "pirate"
+  ]
+ },
+ "glass-slipper": {
+  "ipa": {
+   "uk": "/ˌɡlɑːs ˈslɪpə(r)/",
+   "us": "/ˌɡlæs ˈslɪpər/"
+  },
+  "syllables": "glass slip·per",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“glass”: Anh /ɡlɑːs/, Mỹ /ɡlæs/; cụm /ɡl/ đọc liền.",
+   "“slipper” nhấn âm đầu: SLI-pơ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giày thủy tinh",
+    "definition": "Chiếc giày bằng thủy tinh của cô bé Lọ Lem.",
+    "examples": [
+     {
+      "en": "Cinderella lost her glass slipper on the stairs.",
+      "vi": "Lọ Lem đánh rơi chiếc giày thủy tinh trên bậc thềm."
+     },
+     {
+      "en": "The prince looked for the girl who fit the glass slipper.",
+      "vi": "Hoàng tử đi tìm cô gái vừa chiếc giày thủy tinh."
+     },
+     {
+      "en": "The glass slipper fit her perfectly.",
+      "vi": "Chiếc giày thủy tinh vừa khít chân cô."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "glass slippers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lose a glass slipper",
+    "vi": "đánh rơi giày thủy tinh"
+   },
+   {
+    "en": "try on the glass slipper",
+    "vi": "thử giày thủy tinh"
+   }
+  ],
+  "usage_notes": [
+   "Trong truyện Tấm Cám, chiếc giày Tấm đánh rơi là “embroidered slipper” (hài thêu), không phải giày thủy tinh."
+  ],
+  "related": [
+   "slipper",
+   "cinderella",
+   "prince",
+   "fairy-tale"
+  ]
+ },
+ "gingerbread-house": {
+  "ipa": {
+   "uk": "/ˈdʒɪndʒəbred haʊs/",
+   "us": "/ˈdʒɪndʒərbred haʊs/"
+  },
+  "syllables": "gin·ger·bread house",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Cả hai chữ “g” đều đọc /dʒ/: DZIN-dzơ-bred.",
+   "Nhấn âm đầu của “gingerbread”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngôi nhà bánh gừng",
+    "definition": "Ngôi nhà làm bằng bánh quy gừng và kẹo, như trong truyện Hansel và Gretel hay dịp Giáng sinh.",
+    "examples": [
+     {
+      "en": "Hansel and Gretel found a gingerbread house in the woods.",
+      "vi": "Hansel và Gretel tìm thấy một ngôi nhà bánh gừng trong rừng."
+     },
+     {
+      "en": "We made a gingerbread house for Christmas.",
+      "vi": "Chúng tôi làm một ngôi nhà bánh gừng cho Giáng sinh."
+     },
+     {
+      "en": "The witch lived in a gingerbread house.",
+      "vi": "Mụ phù thủy sống trong ngôi nhà bánh gừng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "gingerbread houses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "decorate a gingerbread house",
+    "vi": "trang trí nhà bánh gừng"
+   },
+   {
+    "en": "gingerbread man",
+    "vi": "bánh quy hình người bằng gừng"
+   }
+  ],
+  "usage_notes": [
+   "“gingerbread” là bánh quy hoặc bánh ngọt vị gừng, không đếm được."
+  ],
+  "related": [
+   "ginger",
+   "christmas",
+   "witch",
+   "candy"
+  ]
+ },
+ "gdp": {
+  "ipa": {
+   "uk": "/ˌdʒiː ˌdiː ˈpiː/",
+   "us": "/ˌdʒiː ˌdiː ˈpiː/"
+  },
+  "syllables": "G·D·P",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “dzi – đi – pi” /ˌdʒiː diː ˈpiː/.",
+   "Chữ G đọc /dʒiː/, không đọc “gờ”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "tổng sản phẩm quốc nội (GDP)",
+    "definition": "Viết tắt của gross domestic product: tổng giá trị hàng hóa và dịch vụ một nước làm ra trong một năm.",
+    "examples": [
+     {
+      "en": "Vietnam's GDP grew by over 6% last year.",
+      "vi": "GDP của Việt Nam tăng hơn 6% năm ngoái."
+     },
+     {
+      "en": "Tourism makes up a large part of GDP.",
+      "vi": "Du lịch chiếm phần lớn trong GDP."
+     },
+     {
+      "en": "GDP per capita is rising.",
+      "vi": "GDP bình quân đầu người đang tăng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "gross domestic product"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "GDP growth",
+    "vi": "tăng trưởng GDP"
+   },
+   {
+    "en": "GDP per capita",
+    "vi": "GDP bình quân đầu người"
+   },
+   {
+    "en": "share of GDP",
+    "vi": "tỷ trọng trong GDP"
+   },
+   {
+    "en": "% of GDP",
+    "vi": "phần trăm GDP"
+   }
+  ],
+  "usage_notes": [
+   "Thường không dùng “the” khi nói chung: GDP rose; có sở hữu thì “Vietnam's GDP”."
+  ],
+  "confusables": [
+   {
+    "word": "GNP",
+    "note": "tổng sản phẩm quốc dân."
+   }
+  ],
+  "related": [
+   "economy",
+   "growth",
+   "fdi",
+   "inflation"
+  ]
+ },
+ "gpu": {
+  "ipa": {
+   "uk": "/ˌdʒiː ˌpiː ˈjuː/",
+   "us": "/ˌdʒiː ˌpiː ˈjuː/"
+  },
+  "syllables": "G·P·U",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “dzi – pi – iu” /ˌdʒiː piː ˈjuː/.",
+   "Chữ G đọc /dʒiː/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "bộ xử lý đồ họa (GPU)",
+    "definition": "Viết tắt của graphics processing unit: chip chuyên xử lý hình ảnh, video; cũng dùng để huấn luyện AI.",
+    "examples": [
+     {
+      "en": "You need a strong GPU to play this game.",
+      "vi": "Bạn cần GPU mạnh để chơi trò này."
+     },
+     {
+      "en": "AI models are trained on thousands of GPUs.",
+      "vi": "Các mô hình AI được huấn luyện trên hàng nghìn GPU."
+     },
+     {
+      "en": "My GPU gets hot when I edit videos.",
+      "vi": "GPU của tôi nóng lên khi dựng video."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "graphics processing unit"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "GPUs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "graphics card",
+    "vi": "card đồ họa"
+   },
+   {
+    "en": "powerful GPU",
+    "vi": "GPU mạnh"
+   },
+   {
+    "en": "GPU memory",
+    "vi": "bộ nhớ GPU"
+   }
+  ],
+  "usage_notes": [
+   "Người dùng hay gọi là “card đồ họa” = graphics card."
+  ],
+  "confusables": [
+   {
+    "word": "CPU",
+    "note": "bộ xử lý trung tâm."
+   }
+  ],
+  "synonyms": [
+   "graphics card"
+  ],
+  "related": [
+   "cpu",
+   "ai",
+   "computer",
+   "game"
+  ]
+ },
+ "gps": {
+  "ipa": {
+   "uk": "/ˌdʒiː ˌpiː ˈes/",
+   "us": "/ˌdʒiː ˌpiː ˈes/"
+  },
+  "syllables": "G·P·S",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: “dzi – pi – ét” /ˌdʒiː piː ˈes/.",
+   "Chữ G đọc /dʒiː/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "hệ thống định vị toàn cầu (GPS)",
+    "definition": "Viết tắt của Global Positioning System: hệ thống dùng vệ tinh để xác định vị trí và chỉ đường.",
+    "examples": [
+     {
+      "en": "Turn on GPS so the driver can find you.",
+      "vi": "Bật GPS để tài xế tìm được bạn."
+     },
+     {
+      "en": "We used GPS to find the homestay.",
+      "vi": "Chúng tôi dùng GPS để tìm homestay."
+     },
+     {
+      "en": "The GPS lost signal in the mountains.",
+      "vi": "GPS mất sóng khi lên núi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Dạng đầy đủ",
+    "form": "Global Positioning System"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "GPS signal",
+    "vi": "sóng GPS"
+   },
+   {
+    "en": "turn on GPS",
+    "vi": "bật định vị"
+   },
+   {
+    "en": "GPS tracker",
+    "vi": "thiết bị định vị"
+   },
+   {
+    "en": "GPS navigation",
+    "vi": "dẫn đường bằng GPS"
+   }
+  ],
+  "usage_notes": [
+   "Trên điện thoại, “bật định vị” thường là “turn on location” hoặc “location services”."
+  ],
+  "synonyms": [
+   "sat nav"
+  ],
+  "related": [
+   "map",
+   "location",
+   "navigation",
+   "app"
+  ]
  }
 }
