@@ -838,5 +838,4624 @@
    "pouch",
    "jump"
   ]
+ },
+ "keyboard": {
+  "ipa": {
+   "uk": "/ˈkiːbɔːd/",
+   "us": "/ˈkiːbɔːrd/"
+  },
+  "syllables": "key·board",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: KEY-board. /iː/ dài, /ɔː/ dài.",
+   "Âm /d/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bàn phím",
+    "definition": "Bộ phím để gõ chữ vào máy tính.",
+    "examples": [
+     {
+      "en": "My laptop keyboard is broken.",
+      "vi": "Bàn phím laptop của tôi bị hỏng."
+     },
+     {
+      "en": "She types fast on the keyboard.",
+      "vi": "Cô ấy gõ phím rất nhanh."
+     },
+     {
+      "en": "I spilled coffee on my keyboard.",
+      "vi": "Tôi làm đổ cà phê lên bàn phím."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đàn phím điện tử",
+    "definition": "Nhạc cụ có phím như piano, thường là điện tử.",
+    "examples": [
+     {
+      "en": "He plays keyboard in a band.",
+      "vi": "Anh ấy chơi keyboard trong một ban nhạc."
+     },
+     {
+      "en": "I learned to play the keyboard at school.",
+      "vi": "Tôi học đàn organ ở trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "keyboards"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "computer keyboard",
+    "vi": "bàn phím máy tính"
+   },
+   {
+    "en": "type on a keyboard",
+    "vi": "gõ bàn phím"
+   },
+   {
+    "en": "wireless keyboard",
+    "vi": "bàn phím không dây"
+   },
+   {
+    "en": "keyboard shortcut",
+    "vi": "phím tắt"
+   }
+  ],
+  "usage_notes": [
+   "Đàn “organ” mà người Việt hay gọi thường là “keyboard” trong tiếng Anh."
+  ],
+  "related": [
+   "computer",
+   "mouse",
+   "screen",
+   "piano",
+   "type"
+  ]
+ },
+ "keep-it-up": {
+  "ipa": {
+   "uk": "/kiːp ɪt ʌp/",
+   "us": "/kiːp ɪt ʌp/"
+  },
+  "syllables": "keep it up",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nối âm: “kee-pi-tup” /kiːpɪtʌp/, đọc liền một hơi.",
+   "Nhấn vào “UP”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "cứ thế phát huy nhé",
+    "definition": "Lời khen, động viên ai tiếp tục làm tốt như hiện tại.",
+    "examples": [
+     {
+      "en": "Your pronunciation is much clearer now. Keep it up!",
+      "vi": "Phát âm của em rõ hơn nhiều rồi. Cứ thế phát huy nhé!"
+     },
+     {
+      "en": "Great job on the test, keep it up!",
+      "vi": "Bài kiểm tra làm tốt lắm, cố giữ phong độ nhé!"
+     },
+     {
+      "en": "You've lost three kilos already? Keep it up!",
+      "vi": "Bạn giảm được ba ký rồi à? Cố tiếp nhé!"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "keep up the good work",
+    "vi": "tiếp tục làm tốt như vậy",
+    "example": "Keep up the good work, team!"
+   }
+  ],
+  "usage_notes": [
+   "Dùng khi người kia ĐANG làm tốt; nếu họ chuẩn bị làm việc khó thì nói “Good luck” hoặc “You can do it”.",
+   "Thầy cô hay viết “Keep it up!” hoặc “Keep up the good work!” khi chấm bài."
+  ],
+  "confusables": [
+   {
+    "word": "keep up with",
+    "note": "theo kịp ai/cái gì."
+   }
+  ],
+  "synonyms": [
+   "well done",
+   "keep going"
+  ],
+  "related": [
+   "well done",
+   "good job",
+   "you can do it"
+  ]
+ },
+ "karaoke": {
+  "ipa": {
+   "uk": "/ˌkæriˈəʊki/",
+   "us": "/ˌkæriˈoʊki/"
+  },
+  "syllables": "ka·ra·o·ke",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Người bản xứ đọc /ˌkæriˈəʊki/: “ke-ri-ÂU-ki”, nhấn âm thứ ba, khác hẳn cách đọc “ka-ra-ô-kê” ở Việt Nam.",
+   "Bạn sẽ gặp cả cách đọc gần tiếng Nhật “ka-ra-ô-kê”; cả hai đều được hiểu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "karaoke, hát karaoke",
+    "definition": "Hoạt động hát theo nhạc nền có lời chạy trên màn hình.",
+    "examples": [
+     {
+      "en": "We went to karaoke after the company dinner.",
+      "vi": "Chúng tôi đi hát karaoke sau bữa tiệc công ty."
+     },
+     {
+      "en": "My uncle sings karaoke every weekend.",
+      "vi": "Cuối tuần nào chú tôi cũng hát karaoke."
+     },
+     {
+      "en": "The karaoke next door was too loud last night.",
+      "vi": "Tối qua nhà bên cạnh hát karaoke quá to."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "karaoke bar",
+    "vi": "quán karaoke"
+   },
+   {
+    "en": "sing karaoke",
+    "vi": "hát karaoke"
+   },
+   {
+    "en": "karaoke night",
+    "vi": "buổi tối hát karaoke"
+   },
+   {
+    "en": "karaoke machine",
+    "vi": "dàn karaoke"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được; nói “go to karaoke” hoặc “go for karaoke”.",
+   "Ở Anh, Mỹ “karaoke bar” thường là quán chung; phòng hát riêng kiểu Việt Nam có thể nói “private karaoke room”."
+  ],
+  "related": [
+   "song",
+   "sing",
+   "microphone",
+   "singer"
+  ]
+ },
+ "keylogger": {
+  "ipa": {
+   "uk": "/ˈkiːlɒɡə(r)/",
+   "us": "/ˈkiːlɔːɡər/"
+  },
+  "syllables": "key·log·ger",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KEY-log-ger; “key” đọc /kiː/ như “ki” dài.",
+   "“logger” giọng Anh /ˈlɒɡə/ (lóc-gơ), giọng Mỹ /ˈlɔːɡər/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phần mềm ghi lại thao tác bàn phím",
+    "definition": "Phần mềm hoặc thiết bị lén ghi lại mọi phím người dùng gõ, kể cả mật khẩu.",
+    "examples": [
+     {
+      "en": "A keylogger stole his password from a shared computer.",
+      "vi": "Một phần mềm keylogger đã lấy mật khẩu của anh ấy từ máy dùng chung."
+     },
+     {
+      "en": "Avoid logging in to your bank at internet cafés because of keyloggers.",
+      "vi": "Tránh đăng nhập ngân hàng ở quán net vì có thể bị ghi phím."
+     },
+     {
+      "en": "The antivirus found a keylogger hidden in a game.",
+      "vi": "Phần mềm diệt virus tìm thấy keylogger giấu trong một trò chơi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "keyloggers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "install a keylogger",
+    "vi": "cài keylogger"
+   },
+   {
+    "en": "detect a keylogger",
+    "vi": "phát hiện keylogger"
+   },
+   {
+    "en": "hardware keylogger",
+    "vi": "thiết bị ghi phím gắn vào máy"
+   }
+  ],
+  "usage_notes": [
+   "Ghép từ “key” (phím) và “logger” (thiết bị ghi).",
+   "Dân IT Việt Nam thường giữ nguyên từ “keylogger”."
+  ],
+  "related": [
+   "spyware",
+   "malware",
+   "password",
+   "Trojan horse"
+  ]
+ },
+ "key-account": {
+  "ipa": {
+   "uk": "/kiː əˈkaʊnt/",
+   "us": "/kiː əˈkaʊnt/"
+  },
+  "syllables": "key ac·count",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“account” nhấn âm thứ hai: ac-COUNT, “ou” đọc /aʊ/ như “ao”.",
+   "Đọc nối “key account” thành /kiːjəˈkaʊnt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khách hàng lớn",
+    "definition": "Khách hàng quan trọng nhất, mang lại doanh thu lớn nên được chăm sóc riêng.",
+    "examples": [
+     {
+      "en": "Vinamilk is one of our key accounts.",
+      "vi": "Vinamilk là một trong những khách hàng lớn của chúng tôi."
+     },
+     {
+      "en": "Each key account has its own manager.",
+      "vi": "Mỗi khách hàng lớn có một người quản lý riêng."
+     },
+     {
+      "en": "Losing a key account would hurt our revenue.",
+      "vi": "Mất một khách hàng lớn sẽ ảnh hưởng nặng tới doanh thu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "key accounts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "key account manager",
+    "vi": "chuyên viên quản lý khách hàng lớn (KAM)"
+   },
+   {
+    "en": "key account management",
+    "vi": "quản lý khách hàng lớn"
+   },
+   {
+    "en": "win an account",
+    "vi": "giành được một khách hàng"
+   }
+  ],
+  "usage_notes": [
+   "Trong kinh doanh, “account” thường nghĩa là một khách hàng, không phải tài khoản.",
+   "Vị trí KAM (key account manager) rất phổ biến ở các công ty hàng tiêu dùng."
+  ],
+  "synonyms": [
+   "major account",
+   "big client"
+  ],
+  "related": [
+   "account manager",
+   "corporate client",
+   "customer"
+  ]
+ },
+ "kick-off": {
+  "ipa": {
+   "uk": "/ˈkɪk ɒf/",
+   "us": "/ˈkɪk ɔːf/"
+  },
+  "syllables": "kick-off",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Danh từ “kick-off” nhấn âm đầu: KICK-off; cụm động từ “kick off” nhấn cả hai, hơi mạnh ở “off”.",
+   "Nối /k/ với “off”: “ki-kof”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giờ giao bóng, quả giao bóng",
+    "definition": "Lúc trận đấu bắt đầu, hoặc cú đá từ giữa sân để bắt đầu/tiếp tục trận.",
+    "pattern": "before / after kick-off",
+    "examples": [
+     {
+      "en": "Kick-off is at 7:30 tonight.",
+      "vi": "Trận đấu giao bóng lúc 7 giờ 30 tối nay."
+     },
+     {
+      "en": "We arrived ten minutes before kick-off.",
+      "vi": "Chúng tôi đến mười phút trước giờ bóng lăn."
+     },
+     {
+      "en": "They scored just a minute after kick-off.",
+      "vi": "Họ ghi bàn chỉ một phút sau khi giao bóng."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "giao bóng, bắt đầu",
+    "definition": "Bắt đầu trận đấu; nghĩa rộng là bắt đầu một sự kiện, cuộc họp.",
+    "pattern": "kick off (with something)",
+    "examples": [
+     {
+      "en": "The match kicks off at 8 p.m.",
+      "vi": "Trận đấu bắt đầu lúc 8 giờ tối."
+     },
+     {
+      "en": "Let's kick off the meeting with some good news.",
+      "vi": "Hãy mở đầu buổi họp bằng vài tin vui."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kick-offs"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "kicked off"
+   },
+   {
+    "label": "V-ing",
+    "form": "kicking off"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kick-off time",
+    "vi": "giờ bóng lăn"
+   },
+   {
+    "en": "an early kick-off",
+    "vi": "trận đá sớm"
+   },
+   {
+    "en": "kick off the season",
+    "vi": "mở màn mùa giải",
+    "example": "Hanoi FC kick off the season against HAGL."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ viết có gạch nối (kick-off), động từ viết rời (kick off).",
+   "Nghĩa “bắt đầu” dùng được cả ngoài thể thao, mang sắc thái thân mật."
+  ],
+  "synonyms": [
+   "start",
+   "begin"
+  ],
+  "antonyms": [
+   "final whistle"
+  ],
+  "related": [
+   "half-time",
+   "referee",
+   "match"
+  ]
+ },
+ "keepy-uppy": {
+  "ipa": {
+   "uk": "/ˌkiːpi ˈʌpi/",
+   "us": "/ˌkiːpi ˈʌpi/"
+  },
+  "syllables": "keep·y-up·py",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“keepy” có /iː/ dài; “uppy” có /ʌ/ ngắn như “ắp”.",
+   "Trọng âm chính ở “up”: kee-py-UP-py."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tâng bóng",
+    "definition": "Trò giữ quả bóng không chạm đất bằng chân, đùi hoặc đầu càng lâu càng tốt.",
+    "examples": [
+     {
+      "en": "He can do 100 keepy-uppies in a row.",
+      "vi": "Cậu ấy tâng bóng được 100 lần liên tiếp."
+     },
+     {
+      "en": "The boys played keepy-uppy in the yard.",
+      "vi": "Bọn con trai chơi tâng bóng ngoài sân."
+     },
+     {
+      "en": "Keepy-uppy is a good way to improve your touch.",
+      "vi": "Tâng bóng là cách tốt để cải thiện cảm giác bóng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "keepy-uppies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do keepy-uppies",
+    "vi": "tâng bóng"
+   },
+   {
+    "en": "play keepy-uppy",
+    "vi": "chơi tâng bóng"
+   },
+   {
+    "en": "keepy-uppy challenge",
+    "vi": "thử thách tâng bóng"
+   }
+  ],
+  "usage_notes": [
+   "Đây là từ thân mật của Anh; người Mỹ hay nói “juggling” hoặc “keep-ups”."
+  ],
+  "synonyms": [
+   "keep-ups",
+   "juggling"
+  ],
+  "related": [
+   "dribble",
+   "head the ball",
+   "football"
+  ]
+ },
+ "kindness": {
+  "ipa": {
+   "uk": "/ˈkaɪndnəs/",
+   "us": "/ˈkaɪndnəs/"
+  },
+  "syllables": "kind·ness",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KIND-nəs; “i” đọc /aɪ/.",
+   "/d/ ở giữa đọc nhẹ, gần như nuốt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lòng tốt",
+    "definition": "Sự tử tế, quan tâm và sẵn lòng giúp đỡ người khác.",
+    "examples": [
+     {
+      "en": "Thank you for your kindness.",
+      "vi": "Cảm ơn lòng tốt của bạn."
+     },
+     {
+      "en": "Small acts of kindness can change someone's day.",
+      "vi": "Những việc tốt nhỏ có thể làm ai đó vui cả ngày."
+     },
+     {
+      "en": "The village showed us great kindness during the flood.",
+      "vi": "Dân làng đã rất tốt với chúng tôi trong mùa lũ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "việc tốt",
+    "definition": "Một hành động tử tế cụ thể (đếm được).",
+    "examples": [
+     {
+      "en": "He did me a kindness I'll never forget.",
+      "vi": "Anh ấy đã giúp tôi một việc mà tôi không bao giờ quên."
+     },
+     {
+      "en": "It would be a kindness to tell her the truth.",
+      "vi": "Nói thật với cô ấy mới là tốt cho cô ấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "kind"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "kindly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "act of kindness",
+    "vi": "hành động tử tế"
+   },
+   {
+    "en": "show kindness",
+    "vi": "thể hiện lòng tốt"
+   },
+   {
+    "en": "out of kindness",
+    "vi": "vì lòng tốt",
+    "example": "She helped him out of kindness."
+   },
+   {
+    "en": "thank you for your kindness",
+    "vi": "cảm ơn lòng tốt của bạn"
+   }
+  ],
+  "usage_notes": [
+   "Thường không đếm được; “a kindness” là một việc tốt cụ thể."
+  ],
+  "synonyms": [
+   "generosity",
+   "goodness",
+   "compassion"
+  ],
+  "antonyms": [
+   "cruelty",
+   "unkindness"
+  ],
+  "related": [
+   "kind",
+   "generous",
+   "gentle",
+   "gratitude"
+  ]
+ },
+ "kitchen-gods": {
+  "ipa": {
+   "uk": "/ˈkɪtʃɪn ɡɒdz/",
+   "us": "/ˈkɪtʃɪn ɡɑːdz/"
+  },
+  "syllables": "Kitch·en Gods",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"kitchen\" đọc /ˈkɪtʃɪn/, \"t\" câm; \"Gods\" kết thúc bằng /dz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ông Công ông Táo, Táo quân",
+    "definition": "Các vị thần bếp trong tín ngưỡng Việt Nam, theo truyền thuyết lên trời báo cáo việc nhà vào ngày 23 tháng Chạp.",
+    "examples": [
+     {
+      "en": "On the 23rd of the last lunar month, families say goodbye to the Kitchen Gods.",
+      "vi": "Ngày 23 tháng Chạp, các gia đình tiễn ông Công ông Táo về trời."
+     },
+     {
+      "en": "People release carp so the Kitchen Gods can ride to heaven.",
+      "vi": "Người ta thả cá chép để Táo quân cưỡi về trời."
+     },
+     {
+      "en": "The Kitchen Gods report on each family to the Jade Emperor.",
+      "vi": "Táo quân báo cáo chuyện từng nhà với Ngọc Hoàng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Kitchen Gods Day",
+    "vi": "ngày ông Công ông Táo",
+    "example": "Kitchen Gods Day comes a week before Tet."
+   },
+   {
+    "en": "worship the Kitchen Gods",
+    "vi": "cúng ông Táo",
+    "example": "We worship the Kitchen Gods with a carp."
+   },
+   {
+    "en": "see off the Kitchen Gods",
+    "vi": "tiễn ông Táo",
+    "example": "Mum prepared a tray to see off the Kitchen Gods."
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều \"Kitchen Gods\" vì gồm hai ông một bà; nói về một vị thì \"the Kitchen God\". Viết hoa như tên riêng."
+  ],
+  "synonyms": [
+   "Kitchen Guardians"
+  ],
+  "related": [
+   "Tet",
+   "carp",
+   "altar",
+   "Jade Emperor"
+  ]
+ },
+ "kneel": {
+  "ipa": {
+   "uk": "/niːl/",
+   "us": "/niːl/"
+  },
+  "syllables": "kneel",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Chữ \"k\" câm: đọc /niːl/, giống \"Neil\"; /iː/ dài, /l/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "quỳ",
+    "definition": "Hạ người xuống, chống một hoặc hai đầu gối xuống đất.",
+    "pattern": "kneel (down) · kneel on something",
+    "examples": [
+     {
+      "en": "People kneel in front of the altar to pray.",
+      "vi": "Mọi người quỳ trước bàn thờ để cầu khấn."
+     },
+     {
+      "en": "He knelt down and asked her to marry him.",
+      "vi": "Anh ấy quỳ xuống cầu hôn cô ấy."
+     },
+     {
+      "en": "Kneel on this cushion so your knees don't hurt.",
+      "vi": "Quỳ lên cái đệm này cho khỏi đau gối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "knelt / kneeled",
+    "ipa": "/nelt/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "knelt / kneeled"
+   },
+   {
+    "label": "V-ing",
+    "form": "kneeling"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kneel down",
+    "vi": "quỳ xuống",
+    "example": "The children knelt down to look at the ants."
+   },
+   {
+    "en": "on bended knee",
+    "vi": "quỳ một chân (cầu hôn)",
+    "example": "He proposed on bended knee."
+   },
+   {
+    "en": "kneeling cushion",
+    "vi": "đệm quỳ",
+    "example": "There are kneeling cushions in the pagoda."
+   }
+  ],
+  "usage_notes": [
+   "Quá khứ phổ biến ở Anh là \"knelt\", ở Mỹ dùng cả \"knelt\" và \"kneeled\"."
+  ],
+  "confusables": [
+   {
+    "word": "knee",
+    "note": "đầu gối /niː/."
+   }
+  ],
+  "antonyms": [
+   "stand up"
+  ],
+  "related": [
+   "knee",
+   "squat",
+   "bow",
+   "pray"
+  ]
+ },
+ "kidney": {
+  "ipa": {
+   "uk": "/ˈkɪdni/",
+   "us": "/ˈkɪdni/"
+  },
+  "syllables": "kid·ney",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KID-ni; \"ey\" cuối đọc /i/ ngắn, không đọc \"kít-nây\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thận, quả cật",
+    "definition": "Một trong hai cơ quan lọc máu và tạo ra nước tiểu, nằm ở phía sau bụng.",
+    "examples": [
+     {
+      "en": "Drinking enough water is good for your kidneys.",
+      "vi": "Uống đủ nước tốt cho thận."
+     },
+     {
+      "en": "Her father needs a kidney transplant.",
+      "vi": "Bố cô ấy cần ghép thận."
+     },
+     {
+      "en": "Too much salt can harm the kidneys.",
+      "vi": "Ăn quá mặn có thể hại thận."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cật, bầu dục (món ăn)",
+    "definition": "Thận của động vật dùng làm thức ăn.",
+    "examples": [
+     {
+      "en": "My grandfather loves pork kidney porridge.",
+      "vi": "Ông tôi rất thích cháo bầu dục."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kidneys"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kidney stones",
+    "vi": "sỏi thận",
+    "example": "He was in hospital with kidney stones."
+   },
+   {
+    "en": "kidney disease",
+    "vi": "bệnh thận",
+    "example": "Diabetes can lead to kidney disease."
+   },
+   {
+    "en": "kidney transplant",
+    "vi": "ghép thận",
+    "example": "The kidney transplant was a success."
+   },
+   {
+    "en": "kidney beans",
+    "vi": "đậu tây (hạt hình quả thận)",
+    "example": "Add kidney beans to the soup."
+   }
+  ],
+  "usage_notes": [
+   "Món \"bầu dục\" trong ẩm thực Việt là thận lợn: \"pork kidney\"."
+  ],
+  "related": [
+   "liver",
+   "lung",
+   "heart",
+   "organ"
+  ]
+ },
+ "kingfisher": {
+  "ipa": {
+   "uk": "/ˈkɪŋfɪʃə/",
+   "us": "/ˈkɪŋfɪʃər/"
+  },
+  "syllables": "king·fish·er",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KING-fi-shơ; /ŋ/ ở \"king\" không bật \"g\" rõ.",
+   "\"sh\" đọc /ʃ/, môi hơi tròn, không đọc \"x\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chim bói cá, chim bồng chanh",
+    "definition": "Loài chim nhỏ lông xanh lam óng, mỏ dài, lao xuống nước bắt cá.",
+    "examples": [
+     {
+      "en": "A kingfisher dived into the pond and caught a fish.",
+      "vi": "Một con bói cá lao xuống ao bắt được con cá."
+     },
+     {
+      "en": "The kingfisher has bright blue feathers.",
+      "vi": "Chim bói cá có bộ lông xanh lam rực rỡ."
+     },
+     {
+      "en": "We saw a kingfisher sitting on a bamboo pole.",
+      "vi": "Chúng tôi thấy một con bói cá đậu trên cành tre."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kingfishers",
+    "ipa": "/ˈkɪŋfɪʃəz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "common kingfisher",
+    "vi": "bói cá thường",
+    "example": "The common kingfisher lives near rivers."
+   }
+  ],
+  "usage_notes": [
+   "Tên ghép \"king\" + \"fisher\": vua bắt cá, rất hợp với tài lao xuống nước của nó."
+  ],
+  "related": [
+   "bird",
+   "fish",
+   "river",
+   "heron"
+  ]
+ },
+ "knot": {
+  "ipa": {
+   "uk": "/nɒt/",
+   "us": "/nɑːt/"
+  },
+  "syllables": "knot",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ \"k\" câm: đọc /nɒt/ giống hệt \"not\".",
+   "Giọng Mỹ mở miệng rộng hơn: /nɑːt/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nút thắt, nút buộc",
+    "definition": "Chỗ dây, chỉ được buộc vòng và thắt chặt lại.",
+    "examples": [
+     {
+      "en": "Tie a knot at the end of the thread.",
+      "vi": "Thắt một nút ở đầu sợi chỉ."
+     },
+     {
+      "en": "I can't untie this knot.",
+      "vi": "Tôi không gỡ được cái nút này."
+     },
+     {
+      "en": "Sailors learn many kinds of knots.",
+      "vi": "Thủy thủ học nhiều kiểu nút buộc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hải lý một giờ (nút)",
+    "definition": "Đơn vị đo tốc độ tàu thuyền, máy bay, bằng một hải lý mỗi giờ.",
+    "examples": [
+     {
+      "en": "The ship was sailing at 20 knots.",
+      "vi": "Con tàu đi với tốc độ 20 hải lý một giờ."
+     },
+     {
+      "en": "Winds reached 60 knots during the storm.",
+      "vi": "Gió đạt 60 hải lý một giờ trong cơn bão."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cảm giác thắt lại (lo lắng)",
+    "definition": "Cảm giác căng cứng trong bụng hoặc cơ vì lo sợ.",
+    "examples": [
+     {
+      "en": "I had a knot in my stomach before the exam.",
+      "vi": "Tôi thấy bụng thắt lại trước kỳ thi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thắt nút",
+    "definition": "Buộc thành nút.",
+    "examples": [
+     {
+      "en": "He knotted his tie quickly.",
+      "vi": "Anh ấy thắt cà vạt thật nhanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "knots",
+    "ipa": "/nɒts/"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "knotted"
+   },
+   {
+    "label": "V-ing",
+    "form": "knotting"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tie a knot",
+    "vi": "thắt nút",
+    "example": "Can you tie a knot in this rope?"
+   },
+   {
+    "en": "untie a knot",
+    "vi": "gỡ nút",
+    "example": "It took ages to untie the knot."
+   },
+   {
+    "en": "loose/tight knot",
+    "vi": "nút lỏng/chặt",
+    "example": "Make a tight knot so it won't slip."
+   },
+   {
+    "en": "knot in your stomach",
+    "vi": "bụng thắt lại vì lo",
+    "example": "I had a knot in my stomach all morning."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "tie the knot",
+    "vi": "kết hôn, lấy nhau",
+    "example": "Linh and Nam will tie the knot next spring."
+   }
+  ],
+  "usage_notes": [
+   "\"Tie the knot\" là cách nói thân mật của \"get married\".",
+   "Chữ \"k\" câm trước \"n\" như know, knee, knife, knock."
+  ],
+  "confusables": [
+   {
+    "word": "not",
+    "note": "không; phát âm giống hệt knot."
+   },
+   {
+    "word": "note",
+    "note": "ghi chú, đọc /nəʊt/."
+   }
+  ],
+  "related": [
+   "rope",
+   "string",
+   "tie",
+   "bow"
+  ]
+ },
+ "kilowatt-hour": {
+  "ipa": {
+   "uk": "/ˌkɪləwɒt ˈaʊə/",
+   "us": "/ˌkɪləwɑːt ˈaʊər/"
+  },
+  "syllables": "kil·o·watt-hour",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“hour” chữ h câm: /aʊə/, đọc như “ao-ơ”.",
+   "“kilowatt” nhấn âm đầu: KI-lo-watt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ki-lô-oát giờ, số điện",
+    "definition": "Đơn vị đo lượng điện tiêu thụ, bằng 1.000 oát dùng trong 1 giờ; một “số điện”.",
+    "examples": [
+     {
+      "en": "We used 300 kilowatt-hours last month.",
+      "vi": "Tháng trước nhà tôi dùng 300 số điện."
+     },
+     {
+      "en": "The price per kilowatt-hour goes up as you use more.",
+      "vi": "Giá mỗi số điện tăng dần khi dùng nhiều hơn."
+     },
+     {
+      "en": "This fridge uses about one kilowatt-hour a day.",
+      "vi": "Tủ lạnh này tiêu thụ khoảng một số điện mỗi ngày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kilowatt-hours"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "kWh"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "price per kilowatt-hour",
+    "vi": "giá mỗi số điện"
+   },
+   {
+    "en": "units of electricity",
+    "vi": "số điện (Anh – Anh, thân mật)"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt “kWh”; khi đọc nói đầy đủ “kilowatt-hours”.",
+   "“một số điện” trong tiếng Việt chính là 1 kWh; người Anh cũng hay nói “unit”."
+  ],
+  "confusables": [
+   {
+    "word": "kilowatt",
+    "note": "đơn vị công suất (kW), không phải lượng điện đã dùng."
+   }
+  ],
+  "synonyms": [
+   "unit"
+  ],
+  "related": [
+   "watt",
+   "electricity bill",
+   "meter"
+  ]
+ },
+ "kebab": {
+  "ipa": {
+   "uk": "/kɪˈbæb/",
+   "us": "/kəˈbɑːb/"
+  },
+  "syllables": "ke·bab",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm sau: ke-BAB. Giọng Anh /kɪˈbæb/, Mỹ /kəˈbɑːb/.",
+   "Âm /b/ cuối phải mím môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bánh mì kebab, doner kebab",
+    "definition": "Thịt nướng xoay cắt lát kẹp trong bánh mì dẹt với rau và sốt.",
+    "examples": [
+     {
+      "en": "There's a kebab stall outside my school.",
+      "vi": "Có hàng bánh mì kebab ngay trước cổng trường tôi."
+     },
+     {
+      "en": "A kebab costs 25,000 dong here.",
+      "vi": "Ở đây một chiếc kebab giá 25.000 đồng."
+     },
+     {
+      "en": "He grabbed a kebab after work.",
+      "vi": "Anh ấy mua vội một chiếc kebab sau giờ làm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thịt xiên nướng",
+    "definition": "Miếng thịt và rau xiên que rồi nướng.",
+    "examples": [
+     {
+      "en": "We grilled chicken kebabs in the garden.",
+      "vi": "Chúng tôi nướng xiên gà ngoài vườn."
+     },
+     {
+      "en": "Lamb kebabs are popular in Turkey.",
+      "vi": "Xiên thịt cừu nướng rất phổ biến ở Thổ Nhĩ Kỳ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kebabs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "doner kebab",
+    "vi": "bánh mì kebab thịt xoay"
+   },
+   {
+    "en": "chicken kebab",
+    "vi": "kebab gà, xiên gà nướng"
+   },
+   {
+    "en": "kebab shop",
+    "vi": "tiệm kebab"
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh, “kebab” thường hiểu là doner kebab; ở Mỹ thường là thịt xiên (shish kebab).",
+   "Có thể viết “kabob” (Mỹ)."
+  ],
+  "synonyms": [
+   "kabob",
+   "skewer"
+  ],
+  "related": [
+   "barbecue",
+   "sandwich",
+   "meat"
+  ]
+ },
+ "ketchup": {
+  "ipa": {
+   "uk": "/ˈketʃʌp/",
+   "us": "/ˈketʃəp/"
+  },
+  "syllables": "ketch·up",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KET-chup. Âm /tʃ/ ở giữa, không đọc “két-xốp”.",
+   "Âm /p/ cuối mím môi bật nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tương cà, sốt cà chua",
+    "definition": "Sốt cà chua đặc, ngọt, chấm khoai tây chiên, hot dog.",
+    "examples": [
+     {
+      "en": "Do you want ketchup with your chips?",
+      "vi": "Bạn có muốn chấm khoai tây chiên với tương cà không?"
+     },
+     {
+      "en": "Kids put ketchup on everything.",
+      "vi": "Trẻ con cái gì cũng cho tương cà."
+     },
+     {
+      "en": "We've run out of ketchup.",
+      "vi": "Nhà mình hết tương cà rồi."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tomato ketchup",
+    "vi": "tương cà chua"
+   },
+   {
+    "en": "a bottle of ketchup",
+    "vi": "một chai tương cà"
+   },
+   {
+    "en": "ketchup and mustard",
+    "vi": "tương cà và mù tạt"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: “some ketchup”.",
+   "Tương ớt là “chilli sauce”; “tomato sauce” ở Anh, Úc có thể chỉ tương cà, nhưng cũng là sốt cà chua nấu mì."
+  ],
+  "confusables": [
+   {
+    "word": "chilli sauce",
+    "note": "tương ớt."
+   }
+  ],
+  "synonyms": [
+   "tomato sauce",
+   "catsup"
+  ],
+  "related": [
+   "mayonnaise",
+   "mustard",
+   "hot dog",
+   "sauce"
+  ]
+ },
+ "kimchi": {
+  "ipa": {
+   "uk": "/ˈkɪmtʃi/",
+   "us": "/ˈkɪmtʃi/"
+  },
+  "syllables": "kim·chi",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KIM-chi; âm /tʃ/ như “ch”.",
+   "Có thể viết “kimchee”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kim chi",
+    "definition": "Món rau lên men cay của Hàn Quốc, thường làm từ cải thảo.",
+    "examples": [
+     {
+      "en": "Kimchi is served with almost every Korean meal.",
+      "vi": "Kim chi có trong hầu hết bữa ăn Hàn Quốc."
+     },
+     {
+      "en": "My sister makes kimchi at home.",
+      "vi": "Chị tôi tự làm kim chi ở nhà."
+     },
+     {
+      "en": "This kimchi is too sour now.",
+      "vi": "Kim chi này chua quá rồi."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kimchi fried rice",
+    "vi": "cơm chiên kim chi"
+   },
+   {
+    "en": "kimchi soup",
+    "vi": "canh kim chi"
+   },
+   {
+    "en": "homemade kimchi",
+    "vi": "kim chi tự làm"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: “some kimchi”."
+  ],
+  "related": [
+   "pickle",
+   "cabbage",
+   "ramen",
+   "spicy"
+  ]
+ },
+ "kite": {
+  "ipa": {
+   "uk": "/kaɪt/",
+   "us": "/kaɪt/"
+  },
+  "syllables": "kite",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /kaɪt/ như “cai” + /t/ nhẹ; chữ e cuối câm.",
+   "Đừng đọc thành “kít”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "diều",
+    "definition": "Đồ chơi làm bằng khung tre hoặc nhựa phủ giấy, vải, thả bay trong gió bằng dây.",
+    "examples": [
+     {
+      "en": "We fly kites on the dyke every summer.",
+      "vi": "Mùa hè nào chúng tôi cũng thả diều trên đê."
+     },
+     {
+      "en": "My grandfather made me a kite from bamboo and paper.",
+      "vi": "Ông làm cho tôi một con diều bằng tre và giấy."
+     },
+     {
+      "en": "The kite got stuck in a tree.",
+      "vi": "Con diều bị mắc trên cây."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chim diều hâu",
+    "definition": "Loài chim săn mồi có đuôi chẻ, hay lượn trên cao.",
+    "examples": [
+     {
+      "en": "A kite was circling above the field.",
+      "vi": "Một con diều hâu đang lượn vòng trên cánh đồng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kites"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fly a kite",
+    "vi": "thả diều",
+    "example": "Let's fly a kite this afternoon."
+   },
+   {
+    "en": "kite festival",
+    "vi": "lễ hội diều"
+   },
+   {
+    "en": "kite string",
+    "vi": "dây diều"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "go fly a kite",
+    "vi": "biến đi, đừng làm phiền (Mỹ, thân mật, hơi thô)",
+    "example": "He told the salesman to go fly a kite."
+   }
+  ],
+  "usage_notes": [
+   "“Thả diều” là “fly a kite”, không nói “release a kite”.",
+   "Môn lướt ván diều là “kitesurfing”, rất phổ biến ở Mũi Né."
+  ],
+  "related": [
+   "wind",
+   "balloon",
+   "toy"
+  ]
+ },
+ "kick-scooter": {
+  "ipa": {
+   "uk": "/ˈkɪk ˌskuːtə(r)/",
+   "us": "/ˈkɪk ˌskuːtər/"
+  },
+  "syllables": "kick scoot·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“scooter” có âm /uː/ dài: SKUU-tơ; giọng Mỹ âm /t/ bật nhẹ gần “đ”.",
+   "Âm /k/ cuối “kick” nối nhẹ sang /sk/, không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe trượt scooter",
+    "definition": "Xe có tay lái và ván đứng, một chân đứng trên ván, chân kia đẩy xuống đất để đi.",
+    "examples": [
+     {
+      "en": "My son rides his kick scooter to the park.",
+      "vi": "Con trai tôi đi xe scooter ra công viên."
+     },
+     {
+      "en": "This kick scooter folds up easily.",
+      "vi": "Chiếc xe scooter này gấp gọn dễ dàng."
+     },
+     {
+      "en": "Always wear a helmet on a kick scooter.",
+      "vi": "Luôn đội mũ bảo hiểm khi đi xe scooter."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kick scooters"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ride a kick scooter",
+    "vi": "đi xe scooter"
+   },
+   {
+    "en": "folding kick scooter",
+    "vi": "xe scooter gấp gọn"
+   },
+   {
+    "en": "electric scooter",
+    "vi": "xe scooter điện"
+   }
+  ],
+  "usage_notes": [
+   "Người bản xứ thường chỉ nói “scooter”; thêm “kick” để phân biệt với xe máy tay ga, cũng gọi là “scooter”.",
+   "Ở Việt Nam, “xe tay ga” trong tiếng Anh cũng là “scooter”, nên cần dựa vào ngữ cảnh."
+  ],
+  "confusables": [
+   {
+    "word": "skateboard",
+    "note": "ván trượt không có tay lái."
+   }
+  ],
+  "synonyms": [
+   "scooter"
+  ],
+  "related": [
+   "skateboard",
+   "tricycle",
+   "bicycle",
+   "helmet"
+  ]
+ },
+ "know": {
+  "ipa": {
+   "uk": "/nəʊ/",
+   "us": "/noʊ/"
+  },
+  "syllables": "know",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ \"k\" câm: đọc /nəʊ/ giống hệt \"no\". Chữ \"w\" cũng câm.",
+   "Quá khứ phân từ \"known\" /nəʊn/, cũng câm k."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "biết (thông tin, sự thật)",
+    "definition": "Có thông tin hoặc hiểu biết về điều gì.",
+    "pattern": "know (that) + mệnh đề · know + wh-",
+    "examples": [
+     {
+      "en": "Do you know the answer?",
+      "vi": "Bạn có biết câu trả lời không?"
+     },
+     {
+      "en": "I don't know where she lives.",
+      "vi": "Tôi không biết cô ấy sống ở đâu."
+     },
+     {
+      "en": "Everyone knows that Hanoi is the capital.",
+      "vi": "Ai cũng biết Hà Nội là thủ đô."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "quen biết (ai)",
+    "definition": "Đã gặp và quen một người.",
+    "examples": [
+     {
+      "en": "I've known Lan since primary school.",
+      "vi": "Tôi quen Lan từ hồi tiểu học."
+     },
+     {
+      "en": "Do you know the new teacher?",
+      "vi": "Bạn có biết thầy giáo mới không?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "biết (cách làm, kỹ năng)",
+    "definition": "Có khả năng làm việc gì, hoặc thông thạo một nơi, một lĩnh vực.",
+    "pattern": "know how to + V",
+    "examples": [
+     {
+      "en": "Do you know how to swim?",
+      "vi": "Bạn có biết bơi không?"
+     },
+     {
+      "en": "He knows Saigon very well.",
+      "vi": "Anh ấy rất rành Sài Gòn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "knew",
+    "ipa": "/njuː/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "known",
+    "ipa": "/nəʊn/"
+   },
+   {
+    "label": "V-ing",
+    "form": "knowing"
+   },
+   {
+    "label": "Danh từ",
+    "form": "knowledge",
+    "ipa": "/ˈnɒlɪdʒ/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "know how to",
+    "vi": "biết cách"
+   },
+   {
+    "en": "get to know",
+    "vi": "làm quen, tìm hiểu",
+    "example": "I want to get to know you better."
+   },
+   {
+    "en": "let me know",
+    "vi": "cho tôi biết",
+    "example": "Let me know if you need help."
+   },
+   {
+    "en": "as far as I know",
+    "vi": "theo như tôi biết"
+   },
+   {
+    "en": "you know",
+    "vi": "bạn biết đấy (từ đệm)"
+   }
+  ],
+  "usage_notes": [
+   "\"Know\" là động từ trạng thái, thường không dùng thì tiếp diễn: nói \"I know\", không nói \"I am knowing\".",
+   "Biết một ngôn ngữ thường nói \"speak\": I speak English (tự nhiên hơn \"I know English\")."
+  ],
+  "confusables": [
+   {
+    "word": "no",
+    "note": "không; đọc giống hệt know."
+   },
+   {
+    "word": "now",
+    "note": "bây giờ /naʊ/."
+   }
+  ],
+  "synonyms": [
+   "understand",
+   "realise",
+   "be aware of"
+  ],
+  "related": [
+   "knowledge",
+   "learn",
+   "understand",
+   "familiar"
+  ]
+ },
+ "koala": {
+  "ipa": {
+   "uk": "/kəʊˈɑːlə/",
+   "us": "/koʊˈɑːlə/"
+  },
+  "syllables": "ko·a·la",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: kôu-A-lə. Ba âm tiết, không đọc \"coa-la\" hai âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gấu túi koala",
+    "definition": "Thú có túi nhỏ ở Úc, lông xám, sống trên cây và ăn lá bạch đàn.",
+    "examples": [
+     {
+      "en": "Koalas sleep for up to 20 hours a day.",
+      "vi": "Gấu koala ngủ đến 20 tiếng mỗi ngày."
+     },
+     {
+      "en": "Koalas only eat eucalyptus leaves.",
+      "vi": "Koala chỉ ăn lá bạch đàn."
+     },
+     {
+      "en": "We saw a koala holding onto a tree.",
+      "vi": "Chúng tôi thấy một con koala đang ôm thân cây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "koalas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "koala bear",
+    "vi": "gấu koala (cách gọi phổ thông)"
+   },
+   {
+    "en": "baby koala",
+    "vi": "koala con"
+   }
+  ],
+  "usage_notes": [
+   "Người ta hay nói \"koala bear\" nhưng thật ra koala không phải là gấu mà là thú có túi (marsupial)."
+  ],
+  "confusables": [
+   {
+    "word": "kangaroo",
+    "note": "chuột túi, cũng là thú có túi ở Úc."
+   }
+  ],
+  "related": [
+   "kangaroo",
+   "marsupial",
+   "Australia",
+   "eucalyptus"
+  ]
+ },
+ "kiss-goodnight": {
+  "ipa": {
+   "uk": "/ˌkɪs ɡʊdˈnaɪt/",
+   "us": "/ˌkɪs ɡʊdˈnaɪt/"
+  },
+  "syllables": "kiss good·night",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Goodnight\" nhấn \"NIGHT\": /ɡʊdˈnaɪt/; /d/ cuối \"good\" gần như nuốt.",
+   "\"Kiss\" có âm /ɪ/ ngắn: \"kis\", không đọc \"kít\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "hôn chúc ngủ ngon",
+    "definition": "Hôn ai trước khi người đó đi ngủ.",
+    "pattern": "kiss sb goodnight",
+    "examples": [
+     {
+      "en": "Mum kissed me goodnight.",
+      "vi": "Mẹ hôn chúc tôi ngủ ngon."
+     },
+     {
+      "en": "Don't forget to kiss Grandma goodnight.",
+      "vi": "Đừng quên hôn chúc bà ngủ ngon nhé."
+     },
+     {
+      "en": "He kisses his kids goodnight every evening.",
+      "vi": "Tối nào anh ấy cũng hôn chúc các con ngủ ngon."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nụ hôn chúc ngủ ngon",
+    "definition": "Nụ hôn trước giờ đi ngủ (\"goodnight kiss\").",
+    "examples": [
+     {
+      "en": "Can I have a goodnight kiss?",
+      "vi": "Con được một nụ hôn chúc ngủ ngon không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "kissed goodnight"
+   },
+   {
+    "label": "Danh từ",
+    "form": "goodnight kiss"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "goodnight kiss",
+    "vi": "nụ hôn chúc ngủ ngon",
+    "example": "She gave her son a goodnight kiss."
+   },
+   {
+    "en": "say goodnight",
+    "vi": "chúc ngủ ngon",
+    "example": "Say goodnight to Daddy."
+   }
+  ],
+  "usage_notes": [
+   "Cấu trúc: kiss + người + goodnight, không cần giới từ.",
+   "Cũng có \"kiss sb goodbye\" (hôn tạm biệt)."
+  ],
+  "related": [
+   "tuck in",
+   "sweet dreams",
+   "sleep tight",
+   "hug"
+  ]
+ },
+ "kumquat-tree": {
+  "ipa": {
+   "uk": "/ˈkʌmkwɒt triː/",
+   "us": "/ˈkʌmkwɑːt triː/"
+  },
+  "syllables": "kum·quat tree",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“kumquat” nhấn âm đầu: KUM-kwot; âm /ʌ/ ngắn như “ă”.",
+   "Âm /kw/ ở âm tiết hai đọc như “qu” tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây quất",
+    "definition": "Cây cảnh nhỏ có trái tròn màu cam, trưng trong nhà dịp Tết để cầu may mắn, sung túc.",
+    "examples": [
+     {
+      "en": "We put a kumquat tree in front of the house for Tet.",
+      "vi": "Chúng tôi đặt cây quất trước nhà dịp Tết."
+     },
+     {
+      "en": "A kumquat tree full of fruit means good luck.",
+      "vi": "Cây quất sai quả tượng trưng cho may mắn."
+     },
+     {
+      "en": "Men carry kumquat trees on motorbikes before Tet.",
+      "vi": "Trước Tết, người ta chở cây quất trên xe máy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kumquat trees"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "buy a kumquat tree",
+    "vi": "mua cây quất"
+   },
+   {
+    "en": "decorate the kumquat tree",
+    "vi": "trang trí cây quất",
+    "example": "We decorated the kumquat tree with red envelopes."
+   },
+   {
+    "en": "kumquat fruit",
+    "vi": "quả quất"
+   }
+  ],
+  "usage_notes": [
+   "Kumquat là quất (loại cam quả nhỏ); một số người cũng dùng từ này cho quả tắc miền Nam, dù tắc chính xác hơn là “calamansi”."
+  ],
+  "related": [
+   "peach blossom",
+   "decoration",
+   "orange"
+  ]
+ },
+ "kite-festival": {
+  "ipa": {
+   "uk": "/ˈkaɪt ˌfestɪvl/",
+   "us": "/ˈkaɪt ˌfestɪvl/"
+  },
+  "syllables": "kite fes·ti·val",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“kite” /kaɪt/: nguyên âm đôi “ai”, bật âm /t/ cuối.",
+   "“festival” nhấn âm đầu FES-ti-vəl."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hội thả diều",
+    "definition": "Lễ hội nơi mọi người cùng thả và thi diều.",
+    "examples": [
+     {
+      "en": "The kite festival in Vung Tau attracts many visitors.",
+      "vi": "Hội thả diều ở Vũng Tàu thu hút nhiều du khách."
+     },
+     {
+      "en": "My village holds a kite festival every summer.",
+      "vi": "Làng tôi tổ chức hội thả diều mỗi mùa hè."
+     },
+     {
+      "en": "Huge kites filled the sky at the kite festival.",
+      "vi": "Những con diều khổng lồ phủ kín bầu trời ở hội thả diều."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kite festivals"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fly a kite",
+    "vi": "thả diều",
+    "example": "Children fly kites on the dike."
+   },
+   {
+    "en": "kite competition",
+    "vi": "cuộc thi diều"
+   },
+   {
+    "en": "hold a kite festival",
+    "vi": "tổ chức hội thả diều"
+   }
+  ],
+  "usage_notes": [
+   "“Thả diều” là “fly a kite”, không dùng “release a kite”."
+  ],
+  "related": [
+   "kite",
+   "festival",
+   "wind"
+  ]
+ },
+ "kitchen-gods-day": {
+  "ipa": {
+   "uk": "/ˈkɪtʃɪn ɡɒdz deɪ/",
+   "us": "/ˈkɪtʃɪn ɡɑːdz deɪ/"
+  },
+  "syllables": "Kitch·en Gods' Day",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“kitchen” đọc /ˈkɪtʃɪn/, “t” câm; “Gods'” kết thúc /dz/ như “đz”.",
+   "Nhấn KITCH-en; “Day” /deɪ/ đọc rõ nguyên âm đôi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngày tiễn ông Táo về trời",
+    "definition": "Ngày 23 tháng Chạp âm lịch, khi người Việt cúng tiễn Táo Quân lên trời báo cáo với Ngọc Hoàng.",
+    "examples": [
+     {
+      "en": "On Kitchen Gods' Day, families release carp into rivers.",
+      "vi": "Ngày ông Táo, các gia đình thả cá chép xuống sông."
+     },
+     {
+      "en": "Kitchen Gods' Day falls on the 23rd of the twelfth lunar month.",
+      "vi": "Ngày ông Táo rơi vào 23 tháng Chạp."
+     },
+     {
+      "en": "Mum prepared an offering tray for Kitchen Gods' Day.",
+      "vi": "Mẹ chuẩn bị mâm cúng ông Táo."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "release carp",
+    "vi": "thả cá chép",
+    "example": "We released three carp on Kitchen Gods' Day."
+   },
+   {
+    "en": "see off the Kitchen Gods",
+    "vi": "tiễn ông Táo"
+   },
+   {
+    "en": "Kitchen Gods' offering",
+    "vi": "lễ cúng ông Táo"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa các chữ chính; dấu nháy sau “Gods'” vì là sở hữu số nhiều (ba vị Táo).",
+   "Có thể gọi ngắn là “Kitchen Gods' Day” hoặc giải thích “Ong Cong Ong Tao Day”."
+  ],
+  "related": [
+   "Jade Emperor",
+   "paper hats and robes",
+   "twelfth lunar month"
+  ]
+ },
+ "kill-the-inner-bugs": {
+  "ipa": {
+   "uk": "/ˌkɪl ði ˌɪnə ˈbʌɡz/",
+   "us": "/ˌkɪl ði ˌɪnər ˈbʌɡz/"
+  },
+  "syllables": "kill the in·ner bugs",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“the” trước nguyên âm đọc /ði/; nối: kill-thi-inner.",
+   "“bugs” /bʌɡz/ âm /ʌ/ như “ă”, kết thúc /ɡz/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "giết sâu bọ (Tết Đoan Ngọ)",
+    "definition": "Phong tục ăn hoa quả chua, rượu nếp sáng mùng 5 tháng 5 âm lịch với niềm tin diệt sâu bọ, ký sinh trong người.",
+    "examples": [
+     {
+      "en": "On Doan Ngo, we eat sour fruit to kill the inner bugs.",
+      "vi": "Tết Đoan Ngọ, chúng tôi ăn quả chua để giết sâu bọ."
+     },
+     {
+      "en": "Grandma woke us early to kill the inner bugs.",
+      "vi": "Bà gọi chúng tôi dậy sớm để giết sâu bọ."
+     },
+     {
+      "en": "People eat fermented sticky rice to kill the inner bugs.",
+      "vi": "Người ta ăn rượu nếp để giết sâu bọ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Doan Ngo Festival",
+    "vi": "Tết Đoan Ngọ",
+    "example": "The Doan Ngo Festival falls on the fifth day of the fifth lunar month."
+   },
+   {
+    "en": "Bug-Killing Festival",
+    "vi": "Tết diệt sâu bọ"
+   }
+  ],
+  "usage_notes": [
+   "Đây là cách dịch mô tả phong tục Việt, không phải thành ngữ tiếng Anh; nên kèm giải thích khi nói với người nước ngoài.",
+   "Tết Đoan Ngọ còn được gọi là “Mid-year Festival” hoặc “Doan Ngo Festival”."
+  ],
+  "related": [
+   "fermented sticky rice",
+   "ward off illness",
+   "herbal bath",
+   "five-colour thread"
+  ]
+ },
+ "kind-hearted": {
+  "ipa": {
+   "uk": "/ˌkaɪnd ˈhɑːtɪd/",
+   "us": "/ˌkaɪnd ˈhɑːrtɪd/"
+  },
+  "syllables": "kind-heart·ed",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“kind” đọc /kaɪnd/ như “cai-nđ”; “hearted” /ˈhɑːtɪd/ với đuôi “-ed” là /ɪd/.",
+   "Trọng âm chính rơi vào “heart”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tốt bụng, nhân hậu",
+    "definition": "Có lòng tốt, hay thương người và giúp đỡ người khác.",
+    "examples": [
+     {
+      "en": "My grandmother is a kind-hearted woman.",
+      "vi": "Bà tôi là một người phụ nữ nhân hậu."
+     },
+     {
+      "en": "A kind-hearted man helped me fix my bike.",
+      "vi": "Một người tốt bụng đã giúp tôi sửa xe."
+     },
+     {
+      "en": "She is kind-hearted and always shares her lunch.",
+      "vi": "Cô ấy tốt bụng và luôn chia sẻ đồ ăn trưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "kind-heartedness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kind-hearted person",
+    "vi": "người tốt bụng"
+   },
+   {
+    "en": "kind-hearted and generous",
+    "vi": "tốt bụng và hào phóng"
+   }
+  ],
+  "usage_notes": [
+   "Có gạch nối: kind-hearted.",
+   "Nghĩa mạnh hơn “kind”, nhấn mạnh bản tính tốt từ bên trong."
+  ],
+  "synonyms": [
+   "kind",
+   "caring",
+   "generous",
+   "warm-hearted"
+  ],
+  "antonyms": [
+   "cruel",
+   "heartless",
+   "unkind"
+  ],
+  "related": [
+   "kind",
+   "caring",
+   "generous"
+  ]
+ },
+ "kind-words": {
+  "ipa": {
+   "uk": "/ˌkaɪnd ˈwɜːdz/",
+   "us": "/ˌkaɪnd ˈwɜːrdz/"
+  },
+  "syllables": "kind words",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“words” đọc /wɜːdz/, nguyên âm /ɜː/ như “ơ” dài; kết thúc bằng /dz/.",
+   "Âm /d/ của “kind” gần như nuốt khi nối với “words”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lời tốt đẹp, lời động viên",
+    "definition": "Những lời nói tử tế, khen ngợi hoặc an ủi người khác.",
+    "examples": [
+     {
+      "en": "Thank you for your kind words.",
+      "vi": "Cảm ơn những lời tốt đẹp của bạn."
+     },
+     {
+      "en": "Her kind words made me feel better.",
+      "vi": "Những lời động viên của cô ấy giúp tôi thấy khá hơn."
+     },
+     {
+      "en": "The teacher always has kind words for everyone.",
+      "vi": "Cô giáo luôn có lời tốt đẹp dành cho mọi người."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a few kind words",
+    "vi": "vài lời động viên",
+    "example": "A few kind words can change someone's day."
+   },
+   {
+    "en": "say kind words",
+    "vi": "nói lời tốt đẹp"
+   },
+   {
+    "en": "thank you for your kind words",
+    "vi": "cảm ơn lời tốt đẹp của bạn"
+   }
+  ],
+  "usage_notes": [
+   "Luôn ở số nhiều “kind words”.",
+   "Câu “Thank you for your kind words” rất hay dùng để đáp lại lời khen hoặc lời chúc."
+  ],
+  "synonyms": [
+   "compliment",
+   "encouragement"
+  ],
+  "antonyms": [
+   "harsh words"
+  ],
+  "related": [
+   "compliment",
+   "praise",
+   "encourage"
+  ]
+ },
+ "keyword": {
+  "ipa": {
+   "uk": "/ˈkiːwɜːd/",
+   "us": "/ˈkiːwɜːrd/"
+  },
+  "syllables": "key·word",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KEY-word; \"key\" đọc /kiː/ (\"ki\"), không phải \"kây\".",
+   "\"word\" có âm /ɜː/: không đọc \"guốt\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "từ khóa (tìm kiếm)",
+    "definition": "Từ hoặc cụm từ người ta gõ vào công cụ tìm kiếm.",
+    "examples": [
+     {
+      "en": "Type a keyword into the search box.",
+      "vi": "Gõ một từ khóa vào ô tìm kiếm."
+     },
+     {
+      "en": "\"Cheap hotel Da Nang\" is a popular keyword.",
+      "vi": "\"Khách sạn giá rẻ Đà Nẵng\" là từ khóa phổ biến."
+     },
+     {
+      "en": "We chose ten keywords for our blog.",
+      "vi": "Chúng tôi chọn mười từ khóa cho blog."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "từ khóa, từ then chốt",
+    "definition": "Từ quan trọng nhất giúp hiểu ý chính của bài hoặc câu hỏi.",
+    "examples": [
+     {
+      "en": "Underline the keywords in each question.",
+      "vi": "Gạch chân các từ khóa trong mỗi câu hỏi."
+     },
+     {
+      "en": "\"Teamwork\" is the keyword in this job.",
+      "vi": "\"Làm việc nhóm\" là từ then chốt trong công việc này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "keywords"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "keyword research",
+    "vi": "nghiên cứu từ khóa",
+    "example": "Start with keyword research before writing."
+   },
+   {
+    "en": "target keyword",
+    "vi": "từ khóa mục tiêu",
+    "example": "Use the target keyword in the title."
+   },
+   {
+    "en": "long-tail keyword",
+    "vi": "từ khóa dài",
+    "example": "Long-tail keywords are easier to rank for."
+   },
+   {
+    "en": "search for a keyword",
+    "vi": "tìm theo từ khóa",
+    "example": "Search for a keyword to find the article."
+   }
+  ],
+  "usage_notes": [
+   "Viết liền một từ: keyword.",
+   "Trong luyện thi IELTS/TOEIC, \"find the keywords\" là kỹ năng tìm từ khóa trong câu hỏi."
+  ],
+  "synonyms": [
+   "search term"
+  ],
+  "related": [
+   "SEO",
+   "search ads",
+   "hashtag",
+   "search engine"
+  ]
+ },
+ "key-visual": {
+  "ipa": {
+   "uk": "/ˌkiː ˈvɪʒuəl/",
+   "us": "/ˌkiː ˈvɪʒuəl/"
+  },
+  "syllables": "key vis·u·al",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"visual\" đọc /ˈvɪʒuəl/: âm /ʒ/ như \"j\" trong tiếng Pháp, không đọc \"vi-xu-an\".",
+   "Nhấn chính vào VI."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình ảnh chủ đạo (key visual, KV)",
+    "definition": "Hình ảnh chính của một chiến dịch, dùng thống nhất trên poster, bài đăng, quảng cáo.",
+    "examples": [
+     {
+      "en": "The designer finished the key visual for the Tet campaign.",
+      "vi": "Nhà thiết kế đã xong key visual cho chiến dịch Tết."
+     },
+     {
+      "en": "All posters use the same key visual.",
+      "vi": "Tất cả áp phích dùng chung hình ảnh chủ đạo."
+     },
+     {
+      "en": "The client asked for a brighter key visual.",
+      "vi": "Khách hàng yêu cầu key visual tươi sáng hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "key visuals"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "KV"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "design a key visual",
+    "vi": "thiết kế key visual",
+    "example": "We need two days to design a key visual."
+   },
+   {
+    "en": "campaign visuals",
+    "vi": "hình ảnh chiến dịch",
+    "example": "Campaign visuals must follow the brand guidelines."
+   },
+   {
+    "en": "adapt the key visual",
+    "vi": "triển khai key visual sang các kích thước",
+    "example": "Adapt the key visual for Facebook and billboards."
+   }
+  ],
+  "usage_notes": [
+   "Thuật ngữ trong ngành quảng cáo, người Việt hay gọi tắt \"KV\".",
+   "visual (danh từ) = hình ảnh minh họa: \"Add some visuals to the slides.\""
+  ],
+  "synonyms": [
+   "main visual",
+   "hero image"
+  ],
+  "related": [
+   "brand guidelines",
+   "poster",
+   "campaign",
+   "eye-catching"
+  ]
+ },
+ "keep-in-touch": {
+  "ipa": {
+   "uk": "/ˌkiːp ɪn ˈtʌtʃ/",
+   "us": "/ˌkiːp ɪn ˈtʌtʃ/"
+  },
+  "syllables": "keep in touch",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nối âm: “keep in” đọc KI-pin. “Touch” đọc /tʌtʃ/ với âm /ʌ/ như “ắ”: TẮCH."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "giữ liên lạc",
+    "definition": "Tiếp tục liên lạc với ai bằng điện thoại, tin nhắn, thư… khi không gặp nhau thường xuyên.",
+    "pattern": "keep in touch with + người",
+    "examples": [
+     {
+      "en": "Let's keep in touch after graduation.",
+      "vi": "Tốt nghiệp xong mình giữ liên lạc nhé."
+     },
+     {
+      "en": "I keep in touch with my old classmates on Zalo.",
+      "vi": "Tôi giữ liên lạc với bạn cũ qua Zalo."
+     },
+     {
+      "en": "It's hard to keep in touch when you live abroad.",
+      "vi": "Sống ở nước ngoài thì khó giữ liên lạc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "kept in touch"
+   },
+   {
+    "label": "V-ing",
+    "form": "keeping in touch"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "stay in touch",
+    "vi": "giữ liên lạc"
+   },
+   {
+    "en": "get in touch with",
+    "vi": "liên lạc với",
+    "example": "Please get in touch with us by email."
+   },
+   {
+    "en": "lose touch with",
+    "vi": "mất liên lạc với",
+    "example": "I lost touch with him after school."
+   }
+  ],
+  "usage_notes": [
+   "Khi chia tay, người ta hay nói ngắn: “Keep in touch!”",
+   "“Get in touch” là bắt đầu liên lạc; “keep/stay in touch” là duy trì liên lạc."
+  ],
+  "confusables": [
+   {
+    "word": "get in touch",
+    "note": "liên hệ, liên lạc (lần đầu hoặc sau một thời gian)."
+   }
+  ],
+  "synonyms": [
+   "stay in touch",
+   "stay in contact"
+  ],
+  "antonyms": [
+   "lose touch"
+  ],
+  "related": [
+   "contact",
+   "message",
+   "childhood friend",
+   "true friend"
+  ]
+ },
+ "keep-the-peace": {
+  "ipa": {
+   "uk": "/kiːp ðə piːs/",
+   "us": "/kiːp ðə piːs/"
+  },
+  "syllables": "keep the peace",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“keep” và “peace” đều có nguyên âm dài /iː/. “peace” kết thúc bằng /s/, phát âm giống “piece”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "giữ gìn bình yên, giữ an ninh trật tự",
+    "definition": "Ngăn chặn xung đột, bạo lực để nơi nào đó yên ổn.",
+    "examples": [
+     {
+      "en": "Police officers work hard to keep the peace.",
+      "vi": "Các chiến sĩ công an làm việc vất vả để giữ bình yên."
+     },
+     {
+      "en": "Soldiers were sent to keep the peace in the region.",
+      "vi": "Binh lính được cử đến để giữ hòa bình ở khu vực đó."
+     },
+     {
+      "en": "The village elder helps keep the peace between families.",
+      "vi": "Già làng giúp giữ hòa khí giữa các gia đình."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "keep the peace in",
+    "vi": "giữ gìn trật tự ở",
+    "example": "Volunteers help keep the peace in the market."
+   },
+   {
+    "en": "peacekeeping",
+    "vi": "gìn giữ hòa bình",
+    "example": "Vietnam joins UN peacekeeping missions."
+   }
+  ],
+  "usage_notes": [
+   "Cũng dùng trong gia đình, nhóm bạn với nghĩa giữ hòa khí, tránh cãi nhau.",
+   "Danh từ liên quan: “peacekeeper” (lính gìn giữ hòa bình)."
+  ],
+  "confusables": [
+   {
+    "word": "piece",
+    "note": "mẩu, miếng: đọc giống hệt “peace” nhưng nghĩa khác."
+   }
+  ],
+  "related": [
+   "peace",
+   "security",
+   "police",
+   "peacekeeper"
+  ]
+ },
+ "kettle": {
+  "ipa": {
+   "uk": "/ˈketl/",
+   "us": "/ˈketl/"
+  },
+  "syllables": "ket·tle",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KET-tle; âm cuối /tl/ rất nhẹ, gần như không có nguyên âm.",
+   "Giọng Mỹ có thể đọc “t” giữa thành âm gần “d”: /ˈketl/ nghe như “ke-đồ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ấm đun nước",
+    "definition": "Ấm có vòi dùng để đun sôi nước, thường là ấm điện.",
+    "examples": [
+     {
+      "en": "I'll put the kettle on.",
+      "vi": "Để mình đun nước."
+     },
+     {
+      "en": "The kettle is boiling.",
+      "vi": "Ấm nước đang sôi."
+     },
+     {
+      "en": "We bought a new electric kettle.",
+      "vi": "Chúng tôi mua một chiếc ấm siêu tốc mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kettles"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put the kettle on",
+    "vi": "bắc ấm/đun nước",
+    "example": "Put the kettle on, I'll make some tea."
+   },
+   {
+    "en": "electric kettle",
+    "vi": "ấm siêu tốc, ấm điện"
+   },
+   {
+    "en": "boil the kettle",
+    "vi": "đun sôi ấm nước"
+   },
+   {
+    "en": "the kettle boils",
+    "vi": "ấm nước sôi"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "a different kettle of fish",
+    "vi": "một chuyện hoàn toàn khác",
+    "example": "Teaching kids is a different kettle of fish."
+   }
+  ],
+  "usage_notes": [
+   "“Put the kettle on” là câu rất quen thuộc ở Anh, ý là sắp pha trà.",
+   "“The kettle is boiling” nghĩa là nước trong ấm đang sôi."
+  ],
+  "confusables": [
+   {
+    "word": "teapot",
+    "note": "ấm pha trà."
+   }
+  ],
+  "related": [
+   "teapot",
+   "boil",
+   "pot",
+   "stove"
+  ]
+ },
+ "kitchen-scale": {
+  "ipa": {
+   "uk": "/ˈkɪtʃɪn skeɪl/",
+   "us": "/ˈkɪtʃɪn skeɪl/"
+  },
+  "syllables": "kitch·en scale",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“scale” đọc /skeɪl/: cụm /sk/ liền, âm /l/ cuối nhẹ.",
+   "Trọng âm cả cụm ở “kitchen”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cân nhà bếp",
+    "definition": "Cân nhỏ dùng để cân nguyên liệu khi nấu ăn, làm bánh.",
+    "examples": [
+     {
+      "en": "Weigh the sugar on the kitchen scale.",
+      "vi": "Cân đường bằng cân nhà bếp."
+     },
+     {
+      "en": "A kitchen scale is useful for baking.",
+      "vi": "Cân nhà bếp rất hữu ích khi làm bánh."
+     },
+     {
+      "en": "My digital kitchen scale needs new batteries.",
+      "vi": "Cân điện tử nhà bếp của tôi cần thay pin."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kitchen scales"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "digital kitchen scale",
+    "vi": "cân điện tử nhà bếp"
+   },
+   {
+    "en": "weigh the ingredients",
+    "vi": "cân nguyên liệu",
+    "example": "Weigh all the ingredients first."
+   },
+   {
+    "en": "bathroom scale",
+    "vi": "cân sức khỏe"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh thường nói dạng số nhiều “kitchen scales” dù chỉ có một cái cân.",
+   "Động từ đi kèm là “weigh” (cân)."
+  ],
+  "related": [
+   "measuring cup",
+   "weigh",
+   "scale",
+   "baking pan"
+  ]
+ },
+ "keyhole": {
+  "ipa": {
+   "uk": "/ˈkiːhəʊl/",
+   "us": "/ˈkiːhoʊl/"
+  },
+  "syllables": "key·hole",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: KEY-hole; “key” đọc /kiː/ như “ki”, không đọc “kây”.",
+   "“hole” đọc /həʊl/ như “hâul”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lỗ khóa",
+    "definition": "Lỗ trên ổ khóa để tra chìa vào.",
+    "examples": [
+     {
+      "en": "Put the key in the keyhole.",
+      "vi": "Tra chìa vào lỗ khóa."
+     },
+     {
+      "en": "It's too dark to find the keyhole.",
+      "vi": "Tối quá không tìm thấy lỗ khóa."
+     },
+     {
+      "en": "He looked through the keyhole.",
+      "vi": "Anh ấy nhìn qua lỗ khóa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "keyholes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "look through the keyhole",
+    "vi": "nhìn qua lỗ khóa"
+   },
+   {
+    "en": "key in the keyhole",
+    "vi": "chìa trong lỗ khóa"
+   },
+   {
+    "en": "turn the key",
+    "vi": "vặn chìa khóa"
+   }
+  ],
+  "usage_notes": [
+   "Viết liền một từ: keyhole.",
+   "Đừng đọc “key” thành /keɪ/; đúng là /kiː/."
+  ],
+  "related": [
+   "key",
+   "lock",
+   "door handle"
+  ]
+ },
+ "knock": {
+  "ipa": {
+   "uk": "/nɒk/",
+   "us": "/nɑːk/"
+  },
+  "syllables": "knock",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Chữ “k” đầu câm: đọc /nɒk/ như “nóc”, không đọc “cơ-nóc”.",
+   "Giọng Mỹ /nɑːk/ mở miệng rộng hơn, gần “nák”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "gõ (cửa)",
+    "definition": "Đập nhẹ bằng khớp ngón tay vào cửa để báo có người đến.",
+    "pattern": "knock on/at the door",
+    "examples": [
+     {
+      "en": "Please knock before you come in.",
+      "vi": "Vui lòng gõ cửa trước khi vào."
+     },
+     {
+      "en": "Someone is knocking at the door.",
+      "vi": "Có ai đang gõ cửa."
+     },
+     {
+      "en": "I knocked twice but nobody answered.",
+      "vi": "Tôi gõ hai lần nhưng không ai trả lời."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "va, đập, làm rơi",
+    "definition": "Va mạnh vào ai/cái gì, hoặc làm vật gì đổ, rơi.",
+    "pattern": "knock something over/off",
+    "examples": [
+     {
+      "en": "I knocked my head on the shelf.",
+      "vi": "Tôi bị đập đầu vào kệ."
+     },
+     {
+      "en": "The cat knocked the glass off the table.",
+      "vi": "Con mèo làm rơi cái cốc khỏi bàn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng gõ; cú va",
+    "definition": "Tiếng gõ cửa; hoặc một cú đập.",
+    "examples": [
+     {
+      "en": "There was a knock at the door.",
+      "vi": "Có tiếng gõ cửa."
+     },
+     {
+      "en": "He got a knock on the head during the match.",
+      "vi": "Anh ấy bị một cú va vào đầu trong trận đấu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "knocked"
+   },
+   {
+    "label": "V-ing",
+    "form": "knocking"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "knocks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "knock on the door",
+    "vi": "gõ cửa"
+   },
+   {
+    "en": "a knock at the door",
+    "vi": "tiếng gõ cửa"
+   },
+   {
+    "en": "knock something over",
+    "vi": "làm đổ cái gì",
+    "example": "Be careful not to knock over the vase."
+   },
+   {
+    "en": "knock down",
+    "vi": "phá đổ; đâm ngã"
+   },
+   {
+    "en": "knock out",
+    "vi": "hạ gục, đánh ngất"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "knock it off",
+    "vi": "thôi đi, đừng làm thế nữa (thân mật)",
+    "example": "Knock it off! I'm trying to sleep."
+   },
+   {
+    "en": "knock on wood",
+    "vi": "cầu may, chạm gỗ (Mỹ)",
+    "example": "I've never been sick, knock on wood."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “knock on” hoặc “knock at” the door, đều đúng; đừng bỏ giới từ.",
+   "Cụm động từ hay gặp: knock over (làm đổ), knock down (phá đổ), knock out (hạ gục)."
+  ],
+  "confusables": [
+   {
+    "word": "knob",
+    "note": "nắm cửa; cũng có “k” câm."
+   },
+   {
+    "word": "lock",
+    "note": "khóa; vần giống."
+   }
+  ],
+  "synonyms": [
+   "tap",
+   "bang",
+   "hit"
+  ],
+  "related": [
+   "door",
+   "doorbell",
+   "ring"
+  ]
+ },
+ "key-card": {
+  "ipa": {
+   "uk": "/ˈkiː kɑːd/",
+   "us": "/ˈkiː kɑːrd/"
+  },
+  "syllables": "key card",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm rơi vào “key”: KII-card; /iː/ kéo dài.",
+   "“card” có /d/ cuối, đừng đọc thành “cát”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thẻ phòng, thẻ từ",
+    "definition": "Thẻ nhựa có chip hoặc dải từ để mở cửa phòng khách sạn, tòa nhà hay thang máy.",
+    "examples": [
+     {
+      "en": "Here is your key card for room 805.",
+      "vi": "Đây là thẻ phòng 805 của anh."
+     },
+     {
+      "en": "Insert the key card to turn on the lights.",
+      "vi": "Cắm thẻ phòng vào để bật đèn."
+     },
+     {
+      "en": "My key card stopped working.",
+      "vi": "Thẻ phòng của tôi không dùng được nữa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "key cards"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tap the key card",
+    "vi": "chạm thẻ"
+   },
+   {
+    "en": "insert the key card",
+    "vi": "cắm thẻ"
+   },
+   {
+    "en": "lost key card",
+    "vi": "thẻ phòng bị mất"
+   },
+   {
+    "en": "reset the key card",
+    "vi": "kích hoạt lại thẻ phòng",
+    "example": "Reception can reset your key card."
+   }
+  ],
+  "usage_notes": [
+   "Cũng viết “keycard”. Khi trả phòng, nhân viên sẽ hỏi: Can I have your key card, please?",
+   "Thẻ bị hỏng thường nói: My key card isn't working."
+  ],
+  "confusables": [
+   {
+    "word": "room key",
+    "note": "chìa khóa phòng nói chung, có thể là chìa thường."
+   }
+  ],
+  "synonyms": [
+   "keycard",
+   "room key"
+  ],
+  "related": [
+   "check in",
+   "reception",
+   "room",
+   "lift"
+  ]
+ },
+ "kimono": {
+  "ipa": {
+   "uk": "/kɪˈməʊnəʊ/",
+   "us": "/kəˈmoʊnoʊ/"
+  },
+  "syllables": "ki·mo·no",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm hai: ki-MO-no, không nhấn âm đầu.",
+   "Âm cuối /əʊ/ (Mỹ /oʊ/) là nguyên âm đôi, kéo nhẹ về “u”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áo kimono",
+    "definition": "Trang phục truyền thống của Nhật Bản, dáng dài, tay rộng, buộc đai ở eo.",
+    "examples": [
+     {
+      "en": "She wore a kimono at the festival in Kyoto.",
+      "vi": "Cô ấy mặc kimono ở lễ hội tại Kyoto."
+     },
+     {
+      "en": "You can rent a kimono for a day in Japan.",
+      "vi": "Ở Nhật bạn có thể thuê kimono mặc trong một ngày."
+     },
+     {
+      "en": "The kimono is like Vietnam's ao dai.",
+      "vi": "Kimono giống áo dài của Việt Nam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kimonos"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear a kimono",
+    "vi": "mặc kimono"
+   },
+   {
+    "en": "silk kimono",
+    "vi": "kimono lụa"
+   },
+   {
+    "en": "rent a kimono",
+    "vi": "thuê kimono"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thêm -s: kimonos.",
+   "Ngày nay “kimono” còn chỉ kiểu áo khoác mỏng dáng kimono trong thời trang."
+  ],
+  "related": [
+   "Japan",
+   "dress",
+   "robe",
+   "silk"
+  ]
+ },
+ "kick-off-meeting": {
+  "ipa": {
+   "uk": "/ˈkɪk ɒf ˌmiːtɪŋ/",
+   "us": "/ˈkɪk ɔːf ˌmiːtɪŋ/"
+  },
+  "syllables": "kick-off meet·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn vào “kick”: KICK-off meeting.",
+   "Nối âm: “kick-off” đọc liền /kɪkɒf/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "họp khởi động dự án",
+    "definition": "Cuộc họp đầu tiên của một dự án để giới thiệu mục tiêu, vai trò và kế hoạch.",
+    "examples": [
+     {
+      "en": "The kick-off meeting is on Monday morning.",
+      "vi": "Cuộc họp khởi động dự án diễn ra sáng thứ Hai."
+     },
+     {
+      "en": "We met the client at the kick-off meeting.",
+      "vi": "Chúng tôi gặp khách hàng ở buổi họp khởi động."
+     },
+     {
+      "en": "Everyone got their roles at the kick-off meeting.",
+      "vi": "Mọi người được giao vai trò tại buổi họp khởi động."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kick-off meetings"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "hold a kick-off meeting",
+    "vi": "tổ chức họp khởi động"
+   },
+   {
+    "en": "project kick-off meeting",
+    "vi": "họp khởi động dự án"
+   },
+   {
+    "en": "attend the kick-off meeting",
+    "vi": "dự họp khởi động"
+   }
+  ],
+  "usage_notes": [
+   "Cũng viết “kickoff meeting” (Mỹ) hoặc nói ngắn “the kick-off”.",
+   "“kick off” (động từ) là bắt đầu: Let's kick off the project next week."
+  ],
+  "synonyms": [
+   "kickoff",
+   "launch meeting"
+  ],
+  "related": [
+   "project",
+   "stakeholder",
+   "agenda",
+   "meeting"
+  ]
+ },
+ "kanban-board": {
+  "ipa": {
+   "uk": "/ˈkænbæn bɔːd/",
+   "us": "/ˈkɑːnbɑːn bɔːrd/"
+  },
+  "syllables": "kan·ban board",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Anh /ˈkænbæn/, Mỹ hay /ˈkɑːnbɑːn/; nhấn âm đầu: KAN-ban.",
+   "“board” /bɔːd/ có nguyên âm dài, giọng Mỹ có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bảng công việc chia cột theo trạng thái (bảng Kanban)",
+    "definition": "Bảng chia cột như Cần làm, Đang làm, Xong; mỗi việc là một thẻ di chuyển qua các cột.",
+    "examples": [
+     {
+      "en": "Move the card to Done on the Kanban board.",
+      "vi": "Kéo thẻ sang cột Xong trên bảng Kanban."
+     },
+     {
+      "en": "Our team uses a Kanban board in Trello.",
+      "vi": "Nhóm chúng tôi dùng bảng Kanban trên Trello."
+     },
+     {
+      "en": "The Kanban board shows who is doing what.",
+      "vi": "Bảng Kanban cho thấy ai đang làm việc gì."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Kanban boards"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "update the Kanban board",
+    "vi": "cập nhật bảng Kanban"
+   },
+   {
+    "en": "Kanban card",
+    "vi": "thẻ công việc Kanban"
+   },
+   {
+    "en": "To Do, In Progress, Done",
+    "vi": "các cột Cần làm, Đang làm, Xong"
+   }
+  ],
+  "usage_notes": [
+   "“Kanban” là từ gốc Nhật, thường viết hoa chữ K.",
+   "Hay đi cùng phương pháp “agile”."
+  ],
+  "synonyms": [
+   "task board"
+  ],
+  "related": [
+   "agile",
+   "workflow",
+   "Gantt chart",
+   "task"
+  ]
+ },
+ "kpi": {
+  "ipa": {
+   "uk": "/ˌkeɪ piː ˈaɪ/",
+   "us": "/ˌkeɪ piː ˈaɪ/"
+  },
+  "syllables": "K·P·I",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái: K-P-I /keɪ piː aɪ/, nhấn chữ cuối.",
+   "Chữ “I” đọc /aɪ/ như “ai”, không đọc “i”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "KPI (Key Performance Indicator): chỉ số đánh giá hiệu quả công việc",
+    "definition": "Con số đo lường mức độ đạt mục tiêu của cá nhân, nhóm hay công ty.",
+    "examples": [
+     {
+      "en": "Our main KPI this year is customer growth.",
+      "vi": "KPI chính năm nay là tăng số khách hàng."
+     },
+     {
+      "en": "Each salesperson has monthly KPIs.",
+      "vi": "Mỗi nhân viên bán hàng có KPI hàng tháng."
+     },
+     {
+      "en": "We didn't meet our KPIs last quarter.",
+      "vi": "Quý trước chúng tôi không đạt KPI."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "KPIs"
+   },
+   {
+    "label": "Đầy đủ",
+    "form": "key performance indicator"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "meet KPIs",
+    "vi": "đạt KPI"
+   },
+   {
+    "en": "set KPIs",
+    "vi": "đặt KPI"
+   },
+   {
+    "en": "track KPIs",
+    "vi": "theo dõi KPI"
+   },
+   {
+    "en": "KPI target",
+    "vi": "chỉ tiêu KPI"
+   }
+  ],
+  "usage_notes": [
+   "Người Việt nói “chạy KPI”; tiếng Anh nói “work to hit/meet KPIs”.",
+   "Dùng mạo từ “a” vì đọc bắt đầu bằng âm phụ âm /k/: a KPI."
+  ],
+  "synonyms": [
+   "metric",
+   "target"
+  ],
+  "related": [
+   "target",
+   "performance",
+   "goal",
+   "report"
+  ]
+ },
+ "kazakhstan": {
+  "ipa": {
+   "uk": "/ˌkæzækˈstɑːn/",
+   "us": "/ˌkɑːzɑːkˈstɑːn/"
+  },
+  "syllables": "Ka·zakh·stan",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm cuối: ka-zakh-STAN.",
+   "Chữ “kh” thường đọc /k/ trong tiếng Anh."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kazakhstan",
+    "definition": "Quốc gia nội lục rộng lớn nhất thế giới ở Trung Á, thủ đô là Astana.",
+    "examples": [
+     {
+      "en": "Kazakhstan is the largest landlocked country.",
+      "vi": "Kazakhstan là nước không giáp biển rộng nhất."
+     },
+     {
+      "en": "Astana is the capital of Kazakhstan.",
+      "vi": "Astana là thủ đô của Kazakhstan."
+     },
+     {
+      "en": "Rockets are launched from Kazakhstan.",
+      "vi": "Tên lửa được phóng từ Kazakhstan."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Kazakh / Kazakhstani"
+   }
+  ],
+  "usage_notes": [
+   "Người Kazakhstan là “Kazakh” hoặc “Kazakhstani”.",
+   "Đuôi “-stan” nghĩa là “vùng đất của”, gặp trong nhiều tên nước Trung Á."
+  ],
+  "related": [
+   "Astana",
+   "Kazakh",
+   "Russia",
+   "Uzbekistan",
+   "Central Asia"
+  ]
+ },
+ "kyrgyzstan": {
+  "ipa": {
+   "uk": "/ˌkɪəɡɪˈstɑːn/",
+   "us": "/ˈkɪrɡɪstæn/"
+  },
+  "syllables": "Kyr·gyz·stan",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Chính tả khó: chữ “y” đọc /ɪ/: KIR-gi-stan.",
+   "Giọng Anh nhấn âm cuối, giọng Mỹ nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kyrgyzstan",
+    "definition": "Quốc gia nhiều núi ở Trung Á, thủ đô là Bishkek.",
+    "examples": [
+     {
+      "en": "Kyrgyzstan is a land of high mountains.",
+      "vi": "Kyrgyzstan là vùng đất của những ngọn núi cao."
+     },
+     {
+      "en": "Many people in Kyrgyzstan raise horses.",
+      "vi": "Nhiều người ở Kyrgyzstan nuôi ngựa."
+     },
+     {
+      "en": "Bishkek is the capital of Kyrgyzstan.",
+      "vi": "Bishkek là thủ đô của Kyrgyzstan."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Kyrgyz"
+   }
+  ],
+  "usage_notes": [
+   "Người Kyrgyzstan là “Kyrgyz”.",
+   "Một trong những tên nước khó viết nhất, nhớ cụm “yrgyz”."
+  ],
+  "related": [
+   "Bishkek",
+   "Kyrgyz",
+   "Kazakhstan",
+   "Tajikistan",
+   "Central Asia"
+  ]
+ },
+ "kuwait": {
+  "ipa": {
+   "uk": "/kʊˈweɪt/",
+   "us": "/kʊˈweɪt/"
+  },
+  "syllables": "Ku·wait",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: ku-WAIT; “wait” đọc như từ “wait” (chờ).",
+   "Âm /t/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kuwait",
+    "definition": "Quốc gia nhỏ giàu dầu mỏ ở vùng Vịnh, thủ đô là thành phố Kuwait.",
+    "examples": [
+     {
+      "en": "Kuwait is between Iraq and Saudi Arabia.",
+      "vi": "Kuwait nằm giữa Iraq và Ả Rập Xê Út."
+     },
+     {
+      "en": "Kuwait has very hot summers.",
+      "vi": "Kuwait có mùa hè cực nóng."
+     },
+     {
+      "en": "The Kuwaiti dinar is a very strong currency.",
+      "vi": "Đồng dinar Kuwait là đồng tiền rất mạnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Kuwaiti"
+   }
+  ],
+  "usage_notes": [
+   "Thủ đô cũng tên là Kuwait (Kuwait City).",
+   "Người Kuwait là “Kuwaiti”."
+  ],
+  "related": [
+   "Kuwait City",
+   "Kuwaiti",
+   "Iraq",
+   "Saudi Arabia",
+   "Middle East"
+  ]
+ },
+ "kiribati": {
+  "ipa": {
+   "uk": "/ˈkɪrɪbæs/",
+   "us": "/ˈkɪrɪbæs/"
+  },
+  "syllables": "Ki·ri·ba·ti",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc là KIR-i-bas: “ti” cuối đọc /s/, không đọc “ti”.",
+   "Nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kiribati",
+    "definition": "Quốc đảo ở giữa Thái Bình Dương, gồm nhiều đảo san hô thấp, thủ đô là Tarawa.",
+    "examples": [
+     {
+      "en": "Kiribati is spread across a huge area of ocean.",
+      "vi": "Kiribati trải rộng trên một vùng biển rất lớn."
+     },
+     {
+      "en": "Rising sea levels are a big worry for Kiribati.",
+      "vi": "Mực nước biển dâng là mối lo lớn của Kiribati."
+     },
+     {
+      "en": "Kiribati is one of the first places to see the new year.",
+      "vi": "Kiribati là một trong những nơi đón năm mới sớm nhất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Người Kiribati",
+    "form": "I-Kiribati"
+   }
+  ],
+  "usage_notes": [
+   "Cách đọc khác hẳn chữ viết: “Kiribati” đọc như “Kiribas”.",
+   "Người dân được gọi là “I-Kiribati”."
+  ],
+  "related": [
+   "Tarawa",
+   "Pacific",
+   "island",
+   "Tuvalu"
+  ]
+ },
+ "kenya": {
+  "ipa": {
+   "uk": "/ˈkenjə/",
+   "us": "/ˈkenjə/"
+  },
+  "syllables": "Ken·ya",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /ˈkenjə/ (KEN-dzơ), “y” là /j/.",
+   "Ngày xưa người Anh đọc /ˈkiːnjə/, nay ít dùng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kenya",
+    "definition": "Quốc gia ở Đông Phi, nổi tiếng về các khu bảo tồn động vật hoang dã, thủ đô là Nairobi.",
+    "examples": [
+     {
+      "en": "Many tourists go on safari in Kenya.",
+      "vi": "Nhiều du khách đi xem thú hoang dã ở Kenya."
+     },
+     {
+      "en": "Nairobi is the capital of Kenya.",
+      "vi": "Nairobi là thủ đô của Kenya."
+     },
+     {
+      "en": "Kenya has many world-class runners.",
+      "vi": "Kenya có nhiều vận động viên chạy đẳng cấp thế giới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Kenyan",
+    "ipa": "/ˈkenjən/"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh và tiếng Swahili là ngôn ngữ chính thức."
+  ],
+  "related": [
+   "Nairobi",
+   "safari",
+   "Tanzania",
+   "Uganda",
+   "Africa"
+  ]
+ },
+ "korean": {
+  "ipa": {
+   "uk": "/kəˈriːən/",
+   "us": "/kəˈriːən/"
+  },
+  "syllables": "Ko·re·an",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: ko-REE-an.",
+   "Âm đầu đọc nhẹ /kə/, không đọc “cô”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "(thuộc) Hàn Quốc, Triều Tiên",
+    "definition": "Thuộc về bán đảo Triều Tiên, người Hàn hoặc tiếng Hàn; thường dùng để nói về Hàn Quốc.",
+    "examples": [
+     {
+      "en": "Korean dramas are very popular in Vietnam.",
+      "vi": "Phim Hàn rất được yêu thích ở Việt Nam."
+     },
+     {
+      "en": "We had Korean barbecue last night.",
+      "vi": "Tối qua chúng tôi ăn thịt nướng Hàn Quốc."
+     },
+     {
+      "en": "She loves Korean pop music.",
+      "vi": "Cô ấy rất thích nhạc pop Hàn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người Hàn Quốc",
+    "definition": "Người mang quốc tịch hoặc gốc Hàn Quốc (hoặc Triều Tiên).",
+    "pattern": "a Korean · Koreans",
+    "examples": [
+     {
+      "en": "Many Koreans work in Bac Ninh.",
+      "vi": "Nhiều người Hàn Quốc làm việc ở Bắc Ninh."
+     },
+     {
+      "en": "She is a Korean who lives in Hanoi.",
+      "vi": "Cô ấy là người Hàn Quốc sống ở Hà Nội."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng Hàn",
+    "definition": "Ngôn ngữ của Hàn Quốc và Triều Tiên.",
+    "examples": [
+     {
+      "en": "I want to learn Korean to watch dramas.",
+      "vi": "Tôi muốn học tiếng Hàn để xem phim."
+     },
+     {
+      "en": "Korean is written in Hangul.",
+      "vi": "Tiếng Hàn được viết bằng chữ Hangul."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều (người)",
+    "form": "Koreans"
+   },
+   {
+    "label": "Danh từ (nước)",
+    "form": "Korea / South Korea"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Korean food",
+    "vi": "món ăn Hàn Quốc"
+   },
+   {
+    "en": "Korean drama",
+    "vi": "phim truyền hình Hàn Quốc"
+   },
+   {
+    "en": "speak Korean",
+    "vi": "nói tiếng Hàn"
+   },
+   {
+    "en": "South Korean",
+    "vi": "(thuộc) Hàn Quốc",
+    "example": "He is South Korean."
+   }
+  ],
+  "usage_notes": [
+   "Khác “Vietnamese/Chinese/Japanese”, số nhiều có “s”: Koreans.",
+   "Muốn nói rõ Hàn Quốc thì dùng “South Korean”; Triều Tiên là “North Korean”."
+  ],
+  "related": [
+   "Korea",
+   "Seoul",
+   "K-pop",
+   "kimchi"
+  ]
+ },
+ "kale": {
+  "ipa": {
+   "uk": "/keɪl/",
+   "us": "/keɪl/"
+  },
+  "syllables": "kale",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Một âm tiết /keɪl/ như “kêu” + l: âm /eɪ/ và /l/ cuối cong lưỡi.",
+   "Âm /k/ đầu bật hơi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cải xoăn",
+    "definition": "Loại cải lá xanh đậm, mép lá xoăn, giàu dinh dưỡng.",
+    "examples": [
+     {
+      "en": "Kale smoothies are popular with gym fans.",
+      "vi": "Sinh tố cải xoăn được dân tập gym ưa chuộng."
+     },
+     {
+      "en": "Da Lat farms now grow kale.",
+      "vi": "Các nông trại Đà Lạt giờ đã trồng cải xoăn."
+     },
+     {
+      "en": "Kale chips are a healthy snack.",
+      "vi": "Cải xoăn sấy là món ăn vặt lành mạnh."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kale salad",
+    "vi": "salad cải xoăn"
+   },
+   {
+    "en": "kale smoothie",
+    "vi": "sinh tố cải xoăn"
+   },
+   {
+    "en": "kale chips",
+    "vi": "cải xoăn sấy giòn"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: some kale.",
+   "Rất hay gặp trong các bài viết về ăn uống lành mạnh."
+  ],
+  "related": [
+   "spinach",
+   "cabbage",
+   "broccoli"
+  ]
+ },
+ "kohlrabi": {
+  "ipa": {
+   "uk": "/ˌkəʊlˈrɑːbi/",
+   "us": "/ˌkoʊlˈrɑːbi/"
+  },
+  "syllables": "kohl·ra·bi",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: kohl-RAH-bi; chữ “h” câm.",
+   "Âm đầu /kəʊl/ giống “coal” (than)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "su hào",
+    "definition": "Loại rau có phần thân phình tròn, vỏ xanh hoặc tím, ăn giòn.",
+    "examples": [
+     {
+      "en": "Kohlrabi soup is common in northern Vietnam in winter.",
+      "vi": "Canh su hào phổ biến ở miền Bắc vào mùa đông."
+     },
+     {
+      "en": "Stir-fry kohlrabi with carrots.",
+      "vi": "Xào su hào với cà rốt."
+     },
+     {
+      "en": "Kohlrabi salad with dried beef is crunchy.",
+      "vi": "Nộm su hào bò khô rất giòn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kohlrabies / kohlrabi"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "kohlrabi soup",
+    "vi": "canh su hào"
+   },
+   {
+    "en": "stir-fried kohlrabi",
+    "vi": "su hào xào"
+   },
+   {
+    "en": "kohlrabi salad",
+    "vi": "nộm su hào"
+   }
+  ],
+  "usage_notes": [
+   "Thường không đếm được khi nói món ăn: some kohlrabi.",
+   "Từ gốc tiếng Đức, ít người bản xứ nói tiếng Anh biết rõ loại rau này."
+  ],
+  "related": [
+   "cabbage",
+   "turnip",
+   "chayote"
+  ]
+ },
+ "koi": {
+  "ipa": {
+   "uk": "/kɔɪ/",
+   "us": "/kɔɪ/"
+  },
+  "syllables": "koi",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /kɔɪ/ như “coi”, nguyên âm đôi /ɔɪ/.",
+   "Không đọc “cô-i” hai âm tiết."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cá koi, cá chép Nhật",
+    "definition": "Giống cá chép cảnh nhiều màu, nuôi trong hồ ở sân vườn.",
+    "examples": [
+     {
+      "en": "There are koi in the hotel's pond.",
+      "vi": "Trong hồ của khách sạn có cá koi."
+     },
+     {
+      "en": "My uncle spends a lot on his koi.",
+      "vi": "Chú tôi chi rất nhiều tiền cho đàn cá koi."
+     },
+     {
+      "en": "Koi can live for many years.",
+      "vi": "Cá koi có thể sống rất nhiều năm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "koi"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "koi pond",
+    "vi": "hồ cá koi",
+    "example": "We built a koi pond in the garden."
+   },
+   {
+    "en": "koi carp",
+    "vi": "cá chép koi"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều giữ nguyên: ten koi.",
+   "Từ gốc tiếng Nhật, nghĩa là cá chép."
+  ],
+  "related": [
+   "carp",
+   "goldfish",
+   "pond",
+   "fishbowl"
+  ]
+ },
+ "knitting": {
+  "ipa": {
+   "uk": "/ˈnɪtɪŋ/",
+   "us": "/ˈnɪtɪŋ/"
+  },
+  "syllables": "knit·ting",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ “k” câm: đọc /ˈnɪtɪŋ/ như “ni-tinh”.",
+   "Giọng Mỹ âm /t/ giữa từ gần như /d/: “ni-đinh”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đan len, việc đan",
+    "definition": "Hoạt động đan len bằng que; cũng chỉ món đồ đang đan.",
+    "examples": [
+     {
+      "en": "My grandma loves knitting.",
+      "vi": "Bà tôi rất thích đan len."
+     },
+     {
+      "en": "Knitting helps me relax after work.",
+      "vi": "Đan len giúp tôi thư giãn sau giờ làm."
+     },
+     {
+      "en": "She put her knitting in a basket.",
+      "vi": "Cô ấy cất món đồ đang đan vào giỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "knit (knitted / knit)"
+   },
+   {
+    "label": "V-ing",
+    "form": "knitting"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "knitting needles",
+    "vi": "que đan",
+    "example": "I need a pair of knitting needles."
+   },
+   {
+    "en": "knit a scarf",
+    "vi": "đan khăn quàng",
+    "example": "She knitted a scarf for her boyfriend."
+   },
+   {
+    "en": "hand-knitted",
+    "vi": "đan tay"
+   }
+  ],
+  "usage_notes": [
+   "“knitting” không đếm được.",
+   "Đan bằng hai que là “knit”; móc bằng một kim có móc là “crochet”."
+  ],
+  "confusables": [
+   {
+    "word": "crochet",
+    "note": "móc len, dùng một kim móc."
+   }
+  ],
+  "related": [
+   "knit",
+   "wool",
+   "yarn",
+   "crochet",
+   "embroidery"
+  ]
+ },
+ "kayaking": {
+  "ipa": {
+   "uk": "/ˈkaɪækɪŋ/",
+   "us": "/ˈkaɪækɪŋ/"
+  },
+  "syllables": "kay·ak·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /ˈkaɪækɪŋ/: “cai-ác-kinh”; trọng âm âm đầu.",
+   "Không đọc “kay” thành /keɪ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chèo thuyền kayak",
+    "definition": "Môn chèo loại thuyền nhỏ, hẹp bằng mái chèo hai đầu.",
+    "examples": [
+     {
+      "en": "We went kayaking in Ha Long Bay.",
+      "vi": "Chúng tôi đi chèo kayak ở vịnh Hạ Long."
+     },
+     {
+      "en": "Kayaking is a great way to explore the caves.",
+      "vi": "Chèo kayak là cách tuyệt vời để khám phá hang động."
+     },
+     {
+      "en": "Wear a life jacket when kayaking.",
+      "vi": "Mặc áo phao khi chèo kayak."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "kayak (thuyền kayak)"
+   },
+   {
+    "label": "Động từ",
+    "form": "kayak"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go kayaking",
+    "vi": "đi chèo kayak"
+   },
+   {
+    "en": "rent a kayak",
+    "vi": "thuê thuyền kayak"
+   },
+   {
+    "en": "life jacket",
+    "vi": "áo phao"
+   }
+  ],
+  "usage_notes": [
+   "Dùng với “go”: go kayaking.",
+   "“kayak” là từ đối xứng (palindrome): đọc ngược vẫn vậy."
+  ],
+  "confusables": [
+   {
+    "word": "canoe",
+    "note": "xuồng ca-nô, mái chèo một đầu."
+   }
+  ],
+  "related": [
+   "kayak",
+   "canoe",
+   "paddle",
+   "snorkelling",
+   "life jacket"
+  ]
+ },
+ "karate": {
+  "ipa": {
+   "uk": "/kəˈrɑːti/",
+   "us": "/kəˈrɑːti/"
+  },
+  "syllables": "ka·ra·te",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Tiếng Anh nhấn âm hai: kơ-RA-ti; âm cuối là /i/, không đọc “tê”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "võ ka-ra-te",
+    "definition": "Môn võ Nhật Bản dùng tay và chân để đánh, đỡ.",
+    "pattern": "do/practise karate",
+    "examples": [
+     {
+      "en": "My son has karate lessons on Saturday.",
+      "vi": "Con tôi học karate vào thứ Bảy."
+     },
+     {
+      "en": "She has a black belt in karate.",
+      "vi": "Cô ấy có đai đen karate."
+     },
+     {
+      "en": "Karate teaches discipline and respect.",
+      "vi": "Karate dạy tính kỷ luật và sự tôn trọng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do karate",
+    "vi": "tập karate"
+   },
+   {
+    "en": "karate class",
+    "vi": "lớp karate"
+   },
+   {
+    "en": "black belt in karate",
+    "vi": "đai đen karate"
+   },
+   {
+    "en": "karate kick",
+    "vi": "cú đá karate"
+   }
+  ],
+  "usage_notes": [
+   "Môn võ dùng “do”: do karate, do judo (không dùng “play”)."
+  ],
+  "related": [
+   "judo",
+   "taekwondo",
+   "martial-arts",
+   "vovinam"
+  ]
+ },
+ "kick": {
+  "ipa": {
+   "uk": "/kɪk/",
+   "us": "/kɪk/"
+  },
+  "syllables": "kick",
+  "level": "A2",
+  "pronunciation_tips": [
+   "/ɪ/ ngắn, hai âm /k/ đầu và cuối: “kik”, âm cuối dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đá",
+    "definition": "Dùng chân đánh mạnh vào cái gì.",
+    "pattern": "kick something/somebody",
+    "examples": [
+     {
+      "en": "He kicked the ball into the net.",
+      "vi": "Cậu ấy đá bóng vào lưới."
+     },
+     {
+      "en": "Don't kick the door!",
+      "vi": "Đừng đá cửa!"
+     },
+     {
+      "en": "The baby kicks a lot at night.",
+      "vi": "Em bé đạp nhiều vào ban đêm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cú đá",
+    "definition": "Hành động đá bằng chân.",
+    "pattern": "free kick · penalty kick",
+    "examples": [
+     {
+      "en": "He scored with a great kick.",
+      "vi": "Anh ấy ghi bàn bằng cú đá tuyệt đẹp."
+     },
+     {
+      "en": "The horse gave him a kick.",
+      "vi": "Con ngựa đá anh ấy một cái."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cảm giác thích thú (thân mật)",
+    "definition": "Niềm vui, sự hứng thú mạnh.",
+    "pattern": "get a kick out of something",
+    "examples": [
+     {
+      "en": "I get a kick out of cooking for friends.",
+      "vi": "Tôi rất khoái nấu ăn cho bạn bè."
+     },
+     {
+      "en": "He does it just for kicks.",
+      "vi": "Anh ta làm thế chỉ cho vui."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "bỏ (thói quen xấu)",
+    "definition": "Từ bỏ một thói quen có hại (thân mật).",
+    "pattern": "kick the habit",
+    "examples": [
+     {
+      "en": "He finally kicked smoking.",
+      "vi": "Cuối cùng anh ấy đã bỏ thuốc."
+     },
+     {
+      "en": "It's hard to kick the habit.",
+      "vi": "Bỏ thói quen đó khó lắm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "kicked"
+   },
+   {
+    "label": "V-ing",
+    "form": "kicking"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "kicks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "free kick",
+    "vi": "đá phạt trực tiếp"
+   },
+   {
+    "en": "penalty kick",
+    "vi": "quả phạt đền"
+   },
+   {
+    "en": "kick off",
+    "vi": "bắt đầu (trận đấu, sự kiện)",
+    "example": "The match kicks off at seven."
+   },
+   {
+    "en": "kick the habit",
+    "vi": "bỏ thói quen"
+   },
+   {
+    "en": "kick out",
+    "vi": "đuổi ra"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "kick the bucket",
+    "vi": "chết, ngỏm (đùa, thân mật)",
+    "example": "The old car finally kicked the bucket."
+   }
+  ],
+  "usage_notes": [
+   "“kick off” là cụm động từ: bắt đầu trận bóng; “kick-off” là danh từ (giờ bóng lăn).",
+   "“kick the bucket” là cách nói đùa, không dùng khi chia buồn."
+  ],
+  "related": [
+   "foot",
+   "ball",
+   "goal",
+   "kick-the-shuttlecock"
+  ]
+ },
+ "kick-the-shuttlecock": {
+  "ipa": {
+   "uk": "/ˌkɪk ðə ˈʃʌtlkɒk/",
+   "us": "/ˌkɪk ðə ˈʃʌtlkɑːk/"
+  },
+  "syllables": "kick the shut·tle·cock",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn vào “shuttlecock”: kik đơ SHẮT-tồ-kok."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đá cầu",
+    "definition": "Trò chơi, môn thể thao dùng chân tâng và đá quả cầu lông gà.",
+    "examples": [
+     {
+      "en": "Kids kick the shuttlecock in the schoolyard at break time.",
+      "vi": "Giờ ra chơi bọn trẻ đá cầu ở sân trường."
+     },
+     {
+      "en": "My grandfather kicks the shuttlecock in the park every morning.",
+      "vi": "Sáng nào ông tôi cũng đá cầu ở công viên."
+     },
+     {
+      "en": "Can you kick the shuttlecock ten times?",
+      "vi": "Bạn tâng cầu được mười lần không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ (môn thể thao)",
+    "form": "shuttlecock kicking"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play shuttlecock",
+    "vi": "chơi đá cầu"
+   },
+   {
+    "en": "shuttlecock kicking",
+    "vi": "môn đá cầu"
+   }
+  ],
+  "usage_notes": [
+   "Người nước ngoài ít biết trò này; khi giới thiệu nên giải thích thêm: a game where you keep a feathered shuttlecock in the air with your feet.",
+   "Tên môn thể thao có thể gọi “shuttlecock kicking” hoặc “jianzi”."
+  ],
+  "related": [
+   "shuttlecock",
+   "kick",
+   "badminton"
+  ]
+ },
+ "kuala-lumpur": {
+  "ipa": {
+   "uk": "/ˌkwɑːlə ˈlʊmpʊə/",
+   "us": "/ˌkwɑːlə ˈlʊmpʊr/"
+  },
+  "syllables": "Kua·la Lum·pur",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“Kuala” đọc /ˈkwɑːlə/ (“qua-lơ”), “Lumpur” nhấn âm đầu: LUM-pur.",
+   "Người nói tiếng Anh thường gọi tắt là “KL” /ˌkeɪ ˈel/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kuala Lumpur (thủ đô Malaysia)",
+    "definition": "Thủ đô và thành phố lớn nhất của Malaysia, nổi tiếng với tháp đôi Petronas.",
+    "examples": [
+     {
+      "en": "Kuala Lumpur is the capital of Malaysia.",
+      "vi": "Kuala Lumpur là thủ đô của Malaysia."
+     },
+     {
+      "en": "We took photos of the Petronas Towers in Kuala Lumpur.",
+      "vi": "Chúng tôi chụp ảnh tháp đôi Petronas ở Kuala Lumpur."
+     },
+     {
+      "en": "My flight to London stops in Kuala Lumpur.",
+      "vi": "Chuyến bay của tôi đi London dừng ở Kuala Lumpur."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Kuala Lumpur",
+    "vi": "ở Kuala Lumpur",
+    "example": "She studied business in Kuala Lumpur."
+   },
+   {
+    "en": "Kuala Lumpur International Airport",
+    "vi": "sân bay quốc tế Kuala Lumpur",
+    "example": "Kuala Lumpur International Airport is very busy."
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt rất phổ biến: KL. “Kuala Lumpur” nghĩa là “ngã ba sông bùn” trong tiếng Mã Lai.",
+   "Nhiều cơ quan chính phủ Malaysia đã chuyển sang Putrajaya, nhưng thủ đô chính thức vẫn là Kuala Lumpur."
+  ],
+  "confusables": [
+   {
+    "word": "Putrajaya",
+    "note": "trung tâm hành chính liên bang của Malaysia, gần Kuala Lumpur."
+   }
+  ],
+  "related": [
+   "Malaysia",
+   "Malaysian",
+   "Petronas Towers",
+   "capital"
+  ]
+ },
+ "kathmandu": {
+  "ipa": {
+   "uk": "/ˌkætmænˈduː/",
+   "us": "/ˌkɑːtmɑːnˈduː/"
+  },
+  "syllables": "Kath·man·du",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm cuối: kat-man-DU; “th” ở đây đọc /t/, không phải /θ/.",
+   "Giọng Mỹ dùng /ɑː/ (“kát-man”), giọng Anh dùng /æ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kathmandu (thủ đô Nepal)",
+    "definition": "Thủ đô của Nepal, nằm trong thung lũng giữa dãy Himalaya, có nhiều đền chùa cổ.",
+    "examples": [
+     {
+      "en": "Kathmandu is the capital of Nepal.",
+      "vi": "Kathmandu là thủ đô của Nepal."
+     },
+     {
+      "en": "Climbers fly into Kathmandu before going to Everest.",
+      "vi": "Người leo núi bay đến Kathmandu trước khi lên Everest."
+     },
+     {
+      "en": "Kathmandu has many old temples.",
+      "vi": "Kathmandu có nhiều ngôi đền cổ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Kathmandu",
+    "vi": "ở Kathmandu",
+    "example": "We bought trekking gear in Kathmandu."
+   },
+   {
+    "en": "Kathmandu Valley",
+    "vi": "thung lũng Kathmandu",
+    "example": "The Kathmandu Valley has several World Heritage Sites."
+   }
+  ],
+  "usage_notes": [
+   "Tên riêng không dùng mạo từ: in Kathmandu, nhưng “the Kathmandu Valley”."
+  ],
+  "related": [
+   "Nepal",
+   "Himalayas",
+   "Everest",
+   "capital"
+  ]
+ },
+ "kabul": {
+  "ipa": {
+   "uk": "/ˈkɑːbʊl/",
+   "us": "/ˈkɑːbəl/"
+  },
+  "syllables": "Ka·bul",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KA-bul, “a” đọc /ɑː/ dài.",
+   "Âm cuối /l/ cần cong lưỡi chạm lợi trên, không bỏ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kabul (thủ đô Afghanistan)",
+    "definition": "Thủ đô và thành phố lớn nhất của Afghanistan, nằm giữa vùng núi cao.",
+    "examples": [
+     {
+      "en": "Kabul is the capital of Afghanistan.",
+      "vi": "Kabul là thủ đô của Afghanistan."
+     },
+     {
+      "en": "Kabul is surrounded by high mountains.",
+      "vi": "Kabul được bao quanh bởi núi cao."
+     },
+     {
+      "en": "The Kabul River runs through the city.",
+      "vi": "Sông Kabul chảy qua thành phố."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Tên riêng không dùng mạo từ: in Kabul.",
+   "Trong tin tức, “Kabul” đôi khi dùng để chỉ chính quyền Afghanistan."
+  ],
+  "related": [
+   "Afghanistan",
+   "capital",
+   "Pakistan"
+  ]
+ },
+ "kuwait-city": {
+  "ipa": {
+   "uk": "/kʊˌweɪt ˈsɪti/",
+   "us": "/kʊˌweɪt ˈsɪti/"
+  },
+  "syllables": "Ku·wait Cit·y",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“Kuwait” nhấn âm hai: ku-WAIT, “wait” đọc như từ “wait” (chờ).",
+   "Không đọc “cu-oai” theo kiểu tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Thành phố Kuwait (thủ đô Kuwait)",
+    "definition": "Thủ đô của Kuwait, một thành phố cảng bên Vịnh Ba Tư.",
+    "examples": [
+     {
+      "en": "Kuwait City is the capital of Kuwait.",
+      "vi": "Thành phố Kuwait là thủ đô của Kuwait."
+     },
+     {
+      "en": "The Kuwait Towers are a symbol of Kuwait City.",
+      "vi": "Tháp Kuwait là biểu tượng của thành phố Kuwait."
+     },
+     {
+      "en": "Kuwait City is one of the hottest cities on Earth.",
+      "vi": "Thành phố Kuwait là một trong những nơi nóng nhất thế giới."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Thêm “City” để phân biệt thành phố với quốc gia Kuwait."
+  ],
+  "confusables": [
+   {
+    "word": "Kuwait",
+    "note": "tên quốc gia."
+   }
+  ],
+  "related": [
+   "Kuwait",
+   "capital",
+   "Gulf"
+  ]
+ },
+ "kyiv": {
+  "ipa": {
+   "uk": "/ˈkiːɪv/",
+   "us": "/ˈkiːɪv/"
+  },
+  "syllables": "Ky·iv",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc hai âm tiết: KEE-iv.",
+   "Cách đọc cũ “Kiev” là /ˈkiːɛf/; ngày nay tiếng Anh dùng phổ biến cách viết “Kyiv”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kyiv (thủ đô Ukraine)",
+    "definition": "Thủ đô và thành phố lớn nhất của Ukraine, nằm bên sông Dnipro.",
+    "examples": [
+     {
+      "en": "Kyiv is the capital of Ukraine.",
+      "vi": "Kyiv là thủ đô của Ukraine."
+     },
+     {
+      "en": "The Dnipro River flows through Kyiv.",
+      "vi": "Sông Dnipro chảy qua Kyiv."
+     },
+     {
+      "en": "Kyiv has many churches with golden domes.",
+      "vi": "Kyiv có nhiều nhà thờ mái vòm vàng."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "“Kyiv” là cách chuyển tự từ tiếng Ukraine; “Kiev” là cách viết cũ, bắt nguồn từ tiếng Nga, vẫn còn trong các cụm như “chicken Kiev”.",
+   "Tiếng Việt thường viết “Kyiv” hoặc “Kiev” (Ki-ép)."
+  ],
+  "confusables": [
+   {
+    "word": "Kiev",
+    "note": "cách viết cũ của cùng thành phố."
+   }
+  ],
+  "related": [
+   "Ukraine",
+   "Ukrainian",
+   "capital",
+   "Eastern Europe"
+  ]
+ },
+ "kingston": {
+  "ipa": {
+   "uk": "/ˈkɪŋstən/",
+   "us": "/ˈkɪŋstən/"
+  },
+  "syllables": "King·ston",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KING-ston; âm sau đọc nhẹ /stən/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kingston (thủ đô Jamaica)",
+    "definition": "Thủ đô và thành phố lớn nhất của Jamaica, nơi khai sinh nhạc reggae.",
+    "examples": [
+     {
+      "en": "Kingston is the capital of Jamaica.",
+      "vi": "Kingston là thủ đô của Jamaica."
+     },
+     {
+      "en": "Bob Marley lived and recorded music in Kingston.",
+      "vi": "Bob Marley từng sống và thu âm ở Kingston."
+     },
+     {
+      "en": "Kingston has one of the largest natural harbours in the world.",
+      "vi": "Kingston có một trong những cảng tự nhiên lớn nhất thế giới."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Có nhiều nơi tên Kingston (ở Anh, Canada, Mỹ); cần dựa vào ngữ cảnh."
+  ],
+  "confusables": [
+   {
+    "word": "Kingstown",
+    "note": "thủ đô Saint Vincent và Grenadines; khác một chữ."
+   }
+  ],
+  "related": [
+   "Jamaica",
+   "Jamaican",
+   "reggae",
+   "capital",
+   "Caribbean"
+  ]
+ },
+ "kingstown": {
+  "ipa": {
+   "uk": "/ˈkɪŋztaʊn/",
+   "us": "/ˈkɪŋztaʊn/"
+  },
+  "syllables": "Kings·town",
+  "level": "C2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: KINGS-town; “s” đọc /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kingstown (thủ đô Saint Vincent và Grenadines)",
+    "definition": "Thủ đô và cảng chính của Saint Vincent và Grenadines, trên đảo Saint Vincent.",
+    "examples": [
+     {
+      "en": "Kingstown is the capital of Saint Vincent and the Grenadines.",
+      "vi": "Kingstown là thủ đô của Saint Vincent và Grenadines."
+     },
+     {
+      "en": "Ferries leave Kingstown for the smaller islands.",
+      "vi": "Phà rời Kingstown đi các đảo nhỏ hơn."
+     },
+     {
+      "en": "Kingstown has an old botanical garden.",
+      "vi": "Kingstown có một vườn thực vật lâu đời."
+     }
+    ]
+   }
+  ],
+  "confusables": [
+   {
+    "word": "Kingston",
+    "note": "thủ đô Jamaica; khác một chữ “w”."
+   }
+  ],
+  "related": [
+   "Saint Vincent and the Grenadines",
+   "capital",
+   "Caribbean"
+  ]
+ },
+ "kinshasa": {
+  "ipa": {
+   "uk": "/kɪnˈʃɑːsə/",
+   "us": "/kɪnˈʃɑːsə/"
+  },
+  "syllables": "Kin·sha·sa",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: kin-SHA-sa; “sh” là /ʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kinshasa (thủ đô Cộng hòa Dân chủ Congo)",
+    "definition": "Thủ đô và thành phố lớn nhất của Cộng hòa Dân chủ Congo, nằm bên sông Congo.",
+    "examples": [
+     {
+      "en": "Kinshasa is the capital of the Democratic Republic of the Congo.",
+      "vi": "Kinshasa là thủ đô của Cộng hòa Dân chủ Congo."
+     },
+     {
+      "en": "Kinshasa is one of the largest cities in Africa.",
+      "vi": "Kinshasa là một trong những thành phố lớn nhất châu Phi."
+     },
+     {
+      "en": "Kinshasa and Brazzaville face each other across the river.",
+      "vi": "Kinshasa và Brazzaville nằm đối diện nhau qua sông."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Kinshasa và Brazzaville là hai thủ đô gần nhau nhất thế giới (trừ Rome và Vatican)."
+  ],
+  "confusables": [
+   {
+    "word": "Brazzaville",
+    "note": "thủ đô Cộng hòa Congo, ở bờ bên kia sông."
+   }
+  ],
+  "related": [
+   "Congo",
+   "Brazzaville",
+   "capital",
+   "Africa"
+  ]
+ },
+ "kigali": {
+  "ipa": {
+   "uk": "/kɪˈɡɑːli/",
+   "us": "/kɪˈɡɑːli/"
+  },
+  "syllables": "Ki·ga·li",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm giữa: ki-GAH-li; “g” đọc /ɡ/ như “gờ”.",
+   "Không đọc “ki-ga-lai”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kigali (thủ đô Rwanda)",
+    "definition": "Thủ đô và thành phố lớn nhất của Rwanda, trải dài trên nhiều ngọn đồi.",
+    "examples": [
+     {
+      "en": "Kigali is the capital of Rwanda.",
+      "vi": "Kigali là thủ đô của Rwanda."
+     },
+     {
+      "en": "Kigali is often praised for its clean streets.",
+      "vi": "Kigali thường được khen vì đường phố sạch sẽ."
+     },
+     {
+      "en": "The city of Kigali is spread over green hills.",
+      "vi": "Thành phố Kigali trải dài trên những ngọn đồi xanh."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Kigali",
+    "vi": "ở Kigali"
+   }
+  ],
+  "usage_notes": [
+   "Rwanda được gọi là “xứ sở nghìn đồi”, và Kigali cũng nằm trên nhiều đồi."
+  ],
+  "related": [
+   "Rwanda",
+   "capital",
+   "Africa",
+   "hill"
+  ]
+ },
+ "khartoum": {
+  "ipa": {
+   "uk": "/kɑːˈtuːm/",
+   "us": "/kɑːrˈtuːm/"
+  },
+  "syllables": "Khar·toum",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm sau: kah-TOOM; “kh” đọc như /k/.",
+   "“ou” đọc /uː/ dài; giọng Mỹ cong lưỡi ở “Khar-”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Khartoum (thủ đô Sudan)",
+    "definition": "Thủ đô của Sudan, nằm nơi sông Nile Xanh và sông Nile Trắng hợp lưu.",
+    "examples": [
+     {
+      "en": "Khartoum is the capital of Sudan.",
+      "vi": "Khartoum là thủ đô của Sudan."
+     },
+     {
+      "en": "The Blue Nile and White Nile meet at Khartoum.",
+      "vi": "Sông Nile Xanh và Nile Trắng gặp nhau ở Khartoum."
+     },
+     {
+      "en": "Summers in Khartoum are extremely hot.",
+      "vi": "Mùa hè ở Khartoum cực kỳ nóng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Khartoum",
+    "vi": "ở Khartoum"
+   }
+  ],
+  "usage_notes": [
+   "Chữ “kh” trong tên phiên âm từ tiếng Ả Rập; người nói tiếng Anh đọc đơn giản là /k/."
+  ],
+  "confusables": [
+   {
+    "word": "Juba",
+    "note": "thủ đô Nam Sudan."
+   }
+  ],
+  "related": [
+   "Sudan",
+   "Nile",
+   "capital",
+   "Africa"
+  ]
+ },
+ "kampala": {
+  "ipa": {
+   "uk": "/kæmˈpɑːlə/",
+   "us": "/kæmˈpɑːlə/"
+  },
+  "syllables": "Kam·pa·la",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm giữa: kam-PAH-lə.",
+   "Âm cuối /ə/ nhẹ, không đọc “la” rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Kampala (thủ đô Uganda)",
+    "definition": "Thủ đô và thành phố lớn nhất của Uganda, nằm gần hồ Victoria.",
+    "examples": [
+     {
+      "en": "Kampala is the capital of Uganda.",
+      "vi": "Kampala là thủ đô của Uganda."
+     },
+     {
+      "en": "Kampala is built on several hills near Lake Victoria.",
+      "vi": "Kampala được xây trên nhiều ngọn đồi gần hồ Victoria."
+     },
+     {
+      "en": "Motorbike taxis are everywhere in Kampala.",
+      "vi": "Xe ôm có ở khắp nơi tại Kampala."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Kampala",
+    "vi": "ở Kampala"
+   }
+  ],
+  "usage_notes": [
+   "Xe ôm ở Kampala được gọi là “boda boda”, rất giống xe ôm ở Việt Nam."
+  ],
+  "related": [
+   "Uganda",
+   "Lake Victoria",
+   "capital",
+   "Africa"
+  ]
+ },
+ "kiss-and-make-up": {
+  "ipa": {
+   "uk": "/ˌkɪs ən ˌmeɪk ˈʌp/",
+   "us": "/ˌkɪs ən ˌmeɪk ˈʌp/"
+  },
+  "syllables": "kiss and make up",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“and” rút gọn thành /ən/; “make up” nối âm /meɪˈkʌp/.",
+   "Trọng âm câu rơi vào “kiss” và “up”."
+  ],
+  "senses": [
+   {
+    "pos": "idiom",
+    "vi": "làm lành",
+    "definition": "Hòa giải, thôi giận nhau sau khi cãi vã (nhất là cặp đôi hoặc bạn thân).",
+    "examples": [
+     {
+      "en": "They argued in the morning but kissed and made up by lunch.",
+      "vi": "Sáng họ cãi nhau nhưng đến trưa đã làm lành."
+     },
+     {
+      "en": "Come on, you two. Kiss and make up!",
+      "vi": "Thôi nào hai đứa, làm lành đi!"
+     },
+     {
+      "en": "It's time to kiss and make up.",
+      "vi": "Đến lúc làm lành rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "kissed and made up"
+   },
+   {
+    "label": "V-ing",
+    "form": "kissing and making up"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "time to kiss and make up",
+    "vi": "đến lúc làm lành"
+   }
+  ],
+  "usage_notes": [
+   "Không nhất thiết có nụ hôn thật; dùng cả cho bạn bè, đồng nghiệp, thậm chí hai công ty.",
+   "“Make up” đứng một mình cũng có nghĩa làm lành: They made up."
+  ],
+  "confusables": [
+   {
+    "word": "make up",
+    "note": "làm lành; trang điểm; bịa chuyện."
+   },
+   {
+    "word": "make-up",
+    "note": "(danh từ) đồ trang điểm."
+   }
+  ],
+  "synonyms": [
+   "make up",
+   "reconcile"
+  ],
+  "antonyms": [
+   "have-an-argument",
+   "break-up"
+  ],
+  "related": [
+   "forgive",
+   "get-back-together",
+   "have-an-argument"
+  ]
  }
 }

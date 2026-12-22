@@ -120,5 +120,1416 @@
    "calm",
    "noise"
   ]
+ },
+ "question": {
+  "ipa": {
+   "uk": "/ˈkwestʃən/",
+   "us": "/ˈkwestʃən/"
+  },
+  "syllables": "ques·tion",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm đầu: KUÉT-chần. “qu” đọc /kw/.",
+   "“-tion” ở đây đọc /tʃən/ (chần), không phải /ʃən/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "câu hỏi",
+    "definition": "Câu nói hoặc viết để hỏi thông tin.",
+    "pattern": "ask/answer a question",
+    "examples": [
+     {
+      "en": "Can I ask you a question?",
+      "vi": "Tôi hỏi bạn một câu được không?"
+     },
+     {
+      "en": "Answer all the questions in English.",
+      "vi": "Trả lời tất cả các câu hỏi bằng tiếng Anh."
+     },
+     {
+      "en": "That's a good question.",
+      "vi": "Câu hỏi hay đấy."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vấn đề",
+    "definition": "Việc cần bàn hoặc giải quyết.",
+    "pattern": "a question of + N",
+    "examples": [
+     {
+      "en": "It's a question of money.",
+      "vi": "Đây là vấn đề tiền bạc."
+     },
+     {
+      "en": "The question is: who will pay?",
+      "vi": "Vấn đề là: ai sẽ trả tiền?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự nghi ngờ",
+    "definition": "Sự không chắc chắn về điều gì.",
+    "pattern": "no question · in question",
+    "examples": [
+     {
+      "en": "There's no question that she's the best.",
+      "vi": "Chắc chắn cô ấy là người giỏi nhất."
+     },
+     {
+      "en": "His honesty is in question.",
+      "vi": "Sự trung thực của anh ta đang bị nghi ngờ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "hỏi, chất vấn; nghi ngờ",
+    "definition": "Hỏi ai nhiều câu (thường là cảnh sát); hoặc nghi ngờ điều gì.",
+    "examples": [
+     {
+      "en": "The police questioned the driver.",
+      "vi": "Cảnh sát thẩm vấn người lái xe."
+     },
+     {
+      "en": "I never questioned her story.",
+      "vi": "Tôi chưa bao giờ nghi ngờ câu chuyện của cô ấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "questions"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "questioned"
+   },
+   {
+    "label": "Danh từ",
+    "form": "questionnaire (bảng câu hỏi)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ask a question",
+    "vi": "đặt câu hỏi"
+   },
+   {
+    "en": "answer a question",
+    "vi": "trả lời câu hỏi"
+   },
+   {
+    "en": "a good question",
+    "vi": "câu hỏi hay"
+   },
+   {
+    "en": "out of the question",
+    "vi": "không thể được",
+    "example": "Going out tonight is out of the question."
+   },
+   {
+    "en": "question mark",
+    "vi": "dấu chấm hỏi"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “ask a question”, không nói “make a question”.",
+   "“Out of the question” = hoàn toàn không thể; “without question” = chắc chắn."
+  ],
+  "confusables": [
+   {
+    "word": "answer",
+    "note": "câu trả lời."
+   },
+   {
+    "word": "quest",
+    "note": "cuộc tìm kiếm."
+   }
+  ],
+  "antonyms": [
+   "answer"
+  ],
+  "related": [
+   "answer",
+   "ask",
+   "quiz",
+   "query"
+  ]
+ },
+ "queue": {
+  "ipa": {
+   "uk": "/kjuː/",
+   "us": "/kjuː/"
+  },
+  "syllables": "queue",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc giống hệt chữ cái “Q” /kjuː/; bốn chữ cuối “ueue” không phát âm riêng.",
+   "Người Mỹ ít dùng từ này, thay bằng “line”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hàng người xếp hàng",
+    "definition": "Một hàng người hoặc xe chờ đến lượt.",
+    "examples": [
+     {
+      "en": "There was a long queue at the ticket office.",
+      "vi": "Có một hàng dài ở quầy vé."
+     },
+     {
+      "en": "Please wait in the queue.",
+      "vi": "Vui lòng xếp hàng chờ."
+     },
+     {
+      "en": "Don't jump the queue!",
+      "vi": "Đừng chen ngang!"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "xếp hàng",
+    "definition": "Đứng thành hàng chờ đến lượt.",
+    "pattern": "queue (up) for + N",
+    "examples": [
+     {
+      "en": "We queued for an hour to buy concert tickets.",
+      "vi": "Chúng tôi xếp hàng một tiếng để mua vé hòa nhạc."
+     },
+     {
+      "en": "People queued outside the bakery.",
+      "vi": "Mọi người xếp hàng trước tiệm bánh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hàng đợi (máy tính)",
+    "definition": "Danh sách việc chờ được xử lý.",
+    "examples": [
+     {
+      "en": "Your file is in the print queue.",
+      "vi": "Tệp của bạn đang trong hàng đợi in."
+     },
+     {
+      "en": "Add the song to your queue.",
+      "vi": "Thêm bài hát vào danh sách chờ phát."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "queues"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "queued"
+   },
+   {
+    "label": "V-ing",
+    "form": "queuing / queueing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "long queue",
+    "vi": "hàng dài"
+   },
+   {
+    "en": "jump the queue",
+    "vi": "chen hàng",
+    "example": "He tried to jump the queue."
+   },
+   {
+    "en": "join the queue",
+    "vi": "vào xếp hàng"
+   },
+   {
+    "en": "queue up",
+    "vi": "xếp hàng",
+    "example": "Fans queued up all night."
+   }
+  ],
+  "usage_notes": [
+   "Đây là từ Anh – Anh; người Mỹ nói “line” và “stand in line”.",
+   "V-ing có hai cách viết đều đúng: queuing và queueing."
+  ],
+  "confusables": [
+   {
+    "word": "cue",
+    "note": "tín hiệu, gợi ý; đọc giống hệt “queue”."
+   },
+   {
+    "word": "line",
+    "note": "hàng (cách nói Mỹ)."
+   }
+  ],
+  "synonyms": [
+   "line"
+  ],
+  "related": [
+   "wait",
+   "turn",
+   "ticket"
+  ]
+ },
+ "quality": {
+  "ipa": {
+   "uk": "/ˈkwɒləti/",
+   "us": "/ˈkwɑːləti/"
+  },
+  "syllables": "qual·i·ty",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“qu” đọc /kw/, môi tròn: KWOL-ə-ti. Không đọc “qua-li-ty” từng chữ.",
+   "Giọng Mỹ /t/ giữa thường thành âm “đ” nhẹ: KWAH-lə-di."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chất lượng",
+    "definition": "Mức độ tốt hay xấu của một thứ.",
+    "pattern": "the quality of + N",
+    "examples": [
+     {
+      "en": "The quality of this rice is very good.",
+      "vi": "Gạo này chất lượng rất tốt."
+     },
+     {
+      "en": "Air quality in Hanoi is poor today.",
+      "vi": "Hôm nay chất lượng không khí ở Hà Nội kém."
+     },
+     {
+      "en": "They sell high-quality products.",
+      "vi": "Họ bán sản phẩm chất lượng cao."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phẩm chất, đặc tính",
+    "definition": "Một nét tốt trong tính cách hoặc đặc điểm của ai, cái gì.",
+    "examples": [
+     {
+      "en": "Patience is an important quality for teachers.",
+      "vi": "Kiên nhẫn là phẩm chất quan trọng của giáo viên."
+     },
+     {
+      "en": "She has many good qualities.",
+      "vi": "Cô ấy có nhiều đức tính tốt."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chất lượng cao",
+    "definition": "Tốt, cao cấp (đứng trước danh từ).",
+    "examples": [
+     {
+      "en": "This is a quality hotel.",
+      "vi": "Đây là một khách sạn chất lượng."
+     },
+     {
+      "en": "We only use quality ingredients.",
+      "vi": "Chúng tôi chỉ dùng nguyên liệu tốt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "qualities"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "high quality",
+    "vi": "chất lượng cao"
+   },
+   {
+    "en": "poor quality",
+    "vi": "chất lượng kém"
+   },
+   {
+    "en": "quality of life",
+    "vi": "chất lượng cuộc sống",
+    "example": "Exercise improves your quality of life."
+   },
+   {
+    "en": "air quality",
+    "vi": "chất lượng không khí"
+   },
+   {
+    "en": "quality control",
+    "vi": "kiểm soát chất lượng"
+   }
+  ],
+  "usage_notes": [
+   "Khi đứng trước danh từ dùng dấu gạch: high-quality products.",
+   "Nghĩa “phẩm chất” đếm được (qualities); nghĩa “chất lượng” thường không đếm được."
+  ],
+  "confusables": [
+   {
+    "word": "quantity",
+    "note": "số lượng; dễ nhầm vì chính tả gần giống."
+   }
+  ],
+  "synonyms": [
+   "standard",
+   "grade"
+  ],
+  "related": [
+   "quantity",
+   "product",
+   "standard",
+   "value"
+  ]
+ },
+ "quarter": {
+  "ipa": {
+   "uk": "/ˈkwɔːtə/",
+   "us": "/ˈkwɔːrtər/"
+  },
+  "syllables": "quar·ter",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /kw/: môi tròn ngay từ đầu, đọc liền “kw”, không tách thành “cu-o”.",
+   "Trọng âm ở âm tiết đầu: QUAR-ter. Giọng Mỹ âm /t/ giữa thường nhẹ như /d/ và có âm /r/ rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "một phần tư",
+    "definition": "Một trong bốn phần bằng nhau của một thứ gì đó.",
+    "pattern": "a quarter of + N",
+    "examples": [
+     {
+      "en": "Cut the cake into quarters.",
+      "vi": "Cắt cái bánh thành bốn phần bằng nhau."
+     },
+     {
+      "en": "A quarter of my class lives near the school.",
+      "vi": "Một phần tư lớp tôi sống gần trường."
+     },
+     {
+      "en": "I drank three quarters of the bottle.",
+      "vi": "Tôi uống ba phần tư chai nước."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mười lăm phút",
+    "definition": "Khoảng thời gian 15 phút, dùng khi nói giờ.",
+    "pattern": "a quarter past/to + giờ",
+    "examples": [
+     {
+      "en": "It's a quarter past seven.",
+      "vi": "Bây giờ là bảy giờ mười lăm."
+     },
+     {
+      "en": "The bus leaves at a quarter to six.",
+      "vi": "Xe buýt chạy lúc sáu giờ kém mười lăm."
+     },
+     {
+      "en": "I waited for a quarter of an hour.",
+      "vi": "Tôi đã đợi mười lăm phút."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quý (ba tháng)",
+    "definition": "Một khoảng ba tháng trong năm, thường dùng trong kinh doanh.",
+    "examples": [
+     {
+      "en": "Sales went up in the first quarter.",
+      "vi": "Doanh số tăng trong quý một."
+     },
+     {
+      "en": "We pay this bill every quarter.",
+      "vi": "Chúng tôi đóng hóa đơn này mỗi quý."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khu phố",
+    "definition": "Một khu vực trong thành phố; ở Việt Nam dùng để dịch “khu phố” trong địa chỉ.",
+    "examples": [
+     {
+      "en": "The Old Quarter in Hanoi is always busy.",
+      "vi": "Phố cổ Hà Nội lúc nào cũng nhộn nhịp."
+     },
+     {
+      "en": "They live in the French quarter of the city.",
+      "vi": "Họ sống ở khu phố Pháp của thành phố."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đồng 25 xu (Mỹ, Canada)",
+    "definition": "Đồng xu trị giá 25 cent.",
+    "examples": [
+     {
+      "en": "I need a quarter for the machine.",
+      "vi": "Tôi cần một đồng 25 xu cho cái máy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quarters",
+    "ipa": "/ˈkwɔːtəz/"
+   },
+   {
+    "label": "Tính từ/Trạng từ",
+    "form": "quarterly",
+    "ipa": "/ˈkwɔːtəli/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a quarter past",
+    "vi": "… giờ mười lăm",
+    "example": "It's a quarter past nine."
+   },
+   {
+    "en": "a quarter to",
+    "vi": "… giờ kém mười lăm",
+    "example": "Come at a quarter to eight."
+   },
+   {
+    "en": "three quarters",
+    "vi": "ba phần tư",
+    "example": "Three quarters of the students passed."
+   },
+   {
+    "en": "first quarter",
+    "vi": "quý một",
+    "example": "The report covers the first quarter."
+   },
+   {
+    "en": "the Old Quarter",
+    "vi": "phố cổ",
+    "example": "Our hotel is in the Old Quarter."
+   }
+  ],
+  "usage_notes": [
+   "Khi nói giờ, thường có “a”: a quarter past six. Tiếng Anh Mỹ còn nói “a quarter after six”.",
+   "Câu thường ngày hay nói “a quarter of an hour” hoặc “fifteen minutes” hơn là “a quarter hour”."
+  ],
+  "confusables": [
+   {
+    "word": "half",
+    "note": "một nửa; half past = … giờ rưỡi."
+   },
+   {
+    "word": "quart",
+    "note": "đơn vị đo chất lỏng, khác nghĩa hoàn toàn."
+   }
+  ],
+  "synonyms": [
+   "fourth"
+  ],
+  "related": [
+   "half",
+   "third",
+   "hour",
+   "minute"
+  ]
+ },
+ "quarter-final": {
+  "ipa": {
+   "uk": "/ˌkwɔːtəˈfaɪnl/",
+   "us": "/ˌkwɔːrtɚˈfaɪnl/"
+  },
+  "syllables": "quar·ter-fi·nal",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“quarter” đọc /ˈkwɔːtə/: “qu” là /kw/, giọng Mỹ đọc /t/ mềm gần /d/.",
+   "Trọng âm chính ở “fi”: quar-ter-FAI-nl."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tứ kết",
+    "definition": "Vòng đấu có tám đội, đội thắng vào bán kết.",
+    "examples": [
+     {
+      "en": "Vietnam reached the quarter-finals of the Asian Cup.",
+      "vi": "Việt Nam vào tứ kết Asian Cup."
+     },
+     {
+      "en": "They lost in the quarter-final to Japan.",
+      "vi": "Họ thua Nhật Bản ở tứ kết."
+     },
+     {
+      "en": "The quarter-final starts at 9 p.m.",
+      "vi": "Trận tứ kết bắt đầu lúc 9 giờ tối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quarter-finals"
+   },
+   {
+    "label": "Danh từ (đội vào tứ kết)",
+    "form": "quarter-finalist"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "reach the quarter-finals",
+    "vi": "vào tứ kết"
+   },
+   {
+    "en": "quarter-final draw",
+    "vi": "lễ bốc thăm tứ kết"
+   },
+   {
+    "en": "knocked out in the quarter-finals",
+    "vi": "bị loại ở tứ kết"
+   }
+  ],
+  "usage_notes": [
+   "Dùng số nhiều “the quarter-finals” để nói cả vòng; số ít cho một trận.",
+   "Mỹ thường viết “quarterfinal”."
+  ],
+  "related": [
+   "semi-final",
+   "final",
+   "knockout"
+  ]
+ },
+ "quail": {
+  "ipa": {
+   "uk": "/kweɪl/",
+   "us": "/kweɪl/"
+  },
+  "syllables": "quail",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"qu\" đọc /kw/: KUÂY-l; nguyên âm đôi /eɪ/ như \"ây\".",
+   "Âm /l/ cuối là L tối, đừng bỏ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chim cút",
+    "definition": "Loài chim nhỏ, tròn, sống trên mặt đất; trứng và thịt thường được ăn.",
+    "examples": [
+     {
+      "en": "Quail eggs are a popular street snack in Vietnam.",
+      "vi": "Trứng cút là món ăn vặt đường phố phổ biến ở Việt Nam."
+     },
+     {
+      "en": "We ordered fried quail with salt and pepper.",
+      "vi": "Chúng tôi gọi chim cút chiên muối tiêu."
+     },
+     {
+      "en": "Quails run fast through the long grass.",
+      "vi": "Chim cút chạy nhanh qua đám cỏ cao."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "run sợ, chùn bước",
+    "definition": "Cảm thấy sợ hãi hoặc mất can đảm (trang trọng, văn viết).",
+    "examples": [
+     {
+      "en": "She quailed at the thought of the exam.",
+      "vi": "Cô ấy chùn bước khi nghĩ đến kỳ thi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quail / quails",
+    "ipa": "/kweɪlz/"
+   },
+   {
+    "label": "Quá khứ (động từ)",
+    "form": "quailed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "quail eggs",
+    "vi": "trứng cút",
+    "example": "Mum boils quail eggs for my lunch box."
+   },
+   {
+    "en": "roast quail",
+    "vi": "chim cút quay",
+    "example": "Roast quail is a common beer snack."
+   },
+   {
+    "en": "quail farm",
+    "vi": "trại nuôi chim cút",
+    "example": "My uncle runs a quail farm."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều có thể giữ nguyên \"quail\" (thường khi nói về món ăn) hoặc \"quails\".",
+   "Nghĩa động từ \"run sợ\" ít gặp, chủ yếu trong văn viết."
+  ],
+  "related": [
+   "pheasant",
+   "egg",
+   "bird",
+   "chicken"
+  ]
+ },
+ "qr-code": {
+  "ipa": {
+   "uk": "/ˌkjuː ˈɑː kəʊd/",
+   "us": "/ˌkjuː ˈɑːr koʊd/"
+  },
+  "syllables": "QR code",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ: KIU-AA, không đọc “quy-rờ”.",
+   "“Code” có /əʊ/: KÂUD."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mã QR",
+    "definition": "Mã vạch hình vuông, quét bằng điện thoại để mở link, thanh toán…",
+    "pattern": "scan a QR code",
+    "examples": [
+     {
+      "en": "Scan the QR code to pay.",
+      "vi": "Quét mã QR để thanh toán."
+     },
+     {
+      "en": "Every street food stall in Hanoi now has a QR code.",
+      "vi": "Giờ quầy hàng rong nào ở Hà Nội cũng có mã QR."
+     },
+     {
+      "en": "Scan this QR code to see the menu.",
+      "vi": "Quét mã QR này để xem thực đơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "QR codes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "scan a QR code",
+    "vi": "quét mã QR"
+   },
+   {
+    "en": "QR code payment",
+    "vi": "thanh toán bằng mã QR"
+   },
+   {
+    "en": "generate a QR code",
+    "vi": "tạo mã QR"
+   }
+  ],
+  "usage_notes": [
+   "“QR” là viết tắt của “quick response” (phản hồi nhanh). Động từ đi kèm là “scan”."
+  ],
+  "related": [
+   "barcode",
+   "scan",
+   "smartphone",
+   "link"
+  ]
+ },
+ "queue-number": {
+  "ipa": {
+   "uk": "/ˈkjuː ˌnʌmbə/",
+   "us": "/ˈkjuː ˌnʌmbər/"
+  },
+  "syllables": "queue num·ber",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Queue đọc /kjuː/ giống chữ cái Q; bốn chữ cuối \"ueue\" đều không đọc riêng.",
+   "Number: NUM-ber, âm /ʌ/ như \"ă\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số thứ tự",
+    "definition": "Phiếu có số để chờ đến lượt ở ngân hàng, bệnh viện, cơ quan.",
+    "examples": [
+     {
+      "en": "Take a queue number and wait to be called.",
+      "vi": "Lấy số thứ tự rồi đợi gọi tên."
+     },
+     {
+      "en": "My queue number is 125.",
+      "vi": "Số thứ tự của tôi là 125."
+     },
+     {
+      "en": "The screen shows the next queue number.",
+      "vi": "Màn hình hiện số thứ tự tiếp theo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "queue numbers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take a number",
+    "vi": "lấy số",
+    "example": "Please take a number."
+   },
+   {
+    "en": "ticket machine",
+    "vi": "máy lấy số",
+    "example": "Get a ticket from the ticket machine."
+   },
+   {
+    "en": "wait your turn",
+    "vi": "chờ đến lượt",
+    "example": "Please wait your turn."
+   },
+   {
+    "en": "join the queue",
+    "vi": "xếp hàng",
+    "example": "We joined the queue at 7 a.m."
+   }
+  ],
+  "usage_notes": [
+   "\"Queue\" là từ Anh (hàng người chờ); người Mỹ nói \"line\". Ở Mỹ thường nói \"ticket number\" hoặc chỉ \"number\"."
+  ],
+  "confusables": [
+   {
+    "word": "cue",
+    "note": "tín hiệu, ám hiệu; đọc giống queue."
+   }
+  ],
+  "synonyms": [
+   "ticket number"
+  ],
+  "related": [
+   "queue",
+   "counter",
+   "wait",
+   "bank"
+  ]
+ },
+ "quay": {
+  "ipa": {
+   "uk": "/kiː/",
+   "us": "/kiː/"
+  },
+  "syllables": "quay",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc /kiː/, giống hệt \"key\" (chìa khóa). Không đọc \"quây\" hay \"kway\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bến cảng, kè bến",
+    "definition": "Bờ đá hoặc bê tông dọc mặt nước, nơi tàu thuyền neo đậu để lên xuống hàng, khách.",
+    "pattern": "on/at the quay",
+    "examples": [
+     {
+      "en": "The boats are tied up at the quay.",
+      "vi": "Thuyền được buộc ở bến."
+     },
+     {
+      "en": "We waited on the quay for the ferry.",
+      "vi": "Chúng tôi đợi phà ở bến."
+     },
+     {
+      "en": "Fishermen sell fish right on the quay.",
+      "vi": "Ngư dân bán cá ngay trên bến."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quays"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the quay",
+    "vi": "trên bến"
+   },
+   {
+    "en": "quayside",
+    "vi": "khu ven bến cảng",
+    "example": "We had dinner at a quayside restaurant."
+   }
+  ],
+  "usage_notes": [
+   "Từ khá trang trọng; hằng ngày người ta hay dùng \"harbour\", \"pier\", \"dock\"."
+  ],
+  "confusables": [
+   {
+    "word": "key",
+    "note": "chìa khóa, đọc giống hệt \"quay\"."
+   },
+   {
+    "word": "pier",
+    "note": "cầu tàu nhô ra biển."
+   }
+  ],
+  "synonyms": [
+   "wharf",
+   "dock",
+   "pier"
+  ],
+  "related": [
+   "harbour",
+   "port",
+   "boat",
+   "ferry"
+  ]
+ },
+ "quarterly-report": {
+  "ipa": {
+   "uk": "/ˈkwɔːtəli rɪˈpɔːt/",
+   "us": "/ˈkwɔːrtərli rɪˈpɔːrt/"
+  },
+  "syllables": "quar·ter·ly re·port",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“quarterly” nhấn âm đầu: KWO-tə-li; “qu” đọc /kw/.",
+   "“report” nhấn âm hai: ri-PORT."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "báo cáo quý",
+    "definition": "Báo cáo về kết quả kinh doanh hoặc tài chính trong một quý (ba tháng).",
+    "pattern": "publish/prepare a quarterly report",
+    "examples": [
+     {
+      "en": "The quarterly report shows a rise in profit.",
+      "vi": "Báo cáo quý cho thấy lợi nhuận tăng."
+     },
+     {
+      "en": "I'm writing the quarterly report for the boss.",
+      "vi": "Tôi đang viết báo cáo quý cho sếp."
+     },
+     {
+      "en": "Listed companies must publish quarterly reports.",
+      "vi": "Các công ty niêm yết phải công bố báo cáo quý."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quarterly reports"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "publish a quarterly report",
+    "vi": "công bố báo cáo quý"
+   },
+   {
+    "en": "prepare a quarterly report",
+    "vi": "lập báo cáo quý",
+    "example": "Accounting is preparing the quarterly report."
+   },
+   {
+    "en": "quarterly financial report",
+    "vi": "báo cáo tài chính quý"
+   }
+  ],
+  "usage_notes": [
+   "“Quarter” là một quý (3 tháng); quý 1 là “the first quarter”, viết tắt Q1.",
+   "“quarterly” vừa là tính từ (hằng quý) vừa là trạng từ: “We report quarterly.”"
+  ],
+  "confusables": [
+   {
+    "word": "annual report",
+    "note": "báo cáo thường niên, cả năm."
+   }
+  ],
+  "related": [
+   "financial statement",
+   "fiscal year",
+   "audit report"
+  ]
+ },
+ "quality-control": {
+  "ipa": {
+   "uk": "/ˈkwɒləti kənˌtrəʊl/",
+   "us": "/ˈkwɑːləti kənˌtroʊl/"
+  },
+  "syllables": "qual·i·ty con·trol",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“quality” đọc /ˈkwɒləti/, chữ “qu” là /kw/; không đọc “qua-li-ty”.",
+   "“control” nhấn âm hai: kən-TROL."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kiểm soát chất lượng",
+    "definition": "Việc kiểm tra sản phẩm để bảo đảm đạt tiêu chuẩn trước khi bán.",
+    "examples": [
+     {
+      "en": "Every product goes through quality control.",
+      "vi": "Mọi sản phẩm đều qua khâu kiểm soát chất lượng."
+     },
+     {
+      "en": "She works in quality control at a shoe factory.",
+      "vi": "Cô ấy làm bộ phận kiểm soát chất lượng ở nhà máy giày."
+     },
+     {
+      "en": "Poor quality control led to many complaints.",
+      "vi": "Kiểm soát chất lượng kém dẫn đến nhiều khiếu nại."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "quality control department",
+    "vi": "phòng kiểm soát chất lượng (QC)"
+   },
+   {
+    "en": "strict quality control",
+    "vi": "kiểm soát chất lượng nghiêm ngặt"
+   },
+   {
+    "en": "pass quality control",
+    "vi": "đạt kiểm tra chất lượng",
+    "example": "These shirts didn't pass quality control."
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt “QC” rất phổ biến trong nhà máy ở Việt Nam; “QA” (quality assurance) là đảm bảo chất lượng, rộng hơn.",
+   "Danh từ không đếm được."
+  ],
+  "confusables": [
+   {
+    "word": "quality assurance",
+    "note": "đảm bảo chất lượng: quy trình phòng lỗi từ đầu."
+   }
+  ],
+  "related": [
+   "inspection",
+   "defect",
+   "standard",
+   "finished product"
+  ]
+ },
+ "query": {
+  "ipa": {
+   "uk": "/ˈkwɪəri/",
+   "us": "/ˈkwɪri/"
+  },
+  "syllables": "que·ry",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /ˈkwɪəri/ (Anh) hay /ˈkwɪri/ (Mỹ): “qu” là /kw/.",
+   "Trọng âm âm đầu: KWEER-i."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "câu hỏi, thắc mắc",
+    "definition": "Câu hỏi để xin thông tin, nhất là gửi đến công ty hoặc cơ quan.",
+    "examples": [
+     {
+      "en": "If you have any queries, please email us.",
+      "vi": "Nếu có thắc mắc, vui lòng gửi email cho chúng tôi."
+     },
+     {
+      "en": "The receptionist answered all our queries.",
+      "vi": "Lễ tân trả lời mọi thắc mắc của chúng tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "truy vấn (cơ sở dữ liệu)",
+    "definition": "Lệnh yêu cầu lấy hoặc xử lý dữ liệu từ cơ sở dữ liệu.",
+    "examples": [
+     {
+      "en": "This query is too slow.",
+      "vi": "Câu truy vấn này chạy quá chậm."
+     },
+     {
+      "en": "Write a SQL query to find all users in Hanoi.",
+      "vi": "Viết câu truy vấn SQL tìm mọi người dùng ở Hà Nội."
+     },
+     {
+      "en": "The search query was empty.",
+      "vi": "Từ khóa tìm kiếm bị trống."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "hỏi lại, thắc mắc; truy vấn",
+    "definition": "Hỏi để kiểm tra vì nghi ngờ; hoặc lấy dữ liệu từ hệ thống.",
+    "examples": [
+     {
+      "en": "She queried the bill at the restaurant.",
+      "vi": "Cô ấy thắc mắc về hóa đơn ở nhà hàng."
+     },
+     {
+      "en": "The app queries the database every second.",
+      "vi": "Ứng dụng truy vấn cơ sở dữ liệu mỗi giây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "queries"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "queried"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "answer a query",
+    "vi": "trả lời thắc mắc"
+   },
+   {
+    "en": "SQL query",
+    "vi": "câu truy vấn SQL"
+   },
+   {
+    "en": "run a query",
+    "vi": "chạy truy vấn"
+   },
+   {
+    "en": "search query",
+    "vi": "từ khóa tìm kiếm"
+   },
+   {
+    "en": "customer queries",
+    "vi": "thắc mắc của khách hàng"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “thắc mắc” trang trọng hơn “question”, thường gặp trong email dịch vụ khách hàng."
+  ],
+  "confusables": [
+   {
+    "word": "inquiry",
+    "note": "yêu cầu thông tin, cuộc điều tra (trang trọng)."
+   }
+  ],
+  "synonyms": [
+   "question",
+   "inquiry",
+   "request"
+  ],
+  "antonyms": [
+   "answer"
+  ],
+  "related": [
+   "database",
+   "SQL",
+   "API",
+   "search"
+  ]
+ },
+ "qualifications": {
+  "ipa": {
+   "uk": "/ˌkwɒlɪfɪˈkeɪʃnz/",
+   "us": "/ˌkwɑːlɪfɪˈkeɪʃnz/"
+  },
+  "syllables": "qual·i·fi·ca·tions",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm thứ tư: quo-li-phi-KÂY-shầnz.",
+   "“qu” đọc /kw/: môi tròn ngay sau /k/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bằng cấp, trình độ chuyên môn",
+    "definition": "Bằng cấp, chứng chỉ có được sau khi học hoặc thi.",
+    "examples": [
+     {
+      "en": "What qualifications do you have?",
+      "vi": "Bạn có những bằng cấp gì?"
+     },
+     {
+      "en": "She has a teaching qualification.",
+      "vi": "Cô ấy có chứng chỉ sư phạm."
+     },
+     {
+      "en": "You need IT qualifications for this job.",
+      "vi": "Công việc này cần bằng cấp về IT."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phẩm chất, kỹ năng cần có",
+    "definition": "Kỹ năng, kinh nghiệm khiến ai phù hợp cho một việc.",
+    "examples": [
+     {
+      "en": "Patience is an important qualification for a nurse.",
+      "vi": "Kiên nhẫn là phẩm chất quan trọng của y tá."
+     },
+     {
+      "en": "He has all the qualifications for the role.",
+      "vi": "Anh ấy có đủ điều kiện cho vị trí này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "qualification"
+   },
+   {
+    "label": "Động từ",
+    "form": "qualify"
+   },
+   {
+    "label": "Tính từ",
+    "form": "qualified"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "academic qualifications",
+    "vi": "bằng cấp học thuật"
+   },
+   {
+    "en": "professional qualifications",
+    "vi": "chứng chỉ nghề nghiệp"
+   },
+   {
+    "en": "gain a qualification",
+    "vi": "đạt chứng chỉ"
+   },
+   {
+    "en": "minimum qualifications",
+    "vi": "yêu cầu tối thiểu"
+   }
+  ],
+  "usage_notes": [
+   "Trong CV thường để tiêu đề “Qualifications” ở số nhiều.",
+   "Tính từ “qualified” nghĩa là có đủ bằng cấp/điều kiện: a qualified teacher."
+  ],
+  "confusables": [
+   {
+    "word": "qualities",
+    "note": "phẩm chất tính cách, không phải bằng cấp."
+   }
+  ],
+  "synonyms": [
+   "credentials",
+   "certificates"
+  ],
+  "related": [
+   "degree",
+   "certificate",
+   "work experience",
+   "resume"
+  ]
+ },
+ "qatar": {
+  "ipa": {
+   "uk": "/ˈkʌtɑː/",
+   "us": "/ˈkɑːtɑːr/"
+  },
+  "syllables": "Qa·tar",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Người Anh, Mỹ hay đọc /ˈkʌtɑː/ (“cắt-ta”) hoặc /kəˈtɑː/; không đọc “qua-ta”.",
+   "Chữ “q” đọc /k/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Qatar",
+    "definition": "Quốc gia nhỏ giàu khí đốt ở vùng Vịnh, thủ đô là Doha.",
+    "examples": [
+     {
+      "en": "Qatar hosted the 2022 World Cup.",
+      "vi": "Qatar đăng cai World Cup 2022."
+     },
+     {
+      "en": "Doha is the capital of Qatar.",
+      "vi": "Doha là thủ đô của Qatar."
+     },
+     {
+      "en": "Qatar is one of the richest countries in the world.",
+      "vi": "Qatar là một trong những nước giàu nhất thế giới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Qatari"
+   }
+  ],
+  "usage_notes": [
+   "Người Qatar là “Qatari”.",
+   "Nhiều cách đọc khác nhau đều được chấp nhận; nghe theo người nói."
+  ],
+  "related": [
+   "Doha",
+   "Qatari",
+   "Saudi Arabia",
+   "Bahrain",
+   "Middle East"
+  ]
+ },
+ "quito": {
+  "ipa": {
+   "uk": "/ˈkiːtəʊ/",
+   "us": "/ˈkiːtoʊ/"
+  },
+  "syllables": "Qui·to",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“Qu” đọc /k/: KEE-to; không đọc /kw/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Quito (thủ đô Ecuador)",
+    "definition": "Thủ đô của Ecuador, một trong những thủ đô cao nhất thế giới, nằm gần đường xích đạo.",
+    "examples": [
+     {
+      "en": "Quito is the capital of Ecuador.",
+      "vi": "Quito là thủ đô của Ecuador."
+     },
+     {
+      "en": "Quito is very close to the equator.",
+      "vi": "Quito nằm rất gần đường xích đạo."
+     },
+     {
+      "en": "The old town of Quito is a World Heritage Site.",
+      "vi": "Phố cổ Quito là Di sản Thế giới."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "Ecuador",
+   "equator",
+   "capital",
+   "South America"
+  ]
+ },
+ "questionnaire": {
+  "ipa": {
+   "uk": "/ˌkwestʃəˈneə/",
+   "us": "/ˌkwestʃəˈner/"
+  },
+  "syllables": "ques·tion·naire",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm cuối: ques-tion-NAIRE; âm cuối /eə/ (Anh) hay /er/ (Mỹ).",
+   "Đầu từ /kw/ như “qu”, giữa từ /tʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phiếu khảo sát, phiếu hỏi",
+    "definition": "Tờ giấy hoặc biểu mẫu gồm nhiều câu hỏi để thu thập thông tin.",
+    "examples": [
+     {
+      "en": "Please fill in this questionnaire.",
+      "vi": "Vui lòng điền phiếu khảo sát này."
+     },
+     {
+      "en": "We gave a questionnaire to every pupil.",
+      "vi": "Chúng tôi phát phiếu hỏi cho từng học sinh."
+     },
+     {
+      "en": "The questionnaire has ten questions.",
+      "vi": "Phiếu khảo sát có mười câu hỏi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "questionnaires"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fill in / fill out a questionnaire",
+    "vi": "điền phiếu khảo sát"
+   },
+   {
+    "en": "complete a questionnaire",
+    "vi": "hoàn thành phiếu khảo sát"
+   },
+   {
+    "en": "design a questionnaire",
+    "vi": "thiết kế phiếu hỏi"
+   },
+   {
+    "en": "online questionnaire",
+    "vi": "phiếu khảo sát trực tuyến"
+   }
+  ],
+  "usage_notes": [
+   "Chính tả hay sai: có hai chữ “n” (questio-nn-aire).",
+   "“Fill in” phổ biến ở Anh, “fill out” ở Mỹ."
+  ],
+  "confusables": [
+   {
+    "word": "survey",
+    "note": "cuộc khảo sát (hoạt động); questionnaire là công cụ."
+   }
+  ],
+  "synonyms": [
+   "survey",
+   "form"
+  ],
+  "related": [
+   "survey",
+   "collect-data",
+   "question"
+  ]
  }
 }

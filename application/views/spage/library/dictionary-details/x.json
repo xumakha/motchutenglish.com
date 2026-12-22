@@ -1,0 +1,171 @@
+{
+ "xylophone": {
+  "ipa": {
+   "uk": "/ˈzaɪləfəʊn/",
+   "us": "/ˈzaɪləfoʊn/"
+  },
+  "syllables": "xy·lo·phone",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Chữ “x” đầu đọc /z/: ZAI-lə-fone. Không đọc “xi-lô-phôn”.",
+   "Nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đàn mộc cầm",
+    "definition": "Nhạc cụ gồm các thanh gỗ dài ngắn khác nhau, gõ bằng dùi.",
+    "examples": [
+     {
+      "en": "Kids love playing the xylophone.",
+      "vi": "Trẻ em thích chơi đàn gõ."
+     },
+     {
+      "en": "The xylophone has wooden bars.",
+      "vi": "Đàn mộc cầm có các thanh gỗ."
+     },
+     {
+      "en": "He hit the xylophone with two small sticks.",
+      "vi": "Cậu bé gõ đàn bằng hai dùi nhỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "xylophones"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play the xylophone",
+    "vi": "chơi đàn mộc cầm"
+   },
+   {
+    "en": "toy xylophone",
+    "vi": "đàn gõ đồ chơi"
+   }
+  ],
+  "usage_notes": [
+   "Đàn gõ thanh kim loại của trẻ em thường gọi là “glockenspiel”, nhưng nhiều người vẫn gọi chung là xylophone.",
+   "Đàn T'rưng của Tây Nguyên có thể mô tả là “a bamboo xylophone”."
+  ],
+  "related": [
+   "drum",
+   "percussion",
+   "instrument",
+   "music"
+  ]
+ },
+ "x-ray": {
+  "ipa": {
+   "uk": "/ˈeks reɪ/",
+   "us": "/ˈeks reɪ/"
+  },
+  "syllables": "X-ray",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc tên chữ “X” /eks/ rồi “ray” /reɪ/: ÉKS-rây, nhấn âm đầu.",
+   "Đừng đọc “ích-xì” hay “xi-ray”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phim X-quang, ảnh chụp X-quang",
+    "definition": "Tấm ảnh chụp bên trong cơ thể bằng tia X.",
+    "examples": [
+     {
+      "en": "The doctor looked at my chest X-ray.",
+      "vi": "Bác sĩ xem phim X-quang phổi của tôi."
+     },
+     {
+      "en": "You need an X-ray of your arm.",
+      "vi": "Bạn cần chụp X-quang cánh tay."
+     },
+     {
+      "en": "The X-ray showed a broken bone.",
+      "vi": "Phim X-quang cho thấy xương bị gãy."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tia X",
+    "definition": "Loại tia có thể xuyên qua vật thể, dùng trong y tế và an ninh.",
+    "examples": [
+     {
+      "en": "X-rays can pass through skin.",
+      "vi": "Tia X có thể xuyên qua da."
+     },
+     {
+      "en": "Airport machines use X-rays to check bags.",
+      "vi": "Máy ở sân bay dùng tia X để kiểm tra hành lý."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chụp X-quang",
+    "definition": "Chụp ảnh bên trong cơ thể hoặc soi vật gì bằng tia X.",
+    "examples": [
+     {
+      "en": "They X-rayed my leg at the hospital.",
+      "vi": "Họ chụp X-quang chân tôi ở bệnh viện."
+     },
+     {
+      "en": "All bags are X-rayed before boarding.",
+      "vi": "Mọi hành lý đều được soi chiếu trước khi lên máy bay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "X-rays"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "X-rayed"
+   },
+   {
+    "label": "V-ing",
+    "form": "X-raying"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have/get an X-ray",
+    "vi": "đi chụp X-quang",
+    "example": "I had an X-ray on my foot."
+   },
+   {
+    "en": "chest X-ray",
+    "vi": "chụp X-quang phổi"
+   },
+   {
+    "en": "dental X-ray",
+    "vi": "chụp X-quang răng"
+   },
+   {
+    "en": "X-ray machine",
+    "vi": "máy chụp X-quang"
+   },
+   {
+    "en": "take an X-ray",
+    "vi": "chụp X-quang (người chụp)"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa chữ X và có gạch nối: X-ray. Bệnh nhân nói “have an X-ray”, kỹ thuật viên “take an X-ray”.",
+   "Dùng được cả danh từ và động từ."
+  ],
+  "related": [
+   "scan",
+   "bone",
+   "hospital",
+   "radiology"
+  ]
+ }
+}

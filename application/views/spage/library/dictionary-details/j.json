@@ -704,5 +704,4532 @@
    "T-shirt",
    "shorts"
   ]
+ },
+ "job": {
+  "ipa": {
+   "uk": "/dʒɒb/",
+   "us": "/dʒɑːb/"
+  },
+  "syllables": "job",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/ như “ch” có rung, không đọc “giốp”.",
+   "Âm /b/ cuối mím môi rõ; Anh – Mỹ /dʒɑːb/ mở miệng rộng hơn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "công việc, nghề",
+    "definition": "Việc làm thường xuyên để kiếm tiền.",
+    "pattern": "get/find/lose a job",
+    "examples": [
+     {
+      "en": "She got a new job in Hanoi.",
+      "vi": "Cô ấy có việc mới ở Hà Nội."
+     },
+     {
+      "en": "What's your job?",
+      "vi": "Bạn làm nghề gì?"
+     },
+     {
+      "en": "He lost his job last year.",
+      "vi": "Năm ngoái anh ấy bị mất việc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "việc, nhiệm vụ",
+    "definition": "Một việc cụ thể cần làm.",
+    "examples": [
+     {
+      "en": "Cleaning the kitchen is my job.",
+      "vi": "Dọn bếp là việc của tôi."
+     },
+     {
+      "en": "You did a great job!",
+      "vi": "Bạn làm tốt lắm!"
+     },
+     {
+      "en": "I have a few jobs to do this afternoon.",
+      "vi": "Chiều nay tôi có vài việc phải làm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jobs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "full-time job",
+    "vi": "việc toàn thời gian"
+   },
+   {
+    "en": "part-time job",
+    "vi": "việc bán thời gian",
+    "example": "Many students have part-time jobs."
+   },
+   {
+    "en": "apply for a job",
+    "vi": "nộp đơn xin việc"
+   },
+   {
+    "en": "good job",
+    "vi": "làm tốt lắm",
+    "example": "Good job, everyone!"
+   },
+   {
+    "en": "job interview",
+    "vi": "phỏng vấn xin việc"
+   }
+  ],
+  "usage_notes": [
+   "“Job” đếm được (a job, two jobs); “work” nghĩa công việc thường không đếm được: “I have a lot of work”, không nói “a work”.",
+   "Khen ai: “Good job!” hoặc “Well done!”."
+  ],
+  "confusables": [
+   {
+    "word": "work",
+    "note": "công việc nói chung, không đếm được."
+   },
+   {
+    "word": "career",
+    "note": "sự nghiệp, con đường nghề nghiệp lâu dài."
+   }
+  ],
+  "synonyms": [
+   "work",
+   "occupation",
+   "position"
+  ],
+  "related": [
+   "career",
+   "salary",
+   "office",
+   "boss",
+   "employee"
+  ]
+ },
+ "job-interview": {
+  "ipa": {
+   "uk": "/ˈdʒɒb ˌɪntəvjuː/",
+   "us": "/ˈdʒɑːb ˌɪntərvjuː/"
+  },
+  "syllables": "job in·ter·view",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“interview” nhấn âm đầu: IN-ter-view; đuôi /vjuː/ như “view”.",
+   "Nhấn “JOB” mạnh nhất cả cụm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "buổi phỏng vấn xin việc",
+    "definition": "Cuộc gặp để nhà tuyển dụng hỏi xem bạn có hợp công việc không.",
+    "examples": [
+     {
+      "en": "I have a job interview tomorrow morning.",
+      "vi": "Sáng mai tôi có buổi phỏng vấn xin việc."
+     },
+     {
+      "en": "Dress neatly for a job interview.",
+      "vi": "Ăn mặc gọn gàng khi đi phỏng vấn."
+     },
+     {
+      "en": "How did your job interview go?",
+      "vi": "Buổi phỏng vấn của bạn thế nào?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "job interviews"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a job interview",
+    "vi": "có buổi phỏng vấn"
+   },
+   {
+    "en": "prepare for a job interview",
+    "vi": "chuẩn bị phỏng vấn"
+   },
+   {
+    "en": "pass a job interview",
+    "vi": "vượt qua vòng phỏng vấn"
+   },
+   {
+    "en": "interview questions",
+    "vi": "câu hỏi phỏng vấn"
+   }
+  ],
+  "usage_notes": [
+   "Người phỏng vấn là “interviewer”, người được phỏng vấn là “interviewee” hoặc “candidate”.",
+   "Đi phỏng vấn: “go for a job interview”, “attend an interview”."
+  ],
+  "related": [
+   "job",
+   "CV",
+   "candidate",
+   "interviewer",
+   "employer"
+  ]
+ },
+ "journalist": {
+  "ipa": {
+   "uk": "/ˈdʒɜːnəlɪst/",
+   "us": "/ˈdʒɜːrnəlɪst/"
+  },
+  "syllables": "jour·nal·ist",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“jour” đọc /dʒɜː/ như “chơ” kéo dài, không đọc “giua”.",
+   "Trọng âm âm đầu: JOUR-na-list."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà báo, phóng viên",
+    "definition": "Người viết hoặc đưa tin cho báo, đài, trang tin.",
+    "examples": [
+     {
+      "en": "She's a journalist for Tuoi Tre newspaper.",
+      "vi": "Cô ấy là phóng viên báo Tuổi Trẻ."
+     },
+     {
+      "en": "Journalists asked the minister many questions.",
+      "vi": "Các nhà báo đặt nhiều câu hỏi cho bộ trưởng."
+     },
+     {
+      "en": "He wants to be a sports journalist.",
+      "vi": "Anh ấy muốn làm phóng viên thể thao."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "journalists"
+   },
+   {
+    "label": "Danh từ",
+    "form": "journalism"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sports journalist",
+    "vi": "phóng viên thể thao"
+   },
+   {
+    "en": "freelance journalist",
+    "vi": "nhà báo tự do"
+   },
+   {
+    "en": "investigative journalist",
+    "vi": "phóng viên điều tra"
+   }
+  ],
+  "usage_notes": [
+   "“Reporter” là phóng viên đưa tin; “journalist” rộng hơn, gồm cả biên tập, bình luận."
+  ],
+  "synonyms": [
+   "reporter",
+   "correspondent"
+  ],
+  "related": [
+   "newspaper",
+   "news",
+   "article",
+   "interview"
+  ]
+ },
+ "jacket": {
+  "ipa": {
+   "uk": "/ˈdʒækɪt/",
+   "us": "/ˈdʒækɪt/"
+  },
+  "syllables": "jack·et",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/ như “ch” nhưng hữu thanh: “gié-kít”. Trọng âm ở âm tiết đầu.",
+   "Âm /t/ cuối nhẹ, không đọc “giác-két”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áo khoác (ngắn)",
+    "definition": "Áo mặc ngoài, có tay, thường dài đến hông.",
+    "examples": [
+     {
+      "en": "Bring a jacket, it's cold in Sa Pa at night.",
+      "vi": "Mang áo khoác nhé, buổi tối ở Sa Pa lạnh."
+     },
+     {
+      "en": "He hung his jacket on the back of the chair.",
+      "vi": "Anh ấy treo áo khoác lên lưng ghế."
+     },
+     {
+      "en": "Motorbike riders often wear jackets to block the sun.",
+      "vi": "Người đi xe máy hay mặc áo khoác để chống nắng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "áo vest (bộ com-lê)",
+    "definition": "Áo khoác ngoài của bộ vest.",
+    "examples": [
+     {
+      "en": "You need a jacket and tie for the wedding.",
+      "vi": "Bạn cần mặc vest và thắt cà vạt đi đám cưới."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bìa sách, vỏ khoai tây nướng",
+    "definition": "Lớp bọc bên ngoài.",
+    "examples": [
+     {
+      "en": "The book jacket is torn.",
+      "vi": "Bìa bọc sách bị rách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jackets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put on a jacket",
+    "vi": "mặc áo khoác",
+    "example": "Put on a jacket before you go out."
+   },
+   {
+    "en": "leather jacket",
+    "vi": "áo khoác da",
+    "example": "He bought a leather jacket in Hanoi."
+   },
+   {
+    "en": "life jacket",
+    "vi": "áo phao",
+    "example": "Wear a life jacket on the boat."
+   },
+   {
+    "en": "rain jacket",
+    "vi": "áo khoác đi mưa",
+    "example": "Keep a rain jacket in your bag."
+   }
+  ],
+  "usage_notes": [
+   "“Jacket” ngắn và nhẹ hơn “coat” (áo khoác dài, dày).",
+   "Áo phao an toàn trên tàu thuyền là “life jacket”."
+  ],
+  "confusables": [
+   {
+    "word": "coat",
+    "note": "áo khoác dài, dày."
+   },
+   {
+    "word": "jumper / sweater",
+    "note": "áo len chui đầu."
+   }
+  ],
+  "related": [
+   "coat",
+   "hoodie",
+   "sweater",
+   "clothes"
+  ]
+ },
+ "jumper": {
+  "ipa": {
+   "uk": "/ˈdʒʌmpə/",
+   "us": "/ˈdʒʌmpər/"
+  },
+  "syllables": "jump·er",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/, chữ “u” đọc /ʌ/ (gần “ă”): GIĂM-pờ.",
+   "Trọng âm ở âm tiết đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áo len chui đầu (Anh)",
+    "definition": "Áo len dài tay, mặc chui qua đầu.",
+    "examples": [
+     {
+      "en": "Grandma knitted me a red jumper.",
+      "vi": "Bà đan cho tôi một chiếc áo len đỏ."
+     },
+     {
+      "en": "Take a jumper, it gets cold in the evening.",
+      "vi": "Mang theo áo len nhé, buổi tối trời lạnh đấy."
+     },
+     {
+      "en": "This jumper is too warm for Saigon.",
+      "vi": "Áo len này quá ấm với khí hậu Sài Gòn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "váy yếm (Mỹ)",
+    "definition": "Ở Mỹ, “jumper” là váy không tay mặc ngoài áo.",
+    "examples": [
+     {
+      "en": "The little girl wore a blue jumper over her blouse.",
+      "vi": "Cô bé mặc váy yếm xanh bên ngoài áo sơ mi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người nhảy, vận động viên nhảy",
+    "definition": "Người hoặc con vật nhảy.",
+    "examples": [
+     {
+      "en": "He is the best high jumper in our school.",
+      "vi": "Cậu ấy nhảy cao giỏi nhất trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jumpers"
+   },
+   {
+    "label": "Động từ gốc",
+    "form": "jump"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wool jumper",
+    "vi": "áo len lông cừu",
+    "example": "She's wearing a wool jumper."
+   },
+   {
+    "en": "put on a jumper",
+    "vi": "mặc áo len",
+    "example": "Put on a jumper if you're cold."
+   },
+   {
+    "en": "Christmas jumper",
+    "vi": "áo len Giáng sinh",
+    "example": "Everyone wore a Christmas jumper to the party."
+   }
+  ],
+  "usage_notes": [
+   "“Jumper” (Anh) = “sweater” (Mỹ). Áo len cài cúc phía trước là “cardigan”.",
+   "Ở Mỹ, “jumper” lại là váy yếm, nên dễ gây hiểu lầm."
+  ],
+  "confusables": [
+   {
+    "word": "sweater",
+    "note": "áo len (Mỹ, dùng phổ biến cả ở Anh)."
+   },
+   {
+    "word": "jumpsuit",
+    "note": "bộ áo liền quần."
+   }
+  ],
+  "synonyms": [
+   "sweater",
+   "pullover"
+  ],
+  "related": [
+   "sweater",
+   "cardigan",
+   "jacket",
+   "wool"
+  ]
+ },
+ "jumping-jacks": {
+  "ipa": {
+   "uk": "/ˈdʒʌmpɪŋ dʒæks/",
+   "us": "/ˈdʒʌmpɪŋ dʒæks/"
+  },
+  "syllables": "jump·ing jacks",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“jumping” đọc /ˈdʒʌmpɪŋ/, âm /ʌ/ như “cup”, kết thúc /ŋ/.",
+   "“jacks” có âm /æ/ mở rộng và /ks/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bật nhảy dang tay chân",
+    "definition": "Bài tập bật nhảy, dang chân rộng và vỗ tay trên đầu, rồi khép lại.",
+    "pattern": "do jumping jacks",
+    "examples": [
+     {
+      "en": "Do twenty jumping jacks to warm up.",
+      "vi": "Bật nhảy dang tay chân hai mươi lần để khởi động."
+     },
+     {
+      "en": "Jumping jacks make your heart beat faster.",
+      "vi": "Bật nhảy dang tay chân làm tim đập nhanh hơn."
+     },
+     {
+      "en": "The PE teacher asked us to do jumping jacks.",
+      "vi": "Thầy thể dục bảo chúng tôi tập bật nhảy dang tay chân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "jumping jack"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do jumping jacks",
+    "vi": "tập bật nhảy dang tay chân"
+   },
+   {
+    "en": "a set of jumping jacks",
+    "vi": "một hiệp bật nhảy"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh còn gọi là “star jumps”.",
+   "Thường dùng số nhiều: do 30 jumping jacks."
+  ],
+  "synonyms": [
+   "star jumps"
+  ],
+  "related": [
+   "warm up",
+   "exercise",
+   "push-up",
+   "sit-up"
+  ]
+ },
+ "jet-lag": {
+  "ipa": {
+   "uk": "/ˈdʒet læɡ/",
+   "us": "/ˈdʒet læɡ/"
+  },
+  "syllables": "jet lag",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“jet” bắt đầu bằng /dʒ/ như “j”; “lag” có /æ/ mở rộng.",
+   "Trọng âm vào “JET”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mệt do lệch múi giờ",
+    "definition": "Cảm giác mệt, rối loạn giấc ngủ sau khi bay qua nhiều múi giờ.",
+    "pattern": "have/suffer from jet lag",
+    "examples": [
+     {
+      "en": "I had terrible jet lag after flying to London.",
+      "vi": "Tôi bị lệch múi giờ nặng sau khi bay sang London."
+     },
+     {
+      "en": "It takes a few days to get over jet lag.",
+      "vi": "Phải mất vài ngày mới hết mệt do lệch múi giờ."
+     },
+     {
+      "en": "Drink water on the plane to reduce jet lag.",
+      "vi": "Uống nước trên máy bay để giảm mệt do lệch giờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "jet-lagged"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get over jet lag",
+    "vi": "hết lệch múi giờ"
+   },
+   {
+    "en": "suffer from jet lag",
+    "vi": "bị lệch múi giờ"
+   },
+   {
+    "en": "be jet-lagged",
+    "vi": "bị lệch múi giờ",
+    "example": "I'm still jet-lagged."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được; tính từ là “jet-lagged”.",
+   "Có thể viết “jetlag” liền."
+  ],
+  "related": [
+   "flight",
+   "time zone",
+   "tired",
+   "insomnia"
+  ]
+ },
+ "jasmine": {
+  "ipa": {
+   "uk": "/ˈdʒæzmɪn/",
+   "us": "/ˈdʒæzmɪn/"
+  },
+  "syllables": "jas·mine",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"s\" đọc là /z/: JAZ-min; âm cuối /mɪn/ ngắn, không đọc \"main\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hoa nhài, hoa lài",
+    "definition": "Cây có hoa nhỏ màu trắng, rất thơm, thường dùng ướp trà.",
+    "examples": [
+     {
+      "en": "Jasmine smells strongest in the evening.",
+      "vi": "Hoa nhài thơm nhất vào buổi tối."
+     },
+     {
+      "en": "My grandmother keeps a pot of jasmine by the door.",
+      "vi": "Bà tôi để một chậu hoa nhài cạnh cửa."
+     },
+     {
+      "en": "Would you like some jasmine tea?",
+      "vi": "Bạn có muốn uống trà nhài không?"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "jasmine tea",
+    "vi": "trà nhài, trà lài",
+    "example": "Jasmine tea is served free in many restaurants."
+   },
+   {
+    "en": "jasmine rice",
+    "vi": "gạo thơm (gạo nhài)",
+    "example": "Vietnam exports a lot of jasmine rice."
+   },
+   {
+    "en": "jasmine flowers",
+    "vi": "hoa nhài",
+    "example": "She put jasmine flowers in a small bowl."
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng không đếm được khi nói về cây/mùi hương: the smell of jasmine."
+  ],
+  "related": [
+   "flower",
+   "tea",
+   "lotus",
+   "perfume"
+  ]
+ },
+ "join-your-palms": {
+  "ipa": {
+   "uk": "/ˌdʒɔɪn jɔː ˈpɑːmz/",
+   "us": "/ˌdʒɔɪn jʊr ˈpɑːmz/"
+  },
+  "syllables": "join your palms",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"palms\" có chữ \"l\" câm: /pɑːmz/, đọc như \"pa-mz\" với /ɑː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "chắp tay",
+    "definition": "Áp hai lòng bàn tay vào nhau trước ngực khi vái lạy, cầu nguyện hoặc chào.",
+    "examples": [
+     {
+      "en": "Join your palms and bow to the Buddha.",
+      "vi": "Chắp tay và cúi lạy Đức Phật."
+     },
+     {
+      "en": "The children joined their palms to greet the monk.",
+      "vi": "Bọn trẻ chắp tay chào thầy."
+     },
+     {
+      "en": "She joined her palms and made a wish.",
+      "vi": "Cô ấy chắp tay và ước nguyện."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "joined your palms"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bow with joined palms",
+    "vi": "chắp tay vái",
+    "example": "He bowed with joined palms."
+   },
+   {
+    "en": "put your hands together",
+    "vi": "chắp tay (cách nói thông dụng)",
+    "example": "Put your hands together and pray."
+   }
+  ],
+  "usage_notes": [
+   "Người bản xứ hay nói \"put your hands together\" hoặc \"press your palms together\"; \"join your palms\" dùng nhiều khi nói về nghi lễ Phật giáo.",
+   "Đổi \"your\" theo chủ ngữ: she joined her palms, they joined their palms."
+  ],
+  "synonyms": [
+   "put your hands together"
+  ],
+  "related": [
+   "palm",
+   "bow",
+   "pray",
+   "pagoda"
+  ]
+ },
+ "jaw": {
+  "ipa": {
+   "uk": "/dʒɔː/",
+   "us": "/dʒɔː/"
+  },
+  "syllables": "jaw",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /dʒɔː/ (\"jo\" kéo dài), không có âm /w/ cuối; giọng Mỹ có thể nghe như /dʒɑː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hàm, quai hàm",
+    "definition": "Phần xương ở dưới mặt giữ răng và giúp miệng mở, đóng.",
+    "examples": [
+     {
+      "en": "He broke his jaw in a motorbike accident.",
+      "vi": "Anh ấy bị gãy hàm trong một vụ tai nạn xe máy."
+     },
+     {
+      "en": "My jaw hurts from chewing gum all day.",
+      "vi": "Tôi mỏi hàm vì nhai kẹo cao su cả ngày."
+     },
+     {
+      "en": "She has a strong jaw like her father.",
+      "vi": "Cô ấy có khuôn hàm vuông giống bố."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hàm (của động vật); hàm kẹp",
+    "definition": "Miệng và răng của con vật; hoặc hai phần kẹp của dụng cụ.",
+    "pattern": "jaws",
+    "examples": [
+     {
+      "en": "The crocodile opened its huge jaws.",
+      "vi": "Con cá sấu há bộ hàm khổng lồ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jaws"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "upper jaw",
+    "vi": "hàm trên",
+    "example": "He lost a tooth from his upper jaw."
+   },
+   {
+    "en": "lower jaw",
+    "vi": "hàm dưới",
+    "example": "The lower jaw moves when you talk."
+   },
+   {
+    "en": "broken jaw",
+    "vi": "gãy hàm",
+    "example": "A broken jaw takes weeks to heal."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "someone's jaw drops",
+    "vi": "há hốc mồm vì ngạc nhiên",
+    "example": "My jaw dropped when I saw the price."
+   }
+  ],
+  "usage_notes": [
+   "\"Jaw-dropping\" (khiến há hốc mồm) dùng để khen điều gì cực kỳ ấn tượng."
+  ],
+  "confusables": [
+   {
+    "word": "chin",
+    "note": "cằm: phần nhô ra ở cuối hàm dưới."
+   }
+  ],
+  "related": [
+   "chin",
+   "teeth",
+   "mouth",
+   "cheek"
+  ]
+ },
+ "jellyfish": {
+  "ipa": {
+   "uk": "/ˈdʒelifɪʃ/",
+   "us": "/ˈdʒelifɪʃ/"
+  },
+  "syllables": "jel·ly·fish",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: JE-li-fish; \"j\" đọc /dʒ/.",
+   "Âm cuối /fɪʃ/ có \"sh\" /ʃ/, không đọc \"phít\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con sứa",
+    "definition": "Động vật biển thân mềm trong suốt như thạch, có xúc tu có thể chích.",
+    "examples": [
+     {
+      "en": "A jellyfish stung me while I was swimming.",
+      "vi": "Một con sứa chích tôi khi tôi đang bơi."
+     },
+     {
+      "en": "There are many jellyfish in the sea this month.",
+      "vi": "Tháng này biển có nhiều sứa."
+     },
+     {
+      "en": "Jellyfish salad is a dish in some coastal towns.",
+      "vi": "Nộm sứa là món ăn ở vài vùng ven biển."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jellyfish / jellyfishes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "jellyfish sting",
+    "vi": "vết sứa chích",
+    "example": "Vinegar can help with a jellyfish sting."
+   },
+   {
+    "en": "box jellyfish",
+    "vi": "sứa hộp (rất độc)",
+    "example": "Box jellyfish are very dangerous."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thường giữ nguyên \"jellyfish\".",
+   "Sứa chích dùng động từ \"sting\"."
+  ],
+  "related": [
+   "octopus",
+   "sea",
+   "sting",
+   "tentacle"
+  ]
+ },
+ "jack": {
+  "ipa": {
+   "uk": "/dʒæk/",
+   "us": "/dʒæk/"
+  },
+  "syllables": "jack",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"j\" đọc /dʒ/, /æ/ mở bẹt: JEK; đừng đọc \"giắc\" có âm \"ă\".",
+   "Âm /k/ cuối bật nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái kích (nâng xe)",
+    "definition": "Dụng cụ dùng để nâng xe ô tô hoặc vật nặng lên khỏi mặt đất.",
+    "examples": [
+     {
+      "en": "Use the jack to lift the car and change the tyre.",
+      "vi": "Dùng kích nâng xe lên để thay lốp."
+     },
+     {
+      "en": "Every car should have a jack in the boot.",
+      "vi": "Xe nào cũng nên có kích trong cốp."
+     },
+     {
+      "en": "The mechanic put the car on a jack.",
+      "vi": "Thợ sửa xe kê xe lên kích."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giắc cắm, lỗ cắm",
+    "definition": "Lỗ cắm để nối dây tai nghe, loa, điện thoại.",
+    "examples": [
+     {
+      "en": "My new phone has no headphone jack.",
+      "vi": "Điện thoại mới của tôi không có giắc tai nghe."
+     },
+     {
+      "en": "Plug the cable into the jack.",
+      "vi": "Cắm dây vào giắc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quân J (bồi) trong bộ bài",
+    "definition": "Lá bài có hình người lính hầu, đứng sau Q.",
+    "examples": [
+     {
+      "en": "I have the jack of hearts.",
+      "vi": "Tôi có quân J cơ."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "kích lên; tăng (giá)",
+    "definition": "Nâng xe bằng kích (\"jack up\"); hoặc tăng giá mạnh (thân mật).",
+    "examples": [
+     {
+      "en": "Jack up the car before removing the wheel.",
+      "vi": "Kích xe lên trước khi tháo bánh."
+     },
+     {
+      "en": "Hotels jack up their prices at Tet.",
+      "vi": "Khách sạn tăng giá vọt dịp Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jacks",
+    "ipa": "/dʒæks/"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "jacked",
+    "ipa": "/dʒækt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "car jack",
+    "vi": "kích ô tô",
+    "example": "Keep a car jack for emergencies."
+   },
+   {
+    "en": "headphone jack",
+    "vi": "giắc tai nghe",
+    "example": "The headphone jack is broken."
+   },
+   {
+    "en": "jack up prices",
+    "vi": "tăng giá vọt",
+    "example": "Some shops jack up prices before holidays."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "jack of all trades",
+    "vi": "người biết nhiều nghề (nhưng không tinh)",
+    "example": "My uncle is a jack of all trades; he can fix anything."
+   }
+  ],
+  "usage_notes": [
+   "\"Jack of all trades, master of none\" = biết nhiều nghề nhưng không giỏi nghề nào.",
+   "\"Jackfruit\" là quả mít."
+  ],
+  "related": [
+   "tyre",
+   "car",
+   "plug",
+   "lift"
+  ]
+ },
+ "jump-the-waves": {
+  "ipa": {
+   "uk": "/dʒʌmp ðə ˈweɪvz/",
+   "us": "/dʒʌmp ðə ˈweɪvz/"
+  },
+  "syllables": "jump the waves",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Jump kết thúc bằng /mp/: khép môi ở /m/ rồi bật /p/ nhẹ.",
+   "Waves có /eɪ/ và /vz/ cuối: răng trên chạm môi dưới, rồi rung /z/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nhảy sóng",
+    "definition": "Đứng ở chỗ nước nông và nhảy lên mỗi khi con sóng đến.",
+    "examples": [
+     {
+      "en": "The children jumped the waves all afternoon.",
+      "vi": "Bọn trẻ nhảy sóng suốt buổi chiều."
+     },
+     {
+      "en": "Hold my hand and let's jump the waves!",
+      "vi": "Nắm tay mẹ, mình cùng nhảy sóng nào!"
+     },
+     {
+      "en": "Jumping the waves at Sam Son is so much fun.",
+      "vi": "Nhảy sóng ở biển Sầm Sơn vui lắm."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "jump over the waves",
+    "vi": "nhảy qua sóng",
+    "example": "We jumped over the waves together."
+   },
+   {
+    "en": "big waves",
+    "vi": "sóng lớn",
+    "example": "Don't go in when there are big waves."
+   },
+   {
+    "en": "ride the waves",
+    "vi": "lướt sóng",
+    "example": "Surfers ride the waves in the morning."
+   }
+  ],
+  "usage_notes": [
+   "Có thể nói \"jump the waves\" hoặc \"jump over the waves\"; cả hai đều tự nhiên."
+  ],
+  "related": [
+   "wave",
+   "beach",
+   "paddle",
+   "splash"
+  ]
+ },
+ "jet-ski": {
+  "ipa": {
+   "uk": "/ˈdʒet skiː/",
+   "us": "/ˈdʒet skiː/"
+  },
+  "syllables": "jet ski",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Jet bắt đầu bằng /dʒ/ như \"ch\" kêu, không đọc \"dét\".",
+   "Ski đọc /skiː/ với /iː/ dài; cụm /sk/ liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mô tô nước",
+    "definition": "Xe máy chạy trên mặt nước, một hoặc hai người ngồi.",
+    "examples": [
+     {
+      "en": "We rode a jet ski in Nha Trang.",
+      "vi": "Chúng tôi chạy mô tô nước ở Nha Trang."
+     },
+     {
+      "en": "Jet skis are very noisy.",
+      "vi": "Mô tô nước rất ồn."
+     },
+     {
+      "en": "You must wear a life jacket on a jet ski.",
+      "vi": "Đi mô tô nước phải mặc áo phao."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jet skis"
+   },
+   {
+    "label": "Động từ",
+    "form": "jet-ski"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ride a jet ski",
+    "vi": "chạy mô tô nước",
+    "example": "Have you ever ridden a jet ski?"
+   },
+   {
+    "en": "rent a jet ski",
+    "vi": "thuê mô tô nước",
+    "example": "It costs a lot to rent a jet ski."
+   },
+   {
+    "en": "go jet-skiing",
+    "vi": "đi chơi mô tô nước",
+    "example": "They went jet-skiing on their holiday."
+   }
+  ],
+  "usage_notes": [
+   "Jet Ski vốn là tên thương hiệu nên đôi khi viết hoa; thuật ngữ chung là \"personal watercraft\".",
+   "Dùng động từ \"ride\" như với xe máy: ride a jet ski."
+  ],
+  "synonyms": [
+   "water scooter"
+  ],
+  "related": [
+   "speedboat",
+   "life jacket",
+   "water sports"
+  ]
+ },
+ "jewellery-shop": {
+  "ipa": {
+   "uk": "/ˈdʒuːəlri ʃɒp/",
+   "us": "/ˈdʒuːəlri ʃɑːp/"
+  },
+  "syllables": "jew·el·lery shop",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Jewellery đọc /ˈdʒuːəlri/ ba âm tiết: \"chiu-ơl-ri\"; không đọc \"giu-e-le-ri\".",
+   "Âm /dʒ/ đầu giống \"ch\" kêu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cửa hàng trang sức, tiệm vàng",
+    "definition": "Cửa hàng bán nhẫn, dây chuyền, vòng và đồ trang sức bằng vàng, bạc, đá quý.",
+    "examples": [
+     {
+      "en": "They chose wedding rings at a jewellery shop.",
+      "vi": "Họ chọn nhẫn cưới ở một tiệm trang sức."
+     },
+     {
+      "en": "Jewellery shops are crowded on God of Wealth Day.",
+      "vi": "Tiệm vàng rất đông vào ngày vía Thần Tài."
+     },
+     {
+      "en": "My mum sold her old necklace at the jewellery shop.",
+      "vi": "Mẹ tôi bán dây chuyền cũ ở tiệm vàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jewellery shops"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "jewelry store"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "gold shop",
+    "vi": "tiệm vàng",
+    "example": "The gold shop on Ha Trung Street is famous."
+   },
+   {
+    "en": "buy gold",
+    "vi": "mua vàng",
+    "example": "Many people buy gold on the tenth day of Tet."
+   },
+   {
+    "en": "jeweller",
+    "vi": "thợ kim hoàn, người bán trang sức",
+    "example": "The jeweller fixed my ring."
+   }
+  ],
+  "usage_notes": [
+   "Anh viết \"jewellery\", Mỹ viết \"jewelry\". Danh từ không đếm được: a piece of jewellery.",
+   "Tiệm vàng chuyên bán vàng có thể gọi \"gold shop\"."
+  ],
+  "synonyms": [
+   "jeweller's",
+   "gold shop"
+  ],
+  "related": [
+   "ring",
+   "necklace",
+   "gold",
+   "bracelet"
+  ]
+ },
+ "junction-box": {
+  "ipa": {
+   "uk": "/ˈdʒʌŋkʃn bɒks/",
+   "us": "/ˈdʒʌŋkʃn bɑːks/"
+  },
+  "syllables": "junc·tion box",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“junction” đọc /ˈdʒʌŋkʃn/: “jung-shần”, âm /ŋk/ ở giữa.",
+   "“box” kết thúc /ks/, đọc rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hộp nối dây",
+    "definition": "Hộp nhỏ bằng nhựa hoặc kim loại che chắn các mối nối dây điện.",
+    "examples": [
+     {
+      "en": "All the joints are inside the junction box.",
+      "vi": "Tất cả mối nối nằm trong hộp nối dây."
+     },
+     {
+      "en": "The electrician fixed a junction box on the ceiling.",
+      "vi": "Thợ điện gắn một hộp nối dây trên trần."
+     },
+     {
+      "en": "Keep the junction box closed and dry.",
+      "vi": "Giữ hộp nối dây đóng kín và khô ráo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "junction boxes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "install a junction box",
+    "vi": "lắp hộp nối dây"
+   },
+   {
+    "en": "junction box cover",
+    "vi": "nắp hộp nối dây"
+   }
+  ],
+  "usage_notes": [
+   "“junction” còn nghĩa ngã ba, nút giao đường; ở đây là chỗ các dây gặp nhau."
+  ],
+  "related": [
+   "conduit",
+   "terminal block",
+   "wire",
+   "socket"
+  ]
+ },
+ "jam": {
+  "ipa": {
+   "uk": "/dʒæm/",
+   "us": "/dʒæm/"
+  },
+  "syllables": "jam",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/ như “ch” rung (“dj”), âm /æ/ mở rộng: không đọc “giam”.",
+   "Âm /m/ cuối ngậm môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mứt (dạng sệt để phết bánh)",
+    "definition": "Hoa quả nấu với đường cho sánh lại, phết lên bánh mì.",
+    "examples": [
+     {
+      "en": "I like toast with strawberry jam.",
+      "vi": "Tôi thích bánh mì nướng phết mứt dâu."
+     },
+     {
+      "en": "Grandma makes her own mango jam.",
+      "vi": "Bà tôi tự làm mứt xoài."
+     },
+     {
+      "en": "There's a jar of jam in the fridge.",
+      "vi": "Trong tủ lạnh có một lọ mứt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự tắc nghẽn (traffic jam)",
+    "definition": "Tình trạng xe cộ hoặc vật bị kẹt, không di chuyển được.",
+    "examples": [
+     {
+      "en": "We were stuck in a traffic jam for an hour.",
+      "vi": "Chúng tôi bị kẹt xe một tiếng đồng hồ."
+     },
+     {
+      "en": "There's always a jam on this road at 6 p.m.",
+      "vi": "Đường này lúc 6 giờ chiều lúc nào cũng tắc."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "kẹt, mắc kẹt; nhét chặt",
+    "definition": "Bị kẹt không chuyển động được, hoặc nhét mạnh vào chỗ chật.",
+    "pattern": "jam + N + into + N",
+    "examples": [
+     {
+      "en": "The printer jammed again.",
+      "vi": "Máy in lại bị kẹt giấy."
+     },
+     {
+      "en": "She jammed her clothes into the small bag.",
+      "vi": "Cô ấy nhét quần áo vào cái túi nhỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jams"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "jammed"
+   },
+   {
+    "label": "V-ing",
+    "form": "jamming"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "strawberry jam",
+    "vi": "mứt dâu"
+   },
+   {
+    "en": "traffic jam",
+    "vi": "tắc đường, kẹt xe",
+    "example": "Hanoi has traffic jams every rush hour."
+   },
+   {
+    "en": "paper jam",
+    "vi": "kẹt giấy"
+   },
+   {
+    "en": "a jar of jam",
+    "vi": "một lọ mứt"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "in a jam",
+    "vi": "gặp rắc rối, lâm vào thế khó",
+    "example": "I'm in a jam; can you lend me some money?"
+   }
+  ],
+  "usage_notes": [
+   "“jam” là mứt sệt để phết; mứt Tết (gừng, dừa sấy đường) thường gọi là “candied fruit”.",
+   "Nghĩa “tắc đường” (traffic jam) dùng hằng ngày rất nhiều."
+  ],
+  "confusables": [
+   {
+    "word": "jelly",
+    "note": "Mỹ: mứt trong không có thịt quả; Anh: thạch."
+   }
+  ],
+  "synonyms": [
+   "jelly",
+   "preserve"
+  ],
+  "related": [
+   "toast",
+   "bread",
+   "traffic jam",
+   "honey"
+  ]
+ },
+ "joystick": {
+  "ipa": {
+   "uk": "/ˈdʒɔɪstɪk/",
+   "us": "/ˈdʒɔɪstɪk/"
+  },
+  "syllables": "joy·stick",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/ như “ch” kêu, giống “joy”; nguyên âm đôi /ɔɪ/ như “oi”.",
+   "Trọng âm ở âm đầu: JOY-stick; âm /k/ cuối bật nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cần điều khiển trò chơi",
+    "definition": "Cần gạt cầm tay dùng để điều khiển nhân vật trong trò chơi điện tử hoặc máy móc.",
+    "examples": [
+     {
+      "en": "Move the joystick left to turn the car.",
+      "vi": "Gạt cần điều khiển sang trái để xe rẽ."
+     },
+     {
+      "en": "My joystick stopped working during the game.",
+      "vi": "Cần điều khiển của tôi bị hỏng giữa ván chơi."
+     },
+     {
+      "en": "Pilots use a joystick to control some planes.",
+      "vi": "Phi công dùng cần lái để điều khiển một số máy bay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "joysticks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "move the joystick",
+    "vi": "gạt cần điều khiển"
+   },
+   {
+    "en": "game joystick",
+    "vi": "tay cầm chơi game"
+   }
+  ],
+  "usage_notes": [
+   "Tay cầm chơi game có nhiều nút thường gọi là “controller” hoặc “gamepad”; “joystick” nhấn mạnh phần cần gạt.",
+   "Là danh từ đếm được: a joystick, two joysticks."
+  ],
+  "confusables": [
+   {
+    "word": "controller",
+    "note": "tay cầm chơi game nói chung, có thể không có cần gạt lớn."
+   }
+  ],
+  "synonyms": [
+   "controller",
+   "gamepad"
+  ],
+  "related": [
+   "video game",
+   "button",
+   "console"
+  ]
+ },
+ "juggle": {
+  "ipa": {
+   "uk": "/ˈdʒʌɡl/",
+   "us": "/ˈdʒʌɡl/"
+  },
+  "syllables": "jug·gle",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/ như “ch” kêu; âm /ʌ/ ngắn: JĂ-gồ.",
+   "Âm cuối /ɡl/ là “l” tối, không đọc “gơ-le”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "tung hứng",
+    "definition": "Tung nhiều quả bóng hay đồ vật lên không trung và bắt lại liên tục.",
+    "examples": [
+     {
+      "en": "The clown can juggle five balls at once.",
+      "vi": "Chú hề có thể tung hứng năm quả bóng cùng lúc."
+     },
+     {
+      "en": "I'm learning to juggle with three oranges.",
+      "vi": "Tôi đang tập tung hứng với ba quả cam."
+     },
+     {
+      "en": "The street performer juggled fire sticks.",
+      "vi": "Nghệ sĩ đường phố tung hứng gậy lửa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "xoay xở cùng lúc nhiều việc",
+    "definition": "Cố gắng làm nhiều việc hoặc nhiều vai trò cùng một lúc.",
+    "pattern": "juggle A and B · juggle A with B",
+    "examples": [
+     {
+      "en": "Many mums juggle work and family.",
+      "vi": "Nhiều bà mẹ phải xoay xở giữa công việc và gia đình."
+     },
+     {
+      "en": "He juggles two part-time jobs and university.",
+      "vi": "Anh ấy vừa học đại học vừa làm hai việc bán thời gian."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "juggled"
+   },
+   {
+    "label": "V-ing",
+    "form": "juggling"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "juggler"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "juggle balls",
+    "vi": "tung hứng bóng"
+   },
+   {
+    "en": "juggle work and family",
+    "vi": "cân bằng công việc và gia đình"
+   },
+   {
+    "en": "juggling act",
+    "vi": "màn tung hứng; việc phải cân bằng nhiều thứ"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa bóng “xoay xở nhiều việc” rất phổ biến trong tiếng Anh công sở.",
+   "Người tung hứng gọi là “juggler”."
+  ],
+  "synonyms": [
+   "balance",
+   "manage"
+  ],
+  "related": [
+   "juggler",
+   "clown",
+   "circus",
+   "multitask"
+  ]
+ },
+ "jelly": {
+  "ipa": {
+   "uk": "/ˈdʒeli/",
+   "us": "/ˈdʒeli/"
+  },
+  "syllables": "jel·ly",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/ bật mạnh; trọng âm ở âm đầu: JE-li."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thạch, rau câu",
+    "definition": "Món tráng miệng dạng đông, mềm, rung rinh, thường có vị trái cây.",
+    "examples": [
+     {
+      "en": "The kids love coconut jelly.",
+      "vi": "Bọn trẻ rất thích thạch dừa."
+     },
+     {
+      "en": "Put the jelly in the fridge to set.",
+      "vi": "Để thạch vào tủ lạnh cho đông."
+     },
+     {
+      "en": "I added grass jelly to my milk tea.",
+      "vi": "Tôi thêm sương sáo vào trà sữa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mứt trong (Anh – Mỹ)",
+    "definition": "Mứt trái cây trong, không có miếng quả, phết lên bánh mì.",
+    "examples": [
+     {
+      "en": "He made a peanut butter and jelly sandwich.",
+      "vi": "Anh ấy làm bánh mì kẹp bơ đậu phộng và mứt."
+     },
+     {
+      "en": "Spread some grape jelly on the toast.",
+      "vi": "Phết ít mứt nho lên bánh mì nướng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jellies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "coconut jelly",
+    "vi": "thạch dừa"
+   },
+   {
+    "en": "grass jelly",
+    "vi": "sương sáo, thạch đen"
+   },
+   {
+    "en": "jelly beans",
+    "vi": "kẹo đậu dẻo"
+   },
+   {
+    "en": "peanut butter and jelly",
+    "vi": "bơ đậu phộng và mứt"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh: jelly = thạch; Anh – Mỹ: jelly = mứt trong, còn thạch thường gọi \"gelatin\" hoặc \"Jell-O\".",
+   "Mứt có miếng quả gọi là \"jam\"."
+  ],
+  "confusables": [
+   {
+    "word": "jam",
+    "note": "mứt có miếng quả."
+   },
+   {
+    "word": "jellyfish",
+    "note": "con sứa."
+   }
+  ],
+  "related": [
+   "pudding",
+   "dessert",
+   "jam",
+   "gummy bears"
+  ]
+ },
+ "jasmine-tea": {
+  "ipa": {
+   "uk": "/ˌdʒæzmɪn ˈtiː/",
+   "us": "/ˌdʒæzmɪn ˈtiː/"
+  },
+  "syllables": "jas·mine tea",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"jasmine\" đọc /ˈdʒæzmɪn/: \"s\" đọc /z/, nhấn âm đầu JAZ-min."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trà nhài, trà hoa lài",
+    "definition": "Trà xanh ướp hương hoa nhài.",
+    "examples": [
+     {
+      "en": "Jasmine tea smells sweet and light.",
+      "vi": "Trà nhài có mùi thơm nhẹ và dịu."
+     },
+     {
+      "en": "The restaurant serves free jasmine tea.",
+      "vi": "Nhà hàng phục vụ trà nhài miễn phí."
+     },
+     {
+      "en": "My grandparents drink jasmine tea every morning.",
+      "vi": "Ông bà tôi uống trà nhài mỗi sáng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pot of jasmine tea",
+    "vi": "một ấm trà nhài"
+   },
+   {
+    "en": "jasmine milk tea",
+    "vi": "trà sữa nhài"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được. Trà sen có thể gọi \"lotus tea\"."
+  ],
+  "related": [
+   "tea",
+   "herbal tea",
+   "green tea",
+   "lotus tea"
+  ]
+ },
+ "jaguar": {
+  "ipa": {
+   "uk": "/ˈdʒæɡjuə/",
+   "us": "/ˈdʒæɡwɑːr/"
+  },
+  "syllables": "jag·u·ar",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Giọng Anh: JA-gju-ə; giọng Mỹ: JAG-wa:r. Âm đầu /dʒ/ bật mạnh."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "báo đốm (Nam Mỹ)",
+    "definition": "Loài mèo lớn ở Trung và Nam Mỹ, lông vàng có đốm hoa đen, rất khỏe.",
+    "examples": [
+     {
+      "en": "Jaguars live in the Amazon rainforest.",
+      "vi": "Báo đốm sống ở rừng mưa Amazon."
+     },
+     {
+      "en": "A jaguar can swim very well.",
+      "vi": "Báo đốm bơi rất giỏi."
+     },
+     {
+      "en": "The jaguar has a very strong bite.",
+      "vi": "Báo đốm có cú cắn rất mạnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jaguars"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wild jaguar",
+    "vi": "báo đốm hoang dã"
+   }
+  ],
+  "usage_notes": [
+   "Báo đốm (jaguar) to và khỏe hơn báo hoa mai (leopard); đốm của nó có chấm nhỏ ở giữa.",
+   "Viết hoa \"Jaguar\" là tên một hãng xe hơi của Anh."
+  ],
+  "confusables": [
+   {
+    "word": "leopard",
+    "note": "báo hoa mai châu Phi và châu Á."
+   },
+   {
+    "word": "cheetah",
+    "note": "báo săn, chạy nhanh nhất."
+   }
+  ],
+  "related": [
+   "leopard",
+   "panther",
+   "cheetah",
+   "big cat"
+  ]
+ },
+ "journey": {
+  "ipa": {
+   "uk": "/ˈdʒɜːni/",
+   "us": "/ˈdʒɝːni/"
+  },
+  "syllables": "jour·ney",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: JƠ-ni. \"our\" đọc /ɜː/ như trong \"bird\", không đọc \"giơ-nây\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hành trình, chuyến đi",
+    "definition": "Việc đi từ nơi này đến nơi khác, nhất là đi xa.",
+    "pattern": "a journey to/from + nơi · make a journey",
+    "examples": [
+     {
+      "en": "The train journey from Hanoi to Saigon takes over 30 hours.",
+      "vi": "Hành trình tàu từ Hà Nội vào Sài Gòn mất hơn 30 tiếng."
+     },
+     {
+      "en": "Have a safe journey!",
+      "vi": "Thượng lộ bình an nhé!"
+     },
+     {
+      "en": "How long is your journey to work?",
+      "vi": "Bạn đi làm mất bao lâu?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quá trình, chặng đường (nghĩa bóng)",
+    "definition": "Quá trình thay đổi, phát triển của một người theo thời gian.",
+    "pattern": "journey to + N/V-ing",
+    "examples": [
+     {
+      "en": "Learning English is a long journey.",
+      "vi": "Học tiếng Anh là một chặng đường dài."
+     },
+     {
+      "en": "She shared her journey to becoming a doctor.",
+      "vi": "Cô ấy chia sẻ hành trình trở thành bác sĩ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đi xa (văn chương)",
+    "definition": "Đi một chuyến dài.",
+    "examples": [
+     {
+      "en": "They journeyed across the mountains for weeks.",
+      "vi": "Họ băng qua núi suốt nhiều tuần."
+     },
+     {
+      "en": "Pilgrims journey to the pagoda every spring.",
+      "vi": "Mỗi mùa xuân khách hành hương lại về chùa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "journeys"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "journeyed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "long journey",
+    "vi": "hành trình dài"
+   },
+   {
+    "en": "safe journey",
+    "vi": "chuyến đi bình an"
+   },
+   {
+    "en": "make a journey",
+    "vi": "thực hiện chuyến đi"
+   },
+   {
+    "en": "train journey",
+    "vi": "hành trình bằng tàu"
+   },
+   {
+    "en": "journey time",
+    "vi": "thời gian di chuyển"
+   }
+  ],
+  "usage_notes": [
+   "\"journey\" nhấn vào việc di chuyển; \"trip\" là cả chuyến đi (gồm cả ở lại); \"travel\" là danh từ không đếm được chỉ việc đi lại nói chung.",
+   "Không nói \"a travel\"; nói \"a journey\" hoặc \"a trip\"."
+  ],
+  "confusables": [
+   {
+    "word": "trip",
+    "note": "chuyến đi ngắn hoặc cả chuyến (đi và ở)."
+   },
+   {
+    "word": "travel",
+    "note": "việc đi lại nói chung, không đếm được."
+   }
+  ],
+  "synonyms": [
+   "trip",
+   "voyage",
+   "travel"
+  ],
+  "related": [
+   "trip",
+   "travel",
+   "road trip",
+   "destination"
+  ]
+ },
+ "journal-entry": {
+  "ipa": {
+   "uk": "/ˈdʒɜːnl ˈentri/",
+   "us": "/ˈdʒɜːrnl ˈentri/"
+  },
+  "syllables": "jour·nal en·try",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“journal” đọc /ˈdʒɜːnl/: JƠ-nồl, “our” đọc /ɜː/ như “ơ” dài, không phải “ua”.",
+   "“entry” nhấn âm đầu: EN-tri."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bút toán",
+    "definition": "Một ghi chép kế toán thể hiện tài khoản ghi Nợ, tài khoản ghi Có và số tiền của một nghiệp vụ.",
+    "pattern": "make/post a journal entry",
+    "examples": [
+     {
+      "en": "Each journal entry needs a supporting document.",
+      "vi": "Mỗi bút toán cần có chứng từ đi kèm."
+     },
+     {
+      "en": "She made a journal entry for the rent payment.",
+      "vi": "Cô ấy lập bút toán cho khoản trả tiền thuê nhà."
+     },
+     {
+      "en": "This journal entry has the wrong account.",
+      "vi": "Bút toán này sai tài khoản."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "journal entries"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "make a journal entry",
+    "vi": "lập bút toán"
+   },
+   {
+    "en": "post a journal entry",
+    "vi": "ghi sổ bút toán",
+    "example": "Post the journal entry before closing the month."
+   },
+   {
+    "en": "adjusting journal entry",
+    "vi": "bút toán điều chỉnh"
+   },
+   {
+    "en": "reverse a journal entry",
+    "vi": "đảo bút toán"
+   }
+  ],
+  "usage_notes": [
+   "Ngoài kế toán, “journal entry” còn là một đoạn nhật ký cá nhân viết trong một ngày.",
+   "Số nhiều đổi “y” thành “ies”: entries."
+  ],
+  "related": [
+   "debit",
+   "credit",
+   "trial balance",
+   "supporting document"
+  ]
+ },
+ "joint-venture": {
+  "ipa": {
+   "uk": "/ˌdʒɔɪnt ˈventʃə/",
+   "us": "/ˌdʒɔɪnt ˈventʃər/"
+  },
+  "syllables": "joint ven·ture",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“joint” có nguyên âm đôi /ɔɪ/ như “oi”, giữ âm /nt/ cuối.",
+   "“venture” nhấn âm đầu VEN-chə; “t” đọc /tʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "liên doanh",
+    "definition": "Một dự án hoặc công ty do hai hay nhiều bên cùng góp vốn và chia sẻ lợi nhuận, rủi ro.",
+    "pattern": "a joint venture with/between + N",
+    "examples": [
+     {
+      "en": "The car factory is a joint venture with a Japanese firm.",
+      "vi": "Nhà máy ô tô là liên doanh với một công ty Nhật."
+     },
+     {
+      "en": "They set up a joint venture in Hai Phong.",
+      "vi": "Họ lập một công ty liên doanh ở Hải Phòng."
+     },
+     {
+      "en": "Both partners own half of the joint venture.",
+      "vi": "Mỗi bên sở hữu một nửa liên doanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "joint ventures"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "set up a joint venture",
+    "vi": "thành lập liên doanh",
+    "example": "The two banks set up a joint venture."
+   },
+   {
+    "en": "joint venture company",
+    "vi": "công ty liên doanh"
+   },
+   {
+    "en": "joint venture partner",
+    "vi": "đối tác liên doanh"
+   },
+   {
+    "en": "form a joint venture",
+    "vi": "lập liên doanh"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt thường gặp là “JV”.",
+   "Từ “joint” ở đây là tính từ “chung”, giống trong “joint account” (tài khoản chung)."
+  ],
+  "confusables": [
+   {
+    "word": "partnership",
+    "note": "quan hệ hợp danh, đối tác nói chung."
+   }
+  ],
+  "synonyms": [
+   "partnership",
+   "alliance"
+  ],
+  "related": [
+   "merger",
+   "partner",
+   "investment",
+   "corporation"
+  ]
+ },
+ "junior-developer": {
+  "ipa": {
+   "uk": "/ˌdʒuːniə dɪˈveləpə/",
+   "us": "/ˌdʒuːniər dɪˈveləpər/"
+  },
+  "syllables": "jun·ior de·vel·op·er",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“junior” đọc /ˈdʒuːniə/: JOO-ni-ə.",
+   "“developer” nhấn âm hai: di-VEL-ə-pə."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lập trình viên mới vào nghề",
+    "definition": "Lập trình viên ít kinh nghiệm, thường dưới hai năm, cần được hướng dẫn.",
+    "examples": [
+     {
+      "en": "She started as a junior developer after university.",
+      "vi": "Cô ấy bắt đầu là lập trình viên junior sau đại học."
+     },
+     {
+      "en": "Junior developers learn a lot from code reviews.",
+      "vi": "Lập trình viên mới học được nhiều từ việc review mã."
+     },
+     {
+      "en": "We are hiring two junior developers.",
+      "vi": "Chúng tôi đang tuyển hai lập trình viên mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "junior developers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "junior web developer",
+    "vi": "lập trình viên web junior"
+   },
+   {
+    "en": "mentor a junior developer",
+    "vi": "kèm cặp lập trình viên mới"
+   }
+  ],
+  "usage_notes": [
+   "Trong tin tuyển dụng IT ở Việt Nam, cấp bậc hay ghi: Intern, Fresher, Junior, Middle, Senior."
+  ],
+  "antonyms": [
+   "senior developer"
+  ],
+  "related": [
+   "senior developer",
+   "fresher",
+   "intern",
+   "tech lead"
+  ]
+ },
+ "jack-o-lantern": {
+  "ipa": {
+   "uk": "/ˌdʒæk ə ˈlæntən/",
+   "us": "/ˈdʒæk ə ˌlæntərn/"
+  },
+  "syllables": "jack-o'-lan·tern",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc liền ba phần: JACK-ə-LAN-tən; “o'” là /ə/ rất nhẹ.",
+   "“jack” có /dʒ/ như “j” và /æ/ mở rộng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đèn bí ngô",
+    "definition": "Quả bí ngô khoét rỗng, khắc mặt người và đặt nến bên trong, trang trí dịp Halloween.",
+    "examples": [
+     {
+      "en": "We carved a jack-o'-lantern for Halloween.",
+      "vi": "Chúng tôi khắc một chiếc đèn bí ngô cho Halloween."
+     },
+     {
+      "en": "A jack-o'-lantern glowed on the doorstep.",
+      "vi": "Một chiếc đèn bí ngô sáng trước bậc cửa."
+     },
+     {
+      "en": "Her jack-o'-lantern had a big scary smile.",
+      "vi": "Đèn bí ngô của cô ấy có nụ cười to đáng sợ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jack-o'-lanterns"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "carve a jack-o'-lantern",
+    "vi": "khắc đèn bí ngô",
+    "example": "Dad helped me carve a jack-o'-lantern."
+   },
+   {
+    "en": "light a jack-o'-lantern",
+    "vi": "thắp đèn bí ngô"
+   }
+  ],
+  "usage_notes": [
+   "Viết đúng có dấu nháy và gạch nối: jack-o'-lantern. Không viết hoa trừ đầu câu."
+  ],
+  "related": [
+   "pumpkin",
+   "Halloween",
+   "trick or treat",
+   "lantern"
+  ]
+ },
+ "jade-emperor": {
+  "ipa": {
+   "uk": "/ˌdʒeɪd ˈempərə/",
+   "us": "/ˌdʒeɪd ˈempərər/"
+  },
+  "syllables": "Jade Em·per·or",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“Jade” /dʒeɪd/ có /dʒ/ như “j” và nguyên âm đôi “ây”.",
+   "“Emperor” nhấn âm đầu: EM-pə-rə."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ngọc Hoàng",
+    "definition": "Vị thần cai quản trời đất trong tín ngưỡng dân gian Việt Nam và Trung Hoa.",
+    "examples": [
+     {
+      "en": "The Kitchen Gods report to the Jade Emperor every year.",
+      "vi": "Hằng năm, Táo Quân lên trời tâu với Ngọc Hoàng."
+     },
+     {
+      "en": "There is a Jade Emperor Pagoda in Ho Chi Minh City.",
+      "vi": "Ở TP.HCM có chùa Ngọc Hoàng."
+     },
+     {
+      "en": "In the story, the Jade Emperor rewarded the kind boy.",
+      "vi": "Trong truyện, Ngọc Hoàng ban thưởng cho cậu bé tốt bụng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Jade Emperor Pagoda",
+    "vi": "chùa Ngọc Hoàng"
+   },
+   {
+    "en": "report to the Jade Emperor",
+    "vi": "tâu với Ngọc Hoàng"
+   }
+  ],
+  "usage_notes": [
+   "Là tên riêng nên viết hoa và dùng “the”: the Jade Emperor."
+  ],
+  "related": [
+   "Kitchen Gods' Day",
+   "heaven",
+   "emperor",
+   "folk tale"
+  ]
+ },
+ "jellied-meat": {
+  "ipa": {
+   "uk": "/ˌdʒelid ˈmiːt/",
+   "us": "/ˌdʒelid ˈmiːt/"
+  },
+  "syllables": "jel·lied meat",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“jellied” /ˈdʒelid/: âm đầu /dʒ/ như “j”; đuôi “-ied” đọc /id/.",
+   "“meat” /miːt/ i dài, giống “meet”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thịt đông",
+    "definition": "Thịt lợn (hoặc gà) nấu với bì, để nguội cho đông lại, món ăn Tết miền Bắc.",
+    "examples": [
+     {
+      "en": "Jellied meat is a Tet dish in the North.",
+      "vi": "Thịt đông là món ăn Tết miền Bắc."
+     },
+     {
+      "en": "Jellied meat only sets in cold weather.",
+      "vi": "Thịt đông chỉ đông được khi trời lạnh."
+     },
+     {
+      "en": "We ate jellied meat with pickled onions.",
+      "vi": "Chúng tôi ăn thịt đông với dưa hành."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bowl of jellied meat",
+    "vi": "một bát thịt đông"
+   },
+   {
+    "en": "jellied pork",
+    "vi": "thịt lợn đông"
+   }
+  ],
+  "usage_notes": [
+   "“Jelly” là thạch; “jellied” là được làm đông lại thành thạch. Ở Anh có món “jellied eels” (lươn đông)."
+  ],
+  "related": [
+   "sticky rice cake",
+   "pickled onions",
+   "pork"
+  ]
+ },
+ "joint-account": {
+  "ipa": {
+   "uk": "/ˌdʒɔɪnt əˈkaʊnt/",
+   "us": "/ˌdʒɔɪnt əˈkaʊnt/"
+  },
+  "syllables": "joint ac·count",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“joint” đọc /dʒɔɪnt/: “oi” là /ɔɪ/, giữ /nt/ cuối.",
+   "Nối /t/ sang “account”: “joi-nơ-KAUNT”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tài khoản chung",
+    "definition": "Tài khoản ngân hàng đứng tên hai người trở lên, thường là vợ chồng.",
+    "examples": [
+     {
+      "en": "My parents have a joint account.",
+      "vi": "Bố mẹ tôi có tài khoản chung."
+     },
+     {
+      "en": "We opened a joint account after the wedding.",
+      "vi": "Chúng tôi mở tài khoản chung sau đám cưới."
+     },
+     {
+      "en": "Both of us can use the joint account.",
+      "vi": "Cả hai chúng tôi đều dùng được tài khoản chung."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "joint accounts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "open a joint account",
+    "vi": "mở tài khoản chung",
+    "example": "Couples often open a joint account."
+   },
+   {
+    "en": "joint account holder",
+    "vi": "đồng chủ tài khoản",
+    "example": "Each joint account holder gets a card."
+   },
+   {
+    "en": "joint savings",
+    "vi": "tiền tiết kiệm chung",
+    "example": "Our joint savings are for a house."
+   }
+  ],
+  "usage_notes": [
+   "“Joint” ở đây là tính từ: chung, cùng nhau (joint project, joint decision).",
+   "Tài khoản một người đứng tên là “sole account” hoặc “individual account”."
+  ],
+  "synonyms": [
+   "shared account"
+  ],
+  "antonyms": [
+   "individual account"
+  ],
+  "related": [
+   "account holder",
+   "open an account",
+   "savings"
+  ]
+ },
+ "jeweller": {
+  "ipa": {
+   "uk": "/ˈdʒuːələ/",
+   "us": "/ˈdʒuːələr/"
+  },
+  "syllables": "jew·el·ler",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /ˈdʒuːələ/: “JU-ơ-lơ”, nhấn âm đầu; “j” là /dʒ/.",
+   "Mỹ viết “jeweler” nhưng phát âm gần như giống."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thợ kim hoàn; người bán trang sức",
+    "definition": "Người làm, sửa hoặc bán đồ trang sức, vàng bạc.",
+    "examples": [
+     {
+      "en": "The jeweller made our wedding rings.",
+      "vi": "Người thợ kim hoàn làm nhẫn cưới cho chúng tôi."
+     },
+     {
+      "en": "Hang Bac Street has many jewellers.",
+      "vi": "Phố Hàng Bạc có nhiều tiệm vàng bạc."
+     },
+     {
+      "en": "Ask the jeweller to clean your necklace.",
+      "vi": "Nhờ thợ kim hoàn làm sạch dây chuyền của bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jewellers"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "jeweler"
+   },
+   {
+    "label": "Danh từ",
+    "form": "jewellery (trang sức)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "jeweller's shop",
+    "vi": "tiệm vàng bạc",
+    "example": "There's a jeweller's shop next to the market."
+   },
+   {
+    "en": "at the jeweller's",
+    "vi": "ở tiệm kim hoàn",
+    "example": "I bought this ring at the jeweller's."
+   },
+   {
+    "en": "gold shop",
+    "vi": "tiệm vàng",
+    "example": "Vietnamese people buy gold at a gold shop."
+   }
+  ],
+  "usage_notes": [
+   "Anh viết “jeweller”, Mỹ viết “jeweler” (một chữ l).",
+   "Người Anh hay nói “at the jeweller's” để chỉ tiệm."
+  ],
+  "confusables": [
+   {
+    "word": "jewellery",
+    "note": "đồ trang sức (vật), không phải người."
+   }
+  ],
+  "synonyms": [
+   "goldsmith",
+   "silversmith"
+  ],
+  "related": [
+   "jewellery",
+   "ring",
+   "necklace",
+   "gold",
+   "blacksmith"
+  ]
+ },
+ "jewellery": {
+  "ipa": {
+   "uk": "/ˈdʒuːəlri/",
+   "us": "/ˈdʒuːəlri/"
+  },
+  "syllables": "jew·el·lery",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /ˈdʒuːəlri/: “JU-ơl-ri”, ba âm tiết; không đọc “giu-e-lơ-ri” bốn âm.",
+   "Mỹ viết “jewelry” và đọc giống vậy."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trang sức",
+    "definition": "Các món đeo để trang trí như nhẫn, dây chuyền, vòng, bông tai.",
+    "examples": [
+     {
+      "en": "She doesn't wear much jewellery.",
+      "vi": "Cô ấy không đeo nhiều trang sức."
+     },
+     {
+      "en": "My grandma gave me her gold jewellery.",
+      "vi": "Bà tôi tặng tôi trang sức vàng của bà."
+     },
+     {
+      "en": "Keep your jewellery in a safe place.",
+      "vi": "Cất trang sức ở nơi an toàn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Cách viết Mỹ",
+    "form": "jewelry"
+   },
+   {
+    "label": "Danh từ",
+    "form": "jewel (viên ngọc, món trang sức)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear jewellery",
+    "vi": "đeo trang sức",
+    "example": "Nurses can't wear jewellery at work."
+   },
+   {
+    "en": "gold jewellery",
+    "vi": "trang sức vàng",
+    "example": "Brides in Vietnam often wear gold jewellery."
+   },
+   {
+    "en": "a piece of jewellery",
+    "vi": "một món trang sức",
+    "example": "This is my favourite piece of jewellery."
+   },
+   {
+    "en": "jewellery box",
+    "vi": "hộp trang sức",
+    "example": "She keeps her rings in a jewellery box."
+   },
+   {
+    "en": "costume jewellery",
+    "vi": "trang sức giả, trang sức thời trang",
+    "example": "Costume jewellery is cheap and fun."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: some jewellery, a piece of jewellery; không nói “a jewellery” hay “jewelleries”.",
+   "Anh viết “jewellery”, Mỹ viết “jewelry”."
+  ],
+  "confusables": [
+   {
+    "word": "jeweller",
+    "note": "người làm hoặc bán trang sức."
+   },
+   {
+    "word": "jewel",
+    "note": "viên đá quý; đếm được."
+   }
+  ],
+  "synonyms": [
+   "jewelry",
+   "jewels"
+  ],
+  "related": [
+   "ring",
+   "necklace",
+   "bracelet",
+   "earrings",
+   "jeweller"
+  ]
+ },
+ "join-the-youth-union": {
+  "ipa": {
+   "uk": "/dʒɔɪn ðə ˈjuːθ ˌjuːniən/",
+   "us": "/dʒɔɪn ðə ˈjuːθ ˌjuːniən/"
+  },
+  "syllables": "join the Youth U·nion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“join” đọc /dʒɔɪn/: “giooin”, nguyên âm đôi /ɔɪ/ như trong “boy”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "được kết nạp Đoàn, vào Đoàn",
+    "definition": "Trở thành đoàn viên Đoàn Thanh niên.",
+    "examples": [
+     {
+      "en": "I joined the Youth Union on March 26th.",
+      "vi": "Tôi được kết nạp Đoàn vào ngày 26 tháng 3."
+     },
+     {
+      "en": "Students usually join the Youth Union in high school.",
+      "vi": "Học sinh thường vào Đoàn ở cấp ba."
+     },
+     {
+      "en": "She was proud to join the Youth Union.",
+      "vi": "Cô ấy tự hào khi được kết nạp Đoàn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "be admitted to the Youth Union",
+    "vi": "được kết nạp vào Đoàn",
+    "example": "Ten students were admitted to the Youth Union today."
+   },
+   {
+    "en": "Youth Union admission ceremony",
+    "vi": "lễ kết nạp Đoàn"
+   }
+  ],
+  "usage_notes": [
+   "“join” không cần giới từ: “join the Youth Union”, không nói “join in the Youth Union”.",
+   "Cách nói trang trọng hơn: “be admitted to the Youth Union”."
+  ],
+  "synonyms": [
+   "be admitted to the Youth Union"
+  ],
+  "related": [
+   "Youth Union",
+   "Youth Union member",
+   "Youth Union badge"
+  ]
+ },
+ "join-the-young-pioneers": {
+  "ipa": {
+   "uk": "/dʒɔɪn ðə ˌjʌŋ ˌpaɪəˈnɪəz/",
+   "us": "/dʒɔɪn ðə ˌjʌŋ ˌpaɪəˈnɪrz/"
+  },
+  "syllables": "join the Young Pi·o·neers",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“Pioneers” nhấn âm cuối và kết thúc bằng /z/: pai-ơ-NIA-z."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "được kết nạp Đội, vào Đội",
+    "definition": "Trở thành đội viên Đội Thiếu niên Tiền phong.",
+    "examples": [
+     {
+      "en": "I joined the Young Pioneers in grade 3.",
+      "vi": "Tôi được kết nạp Đội năm lớp 3."
+     },
+     {
+      "en": "Children who join the Young Pioneers get a red scarf.",
+      "vi": "Trẻ em vào Đội được nhận khăn quàng đỏ."
+     },
+     {
+      "en": "She cried with joy when she joined the Young Pioneers.",
+      "vi": "Cô bé khóc vì vui khi được kết nạp Đội."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "be admitted to the Young Pioneers",
+    "vi": "được kết nạp Đội"
+   },
+   {
+    "en": "Young Pioneer admission ceremony",
+    "vi": "lễ kết nạp đội viên"
+   }
+  ],
+  "usage_notes": [
+   "Dùng dạng số nhiều “the Young Pioneers” khi nói về tổ chức. “join” không cần giới từ."
+  ],
+  "related": [
+   "Young Pioneer",
+   "red scarf",
+   "Pioneer badge"
+  ]
+ },
+ "judge": {
+  "ipa": {
+   "uk": "/dʒʌdʒ/",
+   "us": "/dʒʌdʒ/"
+  },
+  "syllables": "judge",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /dʒʌdʒ/: “giắt-ch”. Âm đầu và âm cuối đều là /dʒ/; chữ “d” trong “dg” câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thẩm phán, quan tòa",
+    "definition": "Người có quyền xét xử và đưa ra phán quyết tại tòa án.",
+    "examples": [
+     {
+      "en": "The judge listened to both sides.",
+      "vi": "Thẩm phán lắng nghe cả hai bên."
+     },
+     {
+      "en": "She wants to become a judge.",
+      "vi": "Cô ấy muốn trở thành thẩm phán."
+     },
+     {
+      "en": "The judge gave him a fine.",
+      "vi": "Thẩm phán phạt tiền anh ta."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "giám khảo",
+    "definition": "Người chấm điểm, chọn người thắng trong cuộc thi.",
+    "examples": [
+     {
+      "en": "The judges chose her as the winner.",
+      "vi": "Ban giám khảo chọn cô ấy là người thắng cuộc."
+     },
+     {
+      "en": "He is a judge on a TV singing show.",
+      "vi": "Anh ấy là giám khảo một chương trình ca hát."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đánh giá, phán xét",
+    "definition": "Đưa ra ý kiến về ai hoặc điều gì; chấm điểm cuộc thi.",
+    "examples": [
+     {
+      "en": "Don't judge people by their clothes.",
+      "vi": "Đừng đánh giá người khác qua quần áo."
+     },
+     {
+      "en": "Who will judge the drawing contest?",
+      "vi": "Ai sẽ chấm cuộc thi vẽ?"
+     },
+     {
+      "en": "It's hard to judge the distance at night.",
+      "vi": "Ban đêm khó ước lượng khoảng cách."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người biết đánh giá",
+    "definition": "Người có khả năng nhận xét đúng về một điều gì.",
+    "examples": [
+     {
+      "en": "She's a good judge of character.",
+      "vi": "Cô ấy rất biết nhìn người."
+     },
+     {
+      "en": "I'm no judge of wine.",
+      "vi": "Tôi không rành về rượu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "judges"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "judged"
+   },
+   {
+    "label": "Danh từ",
+    "form": "judgement / judgment",
+    "ipa": "/ˈdʒʌdʒmənt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "judge by / from",
+    "vi": "đánh giá qua",
+    "example": "Judging by the sky, it will rain soon."
+   },
+   {
+    "en": "judge a competition",
+    "vi": "chấm thi"
+   },
+   {
+    "en": "a panel of judges",
+    "vi": "ban giám khảo"
+   },
+   {
+    "en": "good judge of character",
+    "vi": "người biết nhìn người"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "don't judge a book by its cover",
+    "vi": "đừng trông mặt mà bắt hình dong",
+    "example": "He looks shy but he's funny. Don't judge a book by its cover."
+   }
+  ],
+  "usage_notes": [
+   "“judging by/from…” đứng đầu câu nghĩa là “xét theo…”.",
+   "Danh từ “judgement” (Anh) / “judgment” (Mỹ) nghĩa là phán quyết hoặc khả năng phán đoán."
+  ],
+  "synonyms": [
+   "evaluate",
+   "assess"
+  ],
+  "related": [
+   "court",
+   "lawyer",
+   "law",
+   "referee",
+   "trial"
+  ]
+ },
+ "juicer": {
+  "ipa": {
+   "uk": "/ˈdʒuːsə/",
+   "us": "/ˈdʒuːsər/"
+  },
+  "syllables": "juic·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“juicer” đọc /ˈdʒuːsə/: âm /dʒ/ như “ch” rung, /uː/ dài.",
+   "Âm giữa là /s/, không phải /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy ép trái cây",
+    "definition": "Máy hoặc dụng cụ dùng để ép lấy nước từ trái cây, rau củ.",
+    "examples": [
+     {
+      "en": "I make orange juice with a juicer.",
+      "vi": "Tôi làm nước cam bằng máy ép."
+     },
+     {
+      "en": "This juicer is easy to clean.",
+      "vi": "Máy ép này dễ vệ sinh."
+     },
+     {
+      "en": "She bought a slow juicer for carrots.",
+      "vi": "Cô ấy mua máy ép chậm để ép cà rốt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "juicers"
+   },
+   {
+    "label": "Danh từ",
+    "form": "juice"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "slow juicer",
+    "vi": "máy ép chậm"
+   },
+   {
+    "en": "citrus juicer",
+    "vi": "dụng cụ vắt cam chanh"
+   },
+   {
+    "en": "fresh juice",
+    "vi": "nước ép tươi",
+    "example": "Fresh juice is better than bottled juice."
+   }
+  ],
+  "usage_notes": [
+   "Máy ép tách bã ra; còn “blender” xay nhuyễn cả bã.",
+   "“Squeeze” là động từ vắt (cam, chanh)."
+  ],
+  "confusables": [
+   {
+    "word": "blender",
+    "note": "máy xay sinh tố."
+   }
+  ],
+  "related": [
+   "blender",
+   "juice",
+   "squeeze",
+   "mixer"
+  ]
+ },
+ "job-posting": {
+  "ipa": {
+   "uk": "/ˈdʒɒb ˌpəʊstɪŋ/",
+   "us": "/ˈdʒɑːb ˌpoʊstɪŋ/"
+  },
+  "syllables": "job post·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“job” mở đầu /dʒ/ như “gi” và có /b/ cuối: GIÓP.",
+   "“posting” có /əʊ/: PÂUS-ting."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tin tuyển dụng",
+    "definition": "Thông báo tuyển người đăng trên mạng hoặc báo.",
+    "examples": [
+     {
+      "en": "I saw a job posting on TopCV.",
+      "vi": "Tôi thấy một tin tuyển dụng trên TopCV."
+     },
+     {
+      "en": "The job posting asks for two years of experience.",
+      "vi": "Tin tuyển dụng yêu cầu hai năm kinh nghiệm."
+     },
+     {
+      "en": "Read the job posting carefully before you apply.",
+      "vi": "Đọc kỹ tin tuyển dụng trước khi ứng tuyển."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "job postings"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "post a job",
+    "vi": "đăng tin tuyển dụng"
+   },
+   {
+    "en": "apply for a job posting",
+    "vi": "ứng tuyển theo tin"
+   },
+   {
+    "en": "job ad",
+    "vi": "quảng cáo tuyển dụng"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay nói “job advert” hoặc “job ad”.",
+   "Tin tuyển dụng thường gồm “job description” (mô tả công việc) và “requirements” (yêu cầu)."
+  ],
+  "confusables": [
+   {
+    "word": "job description",
+    "note": "phần mô tả nhiệm vụ của công việc."
+   }
+  ],
+  "synonyms": [
+   "job ad",
+   "job advert",
+   "job listing"
+  ],
+  "related": [
+   "vacancy",
+   "job description",
+   "apply",
+   "recruiter"
+  ]
+ },
+ "job-description": {
+  "ipa": {
+   "uk": "/ˈdʒɒb dɪˌskrɪpʃn/",
+   "us": "/ˈdʒɑːb dɪˌskrɪpʃn/"
+  },
+  "syllables": "job de·scrip·tion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“description” trọng âm âm hai: đi-XKRÍP-shần.",
+   "Cụm /skr/ đọc liền, không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mô tả công việc",
+    "definition": "Văn bản liệt kê nhiệm vụ, trách nhiệm và yêu cầu của một vị trí.",
+    "examples": [
+     {
+      "en": "Please read the job description before the interview.",
+      "vi": "Hãy đọc mô tả công việc trước buổi phỏng vấn."
+     },
+     {
+      "en": "Making coffee is not in my job description.",
+      "vi": "Pha cà phê không nằm trong mô tả công việc của tôi."
+     },
+     {
+      "en": "The job description says English is required.",
+      "vi": "Mô tả công việc ghi là cần tiếng Anh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "job descriptions"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "write a job description",
+    "vi": "viết mô tả công việc"
+   },
+   {
+    "en": "in the job description",
+    "vi": "trong mô tả công việc"
+   },
+   {
+    "en": "JD",
+    "vi": "viết tắt của job description"
+   }
+  ],
+  "usage_notes": [
+   "Trong công ty Việt Nam hay nói tắt “JD”.",
+   "Dùng giới từ “in”: It's not in my job description (không phải việc của tôi)."
+  ],
+  "confusables": [
+   {
+    "word": "job posting",
+    "note": "tin tuyển dụng nói chung."
+   }
+  ],
+  "synonyms": [
+   "JD"
+  ],
+  "related": [
+   "job posting",
+   "job title",
+   "responsibility",
+   "qualifications"
+  ]
+ },
+ "job-seeker": {
+  "ipa": {
+   "uk": "/ˈdʒɒb ˌsiːkə/",
+   "us": "/ˈdʒɑːb ˌsiːkər/"
+  },
+  "syllables": "job seek·er",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“seeker” có /iː/ dài: XII-kơ.",
+   "Trọng âm cụm ở “job”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người tìm việc",
+    "definition": "Người đang đi tìm việc làm.",
+    "examples": [
+     {
+      "en": "The job fair attracted thousands of job seekers.",
+      "vi": "Ngày hội việc làm thu hút hàng nghìn người tìm việc."
+     },
+     {
+      "en": "Many young job seekers use social media.",
+      "vi": "Nhiều người trẻ tìm việc dùng mạng xã hội."
+     },
+     {
+      "en": "This website offers free advice for job seekers.",
+      "vi": "Trang web này tư vấn miễn phí cho người tìm việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "job seekers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "young job seekers",
+    "vi": "người trẻ tìm việc"
+   },
+   {
+    "en": "help job seekers",
+    "vi": "hỗ trợ người tìm việc"
+   },
+   {
+    "en": "job-seeking",
+    "vi": "việc tìm việc"
+   }
+  ],
+  "usage_notes": [
+   "Cũng viết “jobseeker”. Trong văn bản chính thức ở Anh dùng cho người đang thất nghiệp và tìm việc.",
+   "Khác “applicant” (người đã nộp đơn cho một vị trí cụ thể)."
+  ],
+  "confusables": [
+   {
+    "word": "applicant",
+    "note": "ứng viên đã nộp đơn."
+   }
+  ],
+  "synonyms": [
+   "jobseeker"
+  ],
+  "antonyms": [
+   "employer"
+  ],
+  "related": [
+   "job candidate",
+   "unemployed",
+   "job fair",
+   "resume"
+  ]
+ },
+ "job-hopping": {
+  "ipa": {
+   "uk": "/ˈdʒɒb ˌhɒpɪŋ/",
+   "us": "/ˈdʒɑːb ˌhɑːpɪŋ/"
+  },
+  "syllables": "job hop·ping",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“hopping” có /h/ bật hơi và /ɒ/ ngắn: HÓP-ping.",
+   "Đọc liền hai từ, trọng âm ở “job”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhảy việc",
+    "definition": "Thói quen chuyển từ công việc này sang công việc khác sau thời gian ngắn.",
+    "examples": [
+     {
+      "en": "Job hopping is common among young people.",
+      "vi": "Nhảy việc phổ biến ở giới trẻ."
+     },
+     {
+      "en": "Too much job hopping may look bad on your CV.",
+      "vi": "Nhảy việc quá nhiều có thể làm CV xấu đi."
+     },
+     {
+      "en": "He got a higher salary through job hopping.",
+      "vi": "Anh ấy được lương cao hơn nhờ nhảy việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "job-hop"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "job-hopper"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "frequent job hopping",
+    "vi": "nhảy việc thường xuyên"
+   },
+   {
+    "en": "job-hopper",
+    "vi": "người hay nhảy việc"
+   },
+   {
+    "en": "change jobs",
+    "vi": "đổi việc"
+   }
+  ],
+  "usage_notes": [
+   "Có thể viết “job-hopping” hoặc “job hopping”.",
+   "Cách nói trung tính hơn: change jobs often."
+  ],
+  "related": [
+   "resign",
+   "career path",
+   "job offer",
+   "quit"
+  ]
+ },
+ "job-candidate": {
+  "ipa": {
+   "uk": "/ˈdʒɒb ˌkændɪdət/",
+   "us": "/ˈdʒɑːb ˌkændɪdeɪt/"
+  },
+  "syllables": "job can·di·date",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“candidate” trọng âm âm đầu: KÆN-đi-đợt (Anh) hoặc KÆN-đi-đây-t (Mỹ).",
+   "Đừng đọc “can-đi-đết” đều các âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ứng viên",
+    "definition": "Người đang ứng tuyển và được xem xét cho một vị trí công việc.",
+    "examples": [
+     {
+      "en": "We interviewed ten job candidates this week.",
+      "vi": "Tuần này chúng tôi phỏng vấn mười ứng viên."
+     },
+     {
+      "en": "A strong job candidate has good English.",
+      "vi": "Ứng viên mạnh có tiếng Anh tốt."
+     },
+     {
+      "en": "Each job candidate must take a short test.",
+      "vi": "Mỗi ứng viên phải làm một bài kiểm tra ngắn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "job candidates"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ideal candidate",
+    "vi": "ứng viên lý tưởng"
+   },
+   {
+    "en": "strong candidate",
+    "vi": "ứng viên sáng giá"
+   },
+   {
+    "en": "shortlisted candidate",
+    "vi": "ứng viên vào vòng trong"
+   }
+  ],
+  "usage_notes": [
+   "Trong thực tế thường chỉ nói “candidate”.",
+   "“Candidate” còn là thí sinh dự thi hoặc ứng cử viên bầu cử."
+  ],
+  "confusables": [
+   {
+    "word": "applicant",
+    "note": "người nộp đơn; gần nghĩa với candidate."
+   }
+  ],
+  "synonyms": [
+   "candidate",
+   "applicant"
+  ],
+  "related": [
+   "interviewer",
+   "shortlist",
+   "job seeker",
+   "resume"
+  ]
+ },
+ "job-offer": {
+  "ipa": {
+   "uk": "/ˈdʒɒb ˌɒfə/",
+   "us": "/ˈdʒɑːb ˌɔːfər/"
+  },
+  "syllables": "job of·fer",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“offer” trọng âm âm đầu: Ó-phơ; giọng Mỹ O-phơr.",
+   "Âm /b/ cuối “job” nối nhẹ sang “offer”: gió-bó-phơ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lời mời nhận việc",
+    "definition": "Đề nghị chính thức của công ty mời ai vào làm, thường kèm mức lương.",
+    "examples": [
+     {
+      "en": "I got a job offer from a bank!",
+      "vi": "Tôi nhận được lời mời làm việc từ một ngân hàng!"
+     },
+     {
+      "en": "She accepted the job offer in Hanoi.",
+      "vi": "Cô ấy nhận lời mời làm việc ở Hà Nội."
+     },
+     {
+      "en": "He turned down two job offers.",
+      "vi": "Anh ấy từ chối hai lời mời nhận việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "job offers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "accept a job offer",
+    "vi": "nhận lời mời làm việc"
+   },
+   {
+    "en": "turn down a job offer",
+    "vi": "từ chối lời mời làm việc"
+   },
+   {
+    "en": "receive a job offer",
+    "vi": "nhận được lời mời làm việc"
+   },
+   {
+    "en": "offer letter",
+    "vi": "thư mời nhận việc"
+   }
+  ],
+  "usage_notes": [
+   "Thư chính thức gọi là “offer letter”.",
+   "Có thể nói ngắn: I got an offer."
+  ],
+  "confusables": [
+   {
+    "word": "job posting",
+    "note": "tin tuyển dụng, chưa phải lời mời riêng cho bạn."
+   }
+  ],
+  "synonyms": [
+   "offer"
+  ],
+  "antonyms": [
+   "rejection"
+  ],
+  "related": [
+   "hire",
+   "salary",
+   "contract",
+   "negotiate"
+  ]
+ },
+ "job-fair": {
+  "ipa": {
+   "uk": "/ˈdʒɒb feə/",
+   "us": "/ˈdʒɑːb fer/"
+  },
+  "syllables": "job fair",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“fair” đọc /feə/ (Anh) hoặc /fer/ (Mỹ), giống “fare”.",
+   "Âm /b/ cuối “job” đọc rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngày hội việc làm",
+    "definition": "Sự kiện nơi nhiều công ty đặt gian hàng để gặp và tuyển người.",
+    "examples": [
+     {
+      "en": "Our university holds a job fair every spring.",
+      "vi": "Trường tôi tổ chức ngày hội việc làm mỗi mùa xuân."
+     },
+     {
+      "en": "I handed out my CV at the job fair.",
+      "vi": "Tôi phát CV ở ngày hội việc làm."
+     },
+     {
+      "en": "More than 100 companies joined the job fair.",
+      "vi": "Hơn 100 công ty tham gia ngày hội việc làm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "job fairs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "attend a job fair",
+    "vi": "tham dự ngày hội việc làm"
+   },
+   {
+    "en": "careers fair",
+    "vi": "hội chợ nghề nghiệp (Anh)"
+   },
+   {
+    "en": "virtual job fair",
+    "vi": "ngày hội việc làm trực tuyến"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh cũng gọi “careers fair”.",
+   "Dùng “at the job fair” khi nói ở đó."
+  ],
+  "confusables": [
+   {
+    "word": "trade fair",
+    "note": "hội chợ thương mại."
+   }
+  ],
+  "synonyms": [
+   "careers fair"
+  ],
+  "related": [
+   "job seeker",
+   "recruiter",
+   "resume",
+   "graduate"
+  ]
+ },
+ "job-title": {
+  "ipa": {
+   "uk": "/ˈdʒɒb ˌtaɪtl/",
+   "us": "/ˈdʒɑːb ˌtaɪtl/"
+  },
+  "syllables": "job ti·tle",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“title” đọc TAI-tồ, âm cuối /tl/ không có nguyên âm.",
+   "Giọng Mỹ âm /t/ giữa nghe gần /d/: TAI-đồ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chức danh",
+    "definition": "Tên gọi chính thức của vị trí công việc.",
+    "examples": [
+     {
+      "en": "What's your job title?",
+      "vi": "Chức danh của bạn là gì?"
+     },
+     {
+      "en": "Her job title is Marketing Manager.",
+      "vi": "Chức danh của cô ấy là Trưởng phòng Marketing."
+     },
+     {
+      "en": "Write your job title under your name.",
+      "vi": "Ghi chức danh dưới tên bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "job titles"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "official job title",
+    "vi": "chức danh chính thức"
+   },
+   {
+    "en": "change your job title",
+    "vi": "đổi chức danh"
+   },
+   {
+    "en": "senior",
+    "vi": "cấp cao"
+   },
+   {
+    "en": "junior",
+    "vi": "cấp thấp, mới vào"
+   }
+  ],
+  "usage_notes": [
+   "Trên danh thiếp, email thường ghi job title dưới tên.",
+   "Viết hoa các từ chính khi viết chức danh cụ thể: Sales Executive."
+  ],
+  "confusables": [
+   {
+    "word": "job description",
+    "note": "mô tả công việc, không phải tên vị trí."
+   }
+  ],
+  "synonyms": [
+   "position",
+   "role"
+  ],
+  "related": [
+   "job description",
+   "promotion",
+   "career path",
+   "business card"
+  ]
+ },
+ "job-security": {
+  "ipa": {
+   "uk": "/ˈdʒɒb sɪˌkjʊərəti/",
+   "us": "/ˈdʒɑːb səˌkjʊrəti/"
+  },
+  "syllables": "job se·cu·ri·ty",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“security” trọng âm âm hai: xi-KIU-rờ-ti.",
+   "Âm /dʒ/ của “job” như “gi” Việt nhưng tròn môi hơn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự ổn định công việc",
+    "definition": "Mức độ chắc chắn rằng mình sẽ không bị mất việc.",
+    "examples": [
+     {
+      "en": "Government jobs offer good job security.",
+      "vi": "Làm nhà nước thì công việc ổn định."
+     },
+     {
+      "en": "Many young people care more about pay than job security.",
+      "vi": "Nhiều người trẻ coi trọng lương hơn sự ổn định."
+     },
+     {
+      "en": "There's little job security in freelance work.",
+      "vi": "Làm tự do thì ít ổn định."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "good job security",
+    "vi": "công việc ổn định"
+   },
+   {
+    "en": "lack of job security",
+    "vi": "thiếu ổn định"
+   },
+   {
+    "en": "permanent contract",
+    "vi": "hợp đồng không thời hạn"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: There is no job security.",
+   "Trái nghĩa: job insecurity."
+  ],
+  "synonyms": [
+   "job stability"
+  ],
+  "antonyms": [
+   "job insecurity"
+  ],
+  "related": [
+   "contract",
+   "lay off",
+   "trade union",
+   "full-time"
+  ]
+ },
+ "justice": {
+  "ipa": {
+   "uk": "/ˈdʒʌstɪs/",
+   "us": "/ˈdʒʌstɪs/"
+  },
+  "syllables": "jus·tice",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: JUS-tice; âm cuối đọc /tɪs/, không phải “tai”.",
+   "Âm /dʒ/ đầu đọc như “ch” bật hơi có rung, không đọc như “d” tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "công lý, sự công bằng",
+    "definition": "Sự đối xử công bằng, đúng lẽ phải với mọi người.",
+    "examples": [
+     {
+      "en": "The families are still fighting for justice.",
+      "vi": "Các gia đình vẫn đang đấu tranh đòi công lý."
+     },
+     {
+      "en": "Everyone wants justice for the victims.",
+      "vi": "Ai cũng muốn công lý cho các nạn nhân."
+     },
+     {
+      "en": "There is no justice in this decision.",
+      "vi": "Quyết định này chẳng công bằng chút nào."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tư pháp, pháp luật",
+    "definition": "Hệ thống luật pháp xử lý và trừng phạt người phạm tội.",
+    "examples": [
+     {
+      "en": "The criminals were brought to justice.",
+      "vi": "Bọn tội phạm đã bị đưa ra trước pháp luật."
+     },
+     {
+      "en": "She works for the Ministry of Justice.",
+      "vi": "Cô ấy làm việc ở Bộ Tư pháp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thẩm phán",
+    "definition": "Chức danh của thẩm phán ở một số tòa án (Mỹ, Anh).",
+    "examples": [
+     {
+      "en": "He became a justice of the Supreme Court.",
+      "vi": "Ông ấy trở thành thẩm phán Tòa án Tối cao."
+     },
+     {
+      "en": "The justice asked the lawyer a question.",
+      "vi": "Vị thẩm phán đặt câu hỏi cho luật sư."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "just"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "injustice"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bring somebody to justice",
+    "vi": "đưa ai ra trước pháp luật"
+   },
+   {
+    "en": "social justice",
+    "vi": "công bằng xã hội"
+   },
+   {
+    "en": "criminal justice system",
+    "vi": "hệ thống tư pháp hình sự"
+   },
+   {
+    "en": "do justice to",
+    "vi": "thể hiện đúng giá trị",
+    "example": "The photo doesn't do justice to the beach."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "do somebody/something justice",
+    "vi": "thể hiện đúng, xứng tầm với ai/cái gì",
+    "example": "This photo doesn't do you justice."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa chính không đếm được: không nói “a justice” khi nói về công lý.",
+   "Phân biệt “justice” (công lý nói chung) và “fairness” (sự công bằng trong đối xử hằng ngày)."
+  ],
+  "synonyms": [
+   "fairness",
+   "equality"
+  ],
+  "antonyms": [
+   "injustice",
+   "unfairness"
+  ],
+  "related": [
+   "law",
+   "court",
+   "judge",
+   "fair"
+  ]
+ },
+ "jury": {
+  "ipa": {
+   "uk": "/ˈdʒʊəri/",
+   "us": "/ˈdʒʊri/"
+  },
+  "syllables": "ju·ry",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: JU-ry; giọng Anh /ˈdʒʊəri/, giọng Mỹ /ˈdʒʊri/.",
+   "Âm /dʒ/ đầu không đọc như “giu” tiếng Việt mà như “ch” có rung."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bồi thẩm đoàn",
+    "definition": "Nhóm người dân được chọn để nghe vụ án và quyết định bị cáo có tội hay không.",
+    "examples": [
+     {
+      "en": "The jury found him guilty.",
+      "vi": "Bồi thẩm đoàn tuyên anh ta có tội."
+     },
+     {
+      "en": "The jury took two days to decide.",
+      "vi": "Bồi thẩm đoàn mất hai ngày để ra quyết định."
+     },
+     {
+      "en": "She was asked to serve on a jury.",
+      "vi": "Cô ấy được mời tham gia bồi thẩm đoàn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ban giám khảo",
+    "definition": "Nhóm người chấm điểm một cuộc thi.",
+    "examples": [
+     {
+      "en": "The jury chose her film as the winner.",
+      "vi": "Ban giám khảo chọn bộ phim của cô ấy thắng giải."
+     },
+     {
+      "en": "The jury included three famous directors.",
+      "vi": "Ban giám khảo có ba đạo diễn nổi tiếng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "juries"
+   },
+   {
+    "label": "Thành viên",
+    "form": "juror",
+    "ipa": "/ˈdʒʊərə(r)/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "serve on a jury",
+    "vi": "làm bồi thẩm"
+   },
+   {
+    "en": "the jury found",
+    "vi": "bồi thẩm đoàn tuyên",
+    "example": "The jury found her not guilty."
+   },
+   {
+    "en": "jury trial",
+    "vi": "phiên tòa có bồi thẩm đoàn"
+   },
+   {
+    "en": "the jury is out",
+    "vi": "chưa có kết luận"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "the jury is (still) out",
+    "vi": "vẫn chưa ngã ngũ, chưa ai kết luận được",
+    "example": "The jury is still out on whether the plan will work."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ tập hợp: tiếng Anh – Anh có thể dùng động từ số nhiều (The jury are…), tiếng Anh – Mỹ dùng số ít.",
+   "Việt Nam không có bồi thẩm đoàn kiểu Anh – Mỹ; hệ thống của ta dùng “hội thẩm nhân dân”."
+  ],
+  "synonyms": [
+   "panel",
+   "judges"
+  ],
+  "related": [
+   "court",
+   "judge",
+   "trial",
+   "verdict",
+   "guilty"
+  ]
+ },
+ "japan": {
+  "ipa": {
+   "uk": "/dʒəˈpæn/",
+   "us": "/dʒəˈpæn/"
+  },
+  "syllables": "Ja·pan",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: ja-PAN; âm đầu nhẹ /dʒə/, không đọc “gia-pan” đều hai âm.",
+   "“Japanese” lại nhấn âm cuối: ja-pa-NESE /ˌdʒæpəˈniːz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Nhật Bản",
+    "definition": "Quốc đảo ở Đông Á, thủ đô là Tokyo.",
+    "examples": [
+     {
+      "en": "I want to see cherry blossoms in Japan.",
+      "vi": "Tôi muốn ngắm hoa anh đào ở Nhật Bản."
+     },
+     {
+      "en": "Many Vietnamese people work in Japan.",
+      "vi": "Nhiều người Việt làm việc ở Nhật Bản."
+     },
+     {
+      "en": "Japan has very fast trains.",
+      "vi": "Nhật Bản có tàu cao tốc rất nhanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch / Ngôn ngữ",
+    "form": "Japanese"
+   }
+  ],
+  "usage_notes": [
+   "Người Nhật và tiếng Nhật đều là “Japanese”; không nói “Japan people”.",
+   "Không dùng “the” trước Japan."
+  ],
+  "related": [
+   "Tokyo",
+   "Japanese",
+   "Asia",
+   "Korea",
+   "kimono"
+  ]
+ },
+ "jordan": {
+  "ipa": {
+   "uk": "/ˈdʒɔːdn/",
+   "us": "/ˈdʒɔːrdn/"
+  },
+  "syllables": "Jor·dan",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: JOR-dan; âm cuối /dn/ gần như không có nguyên âm.",
+   "“J” đọc /dʒ/, không đọc “gio-đan”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Jordan",
+    "definition": "Quốc gia ở Trung Đông, có thành cổ Petra, thủ đô là Amman.",
+    "examples": [
+     {
+      "en": "Petra in Jordan is carved into rock.",
+      "vi": "Thành Petra ở Jordan được tạc vào đá."
+     },
+     {
+      "en": "Amman is the capital of Jordan.",
+      "vi": "Amman là thủ đô của Jordan."
+     },
+     {
+      "en": "You can float in the Dead Sea in Jordan.",
+      "vi": "Bạn có thể nổi trên Biển Chết ở Jordan."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Jordanian"
+   }
+  ],
+  "usage_notes": [
+   "“Jordan” còn là tên người (Michael Jordan) và tên sông Jordan.",
+   "Người Jordan là “Jordanian”."
+  ],
+  "related": [
+   "Amman",
+   "Petra",
+   "Jordanian",
+   "Dead Sea",
+   "Middle East"
+  ]
+ },
+ "jamaica": {
+  "ipa": {
+   "uk": "/dʒəˈmeɪkə/",
+   "us": "/dʒəˈmeɪkə/"
+  },
+  "syllables": "Ja·mai·ca",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: ja-MAY-ca; “j” đọc /dʒ/, “mai” đọc /meɪ/ (mây).",
+   "Không đọc “gia-mai-ca”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Jamaica",
+    "definition": "Quốc đảo ở vùng Caribe, thủ đô là Kingston.",
+    "examples": [
+     {
+      "en": "Reggae music comes from Jamaica.",
+      "vi": "Nhạc reggae bắt nguồn từ Jamaica."
+     },
+     {
+      "en": "Usain Bolt is from Jamaica.",
+      "vi": "Usain Bolt đến từ Jamaica."
+     },
+     {
+      "en": "Kingston is the capital of Jamaica.",
+      "vi": "Kingston là thủ đô của Jamaica."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Jamaican",
+    "ipa": "/dʒəˈmeɪkən/"
+   }
+  ],
+  "usage_notes": [
+   "Ngôn ngữ chính thức là tiếng Anh."
+  ],
+  "related": [
+   "Kingston",
+   "Caribbean",
+   "reggae",
+   "Cuba"
+  ]
+ },
+ "japanese": {
+  "ipa": {
+   "uk": "/ˌdʒæpəˈniːz/",
+   "us": "/ˌdʒæpəˈniːz/"
+  },
+  "syllables": "Jap·a·nese",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm cuối: ja-pa-NEEZ; “J” là /dʒ/, âm cuối /z/.",
+   "Khác “Japan” /dʒəˈpæn/ nhấn âm hai."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "(thuộc) Nhật Bản",
+    "definition": "Thuộc về Nhật Bản, người Nhật hoặc tiếng Nhật.",
+    "examples": [
+     {
+      "en": "Japanese cars are popular in Vietnam.",
+      "vi": "Xe hơi Nhật được ưa chuộng ở Việt Nam."
+     },
+     {
+      "en": "We tried Japanese food in District 1.",
+      "vi": "Chúng tôi đã ăn thử đồ Nhật ở Quận 1."
+     },
+     {
+      "en": "He works for a Japanese company.",
+      "vi": "Anh ấy làm việc cho một công ty Nhật."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người Nhật",
+    "definition": "Người mang quốc tịch hoặc gốc Nhật Bản.",
+    "pattern": "the Japanese",
+    "examples": [
+     {
+      "en": "The Japanese are known for being on time.",
+      "vi": "Người Nhật nổi tiếng đúng giờ."
+     },
+     {
+      "en": "Many Japanese enjoy visiting Da Nang.",
+      "vi": "Nhiều người Nhật thích đến Đà Nẵng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng Nhật",
+    "definition": "Ngôn ngữ của Nhật Bản.",
+    "examples": [
+     {
+      "en": "My sister studies Japanese to work in Osaka.",
+      "vi": "Chị tôi học tiếng Nhật để sang Osaka làm việc."
+     },
+     {
+      "en": "Japanese uses three writing systems.",
+      "vi": "Tiếng Nhật dùng ba hệ chữ viết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều (người)",
+    "form": "Japanese"
+   },
+   {
+    "label": "Danh từ (nước)",
+    "form": "Japan"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "speak Japanese",
+    "vi": "nói tiếng Nhật"
+   },
+   {
+    "en": "Japanese food",
+    "vi": "món ăn Nhật"
+   },
+   {
+    "en": "Japanese company",
+    "vi": "công ty Nhật"
+   },
+   {
+    "en": "learn Japanese",
+    "vi": "học tiếng Nhật",
+    "example": "He learns Japanese online every night."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều của người vẫn là “Japanese”; không nói “Japaneses”.",
+   "Tránh gọi tắt “Jap” vì mang tính xúc phạm."
+  ],
+  "related": [
+   "Japan",
+   "Tokyo",
+   "sushi",
+   "Korean"
+  ]
+ },
+ "jicama": {
+  "ipa": {
+   "uk": "/ˈhɪkəmə/",
+   "us": "/ˈhiːkəmə/"
+  },
+  "syllables": "ji·ca·ma",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Chữ “j” đọc /h/ như tiếng Tây Ban Nha: HI-kə-mə, không đọc “gi-ca-ma”.",
+   "Nhấn âm đầu, hai âm sau rất nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "củ đậu, củ sắn (miền Nam)",
+    "definition": "Củ tròn, vỏ vàng nâu mỏng, ruột trắng, ăn giòn ngọt.",
+    "examples": [
+     {
+      "en": "Jicama is used in fresh spring rolls in the south.",
+      "vi": "Củ sắn được cho vào bò bía ở miền Nam."
+     },
+     {
+      "en": "Peeled jicama dipped in chilli salt is a great snack.",
+      "vi": "Củ đậu chấm muối ớt là món ăn vặt tuyệt vời."
+     },
+     {
+      "en": "Jicama is sweet and crunchy.",
+      "vi": "Củ đậu ngọt và giòn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jicamas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "jicama salad",
+    "vi": "gỏi củ đậu"
+   },
+   {
+    "en": "raw jicama",
+    "vi": "củ đậu ăn sống"
+   },
+   {
+    "en": "jicama sticks",
+    "vi": "củ đậu cắt que"
+   }
+  ],
+  "usage_notes": [
+   "Từ gốc Mexico; còn gọi là “yam bean” hoặc “Mexican turnip”.",
+   "Ở miền Nam “củ sắn” là củ đậu, khác với “sắn” miền Bắc (cassava)."
+  ],
+  "confusables": [
+   {
+    "word": "cassava",
+    "note": "sắn, khoai mì – củ nhiều tinh bột, phải nấu chín."
+   }
+  ],
+  "synonyms": [
+   "yam bean"
+  ],
+  "related": [
+   "cassava",
+   "turnip",
+   "radish"
+  ]
+ },
+ "jump-down": {
+  "ipa": {
+   "uk": "/ˌdʒʌmp ˈdaʊn/",
+   "us": "/ˌdʒʌmp ˈdaʊn/"
+  },
+  "syllables": "jump down",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“jump” /dʒʌmp/: âm /p/ cuối chỉ khép môi trước khi sang “down”.",
+   "/ʌ/ như “ă”."
+  ],
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "nhảy xuống",
+    "definition": "Bật người từ chỗ cao xuống chỗ thấp.",
+    "pattern": "jump down from + N",
+    "examples": [
+     {
+      "en": "He jumped down from the wall.",
+      "vi": "Cậu ấy nhảy xuống từ bức tường."
+     },
+     {
+      "en": "Don't jump down the stairs!",
+      "vi": "Đừng nhảy xuống cầu thang!"
+     },
+     {
+      "en": "The cat jumped down from the table.",
+      "vi": "Con mèo nhảy xuống khỏi bàn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "jumped down",
+    "ipa": "/dʒʌmpt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "jumping down"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "jump down from",
+    "vi": "nhảy xuống từ"
+   },
+   {
+    "en": "jump down carefully",
+    "vi": "nhảy xuống cẩn thận"
+   },
+   {
+    "en": "jump up and down",
+    "vi": "nhảy lên nhảy xuống",
+    "example": "The kids jumped up and down with joy."
+   }
+  ],
+  "usage_notes": [
+   "Dùng “from” để chỉ chỗ xuất phát: jump down from the bench.",
+   "“jump up and down” là nhảy tưng tưng tại chỗ, không phải nhảy lên rồi nhảy xuống khỏi vật gì."
+  ],
+  "antonyms": [
+   "climb up"
+  ],
+  "related": [
+   "jump",
+   "climb up",
+   "fall over"
+  ]
+ },
+ "judo": {
+  "ipa": {
+   "uk": "/ˈdʒuːdəʊ/",
+   "us": "/ˈdʒuːdoʊ/"
+  },
+  "syllables": "ju·do",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: JU-đâu; “j” đọc /dʒ/, “u” là /uː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "võ ju-đô, nhu đạo",
+    "definition": "Môn võ Nhật Bản dùng kỹ thuật vật, quật ngã đối thủ.",
+    "pattern": "do judo",
+    "examples": [
+     {
+      "en": "She won a gold medal in judo.",
+      "vi": "Cô ấy giành huy chương vàng môn judo."
+     },
+     {
+      "en": "I do judo twice a week.",
+      "vi": "Tôi tập judo hai buổi một tuần."
+     },
+     {
+      "en": "Judo uses the opponent's strength against them.",
+      "vi": "Judo dùng chính sức của đối thủ để đánh lại họ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do judo",
+    "vi": "tập judo"
+   },
+   {
+    "en": "judo class",
+    "vi": "lớp judo"
+   },
+   {
+    "en": "judo champion",
+    "vi": "nhà vô địch judo"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “do judo”, không nói “play judo”.",
+   "Người tập judo gọi là “judoka” hoặc đơn giản “judo player”."
+  ],
+  "related": [
+   "karate",
+   "wrestling",
+   "martial-arts"
+  ]
+ },
+ "jog": {
+  "ipa": {
+   "uk": "/dʒɒɡ/",
+   "us": "/dʒɑːɡ/"
+  },
+  "syllables": "jog",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /dʒ/, kết thúc /ɡ/ nhẹ: “jóg”, đừng đọc thành “jóc”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "chạy bộ (chậm)",
+    "definition": "Chạy chậm đều đặn để tập thể dục.",
+    "pattern": "go jogging",
+    "examples": [
+     {
+      "en": "I jog around the lake every morning.",
+      "vi": "Sáng nào tôi cũng chạy bộ quanh hồ."
+     },
+     {
+      "en": "My dad goes jogging after work.",
+      "vi": "Bố tôi đi chạy bộ sau giờ làm."
+     },
+     {
+      "en": "She jogs three times a week.",
+      "vi": "Cô ấy chạy bộ ba lần một tuần."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "buổi chạy bộ",
+    "definition": "Một lần chạy chậm để tập thể dục.",
+    "examples": [
+     {
+      "en": "Let's go for a jog.",
+      "vi": "Đi chạy bộ một vòng đi."
+     },
+     {
+      "en": "I had a short jog before breakfast.",
+      "vi": "Tôi chạy bộ một chút trước bữa sáng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "khẽ đẩy, chạm; gợi lại (trí nhớ)",
+    "definition": "Đụng nhẹ vào; giúp ai nhớ lại.",
+    "pattern": "jog somebody's memory",
+    "examples": [
+     {
+      "en": "This photo may jog your memory.",
+      "vi": "Bức ảnh này có thể giúp bạn nhớ lại."
+     },
+     {
+      "en": "Someone jogged my arm and I spilled the tea.",
+      "vi": "Ai đó huých tay làm tôi đổ trà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "jogged"
+   },
+   {
+    "label": "V-ing",
+    "form": "jogging"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "jogger"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go jogging",
+    "vi": "đi chạy bộ"
+   },
+   {
+    "en": "go for a jog",
+    "vi": "đi chạy một vòng"
+   },
+   {
+    "en": "jog somebody's memory",
+    "vi": "gợi nhớ cho ai"
+   },
+   {
+    "en": "morning jog",
+    "vi": "buổi chạy bộ buổi sáng"
+   }
+  ],
+  "usage_notes": [
+   "“jog” là chạy chậm để tập; chạy nhanh, thi đấu dùng “run”.",
+   "Nhân đôi “g”: jogged, jogging."
+  ],
+  "confusables": [
+   {
+    "word": "run",
+    "note": "chạy nói chung, nhanh hơn."
+   }
+  ],
+  "related": [
+   "run",
+   "marathon",
+   "exercise"
+  ]
+ },
+ "jersey": {
+  "ipa": {
+   "uk": "/ˈdʒɜːzi/",
+   "us": "/ˈdʒɜːrzi/"
+  },
+  "syllables": "jer·sey",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: JƠ-zi; “s” đọc /z/, “ey” là /i/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áo thi đấu",
+    "definition": "Áo của cầu thủ, vận động viên, thường in số và tên đội.",
+    "examples": [
+     {
+      "en": "He wears the number 10 jersey.",
+      "vi": "Anh ấy mặc áo số 10."
+     },
+     {
+      "en": "Fans bought the team's new jersey.",
+      "vi": "Người hâm mộ mua áo đấu mới của đội."
+     },
+     {
+      "en": "The players swapped jerseys after the match.",
+      "vi": "Các cầu thủ đổi áo sau trận."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "áo len (Anh)",
+    "definition": "Áo len dài tay chui đầu.",
+    "examples": [
+     {
+      "en": "Put on a jersey; it's cold.",
+      "vi": "Mặc áo len vào, trời lạnh đấy."
+     },
+     {
+      "en": "Grandma knitted me a jersey.",
+      "vi": "Bà đan cho tôi một chiếc áo len."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vải jersey",
+    "definition": "Loại vải dệt kim mềm, co giãn.",
+    "examples": [
+     {
+      "en": "This dress is made of cotton jersey.",
+      "vi": "Chiếc váy này may bằng vải thun cotton."
+     },
+     {
+      "en": "Jersey fabric is soft and stretchy.",
+      "vi": "Vải jersey mềm và co giãn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jerseys"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "football jersey",
+    "vi": "áo bóng đá"
+   },
+   {
+    "en": "team jersey",
+    "vi": "áo đội"
+   },
+   {
+    "en": "home jersey",
+    "vi": "áo sân nhà"
+   },
+   {
+    "en": "away jersey",
+    "vi": "áo sân khách"
+   }
+  ],
+  "usage_notes": [
+   "Áo đấu bóng đá ở Anh còn gọi là “shirt” hoặc “kit” (cả bộ).",
+   "Số nhiều chỉ thêm “s”: jerseys."
+  ],
+  "synonyms": [
+   "shirt",
+   "kit"
+  ],
+  "related": [
+   "uniform",
+   "team",
+   "sweater"
+  ]
+ },
+ "jungle": {
+  "ipa": {
+   "uk": "/ˈdʒʌŋɡl/",
+   "us": "/ˈdʒʌŋɡl/"
+  },
+  "syllables": "jun·gle",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: JẮNG-gồ; “n” trước “g” đọc /ŋ/, sau đó có /ɡ/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rừng rậm",
+    "definition": "Khu rừng nhiệt đới rậm rạp, nhiều cây và động vật hoang dã.",
+    "examples": [
+     {
+      "en": "Tigers live in the jungle.",
+      "vi": "Hổ sống trong rừng rậm."
+     },
+     {
+      "en": "We got lost in the jungle for hours.",
+      "vi": "Chúng tôi bị lạc trong rừng hàng giờ."
+     },
+     {
+      "en": "The jungle is hot and wet.",
+      "vi": "Rừng rậm nóng và ẩm ướt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mớ hỗn độn; nơi cạnh tranh khốc liệt",
+    "definition": "Nơi lộn xộn, rối rắm hoặc nơi ai cũng tranh giành.",
+    "examples": [
+     {
+      "en": "My garden is a jungle.",
+      "vi": "Khu vườn nhà tôi um tùm như rừng."
+     },
+     {
+      "en": "Business can be a jungle.",
+      "vi": "Thương trường có thể rất khốc liệt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jungles"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the jungle",
+    "vi": "trong rừng rậm"
+   },
+   {
+    "en": "dense jungle",
+    "vi": "rừng rậm rạp"
+   },
+   {
+    "en": "concrete jungle",
+    "vi": "rừng bê tông (thành phố)",
+    "example": "Hanoi is becoming a concrete jungle."
+   },
+   {
+    "en": "jungle trek",
+    "vi": "chuyến đi bộ xuyên rừng"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "the law of the jungle",
+    "vi": "luật rừng (kẻ mạnh thắng)",
+    "example": "On these roads, it's the law of the jungle."
+   }
+  ],
+  "usage_notes": [
+   "“jungle” nhấn vào sự rậm rạp, nhiệt đới; rừng nói chung là “forest”."
+  ],
+  "confusables": [
+   {
+    "word": "forest",
+    "note": "rừng nói chung."
+   },
+   {
+    "word": "rainforest",
+    "note": "rừng mưa nhiệt đới."
+   }
+  ],
+  "synonyms": [
+   "forest",
+   "rainforest"
+  ],
+  "related": [
+   "rainforest",
+   "forest",
+   "tiger"
+  ]
+ },
+ "jakarta": {
+  "ipa": {
+   "uk": "/dʒəˈkɑːtə/",
+   "us": "/dʒəˈkɑːrtə/"
+  },
+  "syllables": "Ja·kar·ta",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: ja-KAR-ta; chữ “j” đọc /dʒ/ như “jam”.",
+   "Giọng Mỹ có /r/ rõ ở giữa; giọng Anh không đọc /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Jakarta (thủ đô Indonesia)",
+    "definition": "Thủ đô và thành phố lớn nhất của Indonesia, nằm trên đảo Java.",
+    "examples": [
+     {
+      "en": "Jakarta is the capital of Indonesia.",
+      "vi": "Jakarta là thủ đô của Indonesia."
+     },
+     {
+      "en": "Jakarta is on the island of Java.",
+      "vi": "Jakarta nằm trên đảo Java."
+     },
+     {
+      "en": "Traffic jams in Jakarta can last for hours.",
+      "vi": "Kẹt xe ở Jakarta có thể kéo dài hàng giờ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Jakarta",
+    "vi": "ở Jakarta",
+    "example": "Over ten million people live in Jakarta."
+   },
+   {
+    "en": "Greater Jakarta",
+    "vi": "vùng đô thị Jakarta",
+    "example": "Greater Jakarta is one of the world's biggest urban areas."
+   }
+  ],
+  "usage_notes": [
+   "Indonesia đang xây dựng thủ đô mới Nusantara trên đảo Borneo; khi nói về thủ đô hiện nay nên kiểm tra thông tin mới nhất.",
+   "Không dùng mạo từ: in Jakarta."
+  ],
+  "related": [
+   "Indonesia",
+   "Indonesian",
+   "Java",
+   "Bali",
+   "capital"
+  ]
+ },
+ "juba": {
+  "ipa": {
+   "uk": "/ˈdʒuːbə/",
+   "us": "/ˈdʒuːbə/"
+  },
+  "syllables": "Ju·ba",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: JOO-bə; “J” đọc /dʒ/.",
+   "Âm cuối /ə/ rất nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Juba (thủ đô Nam Sudan)",
+    "definition": "Thủ đô và thành phố lớn nhất của Nam Sudan, nằm bên bờ sông Nile Trắng.",
+    "examples": [
+     {
+      "en": "Juba is the capital of South Sudan.",
+      "vi": "Juba là thủ đô của Nam Sudan."
+     },
+     {
+      "en": "Juba lies on the White Nile.",
+      "vi": "Juba nằm bên bờ sông Nile Trắng."
+     },
+     {
+      "en": "Juba became a national capital in 2011.",
+      "vi": "Juba trở thành thủ đô quốc gia vào năm 2011."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Juba",
+    "vi": "ở Juba"
+   }
+  ],
+  "usage_notes": [
+   "Nam Sudan (thủ đô Juba) và Sudan (thủ đô Khartoum) là hai quốc gia riêng biệt."
+  ],
+  "confusables": [
+   {
+    "word": "Khartoum",
+    "note": "thủ đô Sudan."
+   }
+  ],
+  "related": [
+   "South Sudan",
+   "Nile",
+   "capital",
+   "Africa"
+  ]
  }
 }

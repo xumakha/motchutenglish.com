@@ -1123,5 +1123,8150 @@
    "beach",
    "whale"
   ]
+ },
+ "office": {
+  "ipa": {
+   "uk": "/ˈɒfɪs/",
+   "us": "/ˈɑːfɪs/"
+  },
+  "syllables": "of·fice",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: OF-fice. Âm sau /fɪs/ ngắn, không đọc “ô-phai”.",
+   "Giọng Mỹ âm đầu mở rộng /ɑː/ hoặc /ɔː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "văn phòng",
+    "definition": "Phòng hoặc tòa nhà nơi mọi người làm việc bàn giấy.",
+    "examples": [
+     {
+      "en": "I work in an office in District 1.",
+      "vi": "Tôi làm ở một văn phòng tại Quận 1."
+     },
+     {
+      "en": "She's not in the office today.",
+      "vi": "Hôm nay cô ấy không có ở văn phòng."
+     },
+     {
+      "en": "The office opens at 8 a.m.",
+      "vi": "Văn phòng mở cửa lúc 8 giờ sáng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phòng, sở (cơ quan)",
+    "definition": "Bộ phận hoặc nơi cung cấp một dịch vụ.",
+    "examples": [
+     {
+      "en": "Go to the ticket office.",
+      "vi": "Hãy đến phòng bán vé."
+     },
+     {
+      "en": "The post office is next to the bank.",
+      "vi": "Bưu điện ở cạnh ngân hàng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chức vụ",
+    "definition": "Vị trí quyền lực, nhất là trong chính phủ.",
+    "pattern": "in office · take office",
+    "examples": [
+     {
+      "en": "He was in office for five years.",
+      "vi": "Ông ấy tại nhiệm năm năm."
+     },
+     {
+      "en": "She took office in 2021.",
+      "vi": "Bà ấy nhậm chức năm 2021."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "offices"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "office worker",
+    "vi": "nhân viên văn phòng"
+   },
+   {
+    "en": "head office",
+    "vi": "trụ sở chính"
+   },
+   {
+    "en": "post office",
+    "vi": "bưu điện"
+   },
+   {
+    "en": "go to the office",
+    "vi": "đi làm (lên văn phòng)"
+   },
+   {
+    "en": "office hours",
+    "vi": "giờ hành chính"
+   }
+  ],
+  "usage_notes": [
+   "Nói “at the office” (ở cơ quan) hoặc “in the office” (trong phòng làm việc).",
+   "“Officer” là sĩ quan, viên chức; “office” là nơi làm việc."
+  ],
+  "confusables": [
+   {
+    "word": "officer",
+    "note": "sĩ quan, cán bộ; là người, không phải nơi chốn."
+   }
+  ],
+  "synonyms": [
+   "workplace"
+  ],
+  "related": [
+   "company",
+   "desk",
+   "meeting",
+   "boss",
+   "computer"
+  ]
+ },
+ "office-worker": {
+  "ipa": {
+   "uk": "/ˈɒfɪs ˌwɜːkə(r)/",
+   "us": "/ˈɑːfɪs ˌwɜːrkər/"
+  },
+  "syllables": "of·fice work·er",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn “OF-fice” mạnh hơn “worker”.",
+   "“worker” /ˈwɜːkə/ có âm /ɜː/ như “ơ” dài, không đọc “wóc-cơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhân viên văn phòng",
+    "definition": "Người làm việc bàn giấy trong văn phòng.",
+    "examples": [
+     {
+      "en": "Many office workers eat lunch at street stalls.",
+      "vi": "Nhiều dân văn phòng ăn trưa ở quán vỉa hè."
+     },
+     {
+      "en": "She's an office worker at a bank.",
+      "vi": "Cô ấy là nhân viên văn phòng ở ngân hàng."
+     },
+     {
+      "en": "Office workers often sit for eight hours a day.",
+      "vi": "Nhân viên văn phòng thường ngồi tám tiếng một ngày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "office workers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "young office workers",
+    "vi": "dân văn phòng trẻ"
+   },
+   {
+    "en": "busy office worker",
+    "vi": "nhân viên văn phòng bận rộn"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Việt hay nói “dân văn phòng”; tiếng Anh tự nhiên là “office workers”.",
+   "Ít trang trọng hơn “employee” hay “staff”."
+  ],
+  "synonyms": [
+   "white-collar worker",
+   "clerk"
+  ],
+  "related": [
+   "office",
+   "company",
+   "boss",
+   "meeting"
+  ]
+ },
+ "online": {
+  "ipa": {
+   "uk": "/ˌɒnˈlaɪn/",
+   "us": "/ˌɑːnˈlaɪn/"
+  },
+  "syllables": "on·line",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm có thể ở âm hai: on-LINE; đứng trước danh từ thường nhấn ON-line.",
+   "Âm /n/ cuối “on” nối liền /l/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "trực tuyến",
+    "definition": "Có trên internet hoặc làm qua internet.",
+    "examples": [
+     {
+      "en": "I take an online English course.",
+      "vi": "Tôi học một khóa tiếng Anh trực tuyến."
+     },
+     {
+      "en": "Online shopping is very popular.",
+      "vi": "Mua sắm trực tuyến rất phổ biến."
+     },
+     {
+      "en": "Is the game online?",
+      "vi": "Trò chơi này chơi online à?"
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "trên mạng, qua mạng",
+    "definition": "Bằng internet.",
+    "examples": [
+     {
+      "en": "I bought this dress online.",
+      "vi": "Tôi mua chiếc váy này trên mạng."
+     },
+     {
+      "en": "You can pay online.",
+      "vi": "Bạn có thể trả tiền qua mạng."
+     },
+     {
+      "en": "She's online now.",
+      "vi": "Cô ấy đang online."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "online shopping",
+    "vi": "mua sắm trực tuyến"
+   },
+   {
+    "en": "go online",
+    "vi": "lên mạng",
+    "example": "I go online to read the news."
+   },
+   {
+    "en": "online course",
+    "vi": "khóa học trực tuyến"
+   },
+   {
+    "en": "buy something online",
+    "vi": "mua hàng trên mạng"
+   },
+   {
+    "en": "online meeting",
+    "vi": "cuộc họp trực tuyến"
+   }
+  ],
+  "usage_notes": [
+   "Làm trạng từ không cần giới từ: “buy online”, không nói “buy on online”.",
+   "Trái nghĩa: offline (ngoại tuyến), in person (trực tiếp)."
+  ],
+  "synonyms": [
+   "on the internet"
+  ],
+  "antonyms": [
+   "offline"
+  ],
+  "related": [
+   "internet",
+   "website",
+   "app",
+   "download"
+  ]
+ },
+ "orchestra": {
+  "ipa": {
+   "uk": "/ˈɔːkɪstrə/",
+   "us": "/ˈɔːrkɪstrə/"
+  },
+  "syllables": "or·ches·tra",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“ch” đọc /k/: OR-kis-trə. Không đọc “ọc-chét-tra”.",
+   "Nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dàn nhạc",
+    "definition": "Nhóm lớn nhạc công chơi nhiều nhạc cụ, nhất là nhạc cổ điển.",
+    "examples": [
+     {
+      "en": "The Vietnam National Symphony Orchestra played last night.",
+      "vi": "Tối qua Dàn nhạc Giao hưởng Việt Nam biểu diễn."
+     },
+     {
+      "en": "She plays the cello in an orchestra.",
+      "vi": "Cô ấy chơi cello trong một dàn nhạc."
+     },
+     {
+      "en": "The orchestra was led by a young conductor.",
+      "vi": "Dàn nhạc do một nhạc trưởng trẻ chỉ huy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "orchestras"
+   },
+   {
+    "label": "Tính từ",
+    "form": "orchestral"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "symphony orchestra",
+    "vi": "dàn nhạc giao hưởng"
+   },
+   {
+    "en": "play in an orchestra",
+    "vi": "chơi trong dàn nhạc"
+   },
+   {
+    "en": "school orchestra",
+    "vi": "dàn nhạc trường"
+   },
+   {
+    "en": "conduct an orchestra",
+    "vi": "chỉ huy dàn nhạc"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “an orchestra” vì bắt đầu bằng nguyên âm.",
+   "Ban nhạc pop, rock là “band”, không phải “orchestra”."
+  ],
+  "confusables": [
+   {
+    "word": "band",
+    "note": "ban nhạc nhỏ (pop, rock)."
+   }
+  ],
+  "related": [
+   "conductor",
+   "concert",
+   "violin",
+   "symphony",
+   "musician"
+  ]
+ },
+ "older-sister": {
+  "ipa": {
+   "uk": "/ˌəʊldə ˈsɪstə/",
+   "us": "/ˌoʊldər ˈsɪstər/"
+  },
+  "syllables": "old·er sis·ter",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“Older” có nguyên âm đôi /əʊ/ (Anh) hoặc /oʊ/ (Mỹ), đọc trượt, không đọc “ôn-đờ” cụt.",
+   "“Sister” trọng âm ở âm đầu: SIS-tờ, âm /s/ rõ ở cả hai chỗ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chị gái",
+    "definition": "Chị em gái lớn tuổi hơn mình.",
+    "examples": [
+     {
+      "en": "My older sister works at a bank in Hanoi.",
+      "vi": "Chị gái tôi làm ở ngân hàng tại Hà Nội."
+     },
+     {
+      "en": "I often borrow clothes from my older sister.",
+      "vi": "Tôi hay mượn quần áo của chị gái."
+     },
+     {
+      "en": "His older sister helped him with English.",
+      "vi": "Chị gái giúp cậu ấy học tiếng Anh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "older sisters"
+   },
+   {
+    "label": "Cách nói khác",
+    "form": "elder sister, big sister"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "big sister",
+    "vi": "chị gái (thân mật)",
+    "example": "My big sister drives me to school."
+   },
+   {
+    "en": "elder sister",
+    "vi": "chị gái (trang trọng hơn)",
+    "example": "His elder sister lives abroad."
+   },
+   {
+    "en": "like an older sister",
+    "vi": "như chị gái",
+    "example": "She is like an older sister to me."
+   }
+  ],
+  "usage_notes": [
+   "“Big sister” tự nhiên trong văn nói; “elder sister” trang trọng hơn và chỉ dùng trước danh từ.",
+   "Không nói “She is elder than me”; phải nói “She is older than me”."
+  ],
+  "confusables": [
+   {
+    "word": "younger sister",
+    "note": "em gái."
+   },
+   {
+    "word": "elder",
+    "note": "lớn tuổi hơn: chỉ dùng trước danh từ, không dùng với “than”."
+   }
+  ],
+  "synonyms": [
+   "big sister",
+   "elder sister"
+  ],
+  "antonyms": [
+   "younger sister"
+  ],
+  "related": [
+   "sister",
+   "brother",
+   "sibling"
+  ]
+ },
+ "orange": {
+  "ipa": {
+   "uk": "/ˈɒrɪndʒ/",
+   "us": "/ˈɔːrɪndʒ/"
+  },
+  "syllables": "or·ange",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết đầu: O-rinj. Âm cuối /ɪndʒ/ như “inh-ch”, không đọc “o-ran-giơ”.",
+   "Giọng Anh /ɒ/ ngắn, giọng Mỹ /ɔːr/ có âm /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả cam",
+    "definition": "Loại quả tròn, vỏ màu cam, nhiều nước, vị ngọt hoặc chua.",
+    "examples": [
+     {
+      "en": "Vinh is famous for its sweet oranges.",
+      "vi": "Vinh nổi tiếng với cam ngọt."
+     },
+     {
+      "en": "She squeezed two oranges for breakfast.",
+      "vi": "Cô ấy vắt hai quả cam cho bữa sáng."
+     },
+     {
+      "en": "Oranges are full of vitamin C.",
+      "vi": "Cam có rất nhiều vitamin C."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "màu cam",
+    "definition": "Có màu giữa đỏ và vàng.",
+    "examples": [
+     {
+      "en": "Monks in Laos wear orange robes.",
+      "vi": "Các nhà sư ở Lào mặc áo cà sa màu cam."
+     },
+     {
+      "en": "The sky over Ha Long was orange.",
+      "vi": "Bầu trời Hạ Long chuyển màu cam."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "màu cam",
+    "definition": "Tên của màu cam.",
+    "examples": [
+     {
+      "en": "Orange is popular for sports shoes.",
+      "vi": "Màu cam được ưa chuộng cho giày thể thao."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oranges"
+   },
+   {
+    "label": "Tính từ",
+    "form": "orangey / orangish"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "orange juice",
+    "vi": "nước cam",
+    "example": "A glass of orange juice, please."
+   },
+   {
+    "en": "orange peel",
+    "vi": "vỏ cam",
+    "example": "Dry the orange peel in the sun."
+   },
+   {
+    "en": "bright orange",
+    "vi": "cam tươi",
+    "example": "Workers wear bright orange vests."
+   },
+   {
+    "en": "peel an orange",
+    "vi": "bóc cam",
+    "example": "Can you peel an orange for me?"
+   }
+  ],
+  "usage_notes": [
+   "Là danh từ đếm được: an orange (không nói “a orange”).",
+   "“Quýt” là “mandarin” hoặc “tangerine”, không phải “orange”."
+  ],
+  "confusables": [
+   {
+    "word": "mandarin",
+    "note": "quả quýt."
+   },
+   {
+    "word": "lemon / lime",
+    "note": "chanh vàng / chanh xanh."
+   }
+  ],
+  "related": [
+   "fruit",
+   "lemon",
+   "mandarin",
+   "colour"
+  ]
+ },
+ "objective": {
+  "ipa": {
+   "uk": "/əbˈdʒektɪv/",
+   "us": "/əbˈdʒektɪv/"
+  },
+  "syllables": "ob·jec·tive",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: ob-JEC-tive. Âm đầu nhẹ /əb/.",
+   "Âm cuối /v/ chạm răng vào môi, không đọc “típ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mục tiêu",
+    "definition": "Điều cụ thể mà bạn đặt ra để đạt được.",
+    "examples": [
+     {
+      "en": "Our main objective is to improve speaking skills.",
+      "vi": "Mục tiêu chính của chúng tôi là cải thiện kỹ năng nói."
+     },
+     {
+      "en": "Each lesson has clear objectives.",
+      "vi": "Mỗi bài học có mục tiêu rõ ràng."
+     },
+     {
+      "en": "The team achieved all its objectives this year.",
+      "vi": "Năm nay nhóm đã đạt mọi mục tiêu."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "khách quan",
+    "definition": "Dựa trên sự thật, không bị cảm xúc cá nhân chi phối.",
+    "examples": [
+     {
+      "en": "A good judge must be objective.",
+      "vi": "Một trọng tài giỏi phải khách quan."
+     },
+     {
+      "en": "Please give me an objective opinion.",
+      "vi": "Hãy cho tôi một ý kiến khách quan."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "objectives"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "objectively"
+   },
+   {
+    "label": "Danh từ",
+    "form": "objectivity"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "main objective",
+    "vi": "mục tiêu chính"
+   },
+   {
+    "en": "achieve an objective",
+    "vi": "đạt mục tiêu"
+   },
+   {
+    "en": "learning objectives",
+    "vi": "mục tiêu học tập"
+   },
+   {
+    "en": "objective opinion",
+    "vi": "ý kiến khách quan"
+   }
+  ],
+  "usage_notes": [
+   "“Objective” (mục tiêu) trang trọng hơn “goal”, hay dùng trong công việc, giáo dục.",
+   "Nghĩa tính từ “khách quan” trái nghĩa với “subjective” (chủ quan)."
+  ],
+  "confusables": [
+   {
+    "word": "object",
+    "note": "đồ vật; tân ngữ."
+   },
+   {
+    "word": "goal",
+    "note": "mục tiêu, thông dụng hơn."
+   }
+  ],
+  "synonyms": [
+   "goal",
+   "aim",
+   "target",
+   "fair"
+  ],
+  "antonyms": [
+   "subjective"
+  ],
+  "related": [
+   "goal",
+   "plan",
+   "aim"
+  ]
+ },
+ "ox": {
+  "ipa": {
+   "uk": "/ɒks/",
+   "us": "/ɑːks/"
+  },
+  "syllables": "ox",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Một âm tiết: /ɒks/ (Anh, “ốc-x”) hoặc /ɑːks/ (Mỹ, “ác-x”).",
+   "Âm /ks/ cuối đọc rõ như “x”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con bò kéo, bò đực thiến",
+    "definition": "Bò đực đã thiến, dùng để kéo xe, cày ruộng.",
+    "examples": [
+     {
+      "en": "Farmers once used oxen to plough the fields.",
+      "vi": "Ngày xưa nông dân dùng bò để cày ruộng."
+     },
+     {
+      "en": "An ox cart moved slowly along the village road.",
+      "vi": "Một chiếc xe bò chậm rãi đi trên đường làng."
+     },
+     {
+      "en": "2021 was the Year of the Ox.",
+      "vi": "Năm 2021 là năm Sửu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oxen",
+    "ipa": "/ˈɒksn/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ox cart",
+    "vi": "xe bò"
+   },
+   {
+    "en": "Year of the Ox",
+    "vi": "năm Sửu"
+   },
+   {
+    "en": "as strong as an ox",
+    "vi": "khỏe như trâu"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "as strong as an ox",
+    "vi": "khỏe như trâu, rất khỏe",
+    "example": "My grandfather is as strong as an ox."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều bất quy tắc: one ox, two oxen.",
+   "Trong 12 con giáp, năm Sửu tiếng Anh gọi là Year of the Ox (dù tiếng Việt là con trâu)."
+  ],
+  "confusables": [
+   {
+    "word": "cow",
+    "note": "bò cái, bò sữa."
+   },
+   {
+    "word": "buffalo",
+    "note": "con trâu."
+   }
+  ],
+  "synonyms": [
+   "bullock"
+  ],
+  "related": [
+   "cow",
+   "buffalo",
+   "cattle",
+   "farm"
+  ]
+ },
+ "opera": {
+  "ipa": {
+   "uk": "/ˈɒprə/",
+   "us": "/ˈɑːprə/"
+  },
+  "syllables": "op·er·a",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: OP-ra. Thường đọc hai âm tiết /ˈɒprə/, âm giữa gần như mất.",
+   "Không đọc “ô-pê-ra” đều nhau như tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "opera, nhạc kịch",
+    "definition": "Loại kịch mà diễn viên hát toàn bộ lời, có dàn nhạc đệm.",
+    "examples": [
+     {
+      "en": "We watched an opera at the Hanoi Opera House.",
+      "vi": "Chúng tôi xem một vở opera ở Nhà hát Lớn Hà Nội."
+     },
+     {
+      "en": "She has a beautiful opera voice.",
+      "vi": "Cô ấy có giọng hát opera rất hay."
+     },
+     {
+      "en": "I don't understand Italian opera, but I love the music.",
+      "vi": "Tôi không hiểu opera Ý nhưng rất thích âm nhạc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "operas"
+   },
+   {
+    "label": "Tính từ",
+    "form": "operatic"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "opera house",
+    "vi": "nhà hát opera, nhà hát lớn"
+   },
+   {
+    "en": "opera singer",
+    "vi": "ca sĩ opera"
+   },
+   {
+    "en": "go to the opera",
+    "vi": "đi xem opera"
+   },
+   {
+    "en": "soap opera",
+    "vi": "phim truyền hình dài tập"
+   }
+  ],
+  "usage_notes": [
+   "“Soap opera” không phải opera mà là phim truyền hình dài tập nhiều tình tiết.",
+   "Nhạc kịch hiện đại kiểu Broadway thường gọi là “musical”, khác với opera."
+  ],
+  "confusables": [
+   {
+    "word": "musical",
+    "note": "nhạc kịch hiện đại, có cả lời thoại."
+   }
+  ],
+  "related": [
+   "musical",
+   "theatre",
+   "concert",
+   "singer"
+  ]
+ },
+ "order-status": {
+  "ipa": {
+   "uk": "/ˈɔːdə ˌsteɪtəs/",
+   "us": "/ˈɔːrdər ˌsteɪtəs/"
+  },
+  "syllables": "or·der sta·tus",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“status” giọng Anh đọc /ˈsteɪtəs/ (xtây-tợt); giọng Mỹ có thể đọc /ˈstætəs/.",
+   "Nhấn “OR” trong “order”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tình trạng đơn hàng",
+    "definition": "Đơn hàng đang ở bước nào: chờ xác nhận, đang đóng gói, đang giao hay đã giao.",
+    "examples": [
+     {
+      "en": "You can check your order status in the app.",
+      "vi": "Bạn có thể xem tình trạng đơn hàng trong ứng dụng."
+     },
+     {
+      "en": "The order status says it is out for delivery.",
+      "vi": "Tình trạng đơn ghi là đang giao."
+     },
+     {
+      "en": "Customers often call to ask about their order status.",
+      "vi": "Khách thường gọi hỏi tình trạng đơn hàng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "check order status",
+    "vi": "kiểm tra tình trạng đơn"
+   },
+   {
+    "en": "track an order",
+    "vi": "theo dõi đơn hàng",
+    "example": "Track your order with this code."
+   },
+   {
+    "en": "tracking number",
+    "vi": "mã vận đơn"
+   }
+  ],
+  "usage_notes": [
+   "Các trạng thái thường gặp: pending, processing, shipped, delivered, cancelled.",
+   "“Track” nhấn vào việc theo dõi đường đi của kiện hàng."
+  ],
+  "related": [
+   "confirm an order",
+   "place an order",
+   "delivery",
+   "tracking number"
+  ]
+ },
+ "out-of-stock": {
+  "ipa": {
+   "uk": "/ˌaʊt əv ˈstɒk/",
+   "us": "/ˌaʊt əv ˈstɑːk/"
+  },
+  "syllables": "out of stock",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc nối cả cụm: ow-tə-STOCK; “of” đọc nhẹ /əv/.",
+   "Nhấn mạnh “stock”; giọng Mỹ /stɑːk/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "hết hàng",
+    "definition": "Cửa hàng tạm thời không còn món hàng đó để bán.",
+    "pattern": "be/go out of stock",
+    "examples": [
+     {
+      "en": "Sorry, this size is out of stock.",
+      "vi": "Xin lỗi, cỡ này hết hàng rồi."
+     },
+     {
+      "en": "The new phone was out of stock within an hour.",
+      "vi": "Điện thoại mới hết hàng chỉ trong một giờ."
+     },
+     {
+      "en": "Masks went out of stock everywhere in 2020.",
+      "vi": "Năm 2020 khẩu trang hết hàng ở khắp nơi."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go out of stock",
+    "vi": "hết hàng"
+   },
+   {
+    "en": "in stock",
+    "vi": "còn hàng",
+    "example": "Is this model in stock?"
+   },
+   {
+    "en": "back in stock",
+    "vi": "có hàng trở lại"
+   },
+   {
+    "en": "sold out",
+    "vi": "bán hết sạch"
+   }
+  ],
+  "usage_notes": [
+   "Khi đứng trước danh từ thì dùng gạch nối: out-of-stock items.",
+   "Trái nghĩa là “in stock”."
+  ],
+  "synonyms": [
+   "sold out",
+   "unavailable"
+  ],
+  "antonyms": [
+   "in stock",
+   "available"
+  ],
+  "related": [
+   "restock",
+   "stock",
+   "pre-order"
+  ]
+ },
+ "open-plan": {
+  "ipa": {
+   "uk": "/ˌəʊpən ˈplæn/",
+   "us": "/ˌoʊpən ˈplæn/"
+  },
+  "syllables": "o·pen-plan",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“open” đọc /ˈəʊpən/ (âu-pần); nhấn mạnh “plan”.",
+   "“plan” có âm /æ/ mở rộng."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thiết kế mở, không vách ngăn",
+    "definition": "Không gian không có tường ngăn giữa các khu vực, ví dụ bếp liền phòng khách.",
+    "examples": [
+     {
+      "en": "The apartment has an open-plan kitchen and living room.",
+      "vi": "Căn hộ có bếp và phòng khách thiết kế liền mạch."
+     },
+     {
+      "en": "Many young people like open-plan homes.",
+      "vi": "Nhiều người trẻ thích nhà thiết kế mở."
+     },
+     {
+      "en": "Our company moved to an open-plan office.",
+      "vi": "Công ty chúng tôi chuyển sang văn phòng không vách ngăn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "open-plan office",
+    "vi": "văn phòng mở"
+   },
+   {
+    "en": "open-plan living area",
+    "vi": "khu sinh hoạt liên thông"
+   },
+   {
+    "en": "open-plan kitchen",
+    "vi": "bếp mở"
+   }
+  ],
+  "usage_notes": [
+   "Có gạch nối khi đứng trước danh từ: an open-plan office.",
+   "Anh – Mỹ hay nói “open floor plan” hoặc “open concept”."
+  ],
+  "synonyms": [
+   "open floor plan",
+   "open concept"
+  ],
+  "related": [
+   "floor plan",
+   "layout",
+   "duplex apartment"
+  ]
+ },
+ "obstacle-course": {
+  "ipa": {
+   "uk": "/ˈɒbstəkl kɔːs/",
+   "us": "/ˈɑːbstəkl kɔːrs/"
+  },
+  "syllables": "ob·sta·cle course",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“obstacle” trọng âm ở âm đầu: OB-sta-cle; âm cuối /kl/ không có nguyên âm.",
+   "“course” đọc /kɔːs/, giống hệt “coarse”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đường vượt chướng ngại vật",
+    "definition": "Đường chạy có nhiều vật cản phải trèo, chui, nhảy qua.",
+    "pattern": "do/run an obstacle course",
+    "examples": [
+     {
+      "en": "The kids ran through the obstacle course at the camp.",
+      "vi": "Bọn trẻ vượt chướng ngại vật ở trại hè."
+     },
+     {
+      "en": "Soldiers train on an obstacle course.",
+      "vi": "Bộ đội luyện tập trên đường vượt chướng ngại vật."
+     },
+     {
+      "en": "Our team finished the obstacle course first.",
+      "vi": "Đội tôi về đích đầu tiên trong phần thi vượt chướng ngại vật."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chuỗi khó khăn",
+    "definition": "Một loạt trở ngại phải vượt qua (nghĩa bóng).",
+    "examples": [
+     {
+      "en": "Getting a visa was a real obstacle course.",
+      "vi": "Xin visa đúng là một chuỗi gian nan."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "obstacle courses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "run an obstacle course",
+    "vi": "chạy vượt chướng ngại vật"
+   },
+   {
+    "en": "set up an obstacle course",
+    "vi": "dựng đường vượt chướng ngại vật"
+   }
+  ],
+  "usage_notes": [
+   "Đây là danh từ chỉ đường chạy/phần thi; động từ “vượt chướng ngại vật” có thể nói “do an obstacle course”.",
+   "“Course” ở đây là đường đua, không phải khóa học."
+  ],
+  "confusables": [
+   {
+    "word": "obstacle",
+    "note": "vật cản, trở ngại (một cái)."
+   }
+  ],
+  "related": [
+   "obstacle",
+   "race",
+   "climb",
+   "crawl"
+  ]
+ },
+ "offshore": {
+  "ipa": {
+   "uk": "/ˌɒfˈʃɔː/",
+   "us": "/ˌɔːfˈʃɔːr/"
+  },
+  "syllables": "off·shore",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Hai âm tiết, có thể nhấn cả hai, nhấn mạnh hơn ở “SHORE”.",
+   "“shore” có /ʃ/ và /ɔː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ngoài khơi, xa bờ",
+    "definition": "Ở trên biển, cách xa bờ.",
+    "pattern": "offshore + N",
+    "examples": [
+     {
+      "en": "Offshore fishing needs bigger boats.",
+      "vi": "Đánh bắt xa bờ cần tàu lớn hơn."
+     },
+     {
+      "en": "Vietnam is building offshore wind farms.",
+      "vi": "Việt Nam đang xây các trang trại điện gió ngoài khơi."
+     },
+     {
+      "en": "The offshore islands are hard to reach in winter.",
+      "vi": "Các đảo xa bờ khó tiếp cận vào mùa đông."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "ở ngoài khơi",
+    "definition": "Ở hoặc về phía biển, cách xa bờ.",
+    "examples": [
+     {
+      "en": "The ship stopped two miles offshore.",
+      "vi": "Con tàu dừng cách bờ hai dặm."
+     },
+     {
+      "en": "Oil is drilled offshore.",
+      "vi": "Dầu được khoan ngoài khơi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "ở nước ngoài (tài chính)",
+    "definition": "Đặt ở nước khác để hưởng lợi về thuế hoặc chi phí.",
+    "examples": [
+     {
+      "en": "The company has an offshore bank account.",
+      "vi": "Công ty có một tài khoản ngân hàng ở nước ngoài."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "offshore fishing",
+    "vi": "đánh bắt xa bờ"
+   },
+   {
+    "en": "offshore wind",
+    "vi": "điện gió ngoài khơi"
+   },
+   {
+    "en": "offshore oil",
+    "vi": "dầu khí ngoài khơi"
+   },
+   {
+    "en": "miles offshore",
+    "vi": "cách bờ nhiều dặm"
+   }
+  ],
+  "usage_notes": [
+   "Vừa là tính từ (offshore fishing) vừa là trạng từ (two miles offshore).",
+   "Ngược nghĩa là “inshore” hoặc “onshore” (gần bờ, trên bờ)."
+  ],
+  "synonyms": [
+   "at sea"
+  ],
+  "antonyms": [
+   "inshore",
+   "onshore"
+  ],
+  "related": [
+   "coast",
+   "oil rig",
+   "fishing ground",
+   "sea"
+  ]
+ },
+ "oil-rig": {
+  "ipa": {
+   "uk": "/ˈɔɪl rɪɡ/",
+   "us": "/ˈɔɪl rɪɡ/"
+  },
+  "syllables": "oil rig",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“oil” có /ɔɪ/ như “boy” và /l/ cuối, không đọc “oi”.",
+   "“rig” có /ɪ/ ngắn, âm /ɡ/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giàn khoan dầu",
+    "definition": "Công trình lớn trên biển hoặc đất liền dùng để khoan và khai thác dầu.",
+    "examples": [
+     {
+      "en": "My uncle works on an oil rig off Vung Tau.",
+      "vi": "Chú tôi làm việc trên giàn khoan dầu ngoài khơi Vũng Tàu."
+     },
+     {
+      "en": "Workers stay on the oil rig for weeks.",
+      "vi": "Công nhân ở trên giàn khoan hàng tuần liền."
+     },
+     {
+      "en": "A helicopter flies the workers to the oil rig.",
+      "vi": "Trực thăng đưa công nhân ra giàn khoan."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oil rigs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "offshore oil rig",
+    "vi": "giàn khoan ngoài khơi"
+   },
+   {
+    "en": "work on an oil rig",
+    "vi": "làm việc trên giàn khoan"
+   }
+  ],
+  "usage_notes": [
+   "Dùng giới từ “on”: work on an oil rig.",
+   "Giàn lớn cố định trên biển cũng gọi là “oil platform”."
+  ],
+  "synonyms": [
+   "oil platform",
+   "drilling rig"
+  ],
+  "related": [
+   "offshore",
+   "continental shelf",
+   "oil",
+   "gas"
+  ]
+ },
+ "opponent": {
+  "ipa": {
+   "uk": "/əˈpəʊnənt/",
+   "us": "/əˈpoʊnənt/"
+  },
+  "syllables": "op·po·nent",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: ə-PO-nənt; âm đầu là âm /ə/ rất nhẹ.",
+   "“po” là nguyên âm đôi /əʊ/ (Anh) /oʊ/ (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đối thủ",
+    "definition": "Người hoặc đội mà mình thi đấu, tranh luận hay cạnh tranh cùng.",
+    "examples": [
+     {
+      "en": "Our next opponent is the team from Hue.",
+      "vi": "Đối thủ tiếp theo của chúng ta là đội đến từ Huế."
+     },
+     {
+      "en": "She shook hands with her opponent after the match.",
+      "vi": "Cô ấy bắt tay đối thủ sau trận đấu."
+     },
+     {
+      "en": "Never underestimate your opponent.",
+      "vi": "Đừng bao giờ coi thường đối thủ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người phản đối",
+    "definition": "Người không đồng ý và chống lại một ý kiến, kế hoạch hay chính sách.",
+    "pattern": "an opponent of + N",
+    "examples": [
+     {
+      "en": "Opponents of the plan say it costs too much.",
+      "vi": "Những người phản đối kế hoạch cho rằng nó quá tốn kém."
+     },
+     {
+      "en": "He was a strong opponent of the new law.",
+      "vi": "Ông ấy kịch liệt phản đối luật mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "opponents"
+   },
+   {
+    "label": "Động từ",
+    "form": "oppose"
+   },
+   {
+    "label": "Danh từ (sự phản đối)",
+    "form": "opposition"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "tough opponent",
+    "vi": "đối thủ khó chơi",
+    "example": "Thailand is always a tough opponent."
+   },
+   {
+    "en": "beat an opponent",
+    "vi": "đánh bại đối thủ"
+   },
+   {
+    "en": "face an opponent",
+    "vi": "đối đầu đối thủ"
+   },
+   {
+    "en": "political opponent",
+    "vi": "đối thủ chính trị"
+   }
+  ],
+  "usage_notes": [
+   "“Opponent” dùng cho một trận đấu hay cuộc tranh luận cụ thể; “rival” là đối thủ cạnh tranh lâu dài.",
+   "Không nhầm với “opposite” (đối diện, trái ngược)."
+  ],
+  "confusables": [
+   {
+    "word": "rival",
+    "note": "đối thủ truyền kiếp, cạnh tranh lâu dài."
+   },
+   {
+    "word": "opposite",
+    "note": "trái ngược, đối diện; không chỉ người."
+   }
+  ],
+  "synonyms": [
+   "rival",
+   "competitor",
+   "enemy"
+  ],
+  "antonyms": [
+   "teammate",
+   "ally",
+   "supporter"
+  ],
+  "related": [
+   "match",
+   "compete",
+   "opposition"
+  ]
+ },
+ "offside": {
+  "ipa": {
+   "uk": "/ˌɒfˈsaɪd/",
+   "us": "/ˌɔːfˈsaɪd/"
+  },
+  "syllables": "off·side",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm sau: off-SIDE; “off” Anh đọc /ɒf/, Mỹ đọc /ɔːf/.",
+   "Âm cuối /d/ nhẹ, không bỏ hẳn."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "việt vị",
+    "definition": "Ở vị trí phạm luật vì đứng gần khung thành đối phương hơn hậu vệ cuối cùng khi nhận bóng.",
+    "pattern": "be offside",
+    "examples": [
+     {
+      "en": "The goal didn't count because he was offside.",
+      "vi": "Bàn thắng không được công nhận vì anh ấy việt vị."
+     },
+     {
+      "en": "The striker was clearly offside.",
+      "vi": "Tiền đạo rõ ràng đã việt vị."
+     },
+     {
+      "en": "VAR showed he was offside by a few centimetres.",
+      "vi": "VAR cho thấy anh ấy việt vị vài xăng-ti-mét."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lỗi việt vị",
+    "definition": "Tình huống phạm luật việt vị trong trận đấu.",
+    "examples": [
+     {
+      "en": "The referee gave offside.",
+      "vi": "Trọng tài thổi việt vị."
+     },
+     {
+      "en": "Many fans still don't understand the offside rule.",
+      "vi": "Nhiều cổ động viên vẫn chưa hiểu luật việt vị."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the offside rule",
+    "vi": "luật việt vị"
+   },
+   {
+    "en": "offside trap",
+    "vi": "bẫy việt vị",
+    "example": "The defenders played the offside trap perfectly."
+   },
+   {
+    "en": "flag for offside",
+    "vi": "giơ cờ báo việt vị"
+   },
+   {
+    "en": "ruled out for offside",
+    "vi": "bị từ chối vì việt vị"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng như tính từ sau “be”: “He was offside.”",
+   "Trái nghĩa là “onside” (không việt vị)."
+  ],
+  "antonyms": [
+   "onside"
+  ],
+  "related": [
+   "linesman",
+   "VAR",
+   "striker",
+   "defender"
+  ]
+ },
+ "own-goal": {
+  "ipa": {
+   "uk": "/ˌəʊn ˈɡəʊl/",
+   "us": "/ˌoʊn ˈɡoʊl/"
+  },
+  "syllables": "own goal",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“own” đọc /əʊn/ (Anh) /oʊn/ (Mỹ), không có âm “w”: không đọc “quân”.",
+   "Nhấn vào “goal”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phản lưới nhà",
+    "definition": "Bàn thắng do cầu thủ vô tình đưa bóng vào lưới đội mình.",
+    "examples": [
+     {
+      "en": "The defender scored an own goal from a cross.",
+      "vi": "Hậu vệ đá phản lưới nhà từ một quả tạt."
+     },
+     {
+      "en": "They lost 1–0 to an own goal.",
+      "vi": "Họ thua 0–1 vì một bàn phản lưới."
+     },
+     {
+      "en": "An own goal in the final is a nightmare.",
+      "vi": "Phản lưới nhà ở chung kết là một cơn ác mộng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tự hại mình",
+    "definition": "Hành động vô tình làm hại chính bản thân hay phe mình.",
+    "examples": [
+     {
+      "en": "Raising prices was a big own goal for the shop.",
+      "vi": "Tăng giá là một nước đi tự hại của cửa hàng."
+     },
+     {
+      "en": "His angry email was a real own goal.",
+      "vi": "Cái email giận dữ của anh ta đúng là tự bắn vào chân mình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "own goals"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "score an own goal",
+    "vi": "đá phản lưới nhà"
+   },
+   {
+    "en": "unlucky own goal",
+    "vi": "bàn phản lưới đen đủi"
+   },
+   {
+    "en": "political own goal",
+    "vi": "nước đi tự hại về chính trị"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa bóng “tự hại mình” chủ yếu dùng ở Anh, trong báo chí."
+  ],
+  "related": [
+   "score a goal",
+   "defender",
+   "goalkeeper"
+  ]
+ },
+ "oak": {
+  "ipa": {
+   "uk": "/əʊk/",
+   "us": "/oʊk/"
+  },
+  "syllables": "oak",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /əʊk/ (Anh) /oʊk/ (Mỹ): nguyên âm đôi, bật /k/ cuối; không đọc “óc”.",
+   "Một âm tiết, không có âm “a” riêng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây sồi",
+    "definition": "Cây thân gỗ lớn, sống rất lâu, quả là hạt dẻ sồi.",
+    "examples": [
+     {
+      "en": "An old oak stands in the middle of the park.",
+      "vi": "Một cây sồi già đứng giữa công viên."
+     },
+     {
+      "en": "Oak trees can live for hundreds of years.",
+      "vi": "Cây sồi có thể sống hàng trăm năm."
+     },
+     {
+      "en": "Squirrels love the nuts from oak trees.",
+      "vi": "Sóc rất thích hạt cây sồi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "gỗ sồi",
+    "definition": "Gỗ cứng lấy từ cây sồi, dùng làm đồ nội thất, sàn.",
+    "examples": [
+     {
+      "en": "Our dining table is made of oak.",
+      "vi": "Bàn ăn nhà tôi làm bằng gỗ sồi."
+     },
+     {
+      "en": "Oak floors are strong and beautiful.",
+      "vi": "Sàn gỗ sồi vừa chắc vừa đẹp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oaks"
+   },
+   {
+    "label": "Danh từ (quả sồi)",
+    "form": "acorn"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "oak tree",
+    "vi": "cây sồi"
+   },
+   {
+    "en": "oak furniture",
+    "vi": "đồ gỗ sồi"
+   },
+   {
+    "en": "solid oak",
+    "vi": "gỗ sồi nguyên khối"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "great oaks from little acorns grow",
+    "vi": "cây sồi lớn mọc từ hạt nhỏ (việc lớn bắt đầu từ việc nhỏ)"
+   }
+  ],
+  "usage_notes": [
+   "Gỗ sồi không đếm được: “made of oak”; cây sồi đếm được: “two oaks”."
+  ],
+  "related": [
+   "acorn",
+   "maple",
+   "pine tree",
+   "forest"
+  ]
+ },
+ "orchid": {
+  "ipa": {
+   "uk": "/ˈɔːkɪd/",
+   "us": "/ˈɔːrkɪd/"
+  },
+  "syllables": "or·chid",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"ch\" đọc là /k/, không phải /tʃ/: OR-kid.",
+   "Giọng Mỹ có âm /r/ sau /ɔː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hoa lan",
+    "definition": "Loài hoa có hình dáng đặc biệt, nhiều màu, thường trồng làm cảnh và có giá trị cao.",
+    "examples": [
+     {
+      "en": "My father grows orchids on the balcony.",
+      "vi": "Bố tôi trồng hoa lan ngoài ban công."
+     },
+     {
+      "en": "A pot of orchids is a popular Tet gift.",
+      "vi": "Một chậu lan là món quà Tết được ưa chuộng."
+     },
+     {
+      "en": "This orchid only flowers once a year.",
+      "vi": "Cây lan này mỗi năm chỉ ra hoa một lần."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "orchids"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "moth orchid",
+    "vi": "lan hồ điệp",
+    "example": "Moth orchids are everywhere at Tet."
+   },
+   {
+    "en": "wild orchid",
+    "vi": "lan rừng",
+    "example": "Some people collect wild orchids illegally."
+   },
+   {
+    "en": "orchid pot",
+    "vi": "chậu lan",
+    "example": "She hung the orchid pot by the window."
+   }
+  ],
+  "usage_notes": [
+   "Lan hồ điệp trong tiếng Anh là \"moth orchid\" hoặc gọi theo tên khoa học \"phalaenopsis\"."
+  ],
+  "related": [
+   "flower",
+   "plant",
+   "pot",
+   "lotus"
+  ]
+ },
+ "offer-condolences": {
+  "ipa": {
+   "uk": "/ˌɒfə kənˈdəʊlənsɪz/",
+   "us": "/ˌɔːfər kənˈdoʊlənsɪz/"
+  },
+  "syllables": "of·fer con·do·len·ces",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"condolences\" trọng âm ở âm thứ hai: kən-DOH-lən-siz; đuôi \"-ces\" đọc /sɪz/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "chia buồn",
+    "definition": "Bày tỏ sự cảm thông với người có người thân vừa qua đời.",
+    "pattern": "offer (your) condolences to somebody",
+    "examples": [
+     {
+      "en": "We went to the funeral to offer our condolences.",
+      "vi": "Chúng tôi đến đám tang để chia buồn."
+     },
+     {
+      "en": "The company offered condolences to his family.",
+      "vi": "Công ty gửi lời chia buồn đến gia đình anh ấy."
+     },
+     {
+      "en": "I'd like to offer my condolences.",
+      "vi": "Tôi xin gửi lời chia buồn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "offered condolences"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "my deepest condolences",
+    "vi": "lời chia buồn sâu sắc nhất",
+    "example": "Please accept my deepest condolences."
+   },
+   {
+    "en": "send condolences",
+    "vi": "gửi lời chia buồn",
+    "example": "She sent condolences by letter."
+   },
+   {
+    "en": "I'm sorry for your loss",
+    "vi": "tôi rất tiếc về sự mất mát của bạn",
+    "example": "I'm so sorry for your loss."
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều \"condolences\". Cách nói thân mật hơn: \"I'm sorry for your loss\"."
+  ],
+  "synonyms": [
+   "express sympathy"
+  ],
+  "related": [
+   "funeral",
+   "sympathy",
+   "death anniversary"
+  ]
+ },
+ "ostrich": {
+  "ipa": {
+   "uk": "/ˈɒstrɪtʃ/",
+   "us": "/ˈɑːstrɪtʃ/"
+  },
+  "syllables": "os·trich",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: OS-trich; âm cuối /tʃ/ như \"ch\".",
+   "Cụm /str/ đọc liền, không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con đà điểu",
+    "definition": "Loài chim lớn nhất thế giới, không bay được nhưng chạy rất nhanh.",
+    "examples": [
+     {
+      "en": "An ostrich can run faster than a horse.",
+      "vi": "Đà điểu có thể chạy nhanh hơn ngựa."
+     },
+     {
+      "en": "Ostrich eggs are huge.",
+      "vi": "Trứng đà điểu rất to."
+     },
+     {
+      "en": "We rode an ostrich at a farm in Vung Tau.",
+      "vi": "Chúng tôi cưỡi đà điểu ở một trang trại tại Vũng Tàu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người trốn tránh sự thật",
+    "definition": "Người làm ngơ trước vấn đề, như truyền thuyết đà điểu vùi đầu xuống cát.",
+    "examples": [
+     {
+      "en": "Don't be an ostrich; deal with your debts.",
+      "vi": "Đừng trốn tránh như đà điểu, hãy giải quyết nợ nần đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ostriches",
+    "ipa": "/ˈɒstrɪtʃɪz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ostrich egg",
+    "vi": "trứng đà điểu",
+    "example": "One ostrich egg can feed a family."
+   },
+   {
+    "en": "ostrich farm",
+    "vi": "trại đà điểu",
+    "example": "Tourists visit the ostrich farm."
+   },
+   {
+    "en": "ostrich meat",
+    "vi": "thịt đà điểu",
+    "example": "Ostrich meat is low in fat."
+   },
+   {
+    "en": "bury your head in the sand",
+    "vi": "vùi đầu xuống cát (trốn tránh)",
+    "example": "You can't bury your head in the sand forever."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thêm -es vì tận cùng là \"ch\": ostriches.",
+   "Đà điểu Úc (emu) là loài khác."
+  ],
+  "confusables": [
+   {
+    "word": "emu",
+    "note": "đà điểu Úc, nhỏ hơn."
+   }
+  ],
+  "related": [
+   "emu",
+   "bird",
+   "egg",
+   "feather"
+  ]
+ },
+ "octopus": {
+  "ipa": {
+   "uk": "/ˈɒktəpəs/",
+   "us": "/ˈɑːktəpəs/"
+  },
+  "syllables": "oc·to·pus",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: ÓC-tơ-pợs; hai âm sau đọc nhẹ.",
+   "Đừng đọc \"ốc-tô-pút\": âm cuối là /pəs/ với /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con bạch tuộc",
+    "definition": "Động vật biển thân mềm, có tám xúc tu với giác hút.",
+    "examples": [
+     {
+      "en": "An octopus has eight arms.",
+      "vi": "Bạch tuộc có tám xúc tu."
+     },
+     {
+      "en": "The octopus changed colour to hide.",
+      "vi": "Con bạch tuộc đổi màu để ẩn nấp."
+     },
+     {
+      "en": "Grilled octopus is a popular street food.",
+      "vi": "Bạch tuộc nướng là món ăn đường phố phổ biến."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "octopuses / octopi",
+    "ipa": "/ˈɒktəpəsɪz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "baby octopus",
+    "vi": "bạch tuộc con, bạch tuộc nhỏ",
+    "example": "We ordered grilled baby octopus."
+   },
+   {
+    "en": "octopus tentacles",
+    "vi": "xúc tu bạch tuộc",
+    "example": "Octopus tentacles have suckers."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều chuẩn nhất là \"octopuses\"; \"octopi\" cũng gặp nhưng ít được khuyên dùng.",
+   "\"Octo-\" nghĩa là tám, như \"October\" thời La Mã là tháng thứ tám."
+  ],
+  "confusables": [
+   {
+    "word": "squid",
+    "note": "con mực, có mười xúc tu."
+   }
+  ],
+  "related": [
+   "squid",
+   "jellyfish",
+   "sea",
+   "tentacle"
+  ]
+ },
+ "oyster": {
+  "ipa": {
+   "uk": "/ˈɔɪstə/",
+   "us": "/ˈɔɪstər/"
+  },
+  "syllables": "oys·ter",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: OI-stơ; nguyên âm đôi /ɔɪ/ như \"oi\".",
+   "Âm cuối /stə/ nhẹ; giọng Mỹ có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con hàu",
+    "definition": "Loài nhuyễn thể có hai mảnh vỏ xù xì, sống ở biển; một số loại tạo ra ngọc trai.",
+    "examples": [
+     {
+      "en": "Grilled oysters with spring onion are delicious.",
+      "vi": "Hàu nướng mỡ hành rất ngon."
+     },
+     {
+      "en": "Some oysters have pearls inside.",
+      "vi": "Một số con hàu có ngọc trai bên trong."
+     },
+     {
+      "en": "Long Son island is famous for oyster farming.",
+      "vi": "Đảo Long Sơn nổi tiếng nuôi hàu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oysters",
+    "ipa": "/ˈɔɪstəz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "raw oysters",
+    "vi": "hàu sống",
+    "example": "Some people eat raw oysters with lemon."
+   },
+   {
+    "en": "oyster sauce",
+    "vi": "dầu hào",
+    "example": "Add a spoon of oyster sauce to the vegetables."
+   },
+   {
+    "en": "oyster farm",
+    "vi": "trại nuôi hàu",
+    "example": "We visited an oyster farm in Quang Ninh."
+   },
+   {
+    "en": "grilled oysters",
+    "vi": "hàu nướng",
+    "example": "Grilled oysters are a popular beach dish."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "the world is your oyster",
+    "vi": "cả thế giới nằm trong tay bạn (mọi cơ hội đều mở ra)",
+    "example": "You're young and smart; the world is your oyster."
+   }
+  ],
+  "usage_notes": [
+   "\"Oyster sauce\" là dầu hào, gia vị rất phổ biến trong bếp Việt."
+  ],
+  "confusables": [
+   {
+    "word": "clam",
+    "note": "nghêu, ngao, vỏ nhẵn hơn."
+   },
+   {
+    "word": "mussel",
+    "note": "con vẹm."
+   }
+  ],
+  "related": [
+   "clam",
+   "mussel",
+   "pearl",
+   "shellfish",
+   "seafood"
+  ]
+ },
+ "open-source": {
+  "ipa": {
+   "uk": "/ˌəʊpən ˈsɔːs/",
+   "us": "/ˌoʊpən ˈsɔːrs/"
+  },
+  "syllables": "o·pen source",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“Open” có /əʊ/: ÂU-pơn; không đọc “ô-pen”.",
+   "“Source” giống “sauce” (Anh)."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "(thuộc) mã nguồn mở",
+    "definition": "Có mã nguồn công khai, ai cũng được xem, dùng và chỉnh sửa.",
+    "pattern": "open-source + N",
+    "examples": [
+     {
+      "en": "Linux is an open-source operating system.",
+      "vi": "Linux là hệ điều hành mã nguồn mở."
+     },
+     {
+      "en": "Many open-source tools are free to use.",
+      "vi": "Nhiều công cụ mã nguồn mở được dùng miễn phí."
+     },
+     {
+      "en": "She contributes to open-source projects on weekends.",
+      "vi": "Cô ấy đóng góp cho các dự án nguồn mở vào cuối tuần."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phần mềm mã nguồn mở",
+    "definition": "Mô hình hoặc phần mềm có mã nguồn công khai.",
+    "examples": [
+     {
+      "en": "Open source has changed the software industry.",
+      "vi": "Mã nguồn mở đã làm thay đổi ngành phần mềm."
+     },
+     {
+      "en": "Our company uses a lot of open source.",
+      "vi": "Công ty chúng tôi dùng nhiều phần mềm nguồn mở."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "open-source software",
+    "vi": "phần mềm nguồn mở"
+   },
+   {
+    "en": "open-source project",
+    "vi": "dự án nguồn mở"
+   },
+   {
+    "en": "open-source community",
+    "vi": "cộng đồng nguồn mở"
+   }
+  ],
+  "usage_notes": [
+   "Khi đứng trước danh từ thường có gạch nối: open-source software; dùng như danh từ thì không: open source."
+  ],
+  "antonyms": [
+   "proprietary"
+  ],
+  "related": [
+   "source code",
+   "free",
+   "licence"
+  ]
+ },
+ "outsourcing": {
+  "ipa": {
+   "uk": "/ˈaʊtsɔːsɪŋ/",
+   "us": "/ˈaʊtsɔːrsɪŋ/"
+  },
+  "syllables": "out·sourc·ing",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: AUT-so-sing; /aʊ/ như “ao”.",
+   "Bật /t/ nhẹ trước /s/, không nuốt mất."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuê ngoài, gia công (phần mềm, dịch vụ)",
+    "definition": "Việc thuê công ty bên ngoài làm một phần công việc thay vì tự làm.",
+    "examples": [
+     {
+      "en": "Vietnam is a popular destination for software outsourcing.",
+      "vi": "Việt Nam là điểm đến phổ biến cho gia công phần mềm."
+     },
+     {
+      "en": "Outsourcing helps the company cut costs.",
+      "vi": "Thuê ngoài giúp công ty cắt giảm chi phí."
+     },
+     {
+      "en": "He works for an outsourcing company in Hanoi.",
+      "vi": "Anh ấy làm cho một công ty outsourcing ở Hà Nội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "outsource"
+   },
+   {
+    "label": "Quá khứ (động từ)",
+    "form": "outsourced"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "software outsourcing",
+    "vi": "gia công phần mềm"
+   },
+   {
+    "en": "outsourcing company",
+    "vi": "công ty gia công"
+   },
+   {
+    "en": "outsource work to",
+    "vi": "thuê ngoài làm việc gì",
+    "example": "They outsource customer service to another firm."
+   }
+  ],
+  "usage_notes": [
+   "Ở Việt Nam, “công ty outsource” thường chỉ công ty nhận làm phần mềm cho khách nước ngoài.",
+   "Không đếm được."
+  ],
+  "synonyms": [
+   "contracting out"
+  ],
+  "antonyms": [
+   "insourcing"
+  ],
+  "related": [
+   "offshore",
+   "client",
+   "software developer"
+  ]
+ },
+ "out-of-order": {
+  "ipa": {
+   "uk": "/ˌaʊt əv ˈɔːdə/",
+   "us": "/ˌaʊt əv ˈɔːrdər/"
+  },
+  "syllables": "out of or·der",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nối âm thành một cụm: “au-tə-VOR-də”. Trọng âm ở “or-”.",
+   "“of” đọc nhẹ /əv/, gần như chỉ còn “ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bị hỏng, không hoạt động",
+    "definition": "(Máy móc công cộng) đang hỏng, tạm thời không dùng được.",
+    "examples": [
+     {
+      "en": "The lift is out of order, so take the stairs.",
+      "vi": "Thang máy hỏng, đi cầu thang bộ nhé."
+     },
+     {
+      "en": "This ATM is out of order again.",
+      "vi": "Cây ATM này lại hỏng rồi."
+     },
+     {
+      "en": "There was an ‘Out of order’ sign on the toilet door.",
+      "vi": "Cửa nhà vệ sinh có treo biển “Đang hỏng”."
+     }
+    ]
+   },
+   {
+    "pos": "phrase",
+    "vi": "sai thứ tự",
+    "definition": "Không theo đúng trình tự sắp xếp.",
+    "examples": [
+     {
+      "en": "The pages are out of order.",
+      "vi": "Các trang bị xếp lộn xộn sai thứ tự."
+     },
+     {
+      "en": "Some files were out of order in the box.",
+      "vi": "Vài tập hồ sơ trong hộp bị sai thứ tự."
+     }
+    ]
+   },
+   {
+    "pos": "phrase",
+    "vi": "quá đáng, không chấp nhận được (Anh – Anh, thân mật)",
+    "definition": "Hành vi không đúng mực, khó chấp nhận.",
+    "examples": [
+     {
+      "en": "Shouting at the waiter was out of order.",
+      "vi": "Quát nhân viên phục vụ như vậy là quá đáng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "be out of order",
+    "vi": "bị hỏng",
+    "example": "The vending machine is out of order."
+   },
+   {
+    "en": "Out of order sign",
+    "vi": "biển báo đang hỏng"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng cho máy móc công cộng (thang máy, máy bán hàng, điện thoại công cộng). Với đồ cá nhân hay nói “broken” hoặc “not working”.",
+   "Không có dạng so sánh; không nói “very out of order” với nghĩa hỏng."
+  ],
+  "confusables": [
+   {
+    "word": "in order",
+    "note": "đúng thứ tự; ổn thỏa, hợp lệ."
+   }
+  ],
+  "synonyms": [
+   "broken",
+   "not working"
+  ],
+  "antonyms": [
+   "working"
+  ],
+  "related": [
+   "repair",
+   "repairman"
+  ]
+ },
+ "oscilloscope": {
+  "ipa": {
+   "uk": "/əˈsɪləskəʊp/",
+   "us": "/əˈsɪləskoʊp/"
+  },
+  "syllables": "os·cil·lo·scope",
+  "level": "C2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: o-SIL-lo-scope. Âm đầu đọc nhẹ /ə/.",
+   "Chữ “sc” đầu tiên đọc /s/; “scope” đọc /skəʊp/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy hiện sóng",
+    "definition": "Thiết bị đo hiển thị tín hiệu điện dưới dạng đường sóng trên màn hình.",
+    "examples": [
+     {
+      "en": "We used an oscilloscope to check the signal.",
+      "vi": "Chúng tôi dùng máy hiện sóng để kiểm tra tín hiệu."
+     },
+     {
+      "en": "The oscilloscope showed a clean sine wave.",
+      "vi": "Máy hiện sóng cho thấy một sóng sin rất đẹp."
+     },
+     {
+      "en": "Every electronics lab needs an oscilloscope.",
+      "vi": "Phòng thí nghiệm điện tử nào cũng cần máy hiện sóng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oscilloscopes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "digital oscilloscope",
+    "vi": "máy hiện sóng số"
+   },
+   {
+    "en": "oscilloscope probe",
+    "vi": "que đo máy hiện sóng"
+   }
+  ],
+  "usage_notes": [
+   "Kỹ sư thường gọi tắt là “scope”."
+  ],
+  "synonyms": [
+   "scope"
+  ],
+  "related": [
+   "multimeter",
+   "signal",
+   "wave"
+  ]
+ },
+ "omelet": {
+  "ipa": {
+   "uk": "/ˈɒmlət/",
+   "us": "/ˈɑːmlət/"
+  },
+  "syllables": "om·e·let",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Thường chỉ đọc hai âm tiết: OM-let /ˈɒmlət/, chữ e giữa câm.",
+   "Không đọc “ô-mơ-lét”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trứng tráng, trứng chiên",
+    "definition": "Trứng đánh tan rồi rán mỏng trên chảo, có thể cho thêm nhân.",
+    "examples": [
+     {
+      "en": "My dad makes a great omelet with onions.",
+      "vi": "Bố tôi làm món trứng tráng hành rất ngon."
+     },
+     {
+      "en": "I'd like a cheese omelet, please.",
+      "vi": "Cho tôi một trứng chiên phô mai."
+     },
+     {
+      "en": "An omelet takes five minutes to cook.",
+      "vi": "Trứng tráng chỉ mất năm phút để làm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "omelets"
+   },
+   {
+    "label": "Cách viết Anh",
+    "form": "omelette"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "cheese omelet",
+    "vi": "trứng tráng phô mai"
+   },
+   {
+    "en": "make an omelet",
+    "vi": "làm trứng tráng"
+   },
+   {
+    "en": "Spanish omelette",
+    "vi": "trứng tráng khoai tây kiểu Tây Ban Nha"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "you can't make an omelette without breaking eggs",
+    "vi": "muốn làm được việc lớn thì phải chấp nhận hy sinh"
+   }
+  ],
+  "usage_notes": [
+   "“omelet” là cách viết Mỹ; Anh viết “omelette”.",
+   "Đếm được: an omelet (dùng “an” vì bắt đầu bằng nguyên âm)."
+  ],
+  "confusables": [
+   {
+    "word": "fried egg",
+    "note": "trứng ốp la, không đánh tan."
+   }
+  ],
+  "synonyms": [
+   "omelette"
+  ],
+  "related": [
+   "fried egg",
+   "scrambled eggs",
+   "egg"
+  ]
+ },
+ "origami": {
+  "ipa": {
+   "uk": "/ˌɒrɪˈɡɑːmi/",
+   "us": "/ˌɔːrɪˈɡɑːmi/"
+  },
+  "syllables": "or·i·ga·mi",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ ba: o-ri-GAA-mi; âm /ɑː/ dài.",
+   "Giọng Mỹ âm đầu là /ɔːr/, có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghệ thuật gấp giấy, origami",
+    "definition": "Nghệ thuật gấp giấy thành hình con vật, bông hoa mà không cần cắt dán; xuất xứ từ Nhật Bản.",
+    "examples": [
+     {
+      "en": "She can make a crane with origami.",
+      "vi": "Cô ấy có thể gấp hạc giấy theo kiểu origami."
+     },
+     {
+      "en": "Our club teaches origami every Saturday.",
+      "vi": "Câu lạc bộ của chúng tôi dạy gấp giấy vào mỗi thứ Bảy."
+     },
+     {
+      "en": "Origami helps children focus and use their hands.",
+      "vi": "Gấp giấy giúp trẻ tập trung và khéo tay hơn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "origami paper",
+    "vi": "giấy gấp origami"
+   },
+   {
+    "en": "origami crane",
+    "vi": "hạc giấy",
+    "example": "He folded a thousand origami cranes."
+   },
+   {
+    "en": "do origami",
+    "vi": "gấp origami"
+   }
+  ],
+  "usage_notes": [
+   "Là danh từ không đếm được khi chỉ môn nghệ thuật; khi chỉ từng sản phẩm, có thể nói “an origami flower”.",
+   "Từ gốc tiếng Nhật: “ori” (gấp) + “kami” (giấy)."
+  ],
+  "synonyms": [
+   "paper folding"
+  ],
+  "related": [
+   "paper plane",
+   "paper boat",
+   "craft",
+   "fold"
+  ]
+ },
+ "onesie": {
+  "ipa": {
+   "uk": "/ˈwʌnzi/",
+   "us": "/ˈwʌnzi/"
+  },
+  "syllables": "one·sie",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“one” đọc /wʌn/ như “oăn”, nên “onesie” là /ˈwʌnzi/: OĂN-zi.",
+   "Chữ “s” đọc /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bộ body liền thân",
+    "definition": "Bộ quần áo liền một mảnh cho em bé, thường cài nút ở đáy.",
+    "examples": [
+     {
+      "en": "The baby wore a white onesie with little stars.",
+      "vi": "Em bé mặc bộ body trắng in hình ngôi sao nhỏ."
+     },
+     {
+      "en": "Onesies make changing nappies easy.",
+      "vi": "Bộ body liền giúp thay tã dễ dàng."
+     },
+     {
+      "en": "We got five onesies as gifts.",
+      "vi": "Chúng tôi được tặng năm bộ body liền thân."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bộ đồ ngủ liền thân (người lớn)",
+    "definition": "Bộ đồ liền một mảnh rộng rãi, có mũ, người lớn mặc ở nhà.",
+    "examples": [
+     {
+      "en": "She wears a panda onesie at home.",
+      "vi": "Cô ấy mặc bộ đồ liền hình gấu trúc ở nhà."
+     },
+     {
+      "en": "Onesies are warm in winter.",
+      "vi": "Đồ liền thân mặc rất ấm vào mùa đông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "onesies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "baby onesie",
+    "vi": "bộ body cho bé"
+   },
+   {
+    "en": "short-sleeved onesie",
+    "vi": "bộ body cộc tay"
+   }
+  ],
+  "usage_notes": [
+   "“Onesie” vốn là tên thương hiệu ở Mỹ; người Anh còn gọi đồ body cho bé là “babygro” hoặc “bodysuit”.",
+   "Số nhiều: onesies."
+  ],
+  "synonyms": [
+   "bodysuit",
+   "babygro",
+   "romper"
+  ],
+  "related": [
+   "baby clothes",
+   "booties",
+   "swaddle"
+  ]
+ },
+ "office-chair": {
+  "ipa": {
+   "uk": "/ˈɒfɪs tʃeə/",
+   "us": "/ˈɑːfɪs tʃer/"
+  },
+  "syllables": "of·fice chair",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm cụm rơi vào \"OF-fice\". \"chair\" đọc /tʃeə/, âm /tʃ/ bật hơi như \"ch\" mạnh, không đọc \"che\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ghế văn phòng, ghế xoay",
+    "definition": "Ghế dùng khi ngồi làm việc ở bàn, thường có bánh xe và chỉnh được độ cao.",
+    "examples": [
+     {
+      "en": "My new office chair has wheels.",
+      "vi": "Cái ghế văn phòng mới của tôi có bánh xe."
+     },
+     {
+      "en": "Sitting in a good office chair helps your back.",
+      "vi": "Ngồi ghế văn phòng tốt giúp lưng bạn đỡ mỏi."
+     },
+     {
+      "en": "He adjusted the height of his office chair.",
+      "vi": "Anh ấy chỉnh độ cao chiếc ghế xoay của mình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "office chairs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "swivel chair",
+    "vi": "ghế xoay"
+   },
+   {
+    "en": "ergonomic office chair",
+    "vi": "ghế văn phòng công thái học"
+   },
+   {
+    "en": "adjust the chair",
+    "vi": "chỉnh ghế",
+    "example": "You can adjust the chair with this lever."
+   }
+  ],
+  "usage_notes": [
+   "Ghế xoay có thể gọi chung là \"office chair\" hoặc cụ thể hơn là \"swivel chair\"."
+  ],
+  "synonyms": [
+   "desk chair",
+   "swivel chair"
+  ],
+  "related": [
+   "desk",
+   "chair",
+   "office",
+   "workplace"
+  ]
+ },
+ "otter": {
+  "ipa": {
+   "uk": "/ˈɒtə/",
+   "us": "/ˈɑːtər/"
+  },
+  "syllables": "ot·ter",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Giọng Anh /ˈɒtə/ (\"o-tə\"); giọng Mỹ /ˈɑːtər/ với t giữa đọc như /d/ nhẹ (\"a-đơ\")."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rái cá",
+    "definition": "Thú nhỏ lông nâu mượt, sống gần nước, bơi giỏi và ăn cá.",
+    "examples": [
+     {
+      "en": "Otters are excellent swimmers.",
+      "vi": "Rái cá bơi rất giỏi."
+     },
+     {
+      "en": "Sea otters hold hands while they sleep.",
+      "vi": "Rái cá biển nắm tay nhau khi ngủ."
+     },
+     {
+      "en": "Otters live in U Minh Ha National Park.",
+      "vi": "Rái cá sống ở Vườn quốc gia U Minh Hạ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "otters"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sea otter",
+    "vi": "rái cá biển"
+   },
+   {
+    "en": "river otter",
+    "vi": "rái cá sông"
+   }
+  ],
+  "usage_notes": [
+   "Rái cá là loài được bảo vệ ở Việt Nam; nuôi làm thú cưng là trái phép."
+  ],
+  "confusables": [
+   {
+    "word": "udder",
+    "note": "bầu vú bò; giọng Mỹ dễ nghe nhầm."
+   },
+   {
+    "word": "beaver",
+    "note": "hải ly."
+   }
+  ],
+  "related": [
+   "beaver",
+   "seal",
+   "river",
+   "fish"
+  ]
+ },
+ "orangutan": {
+  "ipa": {
+   "uk": "/ɔːˌræŋuːˈtæn/",
+   "us": "/əˈræŋətæn/"
+  },
+  "syllables": "o·rang·u·tan",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Giọng Anh nhấn âm cuối: o-RANG-u-TAN; giọng Mỹ nhấn âm thứ hai: ə-RANG-ə-tan.",
+   "Không có âm /g/ ở cuối: viết \"orangutan\", không phải \"orangutang\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đười ươi",
+    "definition": "Loài vượn lớn lông đỏ cam, tay rất dài, sống trên cây ở Borneo và Sumatra.",
+    "examples": [
+     {
+      "en": "Orangutans spend most of their lives in trees.",
+      "vi": "Đười ươi sống phần lớn đời mình trên cây."
+     },
+     {
+      "en": "The orangutan has long red hair.",
+      "vi": "Đười ươi có bộ lông dài màu đỏ."
+     },
+     {
+      "en": "Forest loss is a big threat to orangutans.",
+      "vi": "Mất rừng là mối đe dọa lớn với đười ươi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "orangutans"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "baby orangutan",
+    "vi": "đười ươi con"
+   },
+   {
+    "en": "endangered orangutans",
+    "vi": "đười ươi bị đe dọa tuyệt chủng"
+   }
+  ],
+  "usage_notes": [
+   "Tên gốc tiếng Mã Lai nghĩa là \"người rừng\"."
+  ],
+  "related": [
+   "ape",
+   "gorilla",
+   "chimpanzee",
+   "rainforest"
+  ]
+ },
+ "old-town": {
+  "ipa": {
+   "uk": "/ˌəʊld ˈtaʊn/",
+   "us": "/ˌoʊld ˈtaʊn/"
+  },
+  "syllables": "old town",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"old\" có /əʊ/ và /ld/ cuối: ÂULD. \"town\" /taʊn/ giống \"tao\" + /n/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phố cổ, khu phố cổ",
+    "definition": "Khu vực lâu đời nhất của một thành phố, thường có nhà cổ, đường nhỏ.",
+    "examples": [
+     {
+      "en": "Hoi An's old town is lit by lanterns at night.",
+      "vi": "Phố cổ Hội An được thắp sáng bằng đèn lồng vào ban đêm."
+     },
+     {
+      "en": "We walked around the old town all afternoon.",
+      "vi": "Chúng tôi dạo quanh phố cổ suốt buổi chiều."
+     },
+     {
+      "en": "Cars are not allowed in the old town.",
+      "vi": "Ô tô không được vào khu phố cổ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "old towns"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "historic old town",
+    "vi": "khu phố cổ lịch sử"
+   },
+   {
+    "en": "walk around the old town",
+    "vi": "dạo quanh phố cổ"
+   },
+   {
+    "en": "Old Quarter",
+    "vi": "Phố cổ (Hà Nội)"
+   }
+  ],
+  "usage_notes": [
+   "Khi là tên riêng thì viết hoa: Hoi An Ancient Town, Hanoi Old Quarter."
+  ],
+  "synonyms": [
+   "historic centre",
+   "old quarter"
+  ],
+  "related": [
+   "ancient",
+   "town",
+   "heritage",
+   "street"
+  ]
+ },
+ "one-way-ticket": {
+  "ipa": {
+   "uk": "/ˌwʌn weɪ ˈtɪkɪt/",
+   "us": "/ˌwʌn weɪ ˈtɪkɪt/"
+  },
+  "syllables": "one-way tick·et",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"one\" đọc /wʌn/ như \"oăn\", không đọc \"ôn\". \"way\" /weɪ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vé một chiều",
+    "definition": "Vé chỉ để đi, không có chiều về.",
+    "examples": [
+     {
+      "en": "I bought a one-way ticket to Phu Quoc.",
+      "vi": "Tôi mua vé một chiều đi Phú Quốc."
+     },
+     {
+      "en": "A one-way ticket is cheaper, but not by much.",
+      "vi": "Vé một chiều rẻ hơn nhưng không nhiều."
+     },
+     {
+      "en": "He left with a one-way ticket and never came back.",
+      "vi": "Anh ấy đi với tấm vé một chiều và không bao giờ quay lại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "one-way tickets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "buy a one-way ticket",
+    "vi": "mua vé một chiều"
+   },
+   {
+    "en": "one-way flight",
+    "vi": "chuyến bay một chiều"
+   },
+   {
+    "en": "one-way street",
+    "vi": "đường một chiều"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh còn gọi là \"single (ticket)\". Vé khứ hồi là \"return\" (Anh) hoặc \"round-trip\" (Mỹ)."
+  ],
+  "synonyms": [
+   "single ticket"
+  ],
+  "antonyms": [
+   "return ticket",
+   "round-trip ticket"
+  ],
+  "related": [
+   "ticket",
+   "flight",
+   "return ticket"
+  ]
+ },
+ "opposite": {
+  "ipa": {
+   "uk": "/ˈɒpəzɪt/",
+   "us": "/ˈɑːpəzɪt/"
+  },
+  "syllables": "op·po·site",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: O-pə-zit. Chữ \"s\" đọc /z/; âm cuối /ɪt/ ngắn, không đọc \"sai\"."
+  ],
+  "senses": [
+   {
+    "pos": "preposition",
+    "vi": "đối diện",
+    "definition": "Ở phía bên kia, đối mặt với ai/cái gì.",
+    "pattern": "opposite + N",
+    "examples": [
+     {
+      "en": "The bank is opposite the post office.",
+      "vi": "Ngân hàng nằm đối diện bưu điện."
+     },
+     {
+      "en": "She sat opposite me at dinner.",
+      "vi": "Cô ấy ngồi đối diện tôi trong bữa tối."
+     },
+     {
+      "en": "There's a café opposite our hotel.",
+      "vi": "Đối diện khách sạn của chúng tôi có một quán cà phê."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "ngược lại, trái ngược",
+    "definition": "Hoàn toàn khác; hoặc ở phía bên kia.",
+    "pattern": "the opposite side/direction",
+    "examples": [
+     {
+      "en": "They walked in opposite directions.",
+      "vi": "Họ đi theo hai hướng ngược nhau."
+     },
+     {
+      "en": "My brother has the opposite opinion.",
+      "vi": "Anh tôi có ý kiến trái ngược."
+     },
+     {
+      "en": "The shop is on the opposite side of the road.",
+      "vi": "Cửa hàng ở bên kia đường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "điều ngược lại, từ trái nghĩa",
+    "definition": "Người hoặc vật hoàn toàn khác với người/vật khác.",
+    "pattern": "the opposite of + N",
+    "examples": [
+     {
+      "en": "\"Hot\" is the opposite of \"cold\".",
+      "vi": "\"Nóng\" là từ trái nghĩa của \"lạnh\"."
+     },
+     {
+      "en": "I thought he was shy, but he's the opposite.",
+      "vi": "Tôi tưởng anh ấy nhút nhát, nhưng ngược lại hoàn toàn."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "ở phía đối diện",
+    "definition": "Ở vị trí đối diện.",
+    "examples": [
+     {
+      "en": "She lives opposite.",
+      "vi": "Cô ấy sống ở nhà đối diện."
+     },
+     {
+      "en": "The house opposite is for sale.",
+      "vi": "Ngôi nhà đối diện đang rao bán."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "opposites"
+   },
+   {
+    "label": "Động từ",
+    "form": "oppose"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the opposite of",
+    "vi": "trái nghĩa với"
+   },
+   {
+    "en": "opposite direction",
+    "vi": "hướng ngược lại"
+   },
+   {
+    "en": "opposite side",
+    "vi": "phía bên kia"
+   },
+   {
+    "en": "exact opposite",
+    "vi": "hoàn toàn ngược lại"
+   },
+   {
+    "en": "opposite sex",
+    "vi": "người khác giới"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "opposites attract",
+    "vi": "trái dấu thì hút nhau (người tính trái ngược dễ hợp nhau)",
+    "example": "They're so different, but opposites attract."
+   }
+  ],
+  "usage_notes": [
+   "Giới từ \"opposite\" không cần \"to\": \"opposite the bank\" (Anh); Mỹ hay nói \"across from the bank\".",
+   "Danh từ dùng \"the opposite of\": the opposite of big."
+  ],
+  "confusables": [
+   {
+    "word": "in front of",
+    "note": "phía trước (cùng hướng); \"opposite\" là đối mặt qua đường hoặc qua bàn."
+   }
+  ],
+  "synonyms": [
+   "facing",
+   "across from",
+   "reverse",
+   "contrary"
+  ],
+  "antonyms": [
+   "same",
+   "similar"
+  ],
+  "related": [
+   "next to",
+   "in front of",
+   "behind",
+   "antonym"
+  ]
+ },
+ "outlier": {
+  "ipa": {
+   "uk": "/ˈaʊtlaɪə/",
+   "us": "/ˈaʊtlaɪər/"
+  },
+  "syllables": "out·li·er",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: AOT-lai-ə. \"lier\" đọc /laɪə/ như \"liar\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giá trị ngoại lai, điểm bất thường",
+    "definition": "Một giá trị khác xa hẳn phần lớn dữ liệu còn lại.",
+    "pattern": "remove/detect outliers",
+    "examples": [
+     {
+      "en": "One outlier made the average too high.",
+      "vi": "Một giá trị ngoại lai làm trung bình bị đẩy lên quá cao."
+     },
+     {
+      "en": "We removed the outliers before analysis.",
+      "vi": "Chúng tôi loại các điểm bất thường trước khi phân tích."
+     },
+     {
+      "en": "Can you see the outlier in this chart?",
+      "vi": "Bạn có thấy điểm bất thường trên biểu đồ này không?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người/vật khác biệt",
+    "definition": "Người hoặc vật rất khác với nhóm của mình.",
+    "examples": [
+     {
+      "en": "As a woman engineer, she was an outlier in her class.",
+      "vi": "Là nữ kỹ sư, cô ấy là trường hợp hiếm trong lớp."
+     },
+     {
+      "en": "This small town is an outlier in the region.",
+      "vi": "Thị trấn nhỏ này là trường hợp khác biệt trong vùng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "outliers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "detect outliers",
+    "vi": "phát hiện giá trị ngoại lai"
+   },
+   {
+    "en": "remove outliers",
+    "vi": "loại bỏ giá trị ngoại lai"
+   },
+   {
+    "en": "extreme outlier",
+    "vi": "giá trị ngoại lai cực đoan"
+   }
+  ],
+  "usage_notes": [
+   "Giá trị ngoại lai ảnh hưởng mạnh đến trung bình (mean) nhưng ít ảnh hưởng đến trung vị (median)."
+  ],
+  "synonyms": [
+   "anomaly",
+   "exception"
+  ],
+  "related": [
+   "median",
+   "standard deviation",
+   "scatter plot",
+   "clean data"
+  ]
+ },
+ "only-child": {
+  "ipa": {
+   "uk": "/ˌəʊnli ˈtʃaɪld/",
+   "us": "/ˌoʊnli ˈtʃaɪld/"
+  },
+  "syllables": "on·ly child",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“only” đọc /ˈəʊnli/ (OHN-lee), không đọc “ôn-ly” với âm “o” ngắn.",
+   "Nhấn mạnh vào “child”: an only CHILD."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con một",
+    "definition": "Người không có anh chị em ruột.",
+    "pattern": "be an only child",
+    "examples": [
+     {
+      "en": "I'm an only child, so I often felt lonely.",
+      "vi": "Tôi là con một nên hay thấy cô đơn."
+     },
+     {
+      "en": "Is she an only child?",
+      "vi": "Cô ấy là con một à?"
+     },
+     {
+      "en": "As an only child, he got all the attention.",
+      "vi": "Là con một nên cậu ấy được quan tâm hết mực."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "only children"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "be an only child",
+    "vi": "là con một"
+   },
+   {
+    "en": "grow up as an only child",
+    "vi": "lớn lên là con một",
+    "example": "She grew up as an only child in Hanoi."
+   }
+  ],
+  "usage_notes": [
+   "Luôn có mạo từ “an”: I'm an only child (không nói “I'm only child”).",
+   "Khác “the only child in the room” (đứa trẻ duy nhất trong phòng)."
+  ],
+  "related": [
+   "sibling",
+   "siblings",
+   "brother",
+   "sister"
+  ]
+ },
+ "oyster-sauce": {
+  "ipa": {
+   "uk": "/ˈɔɪstə sɔːs/",
+   "us": "/ˈɔɪstər sɑːs/"
+  },
+  "syllables": "oys·ter sauce",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“oyster” nhấn âm đầu: OY-ster, âm /ɔɪ/ như “oi”.",
+   "Trọng âm cả cụm thường ở “oyster”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dầu hào",
+    "definition": "Nước sốt sánh, màu nâu sẫm, nấu từ hàu, vị mặn ngọt.",
+    "examples": [
+     {
+      "en": "Stir-fry the vegetables with oyster sauce.",
+      "vi": "Xào rau với dầu hào."
+     },
+     {
+      "en": "Beef with oyster sauce is my favourite dish.",
+      "vi": "Bò xào dầu hào là món tôi thích nhất."
+     },
+     {
+      "en": "Add one tablespoon of oyster sauce.",
+      "vi": "Cho một thìa canh dầu hào."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bottle of oyster sauce",
+    "vi": "một chai dầu hào"
+   },
+   {
+    "en": "stir-fried with oyster sauce",
+    "vi": "xào dầu hào"
+   }
+  ],
+  "usage_notes": [
+   "Dù tiếng Việt gọi là “dầu”, đây là nước sốt (sauce), không phải dầu ăn (oil).",
+   "Không đếm được: some oyster sauce."
+  ],
+  "related": [
+   "oyster",
+   "soy sauce",
+   "hoisin sauce",
+   "fish sauce"
+  ]
+ },
+ "olive-oil": {
+  "ipa": {
+   "uk": "/ˌɒlɪv ˈɔɪl/",
+   "us": "/ˌɑːlɪv ˈɔɪl/"
+  },
+  "syllables": "ol·ive oil",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"Olive\" đọc /ˈɒlɪv/ (\"ó-liv\"), âm cuối /v/ nối liền sang \"oil\": \"o-li-voil\".",
+   "\"Oil\" là nguyên âm đôi /ɔɪ/ + /l/: \"oi-ơl\", đừng đọc thành \"ôi\" cụt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dầu ô liu",
+    "definition": "Dầu ép từ quả ô liu, dùng để nấu ăn, trộn salad hoặc dưỡng da.",
+    "examples": [
+     {
+      "en": "Drizzle some olive oil over the salad.",
+      "vi": "Rưới chút dầu ô liu lên salad."
+     },
+     {
+      "en": "She fries eggs in olive oil.",
+      "vi": "Cô ấy chiên trứng bằng dầu ô liu."
+     },
+     {
+      "en": "Olive oil is quite expensive in Vietnam.",
+      "vi": "Dầu ô liu khá đắt ở Việt Nam."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "extra virgin olive oil",
+    "vi": "dầu ô liu nguyên chất",
+    "example": "Use extra virgin olive oil for salads."
+   },
+   {
+    "en": "a bottle of olive oil",
+    "vi": "một chai dầu ô liu",
+    "example": "I bought a bottle of olive oil."
+   },
+   {
+    "en": "a drizzle of olive oil",
+    "vi": "một chút dầu ô liu rưới lên",
+    "example": "Finish the pasta with a drizzle of olive oil."
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: nói \"some olive oil\", không nói \"an olive oil\".",
+   "\"Extra virgin\" là loại ép lạnh đầu tiên, chất lượng cao nhất."
+  ],
+  "related": [
+   "olive",
+   "vegetable oil",
+   "cooking oil",
+   "vinegar",
+   "salad"
+  ]
+ },
+ "ornament": {
+  "ipa": {
+   "uk": "/ˈɔːnəmənt/",
+   "us": "/ˈɔːrnəmənt/"
+  },
+  "syllables": "or·na·ment",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm tiết đầu \"OR\"; hai âm sau đọc nhẹ /nə.mənt/, không đọc rõ từng chữ \"na-men\".",
+   "Âm cuối /nt/: đặt lưỡi chạm răng để bật /t/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồ trang trí, quả châu",
+    "definition": "Vật nhỏ dùng để trang trí, nhất là quả châu và đồ treo trên cây thông Noel.",
+    "pattern": "Christmas ornament · hang an ornament on + N",
+    "examples": [
+     {
+      "en": "We hung red ornaments on the Christmas tree.",
+      "vi": "Chúng tôi treo quả châu đỏ lên cây thông."
+     },
+     {
+      "en": "This glass ornament broke when it fell.",
+      "vi": "Món đồ trang trí bằng thủy tinh này vỡ khi rơi."
+     },
+     {
+      "en": "Her shelf is full of little ornaments.",
+      "vi": "Kệ của cô ấy đầy đồ trang trí nhỏ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "trang trí, tô điểm",
+    "definition": "Làm cho đẹp hơn bằng cách thêm đồ trang trí (trang trọng).",
+    "examples": [
+     {
+      "en": "The temple roof is ornamented with dragons.",
+      "vi": "Mái chùa được trang trí bằng hình rồng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ornaments"
+   },
+   {
+    "label": "Tính từ",
+    "form": "ornamental",
+    "ipa": "/ˌɔːnəˈmentl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Christmas ornament",
+    "vi": "đồ trang trí Giáng sinh",
+    "example": "Kids made Christmas ornaments from paper."
+   },
+   {
+    "en": "hang ornaments",
+    "vi": "treo đồ trang trí",
+    "example": "Let's hang the ornaments on the tree."
+   },
+   {
+    "en": "glass ornament",
+    "vi": "quả châu thủy tinh",
+    "example": "Be careful with the glass ornaments."
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh hay gọi quả châu là \"bauble\"; Anh – Mỹ dùng \"ornament\".",
+   "Ở Anh, \"ornament\" còn chỉ đồ bày trang trí trong nhà như tượng sứ nhỏ."
+  ],
+  "confusables": [
+   {
+    "word": "decoration",
+    "note": "từ chung cho mọi đồ trang trí, kể cả đèn, ruy băng."
+   }
+  ],
+  "synonyms": [
+   "decoration",
+   "bauble"
+  ],
+  "related": [
+   "tinsel",
+   "Christmas tree",
+   "garland",
+   "decorate"
+  ]
+ },
+ "online-lesson": {
+  "ipa": {
+   "uk": "/ˌɒnlaɪn ˈlesn/",
+   "us": "/ˌɑːnlaɪn ˈlesn/"
+  },
+  "syllables": "on·line les·son",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Lesson\" đọc /ˈlesn/ \"LÉ-sn\", âm tiết thứ hai gần như không có nguyên âm.",
+   "\"Online\" nhấn \"ON\" khi đứng riêng; trong cụm, nhấn mạnh hơn vào \"LESSON\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiết học trực tuyến",
+    "definition": "Buổi học diễn ra qua mạng internet, ví dụ qua Zoom hoặc Google Meet.",
+    "examples": [
+     {
+      "en": "I have an online lesson with a teacher from the UK.",
+      "vi": "Tôi có buổi học trực tuyến với giáo viên người Anh."
+     },
+     {
+      "en": "During the pandemic, all classes were online lessons.",
+      "vi": "Trong mùa dịch, mọi lớp học đều học trực tuyến."
+     },
+     {
+      "en": "Turn on your camera during the online lesson.",
+      "vi": "Bật camera trong giờ học trực tuyến nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "online lessons"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take online lessons",
+    "vi": "học trực tuyến",
+    "example": "She takes online lessons every evening."
+   },
+   {
+    "en": "join an online lesson",
+    "vi": "vào lớp học trực tuyến",
+    "example": "Click the link to join the online lesson."
+   },
+   {
+    "en": "online learning",
+    "vi": "việc học trực tuyến",
+    "example": "Online learning saves travel time."
+   }
+  ],
+  "usage_notes": [
+   "Nói \"have/take an online lesson\"; \"học online\" chung chung là \"study online\".",
+   "Viết liền \"online\", không viết \"on line\"."
+  ],
+  "synonyms": [
+   "online class",
+   "virtual lesson"
+  ],
+  "related": [
+   "lesson",
+   "e-learning",
+   "video call",
+   "webinar"
+  ]
+ },
+ "observe-a-lesson": {
+  "ipa": {
+   "uk": "/əbˌzɜːv ə ˈlesn/",
+   "us": "/əbˌzɜːrv ə ˈlesn/"
+  },
+  "syllables": "ob·serve a les·son",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"Observe\" nhấn âm thứ hai: /əbˈzɜːv/ \"ơb-ZƠ-v\"; chữ \"s\" đọc /z/.",
+   "Âm /v/ cuối nối với \"a\": \"ob-zơ-və\"."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "dự giờ",
+    "definition": "Ngồi trong lớp để quan sát, đánh giá cách giáo viên dạy.",
+    "examples": [
+     {
+      "en": "The principal will observe a lesson on Tuesday.",
+      "vi": "Thầy hiệu trưởng sẽ dự giờ vào thứ Ba."
+     },
+     {
+      "en": "New teachers observe lessons to learn from others.",
+      "vi": "Giáo viên mới dự giờ để học hỏi đồng nghiệp."
+     },
+     {
+      "en": "I was nervous when my boss observed my lesson.",
+      "vi": "Tôi rất hồi hộp khi sếp dự giờ tiết của mình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "observed a lesson"
+   },
+   {
+    "label": "Danh từ",
+    "form": "lesson observation"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "lesson observation",
+    "vi": "buổi dự giờ",
+    "example": "We have a lesson observation every term."
+   },
+   {
+    "en": "peer observation",
+    "vi": "dự giờ chéo đồng nghiệp",
+    "example": "Peer observation helps teachers improve."
+   },
+   {
+    "en": "give feedback",
+    "vi": "góp ý, nhận xét",
+    "example": "After observing the lesson, she gave useful feedback."
+   }
+  ],
+  "usage_notes": [
+   "Có thể dùng \"observe sb's lesson\" hoặc \"observe sb teaching\".",
+   "\"Sit in on a lesson\" cũng là cách nói tự nhiên, ít trang trọng hơn."
+  ],
+  "synonyms": [
+   "sit in on a lesson"
+  ],
+  "related": [
+   "feedback",
+   "lesson plan",
+   "professional development",
+   "head of department"
+  ]
+ },
+ "oval": {
+  "ipa": {
+   "uk": "/ˈəʊvl/",
+   "us": "/ˈoʊvl/"
+  },
+  "syllables": "o·val",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /ˈəʊvl/ \"ÂU-vơl\", không đọc \"ô-van\".",
+   "Âm /v/ cắn môi dưới, âm tiết sau rất nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình bầu dục",
+    "definition": "Hình giống quả trứng, dẹt dài, không có góc.",
+    "examples": [
+     {
+      "en": "Draw an oval for the face.",
+      "vi": "Vẽ một hình bầu dục làm khuôn mặt."
+     },
+     {
+      "en": "The table is an oval.",
+      "vi": "Cái bàn có hình bầu dục."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "có hình bầu dục",
+    "definition": "Có dạng giống quả trứng.",
+    "examples": [
+     {
+      "en": "She has an oval face.",
+      "vi": "Cô ấy có khuôn mặt trái xoan."
+     },
+     {
+      "en": "The White House has an Oval Office.",
+      "vi": "Nhà Trắng có Phòng Bầu dục."
+     },
+     {
+      "en": "We bought an oval mirror for the bathroom.",
+      "vi": "Chúng tôi mua gương hình bầu dục cho nhà tắm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ovals"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "oval face",
+    "vi": "mặt trái xoan",
+    "example": "Short hair suits an oval face."
+   },
+   {
+    "en": "oval shape",
+    "vi": "hình bầu dục",
+    "example": "The stadium has an oval shape."
+   },
+   {
+    "en": "Oval Office",
+    "vi": "Phòng Bầu dục (Nhà Trắng)",
+    "example": "The president works in the Oval Office."
+   }
+  ],
+  "usage_notes": [
+   "\"Oval face\" dịch tự nhiên là \"mặt trái xoan\".",
+   "Hình elip trong toán học là \"ellipse\"."
+  ],
+  "synonyms": [
+   "egg-shaped"
+  ],
+  "related": [
+   "ellipse",
+   "circle",
+   "shape",
+   "round"
+  ]
+ },
+ "octagon": {
+  "ipa": {
+   "uk": "/ˈɒktəɡən/",
+   "us": "/ˈɑːktəɡɑːn/"
+  },
+  "syllables": "oc·ta·gon",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: /ˈɒktəɡən/ \"ÓC-tơ-gơn\".",
+   "Giữ âm /k/ trước /t/, không đọc \"ót-ta\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình bát giác",
+    "definition": "Hình phẳng có tám cạnh và tám góc.",
+    "examples": [
+     {
+      "en": "A stop sign is an octagon.",
+      "vi": "Biển báo dừng lại có hình bát giác."
+     },
+     {
+      "en": "The pagoda has an octagon base.",
+      "vi": "Ngôi chùa có nền hình bát giác."
+     },
+     {
+      "en": "An octagon has eight angles.",
+      "vi": "Hình bát giác có tám góc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "octagons"
+   },
+   {
+    "label": "Tính từ",
+    "form": "octagonal",
+    "ipa": "/ɒkˈtæɡənl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "regular octagon",
+    "vi": "bát giác đều",
+    "example": "The table is a regular octagon."
+   }
+  ],
+  "usage_notes": [
+   "Tiền tố \"octo-/octa-\" nghĩa là tám (octopus = bạch tuộc tám chân).",
+   "Trước danh từ, dùng tính từ \"octagonal\" sẽ chuẩn hơn: an octagonal tower."
+  ],
+  "related": [
+   "hexagon",
+   "pentagon",
+   "polygon",
+   "octopus"
+  ]
+ },
+ "outstanding-balance": {
+  "ipa": {
+   "uk": "/aʊtˈstændɪŋ ˈbæləns/",
+   "us": "/aʊtˈstændɪŋ ˈbæləns/"
+  },
+  "syllables": "out·stand·ing bal·ance",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“outstanding” nhấn âm hai: ao-STAN-ding.",
+   "“balance” nhấn âm đầu: BA-lənts."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số dư còn nợ, số tiền còn thiếu",
+    "definition": "Số tiền vẫn chưa được thanh toán trên một hóa đơn, khoản vay hoặc thẻ tín dụng.",
+    "pattern": "outstanding balance on/of + N",
+    "examples": [
+     {
+      "en": "You have an outstanding balance of two million dong.",
+      "vi": "Bạn còn nợ hai triệu đồng."
+     },
+     {
+      "en": "Please pay the outstanding balance by the end of the month.",
+      "vi": "Vui lòng thanh toán số tiền còn thiếu trước cuối tháng."
+     },
+     {
+      "en": "The outstanding balance on my loan is getting smaller.",
+      "vi": "Số dư nợ khoản vay của tôi đang giảm dần."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "outstanding balances"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pay the outstanding balance",
+    "vi": "trả hết số tiền còn nợ"
+   },
+   {
+    "en": "clear the outstanding balance",
+    "vi": "thanh toán dứt điểm số dư"
+   },
+   {
+    "en": "outstanding balance on a credit card",
+    "vi": "dư nợ thẻ tín dụng"
+   }
+  ],
+  "usage_notes": [
+   "“outstanding” ở đây nghĩa là “chưa giải quyết, chưa trả”, không phải “xuất sắc”.",
+   "Có thể nói gọn “the balance”: “The balance is due on delivery.”"
+  ],
+  "confusables": [
+   {
+    "word": "outstanding",
+    "note": "nghĩa thường gặp khác là “xuất sắc, nổi bật”."
+   }
+  ],
+  "synonyms": [
+   "amount due",
+   "balance due"
+  ],
+  "related": [
+   "debt",
+   "invoice",
+   "accounts receivable",
+   "bad debt"
+  ]
+ },
+ "overtime-pay": {
+  "ipa": {
+   "uk": "/ˈəʊvətaɪm peɪ/",
+   "us": "/ˈoʊvərtaɪm peɪ/"
+  },
+  "syllables": "o·ver·time pay",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“overtime” nhấn âm đầu: ÔU-və-taim.",
+   "Giọng Mỹ có /r/ trong “over”: ÔU-vơr-taim."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiền làm thêm giờ",
+    "definition": "Tiền trả thêm cho người lao động khi làm việc ngoài giờ quy định.",
+    "examples": [
+     {
+      "en": "Overtime pay is 150% of the normal rate.",
+      "vi": "Tiền làm thêm giờ bằng 150% mức lương thường."
+     },
+     {
+      "en": "Workers get overtime pay for working on Sunday.",
+      "vi": "Công nhân được trả tiền làm thêm khi làm Chủ nhật."
+     },
+     {
+      "en": "He earns extra money through overtime pay.",
+      "vi": "Anh ấy kiếm thêm tiền nhờ làm thêm giờ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get overtime pay",
+    "vi": "được trả tiền làm thêm"
+   },
+   {
+    "en": "work overtime",
+    "vi": "làm thêm giờ",
+    "example": "I had to work overtime last week."
+   },
+   {
+    "en": "overtime rate",
+    "vi": "mức trả làm thêm giờ"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được. Có thể nói gọn “overtime”: “They pay overtime.”",
+   "“overtime” cũng là trạng từ: “work overtime” (không có “in” hay “at”)."
+  ],
+  "related": [
+   "payroll",
+   "salary",
+   "bonus",
+   "wage"
+  ]
+ },
+ "owe": {
+  "ipa": {
+   "uk": "/əʊ/",
+   "us": "/oʊ/"
+  },
+  "syllables": "owe",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /əʊ/ như chữ “O” trong bảng chữ cái: ÔU. Chữ “w” và “e” không phát âm riêng.",
+   "Quá khứ “owed” /əʊd/ đọc một âm tiết."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nợ, mắc nợ",
+    "definition": "Phải trả lại tiền cho ai vì đã vay hoặc mua chịu.",
+    "pattern": "owe somebody something · owe something to somebody",
+    "examples": [
+     {
+      "en": "I owe my sister 500,000 dong.",
+      "vi": "Tôi nợ chị gái 500.000 đồng."
+     },
+     {
+      "en": "How much do I owe you?",
+      "vi": "Tôi nợ bạn bao nhiêu?"
+     },
+     {
+      "en": "The company owes the bank a lot of money.",
+      "vi": "Công ty nợ ngân hàng rất nhiều tiền."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "mang ơn, có được nhờ",
+    "definition": "Có được thành công hoặc điều tốt nhờ ai/điều gì.",
+    "pattern": "owe something to somebody",
+    "examples": [
+     {
+      "en": "I owe my success to my teachers.",
+      "vi": "Tôi thành công là nhờ các thầy cô."
+     },
+     {
+      "en": "I owe you one.",
+      "vi": "Tôi nợ bạn một lần (sẽ đền đáp)."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nợ (lời xin lỗi, lời giải thích)",
+    "definition": "Phải làm điều gì cho ai vì đó là điều đúng.",
+    "examples": [
+     {
+      "en": "You owe her an apology.",
+      "vi": "Bạn nợ cô ấy một lời xin lỗi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "owes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "owed"
+   },
+   {
+    "label": "V-ing",
+    "form": "owing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "owe money",
+    "vi": "nợ tiền"
+   },
+   {
+    "en": "owe an apology",
+    "vi": "nợ một lời xin lỗi"
+   },
+   {
+    "en": "owe a favour",
+    "vi": "nợ một ân huệ"
+   },
+   {
+    "en": "owing to",
+    "vi": "do, bởi vì",
+    "example": "The flight was delayed owing to bad weather."
+   }
+  ],
+  "usage_notes": [
+   "“owe” có hai tân ngữ: owe somebody something (I owe you 50k).",
+   "Không dùng ở thì tiếp diễn: nói “I owe you”, không nói “I am owing you”."
+  ],
+  "confusables": [
+   {
+    "word": "own",
+    "note": "sở hữu /əʊn/; dễ nhầm khi viết."
+   }
+  ],
+  "related": [
+   "debt",
+   "loan",
+   "pay back",
+   "borrow",
+   "lend"
+  ]
+ },
+ "overheat": {
+  "ipa": {
+   "uk": "/ˌəʊvəˈhiːt/",
+   "us": "/ˌoʊvərˈhiːt/"
+  },
+  "syllables": "o·ver·heat",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở “heat”: o-ver-HEAT, âm /iː/ dài.",
+   "Âm /h/ phải bật hơi rõ, không đọc “o-vơ-ít”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "quá nóng, quá nhiệt",
+    "definition": "Trở nên nóng quá mức bình thường, thường gây hỏng hóc.",
+    "examples": [
+     {
+      "en": "My laptop overheats when I play games.",
+      "vi": "Laptop của tôi bị quá nóng khi chơi game."
+     },
+     {
+      "en": "The engine overheated on the way to Da Lat.",
+      "vi": "Động cơ bị quá nhiệt trên đường lên Đà Lạt."
+     },
+     {
+      "en": "Turn off the machine before it overheats.",
+      "vi": "Tắt máy trước khi máy quá nóng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "(kinh tế) phát triển quá nóng",
+    "definition": "Tăng trưởng quá nhanh, gây lạm phát.",
+    "examples": [
+     {
+      "en": "Experts warn that the property market is overheating.",
+      "vi": "Chuyên gia cảnh báo thị trường bất động sản đang quá nóng."
+     },
+     {
+      "en": "The economy overheated in 2007.",
+      "vi": "Nền kinh tế phát triển quá nóng năm 2007."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "overheated"
+   },
+   {
+    "label": "V-ing",
+    "form": "overheating"
+   },
+   {
+    "label": "Tính từ",
+    "form": "overheated"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "engine overheats",
+    "vi": "động cơ quá nhiệt"
+   },
+   {
+    "en": "prevent overheating",
+    "vi": "chống quá nhiệt",
+    "example": "The fan helps prevent overheating."
+   },
+   {
+    "en": "overheating problem",
+    "vi": "vấn đề quá nhiệt"
+   }
+  ],
+  "usage_notes": [
+   "Là nội động từ, thường không cần tân ngữ: The motor overheated."
+  ],
+  "synonyms": [
+   "get too hot"
+  ],
+  "antonyms": [
+   "cool down"
+  ],
+  "related": [
+   "cooling system",
+   "fan",
+   "temperature"
+  ]
+ },
+ "oil-leak": {
+  "ipa": {
+   "uk": "/ˈɔɪl liːk/",
+   "us": "/ˈɔɪl liːk/"
+  },
+  "syllables": "oil leak",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“oil” đọc /ɔɪl/ như “oi-l”, không đọc “ô-in”.",
+   "“leak” âm /iː/ dài, giữ /k/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự rò rỉ dầu",
+    "definition": "Tình trạng dầu chảy ra ngoài từ máy, xe hoặc đường ống.",
+    "examples": [
+     {
+      "en": "There is an oil leak under the car.",
+      "vi": "Có dầu rò ra dưới gầm xe."
+     },
+     {
+      "en": "The mechanic fixed the oil leak in the engine.",
+      "vi": "Thợ máy đã sửa chỗ rò dầu ở động cơ."
+     },
+     {
+      "en": "An oil leak can make the floor slippery.",
+      "vi": "Rò rỉ dầu có thể làm sàn trơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oil leaks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fix an oil leak",
+    "vi": "sửa chỗ rò dầu"
+   },
+   {
+    "en": "check for oil leaks",
+    "vi": "kiểm tra rò dầu"
+   },
+   {
+    "en": "small oil leak",
+    "vi": "rò dầu nhẹ"
+   }
+  ],
+  "usage_notes": [
+   "Động từ “leak” cũng dùng: Oil is leaking from the gearbox.",
+   "Sự cố tràn dầu trên biển gọi là “oil spill”, không phải oil leak."
+  ],
+  "confusables": [
+   {
+    "word": "oil spill",
+    "note": "sự cố tràn dầu (trên biển, đất)."
+   },
+   {
+    "word": "leek",
+    "note": "tỏi tây: đọc giống “leak”."
+   }
+  ],
+  "related": [
+   "leak",
+   "gearbox",
+   "engine",
+   "maintenance"
+  ]
+ },
+ "output": {
+  "ipa": {
+   "uk": "/ˈaʊtpʊt/",
+   "us": "/ˈaʊtpʊt/"
+  },
+  "syllables": "out·put",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: OUT-put. “put” đọc /pʊt/, không đọc “pất”.",
+   "Âm /t/ giữa thường nuốt nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sản lượng",
+    "definition": "Lượng sản phẩm mà người, máy hoặc nhà máy làm ra.",
+    "examples": [
+     {
+      "en": "Output rose by 20 percent this year.",
+      "vi": "Sản lượng tăng 20 phần trăm năm nay."
+     },
+     {
+      "en": "The factory's daily output is 5,000 shoes.",
+      "vi": "Sản lượng mỗi ngày của nhà máy là 5.000 đôi giày."
+     },
+     {
+      "en": "Rice output in the Mekong Delta was high.",
+      "vi": "Sản lượng lúa ở đồng bằng sông Cửu Long cao."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đầu ra (máy tính, thiết bị)",
+    "definition": "Thông tin, kết quả hoặc tín hiệu mà máy tính, thiết bị tạo ra.",
+    "examples": [
+     {
+      "en": "Check the output of the program.",
+      "vi": "Kiểm tra đầu ra của chương trình."
+     },
+     {
+      "en": "Connect the speaker to the audio output.",
+      "vi": "Cắm loa vào cổng ra âm thanh."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "xuất ra (dữ liệu)",
+    "definition": "(Máy tính) đưa ra kết quả, dữ liệu.",
+    "examples": [
+     {
+      "en": "The program outputs a text file.",
+      "vi": "Chương trình xuất ra một tệp văn bản."
+     },
+     {
+      "en": "This function outputs the total price.",
+      "vi": "Hàm này xuất ra tổng giá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ (động từ)",
+    "form": "output / outputted"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "increase output",
+    "vi": "tăng sản lượng"
+   },
+   {
+    "en": "daily output",
+    "vi": "sản lượng hằng ngày"
+   },
+   {
+    "en": "industrial output",
+    "vi": "sản lượng công nghiệp"
+   },
+   {
+    "en": "input and output",
+    "vi": "đầu vào và đầu ra"
+   }
+  ],
+  "usage_notes": [
+   "Thường là danh từ không đếm được khi nói sản lượng.",
+   "Trong lập trình, “output” là đầu ra; trái nghĩa với “input”."
+  ],
+  "synonyms": [
+   "production",
+   "yield"
+  ],
+  "antonyms": [
+   "input"
+  ],
+  "related": [
+   "productivity",
+   "production line",
+   "result"
+  ]
+ },
+ "optimise": {
+  "ipa": {
+   "uk": "/ˈɒptɪmaɪz/",
+   "us": "/ˈɑːptɪmaɪz/"
+  },
+  "syllables": "op·ti·mise",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: OP-ti-maiz. Đuôi “-ise” đọc /aɪz/.",
+   "Giữ âm /p/ trước /t/: op-ti, không đọc “ốp-ti-mai”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "tối ưu hóa",
+    "definition": "Làm cho việc gì đó hiệu quả, nhanh hoặc tốt nhất có thể.",
+    "examples": [
+     {
+      "en": "We optimised the website to load faster.",
+      "vi": "Chúng tôi tối ưu trang web để tải nhanh hơn."
+     },
+     {
+      "en": "Optimise your images before uploading them.",
+      "vi": "Hãy tối ưu ảnh trước khi tải lên."
+     },
+     {
+      "en": "The factory optimised its production schedule.",
+      "vi": "Nhà máy đã tối ưu lịch sản xuất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "optimised"
+   },
+   {
+    "label": "V-ing",
+    "form": "optimising"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "optimize"
+   },
+   {
+    "label": "Danh từ",
+    "form": "optimisation / optimization"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "optimise performance",
+    "vi": "tối ưu hiệu năng"
+   },
+   {
+    "en": "optimise for mobile",
+    "vi": "tối ưu cho điện thoại"
+   },
+   {
+    "en": "search engine optimisation (SEO)",
+    "vi": "tối ưu công cụ tìm kiếm"
+   },
+   {
+    "en": "fully optimised",
+    "vi": "được tối ưu hoàn toàn"
+   }
+  ],
+  "usage_notes": [
+   "“optimise” là cách viết Anh, “optimize” là cách viết Mỹ; nghĩa như nhau.",
+   "SEO là viết tắt của “search engine optimisation”."
+  ],
+  "confusables": [
+   {
+    "word": "optimistic",
+    "note": "lạc quan: cùng gốc “optimum” nhưng khác nghĩa."
+   }
+  ],
+  "synonyms": [
+   "improve",
+   "streamline"
+  ],
+  "related": [
+   "performance",
+   "cache",
+   "efficiency",
+   "scalable"
+  ]
+ },
+ "old-quarter": {
+  "ipa": {
+   "uk": "/ˌəʊld ˈkwɔːtə/",
+   "us": "/ˌoʊld ˈkwɔːrtər/"
+  },
+  "syllables": "old quar·ter",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“quarter” /ˈkwɔːtə/: “qu” đọc /kw/, âm /ɔː/ tròn môi.",
+   "Nhấn “QUAR-ter”; “old” có /l/ nhẹ và /d/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phố cổ",
+    "definition": "Khu phố cũ của một thành phố, có nhà cổ và phố nghề truyền thống.",
+    "examples": [
+     {
+      "en": "Hanoi's Old Quarter has 36 streets.",
+      "vi": "Phố cổ Hà Nội có 36 phố phường."
+     },
+     {
+      "en": "We walked around the old quarter at night.",
+      "vi": "Chúng tôi đi dạo phố cổ vào buổi tối."
+     },
+     {
+      "en": "Hoi An's old quarter is a World Heritage Site.",
+      "vi": "Phố cổ Hội An là Di sản Thế giới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "old quarters"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Hanoi Old Quarter",
+    "vi": "phố cổ Hà Nội"
+   },
+   {
+    "en": "walk around the old quarter",
+    "vi": "đi dạo phố cổ"
+   },
+   {
+    "en": "old town",
+    "vi": "khu phố cổ",
+    "example": "Hoi An Ancient Town is also called the old town."
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa khi là tên riêng: the Old Quarter (Hà Nội). Hội An thường dùng “Hoi An Ancient Town”."
+  ],
+  "synonyms": [
+   "old town",
+   "historic district"
+  ],
+  "related": [
+   "ancient",
+   "landmark",
+   "cultural heritage"
+  ]
+ },
+ "old-photograph": {
+  "ipa": {
+   "uk": "/ˌəʊld ˈfəʊtəɡrɑːf/",
+   "us": "/ˌoʊld ˈfoʊtəɡræf/"
+  },
+  "syllables": "old pho·to·graph",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“photograph” nhấn âm đầu: PHO-tə-graf; “ph” đọc /f/.",
+   "Anh: /ɡrɑːf/ (a dài), Mỹ: /ɡræf/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ảnh cũ, ảnh xưa",
+    "definition": "Bức ảnh chụp từ lâu, thường đen trắng, gợi ký ức.",
+    "examples": [
+     {
+      "en": "Grandma showed me an old photograph of her wedding.",
+      "vi": "Bà cho tôi xem bức ảnh cũ ngày cưới của bà."
+     },
+     {
+      "en": "The exhibition displays old photographs of Hanoi.",
+      "vi": "Triển lãm trưng bày những bức ảnh xưa về Hà Nội."
+     },
+     {
+      "en": "I found some old photographs in a box.",
+      "vi": "Tôi tìm thấy vài bức ảnh cũ trong một chiếc hộp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "old photographs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "black-and-white photograph",
+    "vi": "ảnh đen trắng"
+   },
+   {
+    "en": "faded photograph",
+    "vi": "ảnh đã phai màu"
+   },
+   {
+    "en": "family photo album",
+    "vi": "album ảnh gia đình"
+   }
+  ],
+  "usage_notes": [
+   "Văn nói hay dùng “old photo”. Chú ý “photographer” và “photography” lại nhấn âm hai: pho-TOG-ra-pher."
+  ],
+  "related": [
+   "photo",
+   "album",
+   "memory",
+   "camera"
+  ]
+ },
+ "old-map": {
+  "ipa": {
+   "uk": "/ˌəʊld ˈmæp/",
+   "us": "/ˌoʊld ˈmæp/"
+  },
+  "syllables": "old map",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“old” là nguyên âm đôi /əʊ/ (Anh) hay /oʊ/ (Mỹ), kết thúc bằng /ld/ rõ.",
+   "“map” có âm /æ/ mở miệng rộng, khác “mép”; giữ /p/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bản đồ cổ, bản đồ cũ",
+    "definition": "Bản đồ được vẽ từ thời xưa, thường có giá trị lịch sử.",
+    "examples": [
+     {
+      "en": "The museum has an old map of Hanoi.",
+      "vi": "Bảo tàng có một tấm bản đồ cổ của Hà Nội."
+     },
+     {
+      "en": "This old map shows the city's old walls.",
+      "vi": "Tấm bản đồ cổ này cho thấy các bức tường thành cũ."
+     },
+     {
+      "en": "He found an old map in his grandfather's box.",
+      "vi": "Anh ấy tìm thấy một bản đồ cũ trong hộp của ông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "old maps"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ancient map",
+    "vi": "bản đồ cổ (rất xưa)"
+   },
+   {
+    "en": "hand-drawn map",
+    "vi": "bản đồ vẽ tay",
+    "example": "Sailors used hand-drawn maps long ago."
+   },
+   {
+    "en": "read a map",
+    "vi": "đọc bản đồ",
+    "example": "Can you read this old map?"
+   }
+  ],
+  "usage_notes": [
+   "“Old map” có thể chỉ bản đồ cổ có giá trị lịch sử hoặc đơn giản là bản đồ đã lỗi thời.",
+   "Muốn nhấn mạnh rất xưa và quý thì dùng “ancient map” hoặc “antique map”."
+  ],
+  "synonyms": [
+   "ancient map",
+   "antique map"
+  ],
+  "related": [
+   "map",
+   "atlas",
+   "history",
+   "museum"
+  ]
+ },
+ "operating-system": {
+  "ipa": {
+   "uk": "/ˈɒpəreɪtɪŋ ˌsɪstəm/",
+   "us": "/ˈɑːpəreɪtɪŋ ˌsɪstəm/"
+  },
+  "syllables": "op·er·at·ing sys·tem",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“operating” trọng âm ở âm đầu: OP-er-at-ing.",
+   "“system” đọc /ˈsɪstəm/, âm cuối nhẹ /təm/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hệ điều hành",
+    "definition": "Phần mềm chính điều khiển máy tính hoặc điện thoại, như Windows, macOS, Android.",
+    "examples": [
+     {
+      "en": "Which operating system does your laptop use?",
+      "vi": "Laptop của bạn dùng hệ điều hành nào?"
+     },
+     {
+      "en": "Update your operating system to stay safe.",
+      "vi": "Hãy cập nhật hệ điều hành để an toàn."
+     },
+     {
+      "en": "Android is a popular operating system in Vietnam.",
+      "vi": "Android là hệ điều hành phổ biến ở Việt Nam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "operating systems"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "OS"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "install an operating system",
+    "vi": "cài hệ điều hành"
+   },
+   {
+    "en": "update the operating system",
+    "vi": "cập nhật hệ điều hành"
+   },
+   {
+    "en": "mobile operating system",
+    "vi": "hệ điều hành di động"
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt “OS” đọc từng chữ: /ˌəʊ ˈes/.",
+   "Người Việt hay nói “cài Win” = install Windows."
+  ],
+  "synonyms": [
+   "OS"
+  ],
+  "related": [
+   "software",
+   "hardware",
+   "virtual machine",
+   "firmware"
+  ]
+ },
+ "overload": {
+  "ipa": {
+   "uk": "/ˌəʊvəˈləʊd/",
+   "us": "/ˌoʊvərˈloʊd/"
+  },
+  "syllables": "o·ver·load",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Động từ nhấn âm cuối: o-ver-LOAD; danh từ nhấn âm đầu: O-ver-load /ˈəʊvələʊd/.",
+   "“load” đọc /ləʊd/, giữ /d/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự quá tải",
+    "definition": "Tình trạng có quá nhiều việc, dữ liệu, điện năng hoặc người dùng so với khả năng.",
+    "examples": [
+     {
+      "en": "Server overload made the website crash.",
+      "vi": "Máy chủ quá tải làm trang web bị sập."
+     },
+     {
+      "en": "Too many devices caused a power overload.",
+      "vi": "Quá nhiều thiết bị gây quá tải điện."
+     },
+     {
+      "en": "Students complain about homework overload.",
+      "vi": "Học sinh than phiền vì quá tải bài tập."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm quá tải, chất quá nhiều",
+    "definition": "Đặt quá nhiều tải, việc hoặc thông tin lên ai/cái gì.",
+    "pattern": "overload + N · be overloaded with + N",
+    "examples": [
+     {
+      "en": "Don't overload the socket with too many plugs.",
+      "vi": "Đừng cắm quá nhiều phích vào ổ điện."
+     },
+     {
+      "en": "Thousands of users overloaded the server.",
+      "vi": "Hàng nghìn người dùng làm máy chủ quá tải."
+     },
+     {
+      "en": "I feel overloaded with work this week.",
+      "vi": "Tuần này tôi thấy quá tải công việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "overloaded"
+   },
+   {
+    "label": "V-ing",
+    "form": "overloading"
+   },
+   {
+    "label": "Tính từ",
+    "form": "overloaded"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "information overload",
+    "vi": "quá tải thông tin"
+   },
+   {
+    "en": "server overload",
+    "vi": "máy chủ quá tải"
+   },
+   {
+    "en": "work overload",
+    "vi": "quá tải công việc"
+   },
+   {
+    "en": "overloaded with",
+    "vi": "quá tải bởi"
+   }
+  ],
+  "usage_notes": [
+   "Chú ý trọng âm khác nhau giữa danh từ và động từ.",
+   "Người Việt hay nói “quá tải” cho mọi tình huống; tiếng Anh dùng “overload” cho máy móc và cả con người."
+  ],
+  "synonyms": [
+   "overburden",
+   "overwhelm"
+  ],
+  "related": [
+   "load balancer",
+   "network traffic",
+   "crash",
+   "UPS"
+  ]
+ },
+ "on-sale": {
+  "ipa": {
+   "uk": "/ɒn ˈseɪl/",
+   "us": "/ɑːn ˈseɪl/"
+  },
+  "syllables": "on sale",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nối âm: \"on sale\" đọc liền /ɒnˈseɪl/; nhấn vào \"sale\".",
+   "\"sale\" có nguyên âm đôi /eɪ/, khác \"sell\" /sel/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đang giảm giá",
+    "definition": "Được bán với giá thấp hơn bình thường trong một thời gian (nhất là Anh – Mỹ).",
+    "examples": [
+     {
+      "en": "These jeans are on sale for 199,000 dong.",
+      "vi": "Quần jean này đang giảm còn 199.000 đồng."
+     },
+     {
+      "en": "Wait until the TV is on sale.",
+      "vi": "Đợi TV giảm giá hãy mua."
+     },
+     {
+      "en": "Everything in the store is on sale this weekend.",
+      "vi": "Cuối tuần này mọi món trong cửa hàng đều giảm giá."
+     }
+    ]
+   },
+   {
+    "pos": "phrase",
+    "vi": "đang được bán, có bán",
+    "definition": "Có mặt trên thị trường, mọi người có thể mua.",
+    "examples": [
+     {
+      "en": "Tickets go on sale on Monday.",
+      "vi": "Vé mở bán vào thứ Hai."
+     },
+     {
+      "en": "The new phone is on sale in Vietnam now.",
+      "vi": "Điện thoại mới đã được bán ở Việt Nam."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go on sale",
+    "vi": "mở bán",
+    "example": "Concert tickets go on sale at 10 a.m."
+   },
+   {
+    "en": "buy something on sale",
+    "vi": "mua đồ giảm giá",
+    "example": "I always buy clothes on sale."
+   },
+   {
+    "en": "for sale",
+    "vi": "để bán, cần bán",
+    "example": "This house is for sale."
+   },
+   {
+    "en": "in the sale",
+    "vi": "trong đợt giảm giá (Anh)",
+    "example": "I got this coat in the sale."
+   }
+  ],
+  "usage_notes": [
+   "Phân biệt: on sale (đang giảm giá / đang bán) khác for sale (cần bán, rao bán).",
+   "Anh – Anh hay dùng \"in the sale\" cho nghĩa giảm giá; \"on sale\" thường hiểu là đang được bán."
+  ],
+  "confusables": [
+   {
+    "word": "for sale",
+    "note": "rao bán: \"House for sale\"."
+   }
+  ],
+  "synonyms": [
+   "discounted",
+   "reduced"
+  ],
+  "antonyms": [
+   "full price"
+  ],
+  "related": [
+   "discount",
+   "clearance sale",
+   "flash sale",
+   "promotion"
+  ]
+ },
+ "online-ad": {
+  "ipa": {
+   "uk": "/ˌɒnlaɪn ˈæd/",
+   "us": "/ˌɑːnlaɪn ˈæd/"
+  },
+  "syllables": "on·line ad",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"online\" UK /ˌɒnˈlaɪn/, US /ˌɑːnˈlaɪn/; \"line\" đọc như \"lai-n\".",
+   "\"ad\" là /æd/, âm /æ/ rộng; đừng đọc thành \"ét\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quảng cáo online, quảng cáo trực tuyến",
+    "definition": "Quảng cáo xuất hiện trên website, mạng xã hội, ứng dụng hoặc công cụ tìm kiếm.",
+    "examples": [
+     {
+      "en": "I clicked on an online ad for cheap flights.",
+      "vi": "Tôi bấm vào một quảng cáo trực tuyến về vé máy bay rẻ."
+     },
+     {
+      "en": "Online ads follow me everywhere.",
+      "vi": "Quảng cáo trực tuyến bám theo tôi khắp nơi."
+     },
+     {
+      "en": "We spend more on online ads than on TV.",
+      "vi": "Chúng tôi chi cho quảng cáo online nhiều hơn TV."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "online ads"
+   },
+   {
+    "label": "Dạng đầy đủ",
+    "form": "online advertisement"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "click on an ad",
+    "vi": "bấm vào quảng cáo",
+    "example": "Don't click on ads that look strange."
+   },
+   {
+    "en": "ad blocker",
+    "vi": "trình chặn quảng cáo",
+    "example": "Many people use an ad blocker."
+   },
+   {
+    "en": "display ad",
+    "vi": "quảng cáo hiển thị (banner)",
+    "example": "Display ads appear on news websites."
+   },
+   {
+    "en": "run online ads",
+    "vi": "chạy quảng cáo online",
+    "example": "We run online ads on Facebook and Google."
+   }
+  ],
+  "usage_notes": [
+   "ad là cách nói ngắn của advertisement; dùng được trong cả văn nói và văn viết kinh doanh.",
+   "Đừng nhầm \"ad\" với \"add\" (thêm), cùng cách đọc."
+  ],
+  "confusables": [
+   {
+    "word": "add",
+    "note": "thêm vào; đọc giống ad."
+   }
+  ],
+  "synonyms": [
+   "digital ad",
+   "internet ad"
+  ],
+  "related": [
+   "search ads",
+   "run ads",
+   "retargeting",
+   "click-through rate"
+  ]
+ },
+ "open-rate": {
+  "ipa": {
+   "uk": "/ˈəʊpən reɪt/",
+   "us": "/ˈoʊpən reɪt/"
+  },
+  "syllables": "o·pen rate",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"open\" nhấn âm đầu: O-pen /ˈəʊpən/, không đọc \"ô-pen\" đều.",
+   "\"rate\" có /eɪ/; nối \"open rate\" liền nhau."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tỷ lệ mở email",
+    "definition": "Phần trăm người nhận đã mở email trong một chiến dịch.",
+    "examples": [
+     {
+      "en": "Our newsletter has a 25% open rate.",
+      "vi": "Bản tin của chúng tôi có tỷ lệ mở 25%."
+     },
+     {
+      "en": "A good subject line increases the open rate.",
+      "vi": "Tiêu đề hay giúp tăng tỷ lệ mở email."
+     },
+     {
+      "en": "The open rate drops on weekends.",
+      "vi": "Tỷ lệ mở giảm vào cuối tuần."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "high/low open rate",
+    "vi": "tỷ lệ mở cao/thấp",
+    "example": "Emails sent at 8 a.m. had a high open rate."
+   },
+   {
+    "en": "subject line",
+    "vi": "tiêu đề email",
+    "example": "Keep the subject line under 50 characters."
+   },
+   {
+    "en": "improve open rates",
+    "vi": "cải thiện tỷ lệ mở",
+    "example": "Personal names can improve open rates."
+   }
+  ],
+  "usage_notes": [
+   "Dùng chủ yếu trong email marketing.",
+   "Mở email (open rate) khác bấm vào link trong email (click-through rate)."
+  ],
+  "related": [
+   "email marketing",
+   "newsletter",
+   "click-through rate",
+   "subscriber"
+  ]
+ },
+ "online-community": {
+  "ipa": {
+   "uk": "/ˌɒnlaɪn kəˈmjuːnəti/",
+   "us": "/ˌɑːnlaɪn kəˈmjuːnəti/"
+  },
+  "syllables": "on·line com·mu·ni·ty",
+  "level": "B1",
+  "pronunciation_tips": [
+   "\"community\" nhấn âm hai: com-MU-ni-ty, có âm /j/: /kəˈmjuːnəti/.",
+   "Giọng Mỹ \"t\" cuối đọc gần /d/ nhẹ: \"cơ-miu-nơ-di\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cộng đồng online",
+    "definition": "Nhóm người cùng sở thích, mục đích giao lưu với nhau trên mạng, như nhóm Facebook, diễn đàn.",
+    "examples": [
+     {
+      "en": "She runs an online community for new mothers.",
+      "vi": "Cô ấy quản lý một cộng đồng online cho các mẹ bỉm."
+     },
+     {
+      "en": "Our online community has 50,000 English learners.",
+      "vi": "Cộng đồng online của chúng tôi có 50.000 người học tiếng Anh."
+     },
+     {
+      "en": "People share tips in the online community.",
+      "vi": "Mọi người chia sẻ mẹo trong cộng đồng mạng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "online communities"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "build an online community",
+    "vi": "xây dựng cộng đồng online",
+    "example": "It takes time to build an online community."
+   },
+   {
+    "en": "join a group",
+    "vi": "tham gia nhóm",
+    "example": "Join our group to get free lessons."
+   },
+   {
+    "en": "community manager",
+    "vi": "người quản lý cộng đồng",
+    "example": "The community manager removes spam posts."
+   },
+   {
+    "en": "active members",
+    "vi": "thành viên tích cực",
+    "example": "The forum has 2,000 active members."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều của community là communities.",
+   "\"Cộng đồng mạng\" nói chung (dân mạng) thường dịch là \"netizens\" hoặc \"internet users\"."
+  ],
+  "synonyms": [
+   "online group",
+   "forum"
+  ],
+  "related": [
+   "fan page",
+   "social media manager",
+   "engagement",
+   "forum"
+  ]
+ },
+ "oil-spill": {
+  "ipa": {
+   "uk": "/ˈɔɪl spɪl/",
+   "us": "/ˈɔɪl spɪl/"
+  },
+  "syllables": "oil spill",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"oil\" đọc /ɔɪl/: \"oi\" + /l/, một âm tiết.",
+   "\"spill\" có cụm /sp/ đầu, /ɪ/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự cố tràn dầu",
+    "definition": "Việc dầu bị đổ, rò rỉ ra biển hoặc sông, thường từ tàu chở dầu, gây hại cho môi trường.",
+    "examples": [
+     {
+      "en": "The oil spill killed thousands of birds.",
+      "vi": "Sự cố tràn dầu làm chết hàng nghìn con chim."
+     },
+     {
+      "en": "Fishermen lost their jobs after the oil spill.",
+      "vi": "Ngư dân mất việc sau sự cố tràn dầu."
+     },
+     {
+      "en": "It took months to clean up the oil spill.",
+      "vi": "Phải mất nhiều tháng để làm sạch dầu tràn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oil spills"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clean up an oil spill",
+    "vi": "làm sạch dầu tràn",
+    "example": "Volunteers helped clean up the oil spill."
+   },
+   {
+    "en": "major oil spill",
+    "vi": "vụ tràn dầu lớn",
+    "example": "It was the worst oil spill in the region."
+   },
+   {
+    "en": "oil tanker",
+    "vi": "tàu chở dầu",
+    "example": "The oil tanker hit a rock."
+   }
+  ],
+  "usage_notes": [
+   "spill (động từ) = làm đổ: \"I spilled coffee on my shirt.\"",
+   "Nhiều vụ dầu loang trên biển được gọi là \"oil slick\"."
+  ],
+  "confusables": [
+   {
+    "word": "oil slick",
+    "note": "vệt dầu loang trên mặt nước."
+   }
+  ],
+  "synonyms": [
+   "oil slick"
+  ],
+  "related": [
+   "water pollution",
+   "pollution",
+   "sea",
+   "environment"
+  ]
+ },
+ "online-shopping": {
+  "ipa": {
+   "uk": "/ˌɒnlaɪn ˈʃɒpɪŋ/",
+   "us": "/ˌɑːnlaɪn ˈʃɑːpɪŋ/"
+  },
+  "syllables": "on·line shop·ping",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“online” đọc /ˈɒnlaɪn/, âm “line” như “lai-n”; không đọc “ôn-lin”.",
+   "“shopping” có âm /ʃ/ (môi tròn, đẩy hơi) và /ŋ/ cuối, không bật /g/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mua sắm trực tuyến",
+    "definition": "Việc mua hàng qua mạng internet bằng website hoặc ứng dụng.",
+    "pattern": "do online shopping · go online shopping",
+    "examples": [
+     {
+      "en": "Online shopping is very popular in Vietnam.",
+      "vi": "Mua sắm trực tuyến rất phổ biến ở Việt Nam."
+     },
+     {
+      "en": "I do most of my online shopping on my phone.",
+      "vi": "Tôi mua sắm online chủ yếu trên điện thoại."
+     },
+     {
+      "en": "Online shopping saves time but can be risky.",
+      "vi": "Mua sắm trực tuyến tiết kiệm thời gian nhưng có thể rủi ro."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do online shopping",
+    "vi": "mua sắm online",
+    "example": "My mum does online shopping at night."
+   },
+   {
+    "en": "online shopping site",
+    "vi": "trang mua sắm trực tuyến",
+    "example": "Which online shopping site do you use?"
+   },
+   {
+    "en": "online shopping app",
+    "vi": "ứng dụng mua sắm",
+    "example": "I deleted the online shopping app to save money."
+   },
+   {
+    "en": "shop online",
+    "vi": "mua hàng trên mạng",
+    "example": "More people shop online during the sales."
+   }
+  ],
+  "usage_notes": [
+   "Dùng như danh từ không đếm được: Online shopping is convenient (không nói “an online shopping”).",
+   "Động từ tự nhiên hơn là “shop online”: I shop online a lot."
+  ],
+  "synonyms": [
+   "e-commerce",
+   "internet shopping"
+  ],
+  "antonyms": [
+   "in-store shopping"
+  ],
+  "related": [
+   "delivery",
+   "order",
+   "cart",
+   "checkout",
+   "voucher"
+  ]
+ },
+ "opening-hours": {
+  "ipa": {
+   "uk": "/ˈəʊpənɪŋ aʊəz/",
+   "us": "/ˈoʊpənɪŋ aʊərz/"
+  },
+  "syllables": "o·pen·ing hours",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“hours” không đọc chữ “h”: /aʊəz/, nghe như “ao-ơz”.",
+   "Trọng âm rơi vào “o” của “opening”: O-pen-ing hours."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giờ mở cửa",
+    "definition": "Khoảng thời gian một cửa hàng, cơ quan mở cửa phục vụ.",
+    "examples": [
+     {
+      "en": "What are the opening hours of the museum?",
+      "vi": "Bảo tàng mở cửa vào giờ nào?"
+     },
+     {
+      "en": "The opening hours are 8 a.m. to 10 p.m.",
+      "vi": "Giờ mở cửa là từ 8 giờ sáng đến 10 giờ tối."
+     },
+     {
+      "en": "Check the opening hours before you go.",
+      "vi": "Hãy xem giờ mở cửa trước khi đi."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "normal opening hours",
+    "vi": "giờ mở cửa thông thường",
+    "example": "Normal opening hours start again after Tet."
+   },
+   {
+    "en": "extended opening hours",
+    "vi": "giờ mở cửa kéo dài",
+    "example": "The library has extended opening hours during exams."
+   },
+   {
+    "en": "outside opening hours",
+    "vi": "ngoài giờ mở cửa",
+    "example": "You can't collect parcels outside opening hours."
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều: opening hours. Tiếng Anh Mỹ hay nói “business hours” hoặc “hours”.",
+   "Hỏi tự nhiên: What time do you open/close?"
+  ],
+  "confusables": [
+   {
+    "word": "office hours",
+    "note": "giờ hành chính, giờ làm việc của văn phòng."
+   }
+  ],
+  "synonyms": [
+   "business hours",
+   "opening times"
+  ],
+  "antonyms": [
+   "closing time"
+  ],
+  "related": [
+   "open",
+   "close",
+   "timetable",
+   "schedule"
+  ]
+ },
+ "oily-skin": {
+  "ipa": {
+   "uk": "/ˌɔɪli ˈskɪn/",
+   "us": "/ˌɔɪli ˈskɪn/"
+  },
+  "syllables": "oil·y skin",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“oily” đọc /ˈɔɪli/ như “oi-li”, không đọc “ô-li”.",
+   "“skin” có cụm /sk/ liền, không đọc “xờ-kin”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "da dầu",
+    "definition": "Loại da tiết nhiều dầu, dễ bóng nhờn và nổi mụn.",
+    "examples": [
+     {
+      "en": "I have oily skin, so I use a light moisturiser.",
+      "vi": "Tôi có da dầu nên dùng kem dưỡng ẩm mỏng nhẹ."
+     },
+     {
+      "en": "Oily skin gets shiny in hot weather.",
+      "vi": "Da dầu dễ bóng nhờn khi trời nóng."
+     },
+     {
+      "en": "This cleanser is made for oily skin.",
+      "vi": "Sữa rửa mặt này dành cho da dầu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "oily and acne-prone skin",
+    "vi": "da dầu mụn",
+    "example": "Choose oil-free products for oily and acne-prone skin."
+   },
+   {
+    "en": "control oil",
+    "vi": "kiểm soát dầu",
+    "example": "This powder helps control oil."
+   },
+   {
+    "en": "shiny face",
+    "vi": "mặt bóng dầu",
+    "example": "By noon I have a shiny face."
+   },
+   {
+    "en": "combination skin",
+    "vi": "da hỗn hợp",
+    "example": "Combination skin is oily on the forehead and nose."
+   }
+  ],
+  "usage_notes": [
+   "Không thêm “an/a”: I have oily skin (không nói “an oily skin”).",
+   "Các loại da: oily, dry, combination, normal, sensitive skin."
+  ],
+  "synonyms": [
+   "greasy skin"
+  ],
+  "antonyms": [
+   "dry skin"
+  ],
+  "related": [
+   "dry skin",
+   "sensitive skin",
+   "acne",
+   "blackheads",
+   "cleanser"
+  ]
+ },
+ "open-an-account": {
+  "ipa": {
+   "uk": "/ˌəʊpən ən əˈkaʊnt/",
+   "us": "/ˌoʊpən ən əˈkaʊnt/"
+  },
+  "syllables": "o·pen an ac·count",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nối âm cả cụm: “ô-pơ-nơ-nơ-KAUNT”; “an” đọc yếu /ən/.",
+   "“account” nhấn âm sau: ac-COUNT, “ou” đọc /aʊ/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "mở tài khoản",
+    "definition": "Đăng ký để có tài khoản mới ở ngân hàng hoặc trên một dịch vụ.",
+    "pattern": "open an account with/at + ngân hàng",
+    "examples": [
+     {
+      "en": "I want to open an account at this bank.",
+      "vi": "Tôi muốn mở tài khoản ở ngân hàng này."
+     },
+     {
+      "en": "You need your ID card to open an account.",
+      "vi": "Bạn cần căn cước công dân để mở tài khoản."
+     },
+     {
+      "en": "She opened an account on the app in five minutes.",
+      "vi": "Cô ấy mở tài khoản trên ứng dụng trong năm phút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "opened an account"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "open a bank account",
+    "vi": "mở tài khoản ngân hàng",
+    "example": "Students can open a bank account for free."
+   },
+   {
+    "en": "open a savings account",
+    "vi": "mở tài khoản tiết kiệm",
+    "example": "My parents opened a savings account for me."
+   },
+   {
+    "en": "open an account online",
+    "vi": "mở tài khoản trực tuyến",
+    "example": "You can open an account online now."
+   },
+   {
+    "en": "minimum deposit",
+    "vi": "số tiền gửi tối thiểu",
+    "example": "Is there a minimum deposit to open an account?"
+   }
+  ],
+  "usage_notes": [
+   "Dùng giới từ “with” hoặc “at”: open an account with Vietcombank.",
+   "Đối lập là “close an account”."
+  ],
+  "synonyms": [
+   "set up an account"
+  ],
+  "antonyms": [
+   "close an account"
+  ],
+  "related": [
+   "account number",
+   "bank branch",
+   "account holder",
+   "debit card"
+  ]
+ },
+ "overdraft": {
+  "ipa": {
+   "uk": "/ˈəʊvədrɑːft/",
+   "us": "/ˈoʊvərdræft/"
+  },
+  "syllables": "o·ver·draft",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: O-ver-draft.",
+   "“draft” UK /drɑːft/ với /ɑː/ dài; US /dræft/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thấu chi",
+    "definition": "Khoản tiền ngân hàng cho phép bạn tiêu vượt quá số dư trong tài khoản.",
+    "examples": [
+     {
+      "en": "I had to use my overdraft to pay the rent.",
+      "vi": "Tôi phải dùng thấu chi để trả tiền nhà."
+     },
+     {
+      "en": "The bank charges interest on an overdraft.",
+      "vi": "Ngân hàng tính lãi trên khoản thấu chi."
+     },
+     {
+      "en": "She's paying off her overdraft slowly.",
+      "vi": "Cô ấy đang trả dần khoản thấu chi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "overdrafts"
+   },
+   {
+    "label": "Động từ",
+    "form": "overdraw (rút quá số dư)"
+   },
+   {
+    "label": "Tính từ",
+    "form": "overdrawn (bị âm tài khoản)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "overdraft limit",
+    "vi": "hạn mức thấu chi",
+    "example": "My overdraft limit is ten million."
+   },
+   {
+    "en": "go into overdraft",
+    "vi": "bị thấu chi",
+    "example": "Try not to go into overdraft."
+   },
+   {
+    "en": "overdraft fee",
+    "vi": "phí thấu chi",
+    "example": "The overdraft fee is quite high."
+   },
+   {
+    "en": "be overdrawn",
+    "vi": "bị âm tài khoản",
+    "example": "I'm overdrawn until payday."
+   }
+  ],
+  "usage_notes": [
+   "Tính từ “overdrawn” rất hay dùng: My account is overdrawn.",
+   "Thấu chi khác vay: không cần ký hợp đồng vay mới mỗi lần."
+  ],
+  "confusables": [
+   {
+    "word": "overdue",
+    "note": "quá hạn (khoản phải trả)."
+   }
+  ],
+  "related": [
+   "credit limit",
+   "loan",
+   "bank account",
+   "interest"
+  ]
+ },
+ "overdue": {
+  "ipa": {
+   "uk": "/ˌəʊvəˈdjuː/",
+   "us": "/ˌoʊvərˈduː/"
+  },
+  "syllables": "o·ver·due",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm cuối: o-ver-DUE.",
+   "UK đọc “due” là /djuː/ (điu), US là /duː/ (đu)."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "quá hạn",
+    "definition": "Chưa được trả, nộp hoặc làm dù đã qua thời hạn.",
+    "examples": [
+     {
+      "en": "My electricity bill is two weeks overdue.",
+      "vi": "Hóa đơn điện của tôi đã quá hạn hai tuần."
+     },
+     {
+      "en": "You'll pay a fine for overdue library books.",
+      "vi": "Trả sách thư viện quá hạn sẽ bị phạt."
+     },
+     {
+      "en": "The rent is overdue.",
+      "vi": "Tiền nhà đã quá hạn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "đáng lẽ phải có từ lâu",
+    "definition": "Điều đáng lẽ phải xảy ra sớm hơn.",
+    "examples": [
+     {
+      "en": "This change is long overdue.",
+      "vi": "Sự thay đổi này lẽ ra phải có từ lâu."
+     },
+     {
+      "en": "The baby is a week overdue.",
+      "vi": "Em bé đã quá ngày dự sinh một tuần."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "overdue bill",
+    "vi": "hóa đơn quá hạn",
+    "example": "Pay overdue bills first."
+   },
+   {
+    "en": "overdue payment",
+    "vi": "khoản thanh toán quá hạn",
+    "example": "There's a fee on overdue payments."
+   },
+   {
+    "en": "long overdue",
+    "vi": "lẽ ra phải có từ lâu",
+    "example": "A holiday is long overdue for you."
+   },
+   {
+    "en": "days overdue",
+    "vi": "quá hạn bao nhiêu ngày",
+    "example": "The loan is ten days overdue."
+   }
+  ],
+  "usage_notes": [
+   "Đặt số thời gian trước “overdue”: three days overdue.",
+   "“Long overdue” mang nghĩa tích cực: điều tốt mà đáng lẽ phải đến sớm hơn."
+  ],
+  "confusables": [
+   {
+    "word": "overdraft",
+    "note": "thấu chi, tiêu vượt số dư."
+   },
+   {
+    "word": "late",
+    "note": "muộn nói chung."
+   }
+  ],
+  "synonyms": [
+   "late",
+   "unpaid",
+   "past due"
+  ],
+  "antonyms": [
+   "early",
+   "on time"
+  ],
+  "related": [
+   "bill",
+   "deadline",
+   "fine",
+   "credit score"
+  ]
+ },
+ "optician": {
+  "ipa": {
+   "uk": "/ɒpˈtɪʃn/",
+   "us": "/ɑːpˈtɪʃn/"
+  },
+  "syllables": "op·ti·cian",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: óp-TI-shần. “-cian” đọc /ʃn/, không đọc “xi-an”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuyên viên đo mắt, người làm và bán kính thuốc",
+    "definition": "Người đo thị lực và làm, bán kính mắt hoặc kính áp tròng.",
+    "examples": [
+     {
+      "en": "The optician said I need stronger glasses.",
+      "vi": "Chuyên viên đo mắt nói tôi cần kính độ cao hơn."
+     },
+     {
+      "en": "You should get your eyes tested by an optician every year.",
+      "vi": "Bạn nên đi đo mắt mỗi năm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cửa hàng kính mắt",
+    "definition": "Dùng dạng “the optician's” để chỉ cửa hàng kính.",
+    "pattern": "the optician's",
+    "examples": [
+     {
+      "en": "I bought new glasses at the optician's on Hang Bai Street.",
+      "vi": "Tôi mua kính mới ở cửa hàng kính phố Hàng Bài."
+     },
+     {
+      "en": "There is an optician's next to the bank.",
+      "vi": "Có một tiệm kính ngay cạnh ngân hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "opticians"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to the optician's",
+    "vi": "đi tiệm kính, đi đo mắt",
+    "example": "I need to go to the optician's this weekend."
+   },
+   {
+    "en": "eye test",
+    "vi": "đo thị lực",
+    "example": "The optician gave me a free eye test."
+   },
+   {
+    "en": "prescription glasses",
+    "vi": "kính thuốc"
+   }
+  ],
+  "usage_notes": [
+   "Người đo mắt ở tiệm kính là “optician”; bác sĩ chuyên khoa mắt là “ophthalmologist” hoặc “eye doctor”.",
+   "“Optometrist” là người được đào tạo chuyên đo khám thị lực; trong giao tiếp, nhiều người dùng lẫn với “optician”."
+  ],
+  "confusables": [
+   {
+    "word": "optometrist",
+    "note": "chuyên viên khám, đo thị lực."
+   },
+   {
+    "word": "ophthalmologist",
+    "note": "bác sĩ nhãn khoa, có thể phẫu thuật mắt."
+   }
+  ],
+  "related": [
+   "glasses",
+   "contact lenses",
+   "eyesight",
+   "optometrist"
+  ]
+ },
+ "online-newspaper": {
+  "ipa": {
+   "uk": "/ˌɒnlaɪn ˈnjuːzpeɪpə/",
+   "us": "/ˌɑːnlaɪn ˈnuːzpeɪpər/"
+  },
+  "syllables": "on·line news·pa·per",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“online” đọc /ˌɒnˈlaɪn/: on-LAI-n; khi đứng trước danh từ, trọng âm chuyển lên “on”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "báo điện tử, báo mạng",
+    "definition": "Báo đăng tin tức trên internet thay vì in trên giấy.",
+    "examples": [
+     {
+      "en": "I read the news on an online newspaper every day.",
+      "vi": "Ngày nào tôi cũng đọc tin trên báo điện tử."
+     },
+     {
+      "en": "VnExpress is a popular online newspaper in Vietnam.",
+      "vi": "VnExpress là một tờ báo điện tử phổ biến ở Việt Nam."
+     },
+     {
+      "en": "Online newspapers update stories very quickly.",
+      "vi": "Báo điện tử cập nhật tin rất nhanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "online newspapers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "read an online newspaper",
+    "vi": "đọc báo mạng"
+   },
+   {
+    "en": "subscribe to an online newspaper",
+    "vi": "đăng ký báo điện tử",
+    "example": "My dad subscribes to an online newspaper."
+   }
+  ],
+  "usage_notes": [
+   "Cũng có thể nói “news website” hoặc “online news site”.",
+   "Ngược với báo điện tử là “print newspaper” (báo in)."
+  ],
+  "synonyms": [
+   "news website"
+  ],
+  "antonyms": [
+   "print newspaper"
+  ],
+  "related": [
+   "newspaper",
+   "article",
+   "headline",
+   "breaking news"
+  ]
+ },
+ "once-a-month": {
+  "ipa": {
+   "uk": "/ˌwʌns ə ˈmʌnθ/",
+   "us": "/ˌwʌns ə ˈmʌnθ/"
+  },
+  "syllables": "once a month",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“once” đọc /wʌns/: bắt đầu bằng âm /w/, giống “uăn-s”, không đọc “ôn-xê”.",
+   "“month” kết thúc bằng /θ/: thổi hơi qua răng."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "mỗi tháng một lần",
+    "definition": "Xảy ra một lần trong mỗi tháng.",
+    "examples": [
+     {
+      "en": "I visit my grandparents in the countryside once a month.",
+      "vi": "Tôi về quê thăm ông bà mỗi tháng một lần."
+     },
+     {
+      "en": "We go to the cinema once a month.",
+      "vi": "Chúng tôi đi xem phim mỗi tháng một lần."
+     },
+     {
+      "en": "The doctor checks his blood pressure once a month.",
+      "vi": "Bác sĩ đo huyết áp cho ông ấy mỗi tháng một lần."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at least once a month",
+    "vi": "ít nhất mỗi tháng một lần"
+   },
+   {
+    "en": "about once a month",
+    "vi": "khoảng mỗi tháng một lần"
+   }
+  ],
+  "usage_notes": [
+   "Cụm tần suất này thường đứng cuối câu. Nghĩa tương đương “monthly”."
+  ],
+  "synonyms": [
+   "monthly"
+  ],
+  "related": [
+   "twice a week",
+   "monthly",
+   "how often"
+  ]
+ },
+ "oval-face": {
+  "ipa": {
+   "uk": "/ˌəʊvl ˈfeɪs/",
+   "us": "/ˌoʊvl ˈfeɪs/"
+  },
+  "syllables": "o·val face",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“oval” đọc /ˈəʊvl/: âm đầu “âu”, âm cuối /vl/ rất nhẹ; không đọc “ô-van”.",
+   "Trọng âm của “oval” ở âm đầu: O-val."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mặt trái xoan",
+    "definition": "Khuôn mặt thon dài, hơi giống hình quả trứng.",
+    "examples": [
+     {
+      "en": "She has an oval face and long hair.",
+      "vi": "Cô ấy có khuôn mặt trái xoan và tóc dài."
+     },
+     {
+      "en": "Almost any hairstyle suits an oval face.",
+      "vi": "Gần như kiểu tóc nào cũng hợp với mặt trái xoan."
+     },
+     {
+      "en": "The actress is known for her oval face.",
+      "vi": "Nữ diễn viên nổi tiếng với khuôn mặt trái xoan."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oval faces"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "perfect oval face",
+    "vi": "khuôn mặt trái xoan hoàn hảo"
+   },
+   {
+    "en": "oval-shaped face",
+    "vi": "khuôn mặt hình trái xoan"
+   },
+   {
+    "en": "slim oval face",
+    "vi": "mặt trái xoan thon"
+   }
+  ],
+  "usage_notes": [
+   "Nhớ dùng “an” vì “oval” bắt đầu bằng nguyên âm: an oval face.",
+   "Tiếng Việt gọi “trái xoan”, tiếng Anh gọi theo hình bầu dục “oval”."
+  ],
+  "related": [
+   "round face",
+   "square face",
+   "oval",
+   "face"
+  ]
+ },
+ "overweight": {
+  "ipa": {
+   "uk": "/ˌəʊvəˈweɪt/",
+   "us": "/ˌoʊvərˈweɪt/"
+  },
+  "syllables": "o·ver·weight",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm chính ở “weight”: o-ver-WEIGHT.",
+   "“weight” đọc /weɪt/, chữ “gh” không phát âm."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thừa cân",
+    "definition": "Nặng hơn mức cân nặng được coi là khỏe mạnh.",
+    "examples": [
+     {
+      "en": "The doctor said I was a bit overweight.",
+      "vi": "Bác sĩ nói tôi hơi thừa cân."
+     },
+     {
+      "en": "More children in cities are overweight now.",
+      "vi": "Ngày nay nhiều trẻ em thành phố bị thừa cân."
+     },
+     {
+      "en": "Being overweight can cause health problems.",
+      "vi": "Thừa cân có thể gây ra các vấn đề sức khỏe."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "quá cân (hành lý)",
+    "definition": "Nặng hơn mức cho phép.",
+    "examples": [
+     {
+      "en": "My suitcase is two kilos overweight.",
+      "vi": "Vali của tôi quá cân hai ký."
+     },
+     {
+      "en": "You have to pay extra for overweight luggage.",
+      "vi": "Bạn phải trả thêm tiền cho hành lý quá cân."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "slightly overweight",
+    "vi": "hơi thừa cân"
+   },
+   {
+    "en": "seriously overweight",
+    "vi": "thừa cân nghiêm trọng"
+   },
+   {
+    "en": "overweight and obese",
+    "vi": "thừa cân và béo phì"
+   },
+   {
+    "en": "overweight luggage",
+    "vi": "hành lý quá cân"
+   }
+  ],
+  "usage_notes": [
+   "“Overweight” lịch sự hơn “fat” khi nói về người; trong văn cảnh y tế, “obese” là béo phì nặng hơn.",
+   "Đừng nhầm với danh từ: dùng “weight” (cân nặng), còn “overweight” là tính từ."
+  ],
+  "confusables": [
+   {
+    "word": "obese",
+    "note": "béo phì, mức độ nặng hơn “overweight”."
+   }
+  ],
+  "synonyms": [
+   "heavy",
+   "plump"
+  ],
+  "antonyms": [
+   "underweight",
+   "thin"
+  ],
+  "related": [
+   "fat",
+   "obese",
+   "weight",
+   "skinny"
+  ]
+ },
+ "oven-mitt": {
+  "ipa": {
+   "uk": "/ˈʌvn mɪt/",
+   "us": "/ˈʌvn mɪt/"
+  },
+  "syllables": "ov·en mitt",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“oven” đọc /ˈʌvn/ với âm “ă”, không đọc “ô-ven”.",
+   "“mitt” đọc ngắn /mɪt/, bật rõ /t/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "găng tay lò nướng",
+    "definition": "Găng tay dày dùng để cầm nồi, khay nóng mà không bị bỏng.",
+    "examples": [
+     {
+      "en": "Use oven mitts to take out the tray.",
+      "vi": "Dùng găng tay để lấy khay ra."
+     },
+     {
+      "en": "I burned my hand because I forgot my oven mitt.",
+      "vi": "Tôi bị bỏng tay vì quên đeo găng."
+     },
+     {
+      "en": "These oven mitts are thick and soft.",
+      "vi": "Đôi găng tay lò nướng này dày và mềm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oven mitts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of oven mitts",
+    "vi": "một đôi găng tay lò nướng"
+   },
+   {
+    "en": "oven glove",
+    "vi": "găng tay lò nướng (Anh Anh)"
+   },
+   {
+    "en": "pot holder",
+    "vi": "miếng lót nhấc nồi"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay nói “oven glove”; người Mỹ nói “oven mitt”.",
+   "Thường dùng ở số nhiều vì đeo cả hai tay."
+  ],
+  "synonyms": [
+   "oven glove"
+  ],
+  "related": [
+   "oven",
+   "pot holder",
+   "glove",
+   "baking pan"
+  ]
+ },
+ "outdoor-seating": {
+  "ipa": {
+   "uk": "/ˌaʊtdɔː ˈsiːtɪŋ/",
+   "us": "/ˌaʊtdɔːr ˈsiːtɪŋ/"
+  },
+  "syllables": "out·door seat·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“outdoor” trọng âm âm đầu: AUT-đo.",
+   "“seating” có /iː/ dài và đuôi /ɪŋ/: XII-ting."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chỗ ngồi ngoài trời",
+    "definition": "Bàn ghế đặt bên ngoài quán ăn, quán cà phê.",
+    "examples": [
+     {
+      "en": "The café has outdoor seating by the lake.",
+      "vi": "Quán cà phê có chỗ ngồi ngoài trời cạnh hồ."
+     },
+     {
+      "en": "Do you have outdoor seating?",
+      "vi": "Quán có chỗ ngồi ngoài trời không?"
+     },
+     {
+      "en": "Outdoor seating is closed when it rains.",
+      "vi": "Khu ngồi ngoài trời đóng cửa khi trời mưa."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sit outside",
+    "vi": "ngồi ngoài"
+   },
+   {
+    "en": "terrace",
+    "vi": "sân hiên, khu ngồi ngoài"
+   },
+   {
+    "en": "indoor seating",
+    "vi": "chỗ ngồi trong nhà"
+   }
+  ],
+  "usage_notes": [
+   "“Seating” không đếm được: some outdoor seating, không nói “an outdoor seating”.",
+   "Khi gọi bàn có thể nói: Can we sit outside?"
+  ],
+  "synonyms": [
+   "terrace",
+   "patio"
+  ],
+  "antonyms": [
+   "indoor seating"
+  ],
+  "related": [
+   "café",
+   "table",
+   "terrace",
+   "garden"
+  ]
+ },
+ "overcooked": {
+  "ipa": {
+   "uk": "/ˌəʊvəˈkʊkt/",
+   "us": "/ˌoʊvərˈkʊkt/"
+  },
+  "syllables": "o·ver·cooked",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm chính ở “cooked”: âu-vơ-KUKT.",
+   "Đuôi “-ed” đọc /t/, không đọc “cúc-kết”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nấu quá chín, nấu quá lửa",
+    "definition": "Bị nấu quá lâu nên khô, dai, nhũn hoặc mất ngon.",
+    "examples": [
+     {
+      "en": "The steak was overcooked and tough.",
+      "vi": "Miếng bít tết bị nấu quá chín và dai."
+     },
+     {
+      "en": "Overcooked vegetables lose their colour.",
+      "vi": "Rau nấu quá kỹ bị mất màu."
+     },
+     {
+      "en": "Sorry, the noodles are a bit overcooked.",
+      "vi": "Xin lỗi, mì hơi bị nhũn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "overcook"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "undercooked"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "overcooked pasta",
+    "vi": "mì Ý bị nhũn"
+   },
+   {
+    "en": "dry and overcooked",
+    "vi": "khô và quá chín"
+   },
+   {
+    "en": "slightly overcooked",
+    "vi": "hơi quá lửa"
+   }
+  ],
+  "usage_notes": [
+   "“Overcooked” là quá chín, không hẳn là cháy. Cháy khét dùng “burnt”.",
+   "Phàn nàn ở nhà hàng: Excuse me, my steak is overcooked."
+  ],
+  "confusables": [
+   {
+    "word": "burnt",
+    "note": "bị cháy, khét."
+   },
+   {
+    "word": "undercooked",
+    "note": "chưa chín tới."
+   }
+  ],
+  "antonyms": [
+   "undercooked",
+   "raw"
+  ],
+  "related": [
+   "burnt",
+   "cook",
+   "send back",
+   "complain"
+  ]
+ },
+ "orientation": {
+  "ipa": {
+   "uk": "/ˌɔːriənˈteɪʃn/",
+   "us": "/ˌɔːriənˈteɪʃn/"
+  },
+  "syllables": "o·ri·en·ta·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm thứ tư: o-ri-ơn-TÂY-shần.",
+   "Đuôi “-tion” đọc /ʃn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "buổi định hướng (cho nhân viên, sinh viên mới)",
+    "definition": "Buổi hoặc khóa giới thiệu giúp người mới làm quen với công ty, trường học.",
+    "pattern": "orientation for + người mới",
+    "examples": [
+     {
+      "en": "New staff attend a one-day orientation.",
+      "vi": "Nhân viên mới tham dự buổi định hướng một ngày."
+     },
+     {
+      "en": "Freshman orientation is next Monday.",
+      "vi": "Tuần sinh hoạt công dân cho tân sinh viên bắt đầu thứ Hai tới."
+     },
+     {
+      "en": "During orientation, we met the managers.",
+      "vi": "Trong buổi định hướng, chúng tôi gặp các quản lý."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự định hướng, xu hướng",
+    "definition": "Mục tiêu, khuynh hướng của một người hoặc tổ chức; hướng của vật.",
+    "examples": [
+     {
+      "en": "The company has a strong customer orientation.",
+      "vi": "Công ty rất hướng đến khách hàng."
+     },
+     {
+      "en": "Change the screen orientation to landscape.",
+      "vi": "Đổi hướng màn hình sang nằm ngang."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "orient / orientate"
+   },
+   {
+    "label": "Tính từ",
+    "form": "oriented"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "orientation day",
+    "vi": "ngày định hướng"
+   },
+   {
+    "en": "orientation week",
+    "vi": "tuần định hướng"
+   },
+   {
+    "en": "orientation programme",
+    "vi": "chương trình định hướng"
+   },
+   {
+    "en": "attend an orientation",
+    "vi": "tham dự buổi định hướng"
+   }
+  ],
+  "usage_notes": [
+   "Trong công ty còn gọi là “onboarding” hoặc “induction” (Anh).",
+   "Không đếm được khi chỉ hoạt động chung; đếm được khi chỉ một buổi: an orientation."
+  ],
+  "confusables": [
+   {
+    "word": "onboarding",
+    "note": "quá trình đưa nhân viên mới vào làm, dài hơn một buổi."
+   }
+  ],
+  "synonyms": [
+   "induction",
+   "onboarding"
+  ],
+  "related": [
+   "new hire",
+   "training",
+   "probation period",
+   "intern"
+  ]
+ },
+ "orchard": {
+  "ipa": {
+   "uk": "/ˈɔːtʃəd/",
+   "us": "/ˈɔːrtʃərd/"
+  },
+  "syllables": "or·chard",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“ch” đọc /tʃ/: AW-chəd; âm tiết sau rất yếu.",
+   "Giọng Anh không đọc chữ “r”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vườn cây ăn quả",
+    "definition": "Khu vườn trồng nhiều cây ăn quả.",
+    "examples": [
+     {
+      "en": "My family has a longan orchard in Hung Yen.",
+      "vi": "Nhà tôi có một vườn nhãn ở Hưng Yên."
+     },
+     {
+      "en": "Tourists visit the fruit orchards in Cai Be.",
+      "vi": "Du khách tham quan vườn trái cây ở Cái Bè."
+     },
+     {
+      "en": "We picked mangoes in the orchard.",
+      "vi": "Chúng tôi hái xoài trong vườn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "orchards"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fruit orchard",
+    "vi": "vườn cây ăn trái"
+   },
+   {
+    "en": "apple orchard",
+    "vi": "vườn táo"
+   }
+  ],
+  "usage_notes": [
+   "Thường đi với tên quả phía trước: a mango orchard, an orange orchard."
+  ],
+  "confusables": [
+   {
+    "word": "orchid",
+    "note": "hoa lan /ˈɔːkɪd/."
+   }
+  ],
+  "related": [
+   "fruit",
+   "vineyard",
+   "plantation",
+   "farm"
+  ]
+ },
+ "organic": {
+  "ipa": {
+   "uk": "/ɔːˈɡænɪk/",
+   "us": "/ɔːrˈɡænɪk/"
+  },
+  "syllables": "or·gan·ic",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: or-GAN-ic; khác “organ” nhấn âm đầu.",
+   "Âm /æ/ mở rộng."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "hữu cơ (không dùng hóa chất)",
+    "definition": "Được trồng hoặc nuôi không dùng phân bón, thuốc hóa học.",
+    "examples": [
+     {
+      "en": "We only buy organic vegetables.",
+      "vi": "Chúng tôi chỉ mua rau hữu cơ."
+     },
+     {
+      "en": "Organic food is more expensive.",
+      "vi": "Thực phẩm hữu cơ đắt hơn."
+     },
+     {
+      "en": "This farm in Da Lat is organic.",
+      "vi": "Trang trại ở Đà Lạt này làm hữu cơ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "hữu cơ (hóa học, sinh học)",
+    "definition": "Thuộc về hoặc có nguồn gốc từ sinh vật sống.",
+    "examples": [
+     {
+      "en": "Compost is made of organic waste.",
+      "vi": "Phân ủ được làm từ rác hữu cơ."
+     },
+     {
+      "en": "We study organic chemistry this year.",
+      "vi": "Năm nay chúng tôi học hóa hữu cơ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tự nhiên, phát triển dần",
+    "definition": "Phát triển một cách tự nhiên theo thời gian.",
+    "examples": [
+     {
+      "en": "The company's growth has been organic.",
+      "vi": "Công ty phát triển một cách tự nhiên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "organically"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "organic food",
+    "vi": "thực phẩm hữu cơ"
+   },
+   {
+    "en": "organic farming",
+    "vi": "canh tác hữu cơ"
+   },
+   {
+    "en": "organic vegetables",
+    "vi": "rau hữu cơ"
+   },
+   {
+    "en": "organic waste",
+    "vi": "rác hữu cơ"
+   },
+   {
+    "en": "organic chemistry",
+    "vi": "hóa hữu cơ"
+   }
+  ],
+  "usage_notes": [
+   "Trên mạng xã hội, “organic reach” = lượt tiếp cận tự nhiên (không trả tiền quảng cáo)."
+  ],
+  "antonyms": [
+   "inorganic",
+   "chemical"
+  ],
+  "related": [
+   "agriculture",
+   "pesticide",
+   "fertiliser",
+   "compost"
+  ]
+ },
+ "obligation": {
+  "ipa": {
+   "uk": "/ˌɒblɪˈɡeɪʃn/",
+   "us": "/ˌɑːblɪˈɡeɪʃn/"
+  },
+  "syllables": "ob·li·ga·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ ba: ob-li-GAY-shn.",
+   "Đuôi “-tion” đọc /ʃn/ rất nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghĩa vụ, bổn phận",
+    "definition": "Điều phải làm vì luật, hợp đồng hoặc đạo đức.",
+    "pattern": "an obligation to + V",
+    "examples": [
+     {
+      "en": "Paying taxes is a legal obligation.",
+      "vi": "Đóng thuế là nghĩa vụ pháp lý."
+     },
+     {
+      "en": "You are under no obligation to buy.",
+      "vi": "Bạn không bắt buộc phải mua."
+     },
+     {
+      "en": "Parents have an obligation to care for their children.",
+      "vi": "Cha mẹ có bổn phận chăm sóc con cái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "obligations"
+   },
+   {
+    "label": "Động từ",
+    "form": "oblige"
+   },
+   {
+    "label": "Tính từ",
+    "form": "obligatory"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "legal obligation",
+    "vi": "nghĩa vụ pháp lý"
+   },
+   {
+    "en": "moral obligation",
+    "vi": "bổn phận đạo đức"
+   },
+   {
+    "en": "under no obligation",
+    "vi": "không bắt buộc"
+   },
+   {
+    "en": "fulfil an obligation",
+    "vi": "thực hiện nghĩa vụ"
+   }
+  ],
+  "usage_notes": [
+   "“Feel an obligation to” = cảm thấy có bổn phận phải…",
+   "“No obligation” hay gặp trong quảng cáo: dùng thử không ràng buộc."
+  ],
+  "synonyms": [
+   "duty",
+   "responsibility"
+  ],
+  "antonyms": [
+   "right"
+  ],
+  "related": [
+   "rights",
+   "law",
+   "contract"
+  ]
+ },
+ "outdoor-cinema": {
+  "ipa": {
+   "uk": "/ˌaʊtdɔː ˈsɪnəmə/",
+   "us": "/ˌaʊtdɔːr ˈsɪnəmə/"
+  },
+  "syllables": "out·door cin·e·ma",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“outdoor” đọc /ˈaʊtdɔː/, “ou” như “ao”.",
+   "“cinema” nhấn âm đầu: CIN-e-ma /ˈsɪnəmə/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rạp chiếu phim ngoài trời",
+    "definition": "Nơi chiếu phim ngoài trời, người xem ngồi trên ghế, thảm hoặc trong ô tô.",
+    "examples": [
+     {
+      "en": "We watched a film at an outdoor cinema in Da Lat.",
+      "vi": "Chúng tôi xem phim ở rạp ngoài trời tại Đà Lạt."
+     },
+     {
+      "en": "Bring a blanket to the outdoor cinema.",
+      "vi": "Mang chăn đến rạp chiếu ngoài trời nhé."
+     },
+     {
+      "en": "The outdoor cinema opens in summer.",
+      "vi": "Rạp chiếu phim ngoài trời mở cửa vào mùa hè."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "outdoor cinemas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "open-air cinema",
+    "vi": "rạp chiếu phim ngoài trời"
+   },
+   {
+    "en": "drive-in cinema",
+    "vi": "rạp chiếu phim cho xe hơi"
+   }
+  ],
+  "usage_notes": [
+   "Còn gọi là “open-air cinema”; ở Mỹ có kiểu “drive-in” (xem phim trong ô tô)."
+  ],
+  "synonyms": [
+   "open-air cinema"
+  ],
+  "related": [
+   "cinema",
+   "big screen",
+   "film"
+  ]
+ },
+ "one-way-street": {
+  "ipa": {
+   "uk": "/ˌwʌn weɪ ˈstriːt/",
+   "us": "/ˌwʌn weɪ ˈstriːt/"
+  },
+  "syllables": "one-way street",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“one” đọc /wʌn/ như “oăn”, giống “won”.",
+   "“street” có cụm /str/ đọc liền và âm /iː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đường một chiều",
+    "definition": "Con đường chỉ cho phép xe đi theo một hướng.",
+    "examples": [
+     {
+      "en": "You can't turn here; it's a one-way street.",
+      "vi": "Không rẽ vào đây được, đường một chiều."
+     },
+     {
+      "en": "Many streets in Hanoi's Old Quarter are one-way.",
+      "vi": "Nhiều phố cổ Hà Nội là đường một chiều."
+     },
+     {
+      "en": "He drove the wrong way down a one-way street.",
+      "vi": "Anh ta đi ngược chiều vào đường một chiều."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "one-way streets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go the wrong way",
+    "vi": "đi ngược chiều"
+   },
+   {
+    "en": "one-way system",
+    "vi": "hệ thống đường một chiều"
+   },
+   {
+    "en": "two-way street",
+    "vi": "đường hai chiều"
+   }
+  ],
+  "usage_notes": [
+   "“one-way” có gạch nối khi đứng trước danh từ.",
+   "“a one-way ticket” là vé một chiều, cùng cách dùng tính từ."
+  ],
+  "antonyms": [
+   "two-way street"
+  ],
+  "related": [
+   "road sign",
+   "traffic",
+   "street"
+  ]
+ },
+ "overtake": {
+  "ipa": {
+   "uk": "/ˌəʊvəˈteɪk/",
+   "us": "/ˌoʊvərˈteɪk/"
+  },
+  "syllables": "o·ver·take",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở âm cuối: o-ver-TAKE.",
+   "“o” đầu đọc /əʊ/ như “âu”, không đọc “ô”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "vượt (xe)",
+    "definition": "Chạy vượt lên trước một xe đi cùng chiều.",
+    "examples": [
+     {
+      "en": "Don't overtake on a bend.",
+      "vi": "Đừng vượt xe ở khúc cua."
+     },
+     {
+      "en": "A motorbike overtook us on the left.",
+      "vi": "Một chiếc xe máy vượt chúng tôi bên trái."
+     },
+     {
+      "en": "It's dangerous to overtake a truck here.",
+      "vi": "Vượt xe tải ở đây rất nguy hiểm."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "vượt qua, bắt kịp",
+    "definition": "Trở nên nhiều hơn, giỏi hơn ai/cái gì.",
+    "examples": [
+     {
+      "en": "Online sales overtook shop sales last year.",
+      "vi": "Doanh số online đã vượt cửa hàng năm ngoái."
+     },
+     {
+      "en": "China overtook Japan in car exports.",
+      "vi": "Trung Quốc đã vượt Nhật về xuất khẩu ô tô."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "ập đến (bất ngờ)",
+    "definition": "(Cảm xúc, sự việc xấu) đến bất ngờ với ai.",
+    "examples": [
+     {
+      "en": "Fear overtook him in the dark.",
+      "vi": "Nỗi sợ ập đến với anh ấy trong bóng tối."
+     },
+     {
+      "en": "Sadness overtook her.",
+      "vi": "Nỗi buồn bao trùm lấy cô ấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "overtook"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "overtaken"
+   },
+   {
+    "label": "V-ing",
+    "form": "overtaking"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "overtake a car",
+    "vi": "vượt xe"
+   },
+   {
+    "en": "no overtaking",
+    "vi": "cấm vượt"
+   },
+   {
+    "en": "overtake on the left/right",
+    "vi": "vượt bên trái/phải"
+   }
+  ],
+  "usage_notes": [
+   "Bất quy tắc giống “take”: overtake – overtook – overtaken.",
+   "Tiếng Anh – Mỹ hay dùng “pass” cho nghĩa vượt xe."
+  ],
+  "synonyms": [
+   "pass"
+  ],
+  "related": [
+   "lane",
+   "speed up",
+   "motorway"
+  ]
+ },
+ "on-track": {
+  "ipa": {
+   "uk": "/ˌɒn ˈtræk/",
+   "us": "/ˌɑːn ˈtræk/"
+  },
+  "syllables": "on track",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn vào “track”: on-TRACK; /æ/ mở miệng rộng.",
+   "Nối âm: “on track” đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đúng tiến độ",
+    "definition": "Đang tiến triển như kế hoạch, có thể đạt mục tiêu.",
+    "pattern": "be on track (to V / for + N)",
+    "examples": [
+     {
+      "en": "The project is on track to finish in June.",
+      "vi": "Dự án đúng tiến độ để xong vào tháng Sáu."
+     },
+     {
+      "en": "Are we still on track for the launch?",
+      "vi": "Chúng ta vẫn đúng tiến độ cho buổi ra mắt chứ?"
+     },
+     {
+      "en": "Sales are on track this quarter.",
+      "vi": "Doanh số quý này đang đi đúng hướng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "stay on track",
+    "vi": "giữ đúng tiến độ",
+    "example": "A checklist helps you stay on track."
+   },
+   {
+    "en": "get back on track",
+    "vi": "quay lại đúng tiến độ"
+   },
+   {
+    "en": "keep on track",
+    "vi": "giữ cho đúng hướng"
+   },
+   {
+    "en": "right on track",
+    "vi": "hoàn toàn đúng tiến độ"
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa thường dùng: “off track” hoặc “behind schedule”.",
+   "Có thể dùng cho người: I'm on track with my study plan."
+  ],
+  "confusables": [
+   {
+    "word": "on the right track",
+    "note": "đi đúng hướng (cách làm đúng)."
+   }
+  ],
+  "synonyms": [
+   "on schedule",
+   "on target"
+  ],
+  "antonyms": [
+   "off track",
+   "behind schedule"
+  ],
+  "related": [
+   "behind schedule",
+   "ahead of schedule",
+   "progress",
+   "deadline"
+  ]
+ },
+ "over-budget": {
+  "ipa": {
+   "uk": "/ˌəʊvə ˈbʌdʒɪt/",
+   "us": "/ˌoʊvər ˈbʌdʒɪt/"
+  },
+  "syllables": "o·ver budg·et",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn vào “budget”: over-BUD-get; “dg” đọc /dʒ/.",
+   "“over” có /əʊ/ (Mỹ /oʊ/), không đọc “ô-vơ” phẳng."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "vượt ngân sách",
+    "definition": "Tiêu tốn nhiều tiền hơn số đã dự tính.",
+    "pattern": "be/go/run + over budget",
+    "examples": [
+     {
+      "en": "The project is 20% over budget.",
+      "vi": "Dự án vượt ngân sách 20%."
+     },
+     {
+      "en": "The new stadium went over budget.",
+      "vi": "Sân vận động mới đã vượt ngân sách."
+     },
+     {
+      "en": "We can't go over budget again.",
+      "vi": "Chúng ta không thể vượt ngân sách thêm lần nữa."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go over budget",
+    "vi": "vượt ngân sách"
+   },
+   {
+    "en": "run over budget",
+    "vi": "chi quá ngân sách"
+   },
+   {
+    "en": "way over budget",
+    "vi": "vượt ngân sách rất nhiều"
+   }
+  ],
+  "usage_notes": [
+   "Ngược lại: “under budget” (dưới ngân sách) hoặc “within budget” (trong ngân sách).",
+   "Thêm mức vượt phía trước: two million dong over budget."
+  ],
+  "synonyms": [
+   "over-spent"
+  ],
+  "antonyms": [
+   "under budget",
+   "within budget"
+  ],
+  "related": [
+   "budget",
+   "cost",
+   "behind schedule",
+   "risk"
+  ]
+ },
+ "oman": {
+  "ipa": {
+   "uk": "/əʊˈmɑːn/",
+   "us": "/oʊˈmɑːn/"
+  },
+  "syllables": "O·man",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: o-MAN /əʊˈmɑːn/; âm “man” kéo dài /mɑːn/.",
+   "Không đọc như “woman”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Oman",
+    "definition": "Quốc gia ở đông nam bán đảo Ả Rập, thủ đô là Muscat.",
+    "examples": [
+     {
+      "en": "Oman has beautiful mountains and beaches.",
+      "vi": "Oman có núi non và bãi biển tuyệt đẹp."
+     },
+     {
+      "en": "Muscat is the capital of Oman.",
+      "vi": "Muscat là thủ đô của Oman."
+     },
+     {
+      "en": "Oman is known for frankincense.",
+      "vi": "Oman nổi tiếng với nhựa trầm hương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Omani"
+   }
+  ],
+  "usage_notes": [
+   "Người Oman là “Omani”.",
+   "Vịnh Oman (Gulf of Oman) nằm giữa Oman và Iran."
+  ],
+  "related": [
+   "Muscat",
+   "Omani",
+   "Yemen",
+   "UAE",
+   "Middle East"
+  ]
+ },
+ "okra": {
+  "ipa": {
+   "uk": "/ˈəʊkrə/",
+   "us": "/ˈoʊkrə/"
+  },
+  "syllables": "o·kra",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: OH-krə; âm đầu là nguyên âm đôi /əʊ/ (Anh) hoặc /oʊ/ (Mỹ).",
+   "Cụm /kr/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đậu bắp",
+    "definition": "Quả dài, xanh, có góc cạnh, bên trong có hạt và chất nhớt.",
+    "examples": [
+     {
+      "en": "Steamed okra is dipped in soy sauce.",
+      "vi": "Đậu bắp hấp chấm xì dầu."
+     },
+     {
+      "en": "Okra is used in sour fish soup.",
+      "vi": "Đậu bắp được cho vào canh chua cá."
+     },
+     {
+      "en": "Don't cut the okra too early or it gets slimy.",
+      "vi": "Đừng cắt đậu bắp quá sớm kẻo bị nhớt."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "steamed okra",
+    "vi": "đậu bắp hấp"
+   },
+   {
+    "en": "grilled okra",
+    "vi": "đậu bắp nướng"
+   },
+   {
+    "en": "fried okra",
+    "vi": "đậu bắp chiên"
+   }
+  ],
+  "usage_notes": [
+   "Thường không đếm được: some okra; muốn đếm nói “an okra pod” hoặc “a piece of okra”.",
+   "Ở Anh và Ấn Độ đôi khi gọi là “lady's fingers”."
+  ],
+  "synonyms": [
+   "lady's fingers"
+  ],
+  "related": [
+   "green bean",
+   "eggplant",
+   "vegetable"
+  ]
+ },
+ "oat": {
+  "ipa": {
+   "uk": "/əʊt/",
+   "us": "/oʊt/"
+  },
+  "syllables": "oat",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Một âm tiết: giọng Anh /əʊt/ (âu-t), giọng Mỹ /oʊt/.",
+   "Âm /t/ cuối dừng gọn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "yến mạch",
+    "definition": "Loại ngũ cốc có hạt dùng nấu cháo, làm bánh, sữa yến mạch.",
+    "pattern": "oats (thường số nhiều)",
+    "examples": [
+     {
+      "en": "I eat oats with milk for breakfast.",
+      "vi": "Tôi ăn yến mạch với sữa vào bữa sáng."
+     },
+     {
+      "en": "Oat milk is popular in coffee shops.",
+      "vi": "Sữa yến mạch phổ biến ở các quán cà phê."
+     },
+     {
+      "en": "Mum adds oats to the cookies.",
+      "vi": "Mẹ cho yến mạch vào bánh quy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oats"
+   },
+   {
+    "label": "Danh từ (cháo)",
+    "form": "oatmeal",
+    "ipa": "/ˈəʊtmiːl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "oat milk",
+    "vi": "sữa yến mạch"
+   },
+   {
+    "en": "rolled oats",
+    "vi": "yến mạch cán dẹt"
+   },
+   {
+    "en": "instant oats",
+    "vi": "yến mạch ăn liền"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều “oats” khi nói về hạt/thực phẩm; “oat” làm bổ ngữ: oat milk, oat cookies.",
+   "Cháo yến mạch là “porridge” (Anh) hoặc “oatmeal” (Mỹ)."
+  ],
+  "related": [
+   "wheat",
+   "barley",
+   "porridge",
+   "grain"
+  ]
+ },
+ "outdoor-gym": {
+  "ipa": {
+   "uk": "/ˌaʊtdɔː ˈdʒɪm/",
+   "us": "/ˌaʊtdɔːr ˈdʒɪm/"
+  },
+  "syllables": "out·door gym",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“gym” đọc /dʒɪm/ như “jim”, chữ “g” đọc /dʒ/.",
+   "“outdoor” có /t/ gần như nuốt trước /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy tập thể dục ngoài trời",
+    "definition": "Khu đặt các máy tập thể dục miễn phí ở công viên hoặc vỉa hè.",
+    "examples": [
+     {
+      "en": "My grandparents exercise at the outdoor gym every morning.",
+      "vi": "Ông bà tôi tập ở khu máy tập ngoài trời mỗi sáng."
+     },
+     {
+      "en": "The park has a new outdoor gym.",
+      "vi": "Công viên có khu tập thể dục ngoài trời mới."
+     },
+     {
+      "en": "The outdoor gym is busy at six a.m.",
+      "vi": "Khu tập ngoài trời rất đông lúc sáu giờ sáng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "outdoor gyms"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "outdoor gym equipment",
+    "vi": "thiết bị tập thể dục ngoài trời"
+   },
+   {
+    "en": "work out at the outdoor gym",
+    "vi": "tập ở khu tập ngoài trời"
+   }
+  ],
+  "usage_notes": [
+   "“gym” là cách nói tắt của “gymnasium”.",
+   "Có thể nói “outdoor fitness equipment” khi nói về các máy tập."
+  ],
+  "related": [
+   "gym",
+   "exercise",
+   "park",
+   "work out"
+  ]
+ },
+ "one-more-time": {
+  "ipa": {
+   "uk": "/ˌwʌn mɔː ˈtaɪm/",
+   "us": "/ˌwʌn mɔːr ˈtaɪm/"
+  },
+  "syllables": "one more time",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“one” đọc /wʌn/ giống “won”, không đọc “oan”.",
+   "Nhấn mạnh vào “time”; “more” giọng Mỹ có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "thêm một lần nữa",
+    "definition": "Làm lại việc gì một lần nữa.",
+    "examples": [
+     {
+      "en": "Can I go on the slide one more time?",
+      "vi": "Con chơi cầu trượt thêm một lần nữa được không?"
+     },
+     {
+      "en": "Please say that one more time.",
+      "vi": "Làm ơn nói lại lần nữa."
+     },
+     {
+      "en": "Let's practise the song one more time.",
+      "vi": "Mình tập bài hát thêm một lần nữa nhé."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "just one more time",
+    "vi": "chỉ một lần nữa thôi",
+    "example": "Just one more time, Mum, please!"
+   },
+   {
+    "en": "try one more time",
+    "vi": "thử thêm một lần nữa"
+   },
+   {
+    "en": "one more time, please",
+    "vi": "làm ơn thêm lần nữa"
+   }
+  ],
+  "usage_notes": [
+   "Thường đứng cuối câu: Read it one more time.",
+   "Nói ngắn hơn: “Again!” hoặc “Once more!”."
+  ],
+  "confusables": [
+   {
+    "word": "once more",
+    "note": "thêm một lần (trang trọng hơn một chút)."
+   }
+  ],
+  "synonyms": [
+   "once more",
+   "again"
+  ],
+  "related": [
+   "again",
+   "time"
+  ]
+ },
+ "oversleep": {
+  "ipa": {
+   "uk": "/ˌəʊvəˈsliːp/",
+   "us": "/ˌoʊvɚˈsliːp/"
+  },
+  "syllables": "o·ver·sleep",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm cuối: oh-və-SLEEP; /iː/ dài.",
+   "Cụm /sl/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "ngủ quên, ngủ dậy muộn",
+    "definition": "Ngủ lâu hơn dự định nên dậy muộn.",
+    "examples": [
+     {
+      "en": "I overslept and missed the bus.",
+      "vi": "Tôi ngủ quên nên lỡ xe buýt."
+     },
+     {
+      "en": "Don't oversleep, the exam starts at seven.",
+      "vi": "Đừng ngủ quên, bảy giờ thi rồi."
+     },
+     {
+      "en": "He often oversleeps on Mondays.",
+      "vi": "Thứ Hai anh ấy hay ngủ quên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "overslept",
+    "ipa": "/ˌəʊvəˈslept/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "overslept"
+   },
+   {
+    "label": "V-ing",
+    "form": "oversleeping"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "oversleeps"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "oversleep by an hour",
+    "vi": "ngủ quên mất một tiếng"
+   },
+   {
+    "en": "oversleep and be late",
+    "vi": "ngủ quên và bị muộn"
+   }
+  ],
+  "usage_notes": [
+   "Quá khứ bất quy tắc: overslept, không nói “oversleeped”.",
+   "Là nội động từ, không có tân ngữ: I overslept (không nói “I overslept the alarm”)."
+  ],
+  "confusables": [
+   {
+    "word": "sleep in",
+    "note": "cố ý ngủ nướng (vì được nghỉ), không phải vô tình."
+   }
+  ],
+  "antonyms": [
+   "get up early"
+  ],
+  "related": [
+   "sleep in",
+   "set the alarm",
+   "late",
+   "miss the bus"
+  ]
+ },
+ "open-the-curtains": {
+  "ipa": {
+   "uk": "/ˌəʊpən ðə ˈkɜːtnz/",
+   "us": "/ˌoʊpən ðə ˈkɝːtnz/"
+  },
+  "syllables": "o·pen the cur·tains",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“curtains” trọng âm ở âm đầu: CUR-tains; âm cuối thường đọc /tnz/, không rõ nguyên âm.",
+   "“open” là /ˈəʊpən/ với nguyên âm đôi, không đọc “óp-pen”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "kéo rèm cửa (mở ra)",
+    "definition": "Kéo rèm sang hai bên cho ánh sáng vào phòng.",
+    "examples": [
+     {
+      "en": "Open the curtains and let the sun in.",
+      "vi": "Kéo rèm ra cho nắng vào đi."
+     },
+     {
+      "en": "I open the curtains every morning.",
+      "vi": "Sáng nào tôi cũng kéo rèm cửa."
+     },
+     {
+      "en": "She opened the curtains and looked outside.",
+      "vi": "Cô ấy kéo rèm rồi nhìn ra ngoài."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "opened the curtains"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "close the curtains",
+    "vi": "kéo rèm lại",
+    "example": "Close the curtains, it's too bright."
+   },
+   {
+    "en": "draw the curtains",
+    "vi": "kéo rèm (mở hoặc đóng)"
+   },
+   {
+    "en": "pull back the curtains",
+    "vi": "kéo rèm sang bên"
+   }
+  ],
+  "usage_notes": [
+   "“draw the curtains” có thể là kéo mở hoặc kéo đóng, tùy ngữ cảnh; “open/close” rõ nghĩa hơn.",
+   "Người Mỹ hay gọi rèm dày là “drapes”; rèm cuốn là “blinds”."
+  ],
+  "antonyms": [
+   "close the curtains"
+  ],
+  "related": [
+   "curtain",
+   "window",
+   "blinds",
+   "morning routine"
+  ]
+ },
+ "order-food": {
+  "ipa": {
+   "uk": "/ˌɔːdə ˈfuːd/",
+   "us": "/ˌɔːrdɚ ˈfuːd/"
+  },
+  "syllables": "or·der food",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“order” trọng âm ở âm đầu: OR-der; giọng Anh không có /r/.",
+   "“food” có /uː/ dài, khác “foot” /ʊ/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đặt đồ ăn, gọi đồ ăn",
+    "definition": "Gọi món ở quán hoặc đặt đồ ăn giao tới qua điện thoại, ứng dụng.",
+    "pattern": "order food from + nơi/ứng dụng",
+    "examples": [
+     {
+      "en": "We ordered food from an app last night.",
+      "vi": "Tối qua chúng tôi đặt đồ ăn qua ứng dụng."
+     },
+     {
+      "en": "Are you ready to order food?",
+      "vi": "Anh chị đã sẵn sàng gọi món chưa?"
+     },
+     {
+      "en": "Let's order food instead of cooking.",
+      "vi": "Mình đặt đồ ăn thay vì nấu nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "ordered food"
+   },
+   {
+    "label": "V-ing",
+    "form": "ordering food"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "order takeaway",
+    "vi": "đặt đồ mang về (Anh)"
+   },
+   {
+    "en": "order online",
+    "vi": "đặt hàng trực tuyến"
+   },
+   {
+    "en": "food delivery",
+    "vi": "giao đồ ăn",
+    "example": "Food delivery apps are popular in Vietnam."
+   },
+   {
+    "en": "order in",
+    "vi": "gọi đồ ăn về nhà"
+   }
+  ],
+  "usage_notes": [
+   "Ở nhà hàng, phục vụ thường hỏi “Can I take your order?” hoặc “Are you ready to order?”.",
+   "Dùng “order from”, không dùng “order at” khi nói về ứng dụng hay cửa hàng giao đồ."
+  ],
+  "related": [
+   "takeaway",
+   "delivery",
+   "menu",
+   "eat out",
+   "order"
+  ]
+ },
+ "orca": {
+  "ipa": {
+   "uk": "/ˈɔːkə/",
+   "us": "/ˈɔːrkə/"
+  },
+  "syllables": "or·ca",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: OR-ca; giọng Anh không có /r/: “o-kờ”.",
+   "Âm cuối /ə/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cá voi sát thủ",
+    "definition": "Loài cá heo lớn nhất, thân đen trắng, săn mồi theo bầy.",
+    "examples": [
+     {
+      "en": "Orcas hunt in family groups.",
+      "vi": "Cá voi sát thủ săn mồi theo nhóm gia đình."
+     },
+     {
+      "en": "An orca is black and white.",
+      "vi": "Cá voi sát thủ có màu đen trắng."
+     },
+     {
+      "en": "Orcas are very clever animals.",
+      "vi": "Cá voi sát thủ là loài vật rất thông minh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "orcas"
+   }
+  ],
+  "usage_notes": [
+   "Còn gọi là “killer whale”; giới khoa học hay dùng “orca”.",
+   "Về mặt sinh học, orca thuộc họ cá heo chứ không phải cá voi thật."
+  ],
+  "synonyms": [
+   "killer whale"
+  ],
+  "related": [
+   "whale",
+   "dolphin",
+   "beluga",
+   "blue whale"
+  ]
+ },
+ "operation": {
+  "ipa": {
+   "uk": "/ˌɒpəˈreɪʃn/",
+   "us": "/ˌɑːpəˈreɪʃn/"
+  },
+  "syllables": "op·er·a·tion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm ba: o-pə-RÂY-shən.",
+   "Âm đầu giọng Anh /ɒ/ (o tròn), giọng Mỹ /ɑː/ (a)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ca phẫu thuật, ca mổ",
+    "definition": "Việc bác sĩ mổ cơ thể để chữa bệnh.",
+    "examples": [
+     {
+      "en": "My father had an operation on his knee.",
+      "vi": "Bố tôi được mổ đầu gối."
+     },
+     {
+      "en": "The operation took three hours.",
+      "vi": "Ca mổ kéo dài ba tiếng."
+     },
+     {
+      "en": "She is recovering from a heart operation.",
+      "vi": "Cô ấy đang hồi phục sau ca mổ tim."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự hoạt động, vận hành",
+    "definition": "Việc một máy móc, hệ thống hoặc tổ chức đang chạy.",
+    "examples": [
+     {
+      "en": "The new metro line is now in operation.",
+      "vi": "Tuyến tàu điện mới đã đi vào hoạt động."
+     },
+     {
+      "en": "Read the guide before operation.",
+      "vi": "Đọc hướng dẫn trước khi vận hành."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chiến dịch, hoạt động",
+    "definition": "Hoạt động có kế hoạch, thường của quân đội, cảnh sát hoặc doanh nghiệp.",
+    "examples": [
+     {
+      "en": "A rescue operation began after the flood.",
+      "vi": "Chiến dịch cứu hộ bắt đầu sau trận lũ."
+     },
+     {
+      "en": "The company has operations in five countries.",
+      "vi": "Công ty hoạt động ở năm quốc gia."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phép tính",
+    "definition": "Phép toán như cộng, trừ, nhân, chia.",
+    "examples": [
+     {
+      "en": "Addition is the easiest operation.",
+      "vi": "Phép cộng là phép tính dễ nhất."
+     },
+     {
+      "en": "Do the operations in the right order.",
+      "vi": "Thực hiện các phép tính theo đúng thứ tự."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "operations"
+   },
+   {
+    "label": "Động từ",
+    "form": "operate",
+    "ipa": "/ˈɒpəreɪt/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "operational"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have an operation",
+    "vi": "được mổ, phẫu thuật"
+   },
+   {
+    "en": "operation on",
+    "vi": "ca mổ ở (bộ phận)",
+    "example": "He had an operation on his eye."
+   },
+   {
+    "en": "in operation",
+    "vi": "đang hoạt động"
+   },
+   {
+    "en": "rescue operation",
+    "vi": "chiến dịch cứu hộ"
+   },
+   {
+    "en": "major/minor operation",
+    "vi": "ca mổ lớn/nhỏ"
+   }
+  ],
+  "usage_notes": [
+   "Bệnh nhân “have an operation”; bác sĩ “perform an operation” hoặc “operate on somebody”.",
+   "Văn y khoa còn dùng “surgery” (thường không đếm được)."
+  ],
+  "synonyms": [
+   "surgery"
+  ],
+  "related": [
+   "surgeon",
+   "hospital",
+   "recover",
+   "operate"
+  ]
+ },
+ "opening-ceremony": {
+  "ipa": {
+   "uk": "/ˈəʊpənɪŋ ˌserəməni/",
+   "us": "/ˈoʊpənɪŋ ˌserəmoʊni/"
+  },
+  "syllables": "o·pen·ing cer·e·mo·ny",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“ceremony” nhấn âm đầu: SÉ-rə-mə-ni (giọng Mỹ SÉ-rə-mâu-ni).",
+   "Đừng nhấn sai thành “ce-RE-mo-ny”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lễ khai giảng",
+    "definition": "Buổi lễ mở đầu năm học mới, ở Việt Nam ngày 5/9.",
+    "examples": [
+     {
+      "en": "The opening ceremony is held on September 5th.",
+      "vi": "Lễ khai giảng diễn ra ngày 5 tháng 9."
+     },
+     {
+      "en": "Students wear uniforms to the opening ceremony.",
+      "vi": "Học sinh mặc đồng phục đi dự lễ khai giảng."
+     },
+     {
+      "en": "The headmaster gave a speech at the opening ceremony.",
+      "vi": "Thầy hiệu trưởng phát biểu trong lễ khai giảng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lễ khai mạc",
+    "definition": "Buổi lễ mở màn một sự kiện lớn như thế vận hội, hội nghị.",
+    "examples": [
+     {
+      "en": "Millions watched the Olympic opening ceremony.",
+      "vi": "Hàng triệu người xem lễ khai mạc Thế vận hội."
+     },
+     {
+      "en": "The opening ceremony had fireworks and music.",
+      "vi": "Lễ khai mạc có pháo hoa và âm nhạc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "opening ceremonies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "attend the opening ceremony",
+    "vi": "dự lễ khai giảng/khai mạc"
+   },
+   {
+    "en": "school opening ceremony",
+    "vi": "lễ khai giảng"
+   },
+   {
+    "en": "hold an opening ceremony",
+    "vi": "tổ chức lễ khai mạc"
+   },
+   {
+    "en": "closing ceremony",
+    "vi": "lễ bế mạc, lễ bế giảng"
+   }
+  ],
+  "usage_notes": [
+   "Để rõ là lễ khai giảng, có thể nói “the school opening ceremony” hoặc “the new school year ceremony”.",
+   "Trái nghĩa: “closing ceremony” (bế mạc, bế giảng)."
+  ],
+  "antonyms": [
+   "closing ceremony"
+  ],
+  "related": [
+   "ceremony",
+   "opening drum",
+   "back to school",
+   "first day of school"
+  ]
+ },
+ "opening-drum": {
+  "ipa": {
+   "uk": "/ˌəʊpənɪŋ ˈdrʌm/",
+   "us": "/ˌoʊpənɪŋ ˈdrʌm/"
+  },
+  "syllables": "o·pen·ing drum",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“drum” cụm /dr/ đọc liền, “u” là /ʌ/: DRĂM; khép môi cho /m/ cuối.",
+   "“opening” ÂU-pə-ning."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hồi trống khai giảng",
+    "definition": "Tiếng trống thầy hiệu trưởng đánh để chính thức mở đầu năm học mới.",
+    "examples": [
+     {
+      "en": "The headmaster beat the opening drum at 8 a.m.",
+      "vi": "Thầy hiệu trưởng đánh hồi trống khai giảng lúc 8 giờ."
+     },
+     {
+      "en": "Everyone clapped after the opening drum.",
+      "vi": "Mọi người vỗ tay sau hồi trống khai giảng."
+     },
+     {
+      "en": "The sound of the opening drum makes me excited.",
+      "vi": "Tiếng trống khai giảng làm tôi háo hức."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "beat the drum",
+    "vi": "đánh trống"
+   },
+   {
+    "en": "school drum",
+    "vi": "trống trường"
+   },
+   {
+    "en": "opening ceremony",
+    "vi": "lễ khai giảng"
+   }
+  ],
+  "usage_notes": [
+   "Động từ đi với trống là “beat” hoặc “strike”: beat the opening drum.",
+   "Khi giải thích cho người nước ngoài: the drum that starts the new school year."
+  ],
+  "related": [
+   "drum",
+   "opening ceremony",
+   "back to school",
+   "headmaster"
+  ]
+ },
+ "olympics": {
+  "ipa": {
+   "uk": "/əˈlɪmpɪks/",
+   "us": "/əˈlɪmpɪks/"
+  },
+  "syllables": "O·lym·pics",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: ơ-LIM-pics; “y” đọc /ɪ/.",
+   "Âm đầu nhẹ /ə/, không đọc “ô”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Thế vận hội",
+    "definition": "Đại hội thể thao quốc tế lớn nhất, tổ chức bốn năm một lần.",
+    "examples": [
+     {
+      "en": "Tokyo hosted the Olympics in 2021.",
+      "vi": "Tokyo đăng cai Thế vận hội năm 2021."
+     },
+     {
+      "en": "Hoang Xuan Vinh won gold at the Olympics.",
+      "vi": "Hoàng Xuân Vinh giành huy chương vàng Olympic."
+     },
+     {
+      "en": "She dreams of going to the Olympics.",
+      "vi": "Cô ấy mơ được dự Thế vận hội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "Olympic"
+   },
+   {
+    "label": "Dạng đầy đủ",
+    "form": "the Olympic Games"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the Summer Olympics",
+    "vi": "Thế vận hội Mùa hè"
+   },
+   {
+    "en": "the Winter Olympics",
+    "vi": "Thế vận hội Mùa đông"
+   },
+   {
+    "en": "Olympic gold",
+    "vi": "huy chương vàng Olympic"
+   },
+   {
+    "en": "Olympic champion",
+    "vi": "nhà vô địch Olympic"
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết hoa và dùng với “the”: the Olympics.",
+   "Làm tính từ dùng “Olympic” không có s: Olympic medal."
+  ],
+  "synonyms": [
+   "the Olympic Games"
+  ],
+  "related": [
+   "sea-games",
+   "medal",
+   "athlete",
+   "champion"
+  ]
+ },
+ "oasis": {
+  "ipa": {
+   "uk": "/əʊˈeɪsɪs/",
+   "us": "/oʊˈeɪsɪs/"
+  },
+  "syllables": "o·a·sis",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Ba âm tiết, nhấn âm giữa: o-A-sis; chữ “a” đọc /eɪ/ “ây”.",
+   "Hai chữ “s” đều đọc /s/, không đọc /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ốc đảo",
+    "definition": "Vùng đất có nước và cây xanh giữa sa mạc.",
+    "examples": [
+     {
+      "en": "The travellers rested at an oasis.",
+      "vi": "Đoàn lữ khách nghỉ chân ở một ốc đảo."
+     },
+     {
+      "en": "Palm trees grow around the oasis.",
+      "vi": "Cây cọ mọc quanh ốc đảo."
+     },
+     {
+      "en": "The camels reached the oasis before night.",
+      "vi": "Đàn lạc đà tới ốc đảo trước khi trời tối."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nơi yên bình, chốn nghỉ ngơi",
+    "definition": "Nơi dễ chịu, yên tĩnh giữa một khu vực ồn ào, khó chịu.",
+    "pattern": "an oasis of calm/peace",
+    "examples": [
+     {
+      "en": "This café is an oasis in the busy city.",
+      "vi": "Quán cà phê này là chốn yên bình giữa thành phố ồn ào."
+     },
+     {
+      "en": "The park is a green oasis in District 1.",
+      "vi": "Công viên là một ốc đảo xanh ở Quận 1."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oases",
+    "ipa": "/əʊˈeɪsiːz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "desert oasis",
+    "vi": "ốc đảo sa mạc",
+    "example": "They found a small desert oasis."
+   },
+   {
+    "en": "oasis of calm",
+    "vi": "chốn bình yên",
+    "example": "The temple is an oasis of calm."
+   },
+   {
+    "en": "green oasis",
+    "vi": "ốc đảo xanh",
+    "example": "The rooftop garden is a green oasis."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều bất quy tắc: one oasis, two oases.",
+   "Nghĩa bóng “chốn yên bình” rất hay gặp trong quảng cáo khách sạn, quán cà phê."
+  ],
+  "confusables": [
+   {
+    "word": "basis",
+    "note": "cơ sở; số nhiều bases, cũng đổi -is thành -es."
+   }
+  ],
+  "synonyms": [
+   "haven",
+   "refuge"
+  ],
+  "related": [
+   "desert",
+   "palm",
+   "camel",
+   "dune"
+  ]
+ },
+ "onboarding": {
+  "ipa": {
+   "uk": "/ˈɒnbɔːdɪŋ/",
+   "us": "/ˈɑːnbɔːrdɪŋ/"
+  },
+  "syllables": "on·board·ing",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: ON-board-ing; “board” đọc /bɔːd/, không đọc “bo-át”.",
+   "Âm cuối /ɪŋ/, không đọc thành “in”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hướng dẫn người dùng mới",
+    "definition": "Các màn hình, bước giới thiệu giúp người dùng mới làm quen với ứng dụng hay sản phẩm.",
+    "examples": [
+     {
+      "en": "The app's onboarding has only three screens.",
+      "vi": "Phần hướng dẫn người dùng mới của ứng dụng chỉ có ba màn hình."
+     },
+     {
+      "en": "Good onboarding helps users stay longer.",
+      "vi": "Hướng dẫn ban đầu tốt giúp người dùng ở lại lâu hơn."
+     },
+     {
+      "en": "Users can skip the onboarding.",
+      "vi": "Người dùng có thể bỏ qua phần hướng dẫn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hội nhập nhân viên mới",
+    "definition": "Quá trình công ty giới thiệu công việc, văn hóa và quy trình cho nhân viên mới.",
+    "examples": [
+     {
+      "en": "Onboarding for new staff takes two weeks.",
+      "vi": "Quá trình hội nhập cho nhân viên mới kéo dài hai tuần."
+     },
+     {
+      "en": "HR is in charge of onboarding.",
+      "vi": "Phòng nhân sự phụ trách việc hội nhập nhân viên mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "onboard"
+   },
+   {
+    "label": "Quá khứ (động từ)",
+    "form": "onboarded"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "onboarding process",
+    "vi": "quy trình hội nhập/hướng dẫn",
+    "example": "We simplified the onboarding process."
+   },
+   {
+    "en": "onboarding screen",
+    "vi": "màn hình hướng dẫn ban đầu",
+    "example": "The first onboarding screen explains the main feature."
+   },
+   {
+    "en": "employee onboarding",
+    "vi": "hội nhập nhân viên",
+    "example": "Employee onboarding starts on the first day."
+   },
+   {
+    "en": "skip onboarding",
+    "vi": "bỏ qua hướng dẫn",
+    "example": "Let users skip onboarding if they want."
+   }
+  ],
+  "usage_notes": [
+   "Thuật ngữ phổ biến trong công nghệ và nhân sự; các công ty Việt thường giữ nguyên “onboarding”.",
+   "Không đếm được: không nói “an onboarding”."
+  ],
+  "confusables": [
+   {
+    "word": "on board",
+    "note": "trên tàu, xe, máy bay; hoặc đồng ý tham gia."
+   }
+  ],
+  "synonyms": [
+   "induction",
+   "orientation"
+  ],
+  "related": [
+   "user flow",
+   "tutorial",
+   "sign up",
+   "new hire"
+  ]
+ },
+ "oslo": {
+  "ipa": {
+   "uk": "/ˈɒzləʊ/",
+   "us": "/ˈɑːzloʊ/"
+  },
+  "syllables": "Os·lo",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Chữ “s” đọc /z/: OZ-lo.",
+   "Nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Oslo (thủ đô Na Uy)",
+    "definition": "Thủ đô và thành phố lớn nhất của Na Uy, nằm ở đầu một vịnh hẹp (fjord).",
+    "examples": [
+     {
+      "en": "Oslo is the capital of Norway.",
+      "vi": "Oslo là thủ đô của Na Uy."
+     },
+     {
+      "en": "The Nobel Peace Prize is given in Oslo.",
+      "vi": "Giải Nobel Hòa bình được trao ở Oslo."
+     },
+     {
+      "en": "Oslo sits at the end of a long fjord.",
+      "vi": "Oslo nằm ở cuối một vịnh hẹp dài."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Oslo",
+    "vi": "ở Oslo",
+    "example": "The ceremony takes place in Oslo every December."
+   }
+  ],
+  "usage_notes": [
+   "Các giải Nobel khác được trao ở Stockholm; chỉ giải Hòa bình được trao ở Oslo."
+  ],
+  "related": [
+   "Norway",
+   "Norwegian",
+   "fjord",
+   "capital",
+   "Scandinavia"
+  ]
+ },
+ "ottawa": {
+  "ipa": {
+   "uk": "/ˈɒtəwə/",
+   "us": "/ˈɑːtəwə/"
+  },
+  "syllables": "Ot·ta·wa",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: OT-ta-wa; hai âm sau đọc nhẹ /təwə/.",
+   "Giọng Mỹ và Canada thường đọc “t” giữa thành âm gần như /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ottawa (thủ đô Canada)",
+    "definition": "Thủ đô của Canada, nằm ở tỉnh Ontario bên sông Ottawa.",
+    "examples": [
+     {
+      "en": "Ottawa is the capital of Canada.",
+      "vi": "Ottawa là thủ đô của Canada."
+     },
+     {
+      "en": "Many people think Toronto is the capital, but it is Ottawa.",
+      "vi": "Nhiều người tưởng Toronto là thủ đô, nhưng thực ra là Ottawa."
+     },
+     {
+      "en": "In winter, people skate on a frozen canal in Ottawa.",
+      "vi": "Mùa đông, người dân trượt băng trên con kênh đóng băng ở Ottawa."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Ottawa",
+    "vi": "ở Ottawa",
+    "example": "Canada's parliament meets in Ottawa."
+   }
+  ],
+  "usage_notes": [
+   "Người dân Ottawa nói cả tiếng Anh và tiếng Pháp."
+  ],
+  "confusables": [
+   {
+    "word": "Toronto",
+    "note": "thành phố lớn nhất Canada, không phải thủ đô."
+   }
+  ],
+  "related": [
+   "Canada",
+   "Canadian",
+   "Toronto",
+   "capital"
+  ]
+ },
+ "ouagadougou": {
+  "ipa": {
+   "uk": "/ˌwɑːɡəˈduːɡuː/",
+   "us": "/ˌwɑːɡəˈduːɡuː/"
+  },
+  "syllables": "Oua·ga·dou·gou",
+  "level": "C2",
+  "pronunciation_tips": [
+   "“Ou” đọc /w/ theo tiếng Pháp: wa-ga-DU-gu.",
+   "Người dân thường gọi tắt là “Ouaga”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ouagadougou (thủ đô Burkina Faso)",
+    "definition": "Thủ đô và thành phố lớn nhất của Burkina Faso, nổi tiếng với liên hoan phim châu Phi FESPACO.",
+    "examples": [
+     {
+      "en": "Ouagadougou is the capital of Burkina Faso.",
+      "vi": "Ouagadougou là thủ đô của Burkina Faso."
+     },
+     {
+      "en": "A big African film festival takes place in Ouagadougou.",
+      "vi": "Một liên hoan phim châu Phi lớn diễn ra ở Ouagadougou."
+     },
+     {
+      "en": "Many people ride motorbikes in Ouagadougou.",
+      "vi": "Nhiều người đi xe máy ở Ouagadougou."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "Burkina Faso",
+   "capital",
+   "Africa"
+  ]
+ },
+ "output-tax": {
+  "ipa": {
+   "uk": "/ˈaʊtpʊt tæks/",
+   "us": "/ˈaʊtpʊt tæks/"
+  },
+  "syllables": "out·put tax",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“output” nhấn âm đầu: OUT-put; “ou” đọc /aʊ/.",
+   "Âm /t/ ở “out” thường nuốt nhẹ trước /p/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuế GTGT đầu ra",
+    "definition": "Thuế giá trị gia tăng doanh nghiệp tính thêm vào giá khi bán hàng hóa, dịch vụ cho khách.",
+    "examples": [
+     {
+      "en": "Output tax is shown on every sales invoice.",
+      "vi": "Thuế đầu ra được ghi trên mỗi hóa đơn bán hàng."
+     },
+     {
+      "en": "Our output tax rose because sales increased.",
+      "vi": "Thuế đầu ra tăng vì doanh số tăng."
+     },
+     {
+      "en": "Subtract input tax from output tax to find the VAT payable.",
+      "vi": "Lấy thuế đầu ra trừ thuế đầu vào để ra thuế GTGT phải nộp."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "output VAT",
+    "vi": "thuế GTGT đầu ra"
+   },
+   {
+    "en": "declare output tax",
+    "vi": "kê khai thuế đầu ra"
+   }
+  ],
+  "usage_notes": [
+   "Nếu thuế đầu vào lớn hơn thuế đầu ra, phần chênh lệch được chuyển sang kỳ sau hoặc đề nghị hoàn thuế.",
+   "Trong tài liệu thường viết “output VAT”."
+  ],
+  "antonyms": [
+   "input tax"
+  ],
+  "related": [
+   "input tax",
+   "VAT",
+   "sales invoice",
+   "tax payable"
+  ]
+ },
+ "opening-balance": {
+  "ipa": {
+   "uk": "/ˌəʊpənɪŋ ˈbæləns/",
+   "us": "/ˌoʊpənɪŋ ˈbæləns/"
+  },
+  "syllables": "o·pen·ing bal·ance",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“opening” ba âm tiết: OH-pə-ning.",
+   "“balance” nhấn âm đầu: BAL-əns, không đọc “ba-lăng”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số dư đầu kỳ",
+    "definition": "Số tiền hoặc giá trị có trong tài khoản vào đầu một kỳ kế toán hay kỳ sao kê.",
+    "examples": [
+     {
+      "en": "The opening balance for January was ten million dong.",
+      "vi": "Số dư đầu kỳ tháng Một là mười triệu đồng."
+     },
+     {
+      "en": "Check that the opening balance matches last month's closing balance.",
+      "vi": "Kiểm tra số dư đầu kỳ khớp với số dư cuối kỳ tháng trước."
+     },
+     {
+      "en": "My bank statement shows the opening balance at the top.",
+      "vi": "Sao kê ngân hàng ghi số dư đầu kỳ ở trên cùng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "opening balances"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "enter the opening balance",
+    "vi": "nhập số dư đầu kỳ"
+   },
+   {
+    "en": "opening balance sheet",
+    "vi": "bảng cân đối đầu kỳ"
+   }
+  ],
+  "usage_notes": [
+   "Số dư đầu kỳ này luôn bằng số dư cuối kỳ trước (closing balance)."
+  ],
+  "antonyms": [
+   "closing balance"
+  ],
+  "related": [
+   "closing balance",
+   "balance",
+   "bank statement",
+   "accounting period"
+  ]
+ },
+ "operating-expenses": {
+  "ipa": {
+   "uk": "/ˈɒpəreɪtɪŋ ɪkˌspensɪz/",
+   "us": "/ˈɑːpəreɪtɪŋ ɪkˌspensɪz/"
+  },
+  "syllables": "op·er·at·ing ex·pens·es",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“operating” nhấn âm đầu: OP-ə-ray-ting.",
+   "“expenses” đọc ik-SPEN-siz, đuôi /ɪz/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chi phí hoạt động",
+    "definition": "Chi phí thường xuyên để vận hành doanh nghiệp, như tiền thuê, lương, điện nước, marketing.",
+    "examples": [
+     {
+      "en": "Rent and wages are our biggest operating expenses.",
+      "vi": "Tiền thuê và lương là chi phí hoạt động lớn nhất của chúng tôi."
+     },
+     {
+      "en": "The café cut operating expenses by using less electricity.",
+      "vi": "Quán cà phê giảm chi phí hoạt động bằng cách dùng ít điện hơn."
+     },
+     {
+      "en": "Operating expenses rose faster than sales.",
+      "vi": "Chi phí hoạt động tăng nhanh hơn doanh số."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "reduce operating expenses",
+    "vi": "giảm chi phí hoạt động"
+   },
+   {
+    "en": "operating expenses (OPEX)",
+    "vi": "chi phí hoạt động (OPEX)"
+   },
+   {
+    "en": "capital expenditure (CAPEX)",
+    "vi": "chi phí đầu tư (CAPEX)"
+   }
+  ],
+  "usage_notes": [
+   "Hay viết tắt OPEX, đối lập với CAPEX (chi tiêu đầu tư cho tài sản dài hạn).",
+   "Thường gồm chi phí bán hàng và chi phí quản lý doanh nghiệp."
+  ],
+  "synonyms": [
+   "operating costs",
+   "OPEX"
+  ],
+  "related": [
+   "selling expenses",
+   "administrative expenses",
+   "overhead",
+   "expense"
+  ]
  }
 }

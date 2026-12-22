@@ -171,5 +171,786 @@
    "stripe",
    "safari"
   ]
+ },
+ "zoo": {
+  "ipa": {
+   "uk": "/zuː/",
+   "us": "/zuː/"
+  },
+  "syllables": "zoo",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /zuː/: ZUU, âm /z/ rung dây thanh, không đọc “du” hay “giu”.",
+   "Âm /uː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sở thú, vườn thú",
+    "definition": "Nơi nuôi nhiều loài động vật để mọi người đến xem.",
+    "pattern": "go to the zoo · at the zoo",
+    "examples": [
+     {
+      "en": "We saw elephants at the zoo.",
+      "vi": "Chúng tôi xem voi ở sở thú."
+     },
+     {
+      "en": "Saigon Zoo is one of the oldest zoos in the world.",
+      "vi": "Thảo Cầm Viên là một trong những sở thú lâu đời nhất thế giới."
+     },
+     {
+      "en": "The kids love going to the zoo.",
+      "vi": "Bọn trẻ rất thích đi sở thú."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nơi hỗn loạn",
+    "definition": "Nơi đông đúc, ồn ào, lộn xộn (văn nói).",
+    "examples": [
+     {
+      "en": "The market was a zoo before Tet.",
+      "vi": "Chợ đông như hội trước Tết."
+     },
+     {
+      "en": "This office is a zoo today.",
+      "vi": "Văn phòng hôm nay loạn cả lên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zoos"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to the zoo",
+    "vi": "đi sở thú"
+   },
+   {
+    "en": "zoo animals",
+    "vi": "động vật sở thú"
+   },
+   {
+    "en": "petting zoo",
+    "vi": "khu thú cưng cho trẻ vuốt ve"
+   },
+   {
+    "en": "zoo keeper",
+    "vi": "người chăm sóc thú"
+   }
+  ],
+  "usage_notes": [
+   "“Zoo” là viết tắt của “zoological garden”.",
+   "Dùng “at the zoo”, không nói “in zoo”."
+  ],
+  "confusables": [
+   {
+    "word": "safari park",
+    "note": "công viên thú hoang dã (thả tự nhiên)."
+   }
+  ],
+  "related": [
+   "animal",
+   "safari",
+   "cage",
+   "park"
+  ]
+ },
+ "zombie": {
+  "ipa": {
+   "uk": "/ˈzɒmbi/",
+   "us": "/ˈzɑːmbi/"
+  },
+  "syllables": "zom·bie",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm /z/ đầu rung, không đọc thành /d/ \"dôm-bi\".",
+   "Nhấn âm đầu \"ZOM\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xác sống",
+    "definition": "Người chết sống lại, đi lại vô thức trong phim kinh dị.",
+    "examples": [
+     {
+      "en": "My brother loves zombie movies.",
+      "vi": "Em trai tôi rất mê phim xác sống."
+     },
+     {
+      "en": "The zombies walked slowly towards the house.",
+      "vi": "Đám xác sống chậm chạp đi về phía ngôi nhà."
+     },
+     {
+      "en": "He dressed up as a zombie for Halloween.",
+      "vi": "Anh ấy hóa trang thành xác sống dịp Halloween."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người mệt mỏi, đờ đẫn",
+    "definition": "Người làm việc như cái máy vì quá mệt hay thiếu ngủ (thân mật).",
+    "examples": [
+     {
+      "en": "I was a zombie after studying all night.",
+      "vi": "Thức cả đêm học bài xong tôi như cái xác không hồn."
+     },
+     {
+      "en": "Without coffee, I'm a zombie in the morning.",
+      "vi": "Không có cà phê, buổi sáng tôi đờ đẫn như xác sống."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zombies"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "zombie movie",
+    "vi": "phim xác sống",
+    "example": "Train to Busan is a Korean zombie movie."
+   },
+   {
+    "en": "zombie apocalypse",
+    "vi": "thảm họa xác sống",
+    "example": "The game is set during a zombie apocalypse."
+   },
+   {
+    "en": "feel like a zombie",
+    "vi": "thấy đờ đẫn, mệt rã rời",
+    "example": "I feel like a zombie today."
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều là \"zombies\".",
+   "Nghĩa bóng \"người đờ đẫn\" rất hay gặp trong văn nói."
+  ],
+  "related": [
+   "vampire",
+   "ghost",
+   "monster",
+   "Halloween"
+  ]
+ },
+ "zookeeper": {
+  "ipa": {
+   "uk": "/ˈzuːkiːpə/",
+   "us": "/ˈzuːkiːpər/"
+  },
+  "syllables": "zoo·keep·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“zoo” bắt đầu bằng /z/ rung, không đọc “xu”. Nhấn âm đầu: ZU-ki-pơ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người chăm sóc thú, nhân viên sở thú",
+    "definition": "Người cho ăn, chăm sóc và dọn chuồng cho động vật trong vườn thú.",
+    "examples": [
+     {
+      "en": "The zookeeper feeds the elephants every morning.",
+      "vi": "Nhân viên sở thú cho voi ăn mỗi sáng."
+     },
+     {
+      "en": "The zookeeper told us about the tigers.",
+      "vi": "Người chăm sóc thú kể cho chúng tôi về những con hổ."
+     },
+     {
+      "en": "He works as a zookeeper at Thu Le Zoo.",
+      "vi": "Anh ấy làm nhân viên chăm sóc thú ở vườn thú Thủ Lệ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zookeepers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "work as a zookeeper",
+    "vi": "làm nhân viên sở thú"
+   }
+  ],
+  "usage_notes": [
+   "Có thể viết liền “zookeeper” hoặc rời “zoo keeper”."
+  ],
+  "related": [
+   "zoo",
+   "animal",
+   "vet",
+   "cage"
+  ]
+ },
+ "zebra-crossing": {
+  "ipa": {
+   "uk": "/ˌzebrə ˈkrɒsɪŋ/",
+   "us": "/ˌziːbrə ˈkrɔːsɪŋ/"
+  },
+  "syllables": "ze·bra cross·ing",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“zebra”: giọng Anh /ˈzebrə/, giọng Mỹ /ˈziːbrə/; âm /z/ đầu phải rung.",
+   "“crossing” nhấn âm đầu: CROSS-ing."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vạch sang đường (vạch kẻ ngựa vằn)",
+    "definition": "Chỗ có sọc trắng trên đường để người đi bộ qua đường.",
+    "examples": [
+     {
+      "en": "Cross the road at the zebra crossing.",
+      "vi": "Hãy qua đường ở vạch kẻ ngựa vằn."
+     },
+     {
+      "en": "Cars should stop at a zebra crossing.",
+      "vi": "Ô tô phải dừng ở vạch sang đường."
+     },
+     {
+      "en": "The school is next to a zebra crossing.",
+      "vi": "Trường học ở cạnh vạch sang đường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zebra crossings"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "use the zebra crossing",
+    "vi": "đi qua vạch sang đường"
+   },
+   {
+    "en": "pedestrian crossing",
+    "vi": "lối qua đường cho người đi bộ"
+   },
+   {
+    "en": "stop at the crossing",
+    "vi": "dừng ở lối qua đường"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh – Mỹ: crosswalk.",
+   "Tên gọi đến từ các sọc trắng đen giống con ngựa vằn (zebra)."
+  ],
+  "synonyms": [
+   "crosswalk",
+   "pedestrian crossing"
+  ],
+  "related": [
+   "cross the road",
+   "pedestrian",
+   "traffic lights"
+  ]
+ },
+ "zip": {
+  "ipa": {
+   "uk": "/zɪp/",
+   "us": "/zɪp/"
+  },
+  "syllables": "zip",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm đầu /z/ rung dây thanh, khác /s/; đừng đọc “dip”.",
+   "Âm /p/ cuối bật nhẹ, không thêm “ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khóa kéo",
+    "definition": "Dải răng kim loại hoặc nhựa để đóng mở áo, túi bằng cách kéo.",
+    "examples": [
+     {
+      "en": "The zip on my jacket is broken.",
+      "vi": "Khóa kéo áo khoác của tôi bị hỏng."
+     },
+     {
+      "en": "Your bag's zip is open.",
+      "vi": "Khóa túi của bạn đang mở kìa."
+     },
+     {
+      "en": "This dress has a zip at the back.",
+      "vi": "Chiếc váy này có khóa kéo ở sau lưng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "kéo khóa, đóng khóa kéo",
+    "definition": "Đóng hoặc mở thứ gì bằng khóa kéo.",
+    "pattern": "zip (up) + N",
+    "examples": [
+     {
+      "en": "Zip up your coat before we go out.",
+      "vi": "Kéo khóa áo lên trước khi ra ngoài."
+     },
+     {
+      "en": "She zipped her suitcase and left.",
+      "vi": "Cô ấy kéo khóa vali rồi đi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nén tệp",
+    "definition": "Nén một hoặc nhiều tệp máy tính thành một tệp nhỏ hơn.",
+    "examples": [
+     {
+      "en": "Please zip the photos before you email them.",
+      "vi": "Hãy nén ảnh lại trước khi gửi email."
+     },
+     {
+      "en": "I zipped the folder to save space.",
+      "vi": "Tôi nén thư mục để tiết kiệm dung lượng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zips"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "zipped"
+   },
+   {
+    "label": "V-ing",
+    "form": "zipping"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "zip up",
+    "vi": "kéo khóa lên",
+    "example": "Zip up your jacket."
+   },
+   {
+    "en": "undo a zip",
+    "vi": "mở khóa kéo"
+   },
+   {
+    "en": "zip file",
+    "vi": "tệp nén"
+   },
+   {
+    "en": "broken zip",
+    "vi": "khóa kéo hỏng"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh – Anh: zip; tiếng Anh – Mỹ: zipper.",
+   "Động từ gấp đôi phụ âm: zipped, zipping. Mở khóa là “unzip”."
+  ],
+  "confusables": [
+   {
+    "word": "zipper",
+    "note": "cách nói Mỹ của zip."
+   },
+   {
+    "word": "zip code",
+    "note": "mã bưu chính ở Mỹ."
+   }
+  ],
+  "synonyms": [
+   "zipper",
+   "fastener"
+  ],
+  "antonyms": [
+   "unzip"
+  ],
+  "related": [
+   "button",
+   "jacket",
+   "bag",
+   "compress"
+  ]
+ },
+ "zambia": {
+  "ipa": {
+   "uk": "/ˈzæmbiə/",
+   "us": "/ˈzæmbiə/"
+  },
+  "syllables": "Zam·bi·a",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: ZAM-bi-a; “z” là /z/ rung.",
+   "“a” đầu là /æ/ bẹt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Zambia",
+    "definition": "Quốc gia không giáp biển ở miền nam châu Phi, có thác Victoria, thủ đô là Lusaka.",
+    "examples": [
+     {
+      "en": "Zambia shares Victoria Falls with Zimbabwe.",
+      "vi": "Zambia chung thác Victoria với Zimbabwe."
+     },
+     {
+      "en": "Lusaka is the capital of Zambia.",
+      "vi": "Lusaka là thủ đô của Zambia."
+     },
+     {
+      "en": "Zambia is a major copper producer.",
+      "vi": "Zambia là nước sản xuất đồng lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Zambian",
+    "ipa": "/ˈzæmbiən/"
+   }
+  ],
+  "usage_notes": [
+   "Đừng nhầm với Gambia ở Tây Phi."
+  ],
+  "confusables": [
+   {
+    "word": "Gambia",
+    "note": "một nước nhỏ ở Tây Phi."
+   }
+  ],
+  "related": [
+   "Lusaka",
+   "Zimbabwe",
+   "Victoria Falls",
+   "Malawi"
+  ]
+ },
+ "zimbabwe": {
+  "ipa": {
+   "uk": "/zɪmˈbɑːbweɪ/",
+   "us": "/zɪmˈbɑːbweɪ/"
+  },
+  "syllables": "Zim·ba·bwe",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: zim-BAH-bway; “bwe” đọc /bweɪ/ (buây).",
+   "Đọc đủ ba âm tiết, “e” cuối không câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Zimbabwe",
+    "definition": "Quốc gia không giáp biển ở miền nam châu Phi, thủ đô là Harare.",
+    "examples": [
+     {
+      "en": "Victoria Falls is on the border of Zimbabwe and Zambia.",
+      "vi": "Thác Victoria nằm trên biên giới Zimbabwe và Zambia."
+     },
+     {
+      "en": "Harare is the capital of Zimbabwe.",
+      "vi": "Harare là thủ đô của Zimbabwe."
+     },
+     {
+      "en": "Zimbabwe is named after an ancient stone city.",
+      "vi": "Zimbabwe được đặt tên theo một thành phố đá cổ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Zimbabwean",
+    "ipa": "/zɪmˈbɑːbwiən/"
+   }
+  ],
+  "usage_notes": [
+   "Tên cũ là Rhodesia."
+  ],
+  "related": [
+   "Harare",
+   "Zambia",
+   "South Africa",
+   "Victoria Falls"
+  ]
+ },
+ "zucchini": {
+  "ipa": {
+   "uk": "/zuˈkiːni/",
+   "us": "/zuˈkiːni/"
+  },
+  "syllables": "zuc·chi·ni",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: zu-KEE-ni; “cch” đọc /k/, không đọc “chi”.",
+   "Âm đầu /z/ rung, không đọc “du”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bí ngòi",
+    "definition": "Quả dài, vỏ xanh bóng, ruột trắng, thuộc họ bí.",
+    "examples": [
+     {
+      "en": "Stir-fried zucchini with shrimp is quick to make.",
+      "vi": "Bí ngòi xào tôm làm rất nhanh."
+     },
+     {
+      "en": "Da Lat farms grow green and yellow zucchini.",
+      "vi": "Các trang trại ở Đà Lạt trồng bí ngòi xanh và vàng."
+     },
+     {
+      "en": "Slice the zucchini thinly.",
+      "vi": "Thái bí ngòi thật mỏng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zucchini / zucchinis"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "grilled zucchini",
+    "vi": "bí ngòi nướng"
+   },
+   {
+    "en": "zucchini noodles",
+    "vi": "mì sợi bí ngòi"
+   },
+   {
+    "en": "stir-fried zucchini",
+    "vi": "bí ngòi xào"
+   }
+  ],
+  "usage_notes": [
+   "“Zucchini” là cách nói Mỹ, Úc; người Anh gọi là “courgette”.",
+   "Số nhiều có thể giữ nguyên “zucchini” hoặc thêm -s."
+  ],
+  "confusables": [
+   {
+    "word": "cucumber",
+    "note": "dưa chuột: trông hơi giống nhưng thường ăn sống."
+   }
+  ],
+  "synonyms": [
+   "courgette"
+  ],
+  "related": [
+   "squash",
+   "cucumber",
+   "eggplant",
+   "pumpkin"
+  ]
+ },
+ "zip-line": {
+  "ipa": {
+   "uk": "/ˈzɪp laɪn/",
+   "us": "/ˈzɪp laɪn/"
+  },
+  "syllables": "zip line",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn vào “zip”: /z/ rung, /ɪ/ ngắn, /p/ khép môi nhẹ.",
+   "“line” /laɪn/ có nguyên âm đôi /aɪ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đu dây trượt (zipline)",
+    "definition": "Sợi cáp căng từ cao xuống thấp; người treo vào ròng rọc và trượt theo.",
+    "examples": [
+     {
+      "en": "We rode a zip line over the river in Quang Binh.",
+      "vi": "Chúng tôi đu dây trượt qua sông ở Quảng Bình."
+     },
+     {
+      "en": "The zip line at the park is for kids over six.",
+      "vi": "Đu dây ở công viên dành cho trẻ trên sáu tuổi."
+     },
+     {
+      "en": "Hold on tight on the zip line!",
+      "vi": "Bám chặt khi đu dây nhé!"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đu dây trượt",
+    "definition": "Trượt theo dây cáp như vậy.",
+    "examples": [
+     {
+      "en": "We zip-lined across the valley.",
+      "vi": "Chúng tôi đu dây trượt qua thung lũng."
+     },
+     {
+      "en": "Have you ever zip-lined?",
+      "vi": "Bạn đã bao giờ đu zipline chưa?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zip lines"
+   },
+   {
+    "label": "Quá khứ (động từ)",
+    "form": "zip-lined"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ride a zip line",
+    "vi": "đi đu dây"
+   },
+   {
+    "en": "go on the zip line",
+    "vi": "chơi đu dây"
+   },
+   {
+    "en": "zip line tour",
+    "vi": "tour đu dây"
+   }
+  ],
+  "usage_notes": [
+   "Có nhiều cách viết: zip line, zip-line, zipline.",
+   "Người Anh còn gọi là “zip wire”."
+  ],
+  "synonyms": [
+   "zip wire",
+   "flying fox"
+  ],
+  "related": [
+   "rope ladder",
+   "playground",
+   "hold on tight"
+  ]
+ },
+ "zodiac-animal": {
+  "ipa": {
+   "uk": "/ˈzəʊdiæk ˌænɪml/",
+   "us": "/ˈzoʊdiæk ˌænɪml/"
+  },
+  "syllables": "zo·di·ac an·i·mal",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“zodiac” nhấn âm đầu: ZÂU-đi-ék, với âm /z/ rung.",
+   "“animal” Ê-ni-məl, nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con giáp",
+    "definition": "Một trong mười hai con vật tượng trưng cho các năm âm lịch.",
+    "examples": [
+     {
+      "en": "My zodiac animal is the dragon.",
+      "vi": "Tôi tuổi Thìn."
+     },
+     {
+      "en": "There are twelve zodiac animals.",
+      "vi": "Có mười hai con giáp."
+     },
+     {
+      "en": "Vietnam has the cat instead of the rabbit as a zodiac animal.",
+      "vi": "Việt Nam có con mèo thay cho con thỏ trong mười hai con giáp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zodiac animals"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Chinese zodiac",
+    "vi": "mười hai con giáp (âm lịch)"
+   },
+   {
+    "en": "the Year of the Horse",
+    "vi": "năm Ngọ"
+   },
+   {
+    "en": "zodiac sign",
+    "vi": "cung hoàng đạo; con giáp"
+   },
+   {
+    "en": "born in the Year of the Dog",
+    "vi": "sinh năm Tuất",
+    "example": "I was born in the Year of the Dog."
+   }
+  ],
+  "usage_notes": [
+   "Hỏi tuổi con giáp: “What's your zodiac animal?” hoặc “What year were you born in the Chinese zodiac?”.",
+   "“Zodiac sign” thường chỉ cung hoàng đạo phương Tây (Leo, Virgo…)."
+  ],
+  "related": [
+   "Tet",
+   "Lunar New Year",
+   "dragon",
+   "horoscope"
+  ]
+ },
+ "zagreb": {
+  "ipa": {
+   "uk": "/ˈzɑːɡrɛb/",
+   "us": "/ˈzɑːɡrɛb/"
+  },
+  "syllables": "Za·greb",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: ZA-greb.",
+   "Âm /b/ cuối cần khép môi, không bỏ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Zagreb (thủ đô Croatia)",
+    "definition": "Thủ đô và thành phố lớn nhất của Croatia.",
+    "examples": [
+     {
+      "en": "Zagreb is the capital of Croatia.",
+      "vi": "Zagreb là thủ đô của Croatia."
+     },
+     {
+      "en": "Zagreb has a lovely old upper town.",
+      "vi": "Zagreb có một khu phố cổ trên đồi rất đẹp."
+     },
+     {
+      "en": "Many tourists stop in Zagreb before going to the coast.",
+      "vi": "Nhiều du khách dừng chân ở Zagreb trước khi ra biển."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "Croatia",
+   "Croatian",
+   "capital",
+   "Balkans"
+  ]
  }
 }

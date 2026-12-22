@@ -366,5 +366,4479 @@
    "floor",
    "downstairs"
   ]
+ },
+ "umbrella": {
+  "ipa": {
+   "uk": "/ʌmˈbrelə/",
+   "us": "/ʌmˈbrelə/"
+  },
+  "syllables": "um·brel·la",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm âm tiết thứ hai: ăm-BRE-lơ.",
+   "Âm đầu /ʌ/ như “ă”, không đọc “um”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ô, dù",
+    "definition": "Vật có khung và mái vải để che mưa hoặc nắng.",
+    "pattern": "take/bring an umbrella",
+    "examples": [
+     {
+      "en": "Don't forget your umbrella, it's raining.",
+      "vi": "Đừng quên ô nhé, trời đang mưa."
+     },
+     {
+      "en": "Can I share your umbrella?",
+      "vi": "Cho mình che chung ô được không?"
+     },
+     {
+      "en": "She opened her umbrella against the sun.",
+      "vi": "Cô ấy mở ô che nắng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "(tổ chức, thuật ngữ) bao trùm",
+    "definition": "Cái bao gồm nhiều thứ nhỏ hơn bên trong.",
+    "pattern": "umbrella term/organisation",
+    "examples": [
+     {
+      "en": "Many small groups work under one umbrella organisation.",
+      "vi": "Nhiều nhóm nhỏ hoạt động dưới một tổ chức chung."
+     },
+     {
+      "en": "“Fruit” is an umbrella word for apples, oranges and more.",
+      "vi": "“Fruit” là từ bao trùm táo, cam và nhiều loại khác."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "umbrellas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "open/close an umbrella",
+    "vi": "mở/gập ô"
+   },
+   {
+    "en": "beach umbrella",
+    "vi": "ô che nắng bãi biển"
+   },
+   {
+    "en": "under an umbrella",
+    "vi": "dưới ô"
+   },
+   {
+    "en": "umbrella term",
+    "vi": "thuật ngữ bao quát"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “an umbrella” vì bắt đầu bằng nguyên âm.",
+   "Ô che mưa và dù che nắng đều là “umbrella”; ô nhỏ che nắng của phụ nữ còn gọi “parasol”."
+  ],
+  "confusables": [
+   {
+    "word": "raincoat",
+    "note": "áo mưa."
+   }
+  ],
+  "related": [
+   "rain",
+   "raincoat",
+   "parasol",
+   "weather"
+  ]
+ },
+ "university": {
+  "ipa": {
+   "uk": "/ˌjuːnɪˈvɜːsəti/",
+   "us": "/ˌjuːnɪˈvɜːrsəti/"
+  },
+  "syllables": "u·ni·ver·si·ty",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở âm tiết thứ ba: diu-ni-VƠ-xơ-ti.",
+   "Âm đầu là /juː/ (diu), nên dùng “a university”, không phải “an”.",
+   "Giọng Mỹ “t” cuối nghe gần /d/: VƠR-sơ-đi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trường đại học",
+    "definition": "Cơ sở giáo dục bậc cao, cấp bằng cử nhân, thạc sĩ, tiến sĩ.",
+    "pattern": "go to university · at university",
+    "examples": [
+     {
+      "en": "My sister studies at Hanoi University.",
+      "vi": "Chị tôi học Đại học Hà Nội."
+     },
+     {
+      "en": "He wants to go to university abroad.",
+      "vi": "Anh ấy muốn đi du học đại học ở nước ngoài."
+     },
+     {
+      "en": "She graduated from university last year.",
+      "vi": "Cô ấy tốt nghiệp đại học năm ngoái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "universities"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "uni (Anh, thân mật)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to university",
+    "vi": "học đại học"
+   },
+   {
+    "en": "university student",
+    "vi": "sinh viên đại học"
+   },
+   {
+    "en": "university entrance exam",
+    "vi": "kỳ thi đại học"
+   },
+   {
+    "en": "graduate from university",
+    "vi": "tốt nghiệp đại học"
+   },
+   {
+    "en": "state/private university",
+    "vi": "đại học công lập/tư thục"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “a university” vì âm đầu là /j/.",
+   "Anh nói “go to university” (không có “the”); Mỹ thường nói “go to college”."
+  ],
+  "confusables": [
+   {
+    "word": "college",
+    "note": "cao đẳng; ở Mỹ cũng chỉ đại học."
+   },
+   {
+    "word": "universe",
+    "note": "vũ trụ."
+   }
+  ],
+  "synonyms": [
+   "college"
+  ],
+  "related": [
+   "college",
+   "student",
+   "degree",
+   "campus"
+  ]
+ },
+ "ukulele": {
+  "ipa": {
+   "uk": "/ˌjuːkəˈleɪli/",
+   "us": "/ˌjuːkəˈleɪli/"
+  },
+  "syllables": "u·ku·le·le",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Bắt đầu bằng /j/: YOO-kə-LAY-lee; nhấn âm thứ ba.",
+   "Không đọc “u-cu-lê-lê”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đàn ukulele",
+    "definition": "Đàn bốn dây nhỏ giống ghi-ta, gốc từ Hawaii.",
+    "examples": [
+     {
+      "en": "A ukulele is easy for beginners.",
+      "vi": "Ukulele dễ chơi cho người mới."
+     },
+     {
+      "en": "She sang and played the ukulele.",
+      "vi": "Cô ấy vừa hát vừa đàn ukulele."
+     },
+     {
+      "en": "I bought a ukulele in Hoi An.",
+      "vi": "Tôi mua cây ukulele ở Hội An."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ukuleles"
+   },
+   {
+    "label": "Dạng ngắn",
+    "form": "uke"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play the ukulele",
+    "vi": "chơi ukulele"
+   },
+   {
+    "en": "ukulele chords",
+    "vi": "hợp âm ukulele"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “a ukulele” (không phải “an”) vì âm đầu là /j/.",
+   "Cũng viết “ukelele” nhưng ít gặp."
+  ],
+  "confusables": [
+   {
+    "word": "guitar",
+    "note": "ghi-ta, lớn hơn, có sáu dây."
+   }
+  ],
+  "related": [
+   "guitar",
+   "banjo",
+   "string",
+   "instrument"
+  ]
+ },
+ "upset": {
+  "ipa": {
+   "uk": "/ʌpˈset/",
+   "us": "/ʌpˈset/"
+  },
+  "syllables": "up·set",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Tính từ và động từ nhấn âm thứ hai: up-SET. Danh từ (trận thua bất ngờ) nhấn âm đầu: UP-set.",
+   "Âm /t/ cuối dứt khoát."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "buồn bực, phiền lòng",
+    "definition": "Không vui, lo lắng hoặc buồn vì chuyện gì xảy ra.",
+    "pattern": "upset about/by sth · upset with sb",
+    "examples": [
+     {
+      "en": "She was upset because nobody remembered her birthday.",
+      "vi": "Cô ấy buồn vì không ai nhớ sinh nhật mình."
+     },
+     {
+      "en": "Don't get upset about small things.",
+      "vi": "Đừng buồn bực vì chuyện nhỏ."
+     },
+     {
+      "en": "He's still upset about the argument.",
+      "vi": "Anh ấy vẫn còn phiền lòng vì trận cãi nhau."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm buồn lòng, làm phiền lòng",
+    "definition": "Khiến ai đó buồn hoặc lo lắng.",
+    "examples": [
+     {
+      "en": "I didn't mean to upset you.",
+      "vi": "Mình không cố ý làm bạn buồn."
+     },
+     {
+      "en": "The news upset my grandmother.",
+      "vi": "Tin đó làm bà tôi buồn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "khó chịu (bụng)",
+    "definition": "Bụng bị khó chịu, rối loạn tiêu hóa.",
+    "examples": [
+     {
+      "en": "I have an upset stomach.",
+      "vi": "Tôi bị đau bụng, khó tiêu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kết quả bất ngờ (thể thao)",
+    "definition": "Đội yếu thắng đội mạnh.",
+    "examples": [
+     {
+      "en": "Vietnam's win was a big upset.",
+      "vi": "Chiến thắng của Việt Nam là một bất ngờ lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "upset"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "upset"
+   },
+   {
+    "label": "V-ing",
+    "form": "upsetting"
+   },
+   {
+    "label": "Tính từ (gây buồn)",
+    "form": "upsetting"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get upset",
+    "vi": "buồn bực",
+    "example": "She gets upset when people shout."
+   },
+   {
+    "en": "upset stomach",
+    "vi": "đau bụng, khó tiêu",
+    "example": "Spicy food gives me an upset stomach."
+   },
+   {
+    "en": "deeply upset",
+    "vi": "rất buồn",
+    "example": "He was deeply upset by the news."
+   },
+   {
+    "en": "upset the plan",
+    "vi": "làm hỏng kế hoạch",
+    "example": "The rain upset our plans."
+   }
+  ],
+  "usage_notes": [
+   "“Upset” vừa là tính từ vừa là động từ bất quy tắc: upset – upset – upset.",
+   "“Upset” nhẹ hơn “angry”, thường lẫn buồn và bực."
+  ],
+  "confusables": [
+   {
+    "word": "sad",
+    "note": "buồn (nói chung)."
+   },
+   {
+    "word": "angry",
+    "note": "tức giận, mạnh hơn upset."
+   }
+  ],
+  "synonyms": [
+   "sad",
+   "hurt",
+   "annoyed",
+   "worried"
+  ],
+  "antonyms": [
+   "happy",
+   "calm"
+  ],
+  "related": [
+   "sad",
+   "angry",
+   "worried"
+  ]
+ },
+ "unauthorised-access": {
+  "ipa": {
+   "uk": "/ʌnˈɔːθəraɪzd ˈækses/",
+   "us": "/ʌnˈɔːθəraɪzd ˈækses/"
+  },
+  "syllables": "un·au·thor·ised ac·cess",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“unauthorised” nhấn âm thứ hai: un-AU-thor-ised; “th” là /θ/, đặt lưỡi giữa răng.",
+   "Đuôi “-ised” đọc /aɪzd/, âm /d/ cuối nối nhẹ sang “access”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "truy cập trái phép",
+    "definition": "Việc vào hệ thống, tài khoản hay khu vực khi không được cho phép.",
+    "pattern": "unauthorised access to + N",
+    "examples": [
+     {
+      "en": "The system blocked unauthorised access to customer files.",
+      "vi": "Hệ thống đã chặn truy cập trái phép vào tệp khách hàng."
+     },
+     {
+      "en": "Unauthorised access to someone's account is a crime.",
+      "vi": "Truy cập trái phép tài khoản người khác là phạm tội."
+     },
+     {
+      "en": "Two-factor login helps prevent unauthorised access.",
+      "vi": "Đăng nhập hai lớp giúp ngăn truy cập trái phép."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "gain unauthorised access",
+    "vi": "truy cập trái phép được",
+    "example": "The hacker gained unauthorised access to the database."
+   },
+   {
+    "en": "prevent unauthorised access",
+    "vi": "ngăn chặn truy cập trái phép"
+   },
+   {
+    "en": "unauthorised use",
+    "vi": "sử dụng trái phép"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh viết “unauthorised”, Anh – Mỹ viết “unauthorized”.",
+   "Đi với “to”: unauthorised access to the network."
+  ],
+  "synonyms": [
+   "illegal access"
+  ],
+  "antonyms": [
+   "authorised access"
+  ],
+  "related": [
+   "access control",
+   "hacker",
+   "data breach",
+   "get hacked"
+  ]
+ },
+ "unknown-sender": {
+  "ipa": {
+   "uk": "/ˌʌnˈnəʊn ˈsendə(r)/",
+   "us": "/ˌʌnˈnoʊn ˈsendər/"
+  },
+  "syllables": "un·known send·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“unknown”: chữ “k” câm, đọc /ʌnˈnəʊn/ như “ăn-nâun”, nhấn âm thứ hai.",
+   "“sender” nhấn âm đầu: SEN-der."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người gửi lạ",
+    "definition": "Người gửi email, tin nhắn hoặc bưu kiện mà bạn không biết là ai.",
+    "examples": [
+     {
+      "en": "Don't open attachments from an unknown sender.",
+      "vi": "Đừng mở tệp đính kèm từ người gửi lạ."
+     },
+     {
+      "en": "I got a strange message from an unknown sender.",
+      "vi": "Tôi nhận được tin nhắn lạ từ người gửi không quen."
+     },
+     {
+      "en": "Unknown senders often promise prizes or jobs.",
+      "vi": "Người gửi lạ thường hứa hẹn giải thưởng hoặc việc làm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "unknown senders"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "message from an unknown sender",
+    "vi": "tin nhắn từ người gửi lạ"
+   },
+   {
+    "en": "block a sender",
+    "vi": "chặn người gửi",
+    "example": "You can block the sender in Zalo."
+   },
+   {
+    "en": "unknown number",
+    "vi": "số lạ",
+    "example": "I never answer calls from unknown numbers."
+   }
+  ],
+  "usage_notes": [
+   "Đi với “from”: an email from an unknown sender.",
+   "“Unknown number” là số điện thoại lạ, dùng nhiều hơn khi nói về cuộc gọi."
+  ],
+  "synonyms": [
+   "stranger"
+  ],
+  "antonyms": [
+   "known contact"
+  ],
+  "related": [
+   "spam",
+   "suspicious link",
+   "phishing",
+   "blacklist"
+  ]
+ },
+ "unit-price": {
+  "ipa": {
+   "uk": "/ˈjuːnɪt praɪs/",
+   "us": "/ˈjuːnɪt praɪs/"
+  },
+  "syllables": "u·nit price",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“unit” đọc /ˈjuːnɪt/ như “du-nit”, bắt đầu bằng âm /j/.",
+   "“price” kết thúc bằng /s/, không đọc “prai”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đơn giá",
+    "definition": "Giá của một đơn vị sản phẩm (một chiếc, một kg, một hộp…).",
+    "examples": [
+     {
+      "en": "The unit price drops if you buy more than 50.",
+      "vi": "Đơn giá giảm nếu bạn mua trên 50 chiếc."
+     },
+     {
+      "en": "Please write the unit price next to each item.",
+      "vi": "Vui lòng ghi đơn giá bên cạnh từng mặt hàng."
+     },
+     {
+      "en": "Compare unit prices to see which pack is cheaper.",
+      "vi": "So sánh đơn giá để biết gói nào rẻ hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "unit prices"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "unit price per kg",
+    "vi": "đơn giá mỗi kg"
+   },
+   {
+    "en": "total price",
+    "vi": "thành tiền, tổng giá"
+   },
+   {
+    "en": "quantity",
+    "vi": "số lượng"
+   }
+  ],
+  "usage_notes": [
+   "Trên hóa đơn, cột “Unit price” là đơn giá, “Amount” hoặc “Total” là thành tiền.",
+   "Dùng “a” trước “unit” vì âm đầu là /j/: a unit, không phải “an unit”."
+  ],
+  "synonyms": [
+   "price per unit"
+  ],
+  "related": [
+   "price list",
+   "bulk order",
+   "invoice",
+   "quotation"
+  ]
+ },
+ "upgrade": {
+  "ipa": {
+   "uk": "/ˌʌpˈɡreɪd/",
+   "us": "/ˌʌpˈɡreɪd/"
+  },
+  "syllables": "up·grade",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Động từ nhấn âm hai: up-GRADE; danh từ nhấn âm đầu: UP-grade.",
+   "“grade” đọc /ɡreɪd/, cụm /ɡr/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nâng cấp",
+    "definition": "Thay hoặc cải tiến để có phiên bản tốt hơn, mới hơn.",
+    "pattern": "upgrade (from + N) to + N",
+    "examples": [
+     {
+      "en": "I upgraded my phone to the latest model.",
+      "vi": "Tôi đã nâng cấp điện thoại lên đời mới nhất."
+     },
+     {
+      "en": "The city plans to upgrade its bus system.",
+      "vi": "Thành phố dự định nâng cấp hệ thống xe buýt."
+     },
+     {
+      "en": "Upgrade to Premium for more storage.",
+      "vi": "Nâng cấp lên Premium để có thêm dung lượng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự nâng cấp, bản nâng cấp",
+    "definition": "Việc nâng cấp hoặc phiên bản tốt hơn.",
+    "examples": [
+     {
+      "en": "The new laptop is a big upgrade from my old one.",
+      "vi": "Laptop mới tốt hơn hẳn máy cũ của tôi."
+     },
+     {
+      "en": "The software upgrade takes about ten minutes.",
+      "vi": "Việc nâng cấp phần mềm mất khoảng mười phút."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nâng hạng (vé, phòng)",
+    "definition": "Chuyển khách sang hạng ghế, hạng phòng cao hơn.",
+    "examples": [
+     {
+      "en": "The hotel upgraded us to a sea-view room.",
+      "vi": "Khách sạn nâng hạng cho chúng tôi lên phòng hướng biển."
+     },
+     {
+      "en": "Can I upgrade to business class?",
+      "vi": "Tôi có thể nâng lên hạng thương gia không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "upgraded"
+   },
+   {
+    "label": "V-ing",
+    "form": "upgrading"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "upgrades"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "upgrade to",
+    "vi": "nâng cấp lên"
+   },
+   {
+    "en": "free upgrade",
+    "vi": "nâng hạng miễn phí"
+   },
+   {
+    "en": "system upgrade",
+    "vi": "nâng cấp hệ thống"
+   },
+   {
+    "en": "room upgrade",
+    "vi": "nâng hạng phòng"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “to” cho phiên bản mới: upgrade to Windows 11.",
+   "Trái nghĩa: downgrade (hạ cấp)."
+  ],
+  "synonyms": [
+   "improve",
+   "update"
+  ],
+  "antonyms": [
+   "downgrade"
+  ],
+  "related": [
+   "update",
+   "trade-in",
+   "premium",
+   "version"
+  ]
+ },
+ "unfurnished": {
+  "ipa": {
+   "uk": "/ʌnˈfɜːnɪʃt/",
+   "us": "/ʌnˈfɜːrnɪʃt/"
+  },
+  "syllables": "un·fur·nished",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: un-FUR-nished; đuôi “-ed” đọc /t/.",
+   "“un” đọc /ʌn/ như “ăn”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nhà trống, không có nội thất",
+    "definition": "Nhà hoặc căn hộ cho thuê không có đồ đạc; người thuê tự mua sắm.",
+    "examples": [
+     {
+      "en": "Unfurnished apartments are cheaper but you need to buy furniture.",
+      "vi": "Căn hộ trống rẻ hơn nhưng bạn phải tự mua đồ."
+     },
+     {
+      "en": "We rented an unfurnished house for three years.",
+      "vi": "Chúng tôi thuê một căn nhà trống trong ba năm."
+     },
+     {
+      "en": "The flat is unfurnished except for the kitchen.",
+      "vi": "Căn hộ không có nội thất, trừ phần bếp."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "unfurnished flat",
+    "vi": "căn hộ không nội thất"
+   },
+   {
+    "en": "let unfurnished",
+    "vi": "cho thuê nhà trống"
+   },
+   {
+    "en": "basic fittings",
+    "vi": "thiết bị cơ bản (đèn, bồn rửa…)"
+   }
+  ],
+  "usage_notes": [
+   "Nhà “unfurnished” ở Việt Nam thường vẫn có bếp, đèn, vệ sinh cơ bản; hãy hỏi rõ khi đi xem.",
+   "Trái nghĩa: furnished."
+  ],
+  "synonyms": [
+   "empty",
+   "bare"
+  ],
+  "antonyms": [
+   "furnished"
+  ],
+  "related": [
+   "furnished",
+   "tenant",
+   "move in",
+   "listing"
+  ]
+ },
+ "utility-knife": {
+  "ipa": {
+   "uk": "/juːˈtɪləti naɪf/",
+   "us": "/juːˈtɪləti naɪf/"
+  },
+  "syllables": "u·til·i·ty knife",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“Utility” nhấn âm thứ hai: yu-TI-lơ-ti; chữ “u” đầu đọc /juː/ như “diu”.",
+   "“Knife” có “k” câm: /naɪf/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dao rọc giấy",
+    "definition": "Dao có lưỡi mỏng, thường đẩy ra rút vào được, dùng cắt giấy, thùng các-tông.",
+    "examples": [
+     {
+      "en": "Use a utility knife to open the cardboard box.",
+      "vi": "Dùng dao rọc giấy để mở thùng các-tông."
+     },
+     {
+      "en": "Push the blade back into the utility knife after use.",
+      "vi": "Dùng xong thì đẩy lưỡi vào trong dao rọc giấy."
+     },
+     {
+      "en": "The art teacher gave each student a utility knife.",
+      "vi": "Thầy dạy mỹ thuật phát cho mỗi học sinh một con dao rọc giấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "utility knives"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "retractable utility knife",
+    "vi": "dao rọc giấy thu lưỡi được"
+   },
+   {
+    "en": "snap off the blade",
+    "vi": "bẻ bỏ đoạn lưỡi cùn",
+    "example": "Snap off the old blade to get a sharp edge."
+   },
+   {
+    "en": "cut with a utility knife",
+    "vi": "cắt bằng dao rọc giấy"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh còn gọi là “Stanley knife” (theo tên hãng), Mỹ hay gọi “box cutter”."
+  ],
+  "synonyms": [
+   "box cutter",
+   "Stanley knife"
+  ],
+  "related": [
+   "blade",
+   "penknife",
+   "scissors"
+  ]
+ },
+ "user-interface": {
+  "ipa": {
+   "uk": "/ˌjuːzər ˈɪntəfeɪs/",
+   "us": "/ˌjuːzər ˈɪntərfeɪs/"
+  },
+  "syllables": "us·er in·ter·face",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“User” đọc /ˈjuːzə/ với âm /z/: DIU-zơ, không đọc “du-xơ”.",
+   "“Interface” nhấn âm đầu: IN-tơ-phêis."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giao diện người dùng (UI)",
+    "definition": "Phần màn hình, nút, menu mà người dùng nhìn và thao tác với phần mềm.",
+    "examples": [
+     {
+      "en": "The new user interface is much cleaner.",
+      "vi": "Giao diện người dùng mới gọn gàng hơn nhiều."
+     },
+     {
+      "en": "Older people find this user interface confusing.",
+      "vi": "Người lớn tuổi thấy giao diện này khó hiểu."
+     },
+     {
+      "en": "She designs user interfaces for banking apps.",
+      "vi": "Cô ấy thiết kế giao diện cho ứng dụng ngân hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "user interfaces"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "UI"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "simple user interface",
+    "vi": "giao diện đơn giản"
+   },
+   {
+    "en": "user interface design",
+    "vi": "thiết kế giao diện"
+   },
+   {
+    "en": "UI designer",
+    "vi": "nhà thiết kế giao diện"
+   }
+  ],
+  "usage_notes": [
+   "Thường viết tắt là “UI”, hay đi cặp với “UX” (trải nghiệm người dùng): UI/UX designer."
+  ],
+  "confusables": [
+   {
+    "word": "user experience",
+    "note": "UX: cảm nhận tổng thể khi dùng sản phẩm, rộng hơn UI."
+   }
+  ],
+  "synonyms": [
+   "UI",
+   "interface"
+  ],
+  "related": [
+   "user experience",
+   "wireframe",
+   "front-end developer"
+  ]
+ },
+ "user-experience": {
+  "ipa": {
+   "uk": "/ˌjuːzər ɪkˈspɪəriəns/",
+   "us": "/ˌjuːzər ɪkˈspɪriəns/"
+  },
+  "syllables": "us·er ex·pe·ri·ence",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“Experience” nhấn âm hai: ik-SPIA-ri-ơns; đừng nhấn âm đầu.",
+   "Cuối từ là /əns/, bật nhẹ âm /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trải nghiệm người dùng (UX)",
+    "definition": "Cảm nhận tổng thể của người dùng khi sử dụng một sản phẩm, trang web, ứng dụng.",
+    "examples": [
+     {
+      "en": "Fast loading pages improve the user experience.",
+      "vi": "Trang tải nhanh giúp cải thiện trải nghiệm người dùng."
+     },
+     {
+      "en": "We interviewed customers to understand their user experience.",
+      "vi": "Chúng tôi phỏng vấn khách hàng để hiểu trải nghiệm của họ."
+     },
+     {
+      "en": "Too many ads ruin the user experience.",
+      "vi": "Quá nhiều quảng cáo làm hỏng trải nghiệm người dùng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "UX"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "improve the user experience",
+    "vi": "cải thiện trải nghiệm người dùng"
+   },
+   {
+    "en": "UX designer",
+    "vi": "nhà thiết kế trải nghiệm"
+   },
+   {
+    "en": "smooth user experience",
+    "vi": "trải nghiệm mượt mà"
+   }
+  ],
+  "usage_notes": [
+   "Thường viết tắt “UX”. UX rộng hơn UI: gồm cả tốc độ, sự dễ dùng, cảm xúc của người dùng."
+  ],
+  "confusables": [
+   {
+    "word": "user interface",
+    "note": "UI: phần giao diện nhìn thấy được."
+   }
+  ],
+  "synonyms": [
+   "UX"
+  ],
+  "related": [
+   "user interface",
+   "end user",
+   "wireframe"
+  ]
+ },
+ "user-account": {
+  "ipa": {
+   "uk": "/ˈjuːzər əˌkaʊnt/",
+   "us": "/ˈjuːzər əˌkaʊnt/"
+  },
+  "syllables": "us·er ac·count",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“Account” nhấn âm hai: ơ-KAUNT; bật /t/ cuối.",
+   "“User” có /z/: DIU-zơ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tài khoản người dùng",
+    "definition": "Tài khoản riêng cho mỗi người để đăng nhập và dùng hệ thống, máy tính.",
+    "examples": [
+     {
+      "en": "Create a user account to save your progress.",
+      "vi": "Tạo tài khoản người dùng để lưu tiến độ học."
+     },
+     {
+      "en": "Each employee has their own user account.",
+      "vi": "Mỗi nhân viên có một tài khoản riêng."
+     },
+     {
+      "en": "Your user account was locked after five wrong passwords.",
+      "vi": "Tài khoản của bạn bị khóa sau năm lần sai mật khẩu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "user accounts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "create a user account",
+    "vi": "tạo tài khoản"
+   },
+   {
+    "en": "delete a user account",
+    "vi": "xóa tài khoản"
+   },
+   {
+    "en": "lock a user account",
+    "vi": "khóa tài khoản"
+   }
+  ],
+  "usage_notes": [
+   "Trong đời thường người ta nói gọn “account”."
+  ],
+  "synonyms": [
+   "account"
+  ],
+  "related": [
+   "log in",
+   "password",
+   "settings",
+   "end user"
+  ]
+ },
+ "unplug": {
+  "ipa": {
+   "uk": "/ʌnˈplʌɡ/",
+   "us": "/ʌnˈplʌɡ/"
+  },
+  "syllables": "un·plug",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: ăn-PLĂG.",
+   "Âm /n/ nối thẳng sang /pl/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "rút phích cắm, ngắt điện",
+    "definition": "Rút dây điện của thiết bị khỏi ổ cắm hoặc khỏi máy khác.",
+    "pattern": "unplug something",
+    "examples": [
+     {
+      "en": "Unplug the TV during thunderstorms.",
+      "vi": "Rút điện TV khi có giông sét."
+     },
+     {
+      "en": "Unplug your charger when the battery is full.",
+      "vi": "Rút sạc khi pin đã đầy."
+     },
+     {
+      "en": "Someone unplugged the fridge by mistake.",
+      "vi": "Ai đó rút nhầm phích tủ lạnh."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "ngắt kết nối, tạm xa công nghệ",
+    "definition": "Ngừng dùng điện thoại, mạng xã hội một thời gian để nghỉ ngơi.",
+    "examples": [
+     {
+      "en": "I unplug completely when I go to the countryside.",
+      "vi": "Tôi tạm xa hết điện thoại khi về quê."
+     },
+     {
+      "en": "Try to unplug for one hour before bed.",
+      "vi": "Hãy tránh thiết bị điện tử một tiếng trước khi ngủ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "unplugged"
+   },
+   {
+    "label": "V-ing",
+    "form": "unplugging"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "unplug the charger",
+    "vi": "rút sạc"
+   },
+   {
+    "en": "unplug from the wall",
+    "vi": "rút khỏi ổ điện"
+   },
+   {
+    "en": "unplug and restart",
+    "vi": "rút điện rồi bật lại"
+   }
+  ],
+  "usage_notes": [
+   "Tiền tố “un-” mang nghĩa ngược lại: plug → unplug.",
+   "“Unplugged” còn chỉ buổi biểu diễn mộc, không dùng nhạc cụ điện."
+  ],
+  "synonyms": [
+   "disconnect"
+  ],
+  "antonyms": [
+   "plug in"
+  ],
+  "related": [
+   "plug",
+   "socket",
+   "charger"
+  ]
+ },
+ "upload": {
+  "ipa": {
+   "uk": "/ˌʌpˈləʊd/",
+   "us": "/ˌʌpˈloʊd/"
+  },
+  "syllables": "up·load",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Động từ nhấn âm hai: up-LOAD; danh từ nhấn âm đầu: UP-load /ˈʌpləʊd/.",
+   "Âm /əʊ/ là nguyên âm đôi, đọc lướt từ /ə/ sang /ʊ/, không đọc thành \"lốt\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "tải lên, đăng lên",
+    "definition": "Chuyển ảnh, video hoặc tệp từ máy của mình lên mạng hay lên máy chủ.",
+    "pattern": "upload something to/onto something",
+    "examples": [
+     {
+      "en": "I uploaded the photos to Facebook last night.",
+      "vi": "Tối qua tôi đã đăng ảnh lên Facebook."
+     },
+     {
+      "en": "Please upload your homework before Friday.",
+      "vi": "Hãy tải bài tập lên trước thứ Sáu nhé."
+     },
+     {
+      "en": "The video is too big to upload.",
+      "vi": "Video quá nặng nên không tải lên được."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tệp được tải lên; lượt tải lên",
+    "definition": "Tệp vừa được đưa lên mạng, hoặc việc tải lên.",
+    "examples": [
+     {
+      "en": "Her latest upload got thousands of views.",
+      "vi": "Video mới đăng của cô ấy được hàng nghìn lượt xem."
+     },
+     {
+      "en": "The upload failed because the Wi-Fi was weak.",
+      "vi": "Tải lên thất bại vì Wi-Fi yếu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "uploaded"
+   },
+   {
+    "label": "V-ing",
+    "form": "uploading"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "uploads"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "upload a photo",
+    "vi": "đăng một bức ảnh",
+    "example": "She uploads a photo every morning."
+   },
+   {
+    "en": "upload a file",
+    "vi": "tải tệp lên",
+    "example": "Upload the file to Google Drive."
+   },
+   {
+    "en": "upload a video",
+    "vi": "đăng video",
+    "example": "He uploaded a video of his trip to Sa Pa."
+   },
+   {
+    "en": "upload speed",
+    "vi": "tốc độ tải lên",
+    "example": "Our upload speed is very slow today."
+   }
+  ],
+  "usage_notes": [
+   "Ngược nghĩa là \"download\" (tải xuống). Người Việt hay nói chung chung \"tải\" nên dễ dùng nhầm hai từ này.",
+   "Đi với giới từ \"to\" hoặc \"onto\": upload it to YouTube."
+  ],
+  "confusables": [
+   {
+    "word": "download",
+    "note": "tải xuống, ngược với upload."
+   },
+   {
+    "word": "update",
+    "note": "cập nhật, làm mới phiên bản."
+   }
+  ],
+  "synonyms": [
+   "post",
+   "share"
+  ],
+  "antonyms": [
+   "download"
+  ],
+  "related": [
+   "file",
+   "photo",
+   "video",
+   "internet",
+   "website"
+  ]
+ },
+ "update": {
+  "ipa": {
+   "uk": "/ˌʌpˈdeɪt/",
+   "us": "/ˌʌpˈdeɪt/"
+  },
+  "syllables": "up·date",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Động từ nhấn âm hai: up-DATE; danh từ nhấn âm đầu: UP-date /ˈʌpdeɪt/.",
+   "Âm cuối /t/ cần bật nhẹ, đừng nuốt mất thành \"up-đây\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "cập nhật",
+    "definition": "Làm cho phần mềm, thông tin hoặc tài liệu trở nên mới nhất.",
+    "pattern": "update something · update somebody (on something)",
+    "examples": [
+     {
+      "en": "My phone updates itself every night.",
+      "vi": "Điện thoại của tôi tự cập nhật mỗi đêm."
+     },
+     {
+      "en": "Please update your address on the form.",
+      "vi": "Vui lòng cập nhật địa chỉ trên mẫu đơn."
+     },
+     {
+      "en": "I'll update you after the meeting.",
+      "vi": "Họp xong tôi sẽ báo lại tình hình cho bạn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bản cập nhật; tin cập nhật",
+    "definition": "Phiên bản mới của phần mềm, hoặc thông tin mới nhất về một việc.",
+    "examples": [
+     {
+      "en": "A new update is available for this app.",
+      "vi": "Ứng dụng này có bản cập nhật mới."
+     },
+     {
+      "en": "Do you have any updates on the project?",
+      "vi": "Dự án có tin gì mới không?"
+     },
+     {
+      "en": "The update fixed the battery problem.",
+      "vi": "Bản cập nhật đã sửa lỗi pin."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "updated"
+   },
+   {
+    "label": "V-ing",
+    "form": "updating"
+   },
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "updates"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "software update",
+    "vi": "bản cập nhật phần mềm",
+    "example": "Restart the computer after the software update."
+   },
+   {
+    "en": "update an app",
+    "vi": "cập nhật ứng dụng",
+    "example": "Update the app to use the new features."
+   },
+   {
+    "en": "keep somebody updated",
+    "vi": "báo tin thường xuyên cho ai",
+    "example": "Please keep me updated."
+   },
+   {
+    "en": "the latest update",
+    "vi": "bản cập nhật mới nhất",
+    "example": "Have you installed the latest update?"
+   }
+  ],
+  "usage_notes": [
+   "\"Update somebody on something\" nghĩa là báo tin mới cho ai về việc gì: Can you update me on the sales?",
+   "\"Up to date\" (tính từ) là \"cập nhật, mới nhất\": Is this list up to date?"
+  ],
+  "confusables": [
+   {
+    "word": "upgrade",
+    "note": "nâng cấp lên loại tốt hơn, không chỉ là bản mới."
+   },
+   {
+    "word": "upload",
+    "note": "tải lên mạng."
+   }
+  ],
+  "synonyms": [
+   "renew",
+   "refresh"
+  ],
+  "related": [
+   "version",
+   "install",
+   "upgrade",
+   "news"
+  ]
+ },
+ "username": {
+  "ipa": {
+   "uk": "/ˈjuːzəneɪm/",
+   "us": "/ˈjuːzərneɪm/"
+  },
+  "syllables": "us·er·name",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: U-ser-name. Âm /juː/ như \"diu\", có âm /j/ ở đầu.",
+   "Chữ \"s\" đọc là /z/, không phải /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tên đăng nhập",
+    "definition": "Tên bạn dùng để đăng nhập vào trang web, ứng dụng hay tài khoản.",
+    "examples": [
+     {
+      "en": "Enter your username and password.",
+      "vi": "Nhập tên đăng nhập và mật khẩu."
+     },
+     {
+      "en": "I forgot my username for this website.",
+      "vi": "Tôi quên tên đăng nhập của trang này."
+     },
+     {
+      "en": "That username is already taken.",
+      "vi": "Tên đăng nhập đó đã có người dùng rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "usernames"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "choose a username",
+    "vi": "chọn tên đăng nhập",
+    "example": "Choose a username you can remember."
+   },
+   {
+    "en": "username and password",
+    "vi": "tên đăng nhập và mật khẩu",
+    "example": "Never share your username and password."
+   },
+   {
+    "en": "forget your username",
+    "vi": "quên tên đăng nhập",
+    "example": "Click here if you forget your username."
+   }
+  ],
+  "usage_notes": [
+   "Thường viết liền \"username\"; đôi khi gặp \"user name\". Một số nơi gọi là \"login\" hoặc \"user ID\"."
+  ],
+  "confusables": [
+   {
+    "word": "nickname",
+    "note": "biệt danh, tên gọi thân mật."
+   },
+   {
+    "word": "password",
+    "note": "mật khẩu."
+   }
+  ],
+  "synonyms": [
+   "login",
+   "user ID"
+  ],
+  "related": [
+   "password",
+   "account",
+   "log in",
+   "profile"
+  ]
+ },
+ "utility-pole": {
+  "ipa": {
+   "uk": "/juːˈtɪləti pəʊl/",
+   "us": "/juːˈtɪləti poʊl/"
+  },
+  "syllables": "u·til·i·ty pole",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“utility” nhấn âm thứ hai: u-TIL-i-ty; mở đầu bằng /juː/ (“iu”).",
+   "“pole” có /əʊ/ (Mỹ /oʊ/) và /l/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cột điện",
+    "definition": "Cột cao bằng bê tông hoặc gỗ để treo dây điện, dây điện thoại, cáp mạng.",
+    "examples": [
+     {
+      "en": "There are too many cables on that utility pole.",
+      "vi": "Cột điện đó có quá nhiều dây cáp."
+     },
+     {
+      "en": "A truck hit a utility pole on the main road.",
+      "vi": "Một xe tải đâm vào cột điện trên đường chính."
+     },
+     {
+      "en": "Advertisements are often stuck on utility poles.",
+      "vi": "Quảng cáo thường dán đầy trên cột điện."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "utility poles"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "concrete utility pole",
+    "vi": "cột điện bê tông"
+   },
+   {
+    "en": "climb a utility pole",
+    "vi": "trèo cột điện"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh hay nói “telegraph pole”; Anh – Mỹ dùng “utility pole” hoặc “telephone pole”.",
+   "Nói đơn giản “electricity pole” vẫn hiểu được."
+  ],
+  "synonyms": [
+   "telegraph pole",
+   "telephone pole",
+   "electricity pole"
+  ],
+  "related": [
+   "power line",
+   "cable"
+  ]
+ },
+ "useful": {
+  "ipa": {
+   "uk": "/ˈjuːsfl/",
+   "us": "/ˈjuːsfl/"
+  },
+  "syllables": "use·ful",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Bắt đầu bằng âm /j/: \"diu\", vì vậy dùng \"a useful\" chứ không phải \"an useful\".",
+   "\"s\" đọc /s/ (không phải /z/ như động từ \"use\"); âm cuối /fl/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "có ích, hữu ích",
+    "definition": "Giúp làm được việc gì hoặc mang lại lợi ích.",
+    "pattern": "useful for + N/V-ing · useful to + somebody",
+    "examples": [
+     {
+      "en": "This app is very useful for learning English.",
+      "vi": "Ứng dụng này rất hữu ích cho việc học tiếng Anh."
+     },
+     {
+      "en": "Thanks for the useful advice.",
+      "vi": "Cảm ơn lời khuyên bổ ích."
+     },
+     {
+      "en": "A raincoat is useful in the rainy season.",
+      "vi": "Áo mưa rất cần thiết vào mùa mưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "usefully"
+   },
+   {
+    "label": "Danh từ",
+    "form": "usefulness"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "useless"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "very useful",
+    "vi": "rất hữu ích"
+   },
+   {
+    "en": "useful information",
+    "vi": "thông tin hữu ích"
+   },
+   {
+    "en": "come in useful",
+    "vi": "trở nên có ích",
+    "example": "Keep the box; it might come in useful."
+   },
+   {
+    "en": "useful tips",
+    "vi": "mẹo hữu ích"
+   }
+  ],
+  "usage_notes": [
+   "\"useful for doing something\" (hữu ích để làm gì) và \"useful to someone\" (hữu ích với ai).",
+   "Viết một chữ l: useful (không viết \"usefull\")."
+  ],
+  "confusables": [
+   {
+    "word": "usual",
+    "note": "thường lệ; nghe hơi giống nhưng khác nghĩa."
+   }
+  ],
+  "synonyms": [
+   "helpful",
+   "handy",
+   "practical"
+  ],
+  "antonyms": [
+   "useless"
+  ],
+  "related": [
+   "use",
+   "helpful",
+   "tool"
+  ]
+ },
+ "understand": {
+  "ipa": {
+   "uk": "/ˌʌndəˈstænd/",
+   "us": "/ˌʌndərˈstænd/"
+  },
+  "syllables": "un·der·stand",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm cuối: ăn-đə-STAND. Âm /æ/ mở rộng.",
+   "Nhớ đọc /d/ cuối; nhiều người Việt bỏ âm cuối thành \"stan\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "hiểu",
+    "definition": "Nắm được nghĩa của lời nói, chữ viết hay cách một thứ hoạt động.",
+    "examples": [
+     {
+      "en": "I don't understand this question.",
+      "vi": "Tôi không hiểu câu hỏi này."
+     },
+     {
+      "en": "Can you understand English films without subtitles?",
+      "vi": "Bạn có xem phim tiếng Anh không phụ đề mà hiểu được không?"
+     },
+     {
+      "en": "Sorry, I didn't understand. Could you repeat that?",
+      "vi": "Xin lỗi, tôi chưa hiểu. Bạn nhắc lại được không?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thông cảm, thấu hiểu",
+    "definition": "Hiểu cảm xúc, hoàn cảnh hay lý do của ai đó.",
+    "examples": [
+     {
+      "en": "I understand how you feel.",
+      "vi": "Tôi hiểu cảm giác của bạn."
+     },
+     {
+      "en": "My parents don't understand me.",
+      "vi": "Bố mẹ không hiểu tôi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "được biết, nghe nói (trang trọng)",
+    "definition": "Tin rằng điều gì là đúng vì đã nghe nói.",
+    "pattern": "I understand (that) + mệnh đề",
+    "examples": [
+     {
+      "en": "I understand you're moving to Da Nang.",
+      "vi": "Tôi được biết bạn sắp chuyển vào Đà Nẵng."
+     },
+     {
+      "en": "We understand the meeting has been cancelled.",
+      "vi": "Chúng tôi được biết cuộc họp đã bị hủy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "understood",
+    "ipa": "/ˌʌndəˈstʊd/"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "understood"
+   },
+   {
+    "label": "V-ing",
+    "form": "understanding"
+   },
+   {
+    "label": "Danh từ",
+    "form": "understanding"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fully understand",
+    "vi": "hiểu rõ"
+   },
+   {
+    "en": "easy to understand",
+    "vi": "dễ hiểu"
+   },
+   {
+    "en": "make yourself understood",
+    "vi": "diễn đạt cho người khác hiểu"
+   },
+   {
+    "en": "misunderstand",
+    "vi": "hiểu lầm"
+   }
+  ],
+  "usage_notes": [
+   "Động từ trạng thái: nói \"I don't understand\", không nói \"I'm not understanding\" (trừ văn nói thân mật).",
+   "Bất quy tắc: understand – understood – understood."
+  ],
+  "confusables": [
+   {
+    "word": "know",
+    "note": "biết thông tin; understand là hiểu ý nghĩa."
+   }
+  ],
+  "synonyms": [
+   "get",
+   "see",
+   "follow",
+   "comprehend"
+  ],
+  "antonyms": [
+   "misunderstand"
+  ],
+  "related": [
+   "know",
+   "explain",
+   "meaning",
+   "understanding"
+  ]
+ },
+ "unconditional-love": {
+  "ipa": {
+   "uk": "/ˌʌnkənˈdɪʃənl ˈlʌv/",
+   "us": "/ˌʌnkənˈdɪʃənl ˈlʌv/"
+  },
+  "syllables": "un·con·di·tion·al love",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“unconditional” nhấn ở “di”: un-kun-DISH-uh-nul.",
+   "“love” đọc /lʌv/, âm cuối /v/ rung; không đọc “lớp”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tình yêu vô điều kiện",
+    "definition": "Tình yêu không đòi hỏi gì đáp lại và không thay đổi dù thế nào.",
+    "examples": [
+     {
+      "en": "Parents give their children unconditional love.",
+      "vi": "Cha mẹ dành cho con tình yêu vô điều kiện."
+     },
+     {
+      "en": "My grandmother's love was unconditional.",
+      "vi": "Tình yêu của bà tôi là vô điều kiện."
+     },
+     {
+      "en": "Dogs show unconditional love to their owners.",
+      "vi": "Chó thể hiện tình yêu vô điều kiện với chủ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "give unconditional love",
+    "vi": "dành tình yêu vô điều kiện"
+   },
+   {
+    "en": "a mother's unconditional love",
+    "vi": "tình yêu vô điều kiện của người mẹ"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được, không dùng “an”: unconditional love.",
+   "Tính từ “unconditional” còn dùng trong “unconditional support” (ủng hộ vô điều kiện)."
+  ],
+  "related": [
+   "love",
+   "selfless",
+   "affectionate",
+   "family"
+  ]
+ },
+ "unemployed": {
+  "ipa": {
+   "uk": "/ˌʌnɪmˈplɔɪd/",
+   "us": "/ˌʌnɪmˈplɔɪd/"
+  },
+  "syllables": "un·em·ployed",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm chính ở “ployed”: ăn-im-PLOID.",
+   "Đuôi “-ed” đọc /d/, không thêm âm tiết."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thất nghiệp",
+    "definition": "Không có việc làm dù muốn và có khả năng đi làm.",
+    "examples": [
+     {
+      "en": "He has been unemployed for six months.",
+      "vi": "Anh ấy thất nghiệp đã sáu tháng."
+     },
+     {
+      "en": "Many young people are unemployed after graduation.",
+      "vi": "Nhiều bạn trẻ thất nghiệp sau khi tốt nghiệp."
+     },
+     {
+      "en": "She became unemployed when the factory closed.",
+      "vi": "Cô ấy mất việc khi nhà máy đóng cửa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người thất nghiệp",
+    "definition": "Dùng với “the”: những người không có việc làm nói chung.",
+    "pattern": "the unemployed",
+    "examples": [
+     {
+      "en": "The government helps the unemployed find jobs.",
+      "vi": "Chính phủ giúp người thất nghiệp tìm việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "unemployment"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "long-term unemployed",
+    "vi": "thất nghiệp dài hạn"
+   },
+   {
+    "en": "become unemployed",
+    "vi": "bị thất nghiệp"
+   },
+   {
+    "en": "unemployment rate",
+    "vi": "tỷ lệ thất nghiệp",
+    "example": "The unemployment rate fell last year."
+   },
+   {
+    "en": "unemployment benefit",
+    "vi": "trợ cấp thất nghiệp"
+   }
+  ],
+  "usage_notes": [
+   "“the unemployed” chỉ cả nhóm người, động từ chia số nhiều: “The unemployed need support.”",
+   "Thân mật hơn có thể nói “out of work” hoặc “jobless”."
+  ],
+  "synonyms": [
+   "jobless",
+   "out of work"
+  ],
+  "antonyms": [
+   "employed"
+  ],
+  "related": [
+   "unemployment",
+   "job",
+   "social insurance"
+  ]
+ },
+ "unit-test": {
+  "ipa": {
+   "uk": "/ˈjuːnɪt test/",
+   "us": "/ˈjuːnɪt test/"
+  },
+  "syllables": "u·nit test",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“unit” đọc /ˈjuːnɪt/ như “diu-nít”, bắt đầu bằng âm /j/.",
+   "“test” giữ /st/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kiểm thử đơn vị",
+    "definition": "Đoạn kiểm thử tự động cho một phần nhỏ của mã, như một hàm.",
+    "examples": [
+     {
+      "en": "Write a unit test for every new function.",
+      "vi": "Viết kiểm thử đơn vị cho mỗi hàm mới."
+     },
+     {
+      "en": "All unit tests passed.",
+      "vi": "Mọi kiểm thử đơn vị đều đạt."
+     },
+     {
+      "en": "This unit test failed after my change.",
+      "vi": "Kiểm thử đơn vị này lỗi sau thay đổi của tôi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "kiểm thử đơn vị",
+    "definition": "Kiểm tra từng phần nhỏ của mã bằng kiểm thử tự động.",
+    "examples": [
+     {
+      "en": "We unit test all the payment code.",
+      "vi": "Chúng tôi kiểm thử đơn vị toàn bộ mã thanh toán."
+     },
+     {
+      "en": "Is this module unit tested?",
+      "vi": "Mô-đun này đã được kiểm thử đơn vị chưa?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "unit tests"
+   },
+   {
+    "label": "Danh từ (hoạt động)",
+    "form": "unit testing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "write unit tests",
+    "vi": "viết kiểm thử đơn vị"
+   },
+   {
+    "en": "run the unit tests",
+    "vi": "chạy kiểm thử đơn vị"
+   },
+   {
+    "en": "unit test passes/fails",
+    "vi": "kiểm thử đạt/lỗi"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “a unit test” (không phải “an”) vì “unit” bắt đầu bằng âm /j/."
+  ],
+  "related": [
+   "integration test",
+   "automated testing",
+   "bug",
+   "function"
+  ]
+ },
+ "user-story": {
+  "ipa": {
+   "uk": "/ˈjuːzə ˌstɔːri/",
+   "us": "/ˈjuːzər ˌstɔːri/"
+  },
+  "syllables": "us·er sto·ry",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“user” đọc /ˈjuːzə/ với âm /z/, không đọc “diu-xơ”.",
+   "“story” nhấn âm đầu STOR-i."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "câu chuyện người dùng (user story)",
+    "definition": "Mô tả ngắn một tính năng theo góc nhìn người dùng, dùng trong Agile.",
+    "examples": [
+     {
+      "en": "Each user story should fit in one sprint.",
+      "vi": "Mỗi user story nên nằm gọn trong một sprint."
+     },
+     {
+      "en": "Write the user story from the customer's view.",
+      "vi": "Viết user story theo góc nhìn khách hàng."
+     },
+     {
+      "en": "This user story is about resetting passwords.",
+      "vi": "User story này nói về việc đặt lại mật khẩu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "user stories"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "write a user story",
+    "vi": "viết user story"
+   },
+   {
+    "en": "acceptance criteria",
+    "vi": "tiêu chí chấp nhận (đi kèm user story)"
+   }
+  ],
+  "usage_notes": [
+   "Mẫu quen thuộc: “As a [user], I want [goal] so that [reason].”"
+  ],
+  "related": [
+   "backlog",
+   "sprint",
+   "specification",
+   "feature"
+  ]
+ },
+ "uptime": {
+  "ipa": {
+   "uk": "/ˈʌptaɪm/",
+   "us": "/ˈʌptaɪm/"
+  },
+  "syllables": "up·time",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: UP-time.",
+   "Âm /p/ của “up” gần như nuốt trước /t/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thời gian hoạt động liên tục",
+    "definition": "Khoảng thời gian máy chủ hoặc hệ thống chạy ổn định, không bị gián đoạn.",
+    "examples": [
+     {
+      "en": "The hosting company promises 99.9% uptime.",
+      "vi": "Công ty hosting cam kết thời gian hoạt động 99,9%."
+     },
+     {
+      "en": "The server's uptime is now 120 days.",
+      "vi": "Máy chủ đã chạy liên tục 120 ngày."
+     },
+     {
+      "en": "Good monitoring helps improve uptime.",
+      "vi": "Giám sát tốt giúp tăng thời gian hoạt động."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "99.9% uptime",
+    "vi": "thời gian hoạt động 99,9%"
+   },
+   {
+    "en": "uptime guarantee",
+    "vi": "cam kết thời gian hoạt động"
+   },
+   {
+    "en": "maximise uptime",
+    "vi": "tối đa thời gian hoạt động"
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa là “downtime” (thời gian ngừng hoạt động).",
+   "Hay xuất hiện trong hợp đồng dịch vụ (SLA) dưới dạng phần trăm."
+  ],
+  "confusables": [
+   {
+    "word": "downtime",
+    "note": "thời gian hệ thống ngừng hoạt động."
+   }
+  ],
+  "synonyms": [
+   "availability"
+  ],
+  "antonyms": [
+   "downtime"
+  ],
+  "related": [
+   "server",
+   "web hosting",
+   "network monitoring",
+   "system maintenance"
+  ]
+ },
+ "ups": {
+  "ipa": {
+   "uk": "/ˌjuː piː ˈes/",
+   "us": "/ˌjuː piː ˈes/"
+  },
+  "syllables": "UPS",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: /juː piː es/ (“diu-pi-ét”).",
+   "Đừng đọc như từ “ups” /ʌps/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "bộ lưu điện (UPS)",
+    "definition": "Viết tắt của Uninterruptible Power Supply: thiết bị cấp điện tạm thời khi mất điện.",
+    "examples": [
+     {
+      "en": "The UPS kept the server running during the blackout.",
+      "vi": "Bộ lưu điện giữ máy chủ chạy khi mất điện."
+     },
+     {
+      "en": "Connect your PC to a UPS.",
+      "vi": "Hãy cắm máy tính vào bộ lưu điện."
+     },
+     {
+      "en": "The UPS battery needs replacing.",
+      "vi": "Pin của bộ lưu điện cần thay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "UPSs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "UPS battery",
+    "vi": "pin bộ lưu điện"
+   },
+   {
+    "en": "power outage",
+    "vi": "mất điện",
+    "example": "The UPS beeps during a power outage."
+   },
+   {
+    "en": "backup power",
+    "vi": "nguồn điện dự phòng"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “a UPS” vì chữ U đọc /juː/ bắt đầu bằng phụ âm.",
+   "UPS cũng là tên một hãng chuyển phát nhanh của Mỹ; xem ngữ cảnh để hiểu."
+  ],
+  "synonyms": [
+   "uninterruptible power supply",
+   "battery backup"
+  ],
+  "related": [
+   "server room",
+   "power outage",
+   "hardware",
+   "overload"
+  ]
+ },
+ "upsell": {
+  "ipa": {
+   "uk": "/ˌʌpˈsel/",
+   "us": "/ˌʌpˈsel/"
+  },
+  "syllables": "up·sell",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Động từ nhấn âm sau: up-SELL; danh từ thường nhấn âm đầu: UP-sell.",
+   "\"up\" có /ʌ/ ngắn như \"ă\"; âm /p/ không bật hơi mạnh khi nối với \"sell\"."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "bán thêm, gợi ý khách mua thêm",
+    "definition": "Khuyến khích khách mua sản phẩm đắt hơn hoặc mua thêm món khác.",
+    "pattern": "upsell (somebody) + N",
+    "examples": [
+     {
+      "en": "The waiter upsold us a bigger pizza.",
+      "vi": "Phục vụ khéo léo mời chúng tôi lấy pizza cỡ lớn hơn."
+     },
+     {
+      "en": "Staff are trained to upsell at the counter.",
+      "vi": "Nhân viên được đào tạo để mời khách mua thêm tại quầy."
+     },
+     {
+      "en": "Try to upsell a phone case with every phone.",
+      "vi": "Hãy gợi ý bán thêm ốp lưng với mỗi chiếc điện thoại."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sản phẩm/lượt bán thêm",
+    "definition": "Một món được bán thêm hoặc bản nâng cấp đắt hơn.",
+    "examples": [
+     {
+      "en": "Extra cheese is an easy upsell.",
+      "vi": "Thêm phô mai là món bán thêm dễ nhất."
+     },
+     {
+      "en": "Upsells make up 20% of our revenue.",
+      "vi": "Doanh thu từ bán thêm chiếm 20% của chúng tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "upsold"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "upsold"
+   },
+   {
+    "label": "V-ing",
+    "form": "upselling"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "upsell and cross-sell",
+    "vi": "bán thêm và bán chéo",
+    "example": "Upsell and cross-sell can raise order value."
+   },
+   {
+    "en": "upsell opportunity",
+    "vi": "cơ hội bán thêm",
+    "example": "Every phone call is an upsell opportunity."
+   },
+   {
+    "en": "upsell to a premium plan",
+    "vi": "mời nâng cấp lên gói cao cấp",
+    "example": "The app tries to upsell you to a premium plan."
+   }
+  ],
+  "usage_notes": [
+   "upsell là mời mua bản tốt hơn/đắt hơn; cross-sell là mời mua thêm món liên quan khác.",
+   "Quá khứ là upsold (theo sell), không phải upselled."
+  ],
+  "confusables": [
+   {
+    "word": "cross-sell",
+    "note": "bán chéo: gợi ý món đi kèm khác loại."
+   }
+  ],
+  "related": [
+   "cross-sell",
+   "sales pitch",
+   "salesperson",
+   "bundle deal"
+  ]
+ },
+ "unboxing": {
+  "ipa": {
+   "uk": "/ʌnˈbɒksɪŋ/",
+   "us": "/ʌnˈbɑːksɪŋ/"
+  },
+  "syllables": "un·box·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: un-BOX-ing; UK /ˈbɒks/, US /ˈbɑːks/.",
+   "\"x\" là /ks/: đọc rõ cả /k/ và /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đập hộp (unboxing)",
+    "definition": "Việc mở hộp sản phẩm mới, thường quay video để giới thiệu cho người xem.",
+    "examples": [
+     {
+      "en": "He posts an unboxing video every week.",
+      "vi": "Tuần nào anh ấy cũng đăng một video đập hộp."
+     },
+     {
+      "en": "The unboxing shows everything inside the box.",
+      "vi": "Video đập hộp cho thấy mọi thứ trong hộp."
+     },
+     {
+      "en": "Nice packaging makes the unboxing more exciting.",
+      "vi": "Bao bì đẹp làm việc đập hộp thú vị hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "unbox"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "unboxed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "unboxing video",
+    "vi": "video đập hộp",
+    "example": "Unboxing videos are popular on YouTube."
+   },
+   {
+    "en": "unboxing experience",
+    "vi": "trải nghiệm mở hộp",
+    "example": "Brands care about the unboxing experience."
+   },
+   {
+    "en": "unbox a phone",
+    "vi": "đập hộp điện thoại",
+    "example": "Let's unbox the new phone together."
+   }
+  ],
+  "usage_notes": [
+   "Động từ gốc là unbox: \"I unboxed my new laptop.\"",
+   "Từ của thời mạng xã hội, dùng nhiều trong review công nghệ, mỹ phẩm."
+  ],
+  "related": [
+   "review",
+   "packaging",
+   "influencer",
+   "short video"
+  ]
+ },
+ "user-generated-content": {
+  "ipa": {
+   "uk": "/ˌjuːzə ˌdʒenəreɪtɪd ˈkɒntent/",
+   "us": "/ˌjuːzər ˌdʒenəreɪtɪd ˈkɑːntent/"
+  },
+  "syllables": "us·er-gen·er·at·ed con·tent",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"user\" đọc /ˈjuːzə/ với /j/ đầu, như \"diu-dơ\".",
+   "\"generated\" nhấn GEN: /ˈdʒenəreɪtɪd/; đuôi -ted đọc /tɪd/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nội dung do người dùng tạo (UGC)",
+    "definition": "Ảnh, video, bài đánh giá do khách hàng tự làm về sản phẩm, không phải do thương hiệu sản xuất.",
+    "examples": [
+     {
+      "en": "Customer photos are great user-generated content.",
+      "vi": "Ảnh khách hàng chụp là nội dung UGC rất tốt."
+     },
+     {
+      "en": "The brand shares user-generated content every week.",
+      "vi": "Thương hiệu chia sẻ nội dung do người dùng tạo mỗi tuần."
+     },
+     {
+      "en": "People trust user-generated content more than ads.",
+      "vi": "Mọi người tin nội dung từ người dùng hơn quảng cáo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "UGC"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "UGC creator",
+    "vi": "người làm nội dung UGC",
+    "example": "The brand hired five UGC creators."
+   },
+   {
+    "en": "share customer photos",
+    "vi": "chia sẻ ảnh khách hàng",
+    "example": "Ask before you share customer photos."
+   },
+   {
+    "en": "customer review",
+    "vi": "đánh giá của khách",
+    "example": "Customer reviews are a type of UGC."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được; viết tắt UGC rất phổ biến.",
+   "Nhớ xin phép trước khi đăng lại nội dung của khách."
+  ],
+  "synonyms": [
+   "UGC"
+  ],
+  "related": [
+   "testimonial",
+   "review",
+   "unboxing",
+   "content marketing"
+  ]
+ },
+ "unfollow": {
+  "ipa": {
+   "uk": "/ʌnˈfɒləʊ/",
+   "us": "/ʌnˈfɑːloʊ/"
+  },
+  "syllables": "un·fol·low",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: un-FOL-low.",
+   "UK /ʌnˈfɒləʊ/, US /ʌnˈfɑːloʊ/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "bỏ theo dõi (unfollow)",
+    "definition": "Ngừng theo dõi một người hay một trang trên mạng xã hội.",
+    "examples": [
+     {
+      "en": "I unfollowed him because he posts too much.",
+      "vi": "Tôi bỏ theo dõi anh ta vì đăng bài quá nhiều."
+     },
+     {
+      "en": "Many people unfollowed the brand after the scandal.",
+      "vi": "Nhiều người hủy theo dõi thương hiệu sau bê bối."
+     },
+     {
+      "en": "You can unfollow a page without unliking it.",
+      "vi": "Bạn có thể bỏ theo dõi trang mà không cần bỏ thích."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "unfollowed"
+   },
+   {
+    "label": "V-ing",
+    "form": "unfollowing"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "unfollows"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "unfollow somebody",
+    "vi": "bỏ theo dõi ai",
+    "example": "Why did you unfollow me?"
+   },
+   {
+    "en": "lose followers",
+    "vi": "mất người theo dõi",
+    "example": "The page lost 2,000 followers in a day."
+   },
+   {
+    "en": "mute",
+    "vi": "tắt thông báo, ẩn bài",
+    "example": "You can mute a friend instead of unfollowing."
+   }
+  ],
+  "usage_notes": [
+   "Không có giới từ sau unfollow: \"unfollow her\", không nói \"unfollow to her\".",
+   "Khác unfriend (hủy kết bạn) trên Facebook."
+  ],
+  "confusables": [
+   {
+    "word": "unfriend",
+    "note": "hủy kết bạn."
+   }
+  ],
+  "antonyms": [
+   "follow"
+  ],
+  "related": [
+   "follower",
+   "subscriber",
+   "block",
+   "mute"
+  ]
+ },
+ "upcycle": {
+  "ipa": {
+   "uk": "/ˈʌpsaɪkl/",
+   "us": "/ˈʌpsaɪkl/"
+  },
+  "syllables": "up·cy·cle",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: UP-cy-cle, khác với re-CY-cle.",
+   "“up” đọc /ʌp/ ngắn, bật nhẹ /p/ trước khi sang /s/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "tái chế sáng tạo",
+    "definition": "Biến đồ cũ, đồ bỏ đi thành món đồ mới đẹp hơn hoặc có giá trị hơn.",
+    "pattern": "upcycle A into B",
+    "examples": [
+     {
+      "en": "She upcycles old jeans into bags.",
+      "vi": "Cô ấy biến quần jean cũ thành túi xách."
+     },
+     {
+      "en": "Students upcycled plastic bottles into lamps.",
+      "vi": "Học sinh biến chai nhựa thành đèn trang trí."
+     },
+     {
+      "en": "This café upcycles old doors into tables.",
+      "vi": "Quán cà phê này làm bàn từ cánh cửa cũ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "upcycled"
+   },
+   {
+    "label": "V-ing",
+    "form": "upcycling"
+   },
+   {
+    "label": "Danh từ",
+    "form": "upcycling"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "upcycled furniture",
+    "vi": "đồ nội thất tái chế",
+    "example": "The shop sells upcycled furniture."
+   },
+   {
+    "en": "upcycling project",
+    "vi": "dự án tái chế sáng tạo"
+   },
+   {
+    "en": "upcycle old clothes",
+    "vi": "tái chế quần áo cũ"
+   }
+  ],
+  "usage_notes": [
+   "Từ mới, hay gặp trong chủ đề môi trường và thủ công (DIY).",
+   "Khác với “recycle”: upcycle giữ nguyên vật liệu, chỉ biến tấu thành đồ mới."
+  ],
+  "confusables": [
+   {
+    "word": "recycle",
+    "note": "tái chế qua xử lý công nghiệp."
+   }
+  ],
+  "related": [
+   "recycle",
+   "reuse",
+   "handmade",
+   "DIY"
+  ]
+ },
+ "use-chopsticks": {
+  "ipa": {
+   "uk": "/ˌjuːz ˈtʃɒpstɪks/",
+   "us": "/ˌjuːz ˈtʃɑːpstɪks/"
+  },
+  "syllables": "use chop·sticks",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“use” là động từ nên đọc /juːz/ (âm cuối /z/).",
+   "“chopsticks” có cụm /pst/ và /ks/: đọc chậm “chóp-stíks”, không bỏ âm cuối."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "dùng đũa, cầm đũa",
+    "definition": "Ăn bằng đôi đũa.",
+    "examples": [
+     {
+      "en": "Can you use chopsticks?",
+      "vi": "Bạn có biết dùng đũa không?"
+     },
+     {
+      "en": "Children in Vietnam learn to use chopsticks very young.",
+      "vi": "Trẻ em Việt Nam học cầm đũa từ rất sớm."
+     },
+     {
+      "en": "My English friend is learning to use chopsticks.",
+      "vi": "Bạn người Anh của tôi đang tập dùng đũa."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of chopsticks",
+    "vi": "một đôi đũa",
+    "example": "Could I have a pair of chopsticks?"
+   },
+   {
+    "en": "hold chopsticks",
+    "vi": "cầm đũa"
+   },
+   {
+    "en": "eat with chopsticks",
+    "vi": "ăn bằng đũa",
+    "example": "We eat rice with chopsticks."
+   }
+  ],
+  "usage_notes": [
+   "“Chopsticks” luôn số nhiều; đếm bằng “a pair of chopsticks”.",
+   "Đừng cắm đũa thẳng đứng vào bát cơm: nhiều nước châu Á coi là điềm xui."
+  ],
+  "related": [
+   "chopsticks",
+   "spoon",
+   "bowl",
+   "fork"
+  ]
+ },
+ "unity": {
+  "ipa": {
+   "uk": "/ˈjuːnəti/",
+   "us": "/ˈjuːnəti/"
+  },
+  "syllables": "u·ni·ty",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Bắt đầu bằng âm /j/: IU-nơ-ti. Vì vậy dùng “a unity”, không dùng “an unity”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự đoàn kết, sự thống nhất",
+    "definition": "Tình trạng mọi người cùng chung ý chí, cùng hành động vì một mục tiêu.",
+    "examples": [
+     {
+      "en": "Unity is strength.",
+      "vi": "Đoàn kết là sức mạnh."
+     },
+     {
+      "en": "The team showed great unity in the final.",
+      "vi": "Đội bóng thể hiện sự đoàn kết tuyệt vời trong trận chung kết."
+     },
+     {
+      "en": "National unity helped Vietnam win the war.",
+      "vi": "Khối đại đoàn kết dân tộc giúp Việt Nam chiến thắng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự thống nhất, hài hòa (của một tổng thể)",
+    "definition": "Sự kết hợp các phần thành một khối thống nhất, cân đối.",
+    "examples": [
+     {
+      "en": "The design has a nice sense of unity.",
+      "vi": "Thiết kế có sự hài hòa, thống nhất."
+     },
+     {
+      "en": "There's no unity between the two parts of the essay.",
+      "vi": "Hai phần của bài luận không liên kết với nhau."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "united"
+   },
+   {
+    "label": "Động từ",
+    "form": "unite"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "national unity",
+    "vi": "đoàn kết dân tộc"
+   },
+   {
+    "en": "show unity",
+    "vi": "thể hiện sự đoàn kết"
+   },
+   {
+    "en": "unity and solidarity",
+    "vi": "đoàn kết và tương trợ"
+   },
+   {
+    "en": "a sense of unity",
+    "vi": "tinh thần đoàn kết"
+   }
+  ],
+  "usage_notes": [
+   "Thường không đếm được. Động từ là “unite” (đoàn kết, hợp nhất).",
+   "“Solidarity” gần nghĩa, nhấn vào sự ủng hộ lẫn nhau giữa những người cùng cảnh."
+  ],
+  "confusables": [
+   {
+    "word": "union",
+    "note": "liên minh, công đoàn, sự hợp nhất (một tổ chức)."
+   }
+  ],
+  "synonyms": [
+   "solidarity",
+   "togetherness",
+   "harmony"
+  ],
+  "antonyms": [
+   "division",
+   "disunity"
+  ],
+  "related": [
+   "unite",
+   "reunify",
+   "team spirit",
+   "patriotism"
+  ]
+ },
+ "uncle-ho-s-soldiers": {
+  "ipa": {
+   "uk": "/ˌʌŋkl ˈhəʊz ˈsəʊldʒəz/",
+   "us": "/ˌʌŋkl ˈhoʊz ˈsoʊldʒərz/"
+  },
+  "syllables": "Un·cle Ho's sol·diers",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“soldiers” đọc /ˈsəʊldʒəz/: “d” và “i” hợp lại thành âm /dʒ/ (giống “gi”), không đọc “sôn-đi-ơ”.",
+   "“Ho's” đọc /həʊz/, có âm /z/ ở cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Bộ đội Cụ Hồ",
+    "definition": "Cách gọi trìu mến dành cho người lính Quân đội nhân dân Việt Nam.",
+    "examples": [
+     {
+      "en": "Uncle Ho's soldiers are always close to the people.",
+      "vi": "Bộ đội Cụ Hồ luôn gần gũi với nhân dân."
+     },
+     {
+      "en": "My grandpa is proud to be one of Uncle Ho's soldiers.",
+      "vi": "Ông tôi tự hào là một Bộ đội Cụ Hồ."
+     },
+     {
+      "en": "The song praises Uncle Ho's soldiers.",
+      "vi": "Bài hát ca ngợi Bộ đội Cụ Hồ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the qualities of Uncle Ho's soldiers",
+    "vi": "phẩm chất Bộ đội Cụ Hồ",
+    "example": "He shows the qualities of Uncle Ho's soldiers."
+   }
+  ],
+  "usage_notes": [
+   "“Uncle Ho” là cách người nước ngoài thường gọi Chủ tịch Hồ Chí Minh, dịch từ “Bác Hồ”.",
+   "Viết hoa “Uncle Ho” và có dấu nháy sở hữu: Uncle Ho's."
+  ],
+  "related": [
+   "soldier",
+   "army",
+   "Vietnam People's Army"
+  ]
+ },
+ "unpaid-leave": {
+  "ipa": {
+   "uk": "/ʌnˌpeɪd ˈliːv/",
+   "us": "/ʌnˌpeɪd ˈliːv/"
+  },
+  "syllables": "un·paid leave",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“unpaid” trọng âm âm hai: ăn-PÂYD.",
+   "“leave” có /iː/ dài và /v/ cuối, khác “live”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghỉ không lương",
+    "definition": "Thời gian nghỉ làm được công ty cho phép nhưng không được trả lương.",
+    "examples": [
+     {
+      "en": "I took a month of unpaid leave to travel.",
+      "vi": "Tôi nghỉ không lương một tháng để đi du lịch."
+     },
+     {
+      "en": "She asked for unpaid leave to care for her mother.",
+      "vi": "Cô ấy xin nghỉ không lương để chăm mẹ."
+     },
+     {
+      "en": "Unpaid leave must be approved by your manager.",
+      "vi": "Nghỉ không lương phải được quản lý duyệt."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take unpaid leave",
+    "vi": "nghỉ không lương"
+   },
+   {
+    "en": "paid leave",
+    "vi": "nghỉ có lương"
+   },
+   {
+    "en": "annual leave",
+    "vi": "nghỉ phép năm"
+   },
+   {
+    "en": "sick leave",
+    "vi": "nghỉ ốm"
+   }
+  ],
+  "usage_notes": [
+   "“Leave” ở đây là danh từ không đếm được: take two weeks' unpaid leave.",
+   "Đi với “on” khi đang nghỉ: She is on unpaid leave."
+  ],
+  "antonyms": [
+   "paid leave"
+  ],
+  "related": [
+   "annual leave",
+   "sick leave",
+   "holiday",
+   "human resources"
+  ]
+ },
+ "underwear": {
+  "ipa": {
+   "uk": "/ˈʌndəweə(r)/",
+   "us": "/ˈʌndərwer/"
+  },
+  "syllables": "un·der·wear",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: UN-der-wear.",
+   "“wear” đọc /weə/ như “ue-ơ”, không đọc “uia”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồ lót",
+    "definition": "Quần áo mặc sát người, bên trong quần áo khác.",
+    "examples": [
+     {
+      "en": "Pack enough underwear for the trip.",
+      "vi": "Mang đủ đồ lót cho chuyến đi."
+     },
+     {
+      "en": "Wash new underwear before you wear it.",
+      "vi": "Giặt đồ lót mới trước khi mặc."
+     },
+     {
+      "en": "Underwear is on the second floor of the shop.",
+      "vi": "Đồ lót bán ở tầng hai của cửa hàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Không đếm được",
+    "form": "underwear"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "thermal underwear",
+    "vi": "đồ lót giữ nhiệt"
+   },
+   {
+    "en": "a pair of underpants",
+    "vi": "một chiếc quần lót"
+   },
+   {
+    "en": "change your underwear",
+    "vi": "thay đồ lót"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: không nói “an underwear” hay “underwears”.",
+   "Cụ thể: quần lót là “underpants/pants” (Anh), “briefs”, “boxers”; áo ngực là “bra”."
+  ],
+  "synonyms": [
+   "undies",
+   "underclothes"
+  ],
+  "related": [
+   "pants",
+   "bra",
+   "socks",
+   "clothes"
+  ]
+ },
+ "urgent": {
+  "ipa": {
+   "uk": "/ˈɜːdʒənt/",
+   "us": "/ˈɝːdʒənt/"
+  },
+  "syllables": "ur·gent",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: UR-gent; /ɜː/ như “ơ” dài, “g” đọc /dʒ/.",
+   "Âm cuối /nt/ đọc nhẹ, không thành “gien”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "gấp, khẩn",
+    "definition": "Cần được xử lý ngay.",
+    "examples": [
+     {
+      "en": "I have an urgent message for the manager.",
+      "vi": "Tôi có tin khẩn cho quản lý."
+     },
+     {
+      "en": "This is urgent, please reply today.",
+      "vi": "Việc này gấp, vui lòng trả lời trong hôm nay."
+     },
+     {
+      "en": "The patient needs urgent care.",
+      "vi": "Bệnh nhân cần được cấp cứu ngay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "urgently"
+   },
+   {
+    "label": "Danh từ",
+    "form": "urgency"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "urgent matter",
+    "vi": "việc gấp"
+   },
+   {
+    "en": "urgent need",
+    "vi": "nhu cầu cấp thiết"
+   },
+   {
+    "en": "in urgent need of",
+    "vi": "đang rất cần"
+   },
+   {
+    "en": "urgent call",
+    "vi": "cuộc gọi khẩn"
+   }
+  ],
+  "usage_notes": [
+   "“urgent” là cần làm ngay; “important” là quan trọng nhưng chưa chắc gấp.",
+   "Trong email có thể ghi “URGENT” ở tiêu đề, nhưng đừng lạm dụng."
+  ],
+  "confusables": [
+   {
+    "word": "important",
+    "note": "quan trọng."
+   }
+  ],
+  "synonyms": [
+   "pressing",
+   "immediate"
+  ],
+  "antonyms": [
+   "non-urgent"
+  ],
+  "related": [
+   "priority",
+   "deadline",
+   "emergency",
+   "ASAP"
+  ]
+ },
+ "uzbekistan": {
+  "ipa": {
+   "uk": "/ʊzˌbekɪˈstɑːn/",
+   "us": "/ʊzˈbekɪstæn/"
+  },
+  "syllables": "Uz·bek·i·stan",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Giọng Anh nhấn âm cuối: uz-be-ki-STAN; giọng Mỹ nhấn “bek”.",
+   "Âm đầu /ʊz/ ngắn, “z” rung."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Uzbekistan",
+    "definition": "Quốc gia ở Trung Á trên Con đường Tơ lụa, thủ đô là Tashkent.",
+    "examples": [
+     {
+      "en": "Samarkand in Uzbekistan is on the Silk Road.",
+      "vi": "Samarkand ở Uzbekistan nằm trên Con đường Tơ lụa."
+     },
+     {
+      "en": "Uzbekistan has beautiful blue mosques.",
+      "vi": "Uzbekistan có những nhà thờ Hồi giáo màu xanh tuyệt đẹp."
+     },
+     {
+      "en": "Tashkent is the capital of Uzbekistan.",
+      "vi": "Tashkent là thủ đô của Uzbekistan."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch / Ngôn ngữ",
+    "form": "Uzbek"
+   }
+  ],
+  "usage_notes": [
+   "Người và tiếng Uzbekistan đều là “Uzbek”.",
+   "Uzbekistan là một trong hai nước trên thế giới bị bao quanh bởi các nước không giáp biển."
+  ],
+  "related": [
+   "Tashkent",
+   "Uzbek",
+   "Silk Road",
+   "Kazakhstan",
+   "Central Asia"
+  ]
+ },
+ "united-arab-emirates": {
+  "ipa": {
+   "uk": "/juˌnaɪtɪd ˌærəb ˈemɪrəts/",
+   "us": "/juˌnaɪtɪd ˌærəb ˈemərəts/"
+  },
+  "syllables": "U·nit·ed Ar·ab E·mir·ates",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“Emirates” nhấn âm đầu: EM-i-rates /ˈemɪrəts/.",
+   "“Arab” đọc /ˈærəb/, không đọc “a-ráp”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Các Tiểu vương quốc Ả Rập Thống nhất",
+    "definition": "Liên bang bảy tiểu vương quốc ở Trung Đông, thủ đô là Abu Dhabi, nổi tiếng với Dubai.",
+    "pattern": "the United Arab Emirates",
+    "examples": [
+     {
+      "en": "Dubai is in the United Arab Emirates.",
+      "vi": "Dubai thuộc Các Tiểu vương quốc Ả Rập Thống nhất."
+     },
+     {
+      "en": "Many Vietnamese fly to Europe via the United Arab Emirates.",
+      "vi": "Nhiều người Việt bay sang châu Âu qua UAE."
+     },
+     {
+      "en": "The United Arab Emirates has seven emirates.",
+      "vi": "UAE có bảy tiểu vương quốc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "UAE"
+   },
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Emirati"
+   }
+  ],
+  "usage_notes": [
+   "Luôn có “the”: the United Arab Emirates / the UAE.",
+   "Người UAE là “Emirati”; nói hằng ngày hay dùng viết tắt UAE /ˌjuː eɪ ˈiː/."
+  ],
+  "synonyms": [
+   "UAE"
+  ],
+  "related": [
+   "UAE",
+   "Dubai",
+   "Abu Dhabi",
+   "Emirati",
+   "Middle East"
+  ]
+ },
+ "ukraine": {
+  "ipa": {
+   "uk": "/juːˈkreɪn/",
+   "us": "/juːˈkreɪn/"
+  },
+  "syllables": "U·kraine",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: yu-KRAYN; chữ “U” đầu đọc /juː/ (diu), không đọc “u”.",
+   "“aine” đọc /eɪn/ như “rain”, không đọc “ai-nơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ukraine",
+    "definition": "Quốc gia ở Đông Âu, thủ đô là Kyiv.",
+    "examples": [
+     {
+      "en": "Kyiv is the capital of Ukraine.",
+      "vi": "Kyiv là thủ đô của Ukraine."
+     },
+     {
+      "en": "Ukraine grows a lot of wheat and sunflowers.",
+      "vi": "Ukraine trồng rất nhiều lúa mì và hoa hướng dương."
+     },
+     {
+      "en": "She has friends from Ukraine.",
+      "vi": "Cô ấy có bạn đến từ Ukraine."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch / Ngôn ngữ",
+    "form": "Ukrainian",
+    "ipa": "/juːˈkreɪniən/"
+   }
+  ],
+  "usage_notes": [
+   "Cách viết hiện nay là “Ukraine”, không có “the”; “the Ukraine” là cách gọi cũ.",
+   "Thủ đô nay thường viết “Kyiv” (cách viết cũ: Kiev)."
+  ],
+  "related": [
+   "Kyiv",
+   "Ukrainian",
+   "Europe",
+   "Poland"
+  ]
+ },
+ "united-kingdom": {
+  "ipa": {
+   "uk": "/juˌnaɪtɪd ˈkɪŋdəm/",
+   "us": "/juˌnaɪtɪd ˈkɪŋdəm/"
+  },
+  "syllables": "U·ni·ted King·dom",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn “KING”: the u-NI-ted KING-dom; “United” đọc /juˈnaɪtɪd/ (diu-nai-tid).",
+   "“dom” đọc nhẹ /dəm/, không đọc “đôm”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Anh (Vương quốc Anh)",
+    "definition": "Quốc gia gồm Anh (England), Scotland, xứ Wales và Bắc Ireland, thủ đô là London.",
+    "pattern": "the United Kingdom · the UK",
+    "examples": [
+     {
+      "en": "London is the capital of the United Kingdom.",
+      "vi": "London là thủ đô của Vương quốc Anh."
+     },
+     {
+      "en": "Many Vietnamese students study in the United Kingdom.",
+      "vi": "Nhiều sinh viên Việt Nam du học ở Vương quốc Anh."
+     },
+     {
+      "en": "The United Kingdom drives on the left.",
+      "vi": "Ở Vương quốc Anh, xe chạy bên trái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "the UK"
+   },
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "British",
+    "ipa": "/ˈbrɪtɪʃ/"
+   },
+   {
+    "label": "Tên đầy đủ",
+    "form": "the United Kingdom of Great Britain and Northern Ireland"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the UK",
+    "vi": "ở Vương quốc Anh",
+    "example": "My sister works as a nurse in the UK."
+   },
+   {
+    "en": "move to the UK",
+    "vi": "chuyển sang Anh sinh sống"
+   },
+   {
+    "en": "across the UK",
+    "vi": "trên khắp nước Anh"
+   }
+  ],
+  "usage_notes": [
+   "Luôn có “the”: the United Kingdom, the UK.",
+   "England chỉ là một phần của United Kingdom; người Scotland hay xứ Wales thường không thích bị gọi là “English”. Gọi chung là “British”."
+  ],
+  "confusables": [
+   {
+    "word": "England",
+    "note": "nước Anh (một phần của Vương quốc Anh)."
+   },
+   {
+    "word": "Great Britain",
+    "note": "đảo gồm Anh, Scotland và Wales; không gồm Bắc Ireland."
+   }
+  ],
+  "synonyms": [
+   "UK",
+   "Britain"
+  ],
+  "related": [
+   "London",
+   "England",
+   "Scotland",
+   "Wales",
+   "British"
+  ]
+ },
+ "united-states": {
+  "ipa": {
+   "uk": "/juˌnaɪtɪd ˈsteɪts/",
+   "us": "/juˌnaɪtɪd ˈsteɪts/"
+  },
+  "syllables": "U·ni·ted States",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn “STATES”: the u-NI-ted STATES; âm cuối /ts/ phải bật rõ.",
+   "“United” đọc /juˈnaɪtɪd/ (diu-nai-tid); giọng Mỹ “t” giữa đọc gần “đ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Hoa Kỳ (Mỹ)",
+    "definition": "Quốc gia ở Bắc Mỹ gồm 50 bang, thủ đô là Washington, D.C.",
+    "pattern": "the United States · the US · the USA",
+    "examples": [
+     {
+      "en": "Washington, D.C. is the capital of the United States.",
+      "vi": "Washington, D.C. là thủ đô của Hoa Kỳ."
+     },
+     {
+      "en": "My uncle has lived in the United States for twenty years.",
+      "vi": "Chú tôi đã sống ở Mỹ hai mươi năm."
+     },
+     {
+      "en": "The United States has fifty states.",
+      "vi": "Hoa Kỳ có năm mươi bang."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "the US / the USA"
+   },
+   {
+    "label": "Tên đầy đủ",
+    "form": "the United States of America"
+   },
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "American",
+    "ipa": "/əˈmerɪkən/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the United States",
+    "vi": "ở Mỹ",
+    "example": "She is studying in the United States."
+   },
+   {
+    "en": "the United States of America",
+    "vi": "Hợp chúng quốc Hoa Kỳ"
+   },
+   {
+    "en": "across the United States",
+    "vi": "trên khắp nước Mỹ"
+   }
+  ],
+  "usage_notes": [
+   "Luôn có “the”: the United States, the US.",
+   "Dù tên có “States” số nhiều, khi chỉ quốc gia vẫn dùng động từ số ít: The United States is…",
+   "Trong giao tiếp, người ta hay nói “America” hoặc “the States”."
+  ],
+  "confusables": [
+   {
+    "word": "America",
+    "note": "thường chỉ nước Mỹ, nhưng cũng có thể chỉ cả châu Mỹ."
+   }
+  ],
+  "synonyms": [
+   "America",
+   "US",
+   "USA"
+  ],
+  "related": [
+   "Washington",
+   "New York",
+   "American",
+   "Canada",
+   "Mexico"
+  ]
+ },
+ "uruguay": {
+  "ipa": {
+   "uk": "/ˈjʊərəɡwaɪ/",
+   "us": "/ˈjʊrəɡweɪ/"
+  },
+  "syllables": "U·ru·guay",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Tiếng Anh đọc YOOR-a-gwai: chữ “U” đầu là /jʊə/ (diu).",
+   "Giọng Mỹ âm cuối hay đọc /ɡweɪ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Uruguay",
+    "definition": "Quốc gia nhỏ ở đông nam Nam Mỹ, giữa Brazil và Argentina, thủ đô là Montevideo.",
+    "examples": [
+     {
+      "en": "Uruguay won the first World Cup in 1930.",
+      "vi": "Uruguay vô địch World Cup đầu tiên năm 1930."
+     },
+     {
+      "en": "Montevideo is the capital of Uruguay.",
+      "vi": "Montevideo là thủ đô của Uruguay."
+     },
+     {
+      "en": "Uruguay is famous for beef and football.",
+      "vi": "Uruguay nổi tiếng với thịt bò và bóng đá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Uruguayan",
+    "ipa": "/ˌjʊərəˈɡwaɪən/"
+   }
+  ],
+  "usage_notes": [
+   "Tính từ là “Uruguayan”."
+  ],
+  "confusables": [
+   {
+    "word": "Paraguay",
+    "note": "nước láng giềng không giáp biển."
+   }
+  ],
+  "related": [
+   "Montevideo",
+   "Paraguay",
+   "Argentina",
+   "Brazil"
+  ]
+ },
+ "uganda": {
+  "ipa": {
+   "uk": "/juːˈɡændə/",
+   "us": "/juːˈɡændə/"
+  },
+  "syllables": "U·gan·da",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ “U” đầu đọc /juː/ (diu): yoo-GAN-da.",
+   "Nhấn âm hai."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Uganda",
+    "definition": "Quốc gia không giáp biển ở Đông Phi, bên hồ Victoria, thủ đô là Kampala.",
+    "examples": [
+     {
+      "en": "Uganda is on the shore of Lake Victoria.",
+      "vi": "Uganda nằm bên bờ hồ Victoria."
+     },
+     {
+      "en": "Kampala is the capital of Uganda.",
+      "vi": "Kampala là thủ đô của Uganda."
+     },
+     {
+      "en": "Uganda is home to many mountain gorillas.",
+      "vi": "Uganda là nơi sinh sống của nhiều khỉ đột núi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Ugandan",
+    "ipa": "/juːˈɡændən/"
+   }
+  ],
+  "usage_notes": [
+   "Uganda được gọi là “viên ngọc của châu Phi”."
+  ],
+  "related": [
+   "Kampala",
+   "Kenya",
+   "Rwanda",
+   "Lake Victoria"
+  ]
+ },
+ "ukrainian": {
+  "ipa": {
+   "uk": "/juːˈkreɪniən/",
+   "us": "/juːˈkreɪniən/"
+  },
+  "syllables": "U·krai·ni·an",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: yoo-KRAY-ni-ən; mở đầu bằng /j/ như “iu”.",
+   "Cụm /kr/ đọc liền, không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiếng Ukraina",
+    "definition": "Ngôn ngữ chính thức của Ukraina.",
+    "examples": [
+     {
+      "en": "She speaks Ukrainian and English.",
+      "vi": "Cô ấy nói tiếng Ukraina và tiếng Anh."
+     },
+     {
+      "en": "Ukrainian uses the Cyrillic alphabet.",
+      "vi": "Tiếng Ukraina dùng bảng chữ cái Kirin."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(thuộc) Ukraina",
+    "definition": "Thuộc về nước Ukraina hoặc người Ukraina.",
+    "examples": [
+     {
+      "en": "We tried Ukrainian borscht at a restaurant.",
+      "vi": "Chúng tôi ăn thử súp củ dền Ukraina ở nhà hàng."
+     },
+     {
+      "en": "He studied at a Ukrainian university.",
+      "vi": "Anh ấy từng học ở một trường đại học Ukraina."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người Ukraina",
+    "definition": "Người mang quốc tịch hoặc gốc Ukraina.",
+    "examples": [
+     {
+      "en": "Two Ukrainians joined our English class.",
+      "vi": "Hai người Ukraina tham gia lớp tiếng Anh của chúng tôi."
+     },
+     {
+      "en": "My neighbour is a Ukrainian living in Nha Trang.",
+      "vi": "Hàng xóm tôi là người Ukraina sống ở Nha Trang."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ (nước)",
+    "form": "Ukraine",
+    "ipa": "/juːˈkreɪn/"
+   },
+   {
+    "label": "Số nhiều (người)",
+    "form": "Ukrainians"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "speak Ukrainian",
+    "vi": "nói tiếng Ukraina"
+   },
+   {
+    "en": "Ukrainian food",
+    "vi": "món ăn Ukraina"
+   },
+   {
+    "en": "Ukrainian culture",
+    "vi": "văn hóa Ukraina"
+   }
+  ],
+  "usage_notes": [
+   "Tên nước nói là “Ukraine”, không thêm “the” trong cách dùng hiện nay.",
+   "Viết hoa: Ukrainian, Ukraine."
+  ],
+  "related": [
+   "Ukraine",
+   "Russian",
+   "Polish"
+  ]
+ },
+ "unhealthy": {
+  "ipa": {
+   "uk": "/ʌnˈhelθi/",
+   "us": "/ʌnˈhelθi/"
+  },
+  "syllables": "un·health·y",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: un-HEL-thi. “th” là /θ/: đặt đầu lưỡi giữa hai răng thổi hơi, không đọc “t” hay “s”.",
+   "Âm /l/ trước /θ/ cần nâng lưỡi rõ."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "không tốt cho sức khỏe",
+    "definition": "Gây hại cho sức khỏe.",
+    "examples": [
+     {
+      "en": "Fried food is unhealthy if you eat it every day.",
+      "vi": "Đồ chiên rán không tốt nếu ăn hằng ngày."
+     },
+     {
+      "en": "Staying up late is an unhealthy habit.",
+      "vi": "Thức khuya là một thói quen không lành mạnh."
+     },
+     {
+      "en": "Sugary drinks are unhealthy for children.",
+      "vi": "Đồ uống nhiều đường không tốt cho trẻ em."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "ốm yếu, không khỏe mạnh",
+    "definition": "Ở trong tình trạng sức khỏe kém.",
+    "examples": [
+     {
+      "en": "The plant looks unhealthy because it needs more sun.",
+      "vi": "Cái cây trông yếu vì thiếu nắng."
+     },
+     {
+      "en": "He looked pale and unhealthy.",
+      "vi": "Anh ấy trông xanh xao, ốm yếu."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "không lành mạnh (mối quan hệ, cảm xúc)",
+    "definition": "Có hại về mặt tinh thần hoặc quan hệ.",
+    "examples": [
+     {
+      "en": "They are in an unhealthy relationship.",
+      "vi": "Họ đang ở trong một mối quan hệ độc hại."
+     },
+     {
+      "en": "Comparing yourself to others is unhealthy.",
+      "vi": "So sánh mình với người khác là không lành mạnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "unhealthier / more unhealthy"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "unhealthiest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "unhealthiness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "unhealthy food",
+    "vi": "đồ ăn không tốt cho sức khỏe",
+    "example": "Try to eat less unhealthy food."
+   },
+   {
+    "en": "unhealthy lifestyle",
+    "vi": "lối sống không lành mạnh"
+   },
+   {
+    "en": "unhealthy habit",
+    "vi": "thói quen có hại"
+   },
+   {
+    "en": "unhealthy diet",
+    "vi": "chế độ ăn không lành mạnh"
+   }
+  ],
+  "usage_notes": [
+   "“Unhealthy” dùng cho cả thứ gây hại (food, habit) lẫn người/vật đang yếu.",
+   "Đừng nhầm với “unhealthful” (rất ít dùng) hay “sick” (đang bị bệnh)."
+  ],
+  "confusables": [
+   {
+    "word": "ill/sick",
+    "note": "đang bị bệnh; “unhealthy” là không khỏe hoặc có hại nói chung."
+   }
+  ],
+  "synonyms": [
+   "harmful",
+   "bad for you"
+  ],
+  "antonyms": [
+   "healthy"
+  ],
+  "related": [
+   "health",
+   "junk food",
+   "fast food",
+   "exercise"
+  ]
+ },
+ "university-admission": {
+  "ipa": {
+   "uk": "/ˌjuːnɪˈvɜːsəti ədˈmɪʃn/",
+   "us": "/ˌjuːnɪˈvɜːrsəti ədˈmɪʃn/"
+  },
+  "syllables": "u·ni·ver·si·ty ad·mis·sion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“university” nhấn âm ba: yu-ni-VƠ-xi-ti, bắt đầu bằng /j/ nên đi với “a”, không phải “an”.",
+   "“admission” nhấn âm hai: ơd-MI-shần."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xét tuyển đại học; sự trúng tuyển đại học",
+    "definition": "Quá trình trường đại học chọn và nhận sinh viên; hoặc việc được nhận vào học.",
+    "examples": [
+     {
+      "en": "University admission depends on your exam scores.",
+      "vi": "Việc xét tuyển đại học phụ thuộc vào điểm thi của bạn."
+     },
+     {
+      "en": "She gained university admission in Ho Chi Minh City.",
+      "vi": "Cô ấy trúng tuyển một trường đại học ở TP.HCM."
+     },
+     {
+      "en": "Rules for university admission change every year.",
+      "vi": "Quy chế xét tuyển đại học thay đổi hằng năm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "university admissions"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "university admission process",
+    "vi": "quy trình xét tuyển đại học"
+   },
+   {
+    "en": "gain admission to",
+    "vi": "được nhận vào",
+    "example": "He gained admission to a top university."
+   },
+   {
+    "en": "admission requirements",
+    "vi": "điều kiện xét tuyển"
+   },
+   {
+    "en": "early admission",
+    "vi": "xét tuyển sớm"
+   }
+  ],
+  "usage_notes": [
+   "Văn bản của trường hay dùng số nhiều: “admissions” (phòng tuyển sinh = admissions office).",
+   "Mỹ hay nói “college admission”."
+  ],
+  "synonyms": [
+   "college admission",
+   "university entrance"
+  ],
+  "related": [
+   "apply-to-university",
+   "cut-off-score",
+   "acceptance-letter",
+   "graduation-exam"
+  ]
+ },
+ "user-flow": {
+  "ipa": {
+   "uk": "/ˈjuːzə fləʊ/",
+   "us": "/ˈjuːzər floʊ/"
+  },
+  "syllables": "us·er flow",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“User” đọc /ˈjuːzə/, chữ “s” đọc /z/, không đọc “diu-xơ”.",
+   "“Flow” đọc /fləʊ/ “flâu”, cụm /fl/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "luồng người dùng",
+    "definition": "Chuỗi các bước mà người dùng đi qua trên ứng dụng hoặc trang web để hoàn thành một việc.",
+    "examples": [
+     {
+      "en": "We mapped the user flow for checkout.",
+      "vi": "Chúng tôi vẽ luồng người dùng cho bước thanh toán."
+     },
+     {
+      "en": "A simple user flow keeps customers happy.",
+      "vi": "Luồng người dùng đơn giản khiến khách hàng hài lòng."
+     },
+     {
+      "en": "This user flow has too many steps.",
+      "vi": "Luồng người dùng này có quá nhiều bước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "user flows"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "map a user flow",
+    "vi": "vẽ luồng người dùng",
+    "example": "Let's map the user flow on the whiteboard."
+   },
+   {
+    "en": "sign-up user flow",
+    "vi": "luồng đăng ký",
+    "example": "The sign-up user flow takes only three steps."
+   },
+   {
+    "en": "user flow diagram",
+    "vi": "sơ đồ luồng người dùng",
+    "example": "Add a user flow diagram to the report."
+   }
+  ],
+  "usage_notes": [
+   "Thuật ngữ trong UX/UI; trong nhóm Việt Nam thường giữ nguyên tiếng Anh “user flow”.",
+   "Khác “user journey” (hành trình người dùng) ở chỗ user flow tập trung vào các màn hình và thao tác cụ thể."
+  ],
+  "confusables": [
+   {
+    "word": "user journey",
+    "note": "hành trình người dùng, bao quát hơn, gồm cả cảm xúc và bối cảnh."
+   }
+  ],
+  "related": [
+   "wireframe",
+   "user research",
+   "onboarding",
+   "prototype"
+  ]
+ },
+ "usability-test": {
+  "ipa": {
+   "uk": "/ˌjuːzəˈbɪləti test/",
+   "us": "/ˌjuːzəˈbɪləti test/"
+  },
+  "syllables": "us·a·bil·i·ty test",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“Usability” nhấn âm thứ ba: u-sa-BIL-i-ty; chữ “s” đọc /z/.",
+   "“Test” giữ âm cuối /st/, không đọc “tét”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kiểm thử tính dễ dùng",
+    "definition": "Buổi thử nghiệm cho người dùng thật dùng sản phẩm để tìm ra chỗ khó hiểu, khó thao tác.",
+    "examples": [
+     {
+      "en": "We ran a usability test with five students.",
+      "vi": "Chúng tôi làm kiểm thử tính dễ dùng với năm sinh viên."
+     },
+     {
+      "en": "The usability test showed the menu was confusing.",
+      "vi": "Buổi kiểm thử cho thấy menu gây khó hiểu."
+     },
+     {
+      "en": "Plan a usability test before launch.",
+      "vi": "Hãy lên kế hoạch kiểm thử tính dễ dùng trước khi ra mắt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "usability tests"
+   },
+   {
+    "label": "Danh từ (hoạt động)",
+    "form": "usability testing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "run a usability test",
+    "vi": "tiến hành kiểm thử tính dễ dùng",
+    "example": "We run a usability test every sprint."
+   },
+   {
+    "en": "usability test results",
+    "vi": "kết quả kiểm thử",
+    "example": "Share the usability test results with the team."
+   },
+   {
+    "en": "remote usability test",
+    "vi": "kiểm thử từ xa",
+    "example": "A remote usability test saves travel time."
+   }
+  ],
+  "usage_notes": [
+   "Người tham gia gọi là “participants” hoặc “testers”; họ thường được yêu cầu “think aloud” (vừa làm vừa nói suy nghĩ).",
+   "“Usability testing” dùng khi nói chung về hoạt động này."
+  ],
+  "confusables": [
+   {
+    "word": "user research",
+    "note": "nghiên cứu người dùng, rộng hơn usability test."
+   }
+  ],
+  "synonyms": [
+   "user testing"
+  ],
+  "related": [
+   "user research",
+   "prototype",
+   "user-friendly",
+   "feedback"
+  ]
+ },
+ "user-research": {
+  "ipa": {
+   "uk": "/ˈjuːzə rɪsɜːtʃ/",
+   "us": "/ˈjuːzər ˈriːsɜːrtʃ/"
+  },
+  "syllables": "us·er re·search",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“User” đọc /ˈjuːzə/, chữ “s” đọc /z/.",
+   "“Research” giọng Anh thường nhấn âm sau /rɪˈsɜːtʃ/; giọng Mỹ hay nhấn âm đầu /ˈriːsɜːrtʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghiên cứu người dùng",
+    "definition": "Việc tìm hiểu nhu cầu, thói quen, khó khăn của người dùng qua phỏng vấn, khảo sát, quan sát.",
+    "examples": [
+     {
+      "en": "User research showed that students study on phones.",
+      "vi": "Nghiên cứu người dùng cho thấy sinh viên học trên điện thoại."
+     },
+     {
+      "en": "We interviewed ten users for our user research.",
+      "vi": "Chúng tôi phỏng vấn mười người cho nghiên cứu người dùng."
+     },
+     {
+      "en": "Don't skip user research to save time.",
+      "vi": "Đừng bỏ qua nghiên cứu người dùng chỉ để tiết kiệm thời gian."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "conduct user research",
+    "vi": "tiến hành nghiên cứu người dùng",
+    "example": "We conduct user research before every new feature."
+   },
+   {
+    "en": "user research findings",
+    "vi": "kết quả nghiên cứu người dùng",
+    "example": "Share the user research findings with developers."
+   },
+   {
+    "en": "user interviews",
+    "vi": "phỏng vấn người dùng",
+    "example": "User interviews are a key part of user research."
+   }
+  ],
+  "usage_notes": [
+   "“Research” không đếm được: không nói “a user research” hay “user researches”.",
+   "Người làm công việc này gọi là “UX researcher”."
+  ],
+  "confusables": [
+   {
+    "word": "market research",
+    "note": "nghiên cứu thị trường, tập trung vào doanh số và đối thủ."
+   }
+  ],
+  "synonyms": [
+   "UX research"
+  ],
+  "related": [
+   "usability test",
+   "user flow",
+   "survey",
+   "interview"
+  ]
+ },
+ "user-friendly": {
+  "ipa": {
+   "uk": "/ˌjuːzə ˈfrendli/",
+   "us": "/ˌjuːzər ˈfrendli/"
+  },
+  "syllables": "us·er-friend·ly",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“Friendly” đọc /ˈfrendli/, chữ “i” câm; cụm /ndl/ đọc liền.",
+   "Nhấn mạnh ở “friend-”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "dễ dùng, thân thiện với người dùng",
+    "definition": "Dễ hiểu và dễ thao tác, kể cả với người không giỏi công nghệ.",
+    "examples": [
+     {
+      "en": "This banking app is very user-friendly.",
+      "vi": "Ứng dụng ngân hàng này rất dễ dùng."
+     },
+     {
+      "en": "My grandmother needs a user-friendly phone.",
+      "vi": "Bà tôi cần một chiếc điện thoại dễ dùng."
+     },
+     {
+      "en": "The new menu is more user-friendly.",
+      "vi": "Menu mới thân thiện với người dùng hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "more user-friendly"
+   },
+   {
+    "label": "Danh từ",
+    "form": "user-friendliness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "user-friendly interface",
+    "vi": "giao diện dễ dùng",
+    "example": "The app has a user-friendly interface."
+   },
+   {
+    "en": "user-friendly design",
+    "vi": "thiết kế thân thiện",
+    "example": "User-friendly design brings more customers."
+   },
+   {
+    "en": "make something user-friendly",
+    "vi": "làm cho cái gì dễ dùng",
+    "example": "We want to make the form more user-friendly."
+   }
+  ],
+  "usage_notes": [
+   "Có gạch nối khi đứng trước danh từ: a user-friendly app.",
+   "So sánh dùng “more/most”: more user-friendly, không nói “user-friendlier”."
+  ],
+  "confusables": [
+   {
+    "word": "friendly",
+    "note": "thân thiện (với người)."
+   },
+   {
+    "word": "easy to use",
+    "note": "dễ dùng; cách nói đơn giản hơn."
+   }
+  ],
+  "synonyms": [
+   "easy to use",
+   "intuitive",
+   "simple"
+  ],
+  "antonyms": [
+   "confusing",
+   "complicated"
+  ],
+  "related": [
+   "usability",
+   "interface",
+   "accessibility",
+   "design"
+  ]
+ },
+ "ui-designer": {
+  "ipa": {
+   "uk": "/ˌjuː ˈaɪ dɪˌzaɪnə/",
+   "us": "/ˌjuː ˈaɪ dɪˌzaɪnər/"
+  },
+  "syllables": "U·I de·sign·er",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái: “U-I” /ˌjuː ˈaɪ/ (diu-ai), không đọc “ui”.",
+   "“Designer” nhấn âm thứ hai: de-SIGN-er; “g” câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà thiết kế giao diện",
+    "definition": "Người thiết kế phần nhìn của ứng dụng, trang web: màu sắc, nút bấm, bố cục, biểu tượng.",
+    "examples": [
+     {
+      "en": "The UI designer made the buttons bigger.",
+      "vi": "Nhà thiết kế giao diện đã làm các nút to hơn."
+     },
+     {
+      "en": "She works as a UI designer in Ho Chi Minh City.",
+      "vi": "Cô ấy làm thiết kế giao diện ở TP. Hồ Chí Minh."
+     },
+     {
+      "en": "Our UI designer uses Figma every day.",
+      "vi": "Nhà thiết kế giao diện của chúng tôi dùng Figma hằng ngày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "UI designers"
+   },
+   {
+    "label": "Lĩnh vực",
+    "form": "UI design"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "junior UI designer",
+    "vi": "nhà thiết kế giao diện mới vào nghề",
+    "example": "We are hiring a junior UI designer."
+   },
+   {
+    "en": "UI/UX designer",
+    "vi": "nhà thiết kế UI/UX",
+    "example": "Many companies look for a UI/UX designer."
+   },
+   {
+    "en": "UI design",
+    "vi": "thiết kế giao diện",
+    "example": "He took an online course in UI design."
+   }
+  ],
+  "usage_notes": [
+   "UI viết tắt của “user interface” (giao diện người dùng).",
+   "Dùng mạo từ “a” vì “UI” bắt đầu bằng âm /j/: a UI designer."
+  ],
+  "confusables": [
+   {
+    "word": "UX designer",
+    "note": "nhà thiết kế trải nghiệm, lo phần luồng, cảm nhận khi dùng."
+   }
+  ],
+  "related": [
+   "UX designer",
+   "interface",
+   "Figma",
+   "layout"
+  ]
+ },
+ "ux-designer": {
+  "ipa": {
+   "uk": "/ˌjuː ˈeks dɪˌzaɪnə/",
+   "us": "/ˌjuː ˈeks dɪˌzaɪnər/"
+  },
+  "syllables": "U·X de·sign·er",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái: “U-X” /ˌjuː ˈeks/ (diu-ếch-s).",
+   "“Designer” nhấn âm thứ hai, chữ “g” câm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà thiết kế trải nghiệm người dùng",
+    "definition": "Người nghiên cứu nhu cầu người dùng và thiết kế luồng sử dụng để sản phẩm dễ dùng, hữu ích.",
+    "examples": [
+     {
+      "en": "The UX designer interviewed twenty users.",
+      "vi": "Nhà thiết kế UX đã phỏng vấn hai mươi người dùng."
+     },
+     {
+      "en": "A UX designer makes sure the app is easy to use.",
+      "vi": "Nhà thiết kế UX đảm bảo ứng dụng dễ dùng."
+     },
+     {
+      "en": "He switched from marketing to become a UX designer.",
+      "vi": "Anh ấy chuyển từ marketing sang làm thiết kế UX."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "UX designers"
+   },
+   {
+    "label": "Lĩnh vực",
+    "form": "UX design"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "senior UX designer",
+    "vi": "nhà thiết kế UX cấp cao",
+    "example": "The senior UX designer leads user research."
+   },
+   {
+    "en": "UX design",
+    "vi": "thiết kế trải nghiệm",
+    "example": "UX design focuses on how a product feels."
+   },
+   {
+    "en": "UX researcher",
+    "vi": "nhà nghiên cứu trải nghiệm",
+    "example": "The UX researcher works with the UX designer."
+   }
+  ],
+  "usage_notes": [
+   "UX viết tắt của “user experience” (trải nghiệm người dùng).",
+   "Dùng mạo từ “a” vì “UX” bắt đầu bằng âm /j/: a UX designer."
+  ],
+  "confusables": [
+   {
+    "word": "UI designer",
+    "note": "nhà thiết kế giao diện, lo phần nhìn."
+   }
+  ],
+  "related": [
+   "UI designer",
+   "user research",
+   "user flow",
+   "usability test"
+  ]
+ },
+ "ulaanbaatar": {
+  "ipa": {
+   "uk": "/ˌuːlɑːnˈbɑːtɑː/",
+   "us": "/ˌuːlɑːnˈbɑːtɑːr/"
+  },
+  "syllables": "U·laan·baa·tar",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc “u-lan-BA-ta”, nhấn âm thứ ba; “aa” là /ɑː/ dài.",
+   "Giọng Mỹ có /r/ ở cuối, giọng Anh thì không."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ulan Bator (thủ đô Mông Cổ)",
+    "definition": "Thủ đô và thành phố lớn nhất của Mông Cổ, được xem là một trong những thủ đô lạnh nhất thế giới.",
+    "examples": [
+     {
+      "en": "Ulaanbaatar is the capital of Mongolia.",
+      "vi": "Ulan Bator là thủ đô của Mông Cổ."
+     },
+     {
+      "en": "Winter in Ulaanbaatar can reach minus thirty degrees.",
+      "vi": "Mùa đông ở Ulan Bator có thể xuống âm ba mươi độ."
+     },
+     {
+      "en": "About half of Mongolia's people live in Ulaanbaatar.",
+      "vi": "Khoảng một nửa dân số Mông Cổ sống ở Ulan Bator."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Ulaanbaatar",
+    "vi": "ở Ulan Bator",
+    "example": "My friend teaches English in Ulaanbaatar."
+   }
+  ],
+  "usage_notes": [
+   "Tên này có nhiều cách viết: Ulaanbaatar (cách chính thức hiện nay), Ulan Bator (cách cũ, quen thuộc trong tiếng Việt).",
+   "Tên có nghĩa là “anh hùng đỏ” trong tiếng Mông Cổ."
+  ],
+  "confusables": [
+   {
+    "word": "Ulan Bator",
+    "note": "cách viết cũ của cùng một thành phố."
+   }
+  ],
+  "related": [
+   "Mongolia",
+   "Mongolian",
+   "capital",
+   "steppe"
+  ]
+ },
+ "useful-life": {
+  "ipa": {
+   "uk": "/ˌjuːsfl ˈlaɪf/",
+   "us": "/ˌjuːsfl ˈlaɪf/"
+  },
+  "syllables": "use·ful life",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“useful” đọc /ˈjuːsfl/: YOOS-fəl, âm /s/ không rung.",
+   "“life” có /f/ cuối, cắn nhẹ môi dưới."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thời gian sử dụng hữu ích",
+    "definition": "Số năm ước tính một tài sản còn tạo ra lợi ích, dùng để tính khấu hao.",
+    "examples": [
+     {
+      "en": "The useful life of this machine is ten years.",
+      "vi": "Thời gian sử dụng hữu ích của máy này là mười năm."
+     },
+     {
+      "en": "Laptops usually have a useful life of three years.",
+      "vi": "Máy tính xách tay thường có thời gian sử dụng ba năm."
+     },
+     {
+      "en": "We depreciate the truck over its useful life.",
+      "vi": "Chúng tôi khấu hao chiếc xe tải trong suốt thời gian sử dụng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "estimated useful life",
+    "vi": "thời gian sử dụng ước tính"
+   },
+   {
+    "en": "over its useful life",
+    "vi": "trong suốt thời gian sử dụng"
+   },
+   {
+    "en": "extend the useful life",
+    "vi": "kéo dài thời gian sử dụng",
+    "example": "Regular servicing can extend the useful life of a car."
+   }
+  ],
+  "usage_notes": [
+   "Ở Việt Nam, khung thời gian trích khấu hao cho từng loại tài sản được quy định trong văn bản của Bộ Tài chính.",
+   "Ngoài kế toán, cụm này cũng dùng chung: “the useful life of a battery” (tuổi thọ pin)."
+  ],
+  "related": [
+   "depreciation",
+   "amortisation",
+   "fixed asset",
+   "asset"
+  ]
+ },
+ "unearned-revenue": {
+  "ipa": {
+   "uk": "/ʌnˌɜːnd ˈrevənjuː/",
+   "us": "/ʌnˌɜːrnd ˈrevənuː/"
+  },
+  "syllables": "un·earned rev·e·nue",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“unearned” đọc /ʌnˈɜːnd/: un-URND, hai âm tiết.",
+   "“revenue” nhấn âm đầu: REV-ə-nyoo (Anh), REV-ə-noo (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "doanh thu chưa thực hiện",
+    "definition": "Tiền khách đã trả trước cho hàng hóa, dịch vụ mà doanh nghiệp chưa cung cấp.",
+    "examples": [
+     {
+      "en": "A one-year gym membership paid upfront is unearned revenue.",
+      "vi": "Tiền thẻ tập gym một năm trả trước là doanh thu chưa thực hiện."
+     },
+     {
+      "en": "Unearned revenue is a liability, not income.",
+      "vi": "Doanh thu chưa thực hiện là nợ phải trả, không phải thu nhập."
+     },
+     {
+      "en": "Each month, part of the unearned revenue becomes revenue.",
+      "vi": "Mỗi tháng, một phần doanh thu chưa thực hiện được ghi nhận vào doanh thu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "recognise unearned revenue",
+    "vi": "ghi nhận doanh thu chưa thực hiện"
+   },
+   {
+    "en": "deferred revenue",
+    "vi": "doanh thu hoãn lại"
+   }
+  ],
+  "usage_notes": [
+   "Trong hệ thống tài khoản Việt Nam, đây là tài khoản 3387.",
+   "Tài liệu quốc tế hay dùng “deferred revenue” hoặc “contract liabilities”."
+  ],
+  "synonyms": [
+   "deferred revenue",
+   "deferred income"
+  ],
+  "related": [
+   "revenue",
+   "accrued expense",
+   "liability",
+   "adjusting entry"
+  ]
+ },
+ "unwrap": {
+  "ipa": {
+   "uk": "/ʌnˈræp/",
+   "us": "/ʌnˈræp/"
+  },
+  "syllables": "un·wrap",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm sau: un-RAP; chữ “w” câm.",
+   "Âm /p/ cuối bật nhẹ, không đọc “un-ráp-pơ”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "mở quà, bóc quà",
+    "definition": "Gỡ bỏ lớp giấy gói hoặc bao bì bên ngoài một món quà hay vật gì đó.",
+    "pattern": "unwrap + N (a present, a gift)",
+    "examples": [
+     {
+      "en": "The kids couldn't wait to unwrap their presents.",
+      "vi": "Bọn trẻ nóng lòng muốn mở quà."
+     },
+     {
+      "en": "She unwrapped the gift slowly and smiled.",
+      "vi": "Cô ấy từ từ mở gói quà và mỉm cười."
+     },
+     {
+      "en": "Unwrap the candy before you give it to the baby.",
+      "vi": "Bóc vỏ kẹo trước khi đưa cho em bé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "unwrapped",
+    "ipa": "/ʌnˈræpt/"
+   },
+   {
+    "label": "V-ing",
+    "form": "unwrapping"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "unwraps"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "unwrap a present",
+    "vi": "mở quà"
+   },
+   {
+    "en": "unwrap a gift",
+    "vi": "bóc quà"
+   }
+  ],
+  "usage_notes": [
+   "Tiền tố “un-” mang nghĩa ngược lại: wrap (gói) → unwrap (mở).",
+   "Gấp đôi “p” khi thêm -ed, -ing: unwrapped, unwrapping."
+  ],
+  "synonyms": [
+   "open"
+  ],
+  "antonyms": [
+   "wrap"
+  ],
+  "related": [
+   "wrap a present",
+   "present",
+   "gift",
+   "wrapping paper"
+  ]
+ },
+ "unlikely": {
+  "ipa": {
+   "uk": "/ʌnˈlaɪkli/",
+   "us": "/ʌnˈlaɪkli/"
+  },
+  "syllables": "un·like·ly",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm thứ hai: un-LIKE-ly.",
+   "Tiền tố “un-” đọc /ʌn/ như “ăn”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "khó xảy ra, ít khả năng",
+    "definition": "Không có nhiều khả năng xảy ra hoặc là sự thật.",
+    "pattern": "be unlikely to + V · it is unlikely (that) ...",
+    "examples": [
+     {
+      "en": "It's unlikely to snow in Ho Chi Minh City.",
+      "vi": "Rất khó có tuyết ở TP.HCM."
+     },
+     {
+      "en": "He's unlikely to pass without studying.",
+      "vi": "Không học thì khó mà đậu."
+     },
+     {
+      "en": "Rolling two sixes in a row is unlikely.",
+      "vi": "Gieo hai lần liền ra số sáu là ít khả năng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lạ, khó tin",
+    "definition": "Không giống như người ta mong đợi.",
+    "examples": [
+     {
+      "en": "They became friends in an unlikely place.",
+      "vi": "Họ trở thành bạn ở một nơi không ngờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "more unlikely"
+   },
+   {
+    "label": "Danh từ",
+    "form": "unlikelihood"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "highly unlikely",
+    "vi": "rất khó xảy ra",
+    "example": "It's highly unlikely he'll come."
+   },
+   {
+    "en": "very unlikely",
+    "vi": "rất ít khả năng"
+   },
+   {
+    "en": "unlikely event",
+    "vi": "sự việc khó xảy ra",
+    "example": "In the unlikely event of a fire, use the stairs."
+   }
+  ],
+  "usage_notes": [
+   "“Unlikely” nằm giữa “impossible” và “even chance” trên thang xác suất.",
+   "“Highly unlikely” là cụm rất tự nhiên, thay cho “very unlikely”."
+  ],
+  "confusables": [
+   {
+    "word": "unlike",
+    "note": "không giống, khác với (giới từ)."
+   }
+  ],
+  "synonyms": [
+   "improbable",
+   "doubtful"
+  ],
+  "antonyms": [
+   "likely",
+   "probable"
+  ],
+  "related": [
+   "likely",
+   "impossible",
+   "possible",
+   "certain"
+  ]
  }
 }

@@ -297,5 +297,7547 @@
    "salad",
    "vegetarian"
   ]
+ },
+ "vocabulary": {
+  "ipa": {
+   "uk": "/vəˈkæbjələri/",
+   "us": "/voʊˈkæbjəleri/"
+  },
+  "syllables": "vo·cab·u·la·ry",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm tiết thứ hai: vơ-KE-biu-lơ-ri.",
+   "Âm /v/ cắn môi dưới, không đọc thành “b”.",
+   "Giọng Mỹ: vâu-KE-biơ-le-ri."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "từ vựng, vốn từ",
+    "definition": "Tất cả các từ mà một người biết hoặc dùng; hoặc các từ của một ngôn ngữ, chủ đề.",
+    "pattern": "build/expand your vocabulary",
+    "examples": [
+     {
+      "en": "Reading helps you build your vocabulary.",
+      "vi": "Đọc sách giúp bạn tăng vốn từ."
+     },
+     {
+      "en": "She has a large English vocabulary.",
+      "vi": "Cô ấy có vốn từ tiếng Anh phong phú."
+     },
+     {
+      "en": "Learn ten new vocabulary words a day.",
+      "vi": "Mỗi ngày học mười từ vựng mới."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bộ từ vựng (theo chủ đề)",
+    "definition": "Những từ dùng trong một lĩnh vực.",
+    "pattern": "+ vocabulary",
+    "examples": [
+     {
+      "en": "This lesson covers weather vocabulary.",
+      "vi": "Bài này gồm từ vựng về thời tiết."
+     },
+     {
+      "en": "Medical vocabulary is hard to remember.",
+      "vi": "Từ vựng y khoa khó nhớ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vocabularies"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "vocab (thân mật)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "build your vocabulary",
+    "vi": "mở rộng vốn từ"
+   },
+   {
+    "en": "new vocabulary",
+    "vi": "từ vựng mới"
+   },
+   {
+    "en": "a wide/large vocabulary",
+    "vi": "vốn từ phong phú"
+   },
+   {
+    "en": "vocabulary list",
+    "vi": "danh sách từ vựng"
+   }
+  ],
+  "usage_notes": [
+   "Thường không đếm được khi chỉ “từ vựng” nói chung: learn vocabulary, không nói “learn vocabularies”.",
+   "Muốn đếm, dùng “words”: I learned 20 new words."
+  ],
+  "confusables": [
+   {
+    "word": "word",
+    "note": "một từ."
+   },
+   {
+    "word": "grammar",
+    "note": "ngữ pháp."
+   }
+  ],
+  "synonyms": [
+   "words",
+   "vocab"
+  ],
+  "related": [
+   "word",
+   "grammar",
+   "dictionary",
+   "language"
+  ]
+ },
+ "village": {
+  "ipa": {
+   "uk": "/ˈvɪlɪdʒ/",
+   "us": "/ˈvɪlɪdʒ/"
+  },
+  "syllables": "vil·lage",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm đầu: VI-lij. Âm /v/ cắn môi dưới.",
+   "“-age” đọc /ɪdʒ/ (ij), không đọc “ây-giơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "làng, ngôi làng",
+    "definition": "Khu dân cư nhỏ ở nông thôn.",
+    "pattern": "in a village",
+    "examples": [
+     {
+      "en": "My grandparents live in a small village.",
+      "vi": "Ông bà tôi sống ở một ngôi làng nhỏ."
+     },
+     {
+      "en": "Bat Trang is a famous pottery village.",
+      "vi": "Bát Tràng là làng gốm nổi tiếng."
+     },
+     {
+      "en": "Everyone in the village knows each other.",
+      "vi": "Mọi người trong làng đều quen biết nhau."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dân làng (the village)",
+    "definition": "Toàn bộ người dân trong làng.",
+    "examples": [
+     {
+      "en": "The whole village came to the festival.",
+      "vi": "Cả làng đến dự lễ hội."
+     },
+     {
+      "en": "The village helped them rebuild the house.",
+      "vi": "Dân làng giúp họ dựng lại nhà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "villages"
+   },
+   {
+    "label": "Danh từ",
+    "form": "villager (dân làng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "small village",
+    "vi": "làng nhỏ"
+   },
+   {
+    "en": "fishing village",
+    "vi": "làng chài",
+    "example": "We visited a fishing village near Mui Ne."
+   },
+   {
+    "en": "craft village",
+    "vi": "làng nghề"
+   },
+   {
+    "en": "village life",
+    "vi": "cuộc sống ở làng quê"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “in a village”, không nói “at a village” khi nói nơi sống.",
+   "Làng nghề truyền thống Việt Nam hay dịch là “craft village” hoặc “traditional village”."
+  ],
+  "confusables": [
+   {
+    "word": "villa",
+    "note": "biệt thự."
+   },
+   {
+    "word": "town",
+    "note": "thị trấn (lớn hơn làng)."
+   }
+  ],
+  "antonyms": [
+   "city"
+  ],
+  "related": [
+   "town",
+   "countryside",
+   "farm",
+   "villager"
+  ]
+ },
+ "volleyball": {
+  "ipa": {
+   "uk": "/ˈvɒlibɔːl/",
+   "us": "/ˈvɑːlibɔːl/"
+  },
+  "syllables": "vol·ley·ball",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: VOL-ley-ball. “v” chạm răng môi, không đọc “b”.",
+   "Âm “ley” đọc /li/ ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bóng chuyền",
+    "definition": "Môn thể thao đánh bóng qua lưới bằng tay.",
+    "examples": [
+     {
+      "en": "We play volleyball on the beach in Nha Trang.",
+      "vi": "Chúng tôi chơi bóng chuyền trên bãi biển Nha Trang."
+     },
+     {
+      "en": "She's on the school volleyball team.",
+      "vi": "Cô ấy ở đội bóng chuyền của trường."
+     },
+     {
+      "en": "Volleyball is popular in Vietnamese villages.",
+      "vi": "Bóng chuyền phổ biến ở các làng quê Việt Nam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "volleyballs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play volleyball",
+    "vi": "chơi bóng chuyền"
+   },
+   {
+    "en": "beach volleyball",
+    "vi": "bóng chuyền bãi biển"
+   },
+   {
+    "en": "volleyball court",
+    "vi": "sân bóng chuyền"
+   },
+   {
+    "en": "volleyball team",
+    "vi": "đội bóng chuyền"
+   }
+  ],
+  "usage_notes": [
+   "Nói “play volleyball”, không có mạo từ.",
+   "Khi chỉ quả bóng thì đếm được: a volleyball."
+  ],
+  "related": [
+   "net",
+   "ball",
+   "sport",
+   "team"
+  ]
+ },
+ "video-game": {
+  "ipa": {
+   "uk": "/ˈvɪdiəʊ ɡeɪm/",
+   "us": "/ˈvɪdioʊ ɡeɪm/"
+  },
+  "syllables": "vid·e·o game",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“video” nhấn âm đầu: VID-ee-oh; không đọc “vi-đê-ô”.",
+   "Nhấn “VID-” mạnh nhất cả cụm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trò chơi điện tử",
+    "definition": "Trò chơi trên máy tính, máy chơi game, điện thoại.",
+    "examples": [
+     {
+      "en": "My brother plays video games after school.",
+      "vi": "Em trai tôi chơi điện tử sau giờ học."
+     },
+     {
+      "en": "This video game is very popular with teenagers.",
+      "vi": "Trò chơi điện tử này rất được thiếu niên ưa chuộng."
+     },
+     {
+      "en": "Don't play video games too late.",
+      "vi": "Đừng chơi điện tử khuya quá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "video games"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play video games",
+    "vi": "chơi điện tử"
+   },
+   {
+    "en": "video game console",
+    "vi": "máy chơi game"
+   },
+   {
+    "en": "video game addiction",
+    "vi": "nghiện game"
+   }
+  ],
+  "usage_notes": [
+   "Thường viết rời “video game”, có khi viết liền “videogame”.",
+   "Giao tiếp hằng ngày người ta hay chỉ nói “games”."
+  ],
+  "synonyms": [
+   "computer game"
+  ],
+  "related": [
+   "game",
+   "console",
+   "player",
+   "online"
+  ]
+ },
+ "video": {
+  "ipa": {
+   "uk": "/ˈvɪdiəʊ/",
+   "us": "/ˈvɪdioʊ/"
+  },
+  "syllables": "vid·e·o",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: VID-ee-oh. Ba âm tiết, “v” chạm răng môi.",
+   "Không đọc “vi-đê-ô” với âm “ê”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đoạn phim, video",
+    "definition": "Hình ảnh động được ghi lại để xem.",
+    "examples": [
+     {
+      "en": "I watched a funny video on YouTube.",
+      "vi": "Tôi xem một video hài trên YouTube."
+     },
+     {
+      "en": "She made a video of her trip.",
+      "vi": "Cô ấy làm video về chuyến đi."
+     },
+     {
+      "en": "Send me the video, please.",
+      "vi": "Gửi tôi đoạn video nhé."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "quay video",
+    "definition": "Ghi lại bằng máy quay (Anh – Anh).",
+    "examples": [
+     {
+      "en": "They videoed the whole wedding.",
+      "vi": "Họ quay lại toàn bộ đám cưới."
+     },
+     {
+      "en": "Can you video me dancing?",
+      "vi": "Quay video tôi nhảy được không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "videos"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "videoed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "watch a video",
+    "vi": "xem video"
+   },
+   {
+    "en": "make a video",
+    "vi": "làm video"
+   },
+   {
+    "en": "video call",
+    "vi": "cuộc gọi video",
+    "example": "I video call my parents every week."
+   },
+   {
+    "en": "music video",
+    "vi": "video ca nhạc (MV)"
+   },
+   {
+    "en": "upload a video",
+    "vi": "đăng video"
+   }
+  ],
+  "usage_notes": [
+   "“MV” trong tiếng Việt là “music video”.",
+   "Động từ quay phim người Mỹ thường dùng “film” hoặc “record”."
+  ],
+  "synonyms": [
+   "clip",
+   "film",
+   "recording"
+  ],
+  "related": [
+   "camera",
+   "film",
+   "online",
+   "YouTube"
+  ]
+ },
+ "violin": {
+  "ipa": {
+   "uk": "/ˌvaɪəˈlɪn/",
+   "us": "/ˌvaɪəˈlɪn/"
+  },
+  "syllables": "vi·o·lin",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm cuối: vi-o-LIN. Không nhấn âm đầu như “VI-ô-lông”.",
+   "“v” chạm răng trên vào môi dưới."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đàn vi-ô-lông",
+    "definition": "Nhạc cụ bốn dây, kẹp dưới cằm và kéo bằng vĩ.",
+    "examples": [
+     {
+      "en": "She plays the violin in the school orchestra.",
+      "vi": "Cô ấy chơi vi-ô-lông trong dàn nhạc của trường."
+     },
+     {
+      "en": "Learning the violin takes a lot of practice.",
+      "vi": "Học vi-ô-lông cần luyện tập rất nhiều."
+     },
+     {
+      "en": "The violin sounded sad and beautiful.",
+      "vi": "Tiếng vi-ô-lông nghe buồn mà đẹp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "violins"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "violinist"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play the violin",
+    "vi": "chơi vi-ô-lông"
+   },
+   {
+    "en": "violin lesson",
+    "vi": "buổi học vi-ô-lông"
+   },
+   {
+    "en": "violin bow",
+    "vi": "vĩ đàn vi-ô-lông"
+   },
+   {
+    "en": "first violin",
+    "vi": "bè vi-ô-lông thứ nhất"
+   }
+  ],
+  "usage_notes": [
+   "Người chơi: “violinist” /ˌvaɪəˈlɪnɪst/.",
+   "Trong nhạc dân gian, đàn này còn gọi là “fiddle”."
+  ],
+  "confusables": [
+   {
+    "word": "viola",
+    "note": "đàn viola, lớn hơn vi-ô-lông một chút."
+   },
+   {
+    "word": "cello",
+    "note": "đàn cello, lớn, đặt trên sàn."
+   }
+  ],
+  "synonyms": [
+   "fiddle"
+  ],
+  "related": [
+   "cello",
+   "orchestra",
+   "bow",
+   "string",
+   "musician"
+  ]
+ },
+ "violet": {
+  "ipa": {
+   "uk": "/ˈvaɪələt/",
+   "us": "/ˈvaɪələt/"
+  },
+  "syllables": "vi·o·let",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VI-o-let, “vi” đọc /vaɪ/ như “vai”, không đọc “vi-ô-lét”.",
+   "Âm /v/ đầu chạm răng trên vào môi dưới."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "màu tím nhạt, màu tím xanh",
+    "definition": "Màu tím pha xanh, giống màu hoa violet.",
+    "examples": [
+     {
+      "en": "Violet is my favourite colour.",
+      "vi": "Tím nhạt là màu tôi thích nhất."
+     },
+     {
+      "en": "The sky turned violet after sunset.",
+      "vi": "Bầu trời chuyển sang màu tím sau hoàng hôn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hoa violet, hoa vi-ô-lét",
+    "definition": "Loài hoa nhỏ màu tím, có mùi thơm.",
+    "examples": [
+     {
+      "en": "Grandma planted violets near the gate.",
+      "vi": "Bà trồng hoa violet gần cổng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "có màu tím nhạt",
+    "definition": "Có màu tím pha xanh.",
+    "examples": [
+     {
+      "en": "She wore a violet scarf.",
+      "vi": "Cô ấy quàng một chiếc khăn màu tím nhạt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "violets"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ultraviolet",
+    "vi": "tia cực tím (UV)"
+   },
+   {
+    "en": "violet flowers",
+    "vi": "hoa màu tím"
+   }
+  ],
+  "usage_notes": [
+   "Trong giao tiếp, người ta dùng “purple” nhiều hơn; “violet” là sắc tím xanh cụ thể hơn, hay gặp trong hội họa và vật lý.",
+   "Cũng là tên riêng cho nữ: Violet."
+  ],
+  "confusables": [
+   {
+    "word": "purple",
+    "note": "màu tím nói chung."
+   },
+   {
+    "word": "violent",
+    "note": "bạo lực /ˈvaɪələnt/; chỉ thêm chữ “n”."
+   }
+  ],
+  "synonyms": [
+   "purple",
+   "lilac"
+  ],
+  "related": [
+   "purple",
+   "pink",
+   "colour",
+   "lavender"
+  ]
+ },
+ "vulnerability": {
+  "ipa": {
+   "uk": "/ˌvʌlnərəˈbɪləti/",
+   "us": "/ˌvʌlnərəˈbɪləti/"
+  },
+  "syllables": "vul·ner·a·bil·i·ty",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Từ dài sáu âm tiết, nhấn chính ở “BIL”: vul-ner-a-BIL-i-ty, nhấn phụ ở “vul”.",
+   "Giọng Mỹ đọc “t” gần như “đ” nhẹ: /ˌvʌlnərəˈbɪləɾi/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lỗ hổng bảo mật",
+    "definition": "Điểm yếu trong phần mềm hay hệ thống mà kẻ tấn công có thể lợi dụng.",
+    "pattern": "a vulnerability in + N",
+    "examples": [
+     {
+      "en": "The team found a vulnerability in the login page.",
+      "vi": "Đội đã tìm ra một lỗ hổng bảo mật ở trang đăng nhập."
+     },
+     {
+      "en": "Hackers used a known vulnerability to break in.",
+      "vi": "Tin tặc lợi dụng một lỗ hổng đã biết để xâm nhập."
+     },
+     {
+      "en": "Update the app quickly to fix this vulnerability.",
+      "vi": "Hãy cập nhật ứng dụng nhanh để vá lỗ hổng này."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự dễ bị tổn thương",
+    "definition": "Tình trạng yếu, dễ bị hại về thể chất hoặc tinh thần.",
+    "examples": [
+     {
+      "en": "Old people's vulnerability to scams worries many families.",
+      "vi": "Người già dễ bị lừa khiến nhiều gia đình lo lắng."
+     },
+     {
+      "en": "He wasn't afraid to show his vulnerability.",
+      "vi": "Anh ấy không ngại để lộ sự yếu đuối của mình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vulnerabilities"
+   },
+   {
+    "label": "Tính từ",
+    "form": "vulnerable",
+    "ipa": "/ˈvʌlnərəbl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "security vulnerability",
+    "vi": "lỗ hổng bảo mật"
+   },
+   {
+    "en": "fix a vulnerability",
+    "vi": "vá lỗ hổng"
+   },
+   {
+    "en": "exploit a vulnerability",
+    "vi": "khai thác lỗ hổng",
+    "example": "Attackers exploited a vulnerability in the old server."
+   },
+   {
+    "en": "critical vulnerability",
+    "vi": "lỗ hổng nghiêm trọng"
+   }
+  ],
+  "usage_notes": [
+   "Lỗ hổng nằm “in” phần mềm: a vulnerability in Windows.",
+   "Khi nói về người, “vulnerability to” = dễ bị ảnh hưởng bởi: vulnerability to disease."
+  ],
+  "synonyms": [
+   "weakness",
+   "flaw",
+   "security hole"
+  ],
+  "antonyms": [
+   "strength"
+  ],
+  "related": [
+   "exploit",
+   "security patch",
+   "threat",
+   "bug"
+  ]
+ },
+ "viewing": {
+  "ipa": {
+   "uk": "/ˈvjuːɪŋ/",
+   "us": "/ˈvjuːɪŋ/"
+  },
+  "syllables": "view·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /ˈvjuːɪŋ/ như “viu-inh”, có âm /j/ nhẹ sau “v”.",
+   "Âm cuối /ŋ/, không bật “g”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "buổi xem nhà",
+    "definition": "Lần đến xem trực tiếp căn nhà, căn hộ trước khi thuê hoặc mua.",
+    "pattern": "arrange / book a viewing",
+    "examples": [
+     {
+      "en": "We have a viewing at 10 a.m. on Saturday.",
+      "vi": "Chúng tôi có lịch xem nhà lúc 10 giờ sáng thứ Bảy."
+     },
+     {
+      "en": "The agent arranged three viewings for us.",
+      "vi": "Môi giới sắp xếp cho chúng tôi xem ba căn."
+     },
+     {
+      "en": "I fell in love with the flat at the first viewing.",
+      "vi": "Tôi mê căn hộ ngay từ lần xem đầu tiên."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "việc xem, buổi chiếu",
+    "definition": "Việc xem phim, chương trình TV hoặc buổi trưng bày.",
+    "examples": [
+     {
+      "en": "The film is not suitable for family viewing.",
+      "vi": "Bộ phim không phù hợp để cả gia đình cùng xem."
+     },
+     {
+      "en": "There's a private viewing of the paintings tonight.",
+      "vi": "Tối nay có buổi xem tranh riêng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "viewings"
+   },
+   {
+    "label": "Động từ",
+    "form": "view"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "arrange a viewing",
+    "vi": "hẹn lịch xem nhà"
+   },
+   {
+    "en": "book a viewing",
+    "vi": "đặt lịch xem"
+   },
+   {
+    "en": "viewing by appointment",
+    "vi": "xem nhà theo lịch hẹn"
+   },
+   {
+    "en": "public viewing",
+    "vi": "buổi xem chung (bóng đá, sự kiện)"
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh, “viewing” là từ chuẩn khi nói đi xem nhà; ở Mỹ cũng nói “showing”.",
+   "Đi với “a”: have a viewing, không nói “have a view” với nghĩa này."
+  ],
+  "confusables": [
+   {
+    "word": "view",
+    "note": "tầm nhìn, quang cảnh: a sea view; khác viewing (buổi xem nhà)."
+   }
+  ],
+  "synonyms": [
+   "showing",
+   "house viewing"
+  ],
+  "related": [
+   "house hunting",
+   "landlord",
+   "listing",
+   "show flat"
+  ]
+ },
+ "valuation": {
+  "ipa": {
+   "uk": "/ˌvæljuˈeɪʃn/",
+   "us": "/ˌvæljuˈeɪʃn/"
+  },
+  "syllables": "val·u·a·tion",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn vào “A”: val-u-A-tion; đuôi “tion” đọc /ʃn/.",
+   "“val” có âm /æ/ mở và “u” đọc /ju/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "định giá",
+    "definition": "Việc ước tính giá trị bằng tiền của nhà đất, tài sản hay công ty, hoặc con số được ước tính đó.",
+    "examples": [
+     {
+      "en": "The bank sent an expert for a valuation of the house.",
+      "vi": "Ngân hàng cử chuyên viên đến định giá căn nhà."
+     },
+     {
+      "en": "The valuation was lower than we expected.",
+      "vi": "Mức định giá thấp hơn chúng tôi mong đợi."
+     },
+     {
+      "en": "The startup reached a valuation of $100 million.",
+      "vi": "Startup đạt mức định giá 100 triệu đô."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "valuations"
+   },
+   {
+    "label": "Động từ",
+    "form": "value"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "property valuation",
+    "vi": "định giá bất động sản"
+   },
+   {
+    "en": "carry out a valuation",
+    "vi": "tiến hành định giá"
+   },
+   {
+    "en": "company valuation",
+    "vi": "định giá doanh nghiệp"
+   }
+  ],
+  "usage_notes": [
+   "Động từ là “value”: The house was valued at 8 billion dong.",
+   "Người làm định giá là “valuer” (Anh) hoặc “appraiser” (Mỹ)."
+  ],
+  "synonyms": [
+   "appraisal",
+   "assessment"
+  ],
+  "related": [
+   "market price",
+   "asking price",
+   "property",
+   "mortgage"
+  ]
+ },
+ "var": {
+  "ipa": {
+   "uk": "/ˌviː eɪ ˈɑː/",
+   "us": "/ˌviː eɪ ˈɑːr/"
+  },
+  "syllables": "V·A·R",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Thường đánh vần từng chữ: V-A-R (/viː eɪ ɑː/); một số bình luận viên đọc thành một từ /vɑː/.",
+   "Chữ “A” đọc /eɪ/ như “ây”, chữ “R” Anh đọc /ɑː/, Mỹ /ɑːr/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "VAR (Video Assistant Referee): công nghệ video hỗ trợ trọng tài",
+    "definition": "Hệ thống trọng tài xem lại video để kiểm tra bàn thắng, phạt đền, thẻ đỏ và nhầm lẫn danh tính.",
+    "examples": [
+     {
+      "en": "VAR cancelled the goal because of offside.",
+      "vi": "VAR hủy bàn thắng vì việt vị."
+     },
+     {
+      "en": "The referee went to the screen to check VAR.",
+      "vi": "Trọng tài ra màn hình để xem lại VAR."
+     },
+     {
+      "en": "Big V-League matches now use VAR.",
+      "vi": "Các trận lớn ở V-League giờ đã dùng VAR."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "VAR check",
+    "vi": "kiểm tra VAR",
+    "example": "There was a long VAR check after the goal."
+   },
+   {
+    "en": "VAR review",
+    "vi": "xem lại bằng VAR"
+   },
+   {
+    "en": "overturned by VAR",
+    "vi": "bị VAR đảo ngược quyết định"
+   }
+  ],
+  "usage_notes": [
+   "VAR là viết tắt của “video assistant referee”; trong câu dùng như danh từ, không cần “the”: “VAR checked it.”",
+   "Có thể chỉ cả hệ thống lẫn trọng tài ngồi trong phòng video."
+  ],
+  "related": [
+   "referee",
+   "offside",
+   "handball",
+   "penalty"
+  ]
+ },
+ "volley": {
+  "ipa": {
+   "uk": "/ˈvɒli/",
+   "us": "/ˈvɑːli/"
+  },
+  "syllables": "vol·ley",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VOL-li; Anh /ɒ/, Mỹ /ɑː/.",
+   "Đuôi “-ey” đọc /i/, không đọc “lây”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cú vô lê",
+    "definition": "Cú đánh hoặc đá bóng khi bóng còn đang ở trên không, chưa chạm đất.",
+    "examples": [
+     {
+      "en": "He scored with a powerful volley.",
+      "vi": "Anh ấy ghi bàn bằng một cú vô lê uy lực."
+     },
+     {
+      "en": "That volley was the goal of the season.",
+      "vi": "Cú vô lê đó là bàn thắng đẹp nhất mùa."
+     },
+     {
+      "en": "She hit a volley at the net.",
+      "vi": "Cô ấy vô lê ngay trên lưới."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đá/đánh vô lê",
+    "definition": "Đá hoặc đánh bóng trước khi bóng chạm đất.",
+    "examples": [
+     {
+      "en": "He volleyed the ball into the top corner.",
+      "vi": "Anh ấy vô lê bóng vào góc cao."
+     },
+     {
+      "en": "Try to volley it before it bounces.",
+      "vi": "Thử đánh vô lê trước khi bóng nảy."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "loạt (đạn, câu hỏi)",
+    "definition": "Nhiều thứ được bắn ra hoặc đưa ra cùng lúc liên tục.",
+    "pattern": "a volley of + N",
+    "examples": [
+     {
+      "en": "The minister faced a volley of questions.",
+      "vi": "Bộ trưởng phải đối mặt với một loạt câu hỏi dồn dập."
+     },
+     {
+      "en": "Soldiers fired a volley into the air.",
+      "vi": "Binh lính bắn một loạt đạn lên trời."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "volleys"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "volleyed"
+   },
+   {
+    "label": "V-ing",
+    "form": "volleying"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "half-volley",
+    "vi": "cú đá/đánh nửa vô lê"
+   },
+   {
+    "en": "hit a volley",
+    "vi": "tung cú vô lê"
+   },
+   {
+    "en": "a volley of questions",
+    "vi": "một loạt câu hỏi"
+   }
+  ],
+  "usage_notes": [
+   "Trong quần vợt, “volley” là đánh bóng trên không gần lưới.",
+   "“Volleyball” (bóng chuyền) có gốc từ từ này."
+  ],
+  "related": [
+   "volleyball",
+   "score a goal",
+   "bicycle kick"
+  ]
+ },
+ "vine": {
+  "ipa": {
+   "uk": "/vaɪn/",
+   "us": "/vaɪn/"
+  },
+  "syllables": "vine",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm đầu /v/ phải rung môi dưới chạm răng trên; không đọc “vai” kiểu “wai”.",
+   "Nguyên âm đôi /aɪ/, kết thúc /n/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dây leo",
+    "definition": "Cây có thân dài, mềm, leo hoặc bò lên tường, giàn, cây khác.",
+    "examples": [
+     {
+      "en": "Vines covered the old wall.",
+      "vi": "Dây leo phủ kín bức tường cũ."
+     },
+     {
+      "en": "We grow bitter melon vines on a trellis.",
+      "vi": "Nhà tôi trồng mướp đắng trên giàn."
+     },
+     {
+      "en": "The monkey swung from a vine.",
+      "vi": "Con khỉ đu trên một sợi dây leo."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cây nho",
+    "definition": "Cây nho, thường trồng để lấy quả làm rượu.",
+    "examples": [
+     {
+      "en": "Ninh Thuan has many grape vines.",
+      "vi": "Ninh Thuận có nhiều vườn nho."
+     },
+     {
+      "en": "The vines produce grapes in summer.",
+      "vi": "Cây nho cho quả vào mùa hè."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vines"
+   },
+   {
+    "label": "Danh từ (vườn nho)",
+    "form": "vineyard",
+    "ipa": "/ˈvɪnjəd/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "climbing vine",
+    "vi": "dây leo"
+   },
+   {
+    "en": "grape vine",
+    "vi": "cây nho"
+   },
+   {
+    "en": "on the vine",
+    "vi": "còn trên cây (chưa hái)",
+    "example": "Tomatoes taste best when they ripen on the vine."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "hear it on the grapevine",
+    "vi": "nghe phong thanh, nghe đồn",
+    "example": "I heard it on the grapevine that she's leaving."
+   }
+  ],
+  "usage_notes": [
+   "“Vineyard” đọc /ˈvɪnjəd/, khác nguyên âm với “vine”."
+  ],
+  "confusables": [
+   {
+    "word": "wine",
+    "note": "rượu vang /waɪn/; khác âm đầu /v/ và /w/."
+   }
+  ],
+  "synonyms": [
+   "creeper",
+   "climber"
+  ],
+  "related": [
+   "ivy",
+   "grape",
+   "climb"
+  ]
+ },
+ "visit-the-graves": {
+  "ipa": {
+   "uk": "/ˈvɪzɪt ðə ɡreɪvz/",
+   "us": "/ˈvɪzɪt ðə ɡreɪvz/"
+  },
+  "syllables": "vis·it the graves",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"visit\" có \"s\" đọc /z/: VI-zit; \"graves\" kết thúc bằng /vz/, nhớ đọc cả /v/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi thăm mộ, tảo mộ",
+    "definition": "Đến nghĩa trang để thắp hương, dọn dẹp mộ người thân.",
+    "pattern": "visit the graves of + người",
+    "examples": [
+     {
+      "en": "We visit the graves before Tet every year.",
+      "vi": "Năm nào chúng tôi cũng đi thăm mộ trước Tết."
+     },
+     {
+      "en": "Families visit the graves during Tomb-sweeping Day.",
+      "vi": "Các gia đình đi tảo mộ vào Tết Thanh minh."
+     },
+     {
+      "en": "Dad took us to visit the graves of our grandparents.",
+      "vi": "Bố đưa chúng tôi đi thăm mộ ông bà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "visited the graves"
+   },
+   {
+    "label": "V-ing",
+    "form": "visiting the graves"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clean the graves",
+    "vi": "dọn mộ",
+    "example": "We cleaned the graves and lit incense."
+   },
+   {
+    "en": "visit a grave",
+    "vi": "viếng một ngôi mộ",
+    "example": "She visits her husband's grave every week."
+   }
+  ],
+  "usage_notes": [
+   "Nếu chỉ một ngôi mộ thì dùng \"visit somebody's grave\"; \"the graves\" dùng khi thăm mộ nhiều người trong họ."
+  ],
+  "related": [
+   "grave",
+   "cemetery",
+   "Tomb-sweeping Day",
+   "incense"
+  ]
+ },
+ "vu-lan-festival": {
+  "ipa": {
+   "uk": "/ˌvuː ˈlɑːn ˌfestɪvl/",
+   "us": "/ˌvuː ˈlɑːn ˌfestɪvl/"
+  },
+  "syllables": "Vu Lan fes·ti·val",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"Vu Lan\" là tên riêng tiếng Việt; IPA ở đây chỉ là cách đọc gần đúng của người nói tiếng Anh.",
+   "\"festival\" trọng âm ở âm đầu: FES-ti-vəl, âm cuối /vl/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lễ Vu Lan",
+    "definition": "Lễ Phật giáo vào rằm tháng Bảy âm lịch, để báo hiếu cha mẹ và tưởng nhớ người đã khuất.",
+    "examples": [
+     {
+      "en": "The Vu Lan festival takes place on the fifteenth day of the seventh lunar month.",
+      "vi": "Lễ Vu Lan diễn ra vào ngày rằm tháng Bảy âm lịch."
+     },
+     {
+      "en": "Pagodas are crowded during the Vu Lan festival.",
+      "vi": "Các chùa đông người vào dịp lễ Vu Lan."
+     },
+     {
+      "en": "At the Vu Lan festival, people thank their parents.",
+      "vi": "Vào lễ Vu Lan, mọi người bày tỏ lòng biết ơn cha mẹ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "celebrate the Vu Lan festival",
+    "vi": "mừng lễ Vu Lan",
+    "example": "We celebrate the Vu Lan festival at the local pagoda."
+   }
+  ],
+  "usage_notes": [
+   "Khi giới thiệu với người nước ngoài có thể nói \"a Buddhist festival to honour parents\" hoặc gọi là \"Ullambana\"."
+  ],
+  "synonyms": [
+   "Ullambana"
+  ],
+  "related": [
+   "filial piety",
+   "pin a rose",
+   "pagoda",
+   "Buddhism"
+  ]
+ },
+ "votive-paper": {
+  "ipa": {
+   "uk": "/ˈvəʊtɪv ˌpeɪpə(r)/",
+   "us": "/ˈvoʊtɪv ˌpeɪpər/"
+  },
+  "syllables": "vo·tive pa·per",
+  "level": "C2",
+  "pronunciation_tips": [
+   "\"votive\" đọc /ˈvəʊtɪv/ (\"vâu-tiv\"), \"v\" chạm môi dưới, không đọc thành /b/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vàng mã",
+    "definition": "Đồ làm bằng giấy (tiền, quần áo, nhà cửa) đốt để cúng người đã khuất.",
+    "examples": [
+     {
+      "en": "People burn votive paper at the end of the ceremony.",
+      "vi": "Người ta đốt vàng mã sau khi cúng xong."
+     },
+     {
+      "en": "Hang Ma Street sells votive paper and lanterns.",
+      "vi": "Phố Hàng Mã bán vàng mã và đèn lồng."
+     },
+     {
+      "en": "Many pagodas ask visitors not to burn votive paper.",
+      "vi": "Nhiều chùa khuyên khách không đốt vàng mã."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "burn votive paper",
+    "vi": "đốt vàng mã",
+    "example": "They burn votive paper on the fifteenth of the month."
+   },
+   {
+    "en": "votive paper money",
+    "vi": "tiền âm phủ, tiền vàng mã",
+    "example": "Votive paper money is sold in every market."
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: some votive paper. Còn gọi là \"joss paper\" hoặc \"ghost money\" (tiền âm phủ)."
+  ],
+  "synonyms": [
+   "joss paper",
+   "ghost money"
+  ],
+  "related": [
+   "incense",
+   "altar",
+   "ancestor worship"
+  ]
+ },
+ "vulture": {
+  "ipa": {
+   "uk": "/ˈvʌltʃə/",
+   "us": "/ˈvʌltʃər/"
+  },
+  "syllables": "vul·ture",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: VĂL-chơ; \"ture\" đọc /tʃə/ như \"chơ\".",
+   "Âm đầu /v/ rung môi, không đọc thành /b/ hay /w/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chim kền kền",
+    "definition": "Loài chim lớn đầu trọc, ăn xác động vật chết.",
+    "examples": [
+     {
+      "en": "Vultures circled over the dead buffalo.",
+      "vi": "Kền kền lượn vòng trên xác con trâu chết."
+     },
+     {
+      "en": "Vultures help keep nature clean.",
+      "vi": "Kền kền giúp làm sạch thiên nhiên."
+     },
+     {
+      "en": "The vulture has a bald head.",
+      "vi": "Kền kền có cái đầu trọc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "kẻ trục lợi, kẻ rình rập",
+    "definition": "Người lợi dụng khó khăn, bất hạnh của người khác để kiếm lời.",
+    "examples": [
+     {
+      "en": "After the flood, vultures bought land cheaply.",
+      "vi": "Sau trận lũ, những kẻ trục lợi mua đất giá rẻ."
+     },
+     {
+      "en": "The media vultures waited outside the hospital.",
+      "vi": "Đám nhà báo săn tin rình rập bên ngoài bệnh viện."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vultures",
+    "ipa": "/ˈvʌltʃəz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "circle like vultures",
+    "vi": "lượn như kền kền (rình rập)",
+    "example": "Reporters circled like vultures."
+   },
+   {
+    "en": "vulture fund",
+    "vi": "quỹ kền kền (mua nợ xấu giá rẻ)",
+    "example": "A vulture fund bought the company's debt."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa bóng luôn mang sắc thái tiêu cực, chê bai."
+  ],
+  "related": [
+   "eagle",
+   "hawk",
+   "bird",
+   "prey"
+  ]
+ },
+ "version-control": {
+  "ipa": {
+   "uk": "/ˈvɜːʃn kənˌtrəʊl/",
+   "us": "/ˈvɜːrʒn kənˌtroʊl/"
+  },
+  "syllables": "ver·sion con·trol",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“Version” Anh đọc /ˈvɜːʃn/ (VƠ-shn), Mỹ đọc /ˈvɜːrʒn/ (âm “gi”).",
+   "“Control” nhấn âm hai: kơn-TRÂUL."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quản lý phiên bản",
+    "definition": "Hệ thống ghi lại mọi thay đổi trong mã nguồn hay tài liệu để có thể xem lại, quay lại.",
+    "examples": [
+     {
+      "en": "We use Git for version control.",
+      "vi": "Chúng tôi dùng Git để quản lý phiên bản."
+     },
+     {
+      "en": "Without version control, it's easy to lose code.",
+      "vi": "Không có quản lý phiên bản thì rất dễ mất mã."
+     },
+     {
+      "en": "Version control lets the whole team work on one project.",
+      "vi": "Quản lý phiên bản cho cả nhóm cùng làm một dự án."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "version control system",
+    "vi": "hệ thống quản lý phiên bản"
+   },
+   {
+    "en": "under version control",
+    "vi": "được quản lý phiên bản"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được. Git là công cụ quản lý phiên bản phổ biến nhất."
+  ],
+  "synonyms": [
+   "source control"
+  ],
+  "related": [
+   "merge",
+   "source code",
+   "backup",
+   "code review"
+  ]
+ },
+ "video-camera": {
+  "ipa": {
+   "uk": "/ˈvɪdiəʊ ˌkæmərə/",
+   "us": "/ˈvɪdioʊ ˌkæmərə/"
+  },
+  "syllables": "vid·e·o cam·er·a",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“Video” nhấn âm đầu: VI-đi-âu; chữ “i” đầu đọc /ɪ/, không đọc “vai”.",
+   "“Camera” có ba âm tiết nhưng âm giữa rất nhẹ: KÆM-rơ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy quay phim, máy quay video",
+    "definition": "Máy dùng để quay phim, ghi hình.",
+    "examples": [
+     {
+      "en": "My father recorded our wedding with an old video camera.",
+      "vi": "Bố tôi quay đám cưới chúng tôi bằng máy quay cũ."
+     },
+     {
+      "en": "Most people use their phones instead of video cameras now.",
+      "vi": "Giờ hầu hết mọi người dùng điện thoại thay máy quay."
+     },
+     {
+      "en": "The TV crew set up three video cameras.",
+      "vi": "Ê-kíp truyền hình dựng ba máy quay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "video cameras"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "digital video camera",
+    "vi": "máy quay kỹ thuật số"
+   },
+   {
+    "en": "security camera",
+    "vi": "camera an ninh"
+   },
+   {
+    "en": "record with a video camera",
+    "vi": "quay bằng máy quay"
+   }
+  ],
+  "usage_notes": [
+   "Máy quay gia đình nhỏ còn gọi là “camcorder”. Camera an ninh là “security camera” hay “CCTV camera”."
+  ],
+  "synonyms": [
+   "camcorder"
+  ],
+  "related": [
+   "camera",
+   "webcam",
+   "video call",
+   "drone"
+  ]
+ },
+ "video-call": {
+  "ipa": {
+   "uk": "/ˈvɪdiəʊ kɔːl/",
+   "us": "/ˈvɪdioʊ kɔːl/"
+  },
+  "syllables": "vid·e·o call",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“Video”: VI-đi-âu; “call” có /ɔː/ tròn môi và /l/ cuối.",
+   "Nhấn “video”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cuộc gọi video",
+    "definition": "Cuộc gọi qua mạng có cả hình và tiếng.",
+    "pattern": "on a video call",
+    "examples": [
+     {
+      "en": "I have a video call with my parents every Sunday.",
+      "vi": "Chủ nhật nào tôi cũng gọi video cho bố mẹ."
+     },
+     {
+      "en": "The job interview will be by video call.",
+      "vi": "Buổi phỏng vấn sẽ diễn ra qua gọi video."
+     },
+     {
+      "en": "My grandma learned to make video calls on Zalo.",
+      "vi": "Bà tôi đã học cách gọi video trên Zalo."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "gọi video",
+    "definition": "Gọi cho ai bằng cuộc gọi video.",
+    "examples": [
+     {
+      "en": "She video called her boyfriend in Japan.",
+      "vi": "Cô ấy gọi video cho bạn trai ở Nhật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "video calls"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "make a video call",
+    "vi": "gọi video"
+   },
+   {
+    "en": "on a video call",
+    "vi": "đang trong cuộc gọi video"
+   },
+   {
+    "en": "join a video call",
+    "vi": "tham gia cuộc gọi video"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng “make/have a video call”; nói với ai thì “video call someone” (thân mật)."
+  ],
+  "synonyms": [
+   "video chat"
+  ],
+  "related": [
+   "webcam",
+   "phone call",
+   "microphone"
+  ]
+ },
+ "volume": {
+  "ipa": {
+   "uk": "/ˈvɒljuːm/",
+   "us": "/ˈvɑːljuːm/"
+  },
+  "syllables": "vol·ume",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VOL-yuum; giọng Mỹ: VAAL-yuum.",
+   "Âm /lj/ nối liền: “l-y”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "âm lượng",
+    "definition": "Độ to nhỏ của âm thanh từ TV, loa, điện thoại.",
+    "pattern": "turn the volume up/down",
+    "examples": [
+     {
+      "en": "Can you turn the volume down? The baby is sleeping.",
+      "vi": "Bạn vặn nhỏ âm lượng được không? Em bé đang ngủ."
+     },
+     {
+      "en": "The volume is too low; I can't hear anything.",
+      "vi": "Âm lượng nhỏ quá, tôi chẳng nghe thấy gì."
+     },
+     {
+      "en": "Press this button to adjust the volume.",
+      "vi": "Bấm nút này để chỉnh âm lượng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khối lượng, số lượng",
+    "definition": "Lượng lớn của thứ gì đó.",
+    "examples": [
+     {
+      "en": "The volume of traffic increases before Tet.",
+      "vi": "Lượng xe cộ tăng trước Tết."
+     },
+     {
+      "en": "We received a large volume of emails.",
+      "vi": "Chúng tôi nhận một lượng lớn email."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thể tích, dung tích",
+    "definition": "Lượng không gian mà vật chiếm hoặc chứa được.",
+    "examples": [
+     {
+      "en": "What is the volume of this bottle?",
+      "vi": "Thể tích của cái chai này là bao nhiêu?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tập (sách)",
+    "definition": "Một cuốn trong bộ sách nhiều cuốn.",
+    "examples": [
+     {
+      "en": "The dictionary comes in two volumes.",
+      "vi": "Cuốn từ điển gồm hai tập."
+     },
+     {
+      "en": "I've read volume one of the series.",
+      "vi": "Tôi đã đọc tập một của bộ truyện."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "volumes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "turn up the volume",
+    "vi": "tăng âm lượng"
+   },
+   {
+    "en": "turn down the volume",
+    "vi": "giảm âm lượng"
+   },
+   {
+    "en": "full volume",
+    "vi": "âm lượng tối đa"
+   },
+   {
+    "en": "volume button",
+    "vi": "nút âm lượng"
+   },
+   {
+    "en": "sales volume",
+    "vi": "doanh số (lượng bán)"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “turn up/down” để tăng/giảm âm lượng; “speak up” khi muốn người khác nói to hơn.",
+   "Nghĩa “tập sách” thường viết tắt “vol.”: vol. 2."
+  ],
+  "synonyms": [
+   "loudness",
+   "amount",
+   "capacity"
+  ],
+  "related": [
+   "speaker",
+   "sound",
+   "settings",
+   "earphones"
+  ]
+ },
+ "verification-code": {
+  "ipa": {
+   "uk": "/ˌverɪfɪˈkeɪʃn kəʊd/",
+   "us": "/ˌverɪfɪˈkeɪʃn koʊd/"
+  },
+  "syllables": "ver·i·fi·ca·tion code",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Verification nhấn âm bốn: ve-ri-fi-CA-tion. Âm /v/ đầu dùng răng chạm môi.",
+   "Code có /əʊ/: \"câu-đ\"; không đọc \"cốt\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mã xác nhận, mã OTP",
+    "definition": "Dãy số gửi qua tin nhắn hoặc email để xác minh đúng là bạn khi đăng nhập, thanh toán.",
+    "examples": [
+     {
+      "en": "Enter the verification code we sent to your phone.",
+      "vi": "Nhập mã xác nhận chúng tôi đã gửi tới điện thoại của bạn."
+     },
+     {
+      "en": "Never share your verification code with anyone.",
+      "vi": "Đừng bao giờ chia sẻ mã xác nhận cho ai."
+     },
+     {
+      "en": "The verification code expires in five minutes.",
+      "vi": "Mã xác nhận hết hạn sau năm phút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "verification codes"
+   },
+   {
+    "label": "Động từ",
+    "form": "verify"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "send a verification code",
+    "vi": "gửi mã xác nhận",
+    "example": "We will send a verification code by SMS."
+   },
+   {
+    "en": "one-time password (OTP)",
+    "vi": "mật khẩu dùng một lần",
+    "example": "Your OTP is valid for two minutes."
+   },
+   {
+    "en": "resend the code",
+    "vi": "gửi lại mã",
+    "example": "Tap here to resend the code."
+   }
+  ],
+  "usage_notes": [
+   "OTP là \"one-time password\". Kẻ gian thường gọi điện xin mã này, nên tuyệt đối không cung cấp.",
+   "Còn gọi là \"security code\" hoặc \"confirmation code\"."
+  ],
+  "synonyms": [
+   "OTP",
+   "security code",
+   "confirmation code"
+  ],
+  "related": [
+   "password",
+   "PIN code",
+   "username",
+   "mobile banking"
+  ]
+ },
+ "voltage-tester": {
+  "ipa": {
+   "uk": "/ˈvəʊltɪdʒ ˌtestə/",
+   "us": "/ˈvoʊltɪdʒ ˌtestər/"
+  },
+  "syllables": "volt·age test·er",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“voltage” đọc /ˈvəʊltɪdʒ/: “vôl-tịch”, đuôi -age là /ɪdʒ/, không đọc “vôn-tết”.",
+   "Trọng âm ở “VOL-”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bút thử điện",
+    "definition": "Dụng cụ dùng để kiểm tra xem dây hoặc ổ cắm có điện hay không.",
+    "examples": [
+     {
+      "en": "The voltage tester lights up when there is power.",
+      "vi": "Bút thử điện sáng lên khi có điện."
+     },
+     {
+      "en": "Always check the wire with a voltage tester first.",
+      "vi": "Luôn kiểm tra dây bằng bút thử điện trước."
+     },
+     {
+      "en": "My dad keeps a voltage tester in his toolbox.",
+      "vi": "Bố tôi để bút thử điện trong hộp đồ nghề."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "voltage testers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "non-contact voltage tester",
+    "vi": "bút thử điện không tiếp xúc"
+   },
+   {
+    "en": "test with a voltage tester",
+    "vi": "thử bằng bút thử điện"
+   }
+  ],
+  "usage_notes": [
+   "Bút thử điện dạng tua vít còn gọi là “test screwdriver” hoặc “mains tester” (Anh)."
+  ],
+  "synonyms": [
+   "mains tester",
+   "test pen"
+  ],
+  "related": [
+   "live wire",
+   "multimeter",
+   "clamp meter"
+  ]
+ },
+ "voltage-stabiliser": {
+  "ipa": {
+   "uk": "/ˈvəʊltɪdʒ ˌsteɪbəlaɪzə/",
+   "us": "/ˈvoʊltɪdʒ ˌsteɪbəlaɪzər/"
+  },
+  "syllables": "volt·age sta·bil·is·er",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“stabiliser” nhấn âm đầu: STAY-bi-li-ser; “sta” đọc /steɪ/, không đọc “sta-bi”.",
+   "“voltage” đuôi /ɪdʒ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ổn áp",
+    "definition": "Thiết bị giữ điện áp ổn định khi điện lưới lúc mạnh lúc yếu.",
+    "examples": [
+     {
+      "en": "We bought a voltage stabiliser because the power is weak at night.",
+      "vi": "Nhà tôi mua ổn áp vì buổi tối điện yếu."
+     },
+     {
+      "en": "Plug the fridge into the voltage stabiliser.",
+      "vi": "Cắm tủ lạnh vào ổn áp."
+     },
+     {
+      "en": "A voltage stabiliser protects your air conditioner.",
+      "vi": "Ổn áp giúp bảo vệ máy lạnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "voltage stabilisers"
+   },
+   {
+    "label": "Cách viết Mỹ",
+    "form": "voltage stabilizer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "automatic voltage stabiliser",
+    "vi": "ổn áp tự động"
+   },
+   {
+    "en": "voltage regulator",
+    "vi": "bộ điều áp"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh viết “stabiliser”, Anh – Mỹ viết “stabilizer”.",
+   "Ở Việt Nam ổn áp thường được gọi theo hãng (ví dụ “ổn áp Lioa”), nhưng tiếng Anh dùng tên chung này."
+  ],
+  "synonyms": [
+   "voltage regulator",
+   "voltage stabilizer"
+  ],
+  "related": [
+   "voltage",
+   "power surge",
+   "inverter"
+  ]
+ },
+ "vinegar": {
+  "ipa": {
+   "uk": "/ˈvɪnɪɡə/",
+   "us": "/ˈvɪnɪɡər/"
+  },
+  "syllables": "vin·e·gar",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VIN-e-gar; âm /v/ chạm răng vào môi dưới.",
+   "Âm cuối nhẹ /ɡə/, không đọc “vi-nê-ga”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giấm",
+    "definition": "Chất lỏng chua dùng để nêm nếm, ngâm chua hoặc lau chùi.",
+    "examples": [
+     {
+      "en": "Add a little vinegar to the salad.",
+      "vi": "Cho một chút giấm vào món gỏi."
+     },
+     {
+      "en": "Pickled onions are made with vinegar and sugar.",
+      "vi": "Hành muối chua được làm bằng giấm và đường."
+     },
+     {
+      "en": "Vinegar can clean glass very well.",
+      "vi": "Giấm lau kính rất sạch."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "rice vinegar",
+    "vi": "giấm gạo"
+   },
+   {
+    "en": "apple cider vinegar",
+    "vi": "giấm táo"
+   },
+   {
+    "en": "a splash of vinegar",
+    "vi": "một chút giấm"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được.",
+   "Vị chua là “sour”: “Vinegar tastes sour.”"
+  ],
+  "related": [
+   "sour",
+   "salt",
+   "pickle",
+   "soy sauce"
+  ]
+ },
+ "vanilla": {
+  "ipa": {
+   "uk": "/vəˈnɪlə/",
+   "us": "/vəˈnɪlə/"
+  },
+  "syllables": "va·nil·la",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm giữa: və-NI-lə. Âm /v/ đầu phải rung môi, không đọc /b/ hay /w/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vani",
+    "definition": "Hương liệu thơm lấy từ quả cây vani, dùng trong bánh, kem, đồ uống.",
+    "examples": [
+     {
+      "en": "Add a few drops of vanilla to the cake.",
+      "vi": "Cho vài giọt vani vào bánh."
+     },
+     {
+      "en": "This ice cream tastes of real vanilla.",
+      "vi": "Kem này có vị vani thật."
+     },
+     {
+      "en": "Vanilla is one of the most expensive spices.",
+      "vi": "Vani là một trong những gia vị đắt nhất."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "vị vani; bình thường, đơn giản",
+    "definition": "Có vị vani; (thân mật) bình thường, không có gì đặc biệt.",
+    "examples": [
+     {
+      "en": "I'll have a vanilla milkshake.",
+      "vi": "Cho tôi một ly sữa lắc vani."
+     },
+     {
+      "en": "It's a plain vanilla phone with no special features.",
+      "vi": "Đó là chiếc điện thoại bình thường, không có tính năng gì đặc biệt."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "vanilla ice cream",
+    "vi": "kem vani"
+   },
+   {
+    "en": "vanilla extract",
+    "vi": "tinh chất vani"
+   },
+   {
+    "en": "vanilla flavour",
+    "vi": "hương vani"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa \"bình thường, nhạt\" chỉ dùng trong văn nói thân mật hoặc kỹ thuật (plain vanilla)."
+  ],
+  "related": [
+   "chocolate",
+   "ice cream",
+   "cream",
+   "flavour"
+  ]
+ },
+ "visa": {
+  "ipa": {
+   "uk": "/ˈviːzə/",
+   "us": "/ˈviːzə/"
+  },
+  "syllables": "vi·sa",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VI-zə, \"i\" đọc /iː/ dài. Chữ \"s\" đọc /z/, không đọc \"vi-xa\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thị thực, visa",
+    "definition": "Giấy phép (dán hoặc đóng trong hộ chiếu, hoặc điện tử) cho phép vào, ở lại một nước.",
+    "pattern": "apply for a visa · a visa for + nước",
+    "examples": [
+     {
+      "en": "I need a visa to visit Japan.",
+      "vi": "Tôi cần visa để đi Nhật."
+     },
+     {
+      "en": "She applied for a student visa to study in Australia.",
+      "vi": "Cô ấy xin visa du học để học ở Úc."
+     },
+     {
+      "en": "My visa expires next month.",
+      "vi": "Visa của tôi hết hạn vào tháng sau."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "visas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "apply for a visa",
+    "vi": "xin visa"
+   },
+   {
+    "en": "tourist visa",
+    "vi": "visa du lịch"
+   },
+   {
+    "en": "student visa",
+    "vi": "visa du học"
+   },
+   {
+    "en": "work visa",
+    "vi": "visa lao động"
+   },
+   {
+    "en": "e-visa",
+    "vi": "visa điện tử",
+    "example": "You can get an e-visa online in three days."
+   },
+   {
+    "en": "visa on arrival",
+    "vi": "visa cấp tại cửa khẩu"
+   }
+  ],
+  "usage_notes": [
+   "Dùng \"apply for a visa\" (nộp đơn xin), \"get/obtain a visa\" (được cấp). Không nói \"make a visa\".",
+   "Thẻ Visa (thẻ thanh toán) viết hoa \"Visa\" vì là tên thương hiệu."
+  ],
+  "confusables": [
+   {
+    "word": "passport",
+    "note": "hộ chiếu, giấy tờ tùy thân khi xuất cảnh; visa thường nằm trong hộ chiếu."
+   }
+  ],
+  "synonyms": [
+   "entry permit"
+  ],
+  "related": [
+   "passport",
+   "embassy",
+   "border",
+   "immigration"
+  ]
+ },
+ "view": {
+  "ipa": {
+   "uk": "/vjuː/",
+   "us": "/vjuː/"
+  },
+  "syllables": "view",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /vjuː/ như \"viu\" một âm tiết; /v/ cắn môi dưới, không đọc \"diu\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quang cảnh, tầm nhìn",
+    "definition": "Những gì nhìn thấy được từ một nơi, nhất là cảnh đẹp.",
+    "pattern": "a view of + N · a view from + nơi",
+    "examples": [
+     {
+      "en": "The room has a great view of the sea.",
+      "vi": "Phòng có tầm nhìn tuyệt đẹp ra biển."
+     },
+     {
+      "en": "We enjoyed the view from the top of Fansipan.",
+      "vi": "Chúng tôi ngắm cảnh từ đỉnh Fansipan."
+     },
+     {
+      "en": "A tall man blocked my view.",
+      "vi": "Một người cao lớn che mất tầm nhìn của tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quan điểm, ý kiến",
+    "definition": "Suy nghĩ, ý kiến của ai về một vấn đề.",
+    "pattern": "in my view · a view on/about + N",
+    "examples": [
+     {
+      "en": "In my view, the plan is too expensive.",
+      "vi": "Theo tôi, kế hoạch này quá tốn kém."
+     },
+     {
+      "en": "We have different views on education.",
+      "vi": "Chúng tôi có quan điểm khác nhau về giáo dục."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "xem, nhìn; coi như",
+    "definition": "Xem hoặc nhìn kỹ; hoặc nghĩ về ai/cái gì theo một cách nào đó.",
+    "pattern": "view somebody/something as + N",
+    "examples": [
+     {
+      "en": "You can view the photos online.",
+      "vi": "Bạn có thể xem ảnh trên mạng."
+     },
+     {
+      "en": "Many people view him as a hero.",
+      "vi": "Nhiều người coi anh ấy là anh hùng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lượt xem",
+    "definition": "Số lần một video, trang web được xem.",
+    "examples": [
+     {
+      "en": "The video got a million views in a day.",
+      "vi": "Video đạt một triệu lượt xem trong một ngày."
+     },
+     {
+      "en": "This post has only fifty views.",
+      "vi": "Bài đăng này chỉ có năm mươi lượt xem."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "views"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "viewed"
+   },
+   {
+    "label": "Danh từ (người xem)",
+    "form": "viewer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sea view",
+    "vi": "hướng biển"
+   },
+   {
+    "en": "in my view",
+    "vi": "theo quan điểm của tôi"
+   },
+   {
+    "en": "point of view",
+    "vi": "quan điểm, góc nhìn"
+   },
+   {
+    "en": "come into view",
+    "vi": "hiện ra trước mắt"
+   },
+   {
+    "en": "block the view",
+    "vi": "che tầm nhìn"
+   }
+  ],
+  "usage_notes": [
+   "Phòng hướng biển: \"a room with a sea view\". Dùng \"of\" cho cái được nhìn: a view of the mountains.",
+   "\"view\" (quan điểm) trang trọng hơn \"opinion\"."
+  ],
+  "confusables": [
+   {
+    "word": "scenery",
+    "note": "phong cảnh thiên nhiên nói chung, không đếm được."
+   },
+   {
+    "word": "sight",
+    "note": "thứ đáng xem; khả năng nhìn."
+   }
+  ],
+  "synonyms": [
+   "scenery",
+   "opinion",
+   "outlook"
+  ],
+  "related": [
+   "scenery",
+   "opinion",
+   "viewer",
+   "landscape"
+  ]
+ },
+ "visitor": {
+  "ipa": {
+   "uk": "/ˈvɪzɪtə/",
+   "us": "/ˈvɪzɪtər/"
+  },
+  "syllables": "vis·i·tor",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VI-zi-tə. Chữ \"s\" đọc /z/, không đọc \"vi-xi-tơ\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khách đến thăm, khách tham quan",
+    "definition": "Người đến thăm một nơi hoặc một người.",
+    "pattern": "a visitor to + nơi",
+    "examples": [
+     {
+      "en": "The museum has thousands of visitors every day.",
+      "vi": "Bảo tàng có hàng nghìn khách tham quan mỗi ngày."
+     },
+     {
+      "en": "We had visitors from the countryside at Tet.",
+      "vi": "Tết này nhà tôi có khách dưới quê lên."
+     },
+     {
+      "en": "Visitors must sign in at the gate.",
+      "vi": "Khách đến thăm phải ký tên ở cổng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người truy cập (trang web)",
+    "definition": "Người vào xem một trang web.",
+    "examples": [
+     {
+      "en": "Our website gets 5,000 visitors a day.",
+      "vi": "Trang web của chúng tôi có 5.000 lượt truy cập mỗi ngày."
+     },
+     {
+      "en": "New visitors can sign up for free.",
+      "vi": "Người truy cập mới có thể đăng ký miễn phí."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "visitors"
+   },
+   {
+    "label": "Động từ",
+    "form": "visit"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "foreign visitors",
+    "vi": "khách nước ngoài"
+   },
+   {
+    "en": "visitor centre",
+    "vi": "trung tâm đón khách"
+   },
+   {
+    "en": "have visitors",
+    "vi": "có khách đến chơi"
+   },
+   {
+    "en": "regular visitor",
+    "vi": "khách quen"
+   },
+   {
+    "en": "visitor numbers",
+    "vi": "lượng khách"
+   }
+  ],
+  "usage_notes": [
+   "\"visitor\" rộng hơn \"tourist\": cả người đến nhà chơi, đến bệnh viện thăm, hay truy cập web.",
+   "Dùng \"a visitor to Hanoi\" (giới từ \"to\")."
+  ],
+  "confusables": [
+   {
+    "word": "guest",
+    "note": "khách được mời (đám cưới, khách sạn)."
+   }
+  ],
+  "synonyms": [
+   "guest",
+   "tourist",
+   "caller"
+  ],
+  "antonyms": [
+   "host",
+   "resident"
+  ],
+  "related": [
+   "visit",
+   "tourist",
+   "guest",
+   "museum"
+  ]
+ },
+ "virtual-assistant": {
+  "ipa": {
+   "uk": "/ˌvɜːtʃuəl əˈsɪstənt/",
+   "us": "/ˌvɝːtʃuəl əˈsɪstənt/"
+  },
+  "syllables": "vir·tu·al as·sis·tant",
+  "level": "B2",
+  "pronunciation_tips": [
+   "\"virtual\" /ˈvɜːtʃuəl/: VƠ-chu-əl. \"assistant\" nhấn âm giữa: ə-SIS-tənt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trợ lý ảo",
+    "definition": "Phần mềm trả lời câu hỏi và làm việc theo lệnh giọng nói hoặc văn bản, như Siri, Google Assistant.",
+    "examples": [
+     {
+      "en": "I asked my virtual assistant to set an alarm.",
+      "vi": "Tôi bảo trợ lý ảo đặt báo thức."
+     },
+     {
+      "en": "Virtual assistants can now understand Vietnamese.",
+      "vi": "Trợ lý ảo giờ đã hiểu được tiếng Việt."
+     },
+     {
+      "en": "The bank's virtual assistant answers questions 24/7.",
+      "vi": "Trợ lý ảo của ngân hàng trả lời câu hỏi 24/7."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "virtual assistants"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "voice assistant",
+    "vi": "trợ lý giọng nói"
+   },
+   {
+    "en": "ask the virtual assistant",
+    "vi": "hỏi trợ lý ảo"
+   },
+   {
+    "en": "smart speaker",
+    "vi": "loa thông minh"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa khác: \"virtual assistant\" còn là người làm trợ lý từ xa qua mạng (làm việc online cho khách hàng)."
+  ],
+  "confusables": [
+   {
+    "word": "chatbot",
+    "note": "chương trình trò chuyện bằng chữ, thường trên website."
+   }
+  ],
+  "synonyms": [
+   "voice assistant",
+   "digital assistant"
+  ],
+  "related": [
+   "chatbot",
+   "speech recognition",
+   "AI agent",
+   "smart speaker"
+  ]
+ },
+ "vietnamese-women-s-day": {
+  "ipa": {
+   "uk": "/ˌvjetnəmiːz ˈwɪmɪnz deɪ/",
+   "us": "/ˌvjetnəmiːz ˈwɪmɪnz deɪ/"
+  },
+  "syllables": "Viet·nam·ese Wom·en's Day",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“women” đọc /ˈwɪmɪn/ (WIM-in), khác hẳn “woman” /ˈwʊmən/.",
+   "“Vietnamese” nhấn ở âm cuối: vyet-nuh-MEEZ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ngày Phụ nữ Việt Nam (20/10)",
+    "definition": "Ngày 20 tháng 10, ngày tôn vinh phụ nữ Việt Nam.",
+    "examples": [
+     {
+      "en": "Vietnamese Women's Day is on October 20th.",
+      "vi": "Ngày Phụ nữ Việt Nam là ngày 20 tháng 10."
+     },
+     {
+      "en": "We gave our teacher flowers on Vietnamese Women's Day.",
+      "vi": "Chúng em tặng hoa cô giáo vào ngày 20/10."
+     },
+     {
+      "en": "My dad cooks dinner every Vietnamese Women's Day.",
+      "vi": "Bố tôi nấu bữa tối vào mỗi ngày 20/10."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "celebrate Vietnamese Women's Day",
+    "vi": "kỷ niệm ngày Phụ nữ Việt Nam"
+   },
+   {
+    "en": "Happy Vietnamese Women's Day!",
+    "vi": "Chúc mừng ngày 20/10!"
+   },
+   {
+    "en": "Vietnamese Women's Day gifts",
+    "vi": "quà 20/10"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa các chữ chính và có dấu sở hữu “Women's”.",
+   "Khác với Ngày Quốc tế Phụ nữ 8/3 là “International Women's Day”."
+  ],
+  "confusables": [
+   {
+    "word": "International Women's Day",
+    "note": "Ngày Quốc tế Phụ nữ 8/3."
+   }
+  ],
+  "related": [
+   "International Women's Day",
+   "women's rights",
+   "gender equality"
+  ]
+ },
+ "vietnamese-family-day": {
+  "ipa": {
+   "uk": "/ˌvjetnəmiːz ˈfæməli deɪ/",
+   "us": "/ˌvjetnəmiːz ˈfæməli deɪ/"
+  },
+  "syllables": "Viet·nam·ese Fam·i·ly Day",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“family” thường đọc gọn hai âm tiết: FAM-lee.",
+   "Nhấn mạnh “Family”: vyet-nuh-meez FAM-lee day."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ngày Gia đình Việt Nam (28/6)",
+    "definition": "Ngày 28 tháng 6, ngày đề cao giá trị gia đình ở Việt Nam.",
+    "examples": [
+     {
+      "en": "Vietnamese Family Day is on June 28th.",
+      "vi": "Ngày Gia đình Việt Nam là ngày 28 tháng 6."
+     },
+     {
+      "en": "We had dinner together on Vietnamese Family Day.",
+      "vi": "Nhà tôi ăn tối cùng nhau vào ngày Gia đình Việt Nam."
+     },
+     {
+      "en": "Schools hold activities for Vietnamese Family Day.",
+      "vi": "Các trường tổ chức hoạt động nhân ngày Gia đình Việt Nam."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "celebrate Vietnamese Family Day",
+    "vi": "kỷ niệm ngày Gia đình Việt Nam"
+   },
+   {
+    "en": "Happy Vietnamese Family Day!",
+    "vi": "Chúc mừng ngày Gia đình Việt Nam!"
+   }
+  ],
+  "usage_notes": [
+   "Khác với “International Day of Families” của Liên Hợp Quốc (15/5).",
+   "Tên ngày lễ viết hoa các chữ chính."
+  ],
+  "related": [
+   "family",
+   "family meal",
+   "extended family",
+   "Vietnamese Women's Day"
+  ]
+ },
+ "visit-santa": {
+  "ipa": {
+   "uk": "/ˌvɪzɪt ˈsæntə/",
+   "us": "/ˌvɪzɪt ˈsæntə/"
+  },
+  "syllables": "vis·it San·ta",
+  "level": "A2",
+  "pronunciation_tips": [
+   "\"Visit\" có chữ \"s\" đọc /z/: \"VI-zit\", không đọc \"vi-xít\".",
+   "Nhấn vào \"SAN\" trong \"Santa\" với âm /æ/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "gặp ông già Noel",
+    "definition": "Đưa trẻ đến gặp người đóng vai ông già Noel ở trung tâm thương mại, sự kiện… để nói điều ước, chụp ảnh.",
+    "examples": [
+     {
+      "en": "We took the kids to visit Santa at the mall.",
+      "vi": "Chúng tôi đưa bọn trẻ đến trung tâm thương mại gặp ông già Noel."
+     },
+     {
+      "en": "Children can visit Santa and get a small gift.",
+      "vi": "Trẻ em có thể gặp ông già Noel và nhận một món quà nhỏ."
+     },
+     {
+      "en": "She was too shy to talk when she visited Santa.",
+      "vi": "Bé ngại quá không dám nói gì khi gặp ông già Noel."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "visited Santa"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sit on Santa's lap",
+    "vi": "ngồi lên đùi ông già Noel",
+    "example": "My son sat on Santa's lap for a photo."
+   },
+   {
+    "en": "Santa's grotto",
+    "vi": "hang/nhà của ông già Noel (khu trang trí)",
+    "example": "There is a Santa's grotto in the shopping centre."
+   }
+  ],
+  "usage_notes": [
+   "Cũng nói \"see Santa\" hoặc \"meet Santa\".",
+   "\"Santa\" là tên riêng nên viết hoa, không có \"the\"."
+  ],
+  "synonyms": [
+   "see Santa",
+   "meet Santa"
+  ],
+  "related": [
+   "Santa Claus",
+   "Santa hat",
+   "Christmas",
+   "North Pole"
+  ]
+ },
+ "vampire": {
+  "ipa": {
+   "uk": "/ˈvæmpaɪə/",
+   "us": "/ˈvæmpaɪər/"
+  },
+  "syllables": "vam·pire",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu \"VAM\" với /æ/; âm /v/ cắn môi dưới, không đọc thành /b/.",
+   "\"-pire\" đọc /paɪə/ \"pai-ơ\", không đọc \"pia\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ma cà rồng",
+    "definition": "Sinh vật trong truyện, sống về đêm và hút máu người.",
+    "examples": [
+     {
+      "en": "Dracula is the most famous vampire.",
+      "vi": "Dracula là ma cà rồng nổi tiếng nhất."
+     },
+     {
+      "en": "Vampires are afraid of garlic in old stories.",
+      "vi": "Trong truyện cổ, ma cà rồng sợ tỏi."
+     },
+     {
+      "en": "He dressed up as a vampire with fake teeth.",
+      "vi": "Anh ấy hóa trang thành ma cà rồng với răng nanh giả."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vampires"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "vampire bat",
+    "vi": "dơi hút máu",
+    "example": "Vampire bats live in South America."
+   },
+   {
+    "en": "vampire movie",
+    "vi": "phim ma cà rồng",
+    "example": "We watched a vampire movie on Halloween."
+   },
+   {
+    "en": "vampire teeth",
+    "vi": "răng nanh ma cà rồng",
+    "example": "The shop sells plastic vampire teeth."
+   }
+  ],
+  "usage_notes": [
+   "Là danh từ đếm được; có thể dùng như tính từ: vampire stories.",
+   "Đừng nhầm với \"empire\" (đế chế) dù cách viết gần giống."
+  ],
+  "related": [
+   "zombie",
+   "ghost",
+   "witch",
+   "Halloween",
+   "bat"
+  ]
+ },
+ "voice-amplifier": {
+  "ipa": {
+   "uk": "/ˈvɔɪs ˌæmplɪfaɪə/",
+   "us": "/ˈvɔɪs ˌæmplɪfaɪər/"
+  },
+  "syllables": "voice am·pli·fi·er",
+  "level": "C1",
+  "pronunciation_tips": [
+   "\"Amplifier\" nhấn âm đầu: /ˈæmplɪfaɪə/ \"EM-pli-fai-ơ\".",
+   "\"Voice\" có /v/ (cắn môi) và /s/ cuối: \"voi-s\"."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy trợ giảng",
+    "definition": "Loa nhỏ đeo bên người kèm micro, giúp giáo viên nói to hơn.",
+    "examples": [
+     {
+      "en": "Many teachers use a voice amplifier in big classes.",
+      "vi": "Nhiều giáo viên dùng máy trợ giảng khi lớp đông."
+     },
+     {
+      "en": "My voice amplifier ran out of battery.",
+      "vi": "Máy trợ giảng của tôi hết pin."
+     },
+     {
+      "en": "A voice amplifier protects your throat.",
+      "vi": "Máy trợ giảng giúp bảo vệ cổ họng của bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "voice amplifiers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "portable voice amplifier",
+    "vi": "máy trợ giảng cầm tay",
+    "example": "She bought a portable voice amplifier online."
+   },
+   {
+    "en": "clip-on microphone",
+    "vi": "micro cài áo",
+    "example": "It comes with a clip-on microphone."
+   }
+  ],
+  "usage_notes": [
+   "\"Máy trợ giảng\" là cách gọi riêng của Việt Nam; tiếng Anh gọi đúng chức năng là \"voice amplifier\" hoặc \"personal amplifier\".",
+   "Không dịch là \"teaching assistant machine\"."
+  ],
+  "synonyms": [
+   "personal amplifier"
+  ],
+  "related": [
+   "microphone",
+   "speaker",
+   "teaching aids"
+  ]
+ },
+ "value-added-tax": {
+  "ipa": {
+   "uk": "/ˌvæljuː ˈædɪd tæks/",
+   "us": "/ˌvæljuː ˈædɪd tæks/"
+  },
+  "syllables": "val·ue-add·ed tax",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“value” đọc /ˈvæljuː/, có âm /j/ nhẹ: VAL-yu.",
+   "“added” đọc /ˈædɪd/, đuôi “-ed” thành /ɪd/ vì đứng sau /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuế giá trị gia tăng",
+    "definition": "Loại thuế tính trên phần giá trị tăng thêm của hàng hóa, dịch vụ ở mỗi khâu bán ra.",
+    "examples": [
+     {
+      "en": "The price includes 10% value-added tax.",
+      "vi": "Giá đã bao gồm 10% thuế giá trị gia tăng."
+     },
+     {
+      "en": "Restaurants must charge value-added tax.",
+      "vi": "Nhà hàng phải tính thuế giá trị gia tăng."
+     },
+     {
+      "en": "Value-added tax is paid by the final consumer.",
+      "vi": "Người tiêu dùng cuối cùng là người chịu thuế giá trị gia tăng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "charge value-added tax",
+    "vi": "tính thuế GTGT"
+   },
+   {
+    "en": "value-added tax rate",
+    "vi": "thuế suất thuế GTGT"
+   },
+   {
+    "en": "excluding value-added tax",
+    "vi": "chưa bao gồm thuế GTGT",
+    "example": "The price is 2 million dong excluding value-added tax."
+   },
+   {
+    "en": "VAT invoice",
+    "vi": "hóa đơn GTGT",
+    "example": "Please issue a VAT invoice for this order."
+   }
+  ],
+  "usage_notes": [
+   "Thường viết tắt là VAT /ˌviː eɪ ˈtiː/ hoặc đọc như một từ /væt/. Trong giao tiếp, “VAT” phổ biến hơn tên đầy đủ.",
+   "“Giá đã gồm VAT” là “VAT included” hoặc “inclusive of VAT”."
+  ],
+  "confusables": [
+   {
+    "word": "sales tax",
+    "note": "thuế bán hàng (Mỹ), chỉ thu một lần ở khâu bán lẻ."
+   }
+  ],
+  "synonyms": [
+   "VAT"
+  ],
+  "related": [
+   "tax rate",
+   "invoice",
+   "e-invoice",
+   "tax office"
+  ]
+ },
+ "velociraptor": {
+  "ipa": {
+   "uk": "/vəˈlɒsɪræptə/",
+   "us": "/vəˈlɑːsəræptər/"
+  },
+  "syllables": "ve·loc·i·rap·tor",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm hai: və-LO-si-rap-tə.",
+   "“v” đầu phải chạm răng trên vào môi dưới, không đọc thành /w/ hay /b/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khủng long Velociraptor",
+    "definition": "Loài khủng long ăn thịt nhỏ, chạy nhanh, có móng vuốt cong lớn ở chân sau.",
+    "examples": [
+     {
+      "en": "The velociraptor was about the size of a turkey.",
+      "vi": "Khủng long Velociraptor chỉ to cỡ con gà tây."
+     },
+     {
+      "en": "A velociraptor could run very fast.",
+      "vi": "Khủng long Velociraptor có thể chạy rất nhanh."
+     },
+     {
+      "en": "Velociraptors had sharp claws on their feet.",
+      "vi": "Khủng long Velociraptor có móng vuốt sắc ở chân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "velociraptors"
+   }
+  ],
+  "usage_notes": [
+   "Trong phim, velociraptor thường được vẽ to hơn thực tế; ngoài đời chúng khá nhỏ và có lông vũ.",
+   "Thường được gọi tắt là “raptor”."
+  ],
+  "synonyms": [
+   "raptor"
+  ],
+  "related": [
+   "dinosaur",
+   "meat-eater",
+   "claw"
+  ]
+ },
+ "valve": {
+  "ipa": {
+   "uk": "/vælv/",
+   "us": "/vælv/"
+  },
+  "syllables": "valve",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Âm /v/ ở đầu và cuối: cắn nhẹ môi dưới và rung, không đọc thành /f/ hay /b/.",
+   "Chữ “e” cuối câm; âm /lv/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "van",
+    "definition": "Bộ phận đóng mở để điều chỉnh dòng chảy của chất lỏng hoặc khí.",
+    "pattern": "open/close/turn a valve",
+    "examples": [
+     {
+      "en": "Turn off the water valve before fixing the pipe.",
+      "vi": "Khóa van nước trước khi sửa ống."
+     },
+     {
+      "en": "The safety valve opens when the pressure is too high.",
+      "vi": "Van an toàn mở khi áp suất quá cao."
+     },
+     {
+      "en": "A gas valve was leaking in the kitchen.",
+      "vi": "Một van ga bị rò trong bếp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "van tim",
+    "definition": "Bộ phận trong tim giúp máu chảy theo một chiều.",
+    "examples": [
+     {
+      "en": "He had surgery on a heart valve.",
+      "vi": "Ông ấy được phẫu thuật van tim."
+     },
+     {
+      "en": "The doctor found a problem with her heart valve.",
+      "vi": "Bác sĩ phát hiện vấn đề ở van tim của cô ấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "valves"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "safety valve",
+    "vi": "van an toàn"
+   },
+   {
+    "en": "water valve",
+    "vi": "van nước"
+   },
+   {
+    "en": "gas valve",
+    "vi": "van ga"
+   },
+   {
+    "en": "heart valve",
+    "vi": "van tim"
+   },
+   {
+    "en": "check valve",
+    "vi": "van một chiều"
+   }
+  ],
+  "usage_notes": [
+   "Van khóa nước trong nhà người ta cũng hay gọi là “tap” (Anh) / “faucet” (Mỹ) nếu là vòi; valve là van trên đường ống."
+  ],
+  "related": [
+   "pipe",
+   "pressure",
+   "tap",
+   "pump"
+  ]
+ },
+ "voltage": {
+  "ipa": {
+   "uk": "/ˈvəʊltɪdʒ/",
+   "us": "/ˈvoʊltɪdʒ/"
+  },
+  "syllables": "volt·age",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: VOL-tij. Đuôi “-age” đọc /ɪdʒ/, không đọc “ây”.",
+   "Âm /əʊ/ (Anh) hoặc /oʊ/ (Mỹ) như “âu”/“ou”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "điện áp",
+    "definition": "Hiệu điện thế, đo bằng vôn (volt).",
+    "examples": [
+     {
+      "en": "The voltage in Vietnam is 220 volts.",
+      "vi": "Điện áp ở Việt Nam là 220 vôn."
+     },
+     {
+      "en": "Check the voltage before plugging in the machine.",
+      "vi": "Kiểm tra điện áp trước khi cắm máy."
+     },
+     {
+      "en": "High voltage can kill you.",
+      "vi": "Điện cao thế có thể gây chết người."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Đơn vị",
+    "form": "volt",
+    "ipa": "/vəʊlt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "high voltage",
+    "vi": "điện cao thế",
+    "example": "Danger: high voltage!"
+   },
+   {
+    "en": "low voltage",
+    "vi": "điện áp thấp"
+   },
+   {
+    "en": "voltage drop",
+    "vi": "sụt áp"
+   },
+   {
+    "en": "measure the voltage",
+    "vi": "đo điện áp",
+    "example": "Use a multimeter to measure the voltage."
+   }
+  ],
+  "usage_notes": [
+   "Biển cảnh báo “HIGH VOLTAGE” nghĩa là điện cao thế, nguy hiểm.",
+   "Danh từ không đếm được khi nói chung; đếm được khi nói các mức điện áp khác nhau."
+  ],
+  "confusables": [
+   {
+    "word": "current",
+    "note": "dòng điện, đo bằng ampe."
+   }
+  ],
+  "related": [
+   "volt",
+   "current",
+   "electricity",
+   "transformer",
+   "multimeter"
+  ]
+ },
+ "vibration": {
+  "ipa": {
+   "uk": "/vaɪˈbreɪʃn/",
+   "us": "/vaɪˈbreɪʃn/"
+  },
+  "syllables": "vi·bra·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm hai: vai-BRAY-shən. Âm /v/ đầu cắn môi dưới, không đọc “bai”.",
+   "Đuôi “-tion” đọc /ʃn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự rung, độ rung",
+    "definition": "Chuyển động rung nhanh, liên tục.",
+    "examples": [
+     {
+      "en": "Strong vibration can damage the machine.",
+      "vi": "Rung mạnh có thể làm hỏng máy."
+     },
+     {
+      "en": "I felt the vibration of the trucks passing by.",
+      "vi": "Tôi cảm thấy độ rung khi xe tải chạy qua."
+     },
+     {
+      "en": "Turn your phone to vibration mode in class.",
+      "vi": "Chuyển điện thoại sang chế độ rung trong lớp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cảm giác, “vibe” (thân mật)",
+    "definition": "Cảm nhận về bầu không khí hay con người (thường dùng số nhiều “vibes”).",
+    "examples": [
+     {
+      "en": "I got good vibrations from the new team.",
+      "vi": "Tôi có cảm giác tốt về đội mới."
+     },
+     {
+      "en": "The café has relaxing vibes.",
+      "vi": "Quán cà phê có không khí thư giãn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vibrations"
+   },
+   {
+    "label": "Động từ",
+    "form": "vibrate",
+    "ipa": "/vaɪˈbreɪt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "reduce vibration",
+    "vi": "giảm rung",
+    "example": "Rubber pads reduce vibration."
+   },
+   {
+    "en": "vibration sensor",
+    "vi": "cảm biến rung"
+   },
+   {
+    "en": "strong vibration",
+    "vi": "rung mạnh"
+   },
+   {
+    "en": "vibration mode",
+    "vi": "chế độ rung"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “cảm giác, không khí” thường dùng dạng rút gọn “vibe(s)” trong văn nói."
+  ],
+  "synonyms": [
+   "shaking",
+   "tremor"
+  ],
+  "related": [
+   "vibrate",
+   "noise",
+   "sensor",
+   "bearing"
+  ]
+ },
+ "variable": {
+  "ipa": {
+   "uk": "/ˈveəriəbl/",
+   "us": "/ˈveriəbl/"
+  },
+  "syllables": "var·i·a·ble",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: VAIR-i-ə-bəl. Các âm sau đọc yếu, nhanh.",
+   "Không đọc “va-ri-ây-bồ”; “a” giữa là /ə/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "biến (lập trình, toán)",
+    "definition": "Tên dùng để lưu một giá trị có thể thay đổi; trong toán là đại lượng chưa biết.",
+    "examples": [
+     {
+      "en": "Declare a variable called total.",
+      "vi": "Khai báo một biến tên là total."
+     },
+     {
+      "en": "The variable stores the user's age.",
+      "vi": "Biến này lưu tuổi của người dùng."
+     },
+     {
+      "en": "In this equation, x is the variable.",
+      "vi": "Trong phương trình này, x là biến."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "hay thay đổi, không ổn định",
+    "definition": "Có thể thay đổi, không giữ nguyên.",
+    "examples": [
+     {
+      "en": "The weather in Da Lat is very variable.",
+      "vi": "Thời tiết Đà Lạt rất hay thay đổi."
+     },
+     {
+      "en": "Prices are variable depending on the season.",
+      "vi": "Giá thay đổi tùy theo mùa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "yếu tố thay đổi",
+    "definition": "Yếu tố có thể ảnh hưởng đến kết quả (trong nghiên cứu, kế hoạch).",
+    "examples": [
+     {
+      "en": "There are too many variables in this plan.",
+      "vi": "Kế hoạch này có quá nhiều yếu tố thay đổi."
+     },
+     {
+      "en": "Price is one variable that affects sales.",
+      "vi": "Giá là một yếu tố ảnh hưởng đến doanh số."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "variables"
+   },
+   {
+    "label": "Động từ",
+    "form": "vary",
+    "ipa": "/ˈveəri/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "declare a variable",
+    "vi": "khai báo biến"
+   },
+   {
+    "en": "global variable",
+    "vi": "biến toàn cục"
+   },
+   {
+    "en": "local variable",
+    "vi": "biến cục bộ"
+   },
+   {
+    "en": "variable name",
+    "vi": "tên biến"
+   },
+   {
+    "en": "variable cost",
+    "vi": "chi phí biến đổi"
+   }
+  ],
+  "usage_notes": [
+   "Trong lập trình, ngược với variable là “constant” (hằng số)."
+  ],
+  "synonyms": [
+   "changeable",
+   "factor"
+  ],
+  "antonyms": [
+   "constant",
+   "fixed"
+  ],
+  "related": [
+   "data type",
+   "function",
+   "parameter",
+   "array"
+  ]
+ },
+ "valentine-s-day": {
+  "ipa": {
+   "uk": "/ˈvæləntaɪnz deɪ/",
+   "us": "/ˈvæləntaɪnz deɪ/"
+  },
+  "syllables": "Val·en·tine's Day",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: VAL-ən-tainz; âm /v/ đầu cắn môi dưới.",
+   "Âm sở hữu “'s” đọc /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngày Valentine, lễ Tình nhân",
+    "definition": "Ngày 14 tháng 2, các cặp đôi tặng hoa, sô-cô-la và quà cho nhau.",
+    "examples": [
+     {
+      "en": "He gave her roses on Valentine's Day.",
+      "vi": "Anh ấy tặng cô ấy hoa hồng vào ngày Valentine."
+     },
+     {
+      "en": "Restaurants are full on Valentine's Day.",
+      "vi": "Nhà hàng kín chỗ vào ngày lễ Tình nhân."
+     },
+     {
+      "en": "Valentine's Day is on February 14th.",
+      "vi": "Lễ Tình nhân là ngày 14 tháng 2."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Valentine's Day gift",
+    "vi": "quà Valentine"
+   },
+   {
+    "en": "Valentine's card",
+    "vi": "thiệp Valentine"
+   },
+   {
+    "en": "Happy Valentine's Day!",
+    "vi": "Chúc mừng ngày Valentine!"
+   },
+   {
+    "en": "be my Valentine",
+    "vi": "làm người yêu của anh/em nhé"
+   }
+  ],
+  "usage_notes": [
+   "“a valentine” (chữ thường) có thể là thiệp Valentine hoặc người yêu được tặng thiệp.",
+   "Ở Việt Nam, 14/3 được gọi là “White Valentine's Day”."
+  ],
+  "related": [
+   "love",
+   "roses",
+   "chocolate",
+   "couple",
+   "date"
+  ]
+ },
+ "vegetarian-offering-tray": {
+  "ipa": {
+   "uk": "/ˌvedʒəˈteəriən ˈɒfərɪŋ treɪ/",
+   "us": "/ˌvedʒəˈteriən ˈɔːfərɪŋ treɪ/"
+  },
+  "syllables": "veg·e·tar·i·an of·fer·ing tray",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“vegetarian” nhấn âm thứ ba: ve-jə-TAIR-i-ən.",
+   "“offering” nhấn âm đầu: OF-fə-ring; “tray” /treɪ/ cụm /tr/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mâm cỗ chay",
+    "definition": "Mâm đồ cúng toàn món chay (không thịt cá), dâng lên Phật hoặc trong các ngày rằm.",
+    "examples": [
+     {
+      "en": "Mum prepared a vegetarian offering tray for the full moon.",
+      "vi": "Mẹ chuẩn bị mâm cỗ chay cúng rằm."
+     },
+     {
+      "en": "The pagoda received many vegetarian offering trays.",
+      "vi": "Chùa nhận được nhiều mâm cỗ chay."
+     },
+     {
+      "en": "A vegetarian offering tray often has tofu and vegetables.",
+      "vi": "Mâm cỗ chay thường có đậu phụ và rau củ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "prepare an offering tray",
+    "vi": "chuẩn bị mâm cúng"
+   },
+   {
+    "en": "offering tray",
+    "vi": "mâm cúng, mâm lễ",
+    "example": "We put the offering tray on the altar."
+   }
+  ],
+  "usage_notes": [
+   "“Offering tray” là mâm cúng nói chung; thêm “vegetarian” để chỉ mâm chay.",
+   "“Ăn chay” là “eat vegetarian food” hoặc “be vegetarian”."
+  ],
+  "related": [
+   "offering",
+   "altar",
+   "vegetarian",
+   "pagoda"
+  ]
+ },
+ "vietnamese-cuisine": {
+  "ipa": {
+   "uk": "/ˌvjetnəˈmiːz kwɪˈziːn/",
+   "us": "/viˌetnəˈmiːz kwɪˈziːn/"
+  },
+  "syllables": "Viet·nam·ese cui·sine",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“cuisine” đọc /kwɪˈziːn/: nhấn âm hai, “s” đọc /z/.",
+   "“Vietnamese” nhấn âm cuối: viet-nə-MEEZ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ẩm thực Việt Nam",
+    "definition": "Các món ăn và cách nấu nướng đặc trưng của người Việt.",
+    "examples": [
+     {
+      "en": "Vietnamese cuisine is famous for pho and banh mi.",
+      "vi": "Ẩm thực Việt Nam nổi tiếng với phở và bánh mì."
+     },
+     {
+      "en": "Fresh herbs are key in Vietnamese cuisine.",
+      "vi": "Rau thơm là yếu tố quan trọng trong ẩm thực Việt."
+     },
+     {
+      "en": "Many tourists come to Vietnam to try Vietnamese cuisine.",
+      "vi": "Nhiều du khách đến Việt Nam để thưởng thức ẩm thực Việt."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "local cuisine",
+    "vi": "ẩm thực địa phương"
+   },
+   {
+    "en": "street food",
+    "vi": "đồ ăn đường phố",
+    "example": "Hanoi is great for street food."
+   },
+   {
+    "en": "taste Vietnamese cuisine",
+    "vi": "thưởng thức ẩm thực Việt"
+   }
+  ],
+  "usage_notes": [
+   "“Cuisine” trang trọng hơn “food”; trong văn nói, “Vietnamese food” tự nhiên hơn."
+  ],
+  "related": [
+   "cuisine",
+   "dish",
+   "street food",
+   "culture"
+  ]
+ },
+ "village-elder": {
+  "ipa": {
+   "uk": "/ˌvɪlɪdʒ ˈeldə/",
+   "us": "/ˌvɪlɪdʒ ˈeldər/"
+  },
+  "syllables": "vil·lage el·der",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“village” đọc /ˈvɪlɪdʒ/, âm cuối /dʒ/ như “ch” kêu, không đọc “vi-lết”.",
+   "“elder” đọc /ˈeldə/, giữ âm /l/ trước /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "già làng",
+    "definition": "Người lớn tuổi được dân làng kính trọng và thường giúp giải quyết việc chung.",
+    "examples": [
+     {
+      "en": "The village elder told us old stories.",
+      "vi": "Già làng kể cho chúng tôi nghe những câu chuyện xưa."
+     },
+     {
+      "en": "Everyone listens to the village elder.",
+      "vi": "Mọi người đều nghe lời già làng."
+     },
+     {
+      "en": "The village elders met to discuss the festival.",
+      "vi": "Các già làng họp bàn về lễ hội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "village elders"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "respected village elder",
+    "vi": "vị già làng được kính trọng",
+    "example": "He is a respected village elder in the Central Highlands."
+   },
+   {
+    "en": "council of elders",
+    "vi": "hội đồng già làng"
+   },
+   {
+    "en": "ask the elders",
+    "vi": "hỏi ý kiến các bậc cao niên"
+   }
+  ],
+  "usage_notes": [
+   "“Elder” ở đây là danh từ chỉ người cao tuổi có uy tín, không chỉ đơn giản là người già.",
+   "Khi nói chung về người lớn tuổi đáng kính, có thể dùng “the elders”."
+  ],
+  "confusables": [
+   {
+    "word": "older",
+    "note": "so sánh hơn của “old”; “elder” chỉ dùng trước danh từ hoặc như danh từ."
+   }
+  ],
+  "synonyms": [
+   "elder",
+   "chief"
+  ],
+  "related": [
+   "village",
+   "community",
+   "tradition",
+   "ethnic minority"
+  ]
+ },
+ "voice-message": {
+  "ipa": {
+   "uk": "/ˈvɔɪs ˌmesɪdʒ/",
+   "us": "/ˈvɔɪs ˌmesɪdʒ/"
+  },
+  "syllables": "voice mes·sage",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“voice” đọc /vɔɪs/ với /v/ rung môi và /ɔɪ/ như “oi”.",
+   "“message” đọc /ˈmesɪdʒ/, đuôi “-age” là /ɪdʒ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tin nhắn thoại",
+    "definition": "Tin nhắn ghi âm giọng nói gửi qua điện thoại hoặc ứng dụng chat.",
+    "examples": [
+     {
+      "en": "I sent my teacher a voice message on Zalo.",
+      "vi": "Tôi gửi cô giáo một tin nhắn thoại qua Zalo."
+     },
+     {
+      "en": "Please leave a voice message after the beep.",
+      "vi": "Vui lòng để lại tin nhắn thoại sau tiếng bíp."
+     },
+     {
+      "en": "Mum's voice messages are always long.",
+      "vi": "Tin nhắn thoại của mẹ lúc nào cũng dài."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "voice messages"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "send a voice message",
+    "vi": "gửi tin nhắn thoại"
+   },
+   {
+    "en": "leave a voice message",
+    "vi": "để lại tin nhắn thoại"
+   },
+   {
+    "en": "listen to a voice message",
+    "vi": "nghe tin nhắn thoại"
+   },
+   {
+    "en": "voicemail",
+    "vi": "hộp thư thoại"
+   }
+  ],
+  "usage_notes": [
+   "“Voicemail” là hộp thư thoại của tổng đài; “voice message” dùng được cho cả tin ghi âm trong ứng dụng chat.",
+   "Đọc liền, trọng âm rơi vào “voice”."
+  ],
+  "confusables": [
+   {
+    "word": "text message",
+    "note": "tin nhắn chữ."
+   }
+  ],
+  "synonyms": [
+   "voice note",
+   "voicemail"
+  ],
+  "related": [
+   "message",
+   "text message",
+   "voicemail",
+   "record"
+  ]
+ },
+ "vpn": {
+  "ipa": {
+   "uk": "/ˌviː piː ˈen/",
+   "us": "/ˌviː piː ˈen/"
+  },
+  "syllables": "VPN",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc từng chữ: /viː piː en/, nhấn vào chữ cuối.",
+   "“V” phải rung môi dưới chạm răng trên, khác với “B”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "mạng riêng ảo (VPN)",
+    "definition": "Viết tắt của Virtual Private Network: kết nối mã hóa giúp truy cập mạng nội bộ hoặc internet an toàn.",
+    "examples": [
+     {
+      "en": "Connect to the VPN before working from home.",
+      "vi": "Kết nối VPN trước khi làm việc ở nhà."
+     },
+     {
+      "en": "The company VPN keeps our data safe.",
+      "vi": "VPN của công ty giữ dữ liệu an toàn."
+     },
+     {
+      "en": "I can't access the shared drive without the VPN.",
+      "vi": "Tôi không vào được ổ dùng chung nếu không bật VPN."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "VPNs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "connect to the VPN",
+    "vi": "kết nối VPN"
+   },
+   {
+    "en": "use a VPN",
+    "vi": "dùng VPN"
+   },
+   {
+    "en": "VPN connection",
+    "vi": "kết nối VPN"
+   },
+   {
+    "en": "company VPN",
+    "vi": "VPN công ty"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng với mạo từ: the VPN, a VPN.",
+   "Đọc từng chữ cái, không đọc thành một từ."
+  ],
+  "synonyms": [
+   "virtual private network"
+  ],
+  "related": [
+   "remote access",
+   "network",
+   "security",
+   "protocol"
+  ]
+ },
+ "virtual-machine": {
+  "ipa": {
+   "uk": "/ˌvɜːtʃuəl məˈʃiːn/",
+   "us": "/ˌvɜːrtʃuəl məˈʃiːn/"
+  },
+  "syllables": "vir·tu·al ma·chine",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“virtual” đọc /ˈvɜːtʃuəl/, “-tu-” là /tʃu/ như “chu”.",
+   "“machine” trọng âm ở âm thứ hai: ma-CHINE, “ch” đọc /ʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy ảo",
+    "definition": "Máy tính mô phỏng bằng phần mềm, chạy bên trong một máy tính thật.",
+    "examples": [
+     {
+      "en": "I test the software on a virtual machine.",
+      "vi": "Tôi thử phần mềm trên một máy ảo."
+     },
+     {
+      "en": "This server runs five virtual machines.",
+      "vi": "Máy chủ này chạy năm máy ảo."
+     },
+     {
+      "en": "Create a virtual machine with Windows 11.",
+      "vi": "Tạo một máy ảo chạy Windows 11."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "virtual machines"
+   },
+   {
+    "label": "Viết tắt",
+    "form": "VM"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "create a virtual machine",
+    "vi": "tạo máy ảo"
+   },
+   {
+    "en": "run a virtual machine",
+    "vi": "chạy máy ảo"
+   },
+   {
+    "en": "host machine",
+    "vi": "máy thật chạy máy ảo"
+   }
+  ],
+  "usage_notes": [
+   "Dân IT hay gọi tắt là “VM”.",
+   "Máy chứa các máy ảo gọi là “host”, máy ảo gọi là “guest”."
+  ],
+  "synonyms": [
+   "VM"
+  ],
+  "related": [
+   "cloud server",
+   "operating system",
+   "server",
+   "hardware"
+  ]
+ },
+ "voucher": {
+  "ipa": {
+   "uk": "/ˈvaʊtʃə/",
+   "us": "/ˈvaʊtʃər/"
+  },
+  "syllables": "vouch·er",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: VOU-cher; “ou” đọc /aʊ/ như “ao”, không đọc “vu”.",
+   "Giọng Mỹ có /r/ cuối: /ˈvaʊtʃər/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phiếu giảm giá, phiếu mua hàng",
+    "definition": "Phiếu giấy hoặc mã điện tử dùng thay tiền hoặc để được giảm giá.",
+    "pattern": "a voucher for + N/số tiền · use a voucher",
+    "examples": [
+     {
+      "en": "I have a 100,000 dong voucher for this shop.",
+      "vi": "Tôi có phiếu mua hàng 100.000 đồng cho cửa hàng này."
+     },
+     {
+      "en": "Enter the voucher code at checkout.",
+      "vi": "Nhập mã giảm giá ở bước thanh toán."
+     },
+     {
+      "en": "My company gave us shopping vouchers for Tet.",
+      "vi": "Công ty tặng chúng tôi phiếu mua sắm dịp Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vouchers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "gift voucher",
+    "vi": "phiếu quà tặng",
+    "example": "I gave my mum a spa gift voucher."
+   },
+   {
+    "en": "voucher code",
+    "vi": "mã giảm giá",
+    "example": "This voucher code gives you 20% off."
+   },
+   {
+    "en": "use a voucher",
+    "vi": "dùng phiếu giảm giá",
+    "example": "Can I use two vouchers in one order?"
+   },
+   {
+    "en": "discount voucher",
+    "vi": "phiếu giảm giá",
+    "example": "Download the app to get a discount voucher."
+   },
+   {
+    "en": "the voucher expires",
+    "vi": "phiếu hết hạn",
+    "example": "The voucher expires at the end of the month."
+   }
+  ],
+  "usage_notes": [
+   "Người Việt hay dùng từ “voucher” y nguyên, nhưng trong tiếng Anh Mỹ “coupon” phổ biến hơn cho phiếu giảm giá.",
+   "Voucher là danh từ đếm được: a voucher, two vouchers."
+  ],
+  "confusables": [
+   {
+    "word": "coupon",
+    "note": "phiếu giảm giá, thường in hoặc cắt từ báo; rất phổ biến ở Mỹ."
+   },
+   {
+    "word": "receipt",
+    "note": "hóa đơn, biên lai."
+   }
+  ],
+  "synonyms": [
+   "coupon",
+   "token"
+  ],
+  "related": [
+   "discount",
+   "code",
+   "gift card",
+   "special offer"
+  ]
+ },
+ "vault": {
+  "ipa": {
+   "uk": "/vɔːlt/",
+   "us": "/vɔːlt/"
+  },
+  "syllables": "vault",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc /vɔːlt/: âm /ɔː/ dài, giữ /l/ và /t/ cuối; “v” chạm răng trên vào môi dưới.",
+   "Không đọc “vau” theo mặt chữ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kho tiền",
+    "definition": "Phòng kiên cố trong ngân hàng để cất tiền và tài sản quý.",
+    "examples": [
+     {
+      "en": "The bank keeps its gold in a vault.",
+      "vi": "Ngân hàng cất vàng trong kho tiền."
+     },
+     {
+      "en": "Only two people have the vault keys.",
+      "vi": "Chỉ hai người có chìa khóa kho tiền."
+     },
+     {
+      "en": "The vault door is very thick.",
+      "vi": "Cửa kho tiền rất dày."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nhảy qua (chống tay hoặc dùng sào)",
+    "definition": "Nhảy qua vật cản bằng cách chống tay hoặc dùng sào.",
+    "examples": [
+     {
+      "en": "He vaulted over the fence.",
+      "vi": "Anh ấy chống tay nhảy qua hàng rào."
+     },
+     {
+      "en": "She won a medal in the pole vault.",
+      "vi": "Cô ấy giành huy chương môn nhảy sào."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hầm mộ; mái vòm",
+    "definition": "Phòng dưới đất để chôn cất, hoặc mái cong hình vòm.",
+    "examples": [
+     {
+      "en": "The family vault is under the church.",
+      "vi": "Hầm mộ gia đình nằm dưới nhà thờ."
+     },
+     {
+      "en": "The cathedral has a high vault.",
+      "vi": "Nhà thờ lớn có mái vòm cao."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vaults"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "vaulted"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "bank vault",
+    "vi": "kho tiền ngân hàng",
+    "example": "Thieves tried to break into the bank vault."
+   },
+   {
+    "en": "pole vault",
+    "vi": "nhảy sào",
+    "example": "Pole vault is an Olympic sport."
+   },
+   {
+    "en": "vault door",
+    "vi": "cửa kho tiền",
+    "example": "The vault door opens with two keys."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “kho tiền” hay gặp nhất trong ngữ cảnh ngân hàng.",
+   "Tính từ “vaulted” dùng cho trần nhà hình vòm: a vaulted ceiling."
+  ],
+  "confusables": [
+   {
+    "word": "safe",
+    "note": "két sắt nhỏ, khác với kho tiền cả căn phòng."
+   }
+  ],
+  "synonyms": [
+   "strongroom"
+  ],
+  "related": [
+   "safe-deposit box",
+   "safe",
+   "bank",
+   "gold"
+  ]
+ },
+ "vietnamese-culture-day": {
+  "ipa": {
+   "uk": "/ˌvjetnəˈmiːz ˈkʌltʃə deɪ/",
+   "us": "/ˌviːetnəˈmiːz ˈkʌltʃər deɪ/"
+  },
+  "syllables": "Vi·et·nam·ese Cul·ture Day",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“Vietnamese” nhấn âm cuối: vi-et-nơ-MÍZ, âm cuối /z/.",
+   "“Culture” đọc /ˈkʌltʃə/: CẮL-chơ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ngày Văn hóa Việt Nam (24/11)",
+    "definition": "Ngày tôn vinh văn hóa Việt Nam, tổ chức vào ngày 24 tháng 11 hằng năm.",
+    "examples": [
+     {
+      "en": "Vietnamese Culture Day is celebrated on November 24th.",
+      "vi": "Ngày Văn hóa Việt Nam được tổ chức vào ngày 24 tháng 11."
+     },
+     {
+      "en": "Our school held a folk music show for Vietnamese Culture Day.",
+      "vi": "Trường tôi tổ chức biểu diễn dân ca nhân Ngày Văn hóa Việt Nam."
+     },
+     {
+      "en": "Students wore ao dai on Vietnamese Culture Day.",
+      "vi": "Học sinh mặc áo dài vào Ngày Văn hóa Việt Nam."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "traditional culture",
+    "vi": "văn hóa truyền thống"
+   },
+   {
+    "en": "cultural heritage",
+    "vi": "di sản văn hóa"
+   },
+   {
+    "en": "cultural event",
+    "vi": "sự kiện văn hóa",
+    "example": "The city held many cultural events that week."
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa “Vietnamese Culture Day” vì là tên riêng; dùng “on”: on Vietnamese Culture Day."
+  ],
+  "related": [
+   "culture",
+   "heritage",
+   "tradition",
+   "ao dai"
+  ]
+ },
+ "veteran": {
+  "ipa": {
+   "uk": "/ˈvetərən/",
+   "us": "/ˈvetərən/"
+  },
+  "syllables": "vet·er·an",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VE-tơ-rần. Giọng Mỹ âm /t/ giữa thường nghe như /d/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cựu chiến binh",
+    "definition": "Người đã từng phục vụ trong quân đội, đặc biệt là đã tham gia chiến tranh.",
+    "examples": [
+     {
+      "en": "My grandfather is a war veteran.",
+      "vi": "Ông tôi là cựu chiến binh."
+     },
+     {
+      "en": "Veterans met at Ba Dinh Square on National Day.",
+      "vi": "Các cựu chiến binh gặp nhau ở Quảng trường Ba Đình ngày Quốc khánh."
+     },
+     {
+      "en": "The students listened to a veteran tell his story.",
+      "vi": "Học sinh nghe một cựu chiến binh kể chuyện."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người kỳ cựu, người lão luyện",
+    "definition": "Người có rất nhiều năm kinh nghiệm trong một lĩnh vực.",
+    "pattern": "a veteran of + N",
+    "examples": [
+     {
+      "en": "He is a veteran of Vietnamese football.",
+      "vi": "Ông ấy là người kỳ cựu của bóng đá Việt Nam."
+     },
+     {
+      "en": "She's a veteran teacher with thirty years' experience.",
+      "vi": "Cô ấy là giáo viên kỳ cựu với ba mươi năm kinh nghiệm."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "kỳ cựu, lâu năm",
+    "definition": "Có nhiều kinh nghiệm hoặc đã có từ lâu.",
+    "examples": [
+     {
+      "en": "A veteran journalist wrote the report.",
+      "vi": "Một nhà báo kỳ cựu viết bài báo đó."
+     },
+     {
+      "en": "The veteran actor won another award.",
+      "vi": "Nam diễn viên gạo cội lại giành thêm giải thưởng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "veterans"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "war veteran",
+    "vi": "cựu chiến binh"
+   },
+   {
+    "en": "veterans' association",
+    "vi": "hội cựu chiến binh"
+   },
+   {
+    "en": "veteran journalist",
+    "vi": "nhà báo kỳ cựu"
+   }
+  ],
+  "usage_notes": [
+   "Ở Mỹ nói tắt “vet” cho cựu chiến binh; nhưng “vet” cũng là bác sĩ thú y, cần chú ý ngữ cảnh."
+  ],
+  "confusables": [
+   {
+    "word": "vet",
+    "note": "bác sĩ thú y; cũng là cách nói tắt của veteran (Mỹ)."
+   }
+  ],
+  "synonyms": [
+   "ex-serviceman",
+   "old hand"
+  ],
+  "antonyms": [
+   "beginner",
+   "newcomer"
+  ],
+  "related": [
+   "soldier",
+   "war",
+   "army",
+   "war invalid"
+  ]
+ },
+ "victory": {
+  "ipa": {
+   "uk": "/ˈvɪktəri/",
+   "us": "/ˈvɪktəri/"
+  },
+  "syllables": "vic·to·ry",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VIK-tơ-ri. Âm /v/ cần rung môi dưới chạm răng trên, không đọc “b”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chiến thắng (trong chiến tranh, trận đánh)",
+    "definition": "Việc đánh thắng kẻ thù trong một trận đánh hoặc cuộc chiến.",
+    "examples": [
+     {
+      "en": "The Dien Bien Phu victory was in 1954.",
+      "vi": "Chiến thắng Điện Biên Phủ diễn ra năm 1954."
+     },
+     {
+      "en": "The army won a great victory.",
+      "vi": "Quân đội giành được một chiến thắng lớn."
+     },
+     {
+      "en": "People celebrated the victory in the streets.",
+      "vi": "Người dân ăn mừng chiến thắng trên đường phố."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chiến thắng (trong thi đấu, bầu cử)",
+    "definition": "Việc thắng một trận đấu, cuộc thi hoặc cuộc bầu cử.",
+    "pattern": "victory over/against + N",
+    "examples": [
+     {
+      "en": "Vietnam's victory over Thailand made fans very happy.",
+      "vi": "Chiến thắng của Việt Nam trước Thái Lan khiến người hâm mộ rất vui."
+     },
+     {
+      "en": "It was an easy victory for our team.",
+      "vi": "Đó là một chiến thắng dễ dàng cho đội chúng tôi."
+     },
+     {
+      "en": "She thanked her family after her victory.",
+      "vi": "Cô ấy cảm ơn gia đình sau chiến thắng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "victories"
+   },
+   {
+    "label": "Tính từ",
+    "form": "victorious"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "win a victory",
+    "vi": "giành chiến thắng"
+   },
+   {
+    "en": "victory over",
+    "vi": "chiến thắng trước",
+    "example": "a 2–0 victory over Malaysia"
+   },
+   {
+    "en": "great victory",
+    "vi": "chiến thắng vĩ đại"
+   },
+   {
+    "en": "victory celebration",
+    "vi": "lễ mừng chiến thắng"
+   },
+   {
+    "en": "narrow victory",
+    "vi": "chiến thắng sát nút"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “win a victory” hoặc “achieve a victory”; không nói “make a victory”.",
+   "“Victory” trang trọng hơn “win”; trong thể thao người ta hay nói “a 3–1 win”."
+  ],
+  "confusables": [
+   {
+    "word": "win",
+    "note": "chiến thắng (thân mật, thể thao)."
+   }
+  ],
+  "synonyms": [
+   "win",
+   "triumph",
+   "success"
+  ],
+  "antonyms": [
+   "defeat",
+   "loss"
+  ],
+  "related": [
+   "win",
+   "triumph",
+   "Dien Bien Phu Victory",
+   "liberation"
+  ]
+ },
+ "vietnam-sports-day": {
+  "ipa": {
+   "uk": "/ˌvjetnæm ˈspɔːts deɪ/",
+   "us": "/ˌviːetnɑːm ˈspɔːrts deɪ/"
+  },
+  "syllables": "Vi·et·nam Sports Day",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“Sports” kết thúc bằng cụm /ts/: SPOTS. Đừng bỏ âm /s/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ngày Thể thao Việt Nam (27/3)",
+    "definition": "Ngày 27 tháng 3, kỷ niệm lời kêu gọi toàn dân tập thể dục của Chủ tịch Hồ Chí Minh năm 1946.",
+    "examples": [
+     {
+      "en": "Vietnam Sports Day is on March 27th.",
+      "vi": "Ngày Thể thao Việt Nam là ngày 27 tháng 3."
+     },
+     {
+      "en": "Our school held a fun run on Vietnam Sports Day.",
+      "vi": "Trường tôi tổ chức chạy vui nhân Ngày Thể thao Việt Nam."
+     },
+     {
+      "en": "Many people join the Olympic Run around Vietnam Sports Day.",
+      "vi": "Nhiều người tham gia Ngày chạy Olympic dịp Ngày Thể thao Việt Nam."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do exercise",
+    "vi": "tập thể dục"
+   },
+   {
+    "en": "sports event",
+    "vi": "sự kiện thể thao"
+   },
+   {
+    "en": "stay fit",
+    "vi": "giữ cơ thể khỏe mạnh"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa như tên riêng và dùng “on”: on Vietnam Sports Day."
+  ],
+  "related": [
+   "sport",
+   "athlete",
+   "fun run",
+   "stay fit"
+  ]
+ },
+ "volunteer": {
+  "ipa": {
+   "uk": "/ˌvɒlənˈtɪə/",
+   "us": "/ˌvɑːlənˈtɪr/"
+  },
+  "syllables": "vol·un·teer",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm rơi vào âm tiết cuối: vo-lần-TIA. Người Việt hay nhấn sai vào âm đầu.",
+   "Âm cuối /ɪə/ (Anh) hoặc /ɪr/ (Mỹ), giống “ear”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tình nguyện viên",
+    "definition": "Người tự nguyện làm việc giúp đỡ người khác mà không nhận lương.",
+    "examples": [
+     {
+      "en": "She works as a volunteer at a children's hospital.",
+      "vi": "Cô ấy làm tình nguyện viên ở một bệnh viện nhi."
+     },
+     {
+      "en": "The festival needs fifty volunteers.",
+      "vi": "Lễ hội cần năm mươi tình nguyện viên."
+     },
+     {
+      "en": "Volunteers handed out water to the runners.",
+      "vi": "Các tình nguyện viên phát nước cho người chạy."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tình nguyện, xung phong",
+    "definition": "Tự nguyện nhận làm việc gì mà không bị bắt buộc.",
+    "pattern": "volunteer to + V / volunteer for + N / volunteer at + nơi",
+    "examples": [
+     {
+      "en": "I volunteered to clean the classroom.",
+      "vi": "Tôi xung phong dọn lớp."
+     },
+     {
+      "en": "Many students volunteer in remote villages every summer.",
+      "vi": "Nhiều sinh viên đi tình nguyện ở các bản vùng cao mỗi hè."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tình nguyện, không lương",
+    "definition": "Do người tình nguyện làm, không được trả công.",
+    "examples": [
+     {
+      "en": "He joined a volunteer team after the flood.",
+      "vi": "Anh ấy tham gia một đội tình nguyện sau trận lũ."
+     },
+     {
+      "en": "The library is run by volunteer staff.",
+      "vi": "Thư viện do nhân viên tình nguyện điều hành."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "volunteers"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "volunteered"
+   },
+   {
+    "label": "V-ing",
+    "form": "volunteering"
+   },
+   {
+    "label": "Tính từ",
+    "form": "voluntary",
+    "ipa": "/ˈvɒləntri/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "volunteer work",
+    "vi": "công việc tình nguyện",
+    "example": "She does volunteer work every Saturday."
+   },
+   {
+    "en": "volunteer for",
+    "vi": "tình nguyện tham gia",
+    "example": "Who wants to volunteer for the cleanup?"
+   },
+   {
+    "en": "volunteer to help",
+    "vi": "tình nguyện giúp đỡ",
+    "example": "Ten students volunteered to help at the event."
+   },
+   {
+    "en": "a team of volunteers",
+    "vi": "một đội tình nguyện viên"
+   },
+   {
+    "en": "youth volunteer",
+    "vi": "thanh niên tình nguyện"
+   }
+  ],
+  "usage_notes": [
+   "Cùng một từ dùng được làm danh từ (người) và động từ (hành động): “I'm a volunteer” / “I volunteer at a shelter”.",
+   "Sau “volunteer” chỉ việc làm dùng “to + V”: “volunteer to help”, không nói “volunteer helping”."
+  ],
+  "confusables": [
+   {
+    "word": "voluntary",
+    "note": "tính từ: tự nguyện, như “voluntary work”."
+   },
+   {
+    "word": "volunteering",
+    "note": "danh từ: việc đi tình nguyện."
+   }
+  ],
+  "synonyms": [
+   "helper"
+  ],
+  "related": [
+   "charity",
+   "community service",
+   "donate",
+   "help"
+  ]
+ },
+ "vietnam-people-s-army": {
+  "ipa": {
+   "uk": "/ˌvjetˈnæm ˈpiːplz ˈɑːmi/",
+   "us": "/ˌvjetˈnɑːm ˈpiːplz ˈɑːrmi/"
+  },
+  "syllables": "Viet·nam Peo·ple's Ar·my",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“People's” đọc /ˈpiːplz/, nhớ âm /z/ ở cuối. “Army” nhấn âm đầu: A-mi.",
+   "Người bản xứ thường đọc “Vietnam” với trọng âm ở âm tiết thứ hai: viet-NAM."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Quân đội nhân dân Việt Nam",
+    "definition": "Lực lượng vũ trang chính quy của Việt Nam, thành lập ngày 22 tháng 12 năm 1944.",
+    "examples": [
+     {
+      "en": "The Vietnam People's Army was founded in 1944.",
+      "vi": "Quân đội nhân dân Việt Nam được thành lập năm 1944."
+     },
+     {
+      "en": "My grandfather served in the Vietnam People's Army.",
+      "vi": "Ông tôi từng phục vụ trong Quân đội nhân dân Việt Nam."
+     },
+     {
+      "en": "The Vietnam People's Army helps people during floods.",
+      "vi": "Quân đội nhân dân Việt Nam giúp dân trong mùa lũ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Vietnam People's Army Day",
+    "vi": "Ngày thành lập Quân đội nhân dân Việt Nam (22/12)"
+   },
+   {
+    "en": "serve in the Vietnam People's Army",
+    "vi": "phục vụ trong Quân đội nhân dân Việt Nam"
+   }
+  ],
+  "usage_notes": [
+   "Là tên riêng: viết hoa và có dấu nháy “People's”. Viết tắt là VPA.",
+   "Ngày 22/12 trong tiếng Anh thường gọi là “Vietnam People's Army Day” hoặc “National Defence Day”."
+  ],
+  "related": [
+   "army",
+   "soldier",
+   "Uncle Ho's soldiers",
+   "military service"
+  ]
+ },
+ "volunteer-work": {
+  "ipa": {
+   "uk": "/ˌvɒlənˈtɪə wɜːk/",
+   "us": "/ˌvɑːlənˈtɪr wɜːrk/"
+  },
+  "syllables": "vol·un·teer work",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“volunteer” nhấn âm cuối: vo-lần-TIA. “work” đọc /wɜːk/, môi tròn rồi mở, khác “walk” /wɔːk/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hoạt động tình nguyện, công việc tình nguyện",
+    "definition": "Công việc làm để giúp người khác mà không nhận tiền.",
+    "examples": [
+     {
+      "en": "She does volunteer work at an orphanage.",
+      "vi": "Cô ấy làm tình nguyện ở một trại trẻ mồ côi."
+     },
+     {
+      "en": "Volunteer work taught me to be patient.",
+      "vi": "Hoạt động tình nguyện dạy tôi tính kiên nhẫn."
+     },
+     {
+      "en": "Many universities value volunteer work in applications.",
+      "vi": "Nhiều trường đại học coi trọng hoạt động tình nguyện trong hồ sơ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "do volunteer work",
+    "vi": "làm tình nguyện",
+    "example": "I do volunteer work every summer."
+   },
+   {
+    "en": "volunteer work experience",
+    "vi": "kinh nghiệm tình nguyện"
+   },
+   {
+    "en": "unpaid volunteer work",
+    "vi": "công việc tình nguyện không lương"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: nói “do volunteer work”, không nói “a volunteer work”.",
+   "Có thể thay bằng “volunteering”: “I enjoy volunteering”."
+  ],
+  "synonyms": [
+   "volunteering",
+   "charity work"
+  ],
+  "related": [
+   "volunteer",
+   "community service",
+   "charity"
+  ]
+ },
+ "vietnamese-doctors-day": {
+  "ipa": {
+   "uk": "/ˌvjetnəˈmiːz ˈdɒktəz deɪ/",
+   "us": "/ˌvjetnəˈmiːz ˈdɑːktərz deɪ/"
+  },
+  "syllables": "Vi·et·nam·ese Doc·tors' Day",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“Vietnamese” nhấn âm cuối: viet-nơ-MIZ, kết thúc bằng /z/.",
+   "“Doctors'” đọc /ˈdɒktəz/, dấu nháy sau “s” không làm đổi cách đọc."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ngày Thầy thuốc Việt Nam",
+    "definition": "Ngày 27 tháng 2 hằng năm, tôn vinh những người làm nghề y.",
+    "examples": [
+     {
+      "en": "Vietnamese Doctors' Day is on February 27th.",
+      "vi": "Ngày Thầy thuốc Việt Nam là ngày 27 tháng 2."
+     },
+     {
+      "en": "Patients gave flowers to nurses on Vietnamese Doctors' Day.",
+      "vi": "Bệnh nhân tặng hoa cho các y tá vào Ngày Thầy thuốc."
+     },
+     {
+      "en": "My mother is a doctor, so we celebrate Vietnamese Doctors' Day.",
+      "vi": "Mẹ tôi là bác sĩ nên nhà tôi kỷ niệm Ngày Thầy thuốc."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on Vietnamese Doctors' Day",
+    "vi": "vào Ngày Thầy thuốc Việt Nam"
+   }
+  ],
+  "usage_notes": [
+   "Dấu nháy đặt sau “s” (Doctors') vì là ngày của nhiều bác sĩ.",
+   "Ngày Bác sĩ ở một số nước khác gọi là “Doctors' Day” và rơi vào ngày khác."
+  ],
+  "related": [
+   "doctor",
+   "nurse",
+   "medical staff",
+   "medical ethics"
+  ]
+ },
+ "vietnamese-entrepreneurs-day": {
+  "ipa": {
+   "uk": "/ˌvjetnəˈmiːz ˌɒntrəprəˈnɜːz deɪ/",
+   "us": "/ˌvjetnəˈmiːz ˌɑːntrəprəˈnɜːrz deɪ/"
+  },
+  "syllables": "Vi·et·nam·ese En·tre·pre·neurs' Day",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“entrepreneur” gốc Pháp, nhấn âm cuối: on-trơ-prơ-NƠ. Chữ “eu” đọc /ɜː/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ngày Doanh nhân Việt Nam",
+    "definition": "Ngày 13 tháng 10 hằng năm, tôn vinh đội ngũ doanh nhân Việt Nam.",
+    "examples": [
+     {
+      "en": "Vietnamese Entrepreneurs' Day is on October 13th.",
+      "vi": "Ngày Doanh nhân Việt Nam là ngày 13 tháng 10."
+     },
+     {
+      "en": "The company held a party on Vietnamese Entrepreneurs' Day.",
+      "vi": "Công ty tổ chức tiệc vào Ngày Doanh nhân Việt Nam."
+     },
+     {
+      "en": "I sent my boss a message on Vietnamese Entrepreneurs' Day.",
+      "vi": "Tôi nhắn tin chúc mừng sếp vào Ngày Doanh nhân."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on Vietnamese Entrepreneurs' Day",
+    "vi": "vào Ngày Doanh nhân Việt Nam"
+   }
+  ],
+  "usage_notes": [
+   "Dấu nháy đặt sau “s”: Entrepreneurs'. “businesspeople” là cách nói đơn giản hơn của “entrepreneurs”."
+  ],
+  "related": [
+   "entrepreneur",
+   "business",
+   "startup",
+   "small business"
+  ]
+ },
+ "vietnam-revolutionary-press-day": {
+  "ipa": {
+   "uk": "/ˌvjetˈnæm ˌrevəˈluːʃənəri ˈpres deɪ/",
+   "us": "/ˌvjetˈnɑːm ˌrevəˈluːʃəneri ˈpres deɪ/"
+  },
+  "syllables": "Viet·nam Rev·o·lu·tion·ar·y Press Day",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“revolutionary” nhấn âm thứ ba: re-vơ-LU-shần-ri (Anh), re-vơ-LU-shơ-ne-ri (Mỹ)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ngày Báo chí Cách mạng Việt Nam",
+    "definition": "Ngày 21 tháng 6 hằng năm, kỷ niệm ngày ra đời báo Thanh Niên năm 1925.",
+    "examples": [
+     {
+      "en": "Vietnam Revolutionary Press Day is on June 21st.",
+      "vi": "Ngày Báo chí Cách mạng Việt Nam là ngày 21 tháng 6."
+     },
+     {
+      "en": "Journalists receive flowers on Vietnam Revolutionary Press Day.",
+      "vi": "Các nhà báo được tặng hoa vào Ngày Báo chí Cách mạng."
+     },
+     {
+      "en": "The newspaper held an event for Vietnam Revolutionary Press Day.",
+      "vi": "Tòa soạn tổ chức sự kiện nhân Ngày Báo chí Cách mạng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on Vietnam Revolutionary Press Day",
+    "vi": "vào Ngày Báo chí Cách mạng Việt Nam"
+   }
+  ],
+  "usage_notes": [
+   "Trong giao tiếp có thể nói ngắn gọn “Vietnam Press Day”."
+  ],
+  "related": [
+   "journalist",
+   "reporter",
+   "newspaper",
+   "press"
+  ]
+ },
+ "vet": {
+  "ipa": {
+   "uk": "/vet/",
+   "us": "/vet/"
+  },
+  "syllables": "vet",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /vet/ với âm /v/ rung môi, phân biệt với “wet” /wet/ (ướt).",
+   "Âm /t/ cuối bật nhẹ hoặc nuốt; đừng đọc thành “vét-tơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bác sĩ thú y",
+    "definition": "Bác sĩ chữa bệnh cho động vật.",
+    "examples": [
+     {
+      "en": "We took our dog to the vet.",
+      "vi": "Chúng tôi đưa con chó đi bác sĩ thú y."
+     },
+     {
+      "en": "The vet gave my cat an injection.",
+      "vi": "Bác sĩ thú y tiêm cho con mèo của tôi."
+     },
+     {
+      "en": "She loves animals and wants to be a vet.",
+      "vi": "Cô bé yêu động vật và muốn làm bác sĩ thú y."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cựu chiến binh (Mỹ, thân mật)",
+    "definition": "Cách nói tắt của “veteran” trong tiếng Anh – Mỹ.",
+    "examples": [
+     {
+      "en": "My grandfather is a war vet.",
+      "vi": "Ông tôi là cựu chiến binh."
+     },
+     {
+      "en": "Many vets attended the ceremony.",
+      "vi": "Nhiều cựu chiến binh dự buổi lễ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thẩm tra, kiểm tra kỹ",
+    "definition": "Kiểm tra kỹ lý lịch hoặc chất lượng trước khi chấp nhận.",
+    "examples": [
+     {
+      "en": "All new staff are carefully vetted.",
+      "vi": "Mọi nhân viên mới đều được thẩm tra kỹ."
+     },
+     {
+      "en": "The plan was vetted by experts.",
+      "vi": "Kế hoạch đã được chuyên gia thẩm định."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vets"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "vetted"
+   },
+   {
+    "label": "Từ đầy đủ",
+    "form": "veterinarian / veterinary surgeon"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take … to the vet",
+    "vi": "đưa … đi khám thú y"
+   },
+   {
+    "en": "at the vet's",
+    "vi": "ở phòng khám thú y",
+    "example": "My dog is at the vet's."
+   },
+   {
+    "en": "vet clinic",
+    "vi": "phòng khám thú y"
+   }
+  ],
+  "usage_notes": [
+   "“vet” là cách nói ngắn, rất phổ biến. Dạng đầy đủ: “veterinarian” (Mỹ), “veterinary surgeon” (Anh).",
+   "“at the vet's” = ở phòng khám của bác sĩ thú y."
+  ],
+  "confusables": [
+   {
+    "word": "wet",
+    "note": "ướt: phát âm gần giống, âm đầu /w/."
+   }
+  ],
+  "synonyms": [
+   "veterinarian"
+  ],
+  "related": [
+   "animal",
+   "pet",
+   "doctor",
+   "clinic"
+  ]
+ },
+ "villa": {
+  "ipa": {
+   "uk": "/ˈvɪlə/",
+   "us": "/ˈvɪlə/"
+  },
+  "syllables": "vil·la",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: VIL-la; âm cuối /ə/ nhẹ.",
+   "Không đọc “vi-la” đều hai âm như tiếng Việt."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "biệt thự",
+    "definition": "Ngôi nhà lớn, đẹp, thường có vườn, ở ngoại ô hoặc khu nghỉ dưỡng.",
+    "examples": [
+     {
+      "en": "They live in a big villa with a garden.",
+      "vi": "Họ sống trong một căn biệt thự lớn có vườn."
+     },
+     {
+      "en": "We rented a villa in Da Lat for the holiday.",
+      "vi": "Chúng tôi thuê một căn biệt thự ở Đà Lạt dịp nghỉ lễ."
+     },
+     {
+      "en": "The French villas in Hanoi are very old.",
+      "vi": "Những biệt thự Pháp ở Hà Nội đã rất cũ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "villas"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "holiday villa",
+    "vi": "biệt thự nghỉ dưỡng"
+   },
+   {
+    "en": "luxury villa",
+    "vi": "biệt thự sang trọng"
+   },
+   {
+    "en": "rent a villa",
+    "vi": "thuê biệt thự"
+   },
+   {
+    "en": "French villa",
+    "vi": "biệt thự kiểu Pháp"
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh, “villa” thường gợi đến nhà nghỉ dưỡng ở nước ngoài; nhà lớn trong thành phố hay gọi là “detached house”.",
+   "“Mansion” lớn và xa hoa hơn “villa”."
+  ],
+  "confusables": [
+   {
+    "word": "mansion",
+    "note": "dinh thự, lớn hơn biệt thự."
+   }
+  ],
+  "related": [
+   "mansion",
+   "house",
+   "bungalow",
+   "garden"
+  ]
+ },
+ "vegetarian": {
+  "ipa": {
+   "uk": "/ˌvedʒəˈteəriən/",
+   "us": "/ˌvedʒəˈteriən/"
+  },
+  "syllables": "veg·e·tar·i·an",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm âm thứ ba: ve-giơ-TEA-ri-ơn.",
+   "Chữ “g” đọc /dʒ/ như “giơ” chứ không phải “g”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "chay",
+    "definition": "Không có thịt, cá; hoặc không ăn thịt, cá.",
+    "examples": [
+     {
+      "en": "Is there a vegetarian dish on the menu?",
+      "vi": "Thực đơn có món chay không?"
+     },
+     {
+      "en": "My grandmother eats vegetarian food on the 1st and 15th.",
+      "vi": "Bà tôi ăn chay vào ngày mùng một và rằm."
+     },
+     {
+      "en": "This soup is vegetarian.",
+      "vi": "Món súp này là món chay."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người ăn chay",
+    "definition": "Người không ăn thịt hoặc cá.",
+    "examples": [
+     {
+      "en": "I've been a vegetarian for five years.",
+      "vi": "Tôi ăn chay được năm năm rồi."
+     },
+     {
+      "en": "Are you a vegetarian?",
+      "vi": "Bạn có ăn chay không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vegetarians"
+   },
+   {
+    "label": "Danh từ",
+    "form": "vegetarianism"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "vegetarian restaurant",
+    "vi": "nhà hàng chay"
+   },
+   {
+    "en": "vegetarian food",
+    "vi": "đồ ăn chay"
+   },
+   {
+    "en": "become a vegetarian",
+    "vi": "chuyển sang ăn chay"
+   },
+   {
+    "en": "strict vegetarian",
+    "vi": "người ăn chay nghiêm ngặt"
+   }
+  ],
+  "usage_notes": [
+   "Người “vegetarian” không ăn thịt, cá nhưng có thể ăn trứng, sữa; người không ăn mọi sản phẩm từ động vật là “vegan”.",
+   "Nói gọn thân mật: veggie."
+  ],
+  "confusables": [
+   {
+    "word": "vegan",
+    "note": "thuần chay, không ăn cả trứng, sữa, mật ong."
+   },
+   {
+    "word": "vegetable",
+    "note": "rau củ."
+   }
+  ],
+  "synonyms": [
+   "veggie"
+  ],
+  "related": [
+   "vegan",
+   "vegetable",
+   "meat",
+   "tofu"
+  ]
+ },
+ "vacancy": {
+  "ipa": {
+   "uk": "/ˈveɪkənsi/",
+   "us": "/ˈveɪkənsi/"
+  },
+  "syllables": "va·can·cy",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm âm đầu: VÂY-kơn-xi.",
+   "Âm /v/ rung môi dưới chạm răng trên, khác /b/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vị trí đang tuyển",
+    "definition": "Một công việc còn trống đang cần người.",
+    "pattern": "a vacancy for + vị trí",
+    "examples": [
+     {
+      "en": "We have a vacancy for a sales assistant.",
+      "vi": "Chúng tôi đang tuyển một nhân viên bán hàng."
+     },
+     {
+      "en": "There are no vacancies at the moment.",
+      "vi": "Hiện chưa có vị trí nào cần tuyển."
+     },
+     {
+      "en": "I saw the vacancy on the company website.",
+      "vi": "Tôi thấy vị trí tuyển dụng trên web công ty."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phòng trống (khách sạn)",
+    "definition": "Phòng còn trống cho khách thuê.",
+    "examples": [
+     {
+      "en": "The sign says No Vacancies.",
+      "vi": "Biển ghi Hết phòng."
+     },
+     {
+      "en": "Do you have any vacancies for tonight?",
+      "vi": "Tối nay còn phòng trống không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vacancies"
+   },
+   {
+    "label": "Tính từ",
+    "form": "vacant"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "job vacancy",
+    "vi": "vị trí tuyển dụng"
+   },
+   {
+    "en": "fill a vacancy",
+    "vi": "tuyển đủ người cho vị trí trống"
+   },
+   {
+    "en": "advertise a vacancy",
+    "vi": "đăng tuyển"
+   },
+   {
+    "en": "no vacancies",
+    "vi": "hết phòng"
+   }
+  ],
+  "usage_notes": [
+   "Biển “No Vacancies” trước nhà nghỉ nghĩa là hết phòng.",
+   "Trang trọng hơn “opening” hay “job”."
+  ],
+  "confusables": [
+   {
+    "word": "vacation",
+    "note": "kỳ nghỉ (Mỹ); viết gần giống."
+   }
+  ],
+  "synonyms": [
+   "opening",
+   "position"
+  ],
+  "related": [
+   "job posting",
+   "recruitment",
+   "apply",
+   "fully booked"
+  ]
+ },
+ "vase": {
+  "ipa": {
+   "uk": "/vɑːz/",
+   "us": "/veɪs/"
+  },
+  "syllables": "vase",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Giọng Anh /vɑːz/ (VAAZ), giọng Mỹ /veɪs/ (VEIS) hoặc /veɪz/.",
+   "Âm /v/ đầu phải rung môi, không đọc thành “b” hay “ph”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bình hoa, lọ hoa",
+    "definition": "Đồ đựng để cắm hoa hoặc trang trí.",
+    "pattern": "a vase of + flowers",
+    "examples": [
+     {
+      "en": "Mum put the peach blossoms in a big vase.",
+      "vi": "Mẹ cắm cành đào vào một chiếc bình to."
+     },
+     {
+      "en": "Be careful, that vase is very old.",
+      "vi": "Cẩn thận, cái bình đó cổ lắm đấy."
+     },
+     {
+      "en": "There is a vase of roses on the table.",
+      "vi": "Trên bàn có một lọ hoa hồng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vases"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a vase of flowers",
+    "vi": "một lọ hoa"
+   },
+   {
+    "en": "flower vase",
+    "vi": "bình cắm hoa"
+   },
+   {
+    "en": "glass vase",
+    "vi": "bình thủy tinh"
+   },
+   {
+    "en": "ceramic vase",
+    "vi": "bình gốm",
+    "example": "Bat Trang is famous for ceramic vases."
+   }
+  ],
+  "usage_notes": [
+   "“A vase of roses” = lọ có hoa hồng; “a rose vase” = bình chuyên cắm hoa hồng."
+  ],
+  "related": [
+   "flower",
+   "pot",
+   "flowerpot"
+  ]
+ },
+ "vacuum-cleaner": {
+  "ipa": {
+   "uk": "/ˈvækjuːm ˌkliːnə/",
+   "us": "/ˈvækjuːm ˌkliːnər/"
+  },
+  "syllables": "vac·uum clean·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“vacuum” đọc /ˈvækjuːm/: VAK-yoom, hai chữ “u” chỉ là một âm.",
+   "Âm /v/ đầu rung môi, không đọc “ba-cum”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy hút bụi",
+    "definition": "Máy hút bụi bẩn trên sàn, thảm.",
+    "examples": [
+     {
+      "en": "I use the vacuum cleaner every Sunday.",
+      "vi": "Chủ nhật nào tôi cũng dùng máy hút bụi."
+     },
+     {
+      "en": "The vacuum cleaner is too loud.",
+      "vi": "Máy hút bụi ồn quá."
+     },
+     {
+      "en": "We bought a robot vacuum cleaner.",
+      "vi": "Chúng tôi mua một robot hút bụi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vacuum cleaners"
+   },
+   {
+    "label": "Động từ",
+    "form": "vacuum"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "robot vacuum cleaner",
+    "vi": "robot hút bụi"
+   },
+   {
+    "en": "use the vacuum cleaner",
+    "vi": "dùng máy hút bụi"
+   },
+   {
+    "en": "vacuum the floor",
+    "vi": "hút bụi sàn nhà",
+    "example": "Can you vacuum the floor?"
+   }
+  ],
+  "usage_notes": [
+   "Văn nói hay gọi tắt “vacuum”; Anh còn gọi “hoover”.",
+   "“Hút bụi” (động từ) là “vacuum” hoặc “hoover”."
+  ],
+  "synonyms": [
+   "vacuum",
+   "hoover"
+  ],
+  "related": [
+   "broom",
+   "mop",
+   "dust"
+  ]
+ },
+ "vegetable-patch": {
+  "ipa": {
+   "uk": "/ˈvedʒtəbl ˌpætʃ/",
+   "us": "/ˈvedʒtəbl ˌpætʃ/"
+  },
+  "syllables": "veg·e·ta·ble patch",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“vegetable” thường đọc ba âm tiết /ˈvedʒtəbl/: VEJ-tə-bl.",
+   "“patch” kết thúc bằng /tʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vườn rau nhỏ, mảnh vườn rau",
+    "definition": "Mảnh đất nhỏ trồng rau, thường cạnh nhà.",
+    "examples": [
+     {
+      "en": "Grandma grows herbs in her vegetable patch.",
+      "vi": "Bà trồng rau thơm ở mảnh vườn rau."
+     },
+     {
+      "en": "We have a small vegetable patch on the roof.",
+      "vi": "Nhà mình có một vườn rau nhỏ trên sân thượng."
+     },
+     {
+      "en": "He waters the vegetable patch every evening.",
+      "vi": "Tối nào anh ấy cũng tưới vườn rau."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vegetable patches"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "grow something in the vegetable patch",
+    "vi": "trồng gì ở vườn rau"
+   }
+  ],
+  "usage_notes": [
+   "Vườn rau rộng hơn gọi là “vegetable garden”."
+  ],
+  "synonyms": [
+   "vegetable garden"
+  ],
+  "related": [
+   "vegetable",
+   "garden",
+   "flower bed",
+   "orchard"
+  ]
+ },
+ "vineyard": {
+  "ipa": {
+   "uk": "/ˈvɪnjəd/",
+   "us": "/ˈvɪnjərd/"
+  },
+  "syllables": "vine·yard",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc /ˈvɪnjəd/ (VIN-yəd), KHÔNG đọc “vai-ýa” dù viết “vine”.",
+   "Âm /v/ đầu rung môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vườn nho",
+    "definition": "Khu đất trồng nho, thường để làm rượu vang.",
+    "examples": [
+     {
+      "en": "Ninh Thuan has many vineyards.",
+      "vi": "Ninh Thuận có nhiều vườn nho."
+     },
+     {
+      "en": "We visited a vineyard and tasted the wine.",
+      "vi": "Chúng tôi thăm vườn nho và nếm rượu vang."
+     },
+     {
+      "en": "The vineyard produces red wine.",
+      "vi": "Vườn nho này sản xuất rượu vang đỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vineyards"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "visit a vineyard",
+    "vi": "thăm vườn nho"
+   },
+   {
+    "en": "vineyard tour",
+    "vi": "tour tham quan vườn nho"
+   }
+  ],
+  "usage_notes": [
+   "Âm “vine” /vaɪn/ (cây nho leo) bị đọc ngắn lại thành /vɪn/ trong từ ghép này."
+  ],
+  "related": [
+   "grape",
+   "wine",
+   "orchard",
+   "vine"
+  ]
+ },
+ "verdict": {
+  "ipa": {
+   "uk": "/ˈvɜːdɪkt/",
+   "us": "/ˈvɜːrdɪkt/"
+  },
+  "syllables": "ver·dict",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu VER-dict; âm /ɜː/ như “ơ” dài.",
+   "Cụm /kt/ cuối: giữ /k/ rồi bật nhẹ /t/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phán quyết, bản án",
+    "definition": "Quyết định chính thức của tòa án hoặc bồi thẩm đoàn về việc có tội hay không.",
+    "examples": [
+     {
+      "en": "The jury reached a verdict of not guilty.",
+      "vi": "Bồi thẩm đoàn ra phán quyết vô tội."
+     },
+     {
+      "en": "Everyone waited for the verdict.",
+      "vi": "Mọi người chờ phán quyết."
+     },
+     {
+      "en": "The court will announce its verdict tomorrow.",
+      "vi": "Tòa sẽ tuyên án vào ngày mai."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nhận xét, đánh giá",
+    "definition": "Ý kiến sau khi thử hoặc xem xét điều gì.",
+    "examples": [
+     {
+      "en": "So what's your verdict on the new café?",
+      "vi": "Vậy bạn đánh giá quán cà phê mới thế nào?"
+     },
+     {
+      "en": "The verdict from customers was positive.",
+      "vi": "Khách hàng đánh giá tích cực."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "verdicts"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "reach a verdict",
+    "vi": "đưa ra phán quyết"
+   },
+   {
+    "en": "guilty/not guilty verdict",
+    "vi": "phán quyết có tội/vô tội"
+   },
+   {
+    "en": "announce a verdict",
+    "vi": "tuyên án"
+   }
+  ],
+  "usage_notes": [
+   "Ở Việt Nam, “bản án” thường dịch là “judgment” hoặc “sentence” (mức án); “verdict” nhấn vào kết luận có tội hay không."
+  ],
+  "confusables": [
+   {
+    "word": "sentence",
+    "note": "mức án, hình phạt."
+   }
+  ],
+  "synonyms": [
+   "judgment",
+   "ruling"
+  ],
+  "related": [
+   "trial",
+   "court",
+   "guilty",
+   "appeal"
+  ]
+ },
+ "victim": {
+  "ipa": {
+   "uk": "/ˈvɪktɪm/",
+   "us": "/ˈvɪktɪm/"
+  },
+  "syllables": "vic·tim",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm đầu: VIC-tim; âm /k/ giữa phải rõ, không đọc “vích-tim” lướt mất.",
+   "Âm /m/ cuối khép môi."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nạn nhân",
+    "definition": "Người bị hại, bị thương hoặc bị chết do tội phạm, tai nạn hay thiên tai.",
+    "pattern": "the victim of something · fall victim to something",
+    "examples": [
+     {
+      "en": "The victim was taken to hospital.",
+      "vi": "Nạn nhân đã được đưa đến bệnh viện."
+     },
+     {
+      "en": "Many flood victims need food and clean water.",
+      "vi": "Nhiều nạn nhân lũ lụt cần thức ăn và nước sạch."
+     },
+     {
+      "en": "She was the victim of an online scam.",
+      "vi": "Cô ấy là nạn nhân của một vụ lừa đảo trên mạng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "victims"
+   },
+   {
+    "label": "Động từ",
+    "form": "victimize / victimise"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fall victim to",
+    "vi": "trở thành nạn nhân của",
+    "example": "Many elderly people fall victim to phone scams."
+   },
+   {
+    "en": "flood victims",
+    "vi": "nạn nhân lũ lụt"
+   },
+   {
+    "en": "accident victim",
+    "vi": "nạn nhân tai nạn"
+   },
+   {
+    "en": "innocent victim",
+    "vi": "nạn nhân vô tội"
+   }
+  ],
+  "usage_notes": [
+   "Đi với giới từ “of”: a victim of crime, không nói “a victim for”.",
+   "“Fall victim to” mang nghĩa “bị”: fall victim to a scam = bị lừa."
+  ],
+  "synonyms": [
+   "casualty"
+  ],
+  "antonyms": [
+   "attacker",
+   "offender"
+  ],
+  "related": [
+   "crime",
+   "accident",
+   "survivor",
+   "witness"
+  ]
+ },
+ "van": {
+  "ipa": {
+   "uk": "/væn/",
+   "us": "/væn/"
+  },
+  "syllables": "van",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /væn/, “a” mở rộng miệng như “e” bẹt; /v/ phải chạm răng trên vào môi dưới, không đọc thành “ven” hay “ban”.",
+   "Âm /n/ cuối rõ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe tải nhỏ, xe van",
+    "definition": "Xe chở hàng hoặc chở người cỡ vừa, lớn hơn ô tô và nhỏ hơn xe tải.",
+    "examples": [
+     {
+      "en": "The delivery van stopped outside our house.",
+      "vi": "Xe giao hàng dừng trước nhà chúng tôi."
+     },
+     {
+      "en": "We rented a van to move house.",
+      "vi": "Chúng tôi thuê xe van để chuyển nhà."
+     },
+     {
+      "en": "The van can carry eight people.",
+      "vi": "Chiếc xe van chở được tám người."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vans"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "delivery van",
+    "vi": "xe giao hàng"
+   },
+   {
+    "en": "police van",
+    "vi": "xe thùng cảnh sát"
+   },
+   {
+    "en": "removal van",
+    "vi": "xe chuyển nhà"
+   },
+   {
+    "en": "drive a van",
+    "vi": "lái xe van"
+   }
+  ],
+  "usage_notes": [
+   "“van” thường có thùng kín; xe có thùng hở phía sau là “pickup truck”.",
+   "Trong giao tiếp Việt hay gọi là “xe tải nhỏ” hoặc “xe bán tải” tùy loại, nên chú ý hình dáng xe."
+  ],
+  "confusables": [
+   {
+    "word": "truck / lorry",
+    "note": "xe tải lớn."
+   }
+  ],
+  "synonyms": [
+   "minivan"
+  ],
+  "related": [
+   "truck",
+   "lorry",
+   "pickup truck",
+   "car"
+  ]
+ },
+ "vietnam": {
+  "ipa": {
+   "uk": "/ˌvjetˈnæm/",
+   "us": "/ˌviːetˈnɑːm/"
+  },
+  "syllables": "Vi·et·nam",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm cuối: viet-NAM. Giọng Anh /ˌvjetˈnæm/, giọng Mỹ thường /ˌviːetˈnɑːm/.",
+   "Người bản xứ không đọc thanh điệu như tiếng Việt; nghe “vi-ét-NAM” là bình thường."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Việt Nam",
+    "definition": "Quốc gia ở Đông Nam Á, thủ đô là Hà Nội.",
+    "examples": [
+     {
+      "en": "I was born and raised in Vietnam.",
+      "vi": "Tôi sinh ra và lớn lên ở Việt Nam."
+     },
+     {
+      "en": "Vietnam is famous for pho and coffee.",
+      "vi": "Việt Nam nổi tiếng với phở và cà phê."
+     },
+     {
+      "en": "Many tourists visit Vietnam every year.",
+      "vi": "Nhiều du khách đến Việt Nam mỗi năm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch / Ngôn ngữ",
+    "form": "Vietnamese"
+   },
+   {
+    "label": "Cách viết khác",
+    "form": "Viet Nam"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "come from Vietnam",
+    "vi": "đến từ Việt Nam",
+    "example": "I come from Vietnam."
+   },
+   {
+    "en": "travel around Vietnam",
+    "vi": "du lịch khắp Việt Nam"
+   },
+   {
+    "en": "northern Vietnam",
+    "vi": "miền Bắc Việt Nam"
+   },
+   {
+    "en": "southern Vietnam",
+    "vi": "miền Nam Việt Nam"
+   }
+  ],
+  "usage_notes": [
+   "Người Việt, tiếng Việt và tính từ “thuộc Việt Nam” đều là “Vietnamese”: Vietnamese food, speak Vietnamese.",
+   "Văn bản chính thức của Liên Hợp Quốc hay viết “Viet Nam”; thông thường viết liền “Vietnam”."
+  ],
+  "related": [
+   "Hanoi",
+   "Ho Chi Minh City",
+   "Vietnamese",
+   "Asia",
+   "Laos",
+   "Cambodia"
+  ]
+ },
+ "vatican-city": {
+  "ipa": {
+   "uk": "/ˌvætɪkən ˈsɪti/",
+   "us": "/ˌvætɪkən ˈsɪti/"
+  },
+  "syllables": "Vat·i·can Ci·ty",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu của “Vatican”: VAT-i-can; “a” là /æ/ bẹt.",
+   "Giọng Mỹ “city” đọc gần “si-đi”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Vatican (Tòa Thánh)",
+    "definition": "Quốc gia nhỏ nhất thế giới, nằm trong thành Rome, là nơi ở của Giáo hoàng.",
+    "examples": [
+     {
+      "en": "Vatican City is the smallest country in the world.",
+      "vi": "Thành Vatican là quốc gia nhỏ nhất thế giới."
+     },
+     {
+      "en": "The Pope lives in Vatican City.",
+      "vi": "Giáo hoàng sống ở thành Vatican."
+     },
+     {
+      "en": "Many Catholics from Vietnam visit Vatican City.",
+      "vi": "Nhiều người Công giáo Việt Nam đến thăm Vatican."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Gọi tắt",
+    "form": "the Vatican"
+   }
+  ],
+  "usage_notes": [
+   "Hay gọi tắt là “the Vatican” (có “the”); “Vatican City” thì không cần “the”.",
+   "“The Vatican” cũng có thể chỉ chính quyền của Giáo hội Công giáo."
+  ],
+  "related": [
+   "Rome",
+   "Italy",
+   "Pope",
+   "church"
+  ]
+ },
+ "vanuatu": {
+  "ipa": {
+   "uk": "/ˌvænuˈɑːtuː/",
+   "us": "/ˌvɑːnuˈɑːtuː/"
+  },
+  "syllables": "Va·nu·a·tu",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm ba: va-nu-AH-too.",
+   "Đọc đủ bốn âm tiết, “tu” là /tuː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Vanuatu",
+    "definition": "Quốc đảo ở Nam Thái Bình Dương, thủ đô là Port Vila.",
+    "examples": [
+     {
+      "en": "Vanuatu has active volcanoes.",
+      "vi": "Vanuatu có những núi lửa còn hoạt động."
+     },
+     {
+      "en": "Port Vila is the capital of Vanuatu.",
+      "vi": "Port Vila là thủ đô của Vanuatu."
+     },
+     {
+      "en": "Vanuatu is east of Australia.",
+      "vi": "Vanuatu nằm ở phía đông nước Úc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Người Vanuatu",
+    "form": "Ni-Vanuatu"
+   }
+  ],
+  "usage_notes": [
+   "Người dân Vanuatu thường được gọi là “Ni-Vanuatu”."
+  ],
+  "related": [
+   "Port Vila",
+   "Pacific",
+   "Fiji",
+   "volcano"
+  ]
+ },
+ "venezuela": {
+  "ipa": {
+   "uk": "/ˌvenəˈzweɪlə/",
+   "us": "/ˌvenəˈzweɪlə/"
+  },
+  "syllables": "Ven·e·zue·la",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm ba: ve-ne-ZWAY-la; “zue” đọc /zweɪ/.",
+   "“z” là âm rung /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Venezuela",
+    "definition": "Quốc gia ở phía bắc Nam Mỹ, thủ đô là Caracas.",
+    "examples": [
+     {
+      "en": "Venezuela has the highest waterfall in the world.",
+      "vi": "Venezuela có thác nước cao nhất thế giới."
+     },
+     {
+      "en": "Caracas is the capital of Venezuela.",
+      "vi": "Caracas là thủ đô của Venezuela."
+     },
+     {
+      "en": "Venezuela has large oil reserves.",
+      "vi": "Venezuela có trữ lượng dầu mỏ lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / Quốc tịch",
+    "form": "Venezuelan",
+    "ipa": "/ˌvenəˈzweɪlən/"
+   }
+  ],
+  "usage_notes": [
+   "Tính từ là “Venezuelan”."
+  ],
+  "related": [
+   "Caracas",
+   "Colombia",
+   "Brazil",
+   "South America"
+  ]
+ },
+ "vietnamese": {
+  "ipa": {
+   "uk": "/ˌvjetnəˈmiːz/",
+   "us": "/viˌetnəˈmiːz/"
+  },
+  "syllables": "Vi·et·nam·ese",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm cuối: viet-na-MEEZ; âm cuối /z/ rung, không đọc “mít”.",
+   "Người bản xứ thường đọc lướt “Viet” thành /vjet/, không tách “vi-ét”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "(thuộc) Việt Nam",
+    "definition": "Thuộc về hoặc liên quan đến Việt Nam, người Việt hay tiếng Việt.",
+    "examples": [
+     {
+      "en": "Vietnamese coffee is strong and sweet.",
+      "vi": "Cà phê Việt Nam đậm và ngọt."
+     },
+     {
+      "en": "Pho is a famous Vietnamese dish.",
+      "vi": "Phở là một món ăn Việt Nam nổi tiếng."
+     },
+     {
+      "en": "She married a Vietnamese man.",
+      "vi": "Cô ấy kết hôn với một người đàn ông Việt Nam."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người Việt Nam",
+    "definition": "Người mang quốc tịch hoặc gốc Việt Nam.",
+    "pattern": "a Vietnamese (person) · the Vietnamese",
+    "examples": [
+     {
+      "en": "Many Vietnamese live abroad.",
+      "vi": "Nhiều người Việt sống ở nước ngoài."
+     },
+     {
+      "en": "The Vietnamese celebrate Tet in late January or February.",
+      "vi": "Người Việt đón Tết vào cuối tháng Một hoặc tháng Hai."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng Việt",
+    "definition": "Ngôn ngữ chính thức của Việt Nam.",
+    "examples": [
+     {
+      "en": "Vietnamese has six tones.",
+      "vi": "Tiếng Việt có sáu thanh điệu."
+     },
+     {
+      "en": "My friend from Canada is learning Vietnamese.",
+      "vi": "Bạn tôi người Canada đang học tiếng Việt."
+     },
+     {
+      "en": "How do you say this in Vietnamese?",
+      "vi": "Cái này nói bằng tiếng Việt thế nào?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều (người)",
+    "form": "Vietnamese"
+   },
+   {
+    "label": "Danh từ (nước)",
+    "form": "Vietnam"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "speak Vietnamese",
+    "vi": "nói tiếng Việt",
+    "example": "Do you speak Vietnamese?"
+   },
+   {
+    "en": "Vietnamese food",
+    "vi": "món ăn Việt Nam"
+   },
+   {
+    "en": "Vietnamese people",
+    "vi": "người Việt Nam"
+   },
+   {
+    "en": "in Vietnamese",
+    "vi": "bằng tiếng Việt",
+    "example": "The menu is in English and Vietnamese."
+   },
+   {
+    "en": "Vietnamese-American",
+    "vi": "người Mỹ gốc Việt"
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết hoa chữ V.",
+   "Số nhiều của người vẫn là “Vietnamese”: two Vietnamese, không nói “Vietnameses”. Tự nhiên hơn là “Vietnamese people”.",
+   "Ngôn ngữ không dùng “the”: I speak Vietnamese."
+  ],
+  "confusables": [
+   {
+    "word": "Vietnam",
+    "note": "tên nước Việt Nam."
+   }
+  ],
+  "related": [
+   "Vietnam",
+   "Hanoi",
+   "language",
+   "nationality"
+  ]
+ },
+ "vietnamese-coriander": {
+  "ipa": {
+   "uk": "/ˌvjetnəmiːz ˌkɒriˈændə/",
+   "us": "/viˌetnəmiːz ˌkɔːriˈændɚ/"
+  },
+  "syllables": "Vi·et·nam·ese co·ri·an·der",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“coriander” nhấn âm thứ ba: ko-ri-AN-də.",
+   "“Vietnamese” nhấn âm cuối: vyet-nə-MEEZ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rau răm",
+    "definition": "Cây rau thơm lá nhọn, vị cay nồng, ăn kèm trứng vịt lộn, gỏi gà.",
+    "examples": [
+     {
+      "en": "Balut is eaten with Vietnamese coriander.",
+      "vi": "Trứng vịt lộn ăn kèm rau răm."
+     },
+     {
+      "en": "Chicken salad needs lots of Vietnamese coriander.",
+      "vi": "Gỏi gà cần nhiều rau răm."
+     },
+     {
+      "en": "Vietnamese coriander has a hot, peppery taste.",
+      "vi": "Rau răm có vị cay nồng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a bunch of Vietnamese coriander",
+    "vi": "một bó rau răm"
+   },
+   {
+    "en": "fresh Vietnamese coriander",
+    "vi": "rau răm tươi"
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được: some Vietnamese coriander.",
+   "Còn gọi là “Vietnamese mint” hoặc “laksa leaf”, dù không phải bạc hà; luôn viết hoa “Vietnamese”."
+  ],
+  "confusables": [
+   {
+    "word": "coriander",
+    "note": "rau mùi – loại rau khác hẳn."
+   }
+  ],
+  "synonyms": [
+   "Vietnamese mint",
+   "laksa leaf"
+  ],
+  "related": [
+   "herb",
+   "cilantro",
+   "mint",
+   "perilla"
+  ]
+ },
+ "vlog": {
+  "ipa": {
+   "uk": "/vlɒɡ/",
+   "us": "/vlɑːɡ/"
+  },
+  "syllables": "vlog",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Cụm /vl/ đầu từ khó với người Việt: chạm răng trên vào môi dưới cho /v/ rồi đọc ngay /l/, không chèn “ơ”.",
+   "Kết thúc /ɡ/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vlog, nhật ký video",
+    "definition": "Video kể về cuộc sống, chuyến đi của người làm, đăng lên mạng.",
+    "examples": [
+     {
+      "en": "I watched his travel vlog about Hoi An.",
+      "vi": "Tôi xem vlog du lịch Hội An của anh ấy."
+     },
+     {
+      "en": "Her cooking vlogs are really popular.",
+      "vi": "Vlog nấu ăn của cô ấy rất được yêu thích."
+     },
+     {
+      "en": "He posts a new vlog every Friday.",
+      "vi": "Thứ Sáu nào anh ấy cũng đăng vlog mới."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm vlog",
+    "definition": "Quay và đăng video kiểu nhật ký.",
+    "examples": [
+     {
+      "en": "She vlogs about student life in Hanoi.",
+      "vi": "Cô ấy làm vlog về đời sinh viên ở Hà Nội."
+     },
+     {
+      "en": "I'm going to vlog my trip to Da Lat.",
+      "vi": "Mình sẽ quay vlog chuyến đi Đà Lạt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vlogs"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "vlogged"
+   },
+   {
+    "label": "Danh từ",
+    "form": "vlogger"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "travel vlog",
+    "vi": "vlog du lịch"
+   },
+   {
+    "en": "daily vlog",
+    "vi": "vlog hằng ngày"
+   },
+   {
+    "en": "make a vlog",
+    "vi": "làm vlog"
+   }
+  ],
+  "usage_notes": [
+   "Ghép từ “video” + “blog”.",
+   "Quá khứ nhân đôi g: vlogged, vlogging."
+  ],
+  "related": [
+   "blog",
+   "vlogger",
+   "livestream",
+   "podcast",
+   "YouTube"
+  ]
+ },
+ "visit-a-museum": {
+  "ipa": {
+   "uk": "/ˌvɪzɪt ə mjuˈziːəm/",
+   "us": "/ˌvɪzɪt ə mjuˈziːəm/"
+  },
+  "syllables": "vis·it a mu·se·um",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“museum” nhấn âm hai: mju-ZII-əm, không nhấn âm đầu như tiếng Việt “MIU-di-âm”.",
+   "“visit” có âm /z/ ở giữa: VI-zit."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi thăm bảo tàng, tham quan bảo tàng",
+    "definition": "Đến bảo tàng để xem hiện vật và tìm hiểu lịch sử, nghệ thuật.",
+    "pattern": "visit a/the museum · go to a museum",
+    "examples": [
+     {
+      "en": "Our class visited a museum in Hue last month.",
+      "vi": "Tháng trước lớp tôi đi tham quan một bảo tàng ở Huế."
+     },
+     {
+      "en": "Tourists often visit the War Remnants Museum.",
+      "vi": "Khách du lịch thường tham quan Bảo tàng Chứng tích Chiến tranh."
+     },
+     {
+      "en": "I like to visit a museum on rainy days.",
+      "vi": "Tôi thích đi bảo tàng vào những ngày mưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "visited a museum"
+   },
+   {
+    "label": "V-ing",
+    "form": "visiting a museum"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "history museum",
+    "vi": "bảo tàng lịch sử"
+   },
+   {
+    "en": "art museum",
+    "vi": "bảo tàng mỹ thuật"
+   },
+   {
+    "en": "museum ticket",
+    "vi": "vé vào bảo tàng"
+   },
+   {
+    "en": "school trip to a museum",
+    "vi": "chuyến đi bảo tàng của trường",
+    "example": "We had a school trip to a museum."
+   }
+  ],
+  "usage_notes": [
+   "“Visit” đi thẳng với tân ngữ: visit a museum, không nói “visit to a museum” (trừ khi dùng danh từ: a visit to a museum).",
+   "Có thể nói “go to a museum” với nghĩa tương tự."
+  ],
+  "related": [
+   "museum",
+   "gallery",
+   "exhibition",
+   "tour guide",
+   "history"
+  ]
+ },
+ "virus": {
+  "ipa": {
+   "uk": "/ˈvaɪrəs/",
+   "us": "/ˈvaɪrəs/"
+  },
+  "syllables": "vi·rus",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc VAI-rəs, không đọc “vi-rút” như tiếng Việt. Nhấn âm đầu.",
+   "Âm /v/ đầu chạm răng trên vào môi dưới, không đọc thành /b/ hay /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vi rút",
+    "definition": "Vật thể cực nhỏ xâm nhập vào tế bào và gây bệnh.",
+    "examples": [
+     {
+      "en": "The flu is caused by a virus.",
+      "vi": "Bệnh cúm do vi rút gây ra."
+     },
+     {
+      "en": "The virus spread to many countries.",
+      "vi": "Vi rút lây lan ra nhiều nước."
+     },
+     {
+      "en": "Antibiotics do not work against viruses.",
+      "vi": "Kháng sinh không có tác dụng với vi rút."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vi rút máy tính",
+    "definition": "Chương trình độc hại làm hỏng máy tính hoặc dữ liệu.",
+    "examples": [
+     {
+      "en": "My laptop got a virus from a fake link.",
+      "vi": "Máy tính của tôi bị nhiễm vi rút từ một đường link giả."
+     },
+     {
+      "en": "Install software to protect against viruses.",
+      "vi": "Hãy cài phần mềm để chống vi rút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "viruses",
+    "ipa": "/ˈvaɪrəsɪz/"
+   },
+   {
+    "label": "Tính từ",
+    "form": "viral",
+    "ipa": "/ˈvaɪrəl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "catch a virus",
+    "vi": "nhiễm vi rút",
+    "example": "I think I caught a virus at school."
+   },
+   {
+    "en": "spread a virus",
+    "vi": "lây lan vi rút"
+   },
+   {
+    "en": "computer virus",
+    "vi": "vi rút máy tính"
+   },
+   {
+    "en": "stomach virus",
+    "vi": "vi rút gây đau bụng"
+   },
+   {
+    "en": "antivirus software",
+    "vi": "phần mềm diệt vi rút"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều là “viruses”, không phải “viri” hay “virii”.",
+   "Tính từ “viral” còn có nghĩa lan truyền mạnh trên mạng: go viral."
+  ],
+  "related": [
+   "germ",
+   "bacteria",
+   "infection",
+   "vaccine",
+   "flu"
+  ]
+ },
+ "vaccine": {
+  "ipa": {
+   "uk": "/ˈvæksiːn/",
+   "us": "/vækˈsiːn/"
+  },
+  "syllables": "vac·cine",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Giọng Anh nhấn đầu: VÉK-siin; giọng Mỹ nhấn sau: vek-SIIN.",
+   "“cc” đọc /ks/, “ine” đọc /iːn/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vắc xin",
+    "definition": "Chất đưa vào cơ thể để tạo miễn dịch, phòng một bệnh.",
+    "pattern": "a vaccine against/for + bệnh",
+    "examples": [
+     {
+      "en": "Babies get many vaccines in their first year.",
+      "vi": "Trẻ sơ sinh được tiêm nhiều loại vắc xin trong năm đầu."
+     },
+     {
+      "en": "Scientists developed a new vaccine against flu.",
+      "vi": "Các nhà khoa học đã phát triển vắc xin cúm mới."
+     },
+     {
+      "en": "The vaccine is free for children.",
+      "vi": "Vắc xin được tiêm miễn phí cho trẻ em."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vaccines"
+   },
+   {
+    "label": "Động từ",
+    "form": "vaccinate",
+    "ipa": "/ˈvæksɪneɪt/"
+   },
+   {
+    "label": "Danh từ",
+    "form": "vaccination"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get a vaccine",
+    "vi": "tiêm vắc xin"
+   },
+   {
+    "en": "vaccine against",
+    "vi": "vắc xin phòng",
+    "example": "Is there a vaccine against dengue?"
+   },
+   {
+    "en": "flu vaccine",
+    "vi": "vắc xin cúm"
+   },
+   {
+    "en": "develop a vaccine",
+    "vi": "phát triển vắc xin"
+   },
+   {
+    "en": "second dose of the vaccine",
+    "vi": "mũi vắc xin thứ hai"
+   }
+  ],
+  "usage_notes": [
+   "“Vaccine” là chất thuốc; “vaccination” là việc tiêm chủng.",
+   "Động từ “tiêm vắc xin cho” là “vaccinate”: Children are vaccinated at school."
+  ],
+  "confusables": [
+   {
+    "word": "vaccination",
+    "note": "việc tiêm chủng, không phải thuốc."
+   }
+  ],
+  "related": [
+   "injection",
+   "virus",
+   "immune",
+   "dose"
+  ]
+ },
+ "vitamin": {
+  "ipa": {
+   "uk": "/ˈvɪtəmɪn/",
+   "us": "/ˈvaɪtəmɪn/"
+  },
+  "syllables": "vit·a·min",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Giọng Anh đọc VI-tə-min; giọng Mỹ đọc VAI-tə-min. Nhấn âm đầu.",
+   "Âm giữa rất nhẹ /ə/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vitamin",
+    "definition": "Chất có trong thức ăn mà cơ thể cần để khỏe mạnh.",
+    "examples": [
+     {
+      "en": "Oranges are full of vitamin C.",
+      "vi": "Cam chứa nhiều vitamin C."
+     },
+     {
+      "en": "My grandmother takes vitamins every morning.",
+      "vi": "Bà tôi uống vitamin mỗi sáng."
+     },
+     {
+      "en": "Vegetables give you many vitamins.",
+      "vi": "Rau cung cấp cho bạn nhiều vitamin."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vitamins"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "vitamin C/D",
+    "vi": "vitamin C/D"
+   },
+   {
+    "en": "take vitamins",
+    "vi": "uống vitamin"
+   },
+   {
+    "en": "rich in vitamins",
+    "vi": "giàu vitamin",
+    "example": "Mangoes are rich in vitamins."
+   },
+   {
+    "en": "vitamin supplement",
+    "vi": "viên uống bổ sung vitamin"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “take” với thuốc vitamin: take vitamins, không nói “drink vitamins”.",
+   "Chữ cái sau vitamin viết hoa: vitamin A, vitamin B12."
+  ],
+  "related": [
+   "mineral",
+   "nutrition",
+   "fruit",
+   "healthy",
+   "diet"
+  ]
+ },
+ "vietnamese-ham": {
+  "ipa": {
+   "uk": "/ˌvjetnəˈmiːz ˈhæm/",
+   "us": "/ˌviːetnəˈmiːz ˈhæm/"
+  },
+  "syllables": "Vi·et·nam·ese ham",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“Vietnamese” nhấn âm cuối: viet-nə-MIIZ.",
+   "“ham” có /æ/ mở rộng miệng: HÉM."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giò lụa, chả lụa",
+    "definition": "Thịt lợn giã nhuyễn, gói lá chuối rồi luộc chín.",
+    "examples": [
+     {
+      "en": "Vietnamese ham is usually eaten with banh chung.",
+      "vi": "Giò lụa thường được ăn với bánh chưng."
+     },
+     {
+      "en": "We slice Vietnamese ham into thin pieces.",
+      "vi": "Chúng tôi thái giò lụa thành lát mỏng."
+     },
+     {
+      "en": "Banh mi often has Vietnamese ham inside.",
+      "vi": "Bánh mì thường có giò lụa bên trong."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a roll of Vietnamese ham",
+    "vi": "một cây giò lụa"
+   },
+   {
+    "en": "slice the ham",
+    "vi": "thái giò"
+   },
+   {
+    "en": "pork paste",
+    "vi": "giò sống"
+   },
+   {
+    "en": "wrapped in banana leaves",
+    "vi": "gói lá chuối"
+   }
+  ],
+  "usage_notes": [
+   "Còn gọi là “Vietnamese pork roll” hoặc “Vietnamese sausage”; “ham” ở phương Tây vốn là thịt đùi muối.",
+   "Không đếm được khi nói thịt: some Vietnamese ham."
+  ],
+  "confusables": [
+   {
+    "word": "ham",
+    "note": "thịt đùi lợn muối kiểu phương Tây."
+   }
+  ],
+  "synonyms": [
+   "Vietnamese pork roll"
+  ],
+  "related": [
+   "banh chung",
+   "pork",
+   "banh mi",
+   "Tet"
+  ]
+ },
+ "visit-the-pagoda": {
+  "ipa": {
+   "uk": "/ˌvɪzɪt ðə pəˈɡəʊdə/",
+   "us": "/ˌvɪzɪt ðə pəˈɡoʊdə/"
+  },
+  "syllables": "vis·it the pa·go·da",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“pagoda” nhấn âm hai: pə-GÂU-đə.",
+   "“visit” có âm /z/: VI-zit."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi chùa, đi lễ chùa",
+    "definition": "Đến chùa để cầu bình an, thắp hương, nhất là đầu năm.",
+    "examples": [
+     {
+      "en": "Many families visit the pagoda on the first day of Tet.",
+      "vi": "Nhiều gia đình đi lễ chùa ngày mùng một Tết."
+     },
+     {
+      "en": "We visit the pagoda to pray for good luck.",
+      "vi": "Chúng tôi đi chùa cầu may mắn."
+     },
+     {
+      "en": "My grandmother visits the pagoda every full moon.",
+      "vi": "Bà tôi đi chùa mỗi rằm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "visited the pagoda"
+   },
+   {
+    "label": "V-ing",
+    "form": "visiting the pagoda"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go to the pagoda",
+    "vi": "đi chùa"
+   },
+   {
+    "en": "pray for good luck",
+    "vi": "cầu may mắn"
+   },
+   {
+    "en": "pray for peace",
+    "vi": "cầu bình an",
+    "example": "People visit the pagoda to pray for peace."
+   },
+   {
+    "en": "burn incense",
+    "vi": "thắp hương"
+   }
+  ],
+  "usage_notes": [
+   "Có thể nói “go to the pagoda” với nghĩa tương tự.",
+   "Ở Việt Nam “pagoda” là chùa Phật giáo; “temple” (đền) thường thờ thần, thánh hoặc người có công."
+  ],
+  "confusables": [
+   {
+    "word": "temple",
+    "note": "đền, miếu; cũng hay dùng cho chùa nói chung."
+   }
+  ],
+  "related": [
+   "pagoda",
+   "temple",
+   "burn incense",
+   "pray",
+   "Tet"
+  ]
+ },
+ "visit-relatives": {
+  "ipa": {
+   "uk": "/ˌvɪzɪt ˈrelətɪvz/",
+   "us": "/ˌvɪzɪt ˈrelətɪvz/"
+  },
+  "syllables": "vis·it rel·a·tives",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“relatives” nhấn âm đầu: RÉ-lə-tivz; cuối là /vz/.",
+   "Đừng nhấn sai thành “re-LA-tives”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi thăm họ hàng, đi chúc Tết",
+    "definition": "Đến nhà người thân để thăm hỏi, nhất là dịp Tết.",
+    "examples": [
+     {
+      "en": "We visit relatives on the second day of Tet.",
+      "vi": "Mùng hai Tết chúng tôi đi chúc Tết họ hàng."
+     },
+     {
+      "en": "I don't have time to visit relatives this year.",
+      "vi": "Năm nay tôi không có thời gian đi thăm họ hàng."
+     },
+     {
+      "en": "Visiting relatives is a big part of Tet.",
+      "vi": "Thăm họ hàng là một phần quan trọng của Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "visited relatives"
+   },
+   {
+    "label": "V-ing",
+    "form": "visiting relatives"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "close relatives",
+    "vi": "họ hàng gần"
+   },
+   {
+    "en": "distant relatives",
+    "vi": "họ hàng xa"
+   },
+   {
+    "en": "relatives on my mother's side",
+    "vi": "họ hàng bên ngoại"
+   },
+   {
+    "en": "pay a visit",
+    "vi": "đến thăm",
+    "example": "We paid a visit to my aunt."
+   }
+  ],
+  "usage_notes": [
+   "“Relative” là danh từ đếm được: a relative, relatives. Không nói “visit relative” khi nói chung.",
+   "Văn nói hay dùng “visit family” hoặc “see family”."
+  ],
+  "synonyms": [
+   "visit family"
+  ],
+  "related": [
+   "relative",
+   "family",
+   "Tet",
+   "new year greetings"
+  ]
+ },
+ "visit-your-teacher": {
+  "ipa": {
+   "uk": "/ˌvɪzɪt jə ˈtiːtʃə/",
+   "us": "/ˌvɪzɪt jər ˈtiːtʃər/"
+  },
+  "syllables": "vis·it your teach·er",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“visit” có âm /z/: VI-zit; “teacher” TII-chə.",
+   "“your” đọc yếu /jə/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đến thăm thầy cô",
+    "definition": "Đến nhà hoặc đến trường thăm thầy cô cũ, nhất là dịp Tết, 20/11.",
+    "examples": [
+     {
+      "en": "Former students visit their teacher every Tet.",
+      "vi": "Học trò cũ đến thăm thầy mỗi dịp Tết."
+     },
+     {
+      "en": "We visited our teacher with flowers on November 20th.",
+      "vi": "Chúng tôi mang hoa đến thăm cô ngày 20/11."
+     },
+     {
+      "en": "Don't forget to visit your teacher this year.",
+      "vi": "Năm nay đừng quên đến thăm thầy cô nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "visited your teacher"
+   },
+   {
+    "label": "V-ing",
+    "form": "visiting your teacher"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "old/former teacher",
+    "vi": "thầy cô cũ"
+   },
+   {
+    "en": "bring flowers",
+    "vi": "mang hoa"
+   },
+   {
+    "en": "pay a visit to",
+    "vi": "đến thăm",
+    "example": "We paid a visit to our old teacher."
+   }
+  ],
+  "usage_notes": [
+   "Tết thầy: phong tục mùng ba Tết đến thăm thầy cô, có thể nói “visit your teacher on the third day of Tet”.",
+   "“Visit” không cần giới từ: visit your teacher, không nói “visit to your teacher”."
+  ],
+  "related": [
+   "teacher",
+   "thank your teacher",
+   "Teachers' Day",
+   "Tet"
+  ]
+ },
+ "vovinam": {
+  "ipa": {
+   "uk": "/ˈvəʊvɪnæm/",
+   "us": "/ˈvoʊvɪnæm/"
+  },
+  "syllables": "Vo·vi·nam",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Người nước ngoài thường đọc VÂU-vi-nem; người Việt có thể đọc theo tiếng Việt “vô-vi-nam”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "võ Vovinam",
+    "definition": "Môn võ Việt Nam do Nguyễn Lộc sáng lập, kết hợp đòn tay, chân và kỹ thuật vật.",
+    "pattern": "do/practise Vovinam",
+    "examples": [
+     {
+      "en": "Vovinam is a Vietnamese martial art.",
+      "vi": "Vovinam là một môn võ của Việt Nam."
+     },
+     {
+      "en": "Many foreigners learn Vovinam in Ho Chi Minh City.",
+      "vi": "Nhiều người nước ngoài học Vovinam ở TP.HCM."
+     },
+     {
+      "en": "Vovinam students wear blue uniforms.",
+      "vi": "Võ sinh Vovinam mặc võ phục màu xanh."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "practise Vovinam",
+    "vi": "tập Vovinam"
+   },
+   {
+    "en": "Vovinam club",
+    "vi": "câu lạc bộ Vovinam"
+   },
+   {
+    "en": "Vovinam uniform",
+    "vi": "võ phục Vovinam"
+   }
+  ],
+  "usage_notes": [
+   "Tên riêng nên viết hoa: Vovinam. Còn gọi là “Vovinam Việt Võ Đạo”."
+  ],
+  "related": [
+   "martial-arts",
+   "karate",
+   "taekwondo"
+  ]
+ },
+ "vocational-school": {
+  "ipa": {
+   "uk": "/vəʊˈkeɪʃənl skuːl/",
+   "us": "/voʊˈkeɪʃənl skuːl/"
+  },
+  "syllables": "vo·ca·tion·al school",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“vocational” nhấn âm hai: vâu-KÊI-shờ-nồ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trường nghề, trường trung cấp",
+    "definition": "Trường dạy kỹ năng cho một nghề cụ thể như điện, cơ khí, nấu ăn.",
+    "examples": [
+     {
+      "en": "He went to a vocational school to become an electrician.",
+      "vi": "Anh ấy học trường nghề để làm thợ điện."
+     },
+     {
+      "en": "Vocational schools help students find jobs quickly.",
+      "vi": "Trường nghề giúp học sinh có việc làm nhanh."
+     },
+     {
+      "en": "After grade 9, she chose a vocational school.",
+      "vi": "Học xong lớp 9, cô ấy chọn học trường nghề."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vocational schools"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "vocational training",
+    "vi": "đào tạo nghề"
+   },
+   {
+    "en": "vocational college",
+    "vi": "trường cao đẳng nghề"
+   },
+   {
+    "en": "vocational course",
+    "vi": "khóa học nghề"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh còn dùng “technical college”, Mỹ dùng “trade school”."
+  ],
+  "synonyms": [
+   "trade school",
+   "technical college"
+  ],
+  "related": [
+   "public-school",
+   "university-admission",
+   "career"
+  ]
+ },
+ "valley": {
+  "ipa": {
+   "uk": "/ˈvæli/",
+   "us": "/ˈvæli/"
+  },
+  "syllables": "val·ley",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VE-li; /v/ rung môi, đừng đọc thành /b/ hay /w/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thung lũng",
+    "definition": "Vùng đất thấp nằm giữa các ngọn núi, đồi, thường có sông chảy qua.",
+    "examples": [
+     {
+      "en": "The village lies in a green valley.",
+      "vi": "Ngôi làng nằm trong một thung lũng xanh."
+     },
+     {
+      "en": "Muong Thanh Valley is in Dien Bien.",
+      "vi": "Thung lũng Mường Thanh ở Điện Biên."
+     },
+     {
+      "en": "A river runs through the valley.",
+      "vi": "Một dòng sông chảy qua thung lũng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "valleys"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "deep valley",
+    "vi": "thung lũng sâu"
+   },
+   {
+    "en": "river valley",
+    "vi": "thung lũng sông"
+   },
+   {
+    "en": "across the valley",
+    "vi": "bên kia thung lũng"
+   },
+   {
+    "en": "valley floor",
+    "vi": "đáy thung lũng"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều chỉ thêm “s”: valleys (không đổi y thành ies vì trước y là nguyên âm)."
+  ],
+  "synonyms": [
+   "vale",
+   "dale"
+  ],
+  "antonyms": [
+   "mountain",
+   "hill"
+  ],
+  "related": [
+   "mountain",
+   "hill",
+   "canyon",
+   "river"
+  ]
+ },
+ "volcano": {
+  "ipa": {
+   "uk": "/vɒlˈkeɪnəʊ/",
+   "us": "/vɑːlˈkeɪnoʊ/"
+  },
+  "syllables": "vol·ca·no",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: vol-KÊI-nâu; “ca” đọc /keɪ/, không đọc “ca”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "núi lửa",
+    "definition": "Ngọn núi có miệng phun ra dung nham, tro, khí nóng.",
+    "examples": [
+     {
+      "en": "The volcano erupted last year.",
+      "vi": "Núi lửa phun trào năm ngoái."
+     },
+     {
+      "en": "Indonesia has many active volcanoes.",
+      "vi": "Indonesia có nhiều núi lửa đang hoạt động."
+     },
+     {
+      "en": "Chu Dang Ya is an old volcano in Gia Lai.",
+      "vi": "Chư Đăng Ya là một núi lửa cổ ở Gia Lai."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "volcanoes / volcanos"
+   },
+   {
+    "label": "Tính từ",
+    "form": "volcanic"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "active volcano",
+    "vi": "núi lửa đang hoạt động"
+   },
+   {
+    "en": "extinct volcano",
+    "vi": "núi lửa đã tắt"
+   },
+   {
+    "en": "the volcano erupts",
+    "vi": "núi lửa phun trào"
+   },
+   {
+    "en": "volcanic ash",
+    "vi": "tro núi lửa"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều phổ biến là “volcanoes”, “volcanos” cũng được chấp nhận."
+  ],
+  "related": [
+   "lava",
+   "eruption",
+   "mountain",
+   "earthquake"
+  ]
+ },
+ "vector": {
+  "ipa": {
+   "uk": "/ˈvektə/",
+   "us": "/ˈvektər/"
+  },
+  "syllables": "vec·tor",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VEC-tor; /v/ chạm răng trên vào môi dưới, không đọc thành /b/ hay “véc-tơ” kiểu Pháp.",
+   "Âm cuối /tə/ nhẹ; giọng Mỹ thêm /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ảnh véc-tơ, đồ họa véc-tơ",
+    "definition": "Hình đồ họa tạo bằng đường nét và công thức toán học, phóng to bao nhiêu cũng không vỡ nét.",
+    "pattern": "vector file/graphic/image",
+    "examples": [
+     {
+      "en": "Send me the logo as a vector file.",
+      "vi": "Gửi tôi logo dưới dạng tệp véc-tơ nhé."
+     },
+     {
+      "en": "Vectors stay sharp at any size.",
+      "vi": "Ảnh véc-tơ luôn sắc nét ở mọi kích thước."
+     },
+     {
+      "en": "She drew the icons as vectors in Illustrator.",
+      "vi": "Cô ấy vẽ các biểu tượng dạng véc-tơ bằng Illustrator."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "véc-tơ (toán, vật lý)",
+    "definition": "Đại lượng có cả độ lớn và hướng, thường biểu diễn bằng mũi tên.",
+    "examples": [
+     {
+      "en": "Velocity is a vector quantity.",
+      "vi": "Vận tốc là một đại lượng véc-tơ."
+     },
+     {
+      "en": "Draw the vector from point A to point B.",
+      "vi": "Vẽ véc-tơ từ điểm A đến điểm B."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vật trung gian truyền bệnh",
+    "definition": "Côn trùng hay động vật mang mầm bệnh truyền sang người.",
+    "examples": [
+     {
+      "en": "Mosquitoes are vectors of dengue fever.",
+      "vi": "Muỗi là vật trung gian truyền bệnh sốt xuất huyết."
+     },
+     {
+      "en": "Rats can be a vector for disease.",
+      "vi": "Chuột có thể là vật trung gian truyền bệnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vectors"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "vector file",
+    "vi": "tệp véc-tơ",
+    "example": "Printers prefer a vector file for large banners."
+   },
+   {
+    "en": "vector graphics",
+    "vi": "đồ họa véc-tơ",
+    "example": "Vector graphics are used for logos."
+   },
+   {
+    "en": "vector illustration",
+    "vi": "minh họa véc-tơ",
+    "example": "He sells vector illustrations online."
+   }
+  ],
+  "usage_notes": [
+   "Trong đồ họa, “vector” đối lập với “raster/bitmap” (ảnh điểm như JPG, PNG) vốn bị vỡ khi phóng to.",
+   "Các định dạng véc-tơ phổ biến: SVG, AI, EPS, PDF."
+  ],
+  "confusables": [
+   {
+    "word": "raster",
+    "note": "ảnh dạng điểm ảnh, bị vỡ nét khi phóng to."
+   }
+  ],
+  "antonyms": [
+   "raster",
+   "bitmap"
+  ],
+  "related": [
+   "pixel",
+   "resolution",
+   "illustration",
+   "logo"
+  ]
+ },
+ "visual-hierarchy": {
+  "ipa": {
+   "uk": "/ˌvɪʒuəl ˈhaɪərɑːki/",
+   "us": "/ˌvɪʒuəl ˈhaɪərɑːrki/"
+  },
+  "syllables": "vis·u·al hi·er·ar·chy",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“Visual” đọc /ˈvɪʒuəl/, “s” đọc /ʒ/ như “giơ” nhẹ.",
+   "“Hierarchy” nhấn âm đầu: HI-er-ar-chy; “ch” đọc /k/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phân cấp thị giác",
+    "definition": "Cách sắp xếp cỡ chữ, màu, vị trí để người xem biết nên nhìn gì trước, gì sau.",
+    "examples": [
+     {
+      "en": "The headline is too small; fix the visual hierarchy.",
+      "vi": "Tiêu đề quá nhỏ; hãy sửa lại phân cấp thị giác."
+     },
+     {
+      "en": "Good visual hierarchy guides the reader's eye.",
+      "vi": "Phân cấp thị giác tốt dẫn dắt mắt người đọc."
+     },
+     {
+      "en": "Colour and size create visual hierarchy.",
+      "vi": "Màu sắc và kích thước tạo nên phân cấp thị giác."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "clear visual hierarchy",
+    "vi": "phân cấp thị giác rõ ràng",
+    "example": "The poster has a clear visual hierarchy."
+   },
+   {
+    "en": "create visual hierarchy",
+    "vi": "tạo phân cấp thị giác",
+    "example": "Use bold text to create visual hierarchy."
+   },
+   {
+    "en": "improve visual hierarchy",
+    "vi": "cải thiện phân cấp thị giác",
+    "example": "White space can improve visual hierarchy."
+   }
+  ],
+  "usage_notes": [
+   "Không đếm được trong hầu hết trường hợp.",
+   "Các công cụ tạo phân cấp: kích thước, độ đậm, màu, độ tương phản, khoảng trắng."
+  ],
+  "confusables": [
+   {
+    "word": "hierarchy",
+    "note": "thứ bậc nói chung, như trong công ty."
+   }
+  ],
+  "related": [
+   "typography",
+   "contrast",
+   "layout",
+   "white space"
+  ]
+ },
+ "vientiane": {
+  "ipa": {
+   "uk": "/vjɛnˈtjɑːn/"
+  },
+  "syllables": "Vien·tiane",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Đọc gần như “viên-chan”, nhấn âm sau; chữ “e” cuối câm.",
+   "Người Việt quen gọi “Viêng Chăn”, nhưng nói tiếng Anh nên dùng “Vientiane”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Viêng Chăn (thủ đô Lào)",
+    "definition": "Thủ đô của Lào, nằm bên bờ sông Mê Kông, đối diện Thái Lan.",
+    "examples": [
+     {
+      "en": "Vientiane is the capital of Laos.",
+      "vi": "Viêng Chăn là thủ đô của Lào."
+     },
+     {
+      "en": "We took a night bus from Vinh to Vientiane.",
+      "vi": "Chúng tôi đi xe khách đêm từ Vinh sang Viêng Chăn."
+     },
+     {
+      "en": "Vientiane sits on the bank of the Mekong River.",
+      "vi": "Viêng Chăn nằm bên bờ sông Mê Kông."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Vientiane",
+    "vi": "ở Viêng Chăn",
+    "example": "Life in Vientiane is quiet and slow."
+   },
+   {
+    "en": "bus to Vientiane",
+    "vi": "xe khách đi Viêng Chăn",
+    "example": "The bus to Vientiane leaves at six."
+   }
+  ],
+  "usage_notes": [
+   "Cách viết “Vientiane” bắt nguồn từ tiếng Pháp, nên chữ “e” cuối không đọc.",
+   "Tên riêng không dùng mạo từ: in Vientiane."
+  ],
+  "related": [
+   "Laos",
+   "Lao",
+   "Mekong",
+   "capital",
+   "Luang Prabang"
+  ]
+ },
+ "vienna": {
+  "ipa": {
+   "uk": "/viˈɛnə/",
+   "us": "/viˈɛnə/"
+  },
+  "syllables": "Vi·en·na",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: vi-EN-na; ba âm tiết.",
+   "Người Việt gọi là “Viên”, nhưng tiếng Anh phải đọc đủ “vi-e-nơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Viên (thủ đô Áo)",
+    "definition": "Thủ đô của Áo, nổi tiếng với âm nhạc cổ điển, cung điện và quán cà phê.",
+    "examples": [
+     {
+      "en": "Vienna is the capital of Austria.",
+      "vi": "Viên là thủ đô của Áo."
+     },
+     {
+      "en": "Mozart lived and worked in Vienna.",
+      "vi": "Mozart từng sống và làm việc ở Viên."
+     },
+     {
+      "en": "We drank coffee and ate cake in an old Vienna cafe.",
+      "vi": "Chúng tôi uống cà phê và ăn bánh trong một quán cổ ở Viên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / người",
+    "form": "Viennese"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in Vienna",
+    "vi": "ở Viên",
+    "example": "The orchestra plays a New Year concert in Vienna."
+   },
+   {
+    "en": "Vienna State Opera",
+    "vi": "Nhà hát Opera Quốc gia Viên",
+    "example": "We saw a ballet at the Vienna State Opera."
+   },
+   {
+    "en": "Vienna sausage",
+    "vi": "xúc xích kiểu Viên",
+    "example": "The kids love Vienna sausages."
+   }
+  ],
+  "usage_notes": [
+   "Tên tiếng Đức là “Wien”; người Viên là “Viennese”.",
+   "Không nhầm Austria (Áo) với Australia (Úc)."
+  ],
+  "related": [
+   "Austria",
+   "Austrian",
+   "Mozart",
+   "capital",
+   "Danube"
+  ]
+ },
+ "vaduz": {
+  "ipa": {
+   "uk": "/væˈduːts/"
+  },
+  "syllables": "Va·duz",
+  "level": "C2",
+  "pronunciation_tips": [
+   "Nhấn âm sau: va-DUTS; “z” cuối đọc /ts/ theo kiểu tiếng Đức.",
+   "Người nói tiếng Anh đôi khi đọc chữ “v” thành /f/ như tiếng Đức: “fa-DUTS”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Vaduz (thủ đô Liechtenstein)",
+    "definition": "Thủ đô của Liechtenstein, một thị trấn nhỏ dưới lâu đài của hoàng gia bên sông Rhine.",
+    "examples": [
+     {
+      "en": "Vaduz is the capital of Liechtenstein.",
+      "vi": "Vaduz là thủ đô của Liechtenstein."
+     },
+     {
+      "en": "A castle on the hill looks down on Vaduz.",
+      "vi": "Một tòa lâu đài trên đồi nhìn xuống Vaduz."
+     },
+     {
+      "en": "Vaduz is smaller than many Vietnamese towns.",
+      "vi": "Vaduz còn nhỏ hơn nhiều thị trấn ở Việt Nam."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "Liechtenstein",
+   "capital",
+   "Alps",
+   "Switzerland"
+  ]
+ },
+ "vilnius": {
+  "ipa": {
+   "uk": "/ˈvɪlniəs/",
+   "us": "/ˈvɪlniəs/"
+  },
+  "syllables": "Vil·ni·us",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VIL-ni-us; ba âm tiết."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Vilnius (thủ đô Litva)",
+    "definition": "Thủ đô và thành phố lớn nhất của Litva (Lithuania), có khu phố cổ theo phong cách Baroque.",
+    "examples": [
+     {
+      "en": "Vilnius is the capital of Lithuania.",
+      "vi": "Vilnius là thủ đô của Litva."
+     },
+     {
+      "en": "The old town of Vilnius is full of churches.",
+      "vi": "Phố cổ Vilnius có rất nhiều nhà thờ."
+     },
+     {
+      "en": "Vilnius is a popular city for students.",
+      "vi": "Vilnius là thành phố được sinh viên ưa chuộng."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Tên nước tiếng Anh là “Lithuania”; tiếng Việt thường gọi là Litva hoặc Lít-va."
+  ],
+  "related": [
+   "Lithuania",
+   "Lithuanian",
+   "capital",
+   "Baltic"
+  ]
+ },
+ "valletta": {
+  "ipa": {
+   "uk": "/vəˈlɛtə/",
+   "us": "/vəˈlɛtə/"
+  },
+  "syllables": "Val·let·ta",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: va-LET-ta.",
+   "Viết “ll” và “tt” nhưng mỗi cặp chỉ đọc một âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Valletta (thủ đô Malta)",
+    "definition": "Thủ đô của Malta, một trong những thủ đô nhỏ nhất châu Âu, có tường thành cổ bao quanh.",
+    "examples": [
+     {
+      "en": "Valletta is the capital of Malta.",
+      "vi": "Valletta là thủ đô của Malta."
+     },
+     {
+      "en": "Valletta is one of the smallest capitals in Europe.",
+      "vi": "Valletta là một trong những thủ đô nhỏ nhất châu Âu."
+     },
+     {
+      "en": "Old stone walls surround Valletta.",
+      "vi": "Những bức tường đá cổ bao quanh Valletta."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "Malta",
+   "Maltese",
+   "capital",
+   "Mediterranean"
+  ]
+ },
+ "victoria": {
+  "ipa": {
+   "uk": "/vɪkˈtɔːriə/",
+   "us": "/vɪkˈtɔːriə/"
+  },
+  "syllables": "Vic·to·ri·a",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ hai: vik-TOR-i-ə; chữ “c” đọc /k/.",
+   "Âm /v/ đầu chạm môi dưới vào răng trên, không đọc thành “u”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Victoria (thủ đô Seychelles)",
+    "definition": "Thủ đô của Seychelles, nằm trên đảo Mahé, một trong những thủ đô nhỏ nhất thế giới.",
+    "pattern": "Victoria, Seychelles",
+    "examples": [
+     {
+      "en": "Victoria is the capital of the Seychelles.",
+      "vi": "Victoria là thủ đô của Seychelles."
+     },
+     {
+      "en": "You can walk across Victoria in an hour.",
+      "vi": "Bạn có thể đi bộ hết Victoria trong một giờ."
+     },
+     {
+      "en": "Victoria lies on the island of Mahé.",
+      "vi": "Victoria nằm trên đảo Mahé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "Victoria (tên riêng; bang Victoria của Úc)",
+    "definition": "Tên riêng của người (thường là nữ) và tên nhiều địa danh, như bang Victoria ở Úc hay hồ Victoria ở châu Phi.",
+    "examples": [
+     {
+      "en": "Queen Victoria ruled Britain for over sixty years.",
+      "vi": "Nữ hoàng Victoria trị vì nước Anh hơn sáu mươi năm."
+     },
+     {
+      "en": "Melbourne is the capital of Victoria, in Australia.",
+      "vi": "Melbourne là thủ phủ của bang Victoria, nước Úc."
+     },
+     {
+      "en": "Lake Victoria is the largest lake in Africa.",
+      "vi": "Hồ Victoria là hồ lớn nhất châu Phi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "Victorian",
+    "ipa": "/vɪkˈtɔːriən/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Queen Victoria",
+    "vi": "Nữ hoàng Victoria"
+   },
+   {
+    "en": "Lake Victoria",
+    "vi": "hồ Victoria",
+    "example": "Uganda, Kenya and Tanzania share Lake Victoria."
+   },
+   {
+    "en": "Victoria Falls",
+    "vi": "thác Victoria"
+   }
+  ],
+  "usage_notes": [
+   "Có rất nhiều nơi tên Victoria; khi nói về thủ đô Seychelles, nên nói rõ “Victoria, Seychelles”.",
+   "Tính từ “Victorian” thường chỉ thời kỳ Nữ hoàng Victoria (thế kỷ 19)."
+  ],
+  "related": [
+   "Seychelles",
+   "queen",
+   "Victorian",
+   "capital"
+  ]
+ },
+ "valentine-card": {
+  "ipa": {
+   "uk": "/ˈvæləntaɪn kɑːd/",
+   "us": "/ˈvæləntaɪn kɑːrd/"
+  },
+  "syllables": "Val·en·tine card",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“Valentine” trọng âm ở âm đầu: VAL-en-tine; âm cuối /taɪn/ như “tai-n”.",
+   "“card” đọc /kɑːd/, giọng Mỹ có /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thiệp Valentine",
+    "definition": "Tấm thiệp gửi người mình yêu hoặc thích vào ngày 14 tháng 2.",
+    "examples": [
+     {
+      "en": "I made a Valentine card for my wife.",
+      "vi": "Tôi tự làm một tấm thiệp Valentine cho vợ."
+     },
+     {
+      "en": "She got a Valentine card with no name on it.",
+      "vi": "Cô ấy nhận được một tấm thiệp Valentine không ghi tên."
+     },
+     {
+      "en": "Kids made Valentine cards for their parents.",
+      "vi": "Bọn trẻ làm thiệp Valentine tặng bố mẹ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Valentine cards"
+   },
+   {
+    "label": "Biến thể",
+    "form": "Valentine's card"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "send a Valentine card",
+    "vi": "gửi thiệp Valentine"
+   },
+   {
+    "en": "make a Valentine card",
+    "vi": "làm thiệp Valentine"
+   },
+   {
+    "en": "handmade Valentine card",
+    "vi": "thiệp Valentine tự làm"
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa “Valentine” vì là tên riêng. Cũng nói “Valentine's card” hoặc chỉ “a valentine”.",
+   "Ngày lễ là “Valentine's Day” (có 's)."
+  ],
+  "confusables": [
+   {
+    "word": "Valentine's Day",
+    "note": "ngày lễ tình nhân 14/2."
+   }
+  ],
+  "related": [
+   "card",
+   "love-letter",
+   "romantic"
+  ]
+ },
+ "vote": {
+  "ipa": {
+   "uk": "/vəʊt/",
+   "us": "/voʊt/"
+  },
+  "syllables": "vote",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm đầu /v/ rung môi, không đọc thành /b/ hay “vốt”.",
+   "Nguyên âm đôi /əʊ/ (Anh) hay /oʊ/ (Mỹ), kết thúc /t/."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "bỏ phiếu, bình chọn",
+    "definition": "Chọn người hoặc ý kiến bằng cách giơ tay, ghi phiếu...",
+    "pattern": "vote for/against + N · vote to + V",
+    "examples": [
+     {
+      "en": "Let's vote for the class monitor.",
+      "vi": "Hãy bỏ phiếu bầu lớp trưởng."
+     },
+     {
+      "en": "Most pupils voted for a trip to the zoo.",
+      "vi": "Hầu hết học sinh bình chọn đi sở thú."
+     },
+     {
+      "en": "Did you vote in the election?",
+      "vi": "Bạn có đi bầu cử không?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phiếu bầu, lá phiếu",
+    "definition": "Một lựa chọn trong cuộc bình chọn.",
+    "examples": [
+     {
+      "en": "Red got ten votes.",
+      "vi": "Màu đỏ được mười phiếu."
+     },
+     {
+      "en": "Count the votes for each team.",
+      "vi": "Đếm số phiếu cho mỗi đội."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cuộc bỏ phiếu",
+    "definition": "Hành động bỏ phiếu để quyết định điều gì.",
+    "examples": [
+     {
+      "en": "Let's take a vote on it.",
+      "vi": "Hãy biểu quyết chuyện này đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "votes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "voted"
+   },
+   {
+    "label": "V-ing",
+    "form": "voting"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "voter"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "vote for",
+    "vi": "bỏ phiếu cho",
+    "example": "I voted for Lan."
+   },
+   {
+    "en": "vote against",
+    "vi": "bỏ phiếu chống"
+   },
+   {
+    "en": "take a vote",
+    "vi": "biểu quyết"
+   },
+   {
+    "en": "get votes",
+    "vi": "nhận được phiếu"
+   },
+   {
+    "en": "cast a vote",
+    "vi": "bỏ lá phiếu"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “vote for” (ủng hộ) và “vote against” (phản đối).",
+   "Trong lớp học, “vote” hay dùng cho việc bình chọn bằng giơ tay."
+  ],
+  "confusables": [
+   {
+    "word": "elect",
+    "note": "bầu ra (ai vào chức vụ)."
+   },
+   {
+    "word": "boat",
+    "note": "thuyền; phát âm khác âm đầu."
+   }
+  ],
+  "synonyms": [
+   "elect",
+   "choose",
+   "ballot"
+  ],
+  "related": [
+   "election",
+   "show-of-hands",
+   "most-popular"
+  ]
  }
 }
