@@ -20,60 +20,6 @@ if (tableSearch) {
     }
 }
 
-const typing = document.querySelector('[data-typing]');
-if (typing) {
-    const words = ['hello', 'study', 'friend', 'school', 'family', 'morning', 'garden', 'picture', 'language', 'practice'];
-    const form = typing.querySelector('form');
-    const input = form.querySelector('input');
-    const submit = form.querySelector('[type="submit"]');
-    const word = typing.querySelector('[data-word]');
-    const status = typing.querySelector('[data-typing-status]');
-    let current = 0;
-    let startedAt = null;
-
-    function resetRound() {
-        current = 0;
-        startedAt = null;
-        input.disabled = false;
-        submit.disabled = false;
-        word.textContent = words[0];
-        status.textContent = '';
-    }
-
-    input.addEventListener('input', () => {
-        startedAt ??= performance.now();
-    });
-
-    form.addEventListener('submit', (event) => {
-        event.preventDefault();
-        if (current >= words.length) return;
-        if (input.value.trim().toLowerCase() !== words[current]) {
-            status.textContent = 'Chưa đúng. Kiểm tra chính tả và thử lại.';
-            input.select();
-            return;
-        }
-
-        current += 1;
-        input.value = '';
-        if (current === words.length) {
-            const seconds = Math.max(1, (performance.now() - (startedAt ?? performance.now())) / 1000);
-            word.textContent = '';
-            status.textContent = `Hoàn thành 10 từ trong ${seconds.toFixed(1)} giây.`;
-            input.disabled = true;
-            submit.disabled = true;
-            return;
-        }
-
-        word.textContent = words[current];
-        status.textContent = `Đúng. ${current}/${words.length} từ.`;
-        input.focus();
-    });
-
-    form.addEventListener('reset', resetRound);
-    resetRound();
-    typing.hidden = false;
-}
-
 const pronounce = document.querySelector('[data-pronounce]');
 if (pronounce && window.mceSpeech?.supported) {
     pronounce.hidden = false;

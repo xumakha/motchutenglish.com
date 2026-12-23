@@ -5,6 +5,7 @@ final class Home
 {
     /** Trang trò chơi có khu chơi được: đường dẫn => tên game (views/spage/games/<tên>.php, assets/spage/games/<tên>.js|css). */
     public const GAMES = [
+        '/luyen-go-phim-10-ngon' => 'keytap',
         '/tro-choi-hoc-tieng-anh/game-xep-chu-tieng-anh' => 'scramble',
         '/tro-choi-hoc-tieng-anh/bang-chu-cai-abc' => 'abc',
         '/tro-choi-hoc-tieng-anh/game-lat-the-ghep-cap' => 'match',
@@ -273,9 +274,10 @@ final class Home
         }
         foreach ($posts ?? [] as $path => $lastmod) $add($path, $lastmod ?: null);
         foreach (range('a', 'z') as $letter) $add('/tu-dien/chu-'.$letter, null);
-        // Chỉ đưa các trang từ thông dụng được phép lập chỉ mục vào sitemap.
+        // sitemap-words.xml chỉ chứa trang chi tiết từ, không gồm các trang chữ cái.
+        $words = self::dictionaryWords();
         foreach (self::commonWordSlugs() as $slug) {
-            if (isset(self::dictionaryWords()[$slug])) $add('/tu-dien/'.$slug, null);
+            if (isset($words[$slug])) $groups['words']['/tu-dien/'.$slug] = null;
         }
         $groups['pages'] += ['/tu-dien' => null];
         return $groups;

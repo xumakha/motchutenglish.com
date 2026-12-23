@@ -29,20 +29,6 @@ require __DIR__.'/header.php';
 ?>
 <main class="page-width library<?= preg_match('~^/bai-viet/[^/]+$~', $currentPath) ? ' library-reading' : '' ?>">
     <?php require __DIR__.'/breadcrumbs.php'; ?>
-    <?php if (in_array($currentPath, ['/luyen-go-phim-10-ngon'], true)): ?>
-        <section class="library-interaction" data-typing hidden>
-            <p class="interaction-title">Luyện gõ từ tiếng Anh</p>
-            <p>Gõ từ đang hiện rồi nhấn Enter. Hoàn thành 10 từ để xem tốc độ.</p>
-            <p class="typing-word" lang="en" data-word></p>
-            <form>
-                <label for="typing-word">Từ tiếng Anh</label>
-                <input id="typing-word" autocomplete="off" autocapitalize="off" spellcheck="false" required>
-                <button class="button" type="submit">Kiểm tra</button>
-                <button class="button secondary" type="reset">Chơi lại</button>
-            </form>
-            <p data-typing-status aria-live="polite"></p>
-        </section>
-    <?php endif; ?>
     <?php if (in_array($currentPath, ['/dong-tu-bat-quy-tac', '/dong-tu-co-quy-tac'], true)): ?>
         <div class="library-interaction" data-table-search hidden>
             <label for="search-verbs">Tìm động từ theo tiếng Anh hoặc tiếng Việt</label>
