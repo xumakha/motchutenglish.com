@@ -28012,5 +28012,3208 @@
    "anaesthetic",
    "recover"
   ]
+ },
+ "r-d": {
+  "ipa": {
+   "uk": "/ˌɑːr ən ˈdiː/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "nghiên cứu và phát triển",
+    "examples": [
+     {
+      "en": "He works in R&D.",
+      "vi": "Anh làm ở bộ phận nghiên cứu và phát triển."
+     },
+     {
+      "en": "We invest in R&D.",
+      "vi": "Chúng tôi đầu tư vào nghiên cứu và phát triển."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "research",
+   "development"
+  ]
+ },
+ "radiator": {
+  "ipa": {
+   "uk": "/ˈreɪdieɪtə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bộ tản nhiệt sưởi",
+    "examples": [
+     {
+      "en": "The radiator is cold.",
+      "vi": "Bộ tản nhiệt lạnh ngắt."
+     },
+     {
+      "en": "Turn on the radiator.",
+      "vi": "Bật bộ tản nhiệt lên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "radiators"
+   }
+  ],
+  "related": [
+   "temperature",
+   "room"
+  ]
+ },
+ "radio-button": {
+  "ipa": {
+   "uk": "/ˈreɪdiəʊ ˌbʌtn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nút chọn một",
+    "examples": [
+     {
+      "en": "Select a radio button.",
+      "vi": "Chọn một nút tùy chọn."
+     },
+     {
+      "en": "Each radio button has a label.",
+      "vi": "Mỗi nút tùy chọn có một nhãn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "radio buttons"
+   }
+  ],
+  "related": [
+   "design",
+   "interface"
+  ]
+ },
+ "raft": {
+  "ipa": {
+   "uk": "/rɑːft/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái bè",
+    "examples": [
+     {
+      "en": "We built a raft.",
+      "vi": "Chúng tôi đóng một cái bè."
+     },
+     {
+      "en": "The raft floated downstream.",
+      "vi": "Chiếc bè trôi xuôi dòng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rafts"
+   }
+  ],
+  "related": [
+   "river",
+   "paddle"
+  ]
+ },
+ "rag": {
+  "ipa": {
+   "uk": "/ræɡ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giẻ lau",
+    "examples": [
+     {
+      "en": "Grab a rag.",
+      "vi": "Lấy miếng giẻ lau đi."
+     },
+     {
+      "en": "Use a damp rag.",
+      "vi": "Dùng giẻ lau ẩm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rags"
+   }
+  ],
+  "related": [
+   "clean",
+   "dust"
+  ]
+ },
+ "rainfall": {
+  "ipa": {
+   "uk": "/ˈreɪnfɔːl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lượng mưa",
+    "examples": [
+     {
+      "en": "Measure the rainfall.",
+      "vi": "Đo lượng mưa."
+     },
+     {
+      "en": "Annual rainfall varies.",
+      "vi": "Lượng mưa hằng năm thay đổi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "rain",
+   "weather",
+   "light rain",
+   "misty",
+   "overcast",
+   "rainstorm"
+  ]
+ },
+ "rainstorm": {
+  "ipa": {
+   "uk": "/ˈreɪnstɔːm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mưa bão",
+    "examples": [
+     {
+      "en": "A rainstorm hit the coast.",
+      "vi": "Một trận mưa bão ập vào bờ biển."
+     },
+     {
+      "en": "We waited out the rainstorm.",
+      "vi": "Chúng tôi chờ cho qua cơn mưa bão."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rainstorms"
+   }
+  ],
+  "related": [
+   "rain",
+   "weather",
+   "light rain",
+   "misty",
+   "overcast",
+   "rainfall"
+  ]
+ },
+ "raise": {
+  "ipa": {
+   "uk": "/reɪz/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nuôi nấng",
+    "examples": [
+     {
+      "en": "They raise three children.",
+      "vi": "Họ nuôi ba con."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nâng lên",
+    "examples": [
+     {
+      "en": "Raise your hand.",
+      "vi": "Giơ tay lên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "raises"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "raised"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "raised"
+   },
+   {
+    "label": "V-ing",
+    "form": "raising"
+   }
+  ],
+  "usage_notes": [
+   "Raise cần tân ngữ. Khi chủ thể tự tăng lên, dùng rise."
+  ]
+ },
+ "rake-the-leaves": {
+  "ipa": {
+   "uk": "/ˌreɪk ðə ˈliːvz/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "cào lá",
+    "examples": [
+     {
+      "en": "Let's rake the leaves.",
+      "vi": "Cùng cào lá nào."
+     },
+     {
+      "en": "I'll rake the leaves into piles.",
+      "vi": "Tôi sẽ cào lá thành đống."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "rakes the leaves"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "raked the leaves"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "raked the leaves"
+   },
+   {
+    "label": "V-ing",
+    "form": "raking the leaves"
+   }
+  ],
+  "related": [
+   "lawn",
+   "garden"
+  ]
+ },
+ "ranch": {
+  "ipa": {
+   "uk": "/rɑːntʃ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trang trại chăn nuôi",
+    "examples": [
+     {
+      "en": "He owns a ranch.",
+      "vi": "Anh sở hữu một trang trại chăn nuôi."
+     },
+     {
+      "en": "We visited a cattle ranch.",
+      "vi": "Chúng tôi thăm trại bò."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ranches"
+   }
+  ],
+  "related": [
+   "farm",
+   "cattle",
+   "chicken"
+  ]
+ },
+ "random": {
+  "ipa": {
+   "uk": "/ˈrændəm/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ngẫu nhiên",
+    "examples": [
+     {
+      "en": "Pick a random number.",
+      "vi": "Chọn một số ngẫu nhiên."
+     },
+     {
+      "en": "They chose names at random.",
+      "vi": "Họ chọn tên ngẫu nhiên."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "chance",
+   "probability"
+  ]
+ },
+ "range": {
+  "ipa": {
+   "uk": "/reɪndʒ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phạm vi",
+    "examples": [
+     {
+      "en": "It's out of range.",
+      "vi": "Nó nằm ngoài phạm vi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khoảng biến thiên",
+    "examples": [
+     {
+      "en": "Find the range of these values.",
+      "vi": "Tìm khoảng biến thiên của các giá trị này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ranges"
+   }
+  ],
+  "related": [
+   "value",
+   "statistics",
+   "maximum",
+   "minimum",
+   "mode",
+   "data"
+  ]
+ },
+ "ranking": {
+  "ipa": {
+   "uk": "/ˈræŋkɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thứ hạng",
+    "examples": [
+     {
+      "en": "Her ranking improved.",
+      "vi": "Thứ hạng của cô tăng lên."
+     },
+     {
+      "en": "Check your ranking.",
+      "vi": "Xem thứ hạng của bạn đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rankings"
+   }
+  ],
+  "related": [
+   "score",
+   "team",
+   "league table",
+   "scoreboard"
+  ]
+ },
+ "rapids": {
+  "ipa": {
+   "uk": "/ˈræpɪdz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ghềnh",
+    "examples": [
+     {
+      "en": "We reached the rapids.",
+      "vi": "Chúng tôi đến đoạn thác ghềnh."
+     },
+     {
+      "en": "The rapids looked dangerous.",
+      "vi": "Đoạn ghềnh trông nguy hiểm."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "river",
+   "paddle"
+  ]
+ },
+ "raptor": {
+  "ipa": {
+   "uk": "/ˈræptə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khủng long săn mồi nhỏ (raptor)",
+    "examples": [
+     {
+      "en": "A raptor chased them.",
+      "vi": "Một con khủng long săn mồi đuổi theo họ."
+     },
+     {
+      "en": "He drew a raptor.",
+      "vi": "Cậu vẽ một con khủng long săn mồi nhỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "raptors"
+   }
+  ],
+  "related": [
+   "dinosaur",
+   "fossil"
+  ]
+ },
+ "rare": {
+  "ipa": {
+   "uk": "/reə/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "hiếm",
+    "examples": [
+     {
+      "en": "This bird is rare.",
+      "vi": "Loài chim này hiếm."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tái (thịt)",
+    "examples": [
+     {
+      "en": "I like my steak rare.",
+      "vi": "Tôi thích bít tết tái."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Khi g?i m?n, rare ch? th?t c?n ?? b?n trong. Medium rare ch?n h?n rare m?t ch?t."
+  ]
+ },
+ "rate": {
+  "ipa": {
+   "uk": "/reɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tỷ lệ, mức, tốc độ",
+    "examples": [
+     {
+      "en": "Check the exchange rate.",
+      "vi": "Kiểm tra tỷ giá."
+     },
+     {
+      "en": "The growth rate fell.",
+      "vi": "Tốc độ tăng trưởng đã giảm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rates"
+   }
+  ],
+  "related": [
+   "bill",
+   "payment"
+  ]
+ },
+ "rattan": {
+  "ipa": {
+   "uk": "/ræˈtæn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mây (vật liệu)",
+    "examples": [
+     {
+      "en": "She weaves rattan baskets.",
+      "vi": "Bà đan giỏ mây."
+     },
+     {
+      "en": "This chair is made of rattan.",
+      "vi": "Ghế này làm bằng mây."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "plant",
+   "material"
+  ]
+ },
+ "ray": {
+  "ipa": {
+   "uk": "/reɪ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cá đuối",
+    "examples": [
+     {
+      "en": "A ray swam past.",
+      "vi": "Một con cá đuối bơi qua."
+     },
+     {
+      "en": "We filmed a ray.",
+      "vi": "Chúng tôi quay phim một con cá đuối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rays"
+   }
+  ],
+  "related": [
+   "fish",
+   "sea"
+  ]
+ },
+ "reaction": {
+  "ipa": {
+   "uk": "/riˈækʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phản ứng",
+    "examples": [
+     {
+      "en": "What was his reaction?",
+      "vi": "Anh ấy phản ứng thế nào?"
+     },
+     {
+      "en": "Her reaction surprised me.",
+      "vi": "Phản ứng của cô làm tôi bất ngờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "reactions"
+   }
+  ]
+ },
+ "read-a-book": {
+  "ipa": {
+   "uk": "/ˌriːd ə ˈbʊk/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đọc sách",
+    "examples": [
+     {
+      "en": "I read a book before bed.",
+      "vi": "Tôi đọc sách trước khi ngủ."
+     },
+     {
+      "en": "Let's read a book together.",
+      "vi": "Mình cùng đọc sách nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "reads a book"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "read a book"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "read a book"
+   },
+   {
+    "label": "V-ing",
+    "form": "reading a book"
+   }
+  ],
+  "related": [
+   "learn",
+   "study"
+  ],
+  "pronunciation_tips": [
+   "Ở hiện tại read đọc /riːd/. Ở quá khứ và quá khứ phân từ đọc /red/."
+  ]
+ },
+ "read-a-story": {
+  "ipa": {
+   "uk": "/ˌriːd ə ˈstɔːri/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đọc truyện",
+    "examples": [
+     {
+      "en": "Please read a story to me.",
+      "vi": "Đọc truyện cho con nghe đi."
+     },
+     {
+      "en": "We read a story every night.",
+      "vi": "Chúng tôi đọc truyện mỗi tối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "reads a story"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "read a story"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "read a story"
+   },
+   {
+    "label": "V-ing",
+    "form": "reading a story"
+   }
+  ],
+  "pronunciation_tips": [
+   "Read ở quá khứ vẫn viết như cũ nhưng đọc /red/."
+  ]
+ },
+ "real": {
+  "ipa": {
+   "uk": "/rɪəl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thật",
+    "examples": [
+     {
+      "en": "Is it real gold?",
+      "vi": "Đây là vàng thật à?"
+     },
+     {
+      "en": "It felt real.",
+      "vi": "Cảm giác như thật."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "true",
+   "fact"
+  ]
+ },
+ "rear-view-mirror": {
+  "ipa": {
+   "uk": "/ˌrɪə vjuː ˈmɪrə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gương chiếu hậu",
+    "examples": [
+     {
+      "en": "Adjust the rear-view mirror.",
+      "vi": "Chỉnh gương chiếu hậu đi."
+     },
+     {
+      "en": "Check your rear-view mirror.",
+      "vi": "Nhìn gương chiếu hậu nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rear-view mirrors"
+   }
+  ],
+  "related": [
+   "road",
+   "traffic"
+  ]
+ },
+ "receive": {
+  "ipa": {
+   "uk": "/rɪˈsiːv/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nhận",
+    "examples": [
+     {
+      "en": "Did you receive my email?",
+      "vi": "Bạn nhận được email của tôi chưa?"
+     },
+     {
+      "en": "We receive daily updates.",
+      "vi": "Chúng tôi nhận cập nhật hằng ngày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "receives"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "received"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "received"
+   },
+   {
+    "label": "V-ing",
+    "form": "receiving"
+   }
+  ]
+ },
+ "recess": {
+  "ipa": {
+   "uk": "/rɪˈses/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giờ ra chơi (Mỹ)",
+    "examples": [
+     {
+      "en": "We played at recess.",
+      "vi": "Chúng tôi chơi vào giờ ra chơi."
+     },
+     {
+      "en": "Recess is over.",
+      "vi": "Hết giờ ra chơi rồi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "lesson",
+   "class"
+  ]
+ },
+ "recliner": {
+  "ipa": {
+   "uk": "/rɪˈklaɪnə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ghế ngả lưng",
+    "examples": [
+     {
+      "en": "Dad loves his recliner.",
+      "vi": "Bố thích chiếc ghế ngả lưng của mình."
+     },
+     {
+      "en": "The recliner folds flat.",
+      "vi": "Chiếc ghế ngả lưng có thể ngả phẳng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "recliners"
+   }
+  ],
+  "related": [
+   "chair",
+   "furniture"
+  ]
+ },
+ "reconciliation": {
+  "ipa": {
+   "uk": "/ˌrekənsɪliˈeɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đối chiếu sổ sách",
+    "examples": [
+     {
+      "en": "We completed the bank reconciliation.",
+      "vi": "Chúng tôi đã đối chiếu xong sổ phụ ngân hàng."
+     },
+     {
+      "en": "Monthly reconciliation takes time.",
+      "vi": "Việc đối chiếu sổ sách hằng tháng mất thời gian."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "money",
+   "accounting"
+  ]
+ },
+ "recorder": {
+  "ipa": {
+   "uk": "/rɪˈkɔːdə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sáo dọc",
+    "examples": [
+     {
+      "en": "I play the recorder.",
+      "vi": "Tôi chơi sáo dọc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "máy ghi âm",
+    "examples": [
+     {
+      "en": "Turn on the voice recorder.",
+      "vi": "Bật máy ghi âm lên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "recorders"
+   }
+  ]
+ },
+ "recovery": {
+  "ipa": {
+   "uk": "/rɪˈkʌvəri/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự hồi phục",
+    "examples": [
+     {
+      "en": "We wish you a speedy recovery.",
+      "vi": "Chúc bạn mau bình phục."
+     },
+     {
+      "en": "His recovery took months.",
+      "vi": "Anh mất nhiều tháng để hồi phục."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "health",
+   "treatment"
+  ]
+ },
+ "recruit": {
+  "ipa": {
+   "uk": "/rɪˈkruːt/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "tuyển dụng",
+    "examples": [
+     {
+      "en": "We recruit every summer.",
+      "vi": "Chúng tôi tuyển dụng mỗi mùa hè."
+     },
+     {
+      "en": "They recruit local staff.",
+      "vi": "Họ tuyển nhân viên địa phương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "recruits"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "recruited"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "recruited"
+   },
+   {
+    "label": "V-ing",
+    "form": "recruiting"
+   }
+  ],
+  "related": [
+   "job",
+   "interview",
+   "job board",
+   "job hunting",
+   "offer letter",
+   "position"
+  ]
+ },
+ "recursion": {
+  "ipa": {
+   "uk": "/rɪˈkɜːʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đệ quy",
+    "examples": [
+     {
+      "en": "This function uses recursion.",
+      "vi": "Hàm này dùng đệ quy."
+     },
+     {
+      "en": "We studied recursion today.",
+      "vi": "Hôm nay chúng tôi học đệ quy."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "loop",
+   "function",
+   "iteration",
+   "program",
+   "programming",
+   "return value"
+  ]
+ },
+ "recycled": {
+  "ipa": {
+   "uk": "/ˌriːˈsaɪkld/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "được tái chế",
+    "examples": [
+     {
+      "en": "Use recycled paper.",
+      "vi": "Dùng giấy tái chế đi."
+     },
+     {
+      "en": "The bag contains recycled plastic.",
+      "vi": "Túi có chứa nhựa tái chế."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "waste",
+   "reuse",
+   "recycling",
+   "sort rubbish",
+   "trash",
+   "trash can"
+  ]
+ },
+ "recycling": {
+  "ipa": {
+   "uk": "/ˌriːˈsaɪklɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "việc tái chế",
+    "examples": [
+     {
+      "en": "Sort paper for recycling.",
+      "vi": "Phân loại giấy để tái chế."
+     },
+     {
+      "en": "Recycling reduces waste.",
+      "vi": "Tái chế giúp giảm rác thải."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "environment",
+   "energy",
+   "waste",
+   "reuse",
+   "recycled",
+   "sort rubbish"
+  ]
+ },
+ "red-book": {
+  "ipa": {
+   "uk": "/ˌred ˈbʊk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sổ đỏ (cách gọi ở Việt Nam)",
+    "examples": [
+     {
+      "en": "Have you seen the red book for this plot?",
+      "vi": "Bạn đã xem sổ đỏ của mảnh đất chưa?"
+     },
+     {
+      "en": "She showed us the red book.",
+      "vi": "Bà cho chúng tôi xem sổ đỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "red books"
+   }
+  ],
+  "usage_notes": [
+   "Red book là cách dịch sát dùng trong bối cảnh Việt Nam. Khi cần giải thích rõ, có thể dùng land use rights certificate."
+  ],
+  "related": [
+   "land",
+   "property"
+  ]
+ },
+ "red-cabbage": {
+  "ipa": {
+   "uk": "/ˌred ˈkæbɪdʒ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bắp cải tím",
+    "examples": [
+     {
+      "en": "Shred the red cabbage.",
+      "vi": "Thái sợi bắp cải tím."
+     },
+     {
+      "en": "I like pickled red cabbage.",
+      "vi": "Tôi thích bắp cải tím muối chua."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "vegetable",
+   "salad"
+  ]
+ },
+ "red-hair": {
+  "ipa": {
+   "uk": "/ˌred ˈheə/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "tóc đỏ",
+    "examples": [
+     {
+      "en": "She has red hair.",
+      "vi": "Cô có mái tóc đỏ."
+     },
+     {
+      "en": "His red hair stood out.",
+      "vi": "Mái tóc đỏ của anh rất nổi bật."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "hair",
+   "colour"
+  ]
+ },
+ "red-onion": {
+  "ipa": {
+   "uk": "/ˌred ˈʌnjən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hành tím",
+    "examples": [
+     {
+      "en": "Slice a red onion.",
+      "vi": "Thái một củ hành tím."
+     },
+     {
+      "en": "Add chopped red onion.",
+      "vi": "Thêm hành tím băm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "red onions"
+   }
+  ],
+  "related": [
+   "vegetable",
+   "salad"
+  ]
+ },
+ "red-snapper": {
+  "ipa": {
+   "uk": "/ˌred ˈsnæpə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cá hồng",
+    "examples": [
+     {
+      "en": "We grilled red snapper.",
+      "vi": "Chúng tôi nướng cá hồng."
+     },
+     {
+      "en": "Dad caught a red snapper.",
+      "vi": "Bố bắt được một con cá hồng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "red snapper"
+   }
+  ],
+  "related": [
+   "fish",
+   "sea"
+  ]
+ },
+ "redhead": {
+  "ipa": {
+   "uk": "/ˈredhed/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người tóc đỏ",
+    "examples": [
+     {
+      "en": "She's a natural redhead.",
+      "vi": "Cô có mái tóc đỏ tự nhiên."
+     },
+     {
+      "en": "The redhead smiled.",
+      "vi": "Người tóc đỏ mỉm cười."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "redheads"
+   }
+  ],
+  "related": [
+   "hair",
+   "colour"
+  ]
+ },
+ "reduce": {
+  "ipa": {
+   "uk": "/rɪˈdjuːs/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "giảm, cắt giảm",
+    "examples": [
+     {
+      "en": "We must reduce costs.",
+      "vi": "Chúng ta phải giảm chi phí."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "rút gọn phân số",
+    "examples": [
+     {
+      "en": "Reduce the fraction.",
+      "vi": "Rút gọn phân số đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "reduces"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "reduced"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "reduced"
+   },
+   {
+    "label": "V-ing",
+    "form": "reducing"
+   }
+  ],
+  "related": [
+   "fraction",
+   "maths"
+  ]
+ },
+ "redundancy": {
+  "ipa": {
+   "uk": "/rɪˈdʌndənsi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự cắt giảm nhân sự",
+    "examples": [
+     {
+      "en": "He took voluntary redundancy.",
+      "vi": "Anh tự nguyện nghỉ theo diện tinh giản nhân sự."
+     },
+     {
+      "en": "Many workers face redundancy.",
+      "vi": "Nhiều công nhân có nguy cơ bị cắt giảm."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "employment",
+   "work",
+   "unemployment"
+  ]
+ },
+ "reef": {
+  "ipa": {
+   "uk": "/riːf/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rạn san hô, đá ngầm",
+    "examples": [
+     {
+      "en": "We explored a coral reef.",
+      "vi": "Chúng tôi khám phá một rạn san hô."
+     },
+     {
+      "en": "The boat struck a reef.",
+      "vi": "Thuyền va vào đá ngầm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "reefs"
+   }
+  ],
+  "related": [
+   "sea",
+   "tide",
+   "low tide",
+   "plankton",
+   "sea level"
+  ]
+ },
+ "reel": {
+  "ipa": {
+   "uk": "/riːl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "video ngắn dạng reel",
+    "examples": [
+     {
+      "en": "She posted a reel.",
+      "vi": "Cô đăng một video ngắn."
+     },
+     {
+      "en": "I shared your reel.",
+      "vi": "Tôi chia sẻ video ngắn của bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "reels"
+   }
+  ]
+ },
+ "register": {
+  "ipa": {
+   "uk": "/ˈredʒɪstə/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đăng ký",
+    "examples": [
+     {
+      "en": "Register online.",
+      "vi": "Đăng ký trực tuyến nhé."
+     },
+     {
+      "en": "Where do I register?",
+      "vi": "Tôi đăng ký ở đâu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "registers"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "registered"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "registered"
+   },
+   {
+    "label": "V-ing",
+    "form": "registering"
+   }
+  ],
+  "related": [
+   "member",
+   "club"
+  ]
+ },
+ "registration": {
+  "ipa": {
+   "uk": "/ˌredʒɪˈstreɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự đăng ký",
+    "examples": [
+     {
+      "en": "Registration opens tomorrow.",
+      "vi": "Ngày mai bắt đầu nhận đăng ký."
+     },
+     {
+      "en": "Complete your registration.",
+      "vi": "Hoàn tất đăng ký nhé."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "member",
+   "club",
+   "document",
+   "form"
+  ]
+ },
+ "regression": {
+  "ipa": {
+   "uk": "/rɪˈɡreʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hồi quy",
+    "examples": [
+     {
+      "en": "We used linear regression.",
+      "vi": "Chúng tôi dùng hồi quy tuyến tính."
+     },
+     {
+      "en": "Fit a regression model.",
+      "vi": "Hãy khớp một mô hình hồi quy với dữ liệu."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "data",
+   "statistics"
+  ]
+ },
+ "regular-polygon": {
+  "ipa": {
+   "uk": "/ˌreɡjələ ˈpɒlɪɡən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đa giác đều",
+    "examples": [
+     {
+      "en": "Draw a regular polygon.",
+      "vi": "Vẽ một đa giác đều."
+     },
+     {
+      "en": "A square is a regular polygon.",
+      "vi": "Hình vuông là một đa giác đều."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "regular polygons"
+   }
+  ],
+  "related": [
+   "geometry",
+   "shape",
+   "parallel lines",
+   "prism",
+   "scalene triangle",
+   "sector"
+  ]
+ },
+ "rehabilitation": {
+  "ipa": {
+   "uk": "/ˌriːəˌbɪlɪˈteɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phục hồi chức năng",
+    "examples": [
+     {
+      "en": "He began rehabilitation.",
+      "vi": "Anh bắt đầu tập phục hồi chức năng."
+     },
+     {
+      "en": "She works at a rehabilitation centre.",
+      "vi": "Cô làm ở trung tâm phục hồi chức năng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "hospital",
+   "patient",
+   "health",
+   "treatment"
+  ]
+ },
+ "rehearsal": {
+  "ipa": {
+   "uk": "/rɪˈhɜːsl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "buổi tập dượt",
+    "examples": [
+     {
+      "en": "Don't miss rehearsal.",
+      "vi": "Đừng bỏ buổi tập nhé."
+     },
+     {
+      "en": "The final rehearsal went well.",
+      "vi": "Buổi tập cuối diễn ra suôn sẻ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rehearsals"
+   }
+  ],
+  "related": [
+   "performance",
+   "stage"
+  ]
+ },
+ "reject": {
+  "ipa": {
+   "uk": "/rɪˈdʒekt/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "từ chối, loại",
+    "examples": [
+     {
+      "en": "They might reject our offer.",
+      "vi": "Họ có thể từ chối đề nghị của chúng ta."
+     },
+     {
+      "en": "Why reject it?",
+      "vi": "Sao lại từ chối?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "rejects"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "rejected"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "rejected"
+   },
+   {
+    "label": "V-ing",
+    "form": "rejecting"
+   }
+  ],
+  "related": [
+   "offer",
+   "accept"
+  ]
+ },
+ "relax": {
+  "ipa": {
+   "uk": "/rɪˈlæks/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thư giãn",
+    "examples": [
+     {
+      "en": "Sit back and relax.",
+      "vi": "Ngồi tựa lưng và thư giãn đi."
+     },
+     {
+      "en": "Music helps me relax.",
+      "vi": "Âm nhạc giúp tôi thư giãn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "relaxes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "relaxed"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "relaxed"
+   },
+   {
+    "label": "V-ing",
+    "form": "relaxing"
+   }
+  ],
+  "related": [
+   "rest"
+  ]
+ },
+ "relic": {
+  "ipa": {
+   "uk": "/ˈrelɪk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "di vật, thánh tích",
+    "examples": [
+     {
+      "en": "They found an ancient relic.",
+      "vi": "Họ tìm thấy một di vật cổ."
+     },
+     {
+      "en": "The museum houses this relic.",
+      "vi": "Bảo tàng lưu giữ di vật này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "relics"
+   }
+  ],
+  "related": [
+   "history",
+   "heritage"
+  ]
+ },
+ "religion": {
+  "ipa": {
+   "uk": "/rɪˈlɪdʒən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tôn giáo",
+    "examples": [
+     {
+      "en": "We discussed religion.",
+      "vi": "Chúng tôi thảo luận về tôn giáo."
+     },
+     {
+      "en": "She studies religion.",
+      "vi": "Cô nghiên cứu tôn giáo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "religions"
+   }
+  ],
+  "related": [
+   "belief",
+   "faith"
+  ]
+ },
+ "remake": {
+  "ipa": {
+   "uk": "/ˈriːmeɪk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bản làm lại",
+    "examples": [
+     {
+      "en": "It's a remake.",
+      "vi": "Đó là một bản làm lại."
+     },
+     {
+      "en": "I prefer the remake.",
+      "vi": "Tôi thích bản làm lại hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "remakes"
+   }
+  ],
+  "related": [
+   "film",
+   "cinema",
+   "movie",
+   "premiere",
+   "prequel",
+   "screenwriter"
+  ]
+ },
+ "renovation": {
+  "ipa": {
+   "uk": "/ˌrenəˈveɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự cải tạo, sửa sang",
+    "examples": [
+     {
+      "en": "The hotel is closed for renovation.",
+      "vi": "Khách sạn đóng cửa để sửa sang."
+     },
+     {
+      "en": "The renovation took months.",
+      "vi": "Việc cải tạo mất nhiều tháng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "renovations"
+   }
+  ],
+  "related": [
+   "building",
+   "construction"
+  ]
+ },
+ "rent-a-car": {
+  "ipa": {
+   "uk": "/ˌrent ə ˈkɑː/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "thuê xe ô tô",
+    "examples": [
+     {
+      "en": "Let's rent a car.",
+      "vi": "Mình thuê ô tô nhé."
+     },
+     {
+      "en": "Where can I rent a car?",
+      "vi": "Tôi có thể thuê ô tô ở đâu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "rents a car"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "rented a car"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "rented a car"
+   },
+   {
+    "label": "V-ing",
+    "form": "renting a car"
+   }
+  ]
+ },
+ "rental": {
+  "ipa": {
+   "uk": "/ˈrentl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dịch vụ cho thuê",
+    "examples": [
+     {
+      "en": "We offer bike rental.",
+      "vi": "Chúng tôi cho thuê xe đạp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiền thuê",
+    "examples": [
+     {
+      "en": "The monthly rental includes water.",
+      "vi": "Tiền thuê hằng tháng bao gồm tiền nước."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "tenant",
+   "rent"
+  ]
+ },
+ "repay": {
+  "ipa": {
+   "uk": "/rɪˈpeɪ/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "trả nợ",
+    "examples": [
+     {
+      "en": "I'll repay you tomorrow.",
+      "vi": "Mai tôi sẽ trả tiền bạn."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đền đáp",
+    "examples": [
+     {
+      "en": "How can I repay your kindness?",
+      "vi": "Tôi biết đền đáp lòng tốt của bạn thế nào?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "repays"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "repaid"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "repaid"
+   },
+   {
+    "label": "V-ing",
+    "form": "repaying"
+   }
+  ]
+ },
+ "reservation": {
+  "ipa": {
+   "uk": "/ˌrezəˈveɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự đặt chỗ, đặt phòng",
+    "examples": [
+     {
+      "en": "I have a reservation.",
+      "vi": "Tôi đã đặt chỗ."
+     },
+     {
+      "en": "Confirm your reservation.",
+      "vi": "Xác nhận đặt phòng nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "reservations"
+   }
+  ],
+  "related": [
+   "travel",
+   "booking"
+  ]
+ },
+ "residence-permit": {
+  "ipa": {
+   "uk": "/ˈrezɪdəns ˌpɜːmɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thẻ tạm trú",
+    "examples": [
+     {
+      "en": "Renew your residence permit.",
+      "vi": "Gia hạn thẻ tạm trú đi."
+     },
+     {
+      "en": "I applied for a residence permit.",
+      "vi": "Tôi đã xin thẻ tạm trú."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "residence permits"
+   }
+  ],
+  "related": [
+   "document",
+   "form"
+  ]
+ },
+ "resistance": {
+  "ipa": {
+   "uk": "/rɪˈzɪstəns/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "điện trở (đại lượng)",
+    "examples": [
+     {
+      "en": "Measure the resistance.",
+      "vi": "Đo điện trở."
+     },
+     {
+      "en": "The wire has low resistance.",
+      "vi": "Dây có điện trở thấp."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "electricity",
+   "voltage",
+   "ohm",
+   "volt",
+   "energy"
+  ]
+ },
+ "responsibility": {
+  "ipa": {
+   "uk": "/rɪˌspɒnsəˈbɪləti/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trách nhiệm",
+    "examples": [
+     {
+      "en": "It's my responsibility.",
+      "vi": "Đó là trách nhiệm của tôi."
+     },
+     {
+      "en": "I take full responsibility.",
+      "vi": "Tôi chịu hoàn toàn trách nhiệm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "responsibilities"
+   }
+  ],
+  "related": [
+   "rule",
+   "law"
+  ]
+ },
+ "result": {
+  "ipa": {
+   "uk": "/rɪˈzʌlt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kết quả",
+    "examples": [
+     {
+      "en": "Check the result.",
+      "vi": "Kiểm tra kết quả."
+     },
+     {
+      "en": "What was the result?",
+      "vi": "Kết quả thế nào?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "results"
+   }
+  ]
+ },
+ "retailer": {
+  "ipa": {
+   "uk": "/ˈriːteɪlə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà bán lẻ",
+    "examples": [
+     {
+      "en": "Contact your local retailer.",
+      "vi": "Liên hệ với nhà bán lẻ địa phương."
+     },
+     {
+      "en": "She's an online retailer.",
+      "vi": "Cô là nhà bán lẻ trực tuyến."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "retailers"
+   }
+  ],
+  "related": [
+   "supplier",
+   "product"
+  ]
+ },
+ "retired": {
+  "ipa": {
+   "uk": "/rɪˈtaɪəd/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đã nghỉ hưu",
+    "examples": [
+     {
+      "en": "My parents are retired.",
+      "vi": "Bố mẹ tôi đã nghỉ hưu."
+     },
+     {
+      "en": "He's a retired teacher.",
+      "vi": "Ông là giáo viên đã nghỉ hưu."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "age",
+   "pension"
+  ]
+ },
+ "return-value": {
+  "ipa": {
+   "uk": "/rɪˈtɜːn ˌvæljuː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giá trị trả về",
+    "examples": [
+     {
+      "en": "Check the return value.",
+      "vi": "Kiểm tra giá trị trả về."
+     },
+     {
+      "en": "The return value is zero.",
+      "vi": "Giá trị trả về bằng không."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "return values"
+   }
+  ],
+  "related": [
+   "loop",
+   "function",
+   "iteration",
+   "program",
+   "programming",
+   "recursion"
+  ]
+ },
+ "review": {
+  "ipa": {
+   "uk": "/rɪˈvjuː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bài đánh giá, bài phê bình",
+    "examples": [
+     {
+      "en": "Write a review.",
+      "vi": "Viết bài đánh giá nhé."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "xem lại",
+    "examples": [
+     {
+      "en": "Let's review the plan.",
+      "vi": "Hãy xem lại kế hoạch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "reviews"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "reviews"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "reviewed"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "reviewed"
+   },
+   {
+    "label": "V-ing",
+    "form": "reviewing"
+   }
+  ],
+  "related": [
+   "assess",
+   "measure"
+  ]
+ },
+ "revolution": {
+  "ipa": {
+   "uk": "/ˌrevəˈluːʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cuộc cách mạng",
+    "examples": [
+     {
+      "en": "A revolution broke out.",
+      "vi": "Một cuộc cách mạng nổ ra."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "một vòng quay",
+    "examples": [
+     {
+      "en": "The wheel made one revolution.",
+      "vi": "Bánh xe quay một vòng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "revolutions"
+   }
+  ]
+ },
+ "revolve": {
+  "ipa": {
+   "uk": "/rɪˈvɒlv/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "quay quanh",
+    "examples": [
+     {
+      "en": "Planets revolve around the Sun.",
+      "vi": "Các hành tinh quay quanh Mặt Trời."
+     },
+     {
+      "en": "His plans revolve around work.",
+      "vi": "Kế hoạch của anh xoay quanh công việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "revolves"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "revolved"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "revolved"
+   },
+   {
+    "label": "V-ing",
+    "form": "revolving"
+   }
+  ],
+  "related": [
+   "turn",
+   "circle",
+   "rotation"
+  ]
+ },
+ "rice-bowl": {
+  "ipa": {
+   "uk": "/ˈraɪs bəʊl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bát cơm",
+    "examples": [
+     {
+      "en": "Fill my rice bowl.",
+      "vi": "Xới cơm đầy bát cho tôi nhé."
+     },
+     {
+      "en": "My rice bowl cracked.",
+      "vi": "Bát cơm của tôi bị nứt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rice bowls"
+   }
+  ],
+  "related": [
+   "rice",
+   "sticky rice"
+  ]
+ },
+ "rice-field": {
+  "ipa": {
+   "uk": "/ˈraɪs fiːld/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ruộng lúa",
+    "examples": [
+     {
+      "en": "We crossed a rice field.",
+      "vi": "Chúng tôi băng qua một ruộng lúa."
+     },
+     {
+      "en": "The rice field flooded.",
+      "vi": "Ruộng lúa bị ngập."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rice fields"
+   }
+  ],
+  "related": [
+   "rice",
+   "farm",
+   "rice plant"
+  ]
+ },
+ "rice-paddle": {
+  "ipa": {
+   "uk": "/ˈraɪs ˌpædl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "muôi xới cơm",
+    "examples": [
+     {
+      "en": "Wash the rice paddle.",
+      "vi": "Rửa muôi xới cơm đi."
+     },
+     {
+      "en": "Use a wooden rice paddle.",
+      "vi": "Dùng muôi xới cơm bằng gỗ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rice paddles"
+   }
+  ],
+  "related": [
+   "kitchen",
+   "cooking"
+  ]
+ },
+ "rice-plant": {
+  "ipa": {
+   "uk": "/ˈraɪs plɑːnt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây lúa",
+    "examples": [
+     {
+      "en": "Draw a rice plant.",
+      "vi": "Vẽ một cây lúa."
+     },
+     {
+      "en": "This rice plant is flowering.",
+      "vi": "Cây lúa này đang trổ bông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rice plants"
+   }
+  ],
+  "related": [
+   "rice",
+   "farm",
+   "rice field"
+  ]
+ },
+ "rice-porridge": {
+  "ipa": {
+   "uk": "/ˌraɪs ˈpɒrɪdʒ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cháo",
+    "examples": [
+     {
+      "en": "I cooked rice porridge.",
+      "vi": "Tôi nấu cháo."
+     },
+     {
+      "en": "The rice porridge is thick.",
+      "vi": "Cháo đặc."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "rice",
+   "sticky rice",
+   "breakfast",
+   "porridge"
+  ]
+ },
+ "rice-vermicelli": {
+  "ipa": {
+   "uk": "/ˌraɪs ˌvɜːmɪˈtʃeli/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bún",
+    "examples": [
+     {
+      "en": "Soak the rice vermicelli.",
+      "vi": "Ngâm bún đi."
+     },
+     {
+      "en": "We had rice vermicelli with pork.",
+      "vi": "Chúng tôi ăn bún thịt."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "rice",
+   "sticky rice",
+   "noodles",
+   "food"
+  ]
+ },
+ "rickshaw": {
+  "ipa": {
+   "uk": "/ˈrɪkʃɔː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe kéo",
+    "examples": [
+     {
+      "en": "We took a rickshaw.",
+      "vi": "Chúng tôi đi xe kéo."
+     },
+     {
+      "en": "He pulled a rickshaw.",
+      "vi": "Ông làm nghề kéo xe."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rickshaws"
+   }
+  ]
+ },
+ "ride-a-bike": {
+  "ipa": {
+   "uk": "/ˌraɪd ə ˈbaɪk/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đạp xe",
+    "examples": [
+     {
+      "en": "Can you ride a bike?",
+      "vi": "Bạn biết đạp xe không?"
+     },
+     {
+      "en": "I ride a bike to work.",
+      "vi": "Tôi đạp xe đi làm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "rides a bike"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "rode a bike"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "ridden a bike"
+   },
+   {
+    "label": "V-ing",
+    "form": "riding a bike"
+   }
+  ],
+  "related": [
+   "distance",
+   "walk",
+   "travel"
+  ]
+ },
+ "ridge": {
+  "ipa": {
+   "uk": "/rɪdʒ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sống núi",
+    "examples": [
+     {
+      "en": "We followed the ridge.",
+      "vi": "Chúng tôi đi dọc sống núi."
+     },
+     {
+      "en": "Snow covered the ridge.",
+      "vi": "Tuyết phủ sống núi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ridges"
+   }
+  ],
+  "related": [
+   "rock"
+  ]
+ },
+ "ring-binder": {
+  "ipa": {
+   "uk": "/ˈrɪŋ ˌbaɪndə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bìa còng, bìa kẹp còng",
+    "examples": [
+     {
+      "en": "Open the ring binder.",
+      "vi": "Mở bìa còng ra."
+     },
+     {
+      "en": "Use a ring binder.",
+      "vi": "Dùng bìa kẹp còng nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ring binders"
+   }
+  ],
+  "related": [
+   "school",
+   "classroom"
+  ]
+ },
+ "ritual": {
+  "ipa": {
+   "uk": "/ˈrɪtʃuəl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghi lễ, nghi thức",
+    "examples": [
+     {
+      "en": "They performed a ritual.",
+      "vi": "Họ thực hiện một nghi lễ."
+     },
+     {
+      "en": "Tea is my morning ritual.",
+      "vi": "Uống trà là thói quen mỗi sáng của tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rituals"
+   }
+  ],
+  "related": [
+   "religion",
+   "belief"
+  ]
+ },
+ "robber": {
+  "ipa": {
+   "uk": "/ˈrɒbə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kẻ cướp",
+    "examples": [
+     {
+      "en": "The robber fled.",
+      "vi": "Kẻ cướp bỏ chạy."
+     },
+     {
+      "en": "She recognised the robber.",
+      "vi": "Cô nhận ra kẻ cướp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "robbers"
+   }
+  ],
+  "related": [
+   "crime",
+   "police",
+   "kidnapping",
+   "murder",
+   "murderer",
+   "robbery"
+  ]
+ },
+ "robbery": {
+  "ipa": {
+   "uk": "/ˈrɒbəri/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vụ cướp",
+    "examples": [
+     {
+      "en": "We witnessed a robbery.",
+      "vi": "Chúng tôi chứng kiến một vụ cướp."
+     },
+     {
+      "en": "Police investigated the robbery.",
+      "vi": "Cảnh sát điều tra vụ cướp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "robberies"
+   }
+  ],
+  "related": [
+   "crime",
+   "police",
+   "kidnapping",
+   "murder",
+   "murderer",
+   "robber"
+  ]
+ },
+ "robot-vacuum": {
+  "ipa": {
+   "uk": "/ˌrəʊbɒt ˈvækjuːm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "robot hút bụi",
+    "examples": [
+     {
+      "en": "The robot vacuum got stuck.",
+      "vi": "Robot hút bụi bị kẹt."
+     },
+     {
+      "en": "Charge the robot vacuum.",
+      "vi": "Sạc robot hút bụi đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "robot vacuums"
+   }
+  ],
+  "related": [
+   "clean",
+   "dust"
+  ]
+ },
+ "rock-climbing": {
+  "ipa": {
+   "uk": "/ˈrɒk ˌklaɪmɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "leo núi đá",
+    "examples": [
+     {
+      "en": "We tried rock climbing.",
+      "vi": "Chúng tôi thử leo núi đá."
+     },
+     {
+      "en": "He teaches rock climbing.",
+      "vi": "Anh dạy leo núi đá."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "sport",
+   "hobby"
+  ]
+ },
+ "role": {
+  "ipa": {
+   "uk": "/rəʊl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vai trò",
+    "examples": [
+     {
+      "en": "What's your role?",
+      "vi": "Vai trò của bạn là gì?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vai diễn",
+    "examples": [
+     {
+      "en": "She played the lead role.",
+      "vi": "Cô đóng vai chính."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "roles"
+   }
+  ]
+ },
+ "roll": {
+  "ipa": {
+   "uk": "/rəʊl/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "lăn",
+    "examples": [
+     {
+      "en": "Roll the ball.",
+      "vi": "Lăn bóng đi."
+     },
+     {
+      "en": "Watch it roll downhill.",
+      "vi": "Nhìn nó lăn xuống dốc kìa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "rolls"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "rolled"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "rolled"
+   },
+   {
+    "label": "V-ing",
+    "form": "rolling"
+   }
+  ]
+ },
+ "romance": {
+  "ipa": {
+   "uk": "/ˈrəʊmæns/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuyện tình lãng mạn",
+    "examples": [
+     {
+      "en": "They had a summer romance.",
+      "vi": "Họ có một mối tình mùa hè."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phim tình cảm",
+    "examples": [
+     {
+      "en": "We watched a romance.",
+      "vi": "Chúng tôi xem phim tình cảm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "romances"
+   }
+  ],
+  "related": [
+   "love",
+   "relationship",
+   "couple"
+  ]
+ },
+ "romanian": {
+  "ipa": {
+   "uk": "/ruˈmeɪniən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người Romania",
+    "examples": [
+     {
+      "en": "She's a Romanian.",
+      "vi": "Cô là người Romania."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng Romania",
+    "examples": [
+     {
+      "en": "He speaks Romanian.",
+      "vi": "Anh nói tiếng Romania."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Romanians"
+   }
+  ],
+  "related": [
+   "nationality",
+   "country"
+  ]
+ },
+ "room-number": {
+  "ipa": {
+   "uk": "/ˈruːm ˌnʌmbə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số phòng",
+    "examples": [
+     {
+      "en": "What's your room number?",
+      "vi": "Số phòng của bạn là bao nhiêu?"
+     },
+     {
+      "en": "Write your room number here.",
+      "vi": "Ghi số phòng vào đây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "room numbers"
+   }
+  ],
+  "related": [
+   "travel",
+   "booking"
+  ]
+ },
+ "root-vegetable": {
+  "ipa": {
+   "uk": "/ˈruːt ˌvedʒtəbl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rau củ (loại ăn rễ, củ)",
+    "examples": [
+     {
+      "en": "A carrot is a root vegetable.",
+      "vi": "Cà rốt là một loại rau ăn củ."
+     },
+     {
+      "en": "Try this root vegetable soup.",
+      "vi": "Thử món súp rau củ này đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "root vegetables"
+   }
+  ],
+  "usage_notes": [
+   "Root vegetable là tên gọi chung cho rau củ có phần ăn được mọc dưới đất."
+  ],
+  "related": [
+   "vegetable",
+   "salad"
+  ]
+ },
+ "rotation": {
+  "ipa": {
+   "uk": "/rəʊˈteɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự tự quay",
+    "examples": [
+     {
+      "en": "Earth's rotation causes day and night.",
+      "vi": "Trái Đất tự quay tạo ra ngày và đêm."
+     },
+     {
+      "en": "One rotation takes a minute.",
+      "vi": "Một vòng quay mất một phút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rotations"
+   }
+  ],
+  "related": [
+   "turn",
+   "circle",
+   "revolve"
+  ]
+ },
+ "round-down": {
+  "ipa": {
+   "uk": "/ˌraʊnd ˈdaʊn/"
+  },
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "làm tròn xuống",
+    "examples": [
+     {
+      "en": "Round down to the nearest integer.",
+      "vi": "Làm tròn xuống số nguyên gần nhất."
+     },
+     {
+      "en": "We always round down.",
+      "vi": "Chúng tôi luôn làm tròn xuống."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "rounds down"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "rounded down"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "rounded down"
+   },
+   {
+    "label": "V-ing",
+    "form": "rounding down"
+   }
+  ],
+  "related": [
+   "number",
+   "compare"
+  ]
+ },
+ "round-up": {
+  "ipa": {
+   "uk": "/ˌraʊnd ˈʌp/"
+  },
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "làm tròn lên",
+    "examples": [
+     {
+      "en": "Round up to the nearest ten.",
+      "vi": "Làm tròn lên đến hàng chục."
+     },
+     {
+      "en": "Should I round up?",
+      "vi": "Tôi nên làm tròn lên không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "rounds up"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "rounded up"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "rounded up"
+   },
+   {
+    "label": "V-ing",
+    "form": "rounding up"
+   }
+  ],
+  "related": [
+   "number",
+   "compare"
+  ]
+ },
+ "rounding": {
+  "ipa": {
+   "uk": "/ˈraʊndɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự làm tròn số",
+    "examples": [
+     {
+      "en": "Rounding makes estimates easier.",
+      "vi": "Làm tròn số giúp ước lượng dễ hơn."
+     },
+     {
+      "en": "Avoid rounding errors.",
+      "vi": "Tránh sai số do làm tròn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "number",
+   "compare"
+  ]
+ },
+ "rubik-s-cube": {
+  "ipa": {
+   "uk": "/ˌruːbɪks ˈkjuːb/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khối Rubik",
+    "examples": [
+     {
+      "en": "Can you solve a Rubik's cube?",
+      "vi": "Bạn biết giải khối Rubik không?"
+     },
+     {
+      "en": "I scrambled the Rubik's cube.",
+      "vi": "Tôi xoay xáo trộn khối Rubik."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Rubik's cubes"
+   }
+  ],
+  "related": [
+   "toy",
+   "puzzle"
+  ]
+ },
+ "rule": {
+  "ipa": {
+   "uk": "/ruːl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quy tắc, quy định",
+    "examples": [
+     {
+      "en": "Follow the rule.",
+      "vi": "Hãy tuân thủ quy định."
+     },
+     {
+      "en": "That's our only rule.",
+      "vi": "Đó là quy tắc duy nhất của chúng tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "rules"
+   }
+  ],
+  "related": [
+   "discipline"
+  ]
+ },
+ "running": {
+  "ipa": {
+   "uk": "/ˈrʌnɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chạy bộ",
+    "examples": [
+     {
+      "en": "I go running daily.",
+      "vi": "Tôi chạy bộ mỗi ngày."
+     },
+     {
+      "en": "Running clears my head.",
+      "vi": "Chạy bộ giúp tôi thư thái."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "exercise",
+   "fitness",
+   "jogging",
+   "keep fit",
+   "race",
+   "track"
+  ]
  }
 }

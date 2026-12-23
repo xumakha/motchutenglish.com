@@ -3333,5 +3333,111 @@
    "Tet",
    "bonus"
   ]
+ },
+ "y-axis": {
+  "ipa": {
+   "uk": "/ˈwaɪ ˌæksɪs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trục tung (trục y)",
+    "examples": [
+     {
+      "en": "Draw the y-axis.",
+      "vi": "Vẽ trục tung."
+     },
+     {
+      "en": "The y-axis shows temperature.",
+      "vi": "Trục tung biểu diễn nhiệt độ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "diagram",
+   "graph",
+   "Venn diagram",
+   "x-axis"
+  ]
+ },
+ "years-old": {
+  "ipa": {
+   "uk": "/ˈjɪəz əʊld/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "tuổi",
+    "examples": [
+     {
+      "en": "She's six years old.",
+      "vi": "Bé sáu tuổi."
+     },
+     {
+      "en": "I'm twenty years old.",
+      "vi": "Tôi hai mươi tuổi."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Dùng year ở số ít trong one year old. Trước danh từ, viết dạng có gạch nối như a six-year-old child."
+  ]
+ },
+ "yes-please": {
+  "ipa": {
+   "uk": "/ˌjes ˈpliːz/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "vâng, cho tôi xin",
+    "examples": [
+     {
+      "en": "Yes, please.",
+      "vi": "Vâng, cho tôi xin."
+     },
+     {
+      "en": "“More tea?” “Yes, please!”",
+      "vi": "“Thêm trà nhé?” “Vâng, cho tôi xin!”"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Th??ng vi?t Yes, please v?i d?u ph?y. D?ng ?? nh?n l?i khi ???c m?i ?? ?n, th?c u?ng ho?c ?? ngh? gi?p ??."
+  ]
+ },
+ "youtuber": {
+  "ipa": {
+   "uk": "/ˈjuːtjuːbə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người làm video YouTube",
+    "examples": [
+     {
+      "en": "She's a YouTuber.",
+      "vi": "Cô là người làm video YouTube."
+     },
+     {
+      "en": "I follow this YouTuber.",
+      "vi": "Tôi theo dõi YouTuber này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "YouTubers"
+   }
+  ],
+  "related": [
+   "video",
+   "channel"
+  ]
  }
 }

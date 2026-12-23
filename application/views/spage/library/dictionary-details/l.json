@@ -24748,5 +24748,2211 @@
    "warehouse",
    "transport"
   ]
+ },
+ "la-paz": {
+  "ipa": {
+   "uk": "/lə ˈpæz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "La Paz (trụ sở chính phủ Bolivia)",
+    "examples": [
+     {
+      "en": "We landed in La Paz.",
+      "vi": "Chúng tôi hạ cánh ở La Paz."
+     },
+     {
+      "en": "La Paz lies high in the Andes.",
+      "vi": "La Paz nằm trên cao ở dãy Andes."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "travel"
+  ]
+ },
+ "lab": {
+  "ipa": {
+   "uk": "/læb/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng thí nghiệm",
+    "examples": [
+     {
+      "en": "Wear goggles in the lab.",
+      "vi": "Đeo kính bảo hộ trong phòng thí nghiệm."
+     },
+     {
+      "en": "The lab closes at six.",
+      "vi": "Phòng thí nghiệm đóng cửa lúc sáu giờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "labs"
+   }
+  ],
+  "usage_notes": [
+   "Lab là dạng rút gọn thông dụng của laboratory."
+  ],
+  "related": [
+   "experiment",
+   "science"
+  ]
+ },
+ "labour": {
+  "ipa": {
+   "uk": "/ˈleɪbə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lao động",
+    "examples": [
+     {
+      "en": "The job involves manual labour.",
+      "vi": "Công việc đòi hỏi lao động chân tay."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự chuyển dạ",
+    "examples": [
+     {
+      "en": "She went into labour.",
+      "vi": "Cô ấy bắt đầu chuyển dạ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Cách viết ở Mỹ là labor. Go into labour nghĩa là bắt đầu chuyển dạ."
+  ],
+  "related": [
+   "job",
+   "work"
+  ]
+ },
+ "labourer": {
+  "ipa": {
+   "uk": "/ˈleɪbərə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thợ phụ, lao động phổ thông",
+    "examples": [
+     {
+      "en": "He works as a labourer.",
+      "vi": "Anh làm lao động phổ thông."
+     },
+     {
+      "en": "The labourer carried bricks.",
+      "vi": "Người thợ phụ khuân gạch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "labourers"
+   }
+  ],
+  "related": [
+   "job",
+   "work"
+  ]
+ },
+ "labrador": {
+  "ipa": {
+   "uk": "/ˈlæbrədɔː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chó Labrador",
+    "examples": [
+     {
+      "en": "Our Labrador loves water.",
+      "vi": "Con chó Labrador nhà tôi thích nước."
+     },
+     {
+      "en": "We adopted a Labrador.",
+      "vi": "Chúng tôi nhận nuôi một con chó Labrador."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Labradors"
+   }
+  ],
+  "related": [
+   "pet",
+   "animal"
+  ]
+ },
+ "lacquer-painting": {
+  "ipa": {
+   "uk": "/ˈlækə ˌpeɪntɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tranh sơn mài",
+    "examples": [
+     {
+      "en": "She bought a lacquer painting.",
+      "vi": "Cô mua một bức tranh sơn mài."
+     },
+     {
+      "en": "He teaches lacquer painting.",
+      "vi": "Anh dạy vẽ tranh sơn mài."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lacquer paintings"
+   }
+  ],
+  "related": [
+   "art",
+   "artist",
+   "masterpiece",
+   "oil painting"
+  ]
+ },
+ "ladybug": {
+  "ipa": {
+   "uk": "/ˈleɪdibʌɡ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bọ rùa (cách gọi Anh-Mỹ)",
+    "examples": [
+     {
+      "en": "A ladybug landed on me.",
+      "vi": "Một con bọ rùa đậu lên tôi."
+     },
+     {
+      "en": "Count the spots on this ladybug.",
+      "vi": "Đếm các đốm trên con bọ rùa này đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ladybugs"
+   }
+  ],
+  "related": [
+   "insect",
+   "bug"
+  ]
+ },
+ "laminator": {
+  "ipa": {
+   "uk": "/ˈlæmɪneɪtə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy ép plastic",
+    "examples": [
+     {
+      "en": "Switch on the laminator.",
+      "vi": "Bật máy ép plastic lên."
+     },
+     {
+      "en": "The laminator jammed.",
+      "vi": "Máy ép plastic bị kẹt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "laminators"
+   }
+  ],
+  "related": [
+   "office",
+   "paper",
+   "photocopy",
+   "scan",
+   "whiteboard marker"
+  ]
+ },
+ "land-use-right": {
+  "ipa": {
+   "uk": "/ˌlænd ˈjuːs raɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quyền sử dụng đất",
+    "examples": [
+     {
+      "en": "They transferred the land use right.",
+      "vi": "Họ chuyển nhượng quyền sử dụng đất."
+     },
+     {
+      "en": "The certificate confirms her land use right.",
+      "vi": "Giấy chứng nhận xác nhận quyền sử dụng đất của bà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "land use rights"
+   }
+  ],
+  "related": [
+   "land",
+   "property"
+  ]
+ },
+ "landing": {
+  "ipa": {
+   "uk": "/ˈlændɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chiếu nghỉ cầu thang",
+    "examples": [
+     {
+      "en": "Wait on the landing.",
+      "vi": "Đợi ở chiếu nghỉ nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự hạ cánh",
+    "examples": [
+     {
+      "en": "The plane made a safe landing.",
+      "vi": "Máy bay hạ cánh an toàn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "landings"
+   }
+  ],
+  "related": [
+   "flight",
+   "airport",
+   "jet",
+   "layover",
+   "floor",
+   "stairs"
+  ]
+ },
+ "landlady": {
+  "ipa": {
+   "uk": "/ˈlændleɪdi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bà chủ nhà (cho thuê)",
+    "examples": [
+     {
+      "en": "Our landlady lives upstairs.",
+      "vi": "Bà chủ nhà tôi sống ở tầng trên."
+     },
+     {
+      "en": "Call the landlady.",
+      "vi": "Gọi bà chủ nhà đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "landladies"
+   }
+  ],
+  "related": [
+   "tenant",
+   "rent"
+  ]
+ },
+ "language": {
+  "ipa": {
+   "uk": "/ˈlæŋɡwɪdʒ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngôn ngữ",
+    "examples": [
+     {
+      "en": "What language is that?",
+      "vi": "Đó là ngôn ngữ gì?"
+     },
+     {
+      "en": "Music is a universal language.",
+      "vi": "Âm nhạc là ngôn ngữ chung."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "languages"
+   }
+  ],
+  "related": [
+   "speak",
+   "Khmer",
+   "Latin",
+   "Malay",
+   "mother tongue",
+   "Persian"
+  ]
+ },
+ "laotian": {
+  "ipa": {
+   "uk": "/leɪˈəʊʃən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người Lào",
+    "examples": [
+     {
+      "en": "My neighbour is a Laotian.",
+      "vi": "Hàng xóm tôi là người Lào."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thuộc Lào",
+    "examples": [
+     {
+      "en": "We tried Laotian food.",
+      "vi": "Chúng tôi thử món Lào."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Laotians"
+   }
+  ]
+ },
+ "lap": {
+  "ipa": {
+   "uk": "/læp/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lòng khi ngồi",
+    "examples": [
+     {
+      "en": "The baby sat on my lap.",
+      "vi": "Em bé ngồi trong lòng tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vòng chạy",
+    "examples": [
+     {
+      "en": "Run one more lap.",
+      "vi": "Chạy thêm một vòng nữa đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "laps"
+   }
+  ],
+  "related": [
+   "race",
+   "track"
+  ]
+ },
+ "large": {
+  "ipa": {
+   "uk": "/lɑːdʒ/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "lớn, rộng",
+    "examples": [
+     {
+      "en": "We need a large box.",
+      "vi": "Chúng ta cần một cái hộp lớn."
+     },
+     {
+      "en": "The garden is quite large.",
+      "vi": "Khu vườn khá rộng."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Large th??ng ??ng tr??c danh t? ch? k?ch c? ho?c s? l??ng, ch?ng h?n a large room v? a large number of people."
+  ]
+ },
+ "larva": {
+  "ipa": {
+   "uk": "/ˈlɑːvə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ấu trùng",
+    "examples": [
+     {
+      "en": "The larva eats leaves.",
+      "vi": "Ấu trùng ăn lá."
+     },
+     {
+      "en": "A larva emerged from the egg.",
+      "vi": "Một ấu trùng nở ra từ trứng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "larvae"
+   }
+  ],
+  "related": [
+   "insect",
+   "bug"
+  ]
+ },
+ "lasagne": {
+  "ipa": {
+   "uk": "/ləˈzænjə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mì lasagne",
+    "examples": [
+     {
+      "en": "I made lasagne for dinner.",
+      "vi": "Tôi làm mì lasagne cho bữa tối."
+     },
+     {
+      "en": "The lasagne is hot.",
+      "vi": "Món mì lasagne còn nóng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "noodles",
+   "food"
+  ]
+ },
+ "last": {
+  "ipa": {
+   "uk": "/lɑːst/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "cuối cùng",
+    "examples": [
+     {
+      "en": "I missed the last bus.",
+      "vi": "Tôi lỡ chuyến xe buýt cuối cùng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "kéo dài",
+    "examples": [
+     {
+      "en": "How long will it last?",
+      "vi": "Nó sẽ kéo dài bao lâu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "lasts"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "lasted"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "lasted"
+   },
+   {
+    "label": "V-ing",
+    "form": "lasting"
+   }
+  ],
+  "usage_notes": [
+   "Last ở nghĩa kéo dài có thể đi thẳng với khoảng thời gian, chẳng hạn last two hours."
+  ]
+ },
+ "last-night": {
+  "ipa": {
+   "uk": "/ˌlɑːst ˈnaɪt/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "tối qua, đêm qua",
+    "examples": [
+     {
+      "en": "It rained last night.",
+      "vi": "Tối qua trời mưa."
+     },
+     {
+      "en": "Where were you last night?",
+      "vi": "Tối qua bạn ở đâu?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Với last night, không thêm giới từ chỉ thời gian ở phía trước."
+  ],
+  "related": [
+   "time",
+   "today"
+  ]
+ },
+ "late-checkout": {
+  "ipa": {
+   "uk": "/ˌleɪt ˈtʃekaʊt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trả phòng muộn",
+    "examples": [
+     {
+      "en": "Can I request a late checkout?",
+      "vi": "Tôi có thể xin trả phòng muộn không?"
+     },
+     {
+      "en": "Late checkout costs extra.",
+      "vi": "Trả phòng muộn phải trả thêm phí."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "late checkouts"
+   }
+  ],
+  "related": [
+   "travel",
+   "booking"
+  ]
+ },
+ "latin": {
+  "ipa": {
+   "uk": "/ˈlætɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiếng Latinh",
+    "examples": [
+     {
+      "en": "She studied Latin.",
+      "vi": "Cô học tiếng Latinh."
+     },
+     {
+      "en": "This word comes from Latin.",
+      "vi": "Từ này bắt nguồn từ tiếng Latinh."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "language",
+   "speak",
+   "Khmer",
+   "Malay",
+   "mother tongue",
+   "Persian"
+  ]
+ },
+ "latin-america": {
+  "ipa": {
+   "uk": "/ˌlætɪn əˈmerɪkə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Mỹ Latinh",
+    "examples": [
+     {
+      "en": "We toured Latin America.",
+      "vi": "Chúng tôi đi du lịch khắp Mỹ Latinh."
+     },
+     {
+      "en": "He works in Latin America.",
+      "vi": "Anh làm việc ở Mỹ Latinh."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "America",
+   "region"
+  ]
+ },
+ "laundry": {
+  "ipa": {
+   "uk": "/ˈlɔːndri/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "việc giặt giũ",
+    "examples": [
+     {
+      "en": "I'll do the laundry.",
+      "vi": "Tôi sẽ giặt đồ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quần áo cần giặt hoặc vừa giặt",
+    "examples": [
+     {
+      "en": "Hang the laundry outside.",
+      "vi": "Phơi quần áo ngoài sân đi."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Do the laundry là giặt quần áo. A load of laundry là một mẻ đồ giặt."
+  ],
+  "related": [
+   "wash",
+   "clean"
+  ]
+ },
+ "lay-the-table": {
+  "ipa": {
+   "uk": "/ˌleɪ ðə ˈteɪbl/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "dọn bàn ăn",
+    "examples": [
+     {
+      "en": "Please lay the table for four.",
+      "vi": "Hãy dọn bàn cho bốn người."
+     },
+     {
+      "en": "I'll lay the table before dinner.",
+      "vi": "Tôi sẽ dọn bàn ăn trước bữa tối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "lays the table"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "laid the table"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "laid the table"
+   },
+   {
+    "label": "V-ing",
+    "form": "laying the table"
+   }
+  ],
+  "usage_notes": [
+   "Lay the table là bày bát đĩa trước bữa ăn. Clear the table là dọn bát đĩa sau khi ăn."
+  ],
+  "related": [
+   "dinner",
+   "table"
+  ]
+ },
+ "layover": {
+  "ipa": {
+   "uk": "/ˈleɪəʊvə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chặng dừng chờ nối chuyến",
+    "examples": [
+     {
+      "en": "We have a layover in Dubai.",
+      "vi": "Chúng tôi dừng chờ nối chuyến ở Dubai."
+     },
+     {
+      "en": "How long is the layover?",
+      "vi": "Thời gian chờ nối chuyến là bao lâu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "layovers"
+   }
+  ],
+  "related": [
+   "travel",
+   "booking",
+   "flight",
+   "airport",
+   "jet",
+   "landing"
+  ]
+ },
+ "leafy-greens": {
+  "ipa": {
+   "uk": "/ˌliːfi ˈɡriːnz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rau ăn lá",
+    "examples": [
+     {
+      "en": "Wash the leafy greens well.",
+      "vi": "Rửa kỹ các loại rau lá."
+     },
+     {
+      "en": "We grow leafy greens.",
+      "vi": "Chúng tôi trồng rau ăn lá."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "vegetable",
+   "leaf"
+  ]
+ },
+ "league-table": {
+  "ipa": {
+   "uk": "/ˈliːɡ ˌteɪbl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bảng xếp hạng",
+    "examples": [
+     {
+      "en": "Our club tops the league table.",
+      "vi": "Câu lạc bộ tôi dẫn đầu bảng xếp hạng."
+     },
+     {
+      "en": "Check the latest league table.",
+      "vi": "Xem bảng xếp hạng mới nhất đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "league tables"
+   }
+  ],
+  "related": [
+   "score",
+   "team",
+   "ranking",
+   "scoreboard"
+  ]
+ },
+ "leak": {
+  "ipa": {
+   "uk": "/liːk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chỗ rò rỉ",
+    "examples": [
+     {
+      "en": "There's a leak in the roof.",
+      "vi": "Mái nhà có chỗ dột."
+     },
+     {
+      "en": "I fixed the leak.",
+      "vi": "Tôi đã sửa chỗ rò rỉ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "leaks"
+   }
+  ],
+  "related": [
+   "water"
+  ]
+ },
+ "lease": {
+  "ipa": {
+   "uk": "/liːs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hợp đồng thuê",
+    "examples": [
+     {
+      "en": "Our lease expires tomorrow.",
+      "vi": "Hợp đồng thuê của chúng tôi hết hạn ngày mai."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cho thuê dài hạn",
+    "examples": [
+     {
+      "en": "They lease office space.",
+      "vi": "Họ cho thuê văn phòng dài hạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "leases"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "leases"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "leased"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "leased"
+   },
+   {
+    "label": "V-ing",
+    "form": "leasing"
+   }
+  ],
+  "usage_notes": [
+   "Người thuê và bên cho thuê có thể sign a lease, tức ký hợp đồng thuê."
+  ],
+  "related": [
+   "tenant",
+   "rent"
+  ]
+ },
+ "leave-home": {
+  "ipa": {
+   "uk": "/ˌliːv ˈhəʊm/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "ra khỏi nhà",
+    "examples": [
+     {
+      "en": "I leave home at seven.",
+      "vi": "Tôi ra khỏi nhà lúc bảy giờ."
+     },
+     {
+      "en": "When did you leave home?",
+      "vi": "Bạn rời nhà khi nào?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "leaves home"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "left home"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "left home"
+   },
+   {
+    "label": "V-ing",
+    "form": "leaving home"
+   }
+  ]
+ },
+ "legislation": {
+  "ipa": {
+   "uk": "/ˌledʒɪsˈleɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "pháp luật, luật pháp",
+    "examples": [
+     {
+      "en": "Parliament passed new legislation.",
+      "vi": "Quốc hội thông qua luật mới."
+     },
+     {
+      "en": "They proposed stricter legislation.",
+      "vi": "Họ đề xuất luật nghiêm ngặt hơn."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Legislation thường không đếm được. Dùng a piece of legislation để nói về một văn bản luật."
+  ],
+  "related": [
+   "law",
+   "court"
+  ]
+ },
+ "lego": {
+  "ipa": {
+   "uk": "/ˈleɡəʊ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồ chơi lắp ghép Lego",
+    "examples": [
+     {
+      "en": "We built a Lego castle.",
+      "vi": "Chúng tôi lắp lâu đài Lego."
+     },
+     {
+      "en": "He plays with Lego.",
+      "vi": "Bé chơi Lego."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "toy",
+   "puzzle"
+  ]
+ },
+ "leisure": {
+  "ipa": {
+   "uk": "/ˈleʒə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thời gian rảnh, giải trí",
+    "examples": [
+     {
+      "en": "Read it at your leisure.",
+      "vi": "Khi nào rảnh thì đọc nhé."
+     },
+     {
+      "en": "We have little time for leisure.",
+      "vi": "Chúng tôi có ít thời gian giải trí."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "hobby",
+   "free time"
+  ]
+ },
+ "let": {
+  "ipa": {
+   "uk": "/let/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "để, cho phép",
+    "examples": [
+     {
+      "en": "Let me help.",
+      "vi": "Để tôi giúp."
+     },
+     {
+      "en": "They let us stay.",
+      "vi": "Họ cho phép chúng tôi ở lại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "lets"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "let"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "let"
+   },
+   {
+    "label": "V-ing",
+    "form": "letting"
+   }
+  ],
+  "usage_notes": [
+   "Sau let dùng tân ngữ rồi đến động từ nguyên mẫu không có to."
+  ]
+ },
+ "liberation-day": {
+  "ipa": {
+   "uk": "/ˌlɪbəˈreɪʃn deɪ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngày Giải phóng miền Nam (30/4)",
+    "examples": [
+     {
+      "en": "We celebrate Liberation Day in April.",
+      "vi": "Chúng tôi mừng ngày Giải phóng vào tháng Tư."
+     },
+     {
+      "en": "The streets were crowded on Liberation Day.",
+      "vi": "Đường phố đông đúc vào ngày Giải phóng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "Vietnam",
+   "history"
+  ]
+ },
+ "licence": {
+  "ipa": {
+   "uk": "/ˈlaɪsns/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giấy phép",
+    "examples": [
+     {
+      "en": "Show your driving licence.",
+      "vi": "Hãy xuất trình bằng lái xe."
+     },
+     {
+      "en": "My licence has expired.",
+      "vi": "Giấy phép của tôi hết hạn rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "licences"
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh-Anh, licence là danh từ và license là động từ. Tiếng Anh-Mỹ dùng license cho cả hai."
+  ]
+ },
+ "life-sentence": {
+  "ipa": {
+   "uk": "/ˌlaɪf ˈsentəns/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "án tù chung thân",
+    "examples": [
+     {
+      "en": "He received a life sentence.",
+      "vi": "Anh ta nhận án tù chung thân."
+     },
+     {
+      "en": "The judge imposed a life sentence.",
+      "vi": "Thẩm phán tuyên án tù chung thân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "life sentences"
+   }
+  ],
+  "related": [
+   "prison",
+   "sentence",
+   "jail",
+   "prisoner"
+  ]
+ },
+ "light-pink": {
+  "ipa": {
+   "uk": "/ˌlaɪt ˈpɪŋk/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu hồng nhạt",
+    "examples": [
+     {
+      "en": "Her scarf is light pink.",
+      "vi": "Khăn của cô ấy màu hồng nhạt."
+     },
+     {
+      "en": "I picked a light pink rose.",
+      "vi": "Tôi hái một bông hồng phớt."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "shade",
+   "ivory",
+   "khaki",
+   "lime green",
+   "magenta"
+  ]
+ },
+ "light-rain": {
+  "ipa": {
+   "uk": "/ˌlaɪt ˈreɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mưa nhỏ",
+    "examples": [
+     {
+      "en": "Light rain fell all afternoon.",
+      "vi": "Mưa nhỏ suốt buổi chiều."
+     },
+     {
+      "en": "Expect light rain tonight.",
+      "vi": "Tối nay dự kiến có mưa nhỏ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "rain",
+   "weather",
+   "misty",
+   "overcast",
+   "rainfall",
+   "rainstorm"
+  ]
+ },
+ "light-year": {
+  "ipa": {
+   "uk": "/ˈlaɪt jɪə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "năm ánh sáng",
+    "examples": [
+     {
+      "en": "A light year measures distance.",
+      "vi": "Năm ánh sáng là đơn vị đo khoảng cách."
+     },
+     {
+      "en": "Light travels one light year in a year.",
+      "vi": "Ánh sáng đi được một năm ánh sáng trong một năm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "light years"
+   }
+  ],
+  "usage_notes": [
+   "Đơn vị khoảng cách bằng quãng đường ánh sáng truyền trong chân không trong một năm."
+  ],
+  "related": [
+   "star",
+   "space",
+   "meteorite",
+   "nebula",
+   "outer space",
+   "Pluto"
+  ]
+ },
+ "lights-out": {
+  "ipa": {
+   "uk": "/ˌlaɪts ˈaʊt/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "giờ tắt đèn đi ngủ",
+    "examples": [
+     {
+      "en": "Lights out is at ten.",
+      "vi": "Mười giờ là giờ tắt đèn."
+     },
+     {
+      "en": "No talking after lights out.",
+      "vi": "Không nói chuyện sau giờ tắt đèn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "sleep",
+   "bed"
+  ]
+ },
+ "likelihood": {
+  "ipa": {
+   "uk": "/ˈlaɪklihʊd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khả năng xảy ra",
+    "examples": [
+     {
+      "en": "There's little likelihood of rain.",
+      "vi": "Khả năng mưa rất thấp."
+     },
+     {
+      "en": "In all likelihood, he'll agree.",
+      "vi": "Rất có thể anh ấy sẽ đồng ý."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "chance",
+   "probability"
+  ]
+ },
+ "lime-green": {
+  "ipa": {
+   "uk": "/ˌlaɪm ˈɡriːn/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu xanh nõn chuối",
+    "examples": [
+     {
+      "en": "The bike is lime green.",
+      "vi": "Xe đạp có màu xanh nõn chuối."
+     },
+     {
+      "en": "She chose lime green paint.",
+      "vi": "Cô chọn sơn màu xanh nõn chuối."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "shade",
+   "ivory",
+   "khaki",
+   "light pink",
+   "magenta"
+  ]
+ },
+ "limestone": {
+  "ipa": {
+   "uk": "/ˈlaɪmstəʊn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đá vôi",
+    "examples": [
+     {
+      "en": "These cliffs are made of limestone.",
+      "vi": "Những vách núi này cấu tạo từ đá vôi."
+     },
+     {
+      "en": "Water slowly dissolves limestone.",
+      "vi": "Nước từ từ hòa tan đá vôi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "rock"
+  ]
+ },
+ "line-height": {
+  "ipa": {
+   "uk": "/ˈlaɪn haɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chiều cao dòng chữ",
+    "examples": [
+     {
+      "en": "Increase the line height.",
+      "vi": "Tăng chiều cao dòng lên."
+     },
+     {
+      "en": "This font needs more line height.",
+      "vi": "Phông chữ này cần khoảng cách dòng rộng hơn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "font",
+   "typography",
+   "kerning",
+   "sans serif",
+   "serif"
+  ]
+ },
+ "lips": {
+  "ipa": {
+   "uk": "/lɪps/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môi",
+    "examples": [
+     {
+      "en": "My lips are dry.",
+      "vi": "Môi tôi bị khô."
+     },
+     {
+      "en": "She pressed her lips together.",
+      "vi": "Cô mím môi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "lip"
+   }
+  ],
+  "related": [
+   "face",
+   "nose"
+  ]
+ },
+ "little": {
+  "ipa": {
+   "uk": "/ˈlɪtl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nhỏ bé",
+    "examples": [
+     {
+      "en": "A little bird sang.",
+      "vi": "Một chú chim nhỏ cất tiếng hót."
+     }
+    ]
+   },
+   {
+    "pos": "determiner",
+    "vi": "rất ít, không nhiều",
+    "examples": [
+     {
+      "en": "We have little time.",
+      "vi": "Chúng ta còn rất ít thời gian."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Little đi với danh từ không đếm được thường gợi ý là quá ít. A little nghĩa là có một chút."
+  ]
+ },
+ "little-red-riding-hood": {
+  "ipa": {
+   "uk": "/ˌlɪtl ˌred ˈraɪdɪŋ hʊd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Cô bé quàng khăn đỏ",
+    "examples": [
+     {
+      "en": "Little Red Riding Hood met a wolf.",
+      "vi": "Cô bé quàng khăn đỏ gặp một con sói."
+     },
+     {
+      "en": "I read Little Red Riding Hood to my son.",
+      "vi": "Tôi đọc truyện Cô bé quàng khăn đỏ cho con trai."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fairy tale",
+   "character"
+  ]
+ },
+ "live": {
+  "ipa": {
+   "uk": "/lɪv/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "sống, ở",
+    "examples": [
+     {
+      "en": "I live near Hue.",
+      "vi": "Tôi sống gần Huế."
+     },
+     {
+      "en": "Where do you live?",
+      "vi": "Bạn ở đâu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "lives"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "lived"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "lived"
+   },
+   {
+    "label": "V-ing",
+    "form": "living"
+   }
+  ],
+  "pronunciation_tips": [
+   "Động từ live đọc /lɪv/. Khi mang nghĩa trực tiếp trong live music, từ này đọc /laɪv/."
+  ]
+ },
+ "livestock": {
+  "ipa": {
+   "uk": "/ˈlaɪvstɒk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gia súc",
+    "examples": [
+     {
+      "en": "They raise livestock.",
+      "vi": "Họ nuôi gia súc."
+     },
+     {
+      "en": "The farmer feeds his livestock.",
+      "vi": "Người nông dân cho gia súc ăn."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Livestock là danh từ tập hợp chỉ vật nuôi trong nông nghiệp."
+  ],
+  "related": [
+   "farm",
+   "cattle"
+  ]
+ },
+ "loafers": {
+  "ipa": {
+   "uk": "/ˈləʊfəz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giày lười",
+    "examples": [
+     {
+      "en": "He wore brown loafers.",
+      "vi": "Anh đi giày lười màu nâu."
+     },
+     {
+      "en": "These loafers fit well.",
+      "vi": "Đôi giày lười này vừa chân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "loafer"
+   }
+  ],
+  "related": [
+   "shoe",
+   "foot",
+   "shoemaker",
+   "sneakers",
+   "sole"
+  ]
+ },
+ "loft": {
+  "ipa": {
+   "uk": "/lɒft/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gác xép",
+    "examples": [
+     {
+      "en": "We sleep in the loft.",
+      "vi": "Chúng tôi ngủ trên gác xép."
+     },
+     {
+      "en": "The loft has a window.",
+      "vi": "Gác xép có một cửa sổ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lofts"
+   }
+  ],
+  "related": [
+   "floor",
+   "stairs"
+  ]
+ },
+ "logic": {
+  "ipa": {
+   "uk": "/ˈlɒdʒɪk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "logic, lập luận",
+    "examples": [
+     {
+      "en": "I see your logic.",
+      "vi": "Tôi hiểu lập luận của bạn."
+     },
+     {
+      "en": "She teaches logic.",
+      "vi": "Cô dạy logic học."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "reason",
+   "thinking"
+  ]
+ },
+ "lol": {
+  "ipa": {
+   "uk": "/ˌel əʊ ˈel/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "cười lớn (laugh out loud)",
+    "examples": [
+     {
+      "en": "He replied with “LOL”",
+      "vi": "Anh ấy trả lời bằng chữ “LOL”"
+     },
+     {
+      "en": "LOL, that's hilarious!",
+      "vi": "Ha ha, buồn cười quá!"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "message",
+   "chat"
+  ]
+ },
+ "long-bean": {
+  "ipa": {
+   "uk": "/ˈlɒŋ biːn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đậu đũa",
+    "examples": [
+     {
+      "en": "Slice the long bean.",
+      "vi": "Thái quả đậu đũa đi."
+     },
+     {
+      "en": "Try this long bean stir-fry.",
+      "vi": "Thử món đậu đũa xào này nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "long beans"
+   }
+  ],
+  "related": [
+   "bean",
+   "vegetable"
+  ]
+ },
+ "long-legs": {
+  "ipa": {
+   "uk": "/ˌlɒŋ ˈleɡz/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "chân dài",
+    "examples": [
+     {
+      "en": "Herons have long legs.",
+      "vi": "Chim diệc con có đôi chân dài."
+     },
+     {
+      "en": "His long legs barely fit under the desk.",
+      "vi": "Chân anh ấy dài đến mức gần chạm gầm bàn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "long leg"
+   }
+  ],
+  "related": [
+   "body",
+   "height"
+  ]
+ },
+ "lorry": {
+  "ipa": {
+   "uk": "/ˈlɒri/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe tải",
+    "examples": [
+     {
+      "en": "The lorry carried sand.",
+      "vi": "Chiếc xe tải chở cát."
+     },
+     {
+      "en": "We overtook a lorry.",
+      "vi": "Chúng tôi vượt một chiếc xe tải."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lorries"
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh-Mỹ, người ta thường gọi xe tải là truck."
+  ],
+  "related": [
+   "truck",
+   "transport"
+  ]
+ },
+ "lorry-driver": {
+  "ipa": {
+   "uk": "/ˈlɒri ˌdraɪvə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tài xế xe tải",
+    "examples": [
+     {
+      "en": "Dad is a lorry driver.",
+      "vi": "Bố là tài xế xe tải."
+     },
+     {
+      "en": "The lorry driver stopped for tea.",
+      "vi": "Bác tài xế xe tải dừng lại uống trà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lorry drivers"
+   }
+  ],
+  "related": [
+   "truck",
+   "transport"
+  ]
+ },
+ "louse": {
+  "ipa": {
+   "uk": "/laʊs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con chấy, con rận",
+    "examples": [
+     {
+      "en": "I found a louse.",
+      "vi": "Tôi tìm thấy một con chấy."
+     },
+     {
+      "en": "A louse clung to a hair.",
+      "vi": "Một con chấy bám vào sợi tóc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lice"
+   }
+  ],
+  "usage_notes": [
+   "Dạng số nhiều bất quy tắc là lice, đọc /laɪs/."
+  ],
+  "related": [
+   "insect",
+   "bug"
+  ]
+ },
+ "lovebird": {
+  "ipa": {
+   "uk": "/ˈlʌvbɜːd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vẹt uyên ương",
+    "examples": [
+     {
+      "en": "Our lovebird chirps loudly.",
+      "vi": "Con vẹt uyên ương nhà tôi hót to."
+     },
+     {
+      "en": "She keeps a lovebird.",
+      "vi": "Cô nuôi một con vẹt uyên ương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lovebirds"
+   }
+  ],
+  "related": [
+   "bird",
+   "wing",
+   "macaw",
+   "myna",
+   "starling"
+  ]
+ },
+ "lovely": {
+  "ipa": {
+   "uk": "/ˈlʌvli/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "dễ thương, đáng yêu",
+    "examples": [
+     {
+      "en": "What a lovely smile!",
+      "vi": "Nụ cười đáng yêu quá!"
+     },
+     {
+      "en": "We had a lovely evening.",
+      "vi": "Chúng tôi có một buổi tối tuyệt vời."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "happy",
+   "delight"
+  ]
+ },
+ "lover": {
+  "ipa": {
+   "uk": "/ˈlʌvə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người yêu",
+    "examples": [
+     {
+      "en": "She wrote to her lover.",
+      "vi": "Cô viết thư cho người yêu."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người say mê một thứ gì đó",
+    "examples": [
+     {
+      "en": "He's a music lover.",
+      "vi": "Anh là người yêu âm nhạc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lovers"
+   }
+  ],
+  "related": [
+   "love",
+   "relationship"
+  ]
+ },
+ "loving": {
+  "ipa": {
+   "uk": "/ˈlʌvɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "yêu thương, trìu mến",
+    "examples": [
+     {
+      "en": "He's a loving father.",
+      "vi": "Anh là người cha giàu tình yêu thương."
+     },
+     {
+      "en": "She gave me a loving look.",
+      "vi": "Cô nhìn tôi trìu mến."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Loving mi?u t? ng??i hay h?nh ??ng th? hi?n t?nh c?m, nh? a loving family ho?c a loving smile."
+  ]
+ },
+ "low-tide": {
+  "ipa": {
+   "uk": "/ˌləʊ ˈtaɪd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thủy triều xuống",
+    "examples": [
+     {
+      "en": "We walked across at low tide.",
+      "vi": "Chúng tôi đi bộ qua lúc nước rút."
+     },
+     {
+      "en": "When is low tide?",
+      "vi": "Khi nào thủy triều xuống?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "low tides"
+   }
+  ],
+  "related": [
+   "sea",
+   "tide",
+   "plankton",
+   "reef",
+   "sea level"
+  ]
+ },
+ "lowland": {
+  "ipa": {
+   "uk": "/ˈləʊlənd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vùng đất thấp",
+    "examples": [
+     {
+      "en": "Rice grows in lowland fields.",
+      "vi": "Lúa mọc trên đồng ruộng vùng thấp."
+     },
+     {
+      "en": "Floods hit lowland villages.",
+      "vi": "Lũ tràn vào các làng vùng thấp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lowlands"
+   }
+  ],
+  "related": [
+   "land",
+   "water"
+  ]
+ },
+ "loyal": {
+  "ipa": {
+   "uk": "/ˈlɔɪəl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "trung thành",
+    "examples": [
+     {
+      "en": "She stayed loyal to us.",
+      "vi": "Cô vẫn trung thành với chúng tôi."
+     },
+     {
+      "en": "He's a loyal friend.",
+      "vi": "Anh là một người bạn trung thành."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Dùng loyal to khi nói trung thành với ai hoặc tổ chức nào."
+  ],
+  "related": [
+   "love",
+   "relationship"
+  ]
+ },
+ "ltd": {
+  "ipa": {
+   "uk": "/ˈlɪmɪtɪd/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "trách nhiệm hữu hạn (Limited)",
+    "examples": [
+     {
+      "en": "She runs Lotus Ltd.",
+      "vi": "Cô điều hành Công ty TNHH Lotus."
+     },
+     {
+      "en": "Make the cheque payable to Green Ltd.",
+      "vi": "Ghi người nhận séc là Công ty TNHH Green."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Ltd thường đứng cuối tên doanh nghiệp và được đọc là limited."
+  ]
+ },
+ "lubricant": {
+  "ipa": {
+   "uk": "/ˈluːbrɪkənt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chất bôi trơn",
+    "examples": [
+     {
+      "en": "Apply some lubricant.",
+      "vi": "Bôi chút chất bôi trơn."
+     },
+     {
+      "en": "Oil acts as a lubricant.",
+      "vi": "Dầu có tác dụng bôi trơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "lubricants"
+   }
+  ]
+ },
+ "luck": {
+  "ipa": {
+   "uk": "/lʌk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "may mắn",
+    "examples": [
+     {
+      "en": "Good luck!",
+      "vi": "Chúc may mắn!"
+     },
+     {
+      "en": "We ran out of luck.",
+      "vi": "Chúng tôi hết may mắn rồi."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Luck kh?ng ??m ???c. D?ng good luck ?? ch?c ai may m?n."
+  ]
+ },
+ "lunar": {
+  "ipa": {
+   "uk": "/ˈluːnə/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thuộc mặt trăng",
+    "examples": [
+     {
+      "en": "We follow the lunar calendar.",
+      "vi": "Chúng tôi dùng âm lịch."
+     },
+     {
+      "en": "They watched a lunar eclipse.",
+      "vi": "Họ xem nguyệt thực."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "moon",
+   "sun",
+   "new moon",
+   "solar"
+  ]
+ },
+ "lunchtime": {
+  "ipa": {
+   "uk": "/ˈlʌntʃtaɪm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giờ ăn trưa",
+    "examples": [
+     {
+      "en": "See you at lunchtime.",
+      "vi": "Hẹn gặp lúc ăn trưa."
+     },
+     {
+      "en": "It's almost lunchtime.",
+      "vi": "Sắp đến giờ ăn trưa rồi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "meal",
+   "lunch"
+  ]
  }
 }

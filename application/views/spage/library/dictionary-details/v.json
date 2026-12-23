@@ -8798,5 +8798,878 @@
    "take blood pressure",
    "temperature"
   ]
+ },
+ "vertical": {
+  "ipa": {
+   "uk": "/ˈvɜːtɪkl/",
+   "us": "/ˈvɜːrtɪkl/"
+  },
+  "syllables": "ver·ti·cal",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: VER-ti-kl; /ɜː/ như “ơ” dài.",
+   "“v” rung môi dưới chạm răng trên, khác “w”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thẳng đứng, dọc",
+    "definition": "Vuông góc với mặt đất, theo chiều từ trên xuống dưới.",
+    "examples": [
+     {
+      "en": "Draw a vertical line down the middle.",
+      "vi": "Kẻ một đường thẳng đứng ở giữa."
+     },
+     {
+      "en": "The climbers went up a vertical wall.",
+      "vi": "Những người leo núi leo lên một vách đá dựng đứng."
+     },
+     {
+      "en": "Hold your phone vertical for this video.",
+      "vi": "Cầm điện thoại dọc khi quay video này."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đường thẳng đứng, phương thẳng đứng",
+    "definition": "(the vertical) phương thẳng đứng.",
+    "examples": [
+     {
+      "en": "The tower leans a few degrees from the vertical.",
+      "vi": "Ngọn tháp nghiêng vài độ so với phương thẳng đứng."
+     },
+     {
+      "en": "Measure the angle from the vertical.",
+      "vi": "Đo góc so với phương thẳng đứng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "vertically"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "vertical line",
+    "vi": "đường thẳng đứng"
+   },
+   {
+    "en": "vertical stripes",
+    "vi": "sọc dọc"
+   },
+   {
+    "en": "vertical axis",
+    "vi": "trục tung"
+   },
+   {
+    "en": "vertical video",
+    "vi": "video dọc"
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa “horizontal” (nằm ngang).",
+   "Màn hình điện thoại dọc thường gọi là “portrait”, ngang là “landscape”."
+  ],
+  "synonyms": [
+   "upright"
+  ],
+  "antonyms": [
+   "horizontal"
+  ],
+  "related": [
+   "horizontal",
+   "diagonal",
+   "parallel",
+   "straight"
+  ]
+ },
+ "vaccination": {
+  "ipa": {
+   "uk": "/ˌvæksɪˈneɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự tiêm chủng",
+    "examples": [
+     {
+      "en": "She booked a vaccination appointment.",
+      "vi": "Cô đặt lịch tiêm chủng."
+     },
+     {
+      "en": "Bring your vaccination record.",
+      "vi": "Mang sổ tiêm chủng theo."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "care",
+   "hospital"
+  ]
+ },
+ "vacuum": {
+  "ipa": {
+   "uk": "/ˈvækjuːm/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "hút bụi",
+    "examples": [
+     {
+      "en": "I'll vacuum the carpet.",
+      "vi": "Tôi sẽ hút bụi thảm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chân không",
+    "examples": [
+     {
+      "en": "Sound cannot travel through a vacuum.",
+      "vi": "Âm thanh không truyền được trong chân không."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "vacuums"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "vacuumed"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "vacuumed"
+   },
+   {
+    "label": "V-ing",
+    "form": "vacuuming"
+   }
+  ],
+  "related": [
+   "clean",
+   "dust"
+  ]
+ },
+ "valedictorian": {
+  "ipa": {
+   "uk": "/ˌvælɪdɪkˈtɔːriən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thủ khoa",
+    "examples": [
+     {
+      "en": "She was our valedictorian.",
+      "vi": "Cô là thủ khoa của khóa chúng tôi."
+     },
+     {
+      "en": "The valedictorian gave a speech.",
+      "vi": "Thủ khoa phát biểu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "valedictorians"
+   }
+  ],
+  "usage_notes": [
+   "Trong nhiều trường ở Mỹ, valedictorian là học sinh hoặc sinh viên được chọn phát biểu chia tay khóa học, thường nhờ thành tích cao."
+  ],
+  "related": [
+   "degree",
+   "graduate"
+  ]
+ },
+ "vein": {
+  "ipa": {
+   "uk": "/veɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tĩnh mạch, gân xanh",
+    "examples": [
+     {
+      "en": "A vein stood out.",
+      "vi": "Một đường gân xanh nổi rõ."
+     },
+     {
+      "en": "The nurse found a vein.",
+      "vi": "Y tá tìm thấy một tĩnh mạch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "veins"
+   }
+  ],
+  "related": [
+   "body",
+   "blood"
+  ]
+ },
+ "vendor": {
+  "ipa": {
+   "uk": "/ˈvendə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà cung cấp",
+    "examples": [
+     {
+      "en": "Contact the vendor.",
+      "vi": "Liên hệ nhà cung cấp."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người bán hàng",
+    "examples": [
+     {
+      "en": "A street vendor sold fruit.",
+      "vi": "Một người bán hàng rong bán trái cây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vendors"
+   }
+  ],
+  "related": [
+   "supplier",
+   "product"
+  ]
+ },
+ "venn-diagram": {
+  "ipa": {
+   "uk": "/ˌven ˈdaɪəɡræm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "biểu đồ Venn",
+    "examples": [
+     {
+      "en": "Draw a Venn diagram.",
+      "vi": "Vẽ biểu đồ Venn."
+     },
+     {
+      "en": "Compare them using a Venn diagram.",
+      "vi": "Dùng biểu đồ Venn để so sánh chúng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Venn diagrams"
+   }
+  ],
+  "related": [
+   "diagram",
+   "graph",
+   "x-axis",
+   "y-axis"
+  ]
+ },
+ "veranda": {
+  "ipa": {
+   "uk": "/vəˈrændə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hiên nhà",
+    "examples": [
+     {
+      "en": "We sat on the veranda.",
+      "vi": "Chúng tôi ngồi ngoài hiên nhà."
+     },
+     {
+      "en": "Sweep the veranda.",
+      "vi": "Quét hiên nhà đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "verandas"
+   }
+  ]
+ },
+ "version": {
+  "ipa": {
+   "uk": "/ˈvɜːʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phiên bản",
+    "examples": [
+     {
+      "en": "Install the latest version.",
+      "vi": "Cài phiên bản mới nhất."
+     },
+     {
+      "en": "I prefer the old version.",
+      "vi": "Tôi thích phiên bản cũ hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "versions"
+   }
+  ],
+  "related": [
+   "house",
+   "window"
+  ]
+ },
+ "vessel": {
+  "ipa": {
+   "uk": "/ˈvesl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tàu thủy",
+    "examples": [
+     {
+      "en": "The vessel left port.",
+      "vi": "Tàu rời cảng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mạch máu",
+    "examples": [
+     {
+      "en": "Blood flows through this vessel.",
+      "vi": "Máu chảy qua mạch này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vessels"
+   }
+  ]
+ },
+ "vest": {
+  "ipa": {
+   "uk": "/vest/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áo ba lỗ (Anh)",
+    "examples": [
+     {
+      "en": "He wore a vest under his shirt.",
+      "vi": "Anh mặc áo ba lỗ bên trong sơ mi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "áo gi-lê (Mỹ)",
+    "examples": [
+     {
+      "en": "His vest matched his suit.",
+      "vi": "Áo gi-lê của anh cùng tông với bộ com lê."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vests"
+   }
+  ],
+  "related": [
+   "suit",
+   "jacket"
+  ]
+ },
+ "veterinarian": {
+  "ipa": {
+   "uk": "/ˌvetərɪˈneəriən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bác sĩ thú y",
+    "examples": [
+     {
+      "en": "Call the veterinarian.",
+      "vi": "Gọi bác sĩ thú y đi."
+     },
+     {
+      "en": "She's a veterinarian.",
+      "vi": "Cô là bác sĩ thú y."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "veterinarians"
+   }
+  ],
+  "related": [
+   "animal",
+   "pet"
+  ]
+ },
+ "vice": {
+  "ipa": {
+   "uk": "/vaɪs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ê tô (bàn kẹp)",
+    "examples": [
+     {
+      "en": "Clamp it in the vice.",
+      "vi": "Kẹp nó vào ê tô đi."
+     },
+     {
+      "en": "Tighten the vice.",
+      "vi": "Siết chặt ê tô."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vices"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh-Mỹ thường viết vise khi nói đến dụng cụ kẹp."
+  ]
+ },
+ "vietnamese-teachers-day": {
+  "ipa": {
+   "uk": "/ˌviːetnəmiːz ˈtiːtʃəz deɪ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ngày Nhà giáo Việt Nam (20/11)",
+    "examples": [
+     {
+      "en": "We celebrate Vietnamese Teachers' Day in November.",
+      "vi": "Chúng tôi kỷ niệm Ngày Nhà giáo Việt Nam vào tháng Mười Một."
+     },
+     {
+      "en": "Happy Vietnamese Teachers' Day!",
+      "vi": "Chúc mừng Ngày Nhà giáo Việt Nam!"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "Vietnam",
+   "history"
+  ]
+ },
+ "viewer": {
+  "ipa": {
+   "uk": "/ˈvjuːə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người xem",
+    "examples": [
+     {
+      "en": "A viewer called in.",
+      "vi": "Một khán giả gọi đến."
+     },
+     {
+      "en": "Each viewer can vote.",
+      "vi": "Mỗi người xem đều có thể bình chọn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "viewers"
+   }
+  ],
+  "related": [
+   "television",
+   "screen",
+   "TV",
+   "TV stand"
+  ]
+ },
+ "views": {
+  "ipa": {
+   "uk": "/vjuːz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lượt xem",
+    "examples": [
+     {
+      "en": "It got a thousand views.",
+      "vi": "Nó đạt một nghìn lượt xem."
+     },
+     {
+      "en": "Our views doubled.",
+      "vi": "Lượt xem của chúng tôi tăng gấp đôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "view"
+   }
+  ],
+  "related": [
+   "video",
+   "channel",
+   "account",
+   "user"
+  ]
+ },
+ "violinist": {
+  "ipa": {
+   "uk": "/ˌvaɪəˈlɪnɪst/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghệ sĩ vĩ cầm",
+    "examples": [
+     {
+      "en": "The violinist bowed.",
+      "vi": "Nghệ sĩ vĩ cầm cúi chào."
+     },
+     {
+      "en": "She's a talented violinist.",
+      "vi": "Cô là nghệ sĩ vĩ cầm tài năng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "violinists"
+   }
+  ],
+  "related": [
+   "music",
+   "song"
+  ]
+ },
+ "viral": {
+  "ipa": {
+   "uk": "/ˈvaɪrəl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "lan truyền nhanh",
+    "examples": [
+     {
+      "en": "The clip went viral.",
+      "vi": "Đoạn phim lan truyền nhanh chóng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "do vi-rút gây ra",
+    "examples": [
+     {
+      "en": "It's a viral infection.",
+      "vi": "Đó là bệnh nhiễm vi-rút."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "video",
+   "channel"
+  ]
+ },
+ "virtual-reality": {
+  "ipa": {
+   "uk": "/ˌvɜːtʃuəl riˈæləti/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thực tế ảo",
+    "examples": [
+     {
+      "en": "We tried virtual reality.",
+      "vi": "Chúng tôi trải nghiệm thực tế ảo."
+     },
+     {
+      "en": "He designs virtual reality games.",
+      "vi": "Anh thiết kế trò chơi thực tế ảo."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Th??ng vi?t t?t l? VR, ch? m?i tr??ng m? ph?ng m? ng??i d?ng c? th? tr?i nghi?m nh? ?ang ? b?n trong."
+  ]
+ },
+ "vlogger": {
+  "ipa": {
+   "uk": "/ˈvlɒɡə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người làm vlog",
+    "examples": [
+     {
+      "en": "She's a travel vlogger.",
+      "vi": "Cô làm vlog du lịch."
+     },
+     {
+      "en": "The vlogger filmed our village.",
+      "vi": "Người làm vlog quay cảnh làng tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "vloggers"
+   }
+  ],
+  "related": [
+   "video",
+   "channel"
+  ]
+ },
+ "vnd": {
+  "ipa": {
+   "uk": "/ˌviː en ˈdiː/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "đồng Việt Nam",
+    "examples": [
+     {
+      "en": "Pay in VND.",
+      "vi": "Thanh toán bằng đồng Việt Nam."
+     },
+     {
+      "en": "Tickets cost 50,000 VND.",
+      "vi": "Vé giá 50.000 đồng."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "VND l? m? ti?n t? c?a ??ng Vi?t Nam. Khi ??c gi?, c? th? d?ng dong sau s? ti?n."
+  ]
+ },
+ "voice-assistant": {
+  "ipa": {
+   "uk": "/ˈvɔɪs əˌsɪstənt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trợ lý giọng nói",
+    "examples": [
+     {
+      "en": "Ask your voice assistant.",
+      "vi": "Hỏi trợ lý giọng nói đi."
+     },
+     {
+      "en": "The voice assistant answered.",
+      "vi": "Trợ lý giọng nói đã trả lời."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "voice assistants"
+   }
+  ],
+  "related": [
+   "phone",
+   "device",
+   "mobile phone",
+   "smartphone",
+   "wifi",
+   "AI"
+  ]
+ },
+ "volt": {
+  "ipa": {
+   "uk": "/vəʊlt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vôn (đơn vị điện áp)",
+    "examples": [
+     {
+      "en": "The voltage dropped by one volt.",
+      "vi": "Điện áp giảm một vôn."
+     },
+     {
+      "en": "Use a nine-volt battery.",
+      "vi": "Dùng pin chín vôn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "volts"
+   }
+  ],
+  "related": [
+   "electricity",
+   "voltage",
+   "ohm",
+   "resistance"
+  ]
+ },
+ "volunteering": {
+  "ipa": {
+   "uk": "/ˌvɒlənˈtɪərɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "làm tình nguyện",
+    "examples": [
+     {
+      "en": "I enjoy volunteering.",
+      "vi": "Tôi thích làm tình nguyện."
+     },
+     {
+      "en": "Volunteering brings people together.",
+      "vi": "Hoạt động tình nguyện gắn kết mọi người."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "D?ng do some volunteering ho?c volunteer khi n?i ??n vi?c tham gia ho?t ??ng t?nh nguy?n."
+  ]
+ },
+ "vomit": {
+  "ipa": {
+   "uk": "/ˈvɒmɪt/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nôn, ói",
+    "examples": [
+     {
+      "en": "I felt like I might vomit.",
+      "vi": "Tôi thấy buồn nôn."
+     },
+     {
+      "en": "Did he vomit?",
+      "vi": "Anh ấy có nôn không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "vomits"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "vomited"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "vomited"
+   },
+   {
+    "label": "V-ing",
+    "form": "vomiting"
+   }
+  ]
+ },
+ "vs": {
+  "ipa": {
+   "uk": "/ˈvɜːsəs/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "đấu với, so với (versus)",
+    "examples": [
+     {
+      "en": "It's Vietnam vs Japan.",
+      "vi": "Đó là trận Việt Nam gặp Nhật Bản."
+     },
+     {
+      "en": "We compared renting vs buying.",
+      "vi": "Chúng tôi so sánh việc thuê với việc mua."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Vs l? d?ng vi?t t?t c?a versus, th??ng g?p trong l?ch thi ??u ho?c ti?u ?? so s?nh."
+  ]
  }
 }

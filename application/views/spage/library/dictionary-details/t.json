@@ -39861,21 +39861,18 @@
   ],
   "collocations": [
    {
-    "en": "high blood pressure",
-    "vi": "huyết áp cao",
-    "example": "My grandfather has high blood pressure."
+    "en": "take sb's blood pressure",
+    "vi": "đo huyết áp cho ai",
+    "example": "The nurse took my blood pressure."
    },
    {
-    "en": "low blood pressure",
-    "vi": "huyết áp thấp"
+    "en": "check sb's blood pressure",
+    "vi": "kiểm tra huyết áp cho ai"
    },
    {
-    "en": "check blood pressure",
-    "vi": "kiểm tra huyết áp"
-   },
-   {
-    "en": "blood pressure monitor",
-    "vi": "máy đo huyết áp"
+    "en": "have your blood pressure taken",
+    "vi": "được đo huyết áp",
+    "example": "I had my blood pressure taken at the pharmacy."
    }
   ],
   "usage_notes": [
@@ -39884,9 +39881,10 @@
   ],
   "related": [
    "blood pressure",
+   "high blood pressure",
+   "blood pressure monitor",
    "check the pulse",
-   "vital signs",
-   "nurse"
+   "vital signs"
   ]
  },
  "test-results": {
@@ -39948,6 +39946,2663 @@
    "diagnosis",
    "medical record",
    "doctor"
+  ]
+ },
+ "t-rex": {
+  "ipa": {
+   "uk": "/ˌtiː ˈreks/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khủng long bạo chúa (T. rex)",
+    "examples": [
+     {
+      "en": "I drew a T. rex.",
+      "vi": "Tôi vẽ một con khủng long bạo chúa."
+     },
+     {
+      "en": "The museum displays a T. rex skeleton.",
+      "vi": "Bảo tàng trưng bày bộ xương khủng long bạo chúa."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "dinosaur",
+   "fossil"
+  ]
+ },
+ "tab": {
+  "ipa": {
+   "uk": "/tæb/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thẻ (tab)",
+    "examples": [
+     {
+      "en": "Open a new tab.",
+      "vi": "Mở thẻ mới."
+     },
+     {
+      "en": "Close this tab.",
+      "vi": "Đóng thẻ này lại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tabs"
+   }
+  ],
+  "related": [
+   "browser",
+   "window"
+  ]
+ },
+ "tabby": {
+  "ipa": {
+   "uk": "/ˈtæbi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mèo mướp",
+    "examples": [
+     {
+      "en": "Our tabby is asleep.",
+      "vi": "Con mèo mướp nhà tôi đang ngủ."
+     },
+     {
+      "en": "We adopted a tabby.",
+      "vi": "Chúng tôi nhận nuôi một con mèo mướp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tabbies"
+   }
+  ],
+  "related": [
+   "pet",
+   "animal"
+  ]
+ },
+ "tablespoon": {
+  "ipa": {
+   "uk": "/ˈteɪblspuːn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thìa canh, muỗng canh",
+    "examples": [
+     {
+      "en": "Add a tablespoon of oil.",
+      "vi": "Thêm một thìa canh dầu."
+     },
+     {
+      "en": "Use a tablespoon to measure it.",
+      "vi": "Dùng thìa canh để đong."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tablespoons"
+   }
+  ],
+  "related": [
+   "spoon",
+   "kitchen"
+  ]
+ },
+ "tagalog": {
+  "ipa": {
+   "uk": "/təˈɡɑːlɒɡ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiếng Tagalog (Philippines)",
+    "examples": [
+     {
+      "en": "They speak Tagalog.",
+      "vi": "Họ nói tiếng Tagalog."
+     },
+     {
+      "en": "I understand some Tagalog.",
+      "vi": "Tôi hiểu một chút tiếng Tagalog."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "language",
+   "speak",
+   "Khmer",
+   "Latin",
+   "Malay",
+   "mother tongue"
+  ]
+ },
+ "taiwan": {
+  "ipa": {
+   "uk": "/ˌtaɪˈwɑːn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Đài Loan",
+    "examples": [
+     {
+      "en": "She lives in Taiwan.",
+      "vi": "Cô sống ở Đài Loan."
+     },
+     {
+      "en": "We flew to Taiwan.",
+      "vi": "Chúng tôi bay đến Đài Loan."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "Asia",
+   "country"
+  ]
+ },
+ "taiwanese": {
+  "ipa": {
+   "uk": "/ˌtaɪwəˈniːz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuộc Đài Loan, là người Đài Loan",
+    "examples": [
+     {
+      "en": "He's Taiwanese.",
+      "vi": "Anh là người Đài Loan."
+     },
+     {
+      "en": "I love Taiwanese food.",
+      "vi": "Tôi thích món Đài Loan."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "nationality",
+   "country",
+   "Asia"
+  ]
+ },
+ "take-a-bath": {
+  "ipa": {
+   "uk": "/ˌteɪk ə ˈbɑːθ/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "tắm bồn",
+    "examples": [
+     {
+      "en": "I'll take a bath.",
+      "vi": "Tôi sẽ tắm bồn."
+     },
+     {
+      "en": "Do you take a bath before bed?",
+      "vi": "Bạn có tắm bồn trước khi ngủ không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "takes a bath"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "took a bath"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "taken a bath"
+   },
+   {
+    "label": "V-ing",
+    "form": "taking a bath"
+   }
+  ],
+  "related": [
+   "bathroom",
+   "water"
+  ]
+ },
+ "take-a-nap": {
+  "ipa": {
+   "uk": "/ˌteɪk ə ˈnæp/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "chợp mắt, ngủ trưa",
+    "examples": [
+     {
+      "en": "Let's take a nap.",
+      "vi": "Mình chợp mắt chút nhé."
+     },
+     {
+      "en": "I take a nap after lunch.",
+      "vi": "Tôi ngủ trưa sau bữa ăn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "takes a nap"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "took a nap"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "taken a nap"
+   },
+   {
+    "label": "V-ing",
+    "form": "taking a nap"
+   }
+  ],
+  "related": [
+   "sleep",
+   "bed"
+  ]
+ },
+ "take-an-exam": {
+  "ipa": {
+   "uk": "/ˌteɪk ən ɪɡˈzæm/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "dự thi",
+    "examples": [
+     {
+      "en": "I'll take an exam tomorrow.",
+      "vi": "Mai tôi đi thi."
+     },
+     {
+      "en": "Where can I take an exam?",
+      "vi": "Tôi có thể dự thi ở đâu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "takes an exam"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "took an exam"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "taken an exam"
+   },
+   {
+    "label": "V-ing",
+    "form": "taking an exam"
+   }
+  ],
+  "related": [
+   "exam",
+   "student",
+   "midterm",
+   "SAT",
+   "semester",
+   "TOEFL"
+  ]
+ },
+ "take-away": {
+  "ipa": {
+   "uk": "/ˌteɪk əˈweɪ/"
+  },
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "trừ đi",
+    "examples": [
+     {
+      "en": "Take away two from five.",
+      "vi": "Lấy năm trừ hai."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "mang đi, dọn đi",
+    "examples": [
+     {
+      "en": "Please take away these plates.",
+      "vi": "Dọn mấy chiếc đĩa này đi giúp tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "takes away"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "took away"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "taken away"
+   },
+   {
+    "label": "V-ing",
+    "form": "taking away"
+   }
+  ],
+  "usage_notes": [
+   "Trong phép trừ, take away two from five có nghĩa là lấy 5 trừ 2."
+  ]
+ },
+ "tale": {
+  "ipa": {
+   "uk": "/teɪl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "truyện kể",
+    "examples": [
+     {
+      "en": "Tell us a fairy tale.",
+      "vi": "Kể chúng tôi nghe truyện cổ tích đi."
+     },
+     {
+      "en": "It's an old tale.",
+      "vi": "Đó là một truyện xưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tales"
+   }
+  ],
+  "related": [
+   "fairy tale",
+   "character"
+  ]
+ },
+ "tale-of-kieu": {
+  "ipa": {
+   "uk": "/ˌteɪl əv ˈkjuː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Truyện Kiều",
+    "examples": [
+     {
+      "en": "We read The Tale of Kieu.",
+      "vi": "Chúng tôi đọc Truyện Kiều."
+     },
+     {
+      "en": "She translated The Tale of Kieu.",
+      "vi": "Bà dịch Truyện Kiều."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "poem",
+   "literature",
+   "poet",
+   "poetry",
+   "writing"
+  ]
+ },
+ "talent": {
+  "ipa": {
+   "uk": "/ˈtælənt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhân tài",
+    "examples": [
+     {
+      "en": "We seek new talent.",
+      "vi": "Chúng tôi tìm kiếm nhân tài mới."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tài năng, năng khiếu",
+    "examples": [
+     {
+      "en": "She has a talent for music.",
+      "vi": "Cô có năng khiếu âm nhạc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "talents"
+   }
+  ]
+ },
+ "tangent": {
+  "ipa": {
+   "uk": "/ˈtændʒənt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiếp tuyến",
+    "examples": [
+     {
+      "en": "Draw a tangent to the circle.",
+      "vi": "Vẽ tiếp tuyến của đường tròn."
+     },
+     {
+      "en": "Find the point where the tangent touches the circle.",
+      "vi": "Tìm tiếp điểm của tiếp tuyến với đường tròn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tangents"
+   }
+  ],
+  "related": [
+   "geometry",
+   "shape",
+   "parallel lines",
+   "prism",
+   "regular polygon",
+   "scalene triangle"
+  ]
+ },
+ "tape": {
+  "ipa": {
+   "uk": "/teɪp/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "băng dính",
+    "examples": [
+     {
+      "en": "Use sticky tape.",
+      "vi": "Dùng băng dính đi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "băng ghi âm",
+    "examples": [
+     {
+      "en": "Play the tape again.",
+      "vi": "Phát lại cuộn băng đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tapes"
+   }
+  ]
+ },
+ "target-audience": {
+  "ipa": {
+   "uk": "/ˌtɑːɡɪt ˈɔːdiəns/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đối tượng mục tiêu",
+    "examples": [
+     {
+      "en": "Who's your target audience?",
+      "vi": "Đối tượng mục tiêu của bạn là ai?"
+     },
+     {
+      "en": "We reached our target audience.",
+      "vi": "Chúng tôi tiếp cận được đối tượng mục tiêu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "target audiences"
+   }
+  ],
+  "related": [
+   "marketing",
+   "customer",
+   "marketing manager",
+   "marketing plan",
+   "persona",
+   "sales promotion"
+  ]
+ },
+ "target-market": {
+  "ipa": {
+   "uk": "/ˌtɑːɡɪt ˈmɑːkɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thị trường mục tiêu",
+    "examples": [
+     {
+      "en": "Identify your target market.",
+      "vi": "Xác định thị trường mục tiêu của bạn."
+     },
+     {
+      "en": "Japan is our target market.",
+      "vi": "Nhật Bản là thị trường mục tiêu của chúng tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "target markets"
+   }
+  ],
+  "related": [
+   "marketing",
+   "customer",
+   "marketing manager",
+   "marketing plan",
+   "persona",
+   "sales promotion"
+  ]
+ },
+ "tasty": {
+  "ipa": {
+   "uk": "/ˈteɪsti/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ngon",
+    "examples": [
+     {
+      "en": "This soup is tasty.",
+      "vi": "Canh này ngon."
+     },
+     {
+      "en": "What a tasty snack!",
+      "vi": "Món ăn vặt ngon quá!"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "taste",
+   "food"
+  ]
+ },
+ "tattoo": {
+  "ipa": {
+   "uk": "/tæˈtuː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình xăm",
+    "examples": [
+     {
+      "en": "He got a tattoo.",
+      "vi": "Anh đi xăm hình."
+     },
+     {
+      "en": "I like your tattoo.",
+      "vi": "Tôi thích hình xăm của bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tattoos"
+   }
+  ]
+ },
+ "tax-authority": {
+  "ipa": {
+   "uk": "/ˈtæks ɔːˌθɒrəti/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cơ quan thuế",
+    "examples": [
+     {
+      "en": "Contact the tax authority.",
+      "vi": "Liên hệ với cơ quan thuế."
+     },
+     {
+      "en": "The tax authority sent a notice.",
+      "vi": "Cơ quan thuế gửi thông báo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tax authorities"
+   }
+  ],
+  "related": [
+   "tax",
+   "income",
+   "pay tax",
+   "property tax",
+   "tax credit",
+   "tax-free"
+  ]
+ },
+ "tax-credit": {
+  "ipa": {
+   "uk": "/ˈtæks ˌkredɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khoản tín dụng thuế",
+    "examples": [
+     {
+      "en": "They claimed a tax credit.",
+      "vi": "Họ đề nghị hưởng khoản tín dụng thuế."
+     },
+     {
+      "en": "The tax credit reduced their bill.",
+      "vi": "Khoản tín dụng thuế làm giảm số tiền họ phải đóng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tax credits"
+   }
+  ],
+  "related": [
+   "tax",
+   "income",
+   "pay tax",
+   "property tax",
+   "tax authority",
+   "tax-free"
+  ]
+ },
+ "tax-free": {
+  "ipa": {
+   "uk": "/ˌtæks ˈfriː/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "miễn thuế",
+    "examples": [
+     {
+      "en": "Is it tax-free?",
+      "vi": "Món này được miễn thuế không?"
+     },
+     {
+      "en": "They offer tax-free shopping.",
+      "vi": "Họ có dịch vụ mua sắm miễn thuế."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "tax",
+   "income",
+   "pay tax",
+   "property tax",
+   "tax authority",
+   "tax credit"
+  ]
+ },
+ "tax-year": {
+  "ipa": {
+   "uk": "/ˈtæks jɪə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "năm tính thuế",
+    "examples": [
+     {
+      "en": "The tax year ends soon.",
+      "vi": "Năm tính thuế sắp kết thúc."
+     },
+     {
+      "en": "Check the tax year.",
+      "vi": "Kiểm tra năm tính thuế đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tax years"
+   }
+  ],
+  "related": [
+   "tax",
+   "income",
+   "pay tax",
+   "property tax",
+   "tax authority",
+   "tax credit"
+  ]
+ },
+ "taxation": {
+  "ipa": {
+   "uk": "/tækˈseɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự đánh thuế",
+    "examples": [
+     {
+      "en": "We studied taxation.",
+      "vi": "Chúng tôi học về thuế."
+     },
+     {
+      "en": "They discussed income taxation.",
+      "vi": "Họ bàn về việc đánh thuế thu nhập."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "tax",
+   "income",
+   "pay tax",
+   "property tax",
+   "tax authority",
+   "tax credit"
+  ]
+ },
+ "tba": {
+  "ipa": {
+   "uk": "/ˌtiː biː ˈeɪ/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "sẽ thông báo sau (to be announced)",
+    "examples": [
+     {
+      "en": "The venue is still TBA.",
+      "vi": "Địa điểm sẽ được thông báo sau."
+     },
+     {
+      "en": "The schedule says “TBA”",
+      "vi": "Lịch ghi “Sẽ thông báo sau”"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "TBA th??ng xu?t hi?n ? ph?n th?i gian ho?c ??a ?i?m tr?n l?ch khi th?ng tin s? ???c c?ng b? sau."
+  ]
+ },
+ "teaching": {
+  "ipa": {
+   "uk": "/ˈtiːtʃɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "việc giảng dạy",
+    "examples": [
+     {
+      "en": "I enjoy teaching.",
+      "vi": "Tôi thích dạy học."
+     },
+     {
+      "en": "She chose teaching as a career.",
+      "vi": "Cô chọn nghề giáo."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "teacher",
+   "student"
+  ]
+ },
+ "teal": {
+  "ipa": {
+   "uk": "/tiːl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu xanh mòng két",
+    "examples": [
+     {
+      "en": "The walls are teal.",
+      "vi": "Tường có màu xanh mòng két."
+     },
+     {
+      "en": "He chose a teal tie.",
+      "vi": "Anh chọn cà vạt màu xanh mòng két."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "shade",
+   "ivory",
+   "khaki",
+   "light pink",
+   "lime green"
+  ]
+ },
+ "teenage": {
+  "ipa": {
+   "uk": "/ˈtiːneɪdʒ/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tuổi thiếu niên",
+    "examples": [
+     {
+      "en": "She has a teenage son.",
+      "vi": "Cô có con trai đang tuổi thiếu niên."
+     },
+     {
+      "en": "I remember my teenage years.",
+      "vi": "Tôi nhớ những năm tháng tuổi teen."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "D?ng teenage tr??c danh t?, ch?ng h?n teenage children. Danh t? ch? ng??i ? ?? tu?i 13 ??n 19 l? teenager."
+  ]
+ },
+ "teeth": {
+  "ipa": {
+   "uk": "/tiːθ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "răng (số nhiều của tooth)",
+    "examples": [
+     {
+      "en": "Brush your teeth.",
+      "vi": "Đánh răng đi."
+     },
+     {
+      "en": "She has white teeth.",
+      "vi": "Cô có hàm răng trắng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "tooth"
+   }
+  ],
+  "usage_notes": [
+   "Teeth là dạng số nhiều của tooth. Dùng brush your teeth khi nói đánh răng."
+  ]
+ },
+ "temporary": {
+  "ipa": {
+   "uk": "/ˈtemprəri/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tạm thời",
+    "examples": [
+     {
+      "en": "This is temporary.",
+      "vi": "Việc này chỉ là tạm thời."
+     },
+     {
+      "en": "I found a temporary job.",
+      "vi": "Tôi tìm được việc tạm thời."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "job",
+   "contract"
+  ]
+ },
+ "terrified": {
+  "ipa": {
+   "uk": "/ˈterɪfaɪd/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "khiếp sợ",
+    "examples": [
+     {
+      "en": "I'm terrified of heights.",
+      "vi": "Tôi rất sợ độ cao."
+     },
+     {
+      "en": "She looked terrified.",
+      "vi": "Cô trông rất hoảng sợ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fear",
+   "scared"
+  ]
+ },
+ "terrifying": {
+  "ipa": {
+   "uk": "/ˈterɪfaɪɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đáng sợ, kinh hoàng",
+    "examples": [
+     {
+      "en": "The noise was terrifying.",
+      "vi": "Tiếng động thật đáng sợ."
+     },
+     {
+      "en": "It was a terrifying experience.",
+      "vi": "Đó là trải nghiệm kinh hoàng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fear",
+   "scared"
+  ]
+ },
+ "testing": {
+  "ipa": {
+   "uk": "/ˈtestɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kiểm thử",
+    "examples": [
+     {
+      "en": "We finished testing.",
+      "vi": "Chúng tôi đã kiểm thử xong."
+     },
+     {
+      "en": "Software testing takes time.",
+      "vi": "Kiểm thử phần mềm cần thời gian."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "research",
+   "development"
+  ]
+ },
+ "thank-you-card": {
+  "ipa": {
+   "uk": "/ˈθæŋk juː kɑːd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thiệp cảm ơn",
+    "examples": [
+     {
+      "en": "Send a thank-you card.",
+      "vi": "Gửi thiệp cảm ơn nhé."
+     },
+     {
+      "en": "I wrote a thank-you card.",
+      "vi": "Tôi viết một tấm thiệp cảm ơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "thank-you cards"
+   }
+  ],
+  "related": [
+   "celebration",
+   "card"
+  ]
+ },
+ "thank-you-for-everything": {
+  "ipa": {
+   "uk": "/ˌθæŋk juː fər ˈevriθɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "cảm ơn vì tất cả",
+    "examples": [
+     {
+      "en": "Thank you for everything, Mum.",
+      "vi": "Con cảm ơn mẹ vì tất cả."
+     },
+     {
+      "en": "I just wanted to say thank you for everything.",
+      "vi": "Tôi chỉ muốn nói cảm ơn vì tất cả."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "D?ng khi mu?n c?m ?n ai v? nhi?u vi?c h? ?? l?m cho m?nh."
+  ]
+ },
+ "thank-you-very-much": {
+  "ipa": {
+   "uk": "/ˌθæŋk juː ˌveri ˈmʌtʃ/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "cảm ơn rất nhiều",
+    "examples": [
+     {
+      "en": "Thank you very much for coming.",
+      "vi": "Rất cảm ơn bạn đã đến."
+     },
+     {
+      "en": "Thank you very much, sir.",
+      "vi": "Cảm ơn ông rất nhiều."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "thanks",
+   "greeting"
+  ]
+ },
+ "thankful": {
+  "ipa": {
+   "uk": "/ˈθæŋkfl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "biết ơn",
+    "examples": [
+     {
+      "en": "I'm thankful for your help.",
+      "vi": "Tôi biết ơn sự giúp đỡ của bạn."
+     },
+     {
+      "en": "We're thankful to be safe.",
+      "vi": "Chúng tôi mừng vì được an toàn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "happy",
+   "delight"
+  ]
+ },
+ "thanks": {
+  "ipa": {
+   "uk": "/θæŋks/"
+  },
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "cảm ơn (thân mật)",
+    "examples": [
+     {
+      "en": "Thanks for calling.",
+      "vi": "Cảm ơn bạn đã gọi."
+     },
+     {
+      "en": "No, thanks.",
+      "vi": "Thôi, cảm ơn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "greeting"
+  ]
+ },
+ "theft": {
+  "ipa": {
+   "uk": "/θeft/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tội trộm cắp",
+    "examples": [
+     {
+      "en": "Report the theft.",
+      "vi": "Trình báo vụ trộm đi."
+     },
+     {
+      "en": "He admitted the theft.",
+      "vi": "Anh ta nhận tội trộm cắp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "thefts"
+   }
+  ],
+  "related": [
+   "crime",
+   "police",
+   "kidnapping",
+   "murder",
+   "murderer",
+   "robber"
+  ]
+ },
+ "theory": {
+  "ipa": {
+   "uk": "/ˈθɪəri/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giả thuyết, cách lý giải",
+    "examples": [
+     {
+      "en": "Test your theory.",
+      "vi": "Kiểm chứng giả thuyết của bạn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lý thuyết",
+    "examples": [
+     {
+      "en": "It works in theory.",
+      "vi": "Về lý thuyết thì cách đó hiệu quả."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "theories"
+   }
+  ],
+  "related": [
+   "reason",
+   "thinking"
+  ]
+ },
+ "therapy": {
+  "ipa": {
+   "uk": "/ˈθerəpi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "liệu pháp",
+    "examples": [
+     {
+      "en": "She started therapy.",
+      "vi": "Cô bắt đầu trị liệu."
+     },
+     {
+      "en": "He studies music therapy.",
+      "vi": "Anh học liệu pháp âm nhạc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "therapies"
+   }
+  ],
+  "related": [
+   "hospital",
+   "patient",
+   "care"
+  ]
+ },
+ "thirtieth": {
+  "ipa": {
+   "uk": "/ˈθɜːtiəθ/"
+  },
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "thứ ba mươi",
+    "examples": [
+     {
+      "en": "It's my thirtieth birthday.",
+      "vi": "Hôm nay là sinh nhật thứ ba mươi của tôi."
+     },
+     {
+      "en": "We meet on the thirtieth.",
+      "vi": "Chúng tôi gặp nhau vào ngày ba mươi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "number",
+   "order",
+   "twelfth",
+   "twentieth",
+   "twenty-first"
+  ]
+ },
+ "this-morning": {
+  "ipa": {
+   "uk": "/ˌðɪs ˈmɔːnɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "sáng nay",
+    "examples": [
+     {
+      "en": "I called this morning.",
+      "vi": "Sáng nay tôi đã gọi."
+     },
+     {
+      "en": "Did it rain this morning?",
+      "vi": "Sáng nay trời có mưa không?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "time",
+   "today",
+   "sleep",
+   "bed"
+  ]
+ },
+ "three-times": {
+  "ipa": {
+   "uk": "/ˌθriː ˈtaɪmz/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "ba lần",
+    "examples": [
+     {
+      "en": "Read it three times.",
+      "vi": "Đọc ba lần đi."
+     },
+     {
+      "en": "I called three times.",
+      "vi": "Tôi đã gọi ba lần."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "time",
+   "frequency",
+   "often",
+   "once",
+   "twice",
+   "usually"
+  ]
+ },
+ "thrilled": {
+  "ipa": {
+   "uk": "/θrɪld/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "vô cùng phấn khích",
+    "examples": [
+     {
+      "en": "I'm thrilled to be here.",
+      "vi": "Tôi rất vui được có mặt ở đây."
+     },
+     {
+      "en": "They were thrilled with the result.",
+      "vi": "Họ vô cùng phấn khích trước kết quả."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "happy",
+   "delight"
+  ]
+ },
+ "tick": {
+  "ipa": {
+   "uk": "/tɪk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con ve",
+    "examples": [
+     {
+      "en": "I found a tick on my dog.",
+      "vi": "Tôi thấy một con ve trên mình chó."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dấu tích",
+    "examples": [
+     {
+      "en": "Put a tick here.",
+      "vi": "Đánh dấu tích ở đây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ticks"
+   }
+  ]
+ },
+ "tidy-up": {
+  "ipa": {
+   "uk": "/ˌtaɪdi ˈʌp/"
+  },
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "dọn dẹp gọn gàng",
+    "examples": [
+     {
+      "en": "Let's tidy up.",
+      "vi": "Cùng dọn dẹp nào."
+     },
+     {
+      "en": "Please tidy up your room.",
+      "vi": "Hãy dọn phòng cho gọn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "tidies up"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "tidied up"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "tidied up"
+   },
+   {
+    "label": "V-ing",
+    "form": "tidying up"
+   }
+  ],
+  "related": [
+   "clean",
+   "tidy"
+  ]
+ },
+ "tissue-box": {
+  "ipa": {
+   "uk": "/ˈtɪʃuː bɒks/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hộp khăn giấy",
+    "examples": [
+     {
+      "en": "Pass the tissue box.",
+      "vi": "Đưa tôi hộp khăn giấy."
+     },
+     {
+      "en": "The tissue box is empty.",
+      "vi": "Hộp khăn giấy hết giấy rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tissue boxes"
+   }
+  ],
+  "related": [
+   "room",
+   "table"
+  ]
+ },
+ "title": {
+  "ipa": {
+   "uk": "/ˈtaɪtl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiêu đề",
+    "examples": [
+     {
+      "en": "Choose a title.",
+      "vi": "Chọn một tiêu đề."
+     },
+     {
+      "en": "What's the book's title?",
+      "vi": "Tên cuốn sách là gì?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "titles"
+   }
+  ]
+ },
+ "toefl": {
+  "ipa": {
+   "uk": "/ˈtəʊfl/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "kỳ thi TOEFL",
+    "examples": [
+     {
+      "en": "I took the TOEFL.",
+      "vi": "Tôi đã thi TOEFL."
+     },
+     {
+      "en": "Check your TOEFL score.",
+      "vi": "Kiểm tra điểm TOEFL đi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "exam",
+   "student",
+   "midterm",
+   "SAT",
+   "semester",
+   "take an exam"
+  ]
+ },
+ "toeic": {
+  "ipa": {
+   "uk": "/ˈtəʊɪk/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "kỳ thi TOEIC",
+    "examples": [
+     {
+      "en": "She teaches TOEIC preparation courses.",
+      "vi": "Cô dạy các khóa luyện thi TOEIC."
+     },
+     {
+      "en": "My TOEIC score improved.",
+      "vi": "Điểm TOEIC của tôi tăng lên."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "exam",
+   "student",
+   "midterm",
+   "SAT",
+   "semester",
+   "take an exam"
+  ]
+ },
+ "toffee": {
+  "ipa": {
+   "uk": "/ˈtɒfi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kẹo bơ cứng",
+    "examples": [
+     {
+      "en": "Try some toffee.",
+      "vi": "Thử chút kẹo bơ cứng nhé."
+     },
+     {
+      "en": "This toffee is sticky.",
+      "vi": "Kẹo bơ cứng này dính răng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "dessert",
+   "sweet"
+  ]
+ },
+ "tolerance": {
+  "ipa": {
+   "uk": "/ˈtɒlərəns/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dung sai",
+    "examples": [
+     {
+      "en": "Check the tolerance.",
+      "vi": "Kiểm tra dung sai."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khả năng chịu đựng",
+    "examples": [
+     {
+      "en": "She has little tolerance for noise.",
+      "vi": "Cô chịu tiếng ồn rất kém."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trong k? thu?t, tolerance l? ?? sai l?ch cho ph?p so v?i gi? tr? quy ??nh."
+  ]
+ },
+ "toll": {
+  "ipa": {
+   "uk": "/təʊl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phí cầu đường",
+    "examples": [
+     {
+      "en": "Pay the toll.",
+      "vi": "Trả phí cầu đường đi."
+     },
+     {
+      "en": "How much is the toll?",
+      "vi": "Phí cầu đường bao nhiêu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tolls"
+   }
+  ]
+ },
+ "tooltip": {
+  "ipa": {
+   "uk": "/ˈtuːltɪp/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chú thích nổi",
+    "examples": [
+     {
+      "en": "Hover to see the tooltip.",
+      "vi": "Di chuột lên để xem chú thích nổi."
+     },
+     {
+      "en": "The tooltip disappeared.",
+      "vi": "Chú thích nổi biến mất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tooltips"
+   }
+  ],
+  "related": [
+   "design",
+   "interface",
+   "browser",
+   "window"
+  ]
+ },
+ "topology": {
+  "ipa": {
+   "uk": "/təˈpɒlədʒi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cấu trúc liên kết mạng",
+    "examples": [
+     {
+      "en": "Draw the network topology.",
+      "vi": "Vẽ sơ đồ cấu trúc mạng."
+     },
+     {
+      "en": "We use a star topology.",
+      "vi": "Chúng tôi dùng cấu trúc mạng hình sao."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "topologies"
+   }
+  ],
+  "related": [
+   "network",
+   "connection",
+   "node",
+   "WAN"
+  ]
+ },
+ "tote-bag": {
+  "ipa": {
+   "uk": "/ˈtəʊt bæɡ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "túi tote",
+    "examples": [
+     {
+      "en": "Bring a tote bag.",
+      "vi": "Mang theo túi tote nhé."
+     },
+     {
+      "en": "I made a canvas tote bag.",
+      "vi": "Tôi may một chiếc túi tote bằng vải bố."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tote bags"
+   }
+  ],
+  "related": [
+   "bag",
+   "storage"
+  ]
+ },
+ "towel-rail": {
+  "ipa": {
+   "uk": "/ˈtaʊəl reɪl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giá treo khăn",
+    "examples": [
+     {
+      "en": "Hang it on the towel rail.",
+      "vi": "Treo lên giá treo khăn đi."
+     },
+     {
+      "en": "The towel rail is loose.",
+      "vi": "Giá treo khăn bị lỏng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "towel rails"
+   }
+  ],
+  "related": [
+   "bathroom",
+   "water"
+  ]
+ },
+ "toxic": {
+  "ipa": {
+   "uk": "/ˈtɒksɪk/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "độc hại",
+    "examples": [
+     {
+      "en": "The fumes are toxic.",
+      "vi": "Khói này độc hại."
+     },
+     {
+      "en": "Avoid toxic chemicals.",
+      "vi": "Tránh hóa chất độc hại."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Toxic c? th? d?ng theo ngh?a b?ng trong a toxic work environment, ch? m?i tr??ng l?m vi?c g?y ?nh h??ng x?u."
+  ]
+ },
+ "traffic-lights": {
+  "ipa": {
+   "uk": "/ˈtræfɪk laɪts/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đèn giao thông",
+    "examples": [
+     {
+      "en": "Stop at the traffic lights.",
+      "vi": "Dừng ở đèn giao thông."
+     },
+     {
+      "en": "The traffic lights turned green.",
+      "vi": "Đèn giao thông chuyển sang màu xanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "traffic light"
+   }
+  ],
+  "related": [
+   "road",
+   "traffic"
+  ]
+ },
+ "train-station": {
+  "ipa": {
+   "uk": "/ˈtreɪn ˌsteɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ga tàu hoả",
+    "examples": [
+     {
+      "en": "Where's the train station?",
+      "vi": "Ga tàu hoả ở đâu?"
+     },
+     {
+      "en": "Meet me at the train station.",
+      "vi": "Gặp tôi ở ga tàu hoả nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "train stations"
+   }
+  ],
+  "related": [
+   "transport",
+   "station"
+  ]
+ },
+ "trainee": {
+  "ipa": {
+   "uk": "/ˌtreɪˈniː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thực tập sinh, học viên",
+    "examples": [
+     {
+      "en": "She's a trainee.",
+      "vi": "Cô là thực tập sinh."
+     },
+     {
+      "en": "Each trainee has a mentor.",
+      "vi": "Mỗi học viên có người hướng dẫn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "trainees"
+   }
+  ],
+  "related": [
+   "job",
+   "interview",
+   "job board",
+   "job hunting",
+   "offer letter",
+   "position"
+  ]
+ },
+ "translation": {
+  "ipa": {
+   "uk": "/trænsˈleɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bản dịch",
+    "examples": [
+     {
+      "en": "Check my translation.",
+      "vi": "Kiểm tra bản dịch của tôi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phép tịnh tiến",
+    "examples": [
+     {
+      "en": "A translation moves every point equally in the same direction.",
+      "vi": "Phép tịnh tiến dời mọi điểm cùng hướng và cùng khoảng cách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "translations"
+   }
+  ],
+  "related": [
+   "language"
+  ]
+ },
+ "transplant": {
+  "ipa": {
+   "uk": "/ˈtrænsplɑːnt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ca cấy ghép",
+    "examples": [
+     {
+      "en": "He needs a kidney transplant.",
+      "vi": "Anh cần ghép thận."
+     },
+     {
+      "en": "The transplant went well.",
+      "vi": "Ca cấy ghép diễn ra tốt đẹp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "transplants"
+   }
+  ],
+  "related": [
+   "care",
+   "hospital",
+   "body",
+   "blood"
+  ]
+ },
+ "transportation": {
+  "ipa": {
+   "uk": "/ˌtrænspɔːˈteɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phương tiện giao thông",
+    "examples": [
+     {
+      "en": "We use public transportation.",
+      "vi": "Chúng tôi dùng phương tiện công cộng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự vận chuyển",
+    "examples": [
+     {
+      "en": "The price includes transportation.",
+      "vi": "Giá bao gồm phí vận chuyển."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "transport",
+   "station"
+  ]
+ },
+ "trash": {
+  "ipa": {
+   "uk": "/træʃ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rác (Mỹ)",
+    "examples": [
+     {
+      "en": "Take out the trash.",
+      "vi": "Mang rác đi đổ."
+     },
+     {
+      "en": "Pick up the trash.",
+      "vi": "Nhặt rác lên."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "waste",
+   "reuse",
+   "recycled",
+   "recycling",
+   "sort rubbish",
+   "trash can"
+  ]
+ },
+ "trash-can": {
+  "ipa": {
+   "uk": "/ˈtræʃ kæn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thùng rác (Mỹ)",
+    "examples": [
+     {
+      "en": "Empty the trash can.",
+      "vi": "Đổ thùng rác đi."
+     },
+     {
+      "en": "Where's the trash can?",
+      "vi": "Thùng rác ở đâu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "trash cans"
+   }
+  ],
+  "related": [
+   "waste",
+   "reuse",
+   "recycled",
+   "recycling",
+   "sort rubbish",
+   "trash"
+  ]
+ },
+ "travel-agency": {
+  "ipa": {
+   "uk": "/ˈtrævl ˌeɪdʒənsi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "công ty du lịch, đại lý du lịch",
+    "examples": [
+     {
+      "en": "Call the travel agency.",
+      "vi": "Gọi công ty du lịch đi."
+     },
+     {
+      "en": "She runs a travel agency.",
+      "vi": "Cô điều hành một công ty du lịch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "travel agencies"
+   }
+  ],
+  "related": [
+   "travel",
+   "booking",
+   "souvenir"
+  ]
+ },
+ "travel-insurance": {
+  "ipa": {
+   "uk": "/ˈtrævl ɪnˌʃʊərəns/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bảo hiểm du lịch",
+    "examples": [
+     {
+      "en": "Buy travel insurance.",
+      "vi": "Mua bảo hiểm du lịch đi."
+     },
+     {
+      "en": "Do you have travel insurance?",
+      "vi": "Bạn có bảo hiểm du lịch chưa?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "travel",
+   "booking"
+  ]
+ },
+ "trendy": {
+  "ipa": {
+   "uk": "/ˈtrendi/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "hợp mốt",
+    "examples": [
+     {
+      "en": "Those shoes look trendy.",
+      "vi": "Đôi giày đó trông hợp mốt."
+     },
+     {
+      "en": "It's a trendy café.",
+      "vi": "Đó là quán cà phê thời thượng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fashion",
+   "clothes",
+   "miniskirt",
+   "outfit",
+   "patterned",
+   "short-sleeved"
+  ]
+ },
+ "triassic": {
+  "ipa": {
+   "uk": "/traɪˈæsɪk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kỷ Tam Điệp",
+    "examples": [
+     {
+      "en": "We studied the Triassic period.",
+      "vi": "Chúng tôi học về kỷ Tam Điệp."
+     },
+     {
+      "en": "These rocks date from the Triassic.",
+      "vi": "Đá này có từ kỷ Tam Điệp."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "dinosaur",
+   "fossil"
+  ]
+ },
+ "triathlon": {
+  "ipa": {
+   "uk": "/traɪˈæθlən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ba môn phối hợp",
+    "examples": [
+     {
+      "en": "She completed a triathlon.",
+      "vi": "Cô hoàn thành cuộc thi ba môn phối hợp."
+     },
+     {
+      "en": "He's training for a triathlon.",
+      "vi": "Anh đang tập để thi ba môn phối hợp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "triathlons"
+   }
+  ],
+  "related": [
+   "sport",
+   "athlete"
+  ]
+ },
+ "tropical": {
+  "ipa": {
+   "uk": "/ˈtrɒpɪkl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nhiệt đới",
+    "examples": [
+     {
+      "en": "I love tropical fruit.",
+      "vi": "Tôi thích trái cây nhiệt đới."
+     },
+     {
+      "en": "The island has a tropical climate.",
+      "vi": "Đảo có khí hậu nhiệt đới."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "weather",
+   "heat"
+  ]
+ },
+ "true": {
+  "ipa": {
+   "uk": "/truː/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đúng, có thật",
+    "examples": [
+     {
+      "en": "Is that true?",
+      "vi": "Điều đó có đúng không?"
+     },
+     {
+      "en": "It's a true story.",
+      "vi": "Đó là câu chuyện có thật."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fact"
+  ]
+ },
+ "tummy": {
+  "ipa": {
+   "uk": "/ˈtʌmi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bụng (cách nói với trẻ)",
+    "examples": [
+     {
+      "en": "My tummy hurts.",
+      "vi": "Con đau bụng."
+     },
+     {
+      "en": "Lie on your tummy.",
+      "vi": "Con nằm sấp xuống nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tummies"
+   }
+  ]
+ },
+ "tune": {
+  "ipa": {
+   "uk": "/tjuːn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giai điệu, điệu nhạc",
+    "examples": [
+     {
+      "en": "Hum the tune.",
+      "vi": "Ngân nga giai điệu đó đi."
+     },
+     {
+      "en": "I know this tune.",
+      "vi": "Tôi biết giai điệu này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tunes"
+   }
+  ],
+  "related": [
+   "music",
+   "song",
+   "audio"
+  ]
+ },
+ "turnover": {
+  "ipa": {
+   "uk": "/ˈtɜːnəʊvə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "doanh thu",
+    "examples": [
+     {
+      "en": "Annual turnover rose.",
+      "vi": "Doanh thu hằng năm tăng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tỷ lệ nghỉ việc",
+    "examples": [
+     {
+      "en": "Staff turnover is high.",
+      "vi": "Tỷ lệ nhân viên nghỉ việc cao."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "money",
+   "accounting"
+  ]
+ },
+ "tutoring": {
+  "ipa": {
+   "uk": "/ˈtjuːtərɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "việc dạy kèm",
+    "examples": [
+     {
+      "en": "I offer private tutoring.",
+      "vi": "Tôi nhận dạy kèm riêng."
+     },
+     {
+      "en": "She needs maths tutoring.",
+      "vi": "Cô cần được kèm môn toán."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "teacher",
+   "student"
+  ]
+ },
+ "tuxedo": {
+  "ipa": {
+   "uk": "/tʌkˈsiːdəʊ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bộ lễ phục nam",
+    "examples": [
+     {
+      "en": "He rented a tuxedo.",
+      "vi": "Anh thuê một bộ lễ phục nam."
+     },
+     {
+      "en": "His tuxedo fits perfectly.",
+      "vi": "Bộ lễ phục của anh rất vừa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "tuxedos"
+   }
+  ],
+  "related": [
+   "suit",
+   "jacket"
+  ]
+ },
+ "tv": {
+  "ipa": {
+   "uk": "/ˌtiː ˈviː/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "ti vi, truyền hình",
+    "examples": [
+     {
+      "en": "Turn on the TV.",
+      "vi": "Bật ti vi đi."
+     },
+     {
+      "en": "What's on TV?",
+      "vi": "Ti vi đang chiếu gì?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "TVs"
+   }
+  ],
+  "related": [
+   "television",
+   "screen",
+   "TV stand",
+   "viewer"
+  ]
+ },
+ "tv-stand": {
+  "ipa": {
+   "uk": "/ˌtiː ˈviː stænd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kệ ti vi",
+    "examples": [
+     {
+      "en": "Measure the TV stand.",
+      "vi": "Đo kệ ti vi đi."
+     },
+     {
+      "en": "The TV stand has drawers.",
+      "vi": "Kệ ti vi có ngăn kéo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "TV stands"
+   }
+  ],
+  "related": [
+   "television",
+   "screen",
+   "TV",
+   "viewer"
+  ]
+ },
+ "twelfth": {
+  "ipa": {
+   "uk": "/twelfθ/"
+  },
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "thứ mười hai",
+    "examples": [
+     {
+      "en": "She's in twelfth grade.",
+      "vi": "Cô học lớp mười hai."
+     },
+     {
+      "en": "He finished twelfth.",
+      "vi": "Anh về thứ mười hai."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "number",
+   "order",
+   "thirtieth",
+   "twentieth",
+   "twenty-first"
+  ]
+ },
+ "twentieth": {
+  "ipa": {
+   "uk": "/ˈtwentiəθ/"
+  },
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "thứ hai mươi",
+    "examples": [
+     {
+      "en": "It's her twentieth birthday.",
+      "vi": "Đây là sinh nhật thứ hai mươi của cô."
+     },
+     {
+      "en": "He came twentieth.",
+      "vi": "Anh xếp thứ hai mươi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "century",
+   "year",
+   "number",
+   "order",
+   "thirtieth",
+   "twelfth"
+  ]
+ },
+ "twenty-first": {
+  "ipa": {
+   "uk": "/ˌtwenti ˈfɜːst/"
+  },
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "thứ hai mươi mốt",
+    "examples": [
+     {
+      "en": "We live in the twenty-first century.",
+      "vi": "Chúng ta sống ở thế kỷ hai mươi mốt."
+     },
+     {
+      "en": "She came twenty-first.",
+      "vi": "Cô về thứ hai mươi mốt."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "number",
+   "order",
+   "thirtieth",
+   "twelfth",
+   "twentieth"
+  ]
+ },
+ "twenty-one": {
+  "ipa": {
+   "uk": "/ˌtwenti ˈwʌn/"
+  },
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "hai mươi mốt",
+    "examples": [
+     {
+      "en": "I'm twenty-one.",
+      "vi": "Tôi hai mươi mốt tuổi."
+     },
+     {
+      "en": "We need twenty-one chairs.",
+      "vi": "Chúng ta cần hai mươi mốt chiếc ghế."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Khi vi?t s? b?ng ch?, d?ng g?ch n?i gi?a twenty v? one."
+  ]
+ },
+ "twice": {
+  "ipa": {
+   "uk": "/twaɪs/"
+  },
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "hai lần",
+    "examples": [
+     {
+      "en": "I called twice.",
+      "vi": "Tôi gọi hai lần."
+     },
+     {
+      "en": "We meet twice a week.",
+      "vi": "Chúng tôi gặp nhau hai lần mỗi tuần."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "time",
+   "frequency",
+   "often",
+   "once",
+   "three times",
+   "usually"
+  ]
+ },
+ "two-digit-number": {
+  "ipa": {
+   "uk": "/ˌtuː ˌdɪdʒɪt ˈnʌmbə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "số có hai chữ số",
+    "examples": [
+     {
+      "en": "Choose a two-digit number.",
+      "vi": "Chọn một số có hai chữ số."
+     },
+     {
+      "en": "Ten is a two-digit number.",
+      "vi": "Mười là số có hai chữ số."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "two-digit numbers"
+   }
+  ],
+  "related": [
+   "number",
+   "compare"
   ]
  }
 }

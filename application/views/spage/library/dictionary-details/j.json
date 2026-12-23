@@ -5991,5 +5991,660 @@
    "on duty",
    "consultant"
   ]
+ },
+ "jade": {
+  "ipa": {
+   "uk": "/dʒeɪd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngọc bích",
+    "examples": [
+     {
+      "en": "This ring is made of jade.",
+      "vi": "Nhẫn này làm bằng ngọc bích."
+     },
+     {
+      "en": "She collects jade.",
+      "vi": "Bà ấy sưu tầm ngọc bích."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "jewellery",
+   "gemstone"
+  ]
+ },
+ "jail": {
+  "ipa": {
+   "uk": "/dʒeɪl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà tù",
+    "examples": [
+     {
+      "en": "He went to jail.",
+      "vi": "Anh ấy phải vào tù."
+     },
+     {
+      "en": "She spent a year in jail.",
+      "vi": "Cô ấy ngồi tù một năm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jails"
+   }
+  ],
+  "usage_notes": [
+   "Dùng in jail khi nói ai đó đang thụ án hoặc bị giam. Gaol là cách viết cũ ở Anh."
+  ],
+  "related": [
+   "prison",
+   "sentence",
+   "life sentence",
+   "prisoner"
+  ]
+ },
+ "janitor": {
+  "ipa": {
+   "uk": "/ˈdʒænɪtə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người trông coi, lao công tòa nhà",
+    "examples": [
+     {
+      "en": "The janitor unlocked the gym.",
+      "vi": "Bác lao công mở cửa nhà thể chất."
+     },
+     {
+      "en": "Ask the school janitor.",
+      "vi": "Hỏi bác lao công ở trường đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "janitors"
+   }
+  ],
+  "related": [
+   "work",
+   "staff"
+  ]
+ },
+ "javascript": {
+  "ipa": {
+   "uk": "/ˈdʒɑːvəskrɪpt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngôn ngữ JavaScript",
+    "examples": [
+     {
+      "en": "I use JavaScript to build games.",
+      "vi": "Tôi dùng JavaScript để làm trò chơi."
+     },
+     {
+      "en": "This page requires JavaScript.",
+      "vi": "Trang này cần JavaScript."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "code",
+   "programmer",
+   "method",
+   "null",
+   "object",
+   "operator"
+  ]
+ },
+ "javelin": {
+  "ipa": {
+   "uk": "/ˈdʒævlɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môn ném lao",
+    "examples": [
+     {
+      "en": "She won the javelin.",
+      "vi": "Cô ấy thắng môn ném lao."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cây lao",
+    "examples": [
+     {
+      "en": "He threw the javelin.",
+      "vi": "Anh ấy phóng cây lao."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "The javelin có thể chỉ cả nội dung thi ném lao lẫn cây lao được ném."
+  ],
+  "related": [
+   "athletics",
+   "competition"
+  ]
+ },
+ "jazz": {
+  "ipa": {
+   "uk": "/dʒæz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhạc jazz",
+    "examples": [
+     {
+      "en": "Dad loves jazz.",
+      "vi": "Bố thích nhạc jazz."
+     },
+     {
+      "en": "They play jazz on Fridays.",
+      "vi": "Họ chơi nhạc jazz vào thứ Sáu."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "music",
+   "song"
+  ]
+ },
+ "jealousy": {
+  "ipa": {
+   "uk": "/ˈdʒeləsi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự ghen tuông",
+    "examples": [
+     {
+      "en": "He acted out of jealousy.",
+      "vi": "Anh ấy hành động vì ghen."
+     },
+     {
+      "en": "Jealousy ruined their relationship.",
+      "vi": "Sự ghen tuông phá hỏng mối quan hệ của họ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "love",
+   "relationship"
+  ]
+ },
+ "jeep": {
+  "ipa": {
+   "uk": "/dʒiːp/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe jeep",
+    "examples": [
+     {
+      "en": "We rented a jeep.",
+      "vi": "Chúng tôi thuê một chiếc xe jeep."
+     },
+     {
+      "en": "The jeep crossed the stream.",
+      "vi": "Chiếc xe jeep băng qua suối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jeeps"
+   }
+  ],
+  "related": [
+   "vehicle",
+   "driver"
+  ]
+ },
+ "jet": {
+  "ipa": {
+   "uk": "/dʒet/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy bay phản lực",
+    "examples": [
+     {
+      "en": "A jet flew overhead.",
+      "vi": "Một chiếc máy bay phản lực bay qua đầu."
+     },
+     {
+      "en": "They own a private jet.",
+      "vi": "Họ sở hữu máy bay phản lực riêng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jets"
+   }
+  ],
+  "related": [
+   "flight",
+   "airport",
+   "landing",
+   "layover"
+  ]
+ },
+ "jigsaw-puzzle": {
+  "ipa": {
+   "uk": "/ˈdʒɪɡsɔː ˌpʌzl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tranh ghép hình",
+    "examples": [
+     {
+      "en": "We finished the jigsaw puzzle.",
+      "vi": "Chúng tôi ghép xong bức tranh."
+     },
+     {
+      "en": "This jigsaw puzzle has 500 pieces.",
+      "vi": "Bộ tranh ghép hình này có 500 mảnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jigsaw puzzles"
+   }
+  ],
+  "related": [
+   "toy",
+   "puzzle"
+  ]
+ },
+ "job-board": {
+  "ipa": {
+   "uk": "/ˈdʒɒb bɔːd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trang tuyển dụng",
+    "examples": [
+     {
+      "en": "Check the university job board.",
+      "vi": "Hãy xem trang tuyển dụng của trường."
+     },
+     {
+      "en": "I found work through a job board.",
+      "vi": "Tôi tìm được việc qua một trang tuyển dụng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "job boards"
+   }
+  ],
+  "related": [
+   "job",
+   "interview",
+   "job hunting",
+   "offer letter",
+   "position",
+   "recruit"
+  ]
+ },
+ "job-hunting": {
+  "ipa": {
+   "uk": "/ˈdʒɒb ˌhʌntɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "việc tìm việc làm",
+    "examples": [
+     {
+      "en": "I'm job hunting again.",
+      "vi": "Tôi lại đang tìm việc."
+     },
+     {
+      "en": "Job hunting takes time.",
+      "vi": "Tìm việc mất nhiều thời gian."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "job",
+   "interview",
+   "job board",
+   "offer letter",
+   "position",
+   "recruit"
+  ]
+ },
+ "jogging": {
+  "ipa": {
+   "uk": "/ˈdʒɒɡɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chạy bộ",
+    "examples": [
+     {
+      "en": "We go jogging at dawn.",
+      "vi": "Chúng tôi đi chạy bộ lúc bình minh."
+     },
+     {
+      "en": "I took up jogging.",
+      "vi": "Tôi bắt đầu tập chạy bộ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "exercise",
+   "fitness",
+   "keep fit",
+   "running"
+  ]
+ },
+ "joint": {
+  "ipa": {
+   "uk": "/dʒɔɪnt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khớp xương",
+    "examples": [
+     {
+      "en": "The knee is a joint.",
+      "vi": "Đầu gối là một khớp xương."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chung, cùng sở hữu",
+    "examples": [
+     {
+      "en": "We opened a joint account.",
+      "vi": "Chúng tôi mở tài khoản chung."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "joints"
+   }
+  ],
+  "usage_notes": [
+   "Joint đứng trước danh từ khi nói đến thứ hai hoặc nhiều người cùng sở hữu."
+  ],
+  "related": [
+   "bone",
+   "muscle"
+  ]
+ },
+ "joy": {
+  "ipa": {
+   "uk": "/dʒɔɪ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "niềm vui",
+    "examples": [
+     {
+      "en": "She cried with joy.",
+      "vi": "Cô ấy khóc vì vui sướng."
+     },
+     {
+      "en": "Music brings me joy.",
+      "vi": "Âm nhạc mang lại niềm vui cho tôi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "happy",
+   "delight"
+  ]
+ },
+ "jpeg": {
+  "ipa": {
+   "uk": "/ˈdʒeɪpeɡ/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "định dạng ảnh nén phổ biến",
+    "examples": [
+     {
+      "en": "Save it as a JPEG.",
+      "vi": "Lưu ảnh dưới dạng JPEG."
+     },
+     {
+      "en": "This JPEG looks blurry.",
+      "vi": "Ảnh JPEG này trông hơi mờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "JPEGs"
+   }
+  ],
+  "related": [
+   "image",
+   "file",
+   "PNG"
+  ]
+ },
+ "jump-rope": {
+  "ipa": {
+   "uk": "/ˈdʒʌmp rəʊp/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dây nhảy (Mỹ)",
+    "examples": [
+     {
+      "en": "I packed my jump rope.",
+      "vi": "Tôi đã mang theo dây nhảy."
+     },
+     {
+      "en": "This jump rope is too short.",
+      "vi": "Sợi dây nhảy này ngắn quá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "jump ropes"
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh-Anh, dây nhảy thường được gọi là skipping rope."
+  ],
+  "related": [
+   "exercise",
+   "sport"
+  ]
+ },
+ "junction": {
+  "ipa": {
+   "uk": "/ˈdʒʌŋkʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giao lộ, ngã ba",
+    "examples": [
+     {
+      "en": "Turn at the next junction.",
+      "vi": "Rẽ ở giao lộ tiếp theo."
+     },
+     {
+      "en": "The junction is busy.",
+      "vi": "Giao lộ này đông xe."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "junctions"
+   }
+  ],
+  "related": [
+   "road",
+   "traffic"
+  ]
+ },
+ "junior": {
+  "ipa": {
+   "uk": "/ˈdʒuːniə/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "mới vào nghề, có cấp bậc thấp hơn",
+    "examples": [
+     {
+      "en": "She's a junior designer.",
+      "vi": "Cô ấy là nhà thiết kế mới vào nghề."
+     },
+     {
+      "en": "He's junior to me.",
+      "vi": "Anh ấy có cấp bậc thấp hơn tôi."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Dùng junior to somebody khi so sánh cấp bậc."
+  ],
+  "related": [
+   "employee",
+   "career"
+  ]
+ },
+ "junk-food": {
+  "ipa": {
+   "uk": "/ˈdʒʌŋk fuːd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồ ăn vặt không lành mạnh",
+    "examples": [
+     {
+      "en": "I rarely eat junk food.",
+      "vi": "Tôi hiếm khi ăn quà vặt."
+     },
+     {
+      "en": "He's cutting down on junk food.",
+      "vi": "Anh ấy đang bớt ăn đồ ăn vặt."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "snack",
+   "food"
+  ]
+ },
+ "jurassic": {
+  "ipa": {
+   "uk": "/dʒʊˈræsɪk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kỷ Jura",
+    "examples": [
+     {
+      "en": "We studied the Jurassic period.",
+      "vi": "Chúng tôi học về kỷ Jura."
+     },
+     {
+      "en": "These fossils date from the Jurassic.",
+      "vi": "Các hóa thạch này có từ kỷ Jura."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "dinosaur",
+   "fossil"
+  ]
+ },
+ "just-a-moment": {
+  "ipa": {
+   "uk": "/ˌdʒʌst ə ˈməʊmənt/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "xin chờ một chút",
+    "examples": [
+     {
+      "en": "Just a moment, please.",
+      "vi": "Xin chờ một chút ạ."
+     },
+     {
+      "en": "I'll be back in just a moment.",
+      "vi": "Tôi sẽ quay lại ngay."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Cách lịch sự để đề nghị người nghe chờ một chút, nhất là khi nghe điện thoại."
+  ]
  }
 }

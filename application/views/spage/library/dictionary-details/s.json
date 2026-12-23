@@ -78771,5 +78771,6737 @@
    "vaccine",
    "nurse"
   ]
+ },
+ "side": {
+  "ipa": {
+   "uk": "/saɪd/",
+   "us": "/saɪd/"
+  },
+  "syllables": "side",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /saɪd/ như “xai-đ”: nhớ âm /d/ cuối, nếu không sẽ nghe thành “sigh”.",
+   "Phân biệt với “site” /saɪt/ (kết thúc /t/)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bên, phía",
+    "definition": "Phần bên trái hoặc bên phải, hoặc một trong hai phía của một vật, một nơi.",
+    "examples": [
+     {
+      "en": "Vietnamese people drive on the right side of the road.",
+      "vi": "Người Việt Nam lái xe bên phải đường."
+     },
+     {
+      "en": "There is a shop on the other side of the street.",
+      "vi": "Có một cửa hàng ở bên kia đường."
+     },
+     {
+      "en": "Sit by my side.",
+      "vi": "Ngồi bên cạnh tôi đi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mặt (của vật)",
+    "definition": "Một trong các mặt phẳng của vật, như mặt giấy, mặt đồng xu.",
+    "examples": [
+     {
+      "en": "Write on both sides of the paper.",
+      "vi": "Viết cả hai mặt tờ giấy."
+     },
+     {
+      "en": "A coin has two sides.",
+      "vi": "Đồng xu có hai mặt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cạnh (hình phẳng)",
+    "definition": "Một đường thẳng tạo nên hình như tam giác, hình vuông.",
+    "examples": [
+     {
+      "en": "A triangle has three sides.",
+      "vi": "Hình tam giác có ba cạnh."
+     },
+     {
+      "en": "Each side of the square is 5 cm.",
+      "vi": "Mỗi cạnh hình vuông dài 5 cm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phe, đội; khía cạnh",
+    "definition": "Một nhóm trong cuộc tranh luận, trận đấu; hoặc một mặt của vấn đề.",
+    "examples": [
+     {
+      "en": "Whose side are you on?",
+      "vi": "Bạn đứng về phe ai?"
+     },
+     {
+      "en": "Try to see both sides of the story.",
+      "vi": "Hãy cố nhìn cả hai mặt của câu chuyện."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "bên, phụ",
+    "definition": "Ở bên cạnh hoặc không phải chính.",
+    "examples": [
+     {
+      "en": "Use the side door, please.",
+      "vi": "Vui lòng đi cửa bên."
+     },
+     {
+      "en": "This medicine has some side effects.",
+      "vi": "Thuốc này có một số tác dụng phụ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sides"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "side by side",
+    "vi": "cạnh nhau, sát cánh",
+    "example": "They walked side by side."
+   },
+   {
+    "en": "on the other side",
+    "vi": "ở phía bên kia"
+   },
+   {
+    "en": "side effect",
+    "vi": "tác dụng phụ"
+   },
+   {
+    "en": "take sides",
+    "vi": "đứng về một phe"
+   },
+   {
+    "en": "on my mother's side",
+    "vi": "bên ngoại"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "on the safe side",
+    "vi": "cho chắc ăn",
+    "example": "Take an umbrella, just to be on the safe side."
+   }
+  ],
+  "usage_notes": [
+   "“On the left/right side” dùng “on”, không dùng “in”.",
+   "“Side” là cạnh hình phẳng; cạnh hình khối dùng “edge”."
+  ],
+  "confusables": [
+   {
+    "word": "site",
+    "note": "địa điểm, trang web /saɪt/: kết thúc bằng /t/."
+   },
+   {
+    "word": "edge",
+    "note": "mép, rìa, cạnh hình khối."
+   }
+  ],
+  "related": [
+   "edge",
+   "corner",
+   "centre",
+   "angle"
+  ]
+ },
+ "spiral": {
+  "ipa": {
+   "uk": "/ˈspaɪrəl/",
+   "us": "/ˈspaɪrəl/"
+  },
+  "syllables": "spi·ral",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: SPAI-rəl; “i” đọc /aɪ/ như “ai”.",
+   "Cụm đầu /sp/ không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình xoắn ốc",
+    "definition": "Đường cong cuộn tròn quanh một điểm và rộng dần ra.",
+    "examples": [
+     {
+      "en": "A snail's shell is a spiral.",
+      "vi": "Vỏ ốc sên có hình xoắn ốc."
+     },
+     {
+      "en": "Draw a spiral starting from the centre.",
+      "vi": "Vẽ hình xoắn ốc bắt đầu từ tâm."
+     },
+     {
+      "en": "The smoke rose in a spiral.",
+      "vi": "Khói bốc lên theo vòng xoắn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "xoắn ốc, hình xoắn",
+    "definition": "Có hình xoắn ốc.",
+    "examples": [
+     {
+      "en": "We climbed the spiral staircase.",
+      "vi": "Chúng tôi leo cầu thang xoắn ốc."
+     },
+     {
+      "en": "I need a spiral notebook.",
+      "vi": "Tôi cần một cuốn sổ gáy lò xo."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tăng/giảm nhanh không kiểm soát",
+    "definition": "Tăng hoặc giảm rất nhanh, theo chiều hướng xấu.",
+    "pattern": "spiral out of control",
+    "examples": [
+     {
+      "en": "Prices are spiralling out of control.",
+      "vi": "Giá cả đang tăng vọt ngoài tầm kiểm soát."
+     },
+     {
+      "en": "His life spiralled downwards after the accident.",
+      "vi": "Cuộc đời anh ấy xuống dốc sau tai nạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spirals"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "spiralled (Mỹ: spiraled)"
+   },
+   {
+    "label": "V-ing",
+    "form": "spiralling (Mỹ: spiraling)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "spiral staircase",
+    "vi": "cầu thang xoắn ốc"
+   },
+   {
+    "en": "spiral notebook",
+    "vi": "sổ gáy lò xo"
+   },
+   {
+    "en": "spiral out of control",
+    "vi": "vượt khỏi tầm kiểm soát"
+   },
+   {
+    "en": "downward spiral",
+    "vi": "vòng xoáy đi xuống"
+   }
+  ],
+  "usage_notes": [
+   "Anh nhân đôi “l” khi chia động từ: spiralled, spiralling; Mỹ thì không.",
+   "Nghĩa bóng thường mang sắc thái tiêu cực: tình hình xấu đi nhanh."
+  ],
+  "related": [
+   "curve",
+   "circle",
+   "zigzag",
+   "wavy"
+  ]
+ },
+ "saas": {
+  "ipa": {
+   "uk": "/sæs/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "phần mềm dạng dịch vụ",
+    "examples": [
+     {
+      "en": "We use a SaaS platform.",
+      "vi": "Chúng tôi dùng nền tảng SaaS."
+     },
+     {
+      "en": "They sell SaaS subscriptions.",
+      "vi": "Họ bán gói thuê bao phần mềm dạng dịch vụ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "software",
+   "web",
+   "software engineer",
+   "web design",
+   "web developer"
+  ]
+ },
+ "safety-goggles": {
+  "ipa": {
+   "uk": "/ˈseɪfti ˌɡɒɡlz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kính bảo hộ",
+    "examples": [
+     {
+      "en": "Wear safety goggles.",
+      "vi": "Hãy đeo kính bảo hộ."
+     },
+     {
+      "en": "My safety goggles fogged up.",
+      "vi": "Kính bảo hộ của tôi bị mờ hơi nước."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "protection",
+   "safety"
+  ]
+ },
+ "sales": {
+  "ipa": {
+   "uk": "/seɪlz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "doanh số",
+    "examples": [
+     {
+      "en": "Sales rose sharply.",
+      "vi": "Doanh số tăng mạnh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bộ phận, công việc bán hàng",
+    "examples": [
+     {
+      "en": "She works in sales.",
+      "vi": "Cô làm trong ngành bán hàng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "work",
+   "hours"
+  ]
+ },
+ "sales-promotion": {
+  "ipa": {
+   "uk": "/ˌseɪlz prəˈməʊʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chương trình khuyến mại",
+    "examples": [
+     {
+      "en": "We launched a sales promotion.",
+      "vi": "Chúng tôi triển khai một chương trình khuyến mại."
+     },
+     {
+      "en": "The sales promotion ends tonight.",
+      "vi": "Chương trình khuyến mại kết thúc tối nay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sales promotions"
+   }
+  ],
+  "related": [
+   "marketing",
+   "customer",
+   "marketing manager",
+   "marketing plan",
+   "persona",
+   "target audience"
+  ]
+ },
+ "sand-dune": {
+  "ipa": {
+   "uk": "/ˈsænd djuːn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồi cát",
+    "examples": [
+     {
+      "en": "Climb that sand dune.",
+      "vi": "Leo lên đồi cát kia đi."
+     },
+     {
+      "en": "Wind shaped the sand dune.",
+      "vi": "Gió tạo hình đồi cát."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sand dunes"
+   }
+  ],
+  "related": [
+   "sand",
+   "desert"
+  ]
+ },
+ "sandbox": {
+  "ipa": {
+   "uk": "/ˈsændbɒks/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hố cát (Mỹ)",
+    "examples": [
+     {
+      "en": "Kids played in the sandbox.",
+      "vi": "Bọn trẻ chơi trong hố cát."
+     },
+     {
+      "en": "Cover the sandbox.",
+      "vi": "Đậy hố cát lại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sandboxes"
+   }
+  ]
+ },
+ "sandstorm": {
+  "ipa": {
+   "uk": "/ˈsændstɔːm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bão cát",
+    "examples": [
+     {
+      "en": "A sandstorm approached.",
+      "vi": "Một trận bão cát đang đến gần."
+     },
+     {
+      "en": "The sandstorm delayed us.",
+      "vi": "Bão cát khiến chúng tôi đến muộn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sandstorms"
+   }
+  ],
+  "related": [
+   "sand",
+   "desert"
+  ]
+ },
+ "sans-serif": {
+  "ipa": {
+   "uk": "/ˌsæn ˈserɪf/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kiểu chữ không chân",
+    "examples": [
+     {
+      "en": "Choose a sans serif font.",
+      "vi": "Chọn phông chữ không chân."
+     },
+     {
+      "en": "The title uses sans serif lettering.",
+      "vi": "Tiêu đề dùng chữ không chân."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "font",
+   "typography",
+   "kerning",
+   "line height",
+   "serif"
+  ]
+ },
+ "sat": {
+  "ipa": {
+   "uk": "/ˌes eɪ ˈtiː/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "kỳ thi SAT",
+    "examples": [
+     {
+      "en": "I took the SAT.",
+      "vi": "Tôi đã thi SAT."
+     },
+     {
+      "en": "She's preparing for the SAT.",
+      "vi": "Cô đang ôn thi SAT."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "exam",
+   "student",
+   "midterm",
+   "semester",
+   "take an exam",
+   "TOEFL"
+  ]
+ },
+ "satin": {
+  "ipa": {
+   "uk": "/ˈsætɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vải sa-tanh",
+    "examples": [
+     {
+      "en": "The lining is satin.",
+      "vi": "Lớp lót bằng vải sa-tanh."
+     },
+     {
+      "en": "She wore a satin gown.",
+      "vi": "Cô mặc váy dài bằng vải sa-tanh."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fabric",
+   "material"
+  ]
+ },
+ "saturation": {
+  "ipa": {
+   "uk": "/ˌsætʃəˈreɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "độ bão hòa màu",
+    "examples": [
+     {
+      "en": "Reduce the saturation.",
+      "vi": "Giảm độ bão hòa màu."
+     },
+     {
+      "en": "High saturation makes colours vivid.",
+      "vi": "Độ bão hòa cao khiến màu sắc rực rỡ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "design"
+  ]
+ },
+ "savannah": {
+  "ipa": {
+   "uk": "/səˈvænə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thảo nguyên, đồng cỏ savan",
+    "examples": [
+     {
+      "en": "Lions roam the savannah.",
+      "vi": "Sư tử đi khắp thảo nguyên."
+     },
+     {
+      "en": "We crossed the savannah.",
+      "vi": "Chúng tôi băng qua thảo nguyên."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "C?ch vi?t savanna c?ng ph? bi?n, nh?t l? trong ti?ng Anh-M?."
+  ]
+ },
+ "savings": {
+  "ipa": {
+   "uk": "/ˈseɪvɪŋz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiền tiết kiệm",
+    "examples": [
+     {
+      "en": "I used my savings.",
+      "vi": "Tôi dùng tiền tiết kiệm của mình."
+     },
+     {
+      "en": "Our savings grew.",
+      "vi": "Khoản tiền tiết kiệm của chúng tôi tăng lên."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "money",
+   "bank"
+  ]
+ },
+ "scalene-triangle": {
+  "ipa": {
+   "uk": "/ˌskeɪliːn ˈtraɪæŋɡl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tam giác có ba cạnh không bằng nhau",
+    "examples": [
+     {
+      "en": "Draw a scalene triangle.",
+      "vi": "Vẽ một tam giác có ba cạnh khác nhau."
+     },
+     {
+      "en": "Is this a scalene triangle?",
+      "vi": "Đây có phải tam giác có ba cạnh không bằng nhau không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "scalene triangles"
+   }
+  ],
+  "usage_notes": [
+   "Ba cạnh có độ dài khác nhau nên ba góc cũng khác nhau."
+  ],
+  "related": [
+   "geometry",
+   "shape",
+   "parallel lines",
+   "prism",
+   "regular polygon",
+   "sector"
+  ]
+ },
+ "scales": {
+  "ipa": {
+   "uk": "/skeɪlz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái cân",
+    "examples": [
+     {
+      "en": "Step on the scales.",
+      "vi": "Bước lên cân đi."
+     },
+     {
+      "en": "The scales are broken.",
+      "vi": "Cân bị hỏng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "weight",
+   "measure"
+  ]
+ },
+ "scan": {
+  "ipa": {
+   "uk": "/skæn/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "quét tài liệu",
+    "examples": [
+     {
+      "en": "Scan this document.",
+      "vi": "Quét tài liệu này đi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lần chụp chiếu y tế",
+    "examples": [
+     {
+      "en": "She had a brain scan.",
+      "vi": "Cô đã đi chụp não."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "scans"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "scans"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "scanned"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "scanned"
+   },
+   {
+    "label": "V-ing",
+    "form": "scanning"
+   }
+  ],
+  "related": [
+   "office",
+   "paper",
+   "laminator",
+   "photocopy",
+   "whiteboard marker"
+  ]
+ },
+ "scarlet": {
+  "ipa": {
+   "uk": "/ˈskɑːlət/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu đỏ tươi",
+    "examples": [
+     {
+      "en": "Her cheeks turned scarlet.",
+      "vi": "Má cô đỏ bừng."
+     },
+     {
+      "en": "He wore a scarlet scarf.",
+      "vi": "Anh quàng khăn màu đỏ tươi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "shade",
+   "ivory",
+   "khaki",
+   "light pink",
+   "lime green"
+  ]
+ },
+ "school-of-fish": {
+  "ipa": {
+   "uk": "/ˌskuːl əv ˈfɪʃ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đàn cá",
+    "examples": [
+     {
+      "en": "A school of fish swam by.",
+      "vi": "Một đàn cá bơi qua."
+     },
+     {
+      "en": "We followed a school of fish.",
+      "vi": "Chúng tôi bơi theo một đàn cá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "schools of fish"
+   }
+  ]
+ },
+ "school-reunion": {
+  "ipa": {
+   "uk": "/ˌskuːl riːˈjuːniən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "buổi họp lớp",
+    "examples": [
+     {
+      "en": "I attended a school reunion.",
+      "vi": "Tôi dự một buổi họp lớp."
+     },
+     {
+      "en": "When is our school reunion?",
+      "vi": "Bao giờ lớp mình họp mặt?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "school reunions"
+   }
+  ],
+  "related": [
+   "school",
+   "friend"
+  ]
+ },
+ "scorching": {
+  "ipa": {
+   "uk": "/ˈskɔːtʃɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nóng như thiêu",
+    "examples": [
+     {
+      "en": "It's scorching outside.",
+      "vi": "Ngoài trời nóng như thiêu."
+     },
+     {
+      "en": "We walked in the scorching sun.",
+      "vi": "Chúng tôi đi bộ dưới nắng như thiêu đốt."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "weather",
+   "heat"
+  ]
+ },
+ "scoreboard": {
+  "ipa": {
+   "uk": "/ˈskɔːbɔːd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bảng tỷ số",
+    "examples": [
+     {
+      "en": "Check the scoreboard.",
+      "vi": "Nhìn bảng tỷ số đi."
+     },
+     {
+      "en": "The scoreboard showed 2–1.",
+      "vi": "Bảng tỷ số hiển thị 2–1."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "scoreboards"
+   }
+  ],
+  "related": [
+   "score",
+   "team",
+   "league table",
+   "ranking"
+  ]
+ },
+ "scotland": {
+  "ipa": {
+   "uk": "/ˈskɒtlənd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Scotland",
+    "examples": [
+     {
+      "en": "He lives in Scotland.",
+      "vi": "Anh sống ở Scotland."
+     },
+     {
+      "en": "We toured Scotland.",
+      "vi": "Chúng tôi đi khắp Scotland."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "UK",
+   "country",
+   "Northern Ireland",
+   "Wales"
+  ]
+ },
+ "screen-protector": {
+  "ipa": {
+   "uk": "/ˈskriːn prəˌtektə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "miếng dán màn hình",
+    "examples": [
+     {
+      "en": "Apply the screen protector.",
+      "vi": "Dán miếng dán màn hình lên đi."
+     },
+     {
+      "en": "My screen protector cracked.",
+      "vi": "Miếng dán màn hình của tôi bị nứt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "screen protectors"
+   }
+  ],
+  "related": [
+   "phone",
+   "screen"
+  ]
+ },
+ "screenwriter": {
+  "ipa": {
+   "uk": "/ˈskriːnraɪtə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà biên kịch",
+    "examples": [
+     {
+      "en": "She's a screenwriter.",
+      "vi": "Cô là nhà biên kịch."
+     },
+     {
+      "en": "The screenwriter rewrote the ending.",
+      "vi": "Nhà biên kịch viết lại đoạn kết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "screenwriters"
+   }
+  ],
+  "related": [
+   "film",
+   "cinema",
+   "movie",
+   "premiere",
+   "prequel",
+   "remake"
+  ]
+ },
+ "scruffy": {
+  "ipa": {
+   "uk": "/ˈskrʌfi/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "luộm thuộm",
+    "examples": [
+     {
+      "en": "I look scruffy today.",
+      "vi": "Hôm nay tôi trông luộm thuộm."
+     },
+     {
+      "en": "He wore a scruffy jacket.",
+      "vi": "Anh mặc áo khoác xộc xệch."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Scruffy th??ng n?i v? t?c tai, qu?n ?o ho?c v? ngo?i thi?u g?n g?ng."
+  ]
+ },
+ "scrum": {
+  "ipa": {
+   "uk": "/skrʌm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phương pháp Scrum",
+    "examples": [
+     {
+      "en": "Our team uses Scrum.",
+      "vi": "Nhóm tôi áp dụng phương pháp Scrum."
+     },
+     {
+      "en": "We studied Scrum.",
+      "vi": "Chúng tôi học về Scrum."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "team",
+   "project"
+  ]
+ },
+ "scuba-diving": {
+  "ipa": {
+   "uk": "/ˈskuːbə ˌdaɪvɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lặn có bình dưỡng khí",
+    "examples": [
+     {
+      "en": "We went scuba diving.",
+      "vi": "Chúng tôi đi lặn có bình dưỡng khí."
+     },
+     {
+      "en": "I tried scuba diving in Nha Trang.",
+      "vi": "Tôi thử lặn có bình dưỡng khí ở Nha Trang."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "swim",
+   "sea"
+  ]
+ },
+ "scythe": {
+  "ipa": {
+   "uk": "/saɪð/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lưỡi hái",
+    "examples": [
+     {
+      "en": "He sharpened his scythe.",
+      "vi": "Ông mài lưỡi hái."
+     },
+     {
+      "en": "She cut grass with a scythe.",
+      "vi": "Bà cắt cỏ bằng lưỡi hái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "scythes"
+   }
+  ]
+ },
+ "sea-creature": {
+  "ipa": {
+   "uk": "/ˈsiː ˌkriːtʃə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sinh vật biển",
+    "examples": [
+     {
+      "en": "We saw a strange sea creature.",
+      "vi": "Chúng tôi thấy một sinh vật biển kỳ lạ."
+     },
+     {
+      "en": "Name a sea creature.",
+      "vi": "Kể tên một sinh vật biển đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sea creatures"
+   }
+  ],
+  "related": [
+   "ocean",
+   "animal"
+  ]
+ },
+ "sea-level": {
+  "ipa": {
+   "uk": "/ˈsiː ˌlevl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mực nước biển",
+    "examples": [
+     {
+      "en": "The town lies below sea level.",
+      "vi": "Thị trấn nằm dưới mực nước biển."
+     },
+     {
+      "en": "How high above sea level are we?",
+      "vi": "Chúng ta đang ở cao hơn mực nước biển bao nhiêu?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "sea",
+   "tide",
+   "low tide",
+   "plankton",
+   "reef"
+  ]
+ },
+ "sea-turtle": {
+  "ipa": {
+   "uk": "/ˈsiː ˌtɜːtl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rùa biển",
+    "examples": [
+     {
+      "en": "A sea turtle surfaced.",
+      "vi": "Một con rùa biển ngoi lên."
+     },
+     {
+      "en": "They rescued a sea turtle.",
+      "vi": "Họ cứu một con rùa biển."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sea turtles"
+   }
+  ],
+  "related": [
+   "ocean",
+   "animal"
+  ]
+ },
+ "search-bar": {
+  "ipa": {
+   "uk": "/ˈsɜːtʃ bɑː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thanh tìm kiếm",
+    "examples": [
+     {
+      "en": "Type in the search bar.",
+      "vi": "Nhập vào thanh tìm kiếm."
+     },
+     {
+      "en": "The search bar is at the top.",
+      "vi": "Thanh tìm kiếm ở trên cùng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "search bars"
+   }
+  ],
+  "related": [
+   "design",
+   "interface"
+  ]
+ },
+ "seasoning": {
+  "ipa": {
+   "uk": "/ˈsiːzənɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "gia vị nêm, đồ nêm",
+    "examples": [
+     {
+      "en": "Add some seasoning.",
+      "vi": "Thêm chút gia vị đi."
+     },
+     {
+      "en": "Taste the soup for seasoning.",
+      "vi": "Nếm xem canh vừa vị chưa."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "flavour",
+   "taste",
+   "food"
+  ]
+ },
+ "second-floor": {
+  "ipa": {
+   "uk": "/ˌsekənd ˈflɔː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tầng hai",
+    "examples": [
+     {
+      "en": "We're on the second floor.",
+      "vi": "Chúng tôi ở tầng hai."
+     },
+     {
+      "en": "Take the lift to the second floor.",
+      "vi": "Đi thang máy lên tầng hai."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Ở Mỹ, second floor là tầng ngay trên tầng trệt. Ở Anh, tầng ngay trên tầng trệt gọi là first floor."
+  ],
+  "related": [
+   "floor",
+   "stairs"
+  ]
+ },
+ "second-half": {
+  "ipa": {
+   "uk": "/ˌsekənd ˈhɑːf/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hiệp hai",
+    "examples": [
+     {
+      "en": "We scored in the second half.",
+      "vi": "Chúng tôi ghi bàn trong hiệp hai."
+     },
+     {
+      "en": "The second half just started.",
+      "vi": "Hiệp hai vừa bắt đầu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "second halves"
+   }
+  ]
+ },
+ "sector": {
+  "ipa": {
+   "uk": "/ˈsektə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình quạt tròn",
+    "examples": [
+     {
+      "en": "Shade the sector.",
+      "vi": "Tô màu hình quạt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khu vực, lĩnh vực",
+    "examples": [
+     {
+      "en": "He works in the public sector.",
+      "vi": "Anh làm việc trong khu vực công."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sectors"
+   }
+  ],
+  "related": [
+   "geometry",
+   "shape",
+   "parallel lines",
+   "prism",
+   "regular polygon",
+   "scalene triangle"
+  ]
+ },
+ "security": {
+  "ipa": {
+   "uk": "/sɪˈkjʊərəti/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "an ninh",
+    "examples": [
+     {
+      "en": "Airport security is tight.",
+      "vi": "An ninh sân bay rất nghiêm ngặt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bảo mật",
+    "examples": [
+     {
+      "en": "Improve account security.",
+      "vi": "Tăng cường bảo mật tài khoản."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "rule",
+   "law"
+  ]
+ },
+ "security-question": {
+  "ipa": {
+   "uk": "/sɪˈkjʊərəti ˌkwestʃən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "câu hỏi bảo mật",
+    "examples": [
+     {
+      "en": "Choose a security question.",
+      "vi": "Chọn một câu hỏi bảo mật."
+     },
+     {
+      "en": "Answer the security question.",
+      "vi": "Trả lời câu hỏi bảo mật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "security questions"
+   }
+  ],
+  "related": [
+   "security",
+   "fraud"
+  ]
+ },
+ "see-you-tomorrow": {
+  "ipa": {
+   "uk": "/ˌsiː juː təˈmɒrəʊ/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "hẹn gặp lại ngày mai",
+    "examples": [
+     {
+      "en": "Bye, see you tomorrow!",
+      "vi": "Tạm biệt, mai gặp nhé!"
+     },
+     {
+      "en": "See you tomorrow at eight.",
+      "vi": "Hẹn mai gặp lúc tám giờ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "thanks",
+   "greeting"
+  ]
+ },
+ "seedless": {
+  "ipa": {
+   "uk": "/ˈsiːdləs/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "không hạt",
+    "examples": [
+     {
+      "en": "I bought seedless grapes.",
+      "vi": "Tôi mua nho không hạt."
+     },
+     {
+      "en": "Is this watermelon seedless?",
+      "vi": "Dưa hấu này không hạt à?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fruit",
+   "seed"
+  ]
+ },
+ "semester": {
+  "ipa": {
+   "uk": "/sɪˈmestə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "học kỳ",
+    "examples": [
+     {
+      "en": "The semester ends in May.",
+      "vi": "Học kỳ kết thúc vào tháng Năm."
+     },
+     {
+      "en": "I start next semester.",
+      "vi": "Tôi bắt đầu vào học kỳ tới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "semesters"
+   }
+  ],
+  "related": [
+   "exam",
+   "student",
+   "midterm",
+   "SAT",
+   "take an exam",
+   "TOEFL"
+  ]
+ },
+ "semiconductor": {
+  "ipa": {
+   "uk": "/ˌsemikənˈdʌktə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chất bán dẫn",
+    "examples": [
+     {
+      "en": "Silicon is a semiconductor.",
+      "vi": "Silic là chất bán dẫn."
+     },
+     {
+      "en": "She studies semiconductor materials.",
+      "vi": "Cô nghiên cứu vật liệu bán dẫn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "semiconductors"
+   }
+  ],
+  "related": [
+   "atom",
+   "science"
+  ]
+ },
+ "senior": {
+  "ipa": {
+   "uk": "/ˈsiːniə/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "cấp cao, thâm niên",
+    "examples": [
+     {
+      "en": "She's a senior manager.",
+      "vi": "Cô là quản lý cấp cao."
+     },
+     {
+      "en": "He's senior to me.",
+      "vi": "Anh ấy có thâm niên hơn tôi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "employee",
+   "career"
+  ]
+ },
+ "senior-citizen": {
+  "ipa": {
+   "uk": "/ˌsiːniə ˈsɪtɪzn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người cao tuổi",
+    "examples": [
+     {
+      "en": "He's a senior citizen.",
+      "vi": "Ông là người cao tuổi."
+     },
+     {
+      "en": "Ask about the senior citizen discount.",
+      "vi": "Hỏi về ưu đãi cho người cao tuổi nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "senior citizens"
+   }
+  ],
+  "related": [
+   "age",
+   "pension"
+  ]
+ },
+ "sense": {
+  "ipa": {
+   "uk": "/sens/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giác quan",
+    "examples": [
+     {
+      "en": "Dogs have a keen sense of smell.",
+      "vi": "Chó có khứu giác nhạy bén."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cảm giác",
+    "examples": [
+     {
+      "en": "I felt a sense of relief.",
+      "vi": "Tôi thấy nhẹ nhõm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "senses"
+   }
+  ],
+  "related": [
+   "personality",
+   "friend"
+  ]
+ },
+ "sensitive": {
+  "ipa": {
+   "uk": "/ˈsensətɪv/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nhạy cảm",
+    "examples": [
+     {
+      "en": "My skin is sensitive.",
+      "vi": "Da tôi nhạy cảm."
+     },
+     {
+      "en": "He's sensitive to noise.",
+      "vi": "Anh nhạy cảm với tiếng ồn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "skin",
+   "care"
+  ]
+ },
+ "sepak-takraw": {
+  "ipa": {
+   "uk": "/ˌsepæk ˈtækrɔː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cầu mây",
+    "examples": [
+     {
+      "en": "We play sepak takraw.",
+      "vi": "Chúng tôi chơi cầu mây."
+     },
+     {
+      "en": "She watched a sepak takraw match.",
+      "vi": "Cô xem một trận cầu mây."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "sport",
+   "game"
+  ]
+ },
+ "sequence": {
+  "ipa": {
+   "uk": "/ˈsiːkwəns/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dãy số",
+    "examples": [
+     {
+      "en": "Complete the sequence.",
+      "vi": "Hoàn thành dãy số."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trình tự",
+    "examples": [
+     {
+      "en": "Follow the steps in sequence.",
+      "vi": "Làm các bước theo thứ tự."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sequences"
+   }
+  ]
+ },
+ "series": {
+  "ipa": {
+   "uk": "/ˈsɪəriːz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "loạt phim, bộ phim nhiều tập",
+    "examples": [
+     {
+      "en": "I love this series.",
+      "vi": "Tôi thích loạt phim này."
+     },
+     {
+      "en": "The series has six episodes.",
+      "vi": "Bộ phim dài sáu tập."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "series"
+   }
+  ],
+  "usage_notes": [
+   "Series có cùng cách viết ở số ít và số nhiều."
+  ]
+ },
+ "serif": {
+  "ipa": {
+   "uk": "/ˈserɪf/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kiểu chữ có chân",
+    "examples": [
+     {
+      "en": "Use a serif font.",
+      "vi": "Dùng phông chữ có chân."
+     },
+     {
+      "en": "I prefer serif typefaces.",
+      "vi": "Tôi thích kiểu chữ có chân hơn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "font",
+   "typography",
+   "kerning",
+   "line height",
+   "sans serif"
+  ]
+ },
+ "servant": {
+  "ipa": {
+   "uk": "/ˈsɜːvənt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người hầu",
+    "examples": [
+     {
+      "en": "A servant opened the door.",
+      "vi": "Một người hầu mở cửa."
+     },
+     {
+      "en": "He worked as a servant.",
+      "vi": "Ông từng làm người hầu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "servants"
+   }
+  ],
+  "related": [
+   "work",
+   "staff"
+  ]
+ },
+ "service": {
+  "ipa": {
+   "uk": "/ˈsɜːvɪs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dịch vụ",
+    "examples": [
+     {
+      "en": "The service was excellent.",
+      "vi": "Dịch vụ rất tốt."
+     },
+     {
+      "en": "We offer free delivery service.",
+      "vi": "Chúng tôi cung cấp dịch vụ giao hàng miễn phí."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "services"
+   }
+  ]
+ },
+ "settle-down": {
+  "ipa": {
+   "uk": "/ˌsetl ˈdaʊn/"
+  },
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "ổn định cuộc sống",
+    "examples": [
+     {
+      "en": "They want to settle down.",
+      "vi": "Họ muốn ổn định cuộc sống."
+     }
+    ]
+   },
+   {
+    "pos": "phrasal verb",
+    "vi": "bình tĩnh, trật tự lại",
+    "examples": [
+     {
+      "en": "Please settle down, everyone.",
+      "vi": "Mọi người trật tự nào."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "settles down"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "settled down"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "settled down"
+   },
+   {
+    "label": "V-ing",
+    "form": "settling down"
+   }
+  ]
+ },
+ "sewage": {
+  "ipa": {
+   "uk": "/ˈsuːɪdʒ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nước thải sinh hoạt",
+    "examples": [
+     {
+      "en": "The plant treats sewage.",
+      "vi": "Nhà máy xử lý nước thải sinh hoạt."
+     },
+     {
+      "en": "Raw sewage polluted the river.",
+      "vi": "Nước thải chưa xử lý làm ô nhiễm sông."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "water",
+   "pollution"
+  ]
+ },
+ "sewing": {
+  "ipa": {
+   "uk": "/ˈsəʊɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "may vá",
+    "examples": [
+     {
+      "en": "I enjoy sewing.",
+      "vi": "Tôi thích may vá."
+     },
+     {
+      "en": "She teaches sewing.",
+      "vi": "Bà dạy may vá."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "sew",
+   "clothes"
+  ]
+ },
+ "sharpener": {
+  "ipa": {
+   "uk": "/ˈʃɑːpnə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dụng cụ gọt bút chì",
+    "examples": [
+     {
+      "en": "Lend me your pencil sharpener.",
+      "vi": "Cho tôi mượn đồ gọt bút chì."
+     },
+     {
+      "en": "My sharpener broke.",
+      "vi": "Đồ gọt bút chì của tôi hỏng rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sharpeners"
+   }
+  ],
+  "related": [
+   "school",
+   "classroom"
+  ]
+ },
+ "shepherd": {
+  "ipa": {
+   "uk": "/ˈʃepəd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người chăn cừu",
+    "examples": [
+     {
+      "en": "The shepherd counted his sheep.",
+      "vi": "Người chăn cừu đếm cừu."
+     },
+     {
+      "en": "We met a shepherd.",
+      "vi": "Chúng tôi gặp một người chăn cừu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shepherds"
+   }
+  ],
+  "related": [
+   "farm",
+   "cattle"
+  ]
+ },
+ "shift": {
+  "ipa": {
+   "uk": "/ʃɪft/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ca làm việc",
+    "examples": [
+     {
+      "en": "My shift starts at six.",
+      "vi": "Ca làm của tôi bắt đầu lúc sáu giờ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "dịch chuyển",
+    "examples": [
+     {
+      "en": "Shift your weight slowly.",
+      "vi": "Từ từ chuyển trọng lượng cơ thể."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shifts"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "shifts"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "shifted"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "shifted"
+   },
+   {
+    "label": "V-ing",
+    "form": "shifting"
+   }
+  ],
+  "related": [
+   "work",
+   "hours"
+  ]
+ },
+ "shiitake": {
+  "ipa": {
+   "uk": "/ʃɪˈtɑːki/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nấm hương",
+    "examples": [
+     {
+      "en": "Soak the dried shiitake.",
+      "vi": "Ngâm nấm hương khô."
+     },
+     {
+      "en": "I made shiitake soup.",
+      "vi": "Tôi nấu súp nấm hương."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "mushroom",
+   "soup",
+   "oyster mushroom",
+   "straw mushroom",
+   "wood ear mushroom"
+  ]
+ },
+ "shin": {
+  "ipa": {
+   "uk": "/ʃɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cẳng chân, ống quyển",
+    "examples": [
+     {
+      "en": "I bruised my shin.",
+      "vi": "Tôi bị bầm ống chân."
+     },
+     {
+      "en": "The ball hit my shin.",
+      "vi": "Bóng đập vào ống chân tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shins"
+   }
+  ],
+  "related": [
+   "bone",
+   "muscle"
+  ]
+ },
+ "shipping": {
+  "ipa": {
+   "uk": "/ˈʃɪpɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "việc vận chuyển hàng hóa",
+    "examples": [
+     {
+      "en": "Is shipping free?",
+      "vi": "Có miễn phí vận chuyển không?"
+     },
+     {
+      "en": "Shipping takes three days.",
+      "vi": "Giao hàng mất ba ngày."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "truck",
+   "transport",
+   "delivery",
+   "order"
+  ]
+ },
+ "shoemaker": {
+  "ipa": {
+   "uk": "/ˈʃuːmeɪkə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thợ đóng giày",
+    "examples": [
+     {
+      "en": "The shoemaker measured my feet.",
+      "vi": "Bác thợ đóng giày đo chân tôi."
+     },
+     {
+      "en": "Her father was a shoemaker.",
+      "vi": "Bố cô từng là thợ đóng giày."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shoemakers"
+   }
+  ],
+  "related": [
+   "shoe",
+   "foot",
+   "loafers",
+   "sneakers",
+   "sole"
+  ]
+ },
+ "shoplifting": {
+  "ipa": {
+   "uk": "/ˈʃɒplɪftɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tội ăn cắp ở cửa hàng",
+    "examples": [
+     {
+      "en": "He admitted shoplifting.",
+      "vi": "Anh ta thừa nhận đã ăn cắp ở cửa hàng."
+     },
+     {
+      "en": "The store reported a shoplifting incident.",
+      "vi": "Cửa hàng trình báo một vụ trộm hàng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "crime",
+   "police",
+   "kidnapping",
+   "murder",
+   "murderer",
+   "robber"
+  ]
+ },
+ "shopping": {
+  "ipa": {
+   "uk": "/ˈʃɒpɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mua sắm",
+    "examples": [
+     {
+      "en": "Let's go shopping.",
+      "vi": "Đi mua sắm nào."
+     },
+     {
+      "en": "I've finished shopping.",
+      "vi": "Tôi mua sắm xong rồi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "shop",
+   "buy"
+  ]
+ },
+ "shopping-mall": {
+  "ipa": {
+   "uk": "/ˈʃɒpɪŋ mɔːl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trung tâm thương mại",
+    "examples": [
+     {
+      "en": "The shopping mall is crowded.",
+      "vi": "Trung tâm thương mại đông người."
+     },
+     {
+      "en": "Meet me at the shopping mall.",
+      "vi": "Gặp tôi ở trung tâm thương mại nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shopping malls"
+   }
+  ],
+  "related": [
+   "shop",
+   "buy"
+  ]
+ },
+ "short-film": {
+  "ipa": {
+   "uk": "/ˌʃɔːt ˈfɪlm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phim ngắn",
+    "examples": [
+     {
+      "en": "We made a short film.",
+      "vi": "Chúng tôi làm một bộ phim ngắn."
+     },
+     {
+      "en": "The short film won a prize.",
+      "vi": "Bộ phim ngắn đoạt giải."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "short films"
+   }
+  ],
+  "usage_notes": [
+   "Short film chỉ phim có thời lượng ngắn."
+  ],
+  "related": [
+   "film",
+   "cinema",
+   "movie",
+   "premiere",
+   "prequel",
+   "remake"
+  ]
+ },
+ "short-sleeved": {
+  "ipa": {
+   "uk": "/ˌʃɔːt ˈsliːvd/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ngắn tay",
+    "examples": [
+     {
+      "en": "Wear a short-sleeved shirt.",
+      "vi": "Mặc áo sơ mi ngắn tay đi."
+     },
+     {
+      "en": "This dress is short-sleeved.",
+      "vi": "Váy này có tay ngắn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fashion",
+   "clothes",
+   "miniskirt",
+   "outfit",
+   "patterned",
+   "sleeveless"
+  ]
+ },
+ "shot": {
+  "ipa": {
+   "uk": "/ʃɒt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cú sút",
+    "examples": [
+     {
+      "en": "His shot hit the post.",
+      "vi": "Cú sút của anh trúng cột dọc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phát súng",
+    "examples": [
+     {
+      "en": "I heard a shot.",
+      "vi": "Tôi nghe một phát súng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shots"
+   }
+  ],
+  "related": [
+   "football",
+   "goal",
+   "soccer"
+  ]
+ },
+ "shower-curtain": {
+  "ipa": {
+   "uk": "/ˈʃaʊə ˌkɜːtn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rèm phòng tắm",
+    "examples": [
+     {
+      "en": "Close the shower curtain.",
+      "vi": "Kéo rèm phòng tắm lại."
+     },
+     {
+      "en": "We need a new shower curtain.",
+      "vi": "Chúng ta cần rèm phòng tắm mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shower curtains"
+   }
+  ],
+  "related": [
+   "bathroom",
+   "water"
+  ]
+ },
+ "shrub": {
+  "ipa": {
+   "uk": "/ʃrʌb/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây bụi",
+    "examples": [
+     {
+      "en": "Trim the shrub.",
+      "vi": "Tỉa cây bụi đi."
+     },
+     {
+      "en": "This shrub flowers in spring.",
+      "vi": "Cây bụi này ra hoa vào mùa xuân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "shrubs"
+   }
+  ],
+  "related": [
+   "garden",
+   "plant",
+   "flower",
+   "tree",
+   "nature"
+  ]
+ },
+ "siamese-cat": {
+  "ipa": {
+   "uk": "/ˌsaɪəmiːz ˈkæt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mèo Xiêm",
+    "examples": [
+     {
+      "en": "She owns a Siamese cat.",
+      "vi": "Cô nuôi một con mèo Xiêm."
+     },
+     {
+      "en": "Our Siamese cat has blue eyes.",
+      "vi": "Con mèo Xiêm nhà tôi có mắt xanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Siamese cats"
+   }
+  ],
+  "related": [
+   "pet",
+   "animal"
+  ]
+ },
+ "side-table": {
+  "ipa": {
+   "uk": "/ˈsaɪd ˌteɪbl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bàn phụ, bàn nhỏ",
+    "examples": [
+     {
+      "en": "Put it on the side table.",
+      "vi": "Đặt lên bàn phụ đi."
+     },
+     {
+      "en": "The side table has a drawer.",
+      "vi": "Bàn nhỏ có một ngăn kéo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "side tables"
+   }
+  ],
+  "related": [
+   "chair",
+   "furniture",
+   "room",
+   "table"
+  ]
+ },
+ "sidebar": {
+  "ipa": {
+   "uk": "/ˈsaɪdbɑː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thanh bên",
+    "examples": [
+     {
+      "en": "Hide the sidebar.",
+      "vi": "Ẩn thanh bên đi."
+     },
+     {
+      "en": "Open the sidebar.",
+      "vi": "Mở thanh bên ra."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sidebars"
+   }
+  ],
+  "related": [
+   "design",
+   "interface"
+  ]
+ },
+ "sideburns": {
+  "ipa": {
+   "uk": "/ˈsaɪdbɜːnz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tóc mai",
+    "examples": [
+     {
+      "en": "He trimmed his sideburns.",
+      "vi": "Anh tỉa tóc mai."
+     },
+     {
+      "en": "His sideburns turned grey.",
+      "vi": "Tóc mai của ông bạc đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "sideburn"
+   }
+  ],
+  "related": [
+   "hair",
+   "colour"
+  ]
+ },
+ "sidewalk": {
+  "ipa": {
+   "uk": "/ˈsaɪdwɔːk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vỉa hè (Mỹ)",
+    "examples": [
+     {
+      "en": "Stay on the sidewalk.",
+      "vi": "Hãy đi trên vỉa hè."
+     },
+     {
+      "en": "The sidewalk is narrow.",
+      "vi": "Vỉa hè hẹp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sidewalks"
+   }
+  ],
+  "related": [
+   "road",
+   "traffic"
+  ]
+ },
+ "sieve": {
+  "ipa": {
+   "uk": "/sɪv/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái rây",
+    "examples": [
+     {
+      "en": "Use a fine sieve.",
+      "vi": "Dùng rây mắt nhỏ."
+     },
+     {
+      "en": "Pour it through a sieve.",
+      "vi": "Đổ qua rây đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sieves"
+   }
+  ],
+  "related": [
+   "kitchen",
+   "cooking"
+  ]
+ },
+ "sight": {
+  "ipa": {
+   "uk": "/saɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thị giác",
+    "examples": [
+     {
+      "en": "He lost his sight.",
+      "vi": "Ông mất thị lực."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cảnh tượng",
+    "examples": [
+     {
+      "en": "The lake was a beautiful sight.",
+      "vi": "Hồ nước là một cảnh đẹp."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Lose one?s sight l? m?t th? l?c. At first sight c? ngh?a l? ngay t? c?i nh?n ??u ti?n."
+  ]
+ },
+ "sign-a-contract": {
+  "ipa": {
+   "uk": "/ˌsaɪn ə ˈkɒntrækt/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "ký hợp đồng",
+    "examples": [
+     {
+      "en": "We'll sign a contract tomorrow.",
+      "vi": "Mai chúng tôi sẽ ký hợp đồng."
+     },
+     {
+      "en": "Did you sign a contract?",
+      "vi": "Bạn đã ký hợp đồng chưa?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "signs a contract"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "signed a contract"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "signed a contract"
+   },
+   {
+    "label": "V-ing",
+    "form": "signing a contract"
+   }
+  ]
+ },
+ "silent": {
+  "ipa": {
+   "uk": "/ˈsaɪlənt/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "im lặng",
+    "examples": [
+     {
+      "en": "Please remain silent.",
+      "vi": "Xin giữ im lặng."
+     },
+     {
+      "en": "The room fell silent.",
+      "vi": "Cả phòng im phăng phắc."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Remain silent v? keep silent ??u c? ngh?a l? gi? im l?ng."
+  ]
+ },
+ "silver-medal": {
+  "ipa": {
+   "uk": "/ˌsɪlvə ˈmedl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "huy chương bạc",
+    "examples": [
+     {
+      "en": "She won a silver medal.",
+      "vi": "Cô giành huy chương bạc."
+     },
+     {
+      "en": "Show me your silver medal.",
+      "vi": "Cho tôi xem huy chương bạc của bạn đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "silver medals"
+   }
+  ],
+  "related": [
+   "athletics",
+   "competition"
+  ]
+ },
+ "sim": {
+  "ipa": {
+   "uk": "/sɪm/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "thẻ SIM",
+    "examples": [
+     {
+      "en": "Insert the SIM card.",
+      "vi": "Lắp thẻ SIM vào."
+     },
+     {
+      "en": "I bought a local SIM.",
+      "vi": "Tôi mua SIM địa phương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "SIMs"
+   }
+  ],
+  "related": [
+   "mobile",
+   "phone"
+  ]
+ },
+ "simmer": {
+  "ipa": {
+   "uk": "/ˈsɪmə/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "ninh, đun liu riu",
+    "examples": [
+     {
+      "en": "Let the soup simmer.",
+      "vi": "Để súp sôi liu riu."
+     },
+     {
+      "en": "Simmer for ten minutes.",
+      "vi": "Đun nhỏ lửa trong mười phút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "simmers"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "simmered"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "simmered"
+   },
+   {
+    "label": "V-ing",
+    "form": "simmering"
+   }
+  ],
+  "related": [
+   "cook",
+   "recipe"
+  ]
+ },
+ "simplest-form": {
+  "ipa": {
+   "uk": "/ˌsɪmplɪst ˈfɔːm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dạng tối giản",
+    "examples": [
+     {
+      "en": "Write it in its simplest form.",
+      "vi": "Viết dưới dạng tối giản."
+     },
+     {
+      "en": "Is this fraction in its simplest form?",
+      "vi": "Phân số này đã ở dạng tối giản chưa?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fraction",
+   "maths"
+  ]
+ },
+ "singing": {
+  "ipa": {
+   "uk": "/ˈsɪŋɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ca hát",
+    "examples": [
+     {
+      "en": "I love singing.",
+      "vi": "Tôi thích ca hát."
+     },
+     {
+      "en": "Her singing moved me.",
+      "vi": "Tiếng hát của cô khiến tôi xúc động."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "instrument",
+   "music"
+  ]
+ },
+ "single-bed": {
+  "ipa": {
+   "uk": "/ˌsɪŋɡl ˈbed/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giường đơn",
+    "examples": [
+     {
+      "en": "We need a single bed.",
+      "vi": "Chúng tôi cần một giường đơn."
+     },
+     {
+      "en": "The room has one single bed.",
+      "vi": "Phòng có một giường đơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "single beds"
+   }
+  ],
+  "related": [
+   "bed",
+   "blanket"
+  ]
+ },
+ "sit-down": {
+  "ipa": {
+   "uk": "/ˌsɪt ˈdaʊn/"
+  },
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "ngồi xuống",
+    "examples": [
+     {
+      "en": "Please sit down.",
+      "vi": "Mời bạn ngồi xuống."
+     },
+     {
+      "en": "Let's sit down here.",
+      "vi": "Mình ngồi đây nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "sits down"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "sat down"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "sat down"
+   },
+   {
+    "label": "V-ing",
+    "form": "sitting down"
+   }
+  ]
+ },
+ "sitcom": {
+  "ipa": {
+   "uk": "/ˈsɪtkɒm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phim hài tình huống",
+    "examples": [
+     {
+      "en": "We watched a sitcom.",
+      "vi": "Chúng tôi xem phim hài tình huống."
+     },
+     {
+      "en": "This sitcom makes me laugh.",
+      "vi": "Bộ phim hài tình huống này khiến tôi bật cười."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sitcoms"
+   }
+  ],
+  "related": [
+   "drama",
+   "television"
+  ]
+ },
+ "skateboarding": {
+  "ipa": {
+   "uk": "/ˈskeɪtbɔːdɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trượt ván",
+    "examples": [
+     {
+      "en": "He loves skateboarding.",
+      "vi": "Anh thích trượt ván."
+     },
+     {
+      "en": "I tried skateboarding yesterday.",
+      "vi": "Hôm qua tôi thử trượt ván."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "exercise",
+   "sport",
+   "hobby"
+  ]
+ },
+ "skiing": {
+  "ipa": {
+   "uk": "/ˈskiːɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trượt tuyết",
+    "examples": [
+     {
+      "en": "We went skiing.",
+      "vi": "Chúng tôi đi trượt tuyết."
+     },
+     {
+      "en": "Is skiing difficult?",
+      "vi": "Trượt tuyết có khó không?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "sport",
+   "hobby"
+  ]
+ },
+ "skill": {
+  "ipa": {
+   "uk": "/skɪl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kỹ năng",
+    "examples": [
+     {
+      "en": "Practise this skill.",
+      "vi": "Luyện kỹ năng này đi."
+     },
+     {
+      "en": "Cooking is a useful skill.",
+      "vi": "Nấu ăn là một kỹ năng hữu ích."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "skills"
+   }
+  ]
+ },
+ "skin-type": {
+  "ipa": {
+   "uk": "/ˈskɪn taɪp/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "loại da",
+    "examples": [
+     {
+      "en": "What's your skin type?",
+      "vi": "Da bạn thuộc loại nào?"
+     },
+     {
+      "en": "Choose according to your skin type.",
+      "vi": "Hãy chọn theo loại da của bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "skin types"
+   }
+  ],
+  "related": [
+   "skin",
+   "face",
+   "micellar water",
+   "pores",
+   "skincare",
+   "sunscreen"
+  ]
+ },
+ "skincare": {
+  "ipa": {
+   "uk": "/ˈskɪnkeə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chăm sóc da",
+    "examples": [
+     {
+      "en": "She sells skincare products.",
+      "vi": "Cô bán sản phẩm chăm sóc da."
+     },
+     {
+      "en": "My skincare routine is simple.",
+      "vi": "Quy trình chăm sóc da của tôi đơn giản."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "skin",
+   "face",
+   "micellar water",
+   "pores",
+   "skin type",
+   "sunscreen"
+  ]
+ },
+ "sleeping-beauty": {
+  "ipa": {
+   "uk": "/ˌsliːpɪŋ ˈbjuːti/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Người đẹp ngủ trong rừng",
+    "examples": [
+     {
+      "en": "We read Sleeping Beauty.",
+      "vi": "Chúng tôi đọc truyện Người đẹp ngủ trong rừng."
+     },
+     {
+      "en": "She played Sleeping Beauty.",
+      "vi": "Cô đóng vai Người đẹp ngủ trong rừng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fairy tale",
+   "character"
+  ]
+ },
+ "sleet": {
+  "ipa": {
+   "uk": "/sliːt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mưa tuyết",
+    "examples": [
+     {
+      "en": "Rain turned to sleet.",
+      "vi": "Mưa chuyển thành mưa tuyết."
+     },
+     {
+      "en": "Sleet hit the windows.",
+      "vi": "Mưa tuyết đập vào cửa kính."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "rain",
+   "weather",
+   "light rain",
+   "misty",
+   "overcast",
+   "rainfall"
+  ]
+ },
+ "sleeveless": {
+  "ipa": {
+   "uk": "/ˈsliːvləs/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "không tay",
+    "examples": [
+     {
+      "en": "She wore a sleeveless dress.",
+      "vi": "Cô mặc váy không tay."
+     },
+     {
+      "en": "I prefer sleeveless tops.",
+      "vi": "Tôi thích áo không tay hơn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fashion",
+   "clothes",
+   "miniskirt",
+   "outfit",
+   "patterned",
+   "short-sleeved"
+  ]
+ },
+ "slender": {
+  "ipa": {
+   "uk": "/ˈslendə/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thon thả, mảnh mai",
+    "examples": [
+     {
+      "en": "She has slender fingers.",
+      "vi": "Cô có những ngón tay thon."
+     },
+     {
+      "en": "The tree has a slender trunk.",
+      "vi": "Thân cây mảnh mai."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "body",
+   "height"
+  ]
+ },
+ "slider": {
+  "ipa": {
+   "uk": "/ˈslaɪdə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thanh trượt",
+    "examples": [
+     {
+      "en": "Drag the slider.",
+      "vi": "Kéo thanh trượt đi."
+     },
+     {
+      "en": "This slider controls volume.",
+      "vi": "Thanh trượt này điều chỉnh âm lượng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sliders"
+   }
+  ],
+  "related": [
+   "design",
+   "interface"
+  ]
+ },
+ "small-eyes": {
+  "ipa": {
+   "uk": "/ˌsmɔːl ˈaɪz/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "mắt nhỏ",
+    "examples": [
+     {
+      "en": "Moles have small eyes.",
+      "vi": "Chuột chũi có đôi mắt nhỏ."
+     },
+     {
+      "en": "Draw two small eyes.",
+      "vi": "Vẽ hai con mắt nhỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "small eye"
+   }
+  ],
+  "related": [
+   "face",
+   "nose"
+  ]
+ },
+ "smart": {
+  "ipa": {
+   "uk": "/smɑːt/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thông minh",
+    "examples": [
+     {
+      "en": "That's a smart idea.",
+      "vi": "Đó là một ý tưởng thông minh."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lịch sự, bảnh bao",
+    "examples": [
+     {
+      "en": "You look smart today.",
+      "vi": "Hôm nay bạn trông bảnh bao."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Smart th??ng ch? tr? th?ng minh. Trong l?i khen v? trang ph?c, t? n?y c? th? mang ngh?a l?ch s?, b?nh bao."
+  ]
+ },
+ "smart-tv": {
+  "ipa": {
+   "uk": "/ˌsmɑːt tiː ˈviː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tivi thông minh",
+    "examples": [
+     {
+      "en": "We bought a smart TV.",
+      "vi": "Chúng tôi mua một chiếc tivi thông minh."
+     },
+     {
+      "en": "Connect your smart TV.",
+      "vi": "Kết nối tivi thông minh của bạn đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "smart TVs"
+   }
+  ],
+  "related": [
+   "game",
+   "screen"
+  ]
+ },
+ "smartphone": {
+  "ipa": {
+   "uk": "/ˈsmɑːtfəʊn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "điện thoại thông minh",
+    "examples": [
+     {
+      "en": "Charge your smartphone.",
+      "vi": "Sạc điện thoại thông minh đi."
+     },
+     {
+      "en": "I use a smartphone.",
+      "vi": "Tôi dùng điện thoại thông minh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "smartphones"
+   }
+  ],
+  "related": [
+   "phone",
+   "device",
+   "mobile phone",
+   "voice assistant",
+   "wifi",
+   "game"
+  ]
+ },
+ "smoking": {
+  "ipa": {
+   "uk": "/ˈsməʊkɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "việc hút thuốc",
+    "examples": [
+     {
+      "en": "No smoking here.",
+      "vi": "Cấm hút thuốc ở đây."
+     },
+     {
+      "en": "He gave up smoking.",
+      "vi": "Anh đã bỏ thuốc lá."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "smoke",
+   "stop",
+   "quit",
+   "quit smoking"
+  ]
+ },
+ "snarl": {
+  "ipa": {
+   "uk": "/snɑːl/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "gầm gừ, nhe răng",
+    "examples": [
+     {
+      "en": "Dogs sometimes snarl at strangers.",
+      "vi": "Đôi khi chó gầm gừ với người lạ."
+     },
+     {
+      "en": "I heard it snarl.",
+      "vi": "Tôi nghe nó gầm gừ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "snarls"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "snarled"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "snarled"
+   },
+   {
+    "label": "V-ing",
+    "form": "snarling"
+   }
+  ],
+  "related": [
+   "animal",
+   "sound"
+  ]
+ },
+ "sneakers": {
+  "ipa": {
+   "uk": "/ˈsniːkəz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giày thể thao (Mỹ)",
+    "examples": [
+     {
+      "en": "I wear sneakers.",
+      "vi": "Tôi đi giày thể thao."
+     },
+     {
+      "en": "These sneakers fit perfectly.",
+      "vi": "Đôi giày thể thao này rất vừa chân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "sneaker"
+   }
+  ],
+  "usage_notes": [
+   "Cách gọi thông dụng ở Anh là trainers."
+  ],
+  "related": [
+   "shoe",
+   "foot",
+   "loafers",
+   "shoemaker",
+   "sole",
+   "sports"
+  ]
+ },
+ "snorkel": {
+  "ipa": {
+   "uk": "/ˈsnɔːkl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ống thở (khi lặn)",
+    "examples": [
+     {
+      "en": "I bought a snorkel.",
+      "vi": "Tôi mua một ống thở."
+     },
+     {
+      "en": "Water entered my snorkel.",
+      "vi": "Nước lọt vào ống thở của tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "snorkels"
+   }
+  ],
+  "related": [
+   "swim",
+   "sea"
+  ]
+ },
+ "snow-pea": {
+  "ipa": {
+   "uk": "/ˈsnəʊ piː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đậu Hà Lan ăn cả vỏ",
+    "examples": [
+     {
+      "en": "Try a snow pea.",
+      "vi": "Thử một quả đậu Hà Lan non đi."
+     },
+     {
+      "en": "This snow pea is crisp.",
+      "vi": "Quả đậu Hà Lan này giòn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "snow peas"
+   }
+  ],
+  "related": [
+   "fruit",
+   "ripe",
+   "bean",
+   "vegetable"
+  ]
+ },
+ "snow-white": {
+  "ipa": {
+   "uk": "/ˌsnəʊ ˈwaɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nàng Bạch Tuyết",
+    "examples": [
+     {
+      "en": "Snow White met seven dwarfs.",
+      "vi": "Bạch Tuyết gặp bảy chú lùn."
+     },
+     {
+      "en": "She played Snow White.",
+      "vi": "Cô đóng vai Bạch Tuyết."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fairy tale",
+   "character"
+  ]
+ },
+ "soap-opera": {
+  "ipa": {
+   "uk": "/ˈsəʊp ˌɒprə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phim truyền hình dài tập",
+    "examples": [
+     {
+      "en": "Mum watches a soap opera.",
+      "vi": "Mẹ xem phim truyền hình dài tập."
+     },
+     {
+      "en": "The soap opera ended yesterday.",
+      "vi": "Bộ phim truyền hình dài tập kết thúc hôm qua."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "soap operas"
+   }
+  ],
+  "related": [
+   "drama",
+   "television"
+  ]
+ },
+ "soccer": {
+  "ipa": {
+   "uk": "/ˈsɒkə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bóng đá (cách gọi Anh-Mỹ)",
+    "examples": [
+     {
+      "en": "We play soccer after school.",
+      "vi": "Chúng tôi đá bóng sau giờ học."
+     },
+     {
+      "en": "She coaches soccer.",
+      "vi": "Cô huấn luyện bóng đá."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh, môn này thường gọi là football."
+  ],
+  "related": [
+   "sport",
+   "game",
+   "football",
+   "goal",
+   "shot"
+  ]
+ },
+ "social-studies": {
+  "ipa": {
+   "uk": "/ˈsəʊʃl ˌstʌdiz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môn xã hội",
+    "examples": [
+     {
+      "en": "I teach social studies.",
+      "vi": "Tôi dạy môn xã hội."
+     },
+     {
+      "en": "We studied maps in social studies.",
+      "vi": "Chúng tôi học về bản đồ trong giờ xã hội."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "lesson",
+   "class"
+  ]
+ },
+ "sofa-bed": {
+  "ipa": {
+   "uk": "/ˈsəʊfə bed/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ghế sofa giường",
+    "examples": [
+     {
+      "en": "Unfold the sofa bed.",
+      "vi": "Mở ghế sofa giường ra đi."
+     },
+     {
+      "en": "I slept on the sofa bed.",
+      "vi": "Tôi ngủ trên ghế sofa giường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sofa beds"
+   }
+  ],
+  "related": [
+   "bed",
+   "blanket",
+   "chair",
+   "furniture"
+  ]
+ },
+ "software-engineer": {
+  "ipa": {
+   "uk": "/ˌsɒftweər ˌendʒɪˈnɪə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kỹ sư phần mềm",
+    "examples": [
+     {
+      "en": "He's a software engineer.",
+      "vi": "Anh là kỹ sư phần mềm."
+     },
+     {
+      "en": "We hired a software engineer.",
+      "vi": "Chúng tôi tuyển một kỹ sư phần mềm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "software engineers"
+   }
+  ],
+  "related": [
+   "computer",
+   "technology",
+   "AI",
+   "research",
+   "development",
+   "software"
+  ]
+ },
+ "solar": {
+  "ipa": {
+   "uk": "/ˈsəʊlə/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thuộc mặt trời",
+    "examples": [
+     {
+      "en": "They installed solar panels.",
+      "vi": "Họ lắp pin mặt trời."
+     },
+     {
+      "en": "We studied the solar system.",
+      "vi": "Chúng tôi học về hệ Mặt Trời."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "moon",
+   "sun",
+   "lunar",
+   "new moon"
+  ]
+ },
+ "solar-energy": {
+  "ipa": {
+   "uk": "/ˌsəʊlə ˈenədʒi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "năng lượng mặt trời",
+    "examples": [
+     {
+      "en": "We use solar energy.",
+      "vi": "Chúng tôi dùng năng lượng mặt trời."
+     },
+     {
+      "en": "This home runs on solar energy.",
+      "vi": "Ngôi nhà này sử dụng năng lượng mặt trời."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "environment",
+   "energy"
+  ]
+ },
+ "sole": {
+  "ipa": {
+   "uk": "/səʊl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lòng bàn chân",
+    "examples": [
+     {
+      "en": "The sole of my foot hurts.",
+      "vi": "Lòng bàn chân tôi đau."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đế giày",
+    "examples": [
+     {
+      "en": "The sole came loose.",
+      "vi": "Đế giày bị bong."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "soles"
+   }
+  ],
+  "related": [
+   "shoe",
+   "foot",
+   "loafers",
+   "shoemaker",
+   "sneakers"
+  ]
+ },
+ "solicitor": {
+  "ipa": {
+   "uk": "/səˈlɪsɪtə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "luật sư tư vấn",
+    "examples": [
+     {
+      "en": "Call your solicitor.",
+      "vi": "Gọi luật sư của bạn đi."
+     },
+     {
+      "en": "She works as a solicitor.",
+      "vi": "Cô làm luật sư tư vấn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "solicitors"
+   }
+  ],
+  "related": [
+   "law",
+   "court"
+  ]
+ },
+ "solo": {
+  "ipa": {
+   "uk": "/ˈsəʊləʊ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đơn ca, độc tấu",
+    "examples": [
+     {
+      "en": "She sang a solo.",
+      "vi": "Cô hát đơn ca."
+     },
+     {
+      "en": "I loved the guitar solo.",
+      "vi": "Tôi thích đoạn độc tấu ghi-ta."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "solos"
+   }
+  ],
+  "related": [
+   "music",
+   "song",
+   "performance",
+   "stage"
+  ]
+ },
+ "songwriter": {
+  "ipa": {
+   "uk": "/ˈsɒŋraɪtə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người viết bài hát, nhạc sĩ sáng tác",
+    "examples": [
+     {
+      "en": "She's a gifted songwriter.",
+      "vi": "Cô là nhạc sĩ sáng tác tài năng."
+     },
+     {
+      "en": "I met the songwriter.",
+      "vi": "Tôi gặp người viết bài hát."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "songwriters"
+   }
+  ],
+  "related": [
+   "music",
+   "song"
+  ]
+ },
+ "sorbet": {
+  "ipa": {
+   "uk": "/ˈsɔːbeɪ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kem trái cây (sorbet)",
+    "examples": [
+     {
+      "en": "Try the mango sorbet.",
+      "vi": "Thử kem xoài đi."
+     },
+     {
+      "en": "I made lemon sorbet.",
+      "vi": "Tôi làm kem chanh."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "dessert",
+   "sweet"
+  ]
+ },
+ "sore": {
+  "ipa": {
+   "uk": "/sɔː/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đau, nhức",
+    "examples": [
+     {
+      "en": "My legs are sore.",
+      "vi": "Chân tôi đau nhức."
+     },
+     {
+      "en": "I have a sore throat.",
+      "vi": "Tôi bị đau họng."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "D?ng sore tr??c t?n b? ph?n c? th? b? ?au, ch?ng h?n a sore throat ho?c sore muscles."
+  ]
+ },
+ "sort": {
+  "ipa": {
+   "uk": "/sɔːt/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "sắp xếp",
+    "examples": [
+     {
+      "en": "Sort by date.",
+      "vi": "Sắp xếp theo ngày."
+     },
+     {
+      "en": "Help me sort these files.",
+      "vi": "Giúp tôi sắp xếp các tệp này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "sorts"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "sorted"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "sorted"
+   },
+   {
+    "label": "V-ing",
+    "form": "sorting"
+   }
+  ]
+ },
+ "sort-rubbish": {
+  "ipa": {
+   "uk": "/ˌsɔːt ˈrʌbɪʃ/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "phân loại rác",
+    "examples": [
+     {
+      "en": "We sort rubbish at home.",
+      "vi": "Chúng tôi phân loại rác tại nhà."
+     },
+     {
+      "en": "How do you sort rubbish?",
+      "vi": "Bạn phân loại rác thế nào?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "sorts rubbish"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "sorted rubbish"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "sorted rubbish"
+   },
+   {
+    "label": "V-ing",
+    "form": "sorting rubbish"
+   }
+  ],
+  "related": [
+   "waste",
+   "reuse",
+   "recycled",
+   "recycling",
+   "trash",
+   "trash can"
+  ]
+ },
+ "south-america": {
+  "ipa": {
+   "uk": "/ˌsaʊθ əˈmerɪkə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Nam Mỹ",
+    "examples": [
+     {
+      "en": "She visited South America.",
+      "vi": "Cô đến thăm Nam Mỹ."
+     },
+     {
+      "en": "Peru is in South America.",
+      "vi": "Peru nằm ở Nam Mỹ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "travel",
+   "America",
+   "region",
+   "geography",
+   "map"
+  ]
+ },
+ "south-asia": {
+  "ipa": {
+   "uk": "/ˌsaʊθ ˈeɪʒə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Nam Á",
+    "examples": [
+     {
+      "en": "We travelled across South Asia.",
+      "vi": "Chúng tôi đi khắp Nam Á."
+     },
+     {
+      "en": "Nepal is in South Asia.",
+      "vi": "Nepal nằm ở Nam Á."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "geography",
+   "map"
+  ]
+ },
+ "south-pole": {
+  "ipa": {
+   "uk": "/ˌsaʊθ ˈpəʊl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Nam Cực",
+    "examples": [
+     {
+      "en": "They reached the South Pole.",
+      "vi": "Họ đến được cực Nam."
+     },
+     {
+      "en": "Find the South Pole on this globe.",
+      "vi": "Hãy tìm cực Nam trên quả địa cầu này."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "South Pole chỉ điểm cực Nam của Trái Đất. Antarctica là châu Nam Cực."
+  ]
+ },
+ "southeast-asia": {
+  "ipa": {
+   "uk": "/ˌsaʊθiːst ˈeɪʒə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Đông Nam Á",
+    "examples": [
+     {
+      "en": "Vietnam is in Southeast Asia.",
+      "vi": "Việt Nam thuộc Đông Nam Á."
+     },
+     {
+      "en": "We explored Southeast Asia.",
+      "vi": "Chúng tôi khám phá Đông Nam Á."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "geography",
+   "map"
+  ]
+ },
+ "souvenir-shop": {
+  "ipa": {
+   "uk": "/ˈsuːvənɪə ʃɒp/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cửa hàng lưu niệm",
+    "examples": [
+     {
+      "en": "There's a souvenir shop nearby.",
+      "vi": "Gần đây có một cửa hàng lưu niệm."
+     },
+     {
+      "en": "The souvenir shop sells postcards.",
+      "vi": "Cửa hàng lưu niệm bán bưu thiếp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "souvenir shops"
+   }
+  ],
+  "related": [
+   "travel",
+   "souvenir"
+  ]
+ },
+ "sovereign": {
+  "ipa": {
+   "uk": "/ˈsɒvrɪn/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "có chủ quyền",
+    "examples": [
+     {
+      "en": "It's a sovereign state.",
+      "vi": "Đó là một quốc gia có chủ quyền."
+     },
+     {
+      "en": "They remained sovereign.",
+      "vi": "Họ vẫn giữ chủ quyền."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "A sovereign state l? m?t qu?c gia c? quy?n t? quy?t c?c v?n ?? c?a m?nh."
+  ]
+ },
+ "spa": {
+  "ipa": {
+   "uk": "/spɑː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "spa, cơ sở chăm sóc sắc đẹp",
+    "examples": [
+     {
+      "en": "We visited a spa.",
+      "vi": "Chúng tôi đến spa."
+     },
+     {
+      "en": "The spa offers massages.",
+      "vi": "Spa có dịch vụ mát xa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spas"
+   }
+  ],
+  "related": [
+   "beauty",
+   "salon"
+  ]
+ },
+ "space-probe": {
+  "ipa": {
+   "uk": "/ˈspeɪs prəʊb/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tàu thăm dò vũ trụ",
+    "examples": [
+     {
+      "en": "They launched a space probe.",
+      "vi": "Họ phóng tàu thăm dò vũ trụ."
+     },
+     {
+      "en": "The space probe sent images.",
+      "vi": "Tàu thăm dò vũ trụ gửi ảnh về."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "space probes"
+   }
+  ],
+  "related": [
+   "star",
+   "space",
+   "light year",
+   "meteorite",
+   "nebula",
+   "outer space"
+  ]
+ },
+ "space-travel": {
+  "ipa": {
+   "uk": "/ˈspeɪs ˌtrævl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "du hành vũ trụ",
+    "examples": [
+     {
+      "en": "I dream of space travel.",
+      "vi": "Tôi mơ được du hành vũ trụ."
+     },
+     {
+      "en": "Space travel is expensive.",
+      "vi": "Du hành vũ trụ rất tốn kém."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "space",
+   "astronaut",
+   "NASA",
+   "space probe",
+   "spacewalk",
+   "UFO"
+  ]
+ },
+ "spacewalk": {
+  "ipa": {
+   "uk": "/ˈspeɪswɔːk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuyến đi bộ ngoài không gian",
+    "examples": [
+     {
+      "en": "She completed a spacewalk.",
+      "vi": "Cô hoàn thành một chuyến đi bộ ngoài không gian."
+     },
+     {
+      "en": "The spacewalk lasted hours.",
+      "vi": "Chuyến đi bộ ngoài không gian kéo dài nhiều giờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spacewalks"
+   }
+  ],
+  "related": [
+   "space",
+   "astronaut",
+   "NASA",
+   "space probe",
+   "space travel",
+   "UFO"
+  ]
+ },
+ "special-occasion": {
+  "ipa": {
+   "uk": "/ˌspeʃl əˈkeɪʒn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dịp đặc biệt",
+    "examples": [
+     {
+      "en": "It's a special occasion.",
+      "vi": "Đây là một dịp đặc biệt."
+     },
+     {
+      "en": "Save it for a special occasion.",
+      "vi": "Để dành cho dịp đặc biệt nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "special occasions"
+   }
+  ],
+  "related": [
+   "celebration",
+   "card"
+  ]
+ },
+ "specials": {
+  "ipa": {
+   "uk": "/ˈspeʃlz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "món đặc biệt trong ngày",
+    "examples": [
+     {
+      "en": "What are today's specials?",
+      "vi": "Hôm nay có món đặc biệt gì?"
+     },
+     {
+      "en": "The waiter listed the specials.",
+      "vi": "Người phục vụ kể tên các món đặc biệt trong ngày."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "menu",
+   "restaurant"
+  ]
+ },
+ "species": {
+  "ipa": {
+   "uk": "/ˈspiːʃiːz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "loài",
+    "examples": [
+     {
+      "en": "We discovered a new species.",
+      "vi": "Chúng tôi phát hiện một loài mới."
+     },
+     {
+      "en": "Many species live here.",
+      "vi": "Nhiều loài sống ở đây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "species"
+   }
+  ],
+  "usage_notes": [
+   "Cả một loài và nhiều loài đều viết là species."
+  ]
+ },
+ "spice-rack": {
+  "ipa": {
+   "uk": "/ˈspaɪs ræk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kệ gia vị",
+    "examples": [
+     {
+      "en": "I built a spice rack.",
+      "vi": "Tôi đóng một kệ gia vị."
+     },
+     {
+      "en": "Check the spice rack.",
+      "vi": "Xem trên kệ gia vị đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spice racks"
+   }
+  ],
+  "related": [
+   "spice",
+   "cooking"
+  ]
+ },
+ "spirit": {
+  "ipa": {
+   "uk": "/ˈspɪrɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "linh hồn, thần linh",
+    "examples": [
+     {
+      "en": "They believe an evil spirit lives here.",
+      "vi": "Họ tin có ma quỷ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tinh thần",
+    "examples": [
+     {
+      "en": "We showed team spirit.",
+      "vi": "Chúng tôi thể hiện tinh thần đồng đội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spirits"
+   }
+  ],
+  "related": [
+   "belief",
+   "faith"
+  ]
+ },
+ "spiritual": {
+  "ipa": {
+   "uk": "/ˈspɪrɪtʃuəl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thuộc về tâm linh",
+    "examples": [
+     {
+      "en": "It's a spiritual journey.",
+      "vi": "Đó là hành trình tâm linh."
+     },
+     {
+      "en": "Music meets a spiritual need.",
+      "vi": "Âm nhạc đáp ứng một nhu cầu tinh thần."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "belief",
+   "faith"
+  ]
+ },
+ "spoofing": {
+  "ipa": {
+   "uk": "/ˈspuːfɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giả mạo (số điện thoại, email, địa chỉ)",
+    "examples": [
+     {
+      "en": "The filter detects email spoofing.",
+      "vi": "Bộ lọc phát hiện hành vi giả mạo email."
+     },
+     {
+      "en": "We discussed caller ID spoofing.",
+      "vi": "Chúng tôi thảo luận về việc giả mạo số gọi đến."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "security",
+   "fraud"
+  ]
+ },
+ "sports-car": {
+  "ipa": {
+   "uk": "/ˈspɔːts kɑː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe thể thao",
+    "examples": [
+     {
+      "en": "He drives a sports car.",
+      "vi": "Anh lái xe thể thao."
+     },
+     {
+      "en": "I drew a sports car.",
+      "vi": "Tôi vẽ một chiếc xe thể thao."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sports cars"
+   }
+  ],
+  "related": [
+   "vehicle",
+   "driver"
+  ]
+ },
+ "sportsman": {
+  "ipa": {
+   "uk": "/ˈspɔːtsmən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nam vận động viên",
+    "examples": [
+     {
+      "en": "He's a talented sportsman.",
+      "vi": "Anh là nam vận động viên tài năng."
+     },
+     {
+      "en": "The sportsman retired.",
+      "vi": "Nam vận động viên đó đã giải nghệ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sportsmen"
+   }
+  ],
+  "related": [
+   "sport",
+   "athlete"
+  ]
+ },
+ "sportswear": {
+  "ipa": {
+   "uk": "/ˈspɔːtsweə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồ thể thao",
+    "examples": [
+     {
+      "en": "We sell sportswear.",
+      "vi": "Chúng tôi bán đồ thể thao."
+     },
+     {
+      "en": "Wear comfortable sportswear.",
+      "vi": "Mặc đồ thể thao thoải mái nhé."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "sports",
+   "clothes"
+  ]
+ },
+ "sportswoman": {
+  "ipa": {
+   "uk": "/ˈspɔːtswʊmən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nữ vận động viên",
+    "examples": [
+     {
+      "en": "She's a professional sportswoman.",
+      "vi": "Cô là nữ vận động viên chuyên nghiệp."
+     },
+     {
+      "en": "The sportswoman won gold.",
+      "vi": "Nữ vận động viên giành huy chương vàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sportswomen"
+   }
+  ],
+  "related": [
+   "sport",
+   "athlete"
+  ]
+ },
+ "spotless": {
+  "ipa": {
+   "uk": "/ˈspɒtləs/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "sạch bong",
+    "examples": [
+     {
+      "en": "The kitchen is spotless.",
+      "vi": "Bếp sạch bong."
+     },
+     {
+      "en": "Keep the floor spotless.",
+      "vi": "Giữ sàn nhà thật sạch."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "clean",
+   "tidy"
+  ]
+ },
+ "spouse": {
+  "ipa": {
+   "uk": "/spaʊs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vợ hoặc chồng",
+    "examples": [
+     {
+      "en": "Bring your spouse.",
+      "vi": "Hãy đưa vợ hoặc chồng đi cùng."
+     },
+     {
+      "en": "Is your spouse coming?",
+      "vi": "Vợ hoặc chồng bạn có đến không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spouses"
+   }
+  ],
+  "related": [
+   "couple",
+   "love"
+  ]
+ },
+ "spring-onion": {
+  "ipa": {
+   "uk": "/ˌsprɪŋ ˈʌnjən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hành lá",
+    "examples": [
+     {
+      "en": "Chop a spring onion.",
+      "vi": "Thái một cây hành lá."
+     },
+     {
+      "en": "Add some spring onion.",
+      "vi": "Thêm chút hành lá đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "spring onions"
+   }
+  ],
+  "related": [
+   "bread",
+   "sandwich"
+  ]
+ },
+ "square-root": {
+  "ipa": {
+   "uk": "/ˌskweə ˈruːt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "căn bậc hai",
+    "examples": [
+     {
+      "en": "Find the square root of nine.",
+      "vi": "Tìm căn bậc hai của chín."
+     },
+     {
+      "en": "Three is a square root of nine.",
+      "vi": "Ba là một căn bậc hai của chín."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "square roots"
+   }
+  ],
+  "usage_notes": [
+   "Chín có hai căn bậc hai là 3 và −3. Ký hiệu √9 biểu thị căn không âm là 3."
+  ],
+  "related": [
+   "number",
+   "maths",
+   "math",
+   "mathematics",
+   "mental maths",
+   "minus sign"
+  ]
+ },
+ "stainless-steel": {
+  "ipa": {
+   "uk": "/ˌsteɪnləs ˈstiːl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thép không gỉ, inox",
+    "examples": [
+     {
+      "en": "It's made of stainless steel.",
+      "vi": "Nó làm bằng thép không gỉ."
+     },
+     {
+      "en": "We use stainless steel pans.",
+      "vi": "Chúng tôi dùng chảo inox."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "metal",
+   "kitchen"
+  ]
+ },
+ "staircase": {
+  "ipa": {
+   "uk": "/ˈsteəkeɪs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cầu thang",
+    "examples": [
+     {
+      "en": "Take the main staircase.",
+      "vi": "Đi cầu thang chính."
+     },
+     {
+      "en": "The staircase is steep.",
+      "vi": "Cầu thang dốc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "staircases"
+   }
+  ],
+  "related": [
+   "floor",
+   "stairs"
+  ]
+ },
+ "stand-up": {
+  "ipa": {
+   "uk": "/ˌstænd ˈʌp/"
+  },
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "đứng lên",
+    "examples": [
+     {
+      "en": "Please stand up.",
+      "vi": "Mời bạn đứng lên."
+     },
+     {
+      "en": "Can you stand up?",
+      "vi": "Bạn có thể đứng lên không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "stands up"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "stood up"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "stood up"
+   },
+   {
+    "label": "V-ing",
+    "form": "standing up"
+   }
+  ]
+ },
+ "standing-fan": {
+  "ipa": {
+   "uk": "/ˈstændɪŋ fæn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quạt cây",
+    "examples": [
+     {
+      "en": "Turn on the standing fan.",
+      "vi": "Bật quạt cây đi."
+     },
+     {
+      "en": "Move the standing fan closer.",
+      "vi": "Đưa quạt cây lại gần hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "standing fans"
+   }
+  ],
+  "related": [
+   "temperature",
+   "room"
+  ]
+ },
+ "starling": {
+  "ipa": {
+   "uk": "/ˈstɑːlɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chim sáo đá",
+    "examples": [
+     {
+      "en": "A starling sang.",
+      "vi": "Một con chim sáo đá hót."
+     },
+     {
+      "en": "We spotted a starling.",
+      "vi": "Chúng tôi thấy một con chim sáo đá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "starlings"
+   }
+  ],
+  "related": [
+   "bird",
+   "wing",
+   "lovebird",
+   "macaw",
+   "myna"
+  ]
+ },
+ "stepdaughter": {
+  "ipa": {
+   "uk": "/ˈstepdɔːtə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con gái riêng (của vợ hoặc chồng)",
+    "examples": [
+     {
+      "en": "His stepdaughter studies law.",
+      "vi": "Con gái riêng của vợ anh học luật."
+     },
+     {
+      "en": "She raised her stepdaughter.",
+      "vi": "Bà nuôi con gái riêng của chồng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stepdaughters"
+   }
+  ],
+  "related": [
+   "family",
+   "parent",
+   "stepsister",
+   "stepson"
+  ]
+ },
+ "stepsister": {
+  "ipa": {
+   "uk": "/ˈstepsɪstə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chị hoặc em gái kế",
+    "examples": [
+     {
+      "en": "My stepsister called.",
+      "vi": "Chị kế gọi cho tôi."
+     },
+     {
+      "en": "I share a room with my stepsister.",
+      "vi": "Tôi ở chung phòng với em gái kế."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stepsisters"
+   }
+  ],
+  "related": [
+   "family",
+   "parent",
+   "stepdaughter",
+   "stepson"
+  ]
+ },
+ "stepson": {
+  "ipa": {
+   "uk": "/ˈstepsʌn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con trai riêng (của vợ hoặc chồng)",
+    "examples": [
+     {
+      "en": "Her stepson plays drums.",
+      "vi": "Con trai riêng của chồng cô chơi trống."
+     },
+     {
+      "en": "He adopted his stepson.",
+      "vi": "Ông nhận con trai riêng của vợ làm con nuôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stepsons"
+   }
+  ],
+  "related": [
+   "family",
+   "parent",
+   "stepdaughter",
+   "stepsister"
+  ]
+ },
+ "sterile": {
+  "ipa": {
+   "uk": "/ˈsteraɪl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "vô trùng",
+    "examples": [
+     {
+      "en": "The instruments are sterile.",
+      "vi": "Các dụng cụ đã vô trùng."
+     },
+     {
+      "en": "Open the sterile pack.",
+      "vi": "Mở gói vô trùng đi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "protection",
+   "safety"
+  ]
+ },
+ "steriliser": {
+  "ipa": {
+   "uk": "/ˈsterəlaɪzə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy tiệt trùng bình sữa",
+    "examples": [
+     {
+      "en": "We bought a bottle steriliser.",
+      "vi": "Chúng tôi mua máy tiệt trùng bình sữa."
+     },
+     {
+      "en": "The steriliser switched off.",
+      "vi": "Máy tiệt trùng đã tắt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sterilisers"
+   }
+  ],
+  "related": [
+   "baby",
+   "care"
+  ]
+ },
+ "stew": {
+  "ipa": {
+   "uk": "/stjuː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "món hầm",
+    "examples": [
+     {
+      "en": "Stir the stew.",
+      "vi": "Khuấy món hầm đi."
+     },
+     {
+      "en": "Dad made beef stew.",
+      "vi": "Bố làm món bò hầm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stews"
+   }
+  ],
+  "related": [
+   "cook",
+   "recipe",
+   "taste",
+   "food"
+  ]
+ },
+ "steward": {
+  "ipa": {
+   "uk": "/ˈstjuːəd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nam tiếp viên (máy bay, tàu)",
+    "examples": [
+     {
+      "en": "The steward served tea.",
+      "vi": "Nam tiếp viên phục vụ trà."
+     },
+     {
+      "en": "Ask the steward.",
+      "vi": "Hỏi nam tiếp viên đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stewards"
+   }
+  ],
+  "related": [
+   "work",
+   "staff"
+  ]
+ },
+ "stink-bug": {
+  "ipa": {
+   "uk": "/ˈstɪŋk bʌɡ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bọ xít",
+    "examples": [
+     {
+      "en": "A stink bug landed here.",
+      "vi": "Một con bọ xít đậu ở đây."
+     },
+     {
+      "en": "I found a stink bug.",
+      "vi": "Tôi thấy một con bọ xít."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stink bugs"
+   }
+  ],
+  "related": [
+   "insect",
+   "bug"
+  ]
+ },
+ "stockings": {
+  "ipa": {
+   "uk": "/ˈstɒkɪŋz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tất dài",
+    "examples": [
+     {
+      "en": "She wore black stockings.",
+      "vi": "Cô mang tất dài màu đen."
+     },
+     {
+      "en": "My stockings tore.",
+      "vi": "Tất dài của tôi bị rách."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "stocking"
+   }
+  ],
+  "related": [
+   "sew",
+   "clothes"
+  ]
+ },
+ "stocky": {
+  "ipa": {
+   "uk": "/ˈstɒki/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thấp đậm, chắc nịch",
+    "examples": [
+     {
+      "en": "He's short and stocky.",
+      "vi": "Anh thấp và chắc nịch."
+     },
+     {
+      "en": "The dog has a stocky build.",
+      "vi": "Con chó có thân hình chắc nịch."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "body",
+   "height"
+  ]
+ },
+ "stone-age": {
+  "ipa": {
+   "uk": "/ˈstəʊn eɪdʒ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thời kỳ đồ đá",
+    "examples": [
+     {
+      "en": "We studied the Stone Age.",
+      "vi": "Chúng tôi học về thời kỳ đồ đá."
+     },
+     {
+      "en": "These tools date from the Stone Age.",
+      "vi": "Những dụng cụ này có từ thời kỳ đồ đá."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "century",
+   "year"
+  ]
+ },
+ "storage-box": {
+  "ipa": {
+   "uk": "/ˈstɔːrɪdʒ bɒks/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hộp đựng đồ",
+    "examples": [
+     {
+      "en": "Label each storage box.",
+      "vi": "Dán nhãn từng hộp đựng đồ."
+     },
+     {
+      "en": "Open the storage box.",
+      "vi": "Mở hộp đựng đồ ra."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "storage boxes"
+   }
+  ],
+  "related": [
+   "bag",
+   "storage"
+  ]
+ },
+ "store": {
+  "ipa": {
+   "uk": "/stɔː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cửa hàng",
+    "examples": [
+     {
+      "en": "The store is closed.",
+      "vi": "Cửa hàng đã đóng cửa."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cất giữ",
+    "examples": [
+     {
+      "en": "Store it here.",
+      "vi": "Cất nó ở đây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stores"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "stores"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "stored"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "stored"
+   },
+   {
+    "label": "V-ing",
+    "form": "storing"
+   }
+  ],
+  "related": [
+   "shop",
+   "buy"
+  ]
+ },
+ "story": {
+  "ipa": {
+   "uk": "/ˈstɔːri/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "câu chuyện",
+    "examples": [
+     {
+      "en": "Tell me a story.",
+      "vi": "Kể tôi nghe một câu chuyện đi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tin ngắn trên mạng xã hội",
+    "examples": [
+     {
+      "en": "She shared a story online.",
+      "vi": "Cô đăng một tin lên mạng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stories"
+   }
+  ]
+ },
+ "straight-line": {
+  "ipa": {
+   "uk": "/ˌstreɪt ˈlaɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đường thẳng",
+    "examples": [
+     {
+      "en": "Draw a straight line.",
+      "vi": "Vẽ một đường thẳng."
+     },
+     {
+      "en": "Stand in a straight line.",
+      "vi": "Đứng thành hàng thẳng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "straight lines"
+   }
+  ],
+  "related": [
+   "geometry",
+   "shape",
+   "parallel lines",
+   "prism",
+   "regular polygon",
+   "scalene triangle"
+  ]
+ },
+ "strait": {
+  "ipa": {
+   "uk": "/streɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "eo biển",
+    "examples": [
+     {
+      "en": "We crossed the strait.",
+      "vi": "Chúng tôi vượt eo biển."
+     },
+     {
+      "en": "The strait is narrow.",
+      "vi": "Eo biển hẹp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "straits"
+   }
+  ]
+ },
+ "strategy": {
+  "ipa": {
+   "uk": "/ˈstrætədʒi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chiến lược",
+    "examples": [
+     {
+      "en": "Try another strategy.",
+      "vi": "Thử chiến lược khác đi."
+     },
+     {
+      "en": "Our strategy worked.",
+      "vi": "Chiến lược của chúng tôi đã có hiệu quả."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "strategies"
+   }
+  ],
+  "related": [
+   "plan",
+   "goal"
+  ]
+ },
+ "straw-mushroom": {
+  "ipa": {
+   "uk": "/ˈstrɔː ˌmʌʃrʊm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nấm rơm",
+    "examples": [
+     {
+      "en": "Slice each straw mushroom.",
+      "vi": "Thái từng cây nấm rơm."
+     },
+     {
+      "en": "Try the straw mushroom soup.",
+      "vi": "Thử món canh nấm rơm đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "straw mushrooms"
+   }
+  ],
+  "related": [
+   "mushroom",
+   "soup",
+   "oyster mushroom",
+   "shiitake",
+   "wood ear mushroom"
+  ]
+ },
+ "streaming": {
+  "ipa": {
+   "uk": "/ˈstriːmɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phát trực tuyến",
+    "examples": [
+     {
+      "en": "Live streaming begins soon.",
+      "vi": "Buổi phát trực tiếp sắp bắt đầu."
+     },
+     {
+      "en": "We use a streaming service.",
+      "vi": "Chúng tôi dùng dịch vụ phát trực tuyến."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "audio",
+   "music"
+  ]
+ },
+ "stress": {
+  "ipa": {
+   "uk": "/stres/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự căng thẳng",
+    "examples": [
+     {
+      "en": "Exercise relieves stress.",
+      "vi": "Tập thể dục giúp giảm căng thẳng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trọng âm",
+    "examples": [
+     {
+      "en": "Where's the stress in this word?",
+      "vi": "Trọng âm của từ này ở đâu?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "pressure",
+   "work",
+   "stressful"
+  ]
+ },
+ "stressful": {
+  "ipa": {
+   "uk": "/ˈstresfl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "căng thẳng",
+    "examples": [
+     {
+      "en": "Exams are stressful.",
+      "vi": "Thi cử gây căng thẳng."
+     },
+     {
+      "en": "I had a stressful day.",
+      "vi": "Tôi có một ngày căng thẳng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "pressure",
+   "work",
+   "stress"
+  ]
+ },
+ "stroller": {
+  "ipa": {
+   "uk": "/ˈstrəʊlə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe đẩy em bé (Mỹ)",
+    "examples": [
+     {
+      "en": "Fold the stroller.",
+      "vi": "Gấp xe đẩy lại."
+     },
+     {
+      "en": "The baby slept in the stroller.",
+      "vi": "Bé ngủ trong xe đẩy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "strollers"
+   }
+  ],
+  "related": [
+   "baby",
+   "care"
+  ]
+ },
+ "stubble": {
+  "ipa": {
+   "uk": "/ˈstʌbl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "râu lún phún",
+    "examples": [
+     {
+      "en": "He has dark stubble.",
+      "vi": "Anh có râu đen lún phún."
+     },
+     {
+      "en": "His stubble feels rough.",
+      "vi": "Râu mới mọc của anh sờ ráp."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "hair",
+   "beard"
+  ]
+ },
+ "study-hard": {
+  "ipa": {
+   "uk": "/ˌstʌdi ˈhɑːd/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "học chăm chỉ",
+    "examples": [
+     {
+      "en": "I study hard every day.",
+      "vi": "Tôi học chăm chỉ mỗi ngày."
+     },
+     {
+      "en": "You need to study hard.",
+      "vi": "Bạn cần học chăm chỉ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "studies hard"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "studied hard"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "studied hard"
+   },
+   {
+    "label": "V-ing",
+    "form": "studying hard"
+   }
+  ],
+  "related": [
+   "learn",
+   "study"
+  ]
+ },
+ "stuffed-animal": {
+  "ipa": {
+   "uk": "/ˌstʌft ˈænɪml/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thú nhồi bông",
+    "examples": [
+     {
+      "en": "She hugged a stuffed animal.",
+      "vi": "Bé ôm một con thú nhồi bông."
+     },
+     {
+      "en": "I won a stuffed animal.",
+      "vi": "Tôi trúng một con thú nhồi bông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stuffed animals"
+   }
+  ],
+  "related": [
+   "child",
+   "toy",
+   "paper",
+   "craft"
+  ]
+ },
+ "stunt": {
+  "ipa": {
+   "uk": "/stʌnt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "pha nguy hiểm, pha mạo hiểm",
+    "examples": [
+     {
+      "en": "He performed a dangerous stunt.",
+      "vi": "Anh thực hiện một pha mạo hiểm."
+     },
+     {
+      "en": "The stunt looked real.",
+      "vi": "Pha mạo hiểm trông như thật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "stunts"
+   }
+  ],
+  "related": [
+   "film",
+   "director",
+   "producer",
+   "screenwriter"
+  ]
+ },
+ "stupid": {
+  "ipa": {
+   "uk": "/ˈstjuːpɪd/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ngốc nghếch",
+    "examples": [
+     {
+      "en": "That was a stupid mistake.",
+      "vi": "Đó là lỗi ngớ ngẩn."
+     },
+     {
+      "en": "I felt stupid.",
+      "vi": "Tôi thấy mình thật ngốc nghếch."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "G?i tr?c ti?p m?t ng??i l? stupid d? g?y x?c ph?m. A stupid mistake ch? m?t sai l?m ng? ng?n."
+  ]
+ },
+ "style-guide": {
+  "ipa": {
+   "uk": "/ˈstaɪl ɡaɪd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bộ quy chuẩn thiết kế",
+    "examples": [
+     {
+      "en": "Follow the style guide.",
+      "vi": "Làm theo bộ quy chuẩn thiết kế nhé."
+     },
+     {
+      "en": "Our style guide lists approved colours.",
+      "vi": "Bộ quy chuẩn thiết kế của chúng tôi liệt kê các màu được duyệt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "style guides"
+   }
+  ],
+  "related": [
+   "design",
+   "brand"
+  ]
+ },
+ "stylish": {
+  "ipa": {
+   "uk": "/ˈstaɪlɪʃ/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "sành điệu",
+    "examples": [
+     {
+      "en": "You look stylish.",
+      "vi": "Bạn trông sành điệu đấy."
+     },
+     {
+      "en": "She bought a stylish coat.",
+      "vi": "Cô mua áo khoác sành điệu."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fashion",
+   "clothes",
+   "miniskirt",
+   "outfit",
+   "patterned",
+   "short-sleeved"
+  ]
+ },
+ "subscribe": {
+  "ipa": {
+   "uk": "/səbˈskraɪb/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đăng ký theo dõi",
+    "examples": [
+     {
+      "en": "Subscribe to our channel.",
+      "vi": "Đăng ký theo dõi kênh của chúng tôi."
+     },
+     {
+      "en": "How do I subscribe?",
+      "vi": "Làm sao để đăng ký theo dõi?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "subscribes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "subscribed"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "subscribed"
+   },
+   {
+    "label": "V-ing",
+    "form": "subscribing"
+   }
+  ],
+  "usage_notes": [
+   "Subscribe to a channel là đăng ký theo dõi một kênh."
+  ],
+  "related": [
+   "channel",
+   "video"
+  ]
+ },
+ "subway": {
+  "ipa": {
+   "uk": "/ˈsʌbweɪ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tàu điện ngầm (Mỹ)",
+    "examples": [
+     {
+      "en": "We took the subway.",
+      "vi": "Chúng tôi đi tàu điện ngầm."
+     },
+     {
+      "en": "Where's the subway station?",
+      "vi": "Ga tàu điện ngầm ở đâu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "subways"
+   }
+  ],
+  "related": [
+   "transport",
+   "station"
+  ]
+ },
+ "succulent": {
+  "ipa": {
+   "uk": "/ˈsʌkjələnt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây mọng nước, sen đá",
+    "examples": [
+     {
+      "en": "I bought a succulent.",
+      "vi": "Tôi mua một cây mọng nước."
+     },
+     {
+      "en": "This succulent stores water.",
+      "vi": "Cây mọng nước này trữ nước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "succulents"
+   }
+  ],
+  "related": [
+   "plant",
+   "flower",
+   "material"
+  ]
+ },
+ "summit": {
+  "ipa": {
+   "uk": "/ˈsʌmɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đỉnh núi",
+    "examples": [
+     {
+      "en": "We reached the summit.",
+      "vi": "Chúng tôi lên đến đỉnh núi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hội nghị thượng đỉnh",
+    "examples": [
+     {
+      "en": "Leaders attended the summit.",
+      "vi": "Các nhà lãnh đạo dự hội nghị thượng đỉnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "summits"
+   }
+  ]
+ },
+ "sunscreen": {
+  "ipa": {
+   "uk": "/ˈsʌnskriːn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kem chống nắng",
+    "examples": [
+     {
+      "en": "Apply sunscreen.",
+      "vi": "Thoa kem chống nắng đi."
+     },
+     {
+      "en": "I packed some sunscreen.",
+      "vi": "Tôi đã mang theo kem chống nắng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "skin",
+   "face",
+   "micellar water",
+   "pores",
+   "skin type",
+   "skincare"
+  ]
+ },
+ "superstition": {
+  "ipa": {
+   "uk": "/ˌsuːpəˈstɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự mê tín",
+    "examples": [
+     {
+      "en": "That's just superstition.",
+      "vi": "Đó chỉ là mê tín."
+     },
+     {
+      "en": "He studies local superstition.",
+      "vi": "Anh nghiên cứu những điều mê tín ở địa phương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "superstitions"
+   }
+  ],
+  "related": [
+   "belief",
+   "faith"
+  ]
+ },
+ "supper": {
+  "ipa": {
+   "uk": "/ˈsʌpə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bữa ăn tối, bữa khuya nhẹ",
+    "examples": [
+     {
+      "en": "What's for supper?",
+      "vi": "Tối nay ăn gì?"
+     },
+     {
+      "en": "Stay for supper.",
+      "vi": "Ở lại ăn tối nhé."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "dinner",
+   "table",
+   "meal",
+   "lunch"
+  ]
+ },
+ "supporter": {
+  "ipa": {
+   "uk": "/səˈpɔːtə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cổ động viên",
+    "examples": [
+     {
+      "en": "She's a loyal supporter.",
+      "vi": "Cô là cổ động viên trung thành."
+     },
+     {
+      "en": "I'm a supporter of this plan.",
+      "vi": "Tôi ủng hộ kế hoạch này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "supporters"
+   }
+  ]
+ },
+ "sure": {
+  "ipa": {
+   "uk": "/ʃʊə/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "chắc chắn",
+    "examples": [
+     {
+      "en": "Are you sure?",
+      "vi": "Bạn chắc chứ?"
+     }
+    ]
+   },
+   {
+    "pos": "exclamation",
+    "vi": "được chứ",
+    "examples": [
+     {
+      "en": "Sure, come along!",
+      "vi": "Được chứ, đi cùng đi!"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Be sure about something di?n t? s? ch?c ch?n. Sure ??ng ri?ng c? th? l? l?i ??ng ? th?n m?t."
+  ]
+ },
+ "surf-the-internet": {
+  "ipa": {
+   "uk": "/ˌsɜːf ði ˈɪntənet/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "lướt mạng",
+    "examples": [
+     {
+      "en": "I surf the internet at night.",
+      "vi": "Tôi lướt mạng buổi tối."
+     },
+     {
+      "en": "Can we surf the internet here?",
+      "vi": "Ở đây lướt mạng được không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "surfs the internet"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "surfed the internet"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "surfed the internet"
+   },
+   {
+    "label": "V-ing",
+    "form": "surfing the internet"
+   }
+  ],
+  "related": [
+   "internet",
+   "connection"
+  ]
+ },
+ "surfing": {
+  "ipa": {
+   "uk": "/ˈsɜːfɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lướt sóng",
+    "examples": [
+     {
+      "en": "We went surfing.",
+      "vi": "Chúng tôi đi lướt sóng."
+     },
+     {
+      "en": "Surfing takes practice.",
+      "vi": "Lướt sóng cần luyện tập."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "sport",
+   "hobby"
+  ]
+ },
+ "surgery": {
+  "ipa": {
+   "uk": "/ˈsɜːdʒəri/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phẫu thuật",
+    "examples": [
+     {
+      "en": "He needs surgery.",
+      "vi": "Anh cần phẫu thuật."
+     },
+     {
+      "en": "She's recovering from surgery.",
+      "vi": "Cô đang hồi phục sau phẫu thuật."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "hospital",
+   "patient"
+  ]
+ },
+ "sustainable": {
+  "ipa": {
+   "uk": "/səˈsteɪnəbl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "bền vững",
+    "examples": [
+     {
+      "en": "We support sustainable farming.",
+      "vi": "Chúng tôi ủng hộ nông nghiệp bền vững."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "có thể duy trì lâu dài",
+    "examples": [
+     {
+      "en": "Is this pace sustainable?",
+      "vi": "Có thể duy trì nhịp độ này lâu dài không?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "environment",
+   "energy"
+  ]
+ },
+ "sutra": {
+  "ipa": {
+   "uk": "/ˈsuːtrə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kinh Phật",
+    "examples": [
+     {
+      "en": "The monk recited a sutra.",
+      "vi": "Nhà sư tụng một bài kinh."
+     },
+     {
+      "en": "She copied the sutra.",
+      "vi": "Bà chép bài kinh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sutras"
+   }
+  ],
+  "related": [
+   "religion",
+   "belief"
+  ]
+ },
+ "suv": {
+  "ipa": {
+   "uk": "/ˌes juː ˈviː/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "xe thể thao đa dụng",
+    "examples": [
+     {
+      "en": "We rented an SUV.",
+      "vi": "Chúng tôi thuê một chiếc xe thể thao đa dụng."
+     },
+     {
+      "en": "The SUV seats seven.",
+      "vi": "Chiếc SUV có bảy chỗ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "SUVs"
+   }
+  ],
+  "related": [
+   "vehicle",
+   "driver"
+  ]
+ },
+ "swahili": {
+  "ipa": {
+   "uk": "/swəˈhiːli/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiếng Swahili",
+    "examples": [
+     {
+      "en": "She speaks Swahili.",
+      "vi": "Cô nói tiếng Swahili."
+     },
+     {
+      "en": "Teach me some Swahili.",
+      "vi": "Dạy tôi chút tiếng Swahili đi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "language",
+   "speak",
+   "Khmer",
+   "Latin",
+   "Malay",
+   "mother tongue"
+  ]
+ },
+ "sweater": {
+  "ipa": {
+   "uk": "/ˈswetə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áo len",
+    "examples": [
+     {
+      "en": "Put on a sweater.",
+      "vi": "Mặc áo len vào."
+     },
+     {
+      "en": "Grandma knitted this sweater.",
+      "vi": "Bà đan chiếc áo len này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "sweaters"
+   }
+  ],
+  "related": [
+   "warm",
+   "clothing"
+  ]
+ },
+ "sweatpants": {
+  "ipa": {
+   "uk": "/ˈswetpænts/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quần nỉ",
+    "examples": [
+     {
+      "en": "I wear sweatpants at home.",
+      "vi": "Tôi mặc quần nỉ ở nhà."
+     },
+     {
+      "en": "These sweatpants are warm.",
+      "vi": "Chiếc quần nỉ này ấm."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "sports",
+   "clothes"
+  ]
+ },
+ "sweep-the-floor": {
+  "ipa": {
+   "uk": "/ˌswiːp ðə ˈflɔː/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "quét nhà",
+    "examples": [
+     {
+      "en": "I'll sweep the floor.",
+      "vi": "Tôi sẽ quét nhà."
+     },
+     {
+      "en": "Please sweep the floor first.",
+      "vi": "Hãy quét nhà trước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "sweeps the floor"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "swept the floor"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "swept the floor"
+   },
+   {
+    "label": "V-ing",
+    "form": "sweeping the floor"
+   }
+  ],
+  "related": [
+   "clean",
+   "dust"
+  ]
+ },
+ "sweet-and-sour": {
+  "ipa": {
+   "uk": "/ˌswiːt ən ˈsaʊə/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "chua ngọt",
+    "examples": [
+     {
+      "en": "I like sweet and sour pork.",
+      "vi": "Tôi thích thịt lợn chua ngọt."
+     },
+     {
+      "en": "Try this sweet and sour sauce.",
+      "vi": "Thử nước sốt chua ngọt này đi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "taste",
+   "food"
+  ]
+ },
+ "sweet-corn": {
+  "ipa": {
+   "uk": "/ˌswiːt ˈkɔːn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngô ngọt",
+    "examples": [
+     {
+      "en": "Boil the sweet corn.",
+      "vi": "Luộc ngô ngọt đi."
+     },
+     {
+      "en": "We grow sweet corn.",
+      "vi": "Chúng tôi trồng ngô ngọt."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trong ti?ng Anh-Anh, t?n lo?i ng? n?y c?n ???c vi?t li?n l? sweetcorn."
+  ]
+ },
+ "sweet-potato-leaves": {
+  "ipa": {
+   "uk": "/ˌswiːt pəˌteɪtəʊ ˈliːvz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rau lang",
+    "examples": [
+     {
+      "en": "Wash the sweet potato leaves.",
+      "vi": "Rửa rau lang đi."
+     },
+     {
+      "en": "Mum stir-fried sweet potato leaves.",
+      "vi": "Mẹ xào rau lang."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "vegetable",
+   "leaf",
+   "green"
+  ]
+ },
+ "sweets": {
+  "ipa": {
+   "uk": "/swiːts/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kẹo (cách gọi Anh)",
+    "examples": [
+     {
+      "en": "He bought some sweets.",
+      "vi": "Anh mua ít kẹo."
+     },
+     {
+      "en": "The children shared their sweets.",
+      "vi": "Bọn trẻ chia kẹo cho nhau."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "sweet"
+   }
+  ],
+  "related": [
+   "snack",
+   "food"
+  ]
+ },
+ "swimming": {
+  "ipa": {
+   "uk": "/ˈswɪmɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bơi lội",
+    "examples": [
+     {
+      "en": "Let's go swimming.",
+      "vi": "Đi bơi nào."
+     },
+     {
+      "en": "I take swimming lessons.",
+      "vi": "Tôi học bơi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "race",
+   "track",
+   "pool",
+   "swim"
+  ]
+ },
+ "swimming-goggles": {
+  "ipa": {
+   "uk": "/ˈswɪmɪŋ ˌɡɒɡlz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kính bơi",
+    "examples": [
+     {
+      "en": "Bring your swimming goggles.",
+      "vi": "Mang theo kính bơi nhé."
+     },
+     {
+      "en": "My swimming goggles leak.",
+      "vi": "Kính bơi của tôi bị vào nước."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "pool",
+   "swim",
+   "sea"
+  ]
+ },
+ "switch": {
+  "ipa": {
+   "uk": "/swɪtʃ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "công tắc",
+    "examples": [
+     {
+      "en": "Flip the switch.",
+      "vi": "Gạt công tắc đi."
+     },
+     {
+      "en": "Where's the light switch?",
+      "vi": "Công tắc đèn ở đâu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "switches"
+   }
+  ],
+  "related": [
+   "electricity",
+   "energy"
+  ]
+ },
+ "symbol": {
+  "ipa": {
+   "uk": "/ˈsɪmbl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ký hiệu",
+    "examples": [
+     {
+      "en": "What does this symbol mean?",
+      "vi": "Ký hiệu này nghĩa là gì?"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "biểu tượng",
+    "examples": [
+     {
+      "en": "The dove is a symbol of peace.",
+      "vi": "Chim bồ câu là biểu tượng hòa bình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "symbols"
+   }
+  ]
+ },
+ "symmetrical": {
+  "ipa": {
+   "uk": "/sɪˈmetrɪkl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đối xứng",
+    "examples": [
+     {
+      "en": "The pattern is symmetrical.",
+      "vi": "Họa tiết này đối xứng."
+     },
+     {
+      "en": "Draw a symmetrical shape.",
+      "vi": "Vẽ một hình đối xứng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "geometry",
+   "shape",
+   "parallel lines",
+   "prism",
+   "regular polygon",
+   "scalene triangle"
+  ]
+ },
+ "syntax": {
+  "ipa": {
+   "uk": "/ˈsɪntæks/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cú pháp",
+    "examples": [
+     {
+      "en": "Check the syntax.",
+      "vi": "Kiểm tra cú pháp đi."
+     },
+     {
+      "en": "I made a syntax error.",
+      "vi": "Tôi mắc lỗi cú pháp."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "loop",
+   "function",
+   "iteration",
+   "program",
+   "programming",
+   "recursion"
+  ]
+ },
+ "synthetic": {
+  "ipa": {
+   "uk": "/sɪnˈθetɪk/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tổng hợp, nhân tạo",
+    "examples": [
+     {
+      "en": "Avoid synthetic fabrics.",
+      "vi": "Tránh vải tổng hợp."
+     },
+     {
+      "en": "This bag is made of synthetic leather.",
+      "vi": "Túi này làm bằng da nhân tạo."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "fabric",
+   "material"
+  ]
+ },
+ "system": {
+  "ipa": {
+   "uk": "/ˈsɪstəm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hệ thống",
+    "examples": [
+     {
+      "en": "Restart the system.",
+      "vi": "Khởi động lại hệ thống."
+     },
+     {
+      "en": "Our system works well.",
+      "vi": "Hệ thống của chúng tôi hoạt động tốt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "systems"
+   }
+  ],
+  "related": [
+   "computer",
+   "software"
+  ]
  }
 }

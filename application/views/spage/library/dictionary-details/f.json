@@ -33677,5 +33677,7081 @@
    "emergency",
    "splint"
   ]
+ },
+ "fable": {
+  "ipa": {
+   "uk": "/ˈfeɪbl/",
+   "us": "/ˈfeɪbl/"
+  },
+  "syllables": "fa·ble",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FEI-bəl; “a” đọc /eɪ/ như “ây”.",
+   "Âm cuối /bl/ gần như không có nguyên âm, đừng đọc “phây-bơ-lơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "truyện ngụ ngôn",
+    "definition": "Truyện ngắn, thường có con vật biết nói, nhằm dạy một bài học đạo đức.",
+    "examples": [
+     {
+      "en": "My grandmother told me a fable every night.",
+      "vi": "Tối nào bà cũng kể cho tôi một truyện ngụ ngôn."
+     },
+     {
+      "en": "The fable of the tortoise and the hare is famous.",
+      "vi": "Truyện ngụ ngôn rùa và thỏ rất nổi tiếng."
+     },
+     {
+      "en": "Every fable ends with a lesson.",
+      "vi": "Truyện ngụ ngôn nào cũng kết thúc bằng một bài học."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chuyện bịa, chuyện hoang đường",
+    "definition": "Câu chuyện không có thật, được nhiều người tin.",
+    "examples": [
+     {
+      "en": "His rich uncle is just a fable.",
+      "vi": "Ông chú giàu có của anh ta chỉ là chuyện bịa."
+     },
+     {
+      "en": "Separate fact from fable.",
+      "vi": "Hãy phân biệt sự thật với chuyện hoang đường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fables"
+   },
+   {
+    "label": "Tính từ",
+    "form": "fabled"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Aesop's fables",
+    "vi": "truyện ngụ ngôn Aesop (Ê-dốp)",
+    "example": "We read Aesop's fables in class."
+   },
+   {
+    "en": "the moral of the fable",
+    "vi": "bài học của truyện ngụ ngôn"
+   },
+   {
+    "en": "tell a fable",
+    "vi": "kể truyện ngụ ngôn"
+   }
+  ],
+  "usage_notes": [
+   "“Fable” khác “fairy tale” (truyện cổ tích): fable ngắn và luôn có bài học rõ ràng.",
+   "Bài học rút ra gọi là “the moral”."
+  ],
+  "confusables": [
+   {
+    "word": "fairy tale",
+    "note": "truyện cổ tích, thường có phép thuật, công chúa."
+   },
+   {
+    "word": "legend",
+    "note": "truyền thuyết, gắn với lịch sử hoặc nhân vật có thật."
+   }
+  ],
+  "synonyms": [
+   "parable",
+   "tale"
+  ],
+  "related": [
+   "story",
+   "moral",
+   "fairy tale",
+   "legend",
+   "myth"
+  ]
+ },
+ "facial": {
+  "ipa": {
+   "uk": "/ˈfeɪʃl/",
+   "us": "/ˈfeɪʃl/"
+  },
+  "syllables": "fa·cial",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FEI-shəl; “ci” đọc /ʃ/ như “sh”.",
+   "Âm cuối /ʃl/ rất ngắn, không đọc “phây-si-an”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chăm sóc da mặt (tại spa)",
+    "definition": "Liệu trình làm sạch, đắp mặt nạ và massage da mặt ở spa.",
+    "examples": [
+     {
+      "en": "I booked a facial for Saturday.",
+      "vi": "Tôi đặt lịch chăm sóc da mặt vào thứ Bảy."
+     },
+     {
+      "en": "She gets a facial once a month.",
+      "vi": "Mỗi tháng cô ấy đi chăm sóc da mặt một lần."
+     },
+     {
+      "en": "This spa offers a facial with green tea.",
+      "vi": "Spa này có liệu trình chăm sóc da mặt bằng trà xanh."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thuộc về mặt",
+    "definition": "Liên quan đến khuôn mặt.",
+    "examples": [
+     {
+      "en": "His facial expression showed he was angry.",
+      "vi": "Nét mặt anh ấy cho thấy anh đang giận."
+     },
+     {
+      "en": "The app uses facial recognition.",
+      "vi": "Ứng dụng dùng công nghệ nhận diện khuôn mặt."
+     },
+     {
+      "en": "She bought a new facial cleanser.",
+      "vi": "Cô ấy mua sữa rửa mặt mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "facials"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "facially"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a facial",
+    "vi": "đi chăm sóc da mặt"
+   },
+   {
+    "en": "facial expression",
+    "vi": "nét mặt, biểu cảm khuôn mặt"
+   },
+   {
+    "en": "facial recognition",
+    "vi": "nhận diện khuôn mặt",
+    "example": "My phone unlocks with facial recognition."
+   },
+   {
+    "en": "facial hair",
+    "vi": "râu ria"
+   },
+   {
+    "en": "facial cleanser",
+    "vi": "sữa rửa mặt"
+   }
+  ],
+  "usage_notes": [
+   "Nói “have/get a facial” (đi làm mặt ở spa), không nói “do a facial” khi mình là khách.",
+   "Tính từ “facial” luôn đứng trước danh từ: facial features."
+  ],
+  "related": [
+   "face",
+   "spa",
+   "skincare",
+   "mask",
+   "massage"
+  ]
+ },
+ "faculty": {
+  "ipa": {
+   "uk": "/ˈfæklti/",
+   "us": "/ˈfæklti/"
+  },
+  "syllables": "fac·ul·ty",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FA-kəl-ti; âm /æ/ mở rộng miệng.",
+   "Âm giữa gần như bị nuốt: FAK-l-ti."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khoa (trong trường đại học)",
+    "definition": "Một bộ phận của trường đại học phụ trách một nhóm ngành học.",
+    "examples": [
+     {
+      "en": "She studies in the Faculty of Law.",
+      "vi": "Cô ấy học ở khoa Luật."
+     },
+     {
+      "en": "Our faculty has over 2,000 students.",
+      "vi": "Khoa chúng tôi có hơn 2.000 sinh viên."
+     },
+     {
+      "en": "The Faculty of Medicine is on the second campus.",
+      "vi": "Khoa Y nằm ở cơ sở hai."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đội ngũ giảng viên",
+    "definition": "Toàn bộ giảng viên của một trường hay một khoa (hay dùng ở Mỹ).",
+    "examples": [
+     {
+      "en": "The faculty meet every Monday.",
+      "vi": "Đội ngũ giảng viên họp mỗi thứ Hai."
+     },
+     {
+      "en": "He joined the faculty in 2020.",
+      "vi": "Ông ấy vào làm giảng viên của trường năm 2020."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khả năng, năng lực (của cơ thể, trí óc)",
+    "definition": "Một khả năng tự nhiên như nghe, nhìn, suy nghĩ.",
+    "examples": [
+     {
+      "en": "My grandfather still has all his faculties.",
+      "vi": "Ông tôi vẫn còn minh mẫn, tinh tường."
+     },
+     {
+      "en": "Old age can affect your mental faculties.",
+      "vi": "Tuổi già có thể ảnh hưởng đến năng lực trí tuệ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "faculties"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Faculty of Law",
+    "vi": "khoa Luật"
+   },
+   {
+    "en": "faculty member",
+    "vi": "giảng viên",
+    "example": "Every faculty member has an office."
+   },
+   {
+    "en": "dean of the faculty",
+    "vi": "trưởng khoa"
+   },
+   {
+    "en": "mental faculties",
+    "vi": "năng lực trí tuệ"
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh “faculty” thường là khoa; ở Mỹ thường chỉ đội ngũ giảng viên (khoa gọi là “school” hoặc “department”).",
+   "“Department” thường nhỏ hơn “faculty”: một khoa có thể gồm nhiều bộ môn."
+  ],
+  "confusables": [
+   {
+    "word": "department",
+    "note": "bộ môn, phòng ban; thường nhỏ hơn faculty."
+   }
+  ],
+  "related": [
+   "university",
+   "department",
+   "dean",
+   "lecturer",
+   "campus"
+  ]
+ },
+ "fahrenheit": {
+  "ipa": {
+   "uk": "/ˈfærənhaɪt/",
+   "us": "/ˈferənhaɪt/"
+  },
+  "syllables": "Fah·ren·heit",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FA-rən-hait; chữ h sau “Fa” câm.",
+   "“heit” đọc /haɪt/ như “hai-t”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "độ F (thang nhiệt độ Fahrenheit)",
+    "definition": "Thang đo nhiệt độ trong đó nước đóng băng ở 32 độ và sôi ở 212 độ.",
+    "pattern": "số + degrees Fahrenheit (viết tắt °F)",
+    "examples": [
+     {
+      "en": "It's 95 degrees Fahrenheit in Texas today.",
+      "vi": "Hôm nay ở Texas trời 95 độ F."
+     },
+     {
+      "en": "Americans use Fahrenheit, not Celsius.",
+      "vi": "Người Mỹ dùng độ F, không dùng độ C."
+     },
+     {
+      "en": "Set the oven to 350 degrees Fahrenheit.",
+      "vi": "Đặt lò nướng ở 350 độ F."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "degrees Fahrenheit",
+    "vi": "độ F"
+   },
+   {
+    "en": "convert Fahrenheit to Celsius",
+    "vi": "đổi độ F sang độ C",
+    "example": "Can you convert Fahrenheit to Celsius?"
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết hoa vì đặt theo tên nhà khoa học Fahrenheit.",
+   "Đổi nhanh: lấy độ F trừ 32 rồi nhân 5/9 được độ C. Ví dụ 86°F khoảng 30°C."
+  ],
+  "related": [
+   "Celsius",
+   "temperature",
+   "degree",
+   "thermometer"
+  ]
+ },
+ "fake": {
+  "ipa": {
+   "uk": "/feɪk/",
+   "us": "/feɪk/"
+  },
+  "syllables": "fake",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /feɪk/ như “phây-k”; âm /eɪ/ là nguyên âm đôi.",
+   "Âm /k/ cuối phải bật nhẹ, không nuốt."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "giả",
+    "definition": "Không thật, được làm giống đồ thật để lừa người khác.",
+    "examples": [
+     {
+      "en": "This is a fake Gucci bag.",
+      "vi": "Đây là túi Gucci giả."
+     },
+     {
+      "en": "Be careful of fake money at night markets.",
+      "vi": "Cẩn thận tiền giả ở chợ đêm."
+     },
+     {
+      "en": "He used a fake name online.",
+      "vi": "Anh ta dùng tên giả trên mạng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đồ giả, người giả tạo",
+    "definition": "Vật được làm giả hoặc người không như họ tỏ ra.",
+    "examples": [
+     {
+      "en": "The painting turned out to be a fake.",
+      "vi": "Bức tranh hóa ra là đồ giả."
+     },
+     {
+      "en": "Don't trust him, he's a fake.",
+      "vi": "Đừng tin anh ta, anh ta giả tạo lắm."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "giả vờ; làm giả",
+    "definition": "Giả vờ có cảm xúc, bệnh tật; hoặc làm giả giấy tờ.",
+    "examples": [
+     {
+      "en": "He faked a headache to skip school.",
+      "vi": "Cậu ấy giả vờ đau đầu để trốn học."
+     },
+     {
+      "en": "She faked a smile for the photo.",
+      "vi": "Cô ấy cười gượng để chụp ảnh."
+     },
+     {
+      "en": "They faked the documents.",
+      "vi": "Họ đã làm giả giấy tờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "faked"
+   },
+   {
+    "label": "V-ing",
+    "form": "faking"
+   },
+   {
+    "label": "Số nhiều",
+    "form": "fakes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fake news",
+    "vi": "tin giả"
+   },
+   {
+    "en": "fake goods",
+    "vi": "hàng giả",
+    "example": "The police seized fake goods at the border."
+   },
+   {
+    "en": "fake account",
+    "vi": "tài khoản ảo, tài khoản giả"
+   },
+   {
+    "en": "fake smile",
+    "vi": "nụ cười giả tạo"
+   },
+   {
+    "en": "fake it till you make it",
+    "vi": "cứ tỏ ra tự tin cho đến khi thành thật"
+   }
+  ],
+  "usage_notes": [
+   "“Fake” mang sắc thái thân mật; văn trang trọng dùng “counterfeit” (tiền, hàng) hoặc “forged” (giấy tờ, chữ ký).",
+   "Hàng “nhái” hay nói “knock-off” hoặc “fake”."
+  ],
+  "synonyms": [
+   "false",
+   "counterfeit",
+   "imitation",
+   "pretend"
+  ],
+  "antonyms": [
+   "real",
+   "genuine"
+  ],
+  "related": [
+   "fake news",
+   "copy",
+   "fraud"
+  ]
+ },
+ "fake-news": {
+  "ipa": {
+   "uk": "/ˌfeɪk ˈnjuːz/",
+   "us": "/ˌfeɪk ˈnuːz/"
+  },
+  "syllables": "fake news",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn vào “news”; “news” kết thúc bằng /z/, không phải /s/.",
+   "Giọng Anh đọc /njuːz/ như “niu-z”, giọng Mỹ /nuːz/ như “nu-z”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tin giả",
+    "definition": "Thông tin sai sự thật được lan truyền như tin tức, nhất là trên mạng xã hội.",
+    "examples": [
+     {
+      "en": "Don't share fake news on Facebook.",
+      "vi": "Đừng chia sẻ tin giả trên Facebook."
+     },
+     {
+      "en": "The story about free petrol was fake news.",
+      "vi": "Tin về xăng miễn phí là tin giả."
+     },
+     {
+      "en": "Schools should teach students to spot fake news.",
+      "vi": "Nhà trường nên dạy học sinh nhận biết tin giả."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "spread fake news",
+    "vi": "lan truyền tin giả",
+    "example": "He was fined for spreading fake news."
+   },
+   {
+    "en": "spot fake news",
+    "vi": "nhận ra tin giả"
+   },
+   {
+    "en": "fight fake news",
+    "vi": "chống tin giả"
+   },
+   {
+    "en": "a piece of fake news",
+    "vi": "một mẩu tin giả"
+   }
+  ],
+  "usage_notes": [
+   "“News” là danh từ không đếm được dù có “s”: fake news is…, không nói “a fake news”.",
+   "Muốn đếm, dùng “a piece of fake news” hoặc “a fake news story”."
+  ],
+  "synonyms": [
+   "misinformation",
+   "disinformation",
+   "hoax"
+  ],
+  "related": [
+   "news",
+   "rumour",
+   "social media",
+   "fact-check"
+  ]
+ },
+ "false": {
+  "ipa": {
+   "uk": "/fɔːls/",
+   "us": "/fɔːls/"
+  },
+  "syllables": "false",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc /fɔːls/: âm /ɔː/ tròn môi kéo dài, rồi /l/ và /s/ cuối.",
+   "Không đọc “phan-xơ”; đây là từ một âm tiết."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "sai, không đúng",
+    "definition": "Không đúng sự thật.",
+    "examples": [
+     {
+      "en": "Is this sentence true or false?",
+      "vi": "Câu này đúng hay sai?"
+     },
+     {
+      "en": "He gave false information to the police.",
+      "vi": "Anh ta khai thông tin sai với công an."
+     },
+     {
+      "en": "The rumour turned out to be false.",
+      "vi": "Tin đồn hóa ra là sai."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "giả",
+    "definition": "Không phải thật, được làm để thay thế hoặc để lừa.",
+    "examples": [
+     {
+      "en": "My grandfather wears false teeth.",
+      "vi": "Ông tôi đeo răng giả."
+     },
+     {
+      "en": "She travelled with a false passport.",
+      "vi": "Cô ta đi lại bằng hộ chiếu giả."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "giả dối, không chân thật",
+    "definition": "Không thật lòng, chỉ tỏ ra như vậy.",
+    "examples": [
+     {
+      "en": "I don't like his false smile.",
+      "vi": "Tôi không thích nụ cười giả tạo của anh ta."
+     },
+     {
+      "en": "Don't give her false hope.",
+      "vi": "Đừng cho cô ấy hy vọng hão."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "falsely"
+   },
+   {
+    "label": "Danh từ",
+    "form": "falsehood"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "true or false",
+    "vi": "đúng hay sai",
+    "example": "Answer true or false."
+   },
+   {
+    "en": "false alarm",
+    "vi": "báo động giả",
+    "example": "Don't worry, it was a false alarm."
+   },
+   {
+    "en": "false teeth",
+    "vi": "răng giả"
+   },
+   {
+    "en": "false hope",
+    "vi": "hy vọng hão"
+   },
+   {
+    "en": "false information",
+    "vi": "thông tin sai lệch"
+   }
+  ],
+  "usage_notes": [
+   "Bài tập “đúng/sai” trong tiếng Anh là “True/False”.",
+   "“False” trang trọng hơn “wrong” khi nói thông tin sai; “wrong” dùng cho đáp án sai: That answer is wrong."
+  ],
+  "confusables": [
+   {
+    "word": "fault",
+    "note": "lỗi; phát âm gần giống nhưng có /t/ cuối."
+   }
+  ],
+  "synonyms": [
+   "untrue",
+   "wrong",
+   "fake",
+   "incorrect"
+  ],
+  "antonyms": [
+   "true",
+   "real",
+   "genuine"
+  ],
+  "related": [
+   "fake",
+   "lie",
+   "wrong",
+   "true"
+  ]
+ },
+ "false-eyelashes": {
+  "ipa": {
+   "uk": "/ˌfɔːls ˈaɪlæʃɪz/",
+   "us": "/ˌfɔːls ˈaɪlæʃɪz/"
+  },
+  "syllables": "false eye·lash·es",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn vào “eyelashes”: fawls-AI-la-shiz.",
+   "Nối /s/ của “false” sang /aɪ/ của “eye”: fawl-sai-la-shiz."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mi giả",
+    "definition": "Hàng lông mi nhân tạo dán lên mí mắt để mi trông dày và dài hơn.",
+    "examples": [
+     {
+      "en": "She wore false eyelashes for the wedding photos.",
+      "vi": "Cô ấy gắn mi giả để chụp ảnh cưới."
+     },
+     {
+      "en": "Use special glue for false eyelashes.",
+      "vi": "Dùng keo chuyên dụng để dán mi giả."
+     },
+     {
+      "en": "My false eyelashes fell off during the dance.",
+      "vi": "Mi giả của tôi rơi ra khi đang nhảy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "false eyelash"
+   },
+   {
+    "label": "Cách nói ngắn",
+    "form": "false lashes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wear false eyelashes",
+    "vi": "đeo/gắn mi giả"
+   },
+   {
+    "en": "put on false eyelashes",
+    "vi": "dán mi giả",
+    "example": "It takes me ten minutes to put on false eyelashes."
+   },
+   {
+    "en": "take off false eyelashes",
+    "vi": "tháo mi giả"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều vì mỗi lần dán là một hàng mi.",
+   "“Eyelash extensions” (nối mi) khác với “false eyelashes” (dán cả dải, tháo ra được)."
+  ],
+  "confusables": [
+   {
+    "word": "eyelash extensions",
+    "note": "nối mi từng sợi tại tiệm, giữ được vài tuần."
+   }
+  ],
+  "synonyms": [
+   "false lashes",
+   "fake eyelashes"
+  ],
+  "related": [
+   "eyelashes",
+   "mascara",
+   "makeup",
+   "glue"
+  ]
+ },
+ "family-reunion": {
+  "ipa": {
+   "uk": "/ˈfæməli riːˈjuːniən/",
+   "us": "/ˈfæməli riːˈjuːniən/"
+  },
+  "syllables": "fam·i·ly re·u·ni·on",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“family” nhấn âm đầu: FA-mə-li; “reunion” nhấn âm hai: ree-YOO-ni-ən.",
+   "“reunion” có âm /j/ chen giữa: ri-diu-ni-ơn, không đọc “rê-u-ni-ông”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "buổi sum họp gia đình, buổi đoàn tụ",
+    "definition": "Dịp các thành viên trong gia đình, họ hàng gặp lại nhau sau thời gian xa cách.",
+    "examples": [
+     {
+      "en": "Tet is the time for family reunions.",
+      "vi": "Tết là dịp sum họp gia đình."
+     },
+     {
+      "en": "We have a big family reunion every summer.",
+      "vi": "Mùa hè nào gia đình tôi cũng có buổi họp mặt lớn."
+     },
+     {
+      "en": "Grandma cried with joy at the family reunion.",
+      "vi": "Bà khóc vì vui trong buổi đoàn tụ gia đình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "family reunions"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have a family reunion",
+    "vi": "tổ chức họp mặt gia đình"
+   },
+   {
+    "en": "attend a family reunion",
+    "vi": "dự buổi sum họp gia đình"
+   },
+   {
+    "en": "annual family reunion",
+    "vi": "buổi họp mặt gia đình thường niên"
+   },
+   {
+    "en": "reunion dinner",
+    "vi": "bữa cơm đoàn viên",
+    "example": "We have a reunion dinner on New Year's Eve."
+   }
+  ],
+  "usage_notes": [
+   "Bữa cơm tất niên đêm Giao thừa có thể dịch là “New Year's Eve reunion dinner”.",
+   "“Reunion” cũng dùng cho họp lớp: a class reunion."
+  ],
+  "related": [
+   "family",
+   "Tet",
+   "relatives",
+   "reunion",
+   "gathering"
+  ]
+ },
+ "family-values": {
+  "ipa": {
+   "uk": "/ˈfæməli ˈvæljuːz/",
+   "us": "/ˈfæməli ˈvæljuːz/"
+  },
+  "syllables": "fam·i·ly val·ues",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Cả hai từ đều nhấn âm đầu: FA-mə-li VAL-yooz.",
+   "“values” kết thúc bằng /z/; “v” cần cắn môi dưới, không đọc thành “d”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giá trị gia đình",
+    "definition": "Những quan niệm truyền thống coi trọng gia đình, sự gắn kết và trách nhiệm giữa các thành viên.",
+    "examples": [
+     {
+      "en": "My parents taught me strong family values.",
+      "vi": "Bố mẹ dạy tôi những giá trị gia đình vững chắc."
+     },
+     {
+      "en": "Vietnamese culture places great importance on family values.",
+      "vi": "Văn hóa Việt Nam rất coi trọng giá trị gia đình."
+     },
+     {
+      "en": "The film is about love and family values.",
+      "vi": "Bộ phim nói về tình yêu và giá trị gia đình."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "traditional family values",
+    "vi": "giá trị gia đình truyền thống",
+    "example": "They want to protect traditional family values."
+   },
+   {
+    "en": "strong family values",
+    "vi": "giá trị gia đình bền chặt"
+   },
+   {
+    "en": "promote family values",
+    "vi": "đề cao giá trị gia đình"
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều “values”.",
+   "Trong chính trị phương Tây, “family values” thường gắn với quan điểm bảo thủ."
+  ],
+  "related": [
+   "family",
+   "tradition",
+   "respect",
+   "value",
+   "culture"
+  ]
+ },
+ "fantastic": {
+  "ipa": {
+   "uk": "/fænˈtæstɪk/",
+   "us": "/fænˈtæstɪk/"
+  },
+  "syllables": "fan·tas·tic",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: fan-TAS-tik; cả hai âm /æ/ mở rộng miệng.",
+   "Đọc rõ /k/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tuyệt vời, tuyệt diệu",
+    "definition": "Rất tốt, rất thú vị hoặc đẹp; dùng trong văn nói.",
+    "examples": [
+     {
+      "en": "We had a fantastic time in Phu Quoc.",
+      "vi": "Chúng tôi đã có khoảng thời gian tuyệt vời ở Phú Quốc."
+     },
+     {
+      "en": "You look fantastic in that ao dai!",
+      "vi": "Bạn mặc áo dài trông tuyệt quá!"
+     },
+     {
+      "en": "The view from the top is fantastic.",
+      "vi": "Cảnh từ trên đỉnh nhìn xuống tuyệt đẹp."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "kỳ ảo, hoang đường",
+    "definition": "Lạ lùng, không có thật, như trong tưởng tượng.",
+    "examples": [
+     {
+      "en": "The book is full of fantastic creatures.",
+      "vi": "Cuốn sách đầy những sinh vật kỳ ảo."
+     },
+     {
+      "en": "His story sounds a bit fantastic.",
+      "vi": "Câu chuyện của anh ta nghe hơi hoang đường."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "rất lớn (số lượng)",
+    "definition": "Rất nhiều, rất lớn, khó tin.",
+    "examples": [
+     {
+      "en": "They spent a fantastic amount of money.",
+      "vi": "Họ đã tiêu một số tiền khổng lồ."
+     },
+     {
+      "en": "The house sold for a fantastic price.",
+      "vi": "Căn nhà bán được với giá rất cao."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "fantastically"
+   },
+   {
+    "label": "Danh từ",
+    "form": "fantasy"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fantastic time",
+    "vi": "khoảng thời gian tuyệt vời"
+   },
+   {
+    "en": "fantastic job",
+    "vi": "làm rất tốt",
+    "example": "You did a fantastic job!"
+   },
+   {
+    "en": "absolutely fantastic",
+    "vi": "cực kỳ tuyệt vời"
+   },
+   {
+    "en": "fantastic view",
+    "vi": "cảnh đẹp tuyệt"
+   }
+  ],
+  "usage_notes": [
+   "Không nói “very fantastic”; dùng “absolutely fantastic” hoặc “really fantastic”.",
+   "Cũng dùng như câu cảm thán: Fantastic! = Tuyệt quá!"
+  ],
+  "synonyms": [
+   "wonderful",
+   "amazing",
+   "great",
+   "excellent"
+  ],
+  "antonyms": [
+   "terrible",
+   "awful"
+  ],
+  "related": [
+   "fantasy",
+   "amazing",
+   "excellent",
+   "incredible"
+  ]
+ },
+ "farm-animal": {
+  "ipa": {
+   "uk": "/ˈfɑːm ˌænɪml/",
+   "us": "/ˈfɑːrm ˌænɪml/"
+  },
+  "syllables": "farm an·i·mal",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“farm” có /ɑː/ dài, giọng Mỹ thêm /r/: faam / farm; đọc rõ /m/ cuối.",
+   "“animal” nhấn âm đầu: A-ni-məl, âm /l/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "động vật nông trại, vật nuôi",
+    "definition": "Con vật được nuôi ở trang trại để lấy thịt, sữa, trứng hoặc làm việc.",
+    "examples": [
+     {
+      "en": "Cows, pigs and chickens are farm animals.",
+      "vi": "Bò, lợn và gà là động vật nông trại."
+     },
+     {
+      "en": "The children fed the farm animals.",
+      "vi": "Bọn trẻ cho các con vật trong trang trại ăn."
+     },
+     {
+      "en": "My grandparents keep many farm animals in the countryside.",
+      "vi": "Ông bà tôi nuôi nhiều gia súc gia cầm ở quê."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "farm animals"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "raise farm animals",
+    "vi": "nuôi gia súc gia cầm",
+    "example": "They raise farm animals for a living."
+   },
+   {
+    "en": "feed the farm animals",
+    "vi": "cho vật nuôi ăn"
+   },
+   {
+    "en": "farm animal welfare",
+    "vi": "phúc lợi động vật nuôi"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh có từ chung “livestock” (gia súc) mang tính trang trọng hơn, không đếm được.",
+   "Trẻ em hay học “farm animals” cùng “wild animals” (động vật hoang dã) và “pets” (thú cưng)."
+  ],
+  "synonyms": [
+   "livestock"
+  ],
+  "related": [
+   "farm",
+   "cow",
+   "pig",
+   "chicken",
+   "buffalo",
+   "wild animal"
+  ]
+ },
+ "farm-worker": {
+  "ipa": {
+   "uk": "/ˈfɑːm ˌwɜːkə/",
+   "us": "/ˈfɑːrm ˌwɜːrkər/"
+  },
+  "syllables": "farm work·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“worker” có /ɜː/ như “ơ” kéo dài: WƠ-kə; giọng Mỹ thêm /r/.",
+   "Nhấn mạnh hơn vào “farm”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "công nhân nông trại, người làm thuê ở trang trại",
+    "definition": "Người được trả lương để làm việc ở trang trại.",
+    "examples": [
+     {
+      "en": "The farm workers start work at five a.m.",
+      "vi": "Công nhân nông trại bắt đầu làm lúc năm giờ sáng."
+     },
+     {
+      "en": "Farm workers pick coffee beans in Dak Lak.",
+      "vi": "Công nhân nông trại hái cà phê ở Đắk Lắk."
+     },
+     {
+      "en": "Many farm workers go to the city in the dry season.",
+      "vi": "Nhiều người làm nông lên thành phố vào mùa khô."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "farm workers"
+   },
+   {
+    "label": "Biến thể",
+    "form": "farmworker"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "seasonal farm workers",
+    "vi": "công nhân thời vụ ở trang trại",
+    "example": "Seasonal farm workers help with the harvest."
+   },
+   {
+    "en": "hire farm workers",
+    "vi": "thuê người làm nông"
+   },
+   {
+    "en": "migrant farm workers",
+    "vi": "lao động nông nghiệp nhập cư"
+   }
+  ],
+  "usage_notes": [
+   "“Farmer” là chủ trang trại hoặc người tự làm ruộng của mình; “farm worker” là người làm thuê.",
+   "Có thể viết liền “farmworker”, nhất là trong tiếng Anh – Mỹ."
+  ],
+  "confusables": [
+   {
+    "word": "farmer",
+    "note": "nông dân, người sở hữu hoặc tự canh tác ruộng."
+   }
+  ],
+  "synonyms": [
+   "farmhand",
+   "labourer"
+  ],
+  "related": [
+   "farmer",
+   "farm",
+   "harvest",
+   "field",
+   "agriculture"
+  ]
+ },
+ "farming": {
+  "ipa": {
+   "uk": "/ˈfɑːmɪŋ/",
+   "us": "/ˈfɑːrmɪŋ/"
+  },
+  "syllables": "farm·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FAA-ming; đuôi /ɪŋ/ đọc “inh” nhẹ, không đọc “minh-gơ”.",
+   "Giọng Mỹ có /r/: FAR-ming."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghề nông, canh tác, chăn nuôi",
+    "definition": "Công việc trồng trọt hoặc nuôi gia súc để sinh sống.",
+    "examples": [
+     {
+      "en": "Most people in my village live by farming.",
+      "vi": "Đa số người trong làng tôi sống bằng nghề nông."
+     },
+     {
+      "en": "Rice farming needs a lot of water.",
+      "vi": "Trồng lúa cần rất nhiều nước."
+     },
+     {
+      "en": "Shrimp farming is popular in the Mekong Delta.",
+      "vi": "Nuôi tôm rất phổ biến ở đồng bằng sông Cửu Long."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "farm"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "farmer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "organic farming",
+    "vi": "canh tác hữu cơ",
+    "example": "Organic farming is growing in Da Lat."
+   },
+   {
+    "en": "rice farming",
+    "vi": "trồng lúa"
+   },
+   {
+    "en": "fish farming",
+    "vi": "nuôi cá"
+   },
+   {
+    "en": "farming community",
+    "vi": "cộng đồng nông nghiệp"
+   },
+   {
+    "en": "dairy farming",
+    "vi": "chăn nuôi bò sữa"
+   }
+  ],
+  "usage_notes": [
+   "“Farming” là danh từ không đếm được, không nói “a farming”.",
+   "“Agriculture” mang nghĩa rộng và trang trọng hơn; “farming” thân thuộc, cụ thể hơn."
+  ],
+  "synonyms": [
+   "agriculture",
+   "cultivation"
+  ],
+  "related": [
+   "farm",
+   "farmer",
+   "crop",
+   "harvest",
+   "agriculture"
+  ]
+ },
+ "fashionable": {
+  "ipa": {
+   "uk": "/ˈfæʃnəbl/",
+   "us": "/ˈfæʃnəbl/"
+  },
+  "syllables": "fash·ion·a·ble",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FASH-nə-bəl; giữa từ thường nuốt âm, chỉ còn ba âm tiết.",
+   "“sh” là /ʃ/, đừng đọc thành “s”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "hợp thời trang, mốt",
+    "definition": "Đang được nhiều người ưa chuộng ở một thời điểm.",
+    "examples": [
+     {
+      "en": "She always wears fashionable clothes.",
+      "vi": "Cô ấy luôn mặc quần áo hợp thời trang."
+     },
+     {
+      "en": "Oversized shirts are fashionable this year.",
+      "vi": "Năm nay áo sơ mi rộng đang là mốt."
+     },
+     {
+      "en": "It's fashionable to drink salt coffee now.",
+      "vi": "Giờ uống cà phê muối đang là mốt."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "sang trọng, được giới thượng lưu ưa chuộng",
+    "definition": "Nơi chốn được người giàu, sành điệu hay lui tới.",
+    "examples": [
+     {
+      "en": "They opened a café in a fashionable area of District 1.",
+      "vi": "Họ mở quán cà phê ở khu sang trọng của Quận 1."
+     },
+     {
+      "en": "This is a fashionable restaurant in Hanoi.",
+      "vi": "Đây là nhà hàng sành điệu ở Hà Nội."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "fashionably"
+   },
+   {
+    "label": "Danh từ",
+    "form": "fashion"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fashionable clothes",
+    "vi": "quần áo thời trang"
+   },
+   {
+    "en": "become fashionable",
+    "vi": "trở thành mốt",
+    "example": "Vintage cameras have become fashionable again."
+   },
+   {
+    "en": "fashionable area",
+    "vi": "khu sành điệu"
+   },
+   {
+    "en": "fashionably late",
+    "vi": "cố tình đến muộn một chút cho sang"
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa là “unfashionable” hoặc “out of fashion”.",
+   "Văn nói hay dùng “trendy” hoặc “in fashion” với nghĩa tương tự."
+  ],
+  "synonyms": [
+   "trendy",
+   "stylish",
+   "in fashion",
+   "popular"
+  ],
+  "antonyms": [
+   "unfashionable",
+   "old-fashioned"
+  ],
+  "related": [
+   "fashion",
+   "style",
+   "trend",
+   "clothes"
+  ]
+ },
+ "fat": {
+  "ipa": {
+   "uk": "/fæt/",
+   "us": "/fæt/"
+  },
+  "syllables": "fat",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Âm /æ/ mở rộng miệng, giữa “a” và “e”; đừng đọc thành “phét” hay “phát”.",
+   "Đọc rõ /t/ cuối; phân biệt với “fit” và “feet”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "béo, mập",
+    "definition": "Có nhiều mỡ trên cơ thể, nặng hơn mức bình thường.",
+    "examples": [
+     {
+      "en": "My cat is getting fat.",
+      "vi": "Con mèo của tôi đang béo lên."
+     },
+     {
+      "en": "He was fat as a child but now he's slim.",
+      "vi": "Hồi nhỏ anh ấy béo nhưng giờ thì gầy."
+     },
+     {
+      "en": "Eating too much fast food will make you fat.",
+      "vi": "Ăn quá nhiều đồ ăn nhanh sẽ làm bạn béo."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "chất béo, mỡ",
+    "definition": "Chất có trong thức ăn hoặc lớp mỡ dưới da.",
+    "examples": [
+     {
+      "en": "This milk has low fat.",
+      "vi": "Sữa này ít chất béo."
+     },
+     {
+      "en": "Cut the fat off the pork.",
+      "vi": "Lọc bỏ mỡ khỏi miếng thịt lợn."
+     },
+     {
+      "en": "Avocados contain healthy fat.",
+      "vi": "Quả bơ có chất béo tốt."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "dày, to, nhiều (tiền)",
+    "definition": "Dày hơn bình thường hoặc chứa nhiều tiền.",
+    "examples": [
+     {
+      "en": "He carries a fat wallet.",
+      "vi": "Anh ta mang một cái ví dày cộp."
+     },
+     {
+      "en": "She read a fat book in one week.",
+      "vi": "Cô ấy đọc một cuốn sách dày trong một tuần."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "fatter"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "fattest"
+   },
+   {
+    "label": "Số nhiều (danh từ)",
+    "form": "fats"
+   },
+   {
+    "label": "Tính từ",
+    "form": "fatty"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get fat",
+    "vi": "béo lên"
+   },
+   {
+    "en": "low-fat",
+    "vi": "ít béo",
+    "example": "I buy low-fat yoghurt."
+   },
+   {
+    "en": "body fat",
+    "vi": "mỡ cơ thể"
+   },
+   {
+    "en": "saturated fat",
+    "vi": "chất béo bão hòa"
+   },
+   {
+    "en": "burn fat",
+    "vi": "đốt mỡ",
+    "example": "Running helps burn fat."
+   }
+  ],
+  "usage_notes": [
+   "Nói ai đó “fat” trực tiếp là bất lịch sự; dùng “overweight”, “big” hoặc “a bit heavy” lịch sự hơn.",
+   "Nghĩa “chất béo” có thể đếm được khi nói các loại: animal fats, vegetable fats."
+  ],
+  "confusables": [
+   {
+    "word": "fit",
+    "note": "khỏe mạnh, vừa vặn; âm /ɪ/ ngắn."
+   },
+   {
+    "word": "fast",
+    "note": "nhanh; có /s/ trước /t/."
+   }
+  ],
+  "synonyms": [
+   "overweight",
+   "plump",
+   "chubby",
+   "obese"
+  ],
+  "antonyms": [
+   "thin",
+   "slim",
+   "skinny"
+  ],
+  "related": [
+   "weight",
+   "diet",
+   "fatty",
+   "oil"
+  ]
+ },
+ "father-christmas": {
+  "ipa": {
+   "uk": "/ˌfɑːðə ˈkrɪsməs/",
+   "us": "/ˌfɑːðər ˈkrɪsməs/"
+  },
+  "syllables": "Fa·ther Christ·mas",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“Christmas” có chữ t và h câm: KRIS-məs, không đọc “crít-mát”.",
+   "“Father” có /ð/: đầu lưỡi giữa hai răng, rung dây thanh."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ông già Noel (cách gọi Anh)",
+    "definition": "Nhân vật râu trắng, mặc đồ đỏ, mang quà đến cho trẻ em đêm Giáng sinh.",
+    "examples": [
+     {
+      "en": "Father Christmas brings presents on Christmas Eve.",
+      "vi": "Ông già Noel mang quà đến vào đêm Giáng sinh."
+     },
+     {
+      "en": "The children wrote letters to Father Christmas.",
+      "vi": "Bọn trẻ viết thư gửi ông già Noel."
+     },
+     {
+      "en": "A man dressed as Father Christmas visited the school.",
+      "vi": "Một người hóa trang ông già Noel đến thăm trường."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "dress up as Father Christmas",
+    "vi": "hóa trang thành ông già Noel"
+   },
+   {
+    "en": "a letter to Father Christmas",
+    "vi": "thư gửi ông già Noel"
+   },
+   {
+    "en": "believe in Father Christmas",
+    "vi": "tin có ông già Noel",
+    "example": "My son still believes in Father Christmas."
+   }
+  ],
+  "usage_notes": [
+   "“Father Christmas” là cách gọi của Anh; Mỹ và nhiều nơi khác gọi là “Santa Claus” hoặc “Santa”.",
+   "Luôn viết hoa cả hai từ và không dùng “the”."
+  ],
+  "synonyms": [
+   "Santa Claus",
+   "Santa"
+  ],
+  "related": [
+   "Christmas",
+   "reindeer",
+   "present",
+   "Christmas Eve",
+   "sleigh"
+  ]
+ },
+ "fatigue": {
+  "ipa": {
+   "uk": "/fəˈtiːɡ/",
+   "us": "/fəˈtiːɡ/"
+  },
+  "syllables": "fa·tigue",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: fə-TEEG; đuôi “-gue” đọc /ɡ/, chữ u và e câm.",
+   "Đừng đọc “phát-ti-gơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự mệt mỏi, kiệt sức",
+    "definition": "Cảm giác rất mệt sau khi làm việc nặng hoặc do bệnh.",
+    "examples": [
+     {
+      "en": "Fatigue is a common sign of illness.",
+      "vi": "Mệt mỏi là dấu hiệu bệnh thường gặp."
+     },
+     {
+      "en": "The driver crashed because of fatigue.",
+      "vi": "Tài xế gây tai nạn vì quá mệt."
+     },
+     {
+      "en": "She suffered from fatigue after the long shift.",
+      "vi": "Cô ấy kiệt sức sau ca làm dài."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự mỏi (kim loại); sự chán ngán",
+    "definition": "Sự yếu đi của kim loại do chịu lực nhiều lần; hoặc sự nhàm chán khi gặp một thứ quá nhiều.",
+    "examples": [
+     {
+      "en": "Metal fatigue caused the bridge to crack.",
+      "vi": "Kim loại bị mỏi làm cây cầu nứt."
+     },
+     {
+      "en": "Many people feel news fatigue these days.",
+      "vi": "Dạo này nhiều người thấy ngán đọc tin tức."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "fatigued"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "suffer from fatigue",
+    "vi": "bị mệt mỏi"
+   },
+   {
+    "en": "chronic fatigue",
+    "vi": "mệt mỏi mãn tính"
+   },
+   {
+    "en": "mental fatigue",
+    "vi": "mệt mỏi tinh thần"
+   },
+   {
+    "en": "eye fatigue",
+    "vi": "mỏi mắt",
+    "example": "Long screen time can cause eye fatigue."
+   }
+  ],
+  "usage_notes": [
+   "“Fatigue” trang trọng hơn “tiredness”, hay gặp trong y tế, an toàn lao động.",
+   "Danh từ không đếm được: suffer from fatigue (không nói “a fatigue”)."
+  ],
+  "synonyms": [
+   "tiredness",
+   "exhaustion",
+   "weariness"
+  ],
+  "antonyms": [
+   "energy",
+   "vigour"
+  ],
+  "related": [
+   "tired",
+   "exhausted",
+   "stress",
+   "rest"
+  ]
+ },
+ "fauna": {
+  "ipa": {
+   "uk": "/ˈfɔːnə/",
+   "us": "/ˈfɔːnə/"
+  },
+  "syllables": "fau·na",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FAW-nə; “au” đọc /ɔː/ tròn môi, không đọc “phau-na”.",
+   "Âm cuối /ə/ rất nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hệ động vật",
+    "definition": "Tất cả các loài động vật sống ở một vùng hoặc một thời kỳ.",
+    "examples": [
+     {
+      "en": "Cat Tien has rich flora and fauna.",
+      "vi": "Cát Tiên có hệ động thực vật phong phú."
+     },
+     {
+      "en": "The island's fauna includes rare birds.",
+      "vi": "Hệ động vật trên đảo có nhiều loài chim quý hiếm."
+     },
+     {
+      "en": "Climate change threatens local fauna.",
+      "vi": "Biến đổi khí hậu đe dọa hệ động vật địa phương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "faunas / faunae"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "flora and fauna",
+    "vi": "hệ động thực vật",
+    "example": "We studied the flora and fauna of Phong Nha."
+   },
+   {
+    "en": "marine fauna",
+    "vi": "hệ động vật biển"
+   },
+   {
+    "en": "local fauna",
+    "vi": "động vật bản địa"
+   }
+  ],
+  "usage_notes": [
+   "Thường đi cặp “flora and fauna” trong văn viết khoa học, du lịch sinh thái.",
+   "Từ trang trọng; giao tiếp hằng ngày nói “wildlife” hoặc “animals”."
+  ],
+  "synonyms": [
+   "wildlife",
+   "animal life"
+  ],
+  "related": [
+   "flora",
+   "wildlife",
+   "ecosystem",
+   "species",
+   "habitat"
+  ]
+ },
+ "fax-machine": {
+  "ipa": {
+   "uk": "/ˈfæks məˌʃiːn/",
+   "us": "/ˈfæks məˌʃiːn/"
+  },
+  "syllables": "fax ma·chine",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“fax” đọc /fæks/ với âm /æ/ mở miệng; “machine” nhấn âm hai: mə-SHEEN.",
+   "“ch” trong “machine” đọc /ʃ/, không phải /tʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy fax",
+    "definition": "Máy gửi và nhận bản sao tài liệu qua đường dây điện thoại.",
+    "examples": [
+     {
+      "en": "Our office still has an old fax machine.",
+      "vi": "Văn phòng chúng tôi vẫn còn một máy fax cũ."
+     },
+     {
+      "en": "Please send the contract by fax machine.",
+      "vi": "Vui lòng gửi hợp đồng qua máy fax."
+     },
+     {
+      "en": "Few companies use fax machines today.",
+      "vi": "Ngày nay ít công ty còn dùng máy fax."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fax machines"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "send a fax",
+    "vi": "gửi fax",
+    "example": "Can you send a fax to the bank?"
+   },
+   {
+    "en": "fax number",
+    "vi": "số fax"
+   },
+   {
+    "en": "receive a fax",
+    "vi": "nhận fax"
+   }
+  ],
+  "usage_notes": [
+   "“Fax” vừa là danh từ (bản fax), vừa là động từ (gửi fax): Fax it to me.",
+   "Ngày nay email và chữ ký điện tử đã thay thế phần lớn máy fax."
+  ],
+  "related": [
+   "fax",
+   "printer",
+   "photocopier",
+   "scanner",
+   "office"
+  ]
+ },
+ "fee": {
+  "ipa": {
+   "uk": "/fiː/",
+   "us": "/fiː/"
+  },
+  "syllables": "fee",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /fiː/ với âm /iː/ kéo dài; môi dưới chạm răng trên khi phát âm /f/.",
+   "Phân biệt với “free” (miễn phí) có thêm /r/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phí, lệ phí",
+    "definition": "Số tiền trả cho một dịch vụ hoặc để được làm gì.",
+    "examples": [
+     {
+      "en": "The entrance fee is 50,000 dong.",
+      "vi": "Phí vào cửa là 50.000 đồng."
+     },
+     {
+      "en": "There is no fee for this service.",
+      "vi": "Dịch vụ này không mất phí."
+     },
+     {
+      "en": "The bank charges a small fee for transfers.",
+      "vi": "Ngân hàng thu một khoản phí nhỏ khi chuyển tiền."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "học phí; thù lao",
+    "definition": "Tiền trả cho trường học, hoặc cho luật sư, bác sĩ, chuyên gia.",
+    "examples": [
+     {
+      "en": "University fees are rising every year.",
+      "vi": "Học phí đại học tăng mỗi năm."
+     },
+     {
+      "en": "The lawyer's fee was very high.",
+      "vi": "Thù lao luật sư rất cao."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fees"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "school fees",
+    "vi": "học phí",
+    "example": "Parents pay school fees every term."
+   },
+   {
+    "en": "entrance fee",
+    "vi": "phí vào cửa"
+   },
+   {
+    "en": "charge a fee",
+    "vi": "thu phí"
+   },
+   {
+    "en": "late fee",
+    "vi": "phí trễ hạn"
+   },
+   {
+    "en": "service fee",
+    "vi": "phí dịch vụ"
+   }
+  ],
+  "usage_notes": [
+   "“Fee” dùng cho tiền trả cho dịch vụ chuyên môn hoặc thủ tục; “fare” là tiền vé xe/tàu; “fine” là tiền phạt.",
+   "Học phí thường dùng số nhiều: tuition fees, school fees."
+  ],
+  "confusables": [
+   {
+    "word": "fare",
+    "note": "tiền vé xe, tàu, máy bay."
+   },
+   {
+    "word": "fine",
+    "note": "tiền phạt."
+   }
+  ],
+  "synonyms": [
+   "charge",
+   "cost",
+   "payment"
+  ],
+  "related": [
+   "price",
+   "cost",
+   "tuition",
+   "fine",
+   "fare"
+  ]
+ },
+ "feed-the-pet": {
+  "ipa": {
+   "uk": "/fiːd ðə pet/",
+   "us": "/fiːd ðə pet/"
+  },
+  "syllables": "feed the pet",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“feed” có /iː/ dài và /d/ cuối; nối nhẹ sang “the”.",
+   "“the” đọc /ðə/: đầu lưỡi giữa răng, rung dây thanh."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "cho thú cưng ăn",
+    "definition": "Cho chó, mèo hoặc con vật nuôi trong nhà ăn uống.",
+    "examples": [
+     {
+      "en": "It's my job to feed the pet every morning.",
+      "vi": "Sáng nào tôi cũng phải cho thú cưng ăn."
+     },
+     {
+      "en": "Don't forget to feed the pet before school.",
+      "vi": "Đừng quên cho thú cưng ăn trước khi đi học."
+     },
+     {
+      "en": "Who will feed the pet while we're away?",
+      "vi": "Ai sẽ cho thú cưng ăn khi chúng ta đi vắng?"
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "feed the cat",
+    "vi": "cho mèo ăn"
+   },
+   {
+    "en": "feed the dog",
+    "vi": "cho chó ăn",
+    "example": "Can you feed the dog tonight?"
+   },
+   {
+    "en": "feed the fish",
+    "vi": "cho cá ăn"
+   }
+  ],
+  "usage_notes": [
+   "Trong thực tế người ta thường nói cụ thể tên con vật: feed the dog, feed the cat.",
+   "Quá khứ của “feed” là “fed”: I fed the pet an hour ago."
+  ],
+  "related": [
+   "pet",
+   "feed",
+   "pet food",
+   "walk the dog",
+   "chores"
+  ]
+ },
+ "fencing": {
+  "ipa": {
+   "uk": "/ˈfensɪŋ/",
+   "us": "/ˈfensɪŋ/"
+  },
+  "syllables": "fenc·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FEN-sing; chữ c đọc /s/.",
+   "Đuôi /ɪŋ/ nhẹ, không đọc “phen-xinh-gơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môn đấu kiếm",
+    "definition": "Môn thể thao hai người dùng kiếm mảnh, mặc đồ bảo hộ, cố chạm vào đối thủ.",
+    "examples": [
+     {
+      "en": "Fencing is an Olympic sport.",
+      "vi": "Đấu kiếm là môn thể thao Olympic."
+     },
+     {
+      "en": "She has done fencing since she was ten.",
+      "vi": "Cô ấy tập đấu kiếm từ năm mười tuổi."
+     },
+     {
+      "en": "Vietnam won a fencing medal at the SEA Games.",
+      "vi": "Việt Nam giành huy chương đấu kiếm ở SEA Games."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hàng rào; vật liệu làm hàng rào",
+    "definition": "Hàng rào nói chung hoặc gỗ, lưới dùng để làm hàng rào.",
+    "examples": [
+     {
+      "en": "They put up wire fencing around the garden.",
+      "vi": "Họ dựng hàng rào lưới quanh vườn."
+     },
+     {
+      "en": "The fencing around the field is broken.",
+      "vi": "Hàng rào quanh cánh đồng bị hỏng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "fence"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "fencer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fencing match",
+    "vi": "trận đấu kiếm"
+   },
+   {
+    "en": "fencing club",
+    "vi": "câu lạc bộ đấu kiếm"
+   },
+   {
+    "en": "wire fencing",
+    "vi": "hàng rào lưới thép"
+   },
+   {
+    "en": "do fencing",
+    "vi": "tập đấu kiếm"
+   }
+  ],
+  "usage_notes": [
+   "Với môn thể thao, dùng “do fencing” hoặc “practise fencing”, không dùng “play”.",
+   "Cả hai nghĩa đều không đếm được."
+  ],
+  "related": [
+   "sword",
+   "fence",
+   "Olympics",
+   "martial arts"
+  ]
+ },
+ "fennel": {
+  "ipa": {
+   "uk": "/ˈfenl/",
+   "us": "/ˈfenl/"
+  },
+  "syllables": "fen·nel",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FEN-əl; âm cuối /l/ nhẹ, gần như “phen-n”.",
+   "Đừng đọc “phen-nen”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây thì là tây (thì là Florence)",
+    "definition": "Cây có củ trắng, lá mảnh như thì là, vị hơi giống hồi; dùng củ, lá và hạt để nấu ăn.",
+    "examples": [
+     {
+      "en": "She added fennel to the salad.",
+      "vi": "Cô ấy cho thì là tây vào món salad."
+     },
+     {
+      "en": "Fennel tastes a little like star anise.",
+      "vi": "Thì là tây có vị hơi giống hoa hồi."
+     },
+     {
+      "en": "Grilled fish with fennel is a Mediterranean dish.",
+      "vi": "Cá nướng thì là tây là món ăn Địa Trung Hải."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fennel seeds",
+    "vi": "hạt thì là tây",
+    "example": "Fennel seeds help digestion."
+   },
+   {
+    "en": "fennel bulb",
+    "vi": "củ thì là tây"
+   },
+   {
+    "en": "fennel tea",
+    "vi": "trà thì là tây"
+   }
+  ],
+  "usage_notes": [
+   "Khác với “dill” (thì là ta, dùng trong chả cá Lã Vọng); fennel có củ to và vị ngọt giống hồi.",
+   "Danh từ không đếm được khi nói về rau; đếm được khi nói từng củ: two fennel bulbs."
+  ],
+  "confusables": [
+   {
+    "word": "dill",
+    "note": "thì là ta, lá mảnh, không có củ."
+   }
+  ],
+  "related": [
+   "dill",
+   "star anise",
+   "herb",
+   "spice",
+   "vegetable"
+  ]
+ },
+ "feudal": {
+  "ipa": {
+   "uk": "/ˈfjuːdl/",
+   "us": "/ˈfjuːdl/"
+  },
+  "syllables": "feu·dal",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FYOO-dəl; “eu” đọc /juː/ như “phiu”.",
+   "Âm cuối /dl/ rất ngắn."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "phong kiến",
+    "definition": "Thuộc về chế độ xã hội trong đó vua, quý tộc sở hữu đất và nông dân phải phục vụ họ.",
+    "examples": [
+     {
+      "en": "Vietnam had a feudal system for centuries.",
+      "vi": "Việt Nam trải qua chế độ phong kiến hàng thế kỷ."
+     },
+     {
+      "en": "Feudal lords owned most of the land.",
+      "vi": "Địa chủ phong kiến sở hữu phần lớn đất đai."
+     },
+     {
+      "en": "In feudal times, women had few rights.",
+      "vi": "Thời phong kiến, phụ nữ có rất ít quyền."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "cổ hủ, gia trưởng (nghĩa bóng)",
+    "definition": "Kiểu quản lý hay suy nghĩ lỗi thời, đặt người trên quá nhiều quyền.",
+    "examples": [
+     {
+      "en": "His company has a very feudal management style.",
+      "vi": "Công ty anh ấy quản lý theo kiểu rất phong kiến."
+     },
+     {
+      "en": "Her family has feudal ideas about marriage.",
+      "vi": "Gia đình cô ấy có tư tưởng phong kiến về hôn nhân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "feudalism",
+    "ipa": "/ˈfjuːdəlɪzəm/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "feudal system",
+    "vi": "chế độ phong kiến"
+   },
+   {
+    "en": "feudal society",
+    "vi": "xã hội phong kiến",
+    "example": "Women had few choices in feudal society."
+   },
+   {
+    "en": "feudal lord",
+    "vi": "lãnh chúa, địa chủ phong kiến"
+   },
+   {
+    "en": "feudal times",
+    "vi": "thời phong kiến"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ chỉ chế độ là “feudalism”.",
+   "Tính từ luôn đứng trước danh từ: feudal society, không nói “the society is feudal” trong văn thường."
+  ],
+  "related": [
+   "feudalism",
+   "king",
+   "dynasty",
+   "lord",
+   "peasant"
+  ]
+ },
+ "fewer-than": {
+  "ipa": {
+   "uk": "/ˈfjuːə ðən/",
+   "us": "/ˈfjuːər ðən/"
+  },
+  "syllables": "few·er than",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“fewer” đọc /ˈfjuːə/ như “phiu-ơ”; “than” nhẹ /ðən/.",
+   "Nhấn vào “few”, còn “than” đọc lướt."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "ít hơn (với danh từ đếm được)",
+    "definition": "Số lượng nhỏ hơn một con số hay một nhóm khác.",
+    "pattern": "fewer + danh từ số nhiều + than · fewer than + số",
+    "examples": [
+     {
+      "en": "Fewer than ten students came to class.",
+      "vi": "Chưa đến mười học sinh đến lớp."
+     },
+     {
+      "en": "I have fewer books than my sister.",
+      "vi": "Tôi có ít sách hơn chị tôi."
+     },
+     {
+      "en": "Fewer than half the people voted.",
+      "vi": "Chưa đến một nửa số người đi bỏ phiếu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "no fewer than",
+    "vi": "không dưới, tới tận",
+    "example": "No fewer than 500 people came."
+   },
+   {
+    "en": "fewer than ever",
+    "vi": "ít hơn bao giờ hết"
+   },
+   {
+    "en": "far fewer than",
+    "vi": "ít hơn nhiều so với"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “fewer” với danh từ đếm được số nhiều (fewer cars), “less” với danh từ không đếm được (less water).",
+   "Trong văn nói, nhiều người bản xứ vẫn nói “less than” với số đếm, nhưng trong bài thi nên dùng “fewer than”."
+  ],
+  "confusables": [
+   {
+    "word": "less than",
+    "note": "ít hơn, dùng với danh từ không đếm được, tiền, thời gian, khoảng cách."
+   }
+  ],
+  "antonyms": [
+   "more than"
+  ],
+  "related": [
+   "few",
+   "less than",
+   "more than",
+   "at least"
+  ]
+ },
+ "fiancee": {
+  "ipa": {
+   "uk": "/fiˈɒnseɪ/",
+   "us": "/ˌfiːɑːnˈseɪ/"
+  },
+  "syllables": "fi·an·cée",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Giọng Anh nhấn âm hai: fi-ON-sei; giọng Mỹ nhấn âm cuối: fee-aan-SEI.",
+   "Từ gốc Pháp: đuôi “-cée” đọc /seɪ/ như “xây”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vợ sắp cưới, hôn thê",
+    "definition": "Người phụ nữ đã đính hôn với một người đàn ông.",
+    "examples": [
+     {
+      "en": "This is my fiancée, Lan.",
+      "vi": "Đây là vợ sắp cưới của tôi, Lan."
+     },
+     {
+      "en": "He bought a ring for his fiancée.",
+      "vi": "Anh ấy mua nhẫn cho hôn thê của mình."
+     },
+     {
+      "en": "My fiancée and I will marry in spring.",
+      "vi": "Tôi và vợ sắp cưới sẽ làm đám cưới vào mùa xuân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fiancées"
+   },
+   {
+    "label": "Dạng nam",
+    "form": "fiancé (chồng sắp cưới)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "his fiancée",
+    "vi": "vợ sắp cưới của anh ấy"
+   },
+   {
+    "en": "introduce my fiancée",
+    "vi": "giới thiệu hôn thê"
+   }
+  ],
+  "usage_notes": [
+   "“Fiancée” (hai chữ e) chỉ nữ, “fiancé” (một chữ e) chỉ nam; hai từ đọc giống nhau.",
+   "Trong văn bản thường ngày, nhiều người bỏ dấu và viết “fiancee”."
+  ],
+  "confusables": [
+   {
+    "word": "fiancé",
+    "note": "chồng sắp cưới; phát âm giống fiancée."
+   }
+  ],
+  "related": [
+   "fiancé",
+   "engaged",
+   "engagement",
+   "wedding",
+   "bride"
+  ]
+ },
+ "figure": {
+  "ipa": {
+   "uk": "/ˈfɪɡə/",
+   "us": "/ˈfɪɡjər/"
+  },
+  "syllables": "fig·ure",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FI-gə (Anh) / FI-gyər (Mỹ, có /j/).",
+   "Âm /ɪ/ ngắn; đừng đọc “phi-giua”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con số, số liệu",
+    "definition": "Một số cụ thể, nhất là trong thống kê hoặc tài chính.",
+    "examples": [
+     {
+      "en": "Sales figures rose by ten percent.",
+      "vi": "Doanh số tăng mười phần trăm."
+     },
+     {
+      "en": "Write the figure in words and numbers.",
+      "vi": "Viết con số bằng cả chữ và số."
+     },
+     {
+      "en": "Official figures show fewer road accidents.",
+      "vi": "Số liệu chính thức cho thấy tai nạn giao thông giảm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vóc dáng, dáng người",
+    "definition": "Hình dáng cơ thể, nhất là của phụ nữ.",
+    "examples": [
+     {
+      "en": "She does yoga to keep her figure.",
+      "vi": "Cô ấy tập yoga để giữ dáng."
+     },
+     {
+      "en": "That ao dai shows off her slim figure.",
+      "vi": "Chiếc áo dài tôn lên dáng thon của cô ấy."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nhân vật; hình người",
+    "definition": "Người quan trọng hoặc hình dáng người nhìn thấy từ xa.",
+    "examples": [
+     {
+      "en": "Ho Chi Minh is a key figure in Vietnamese history.",
+      "vi": "Hồ Chí Minh là nhân vật quan trọng trong lịch sử Việt Nam."
+     },
+     {
+      "en": "I saw a dark figure near the gate.",
+      "vi": "Tôi thấy một bóng người ở gần cổng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hình (minh họa trong sách)",
+    "definition": "Hình vẽ, biểu đồ được đánh số trong tài liệu.",
+    "examples": [
+     {
+      "en": "Look at Figure 3 on page 20.",
+      "vi": "Xem Hình 3 ở trang 20."
+     },
+     {
+      "en": "The figure shows the water cycle.",
+      "vi": "Hình này mô tả vòng tuần hoàn của nước."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nghĩ rằng, đoán (thân mật)",
+    "definition": "Cho rằng điều gì là đúng sau khi suy nghĩ.",
+    "examples": [
+     {
+      "en": "I figured you'd be hungry.",
+      "vi": "Tôi đoán là bạn đói rồi."
+     },
+     {
+      "en": "We figured the shop would be closed.",
+      "vi": "Chúng tôi nghĩ cửa hàng sẽ đóng cửa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "figures"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "figured"
+   },
+   {
+    "label": "V-ing",
+    "form": "figuring"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "figure out",
+    "vi": "tìm ra, hiểu ra",
+    "example": "I can't figure out this maths problem."
+   },
+   {
+    "en": "sales figures",
+    "vi": "số liệu doanh số"
+   },
+   {
+    "en": "keep your figure",
+    "vi": "giữ dáng"
+   },
+   {
+    "en": "public figure",
+    "vi": "người của công chúng"
+   },
+   {
+    "en": "six-figure salary",
+    "vi": "lương sáu chữ số"
+   }
+  ],
+  "usage_notes": [
+   "Cụm động từ “figure out” (tìm ra, nghĩ ra) cực kỳ phổ biến trong giao tiếp.",
+   "Nghĩa “vóc dáng” thường nói về phụ nữ; với nam hay dùng “build” hoặc “physique”."
+  ],
+  "synonyms": [
+   "number",
+   "shape",
+   "body",
+   "character",
+   "think"
+  ],
+  "related": [
+   "figure out",
+   "number",
+   "statistics",
+   "shape",
+   "diagram"
+  ]
+ },
+ "figure-skating": {
+  "ipa": {
+   "uk": "/ˈfɪɡə ˌskeɪtɪŋ/",
+   "us": "/ˈfɪɡjər ˌskeɪtɪŋ/"
+  },
+  "syllables": "fig·ure skat·ing",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“skating” có cụm /sk/ ở đầu: đọc liền, không thêm “xơ”.",
+   "Nhấn chính vào “figure”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trượt băng nghệ thuật",
+    "definition": "Môn thể thao trượt trên băng kết hợp nhảy, xoay và múa theo nhạc.",
+    "examples": [
+     {
+      "en": "Figure skating is popular in Japan and Korea.",
+      "vi": "Trượt băng nghệ thuật rất phổ biến ở Nhật và Hàn Quốc."
+     },
+     {
+      "en": "She watched figure skating at the Winter Olympics.",
+      "vi": "Cô ấy xem trượt băng nghệ thuật ở Thế vận hội mùa đông."
+     },
+     {
+      "en": "My daughter takes figure skating lessons at the mall.",
+      "vi": "Con gái tôi học trượt băng nghệ thuật ở trung tâm thương mại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ (người)",
+    "form": "figure skater"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "figure skating competition",
+    "vi": "cuộc thi trượt băng nghệ thuật"
+   },
+   {
+    "en": "pairs figure skating",
+    "vi": "trượt băng nghệ thuật đôi"
+   },
+   {
+    "en": "figure skating lessons",
+    "vi": "lớp học trượt băng nghệ thuật"
+   }
+  ],
+  "usage_notes": [
+   "Người trượt là “figure skater”.",
+   "Khác với “speed skating” (trượt băng tốc độ)."
+  ],
+  "related": [
+   "ice skating",
+   "skate",
+   "Winter Olympics",
+   "ice rink"
+  ]
+ },
+ "file-a-tax-return": {
+  "ipa": {
+   "uk": "/faɪl ə ˈtæks rɪˌtɜːn/",
+   "us": "/faɪl ə ˈtæks rɪˌtɜːrn/"
+  },
+  "syllables": "file a tax re·turn",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“file” đọc /faɪl/ như “phai-l”; “tax” có /æ/ và kết thúc /ks/.",
+   "“return” nhấn âm hai: ri-TƠN."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nộp tờ khai thuế",
+    "definition": "Gửi bản kê khai thu nhập cho cơ quan thuế để tính số thuế phải nộp.",
+    "examples": [
+     {
+      "en": "I need to file a tax return before March.",
+      "vi": "Tôi phải nộp tờ khai thuế trước tháng Ba."
+     },
+     {
+      "en": "Freelancers must file a tax return every year.",
+      "vi": "Người làm tự do phải nộp tờ khai thuế mỗi năm."
+     },
+     {
+      "en": "You can file a tax return online now.",
+      "vi": "Giờ bạn có thể nộp tờ khai thuế qua mạng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "file a tax return online",
+    "vi": "nộp tờ khai thuế trực tuyến"
+   },
+   {
+    "en": "tax return deadline",
+    "vi": "hạn nộp tờ khai thuế",
+    "example": "The tax return deadline is next week."
+   },
+   {
+    "en": "file a joint tax return",
+    "vi": "nộp tờ khai thuế chung (vợ chồng)"
+   },
+   {
+    "en": "late tax return",
+    "vi": "tờ khai thuế nộp trễ"
+   }
+  ],
+  "usage_notes": [
+   "“Tax return” là tờ khai thuế, không phải “tiền thuế được hoàn” (đó là “tax refund”).",
+   "Anh – Anh cũng hay nói “submit a tax return” hoặc “do your tax return”."
+  ],
+  "confusables": [
+   {
+    "word": "tax refund",
+    "note": "tiền thuế được hoàn lại."
+   }
+  ],
+  "synonyms": [
+   "submit a tax return"
+  ],
+  "related": [
+   "tax",
+   "income",
+   "accountant",
+   "tax refund",
+   "deadline"
+  ]
+ },
+ "file-format": {
+  "ipa": {
+   "uk": "/ˈfaɪl ˌfɔːmæt/",
+   "us": "/ˈfaɪl ˌfɔːrmæt/"
+  },
+  "syllables": "file for·mat",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“format” nhấn âm đầu: FAW-mat; âm cuối /æt/.",
+   "“file” có âm /l/ cuối nhẹ, nối sang “format”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "định dạng tệp",
+    "definition": "Cách dữ liệu được lưu trong một tệp máy tính, thường thấy qua đuôi như .pdf, .docx, .jpg.",
+    "examples": [
+     {
+      "en": "Please send your CV in PDF file format.",
+      "vi": "Vui lòng gửi CV dưới định dạng PDF."
+     },
+     {
+      "en": "This app cannot open that file format.",
+      "vi": "Ứng dụng này không mở được định dạng tệp đó."
+     },
+     {
+      "en": "JPG is a common file format for photos.",
+      "vi": "JPG là định dạng tệp phổ biến cho ảnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "file formats"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "supported file format",
+    "vi": "định dạng tệp được hỗ trợ"
+   },
+   {
+    "en": "change the file format",
+    "vi": "đổi định dạng tệp",
+    "example": "Change the file format to MP4."
+   },
+   {
+    "en": "common file format",
+    "vi": "định dạng tệp phổ biến"
+   }
+  ],
+  "usage_notes": [
+   "Đuôi tệp gọi là “file extension”; định dạng gọi là “file format”, hai khái niệm liên quan nhưng không hoàn toàn giống nhau.",
+   "Khi nói chuyển định dạng, dùng “convert”: convert a Word file to PDF."
+  ],
+  "related": [
+   "file",
+   "format",
+   "PDF",
+   "extension",
+   "convert"
+  ]
+ },
+ "film-festival": {
+  "ipa": {
+   "uk": "/ˈfɪlm ˌfestɪvl/",
+   "us": "/ˈfɪlm ˌfestɪvl/"
+  },
+  "syllables": "film fes·ti·val",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“film” chỉ một âm tiết /fɪlm/, đừng đọc “phi-lim”.",
+   "“festival” nhấn âm đầu: FES-ti-vəl."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "liên hoan phim",
+    "definition": "Sự kiện chiếu nhiều bộ phim và thường có trao giải.",
+    "examples": [
+     {
+      "en": "The Cannes Film Festival is held every May.",
+      "vi": "Liên hoan phim Cannes diễn ra vào tháng Năm hằng năm."
+     },
+     {
+      "en": "Her movie won a prize at a film festival.",
+      "vi": "Phim của cô ấy đoạt giải tại một liên hoan phim."
+     },
+     {
+      "en": "Da Nang hosts an Asian film festival.",
+      "vi": "Đà Nẵng tổ chức một liên hoan phim châu Á."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "film festivals"
+   },
+   {
+    "label": "Cách nói Mỹ",
+    "form": "movie festival (ít dùng)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "international film festival",
+    "vi": "liên hoan phim quốc tế"
+   },
+   {
+    "en": "win a prize at a film festival",
+    "vi": "đoạt giải tại liên hoan phim"
+   },
+   {
+    "en": "screen at a film festival",
+    "vi": "được chiếu tại liên hoan phim",
+    "example": "The film was screened at three film festivals."
+   }
+  ],
+  "usage_notes": [
+   "Người Mỹ cũng nói “film festival”, ít khi nói “movie festival”.",
+   "Tên riêng viết hoa: the Venice Film Festival."
+  ],
+  "related": [
+   "film",
+   "festival",
+   "director",
+   "award",
+   "premiere"
+  ]
+ },
+ "filming": {
+  "ipa": {
+   "uk": "/ˈfɪlmɪŋ/",
+   "us": "/ˈfɪlmɪŋ/"
+  },
+  "syllables": "film·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FIL-ming; đọc rõ /lm/ liền nhau.",
+   "Không chèn nguyên âm giữa l và m."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "việc quay phim",
+    "definition": "Quá trình ghi hình để làm phim, chương trình hoặc video.",
+    "examples": [
+     {
+      "en": "Filming will start in Ha Giang next month.",
+      "vi": "Việc quay phim sẽ bắt đầu ở Hà Giang vào tháng sau."
+     },
+     {
+      "en": "Filming is not allowed inside the museum.",
+      "vi": "Không được quay phim trong bảo tàng."
+     },
+     {
+      "en": "The filming took three months.",
+      "vi": "Việc quay phim mất ba tháng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "film"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "filmed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "start filming",
+    "vi": "bắt đầu quay phim"
+   },
+   {
+    "en": "filming location",
+    "vi": "địa điểm quay phim",
+    "example": "Ninh Binh was a filming location for Kong."
+   },
+   {
+    "en": "no filming",
+    "vi": "cấm quay phim"
+   }
+  ],
+  "usage_notes": [
+   "“Filming” là danh động từ từ “film” (quay phim); trong giao tiếp hay nói “shooting” khi nói về đoàn làm phim.",
+   "Biển cấm quay phim thường ghi: No photography or filming."
+  ],
+  "synonyms": [
+   "shooting",
+   "recording"
+  ],
+  "related": [
+   "film",
+   "camera",
+   "director",
+   "video",
+   "shoot"
+  ]
+ },
+ "finance": {
+  "ipa": {
+   "uk": "/ˈfaɪnæns/",
+   "us": "/ˈfaɪnæns/"
+  },
+  "syllables": "fi·nance",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Danh từ thường nhấn âm đầu: FAI-nans; cũng có người đọc fai-NANS hoặc fə-NANS.",
+   "Kết thúc bằng /ns/, nhớ âm /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tài chính",
+    "definition": "Việc quản lý tiền bạc của chính phủ, công ty hoặc cá nhân.",
+    "examples": [
+     {
+      "en": "He studies finance at university.",
+      "vi": "Anh ấy học ngành tài chính ở đại học."
+     },
+     {
+      "en": "She works in finance in a big bank.",
+      "vi": "Cô ấy làm tài chính ở một ngân hàng lớn."
+     },
+     {
+      "en": "The Ministry of Finance made a new rule.",
+      "vi": "Bộ Tài chính đưa ra quy định mới."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tình hình tài chính, tiền bạc (số nhiều)",
+    "definition": "Tiền mà một người hay tổ chức có và cách họ chi tiêu.",
+    "examples": [
+     {
+      "en": "My finances are not good this month.",
+      "vi": "Tháng này tài chính của tôi không ổn."
+     },
+     {
+      "en": "We need to sort out the club's finances.",
+      "vi": "Chúng ta cần sắp xếp lại tài chính của câu lạc bộ."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "cấp vốn, tài trợ",
+    "definition": "Cung cấp tiền cho một dự án, việc mua bán.",
+    "examples": [
+     {
+      "en": "The bank financed our new factory.",
+      "vi": "Ngân hàng cấp vốn cho nhà máy mới của chúng tôi."
+     },
+     {
+      "en": "How will you finance your studies?",
+      "vi": "Bạn sẽ lấy tiền đâu để đi học?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "finances"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "financed"
+   },
+   {
+    "label": "Tính từ",
+    "form": "financial"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "personal finance",
+    "vi": "tài chính cá nhân",
+    "example": "I read books about personal finance."
+   },
+   {
+    "en": "Ministry of Finance",
+    "vi": "Bộ Tài chính"
+   },
+   {
+    "en": "finance department",
+    "vi": "phòng tài chính"
+   },
+   {
+    "en": "finance a project",
+    "vi": "tài trợ dự án"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “tình hình tiền bạc” dùng số nhiều: my finances.",
+   "Người làm ngành tài chính có thể nói: I work in finance."
+  ],
+  "synonyms": [
+   "money",
+   "fund",
+   "economics"
+  ],
+  "related": [
+   "financial",
+   "bank",
+   "budget",
+   "investment",
+   "accounting"
+  ]
+ },
+ "finance-department": {
+  "ipa": {
+   "uk": "/ˈfaɪnæns dɪˌpɑːtmənt/",
+   "us": "/ˈfaɪnæns dɪˌpɑːrtmənt/"
+  },
+  "syllables": "fi·nance de·part·ment",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“department” nhấn âm hai: di-PAAT-mənt; âm /t/ giữa gần như nuốt.",
+   "Nhấn chính vào “finance”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng tài chính",
+    "definition": "Bộ phận trong công ty hay tổ chức lo việc thu chi, lương, ngân sách.",
+    "examples": [
+     {
+      "en": "Send the invoice to the finance department.",
+      "vi": "Gửi hóa đơn cho phòng tài chính."
+     },
+     {
+      "en": "She works in the finance department.",
+      "vi": "Cô ấy làm ở phòng tài chính."
+     },
+     {
+      "en": "The finance department pays salaries on the 5th.",
+      "vi": "Phòng tài chính trả lương vào ngày mùng 5."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "finance departments"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "head of the finance department",
+    "vi": "trưởng phòng tài chính"
+   },
+   {
+    "en": "work in the finance department",
+    "vi": "làm ở phòng tài chính"
+   },
+   {
+    "en": "contact the finance department",
+    "vi": "liên hệ phòng tài chính"
+   }
+  ],
+  "usage_notes": [
+   "Một số công ty gọi là “accounts department” hoặc “accounting department” (phòng kế toán).",
+   "Dùng giới từ “in”: work in the finance department."
+  ],
+  "synonyms": [
+   "accounts department",
+   "finance team"
+  ],
+  "related": [
+   "finance",
+   "accountant",
+   "budget",
+   "salary",
+   "HR department"
+  ]
+ },
+ "financial": {
+  "ipa": {
+   "uk": "/faɪˈnænʃl/",
+   "us": "/fəˈnænʃl/"
+  },
+  "syllables": "fi·nan·cial",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: fai-NAN-shəl; “ci” đọc /ʃ/.",
+   "Giọng Mỹ thường đọc âm đầu nhẹ /fə/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thuộc về tài chính",
+    "definition": "Liên quan đến tiền bạc và việc quản lý tiền.",
+    "examples": [
+     {
+      "en": "The company is having financial problems.",
+      "vi": "Công ty đang gặp khó khăn tài chính."
+     },
+     {
+      "en": "She gave me good financial advice.",
+      "vi": "Cô ấy cho tôi lời khuyên tài chính hữu ích."
+     },
+     {
+      "en": "Many students need financial support.",
+      "vi": "Nhiều sinh viên cần hỗ trợ tài chính."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "financially"
+   },
+   {
+    "label": "Danh từ",
+    "form": "finance"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "financial crisis",
+    "vi": "khủng hoảng tài chính",
+    "example": "The 2008 financial crisis hit many countries."
+   },
+   {
+    "en": "financial support",
+    "vi": "hỗ trợ tài chính"
+   },
+   {
+    "en": "financial year",
+    "vi": "năm tài chính"
+   },
+   {
+    "en": "financial advice",
+    "vi": "tư vấn tài chính"
+   },
+   {
+    "en": "financial freedom",
+    "vi": "tự do tài chính"
+   }
+  ],
+  "usage_notes": [
+   "Tính từ đứng trước danh từ: financial problems. Muốn nói “về mặt tài chính” dùng trạng từ: financially stable.",
+   "Đừng nhầm với “economic” (thuộc nền kinh tế) và “economical” (tiết kiệm)."
+  ],
+  "confusables": [
+   {
+    "word": "economic",
+    "note": "thuộc về kinh tế của một nước."
+   },
+   {
+    "word": "economical",
+    "note": "tiết kiệm."
+   }
+  ],
+  "synonyms": [
+   "monetary",
+   "economic"
+  ],
+  "related": [
+   "finance",
+   "money",
+   "bank",
+   "investment"
+  ]
+ },
+ "financial-year": {
+  "ipa": {
+   "uk": "/faɪˌnænʃl ˈjɪə/",
+   "us": "/fəˌnænʃl ˈjɪr/"
+  },
+  "syllables": "fi·nan·cial year",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn vào “year” /jɪə/; đừng đọc “year” thành “ear” (thiếu âm /j/).",
+   "“financial” nhấn âm hai: fai-NAN-shəl."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "năm tài chính",
+    "definition": "Khoảng thời gian mười hai tháng dùng để tính toán sổ sách, thuế, ngân sách.",
+    "examples": [
+     {
+      "en": "Our financial year ends in December.",
+      "vi": "Năm tài chính của chúng tôi kết thúc vào tháng Mười Hai."
+     },
+     {
+      "en": "In the UK, the financial year starts in April.",
+      "vi": "Ở Anh, năm tài chính bắt đầu vào tháng Tư."
+     },
+     {
+      "en": "Profits rose in the last financial year.",
+      "vi": "Lợi nhuận tăng trong năm tài chính vừa qua."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "financial years"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the end of the financial year",
+    "vi": "cuối năm tài chính"
+   },
+   {
+    "en": "this financial year",
+    "vi": "năm tài chính này"
+   },
+   {
+    "en": "previous financial year",
+    "vi": "năm tài chính trước"
+   }
+  ],
+  "usage_notes": [
+   "Người Mỹ thường nói “fiscal year”.",
+   "Ở Việt Nam, năm tài chính trùng với năm dương lịch."
+  ],
+  "synonyms": [
+   "fiscal year"
+  ],
+  "related": [
+   "budget",
+   "accounts",
+   "tax",
+   "quarter",
+   "annual report"
+  ]
+ },
+ "fireman": {
+  "ipa": {
+   "uk": "/ˈfaɪəmən/",
+   "us": "/ˈfaɪərmən/"
+  },
+  "syllables": "fire·man",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FAI-ə-mən; “man” đọc nhẹ /mən/.",
+   "“fire” có âm /aɪə/ như “phai-ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lính cứu hỏa",
+    "definition": "Người đàn ông làm nghề chữa cháy và cứu người.",
+    "examples": [
+     {
+      "en": "The firemen put out the fire quickly.",
+      "vi": "Lính cứu hỏa dập tắt đám cháy rất nhanh."
+     },
+     {
+      "en": "My son wants to be a fireman.",
+      "vi": "Con trai tôi muốn làm lính cứu hỏa."
+     },
+     {
+      "en": "A fireman saved the cat from the roof.",
+      "vi": "Một lính cứu hỏa cứu con mèo trên mái nhà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "firemen"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "brave fireman",
+    "vi": "lính cứu hỏa dũng cảm"
+   },
+   {
+    "en": "call the firemen",
+    "vi": "gọi cứu hỏa"
+   }
+  ],
+  "usage_notes": [
+   "Ngày nay người ta thường dùng từ trung tính “firefighter” cho cả nam và nữ.",
+   "Số nhiều là “firemen”, đọc giống số ít /ˈfaɪəmən/."
+  ],
+  "synonyms": [
+   "firefighter"
+  ],
+  "related": [
+   "fire",
+   "fire station",
+   "fire engine",
+   "police officer"
+  ]
+ },
+ "firm": {
+  "ipa": {
+   "uk": "/fɜːm/",
+   "us": "/fɜːrm/"
+  },
+  "syllables": "firm",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Âm /ɜː/ như “ơ” kéo dài: phơm; giọng Mỹ có /r/.",
+   "Đọc rõ /m/ cuối, không đọc “phim”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "công ty, hãng",
+    "definition": "Một doanh nghiệp, thường là công ty nhỏ hoặc vừa, nhất là về luật, kế toán, tư vấn.",
+    "examples": [
+     {
+      "en": "She works for a law firm in Hanoi.",
+      "vi": "Cô ấy làm cho một công ty luật ở Hà Nội."
+     },
+     {
+      "en": "The firm has 50 employees.",
+      "vi": "Hãng có 50 nhân viên."
+     },
+     {
+      "en": "He started his own design firm.",
+      "vi": "Anh ấy mở công ty thiết kế riêng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chắc, cứng",
+    "definition": "Không mềm, không dễ lún khi ấn vào.",
+    "examples": [
+     {
+      "en": "This mattress is too firm for me.",
+      "vi": "Tấm nệm này quá cứng với tôi."
+     },
+     {
+      "en": "Choose firm mangoes if you want to keep them longer.",
+      "vi": "Chọn xoài còn cứng nếu muốn để lâu."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "kiên quyết, vững vàng",
+    "definition": "Rõ ràng và không dễ thay đổi.",
+    "examples": [
+     {
+      "en": "Parents should be firm with children.",
+      "vi": "Cha mẹ nên nghiêm khắc với con cái."
+     },
+     {
+      "en": "We need a firm answer by Friday.",
+      "vi": "Chúng tôi cần câu trả lời dứt khoát trước thứ Sáu."
+     },
+     {
+      "en": "He gave me a firm handshake.",
+      "vi": "Anh ấy bắt tay tôi chắc nịch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "firms"
+   },
+   {
+    "label": "So sánh hơn",
+    "form": "firmer"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "firmly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "law firm",
+    "vi": "công ty luật"
+   },
+   {
+    "en": "accounting firm",
+    "vi": "công ty kế toán"
+   },
+   {
+    "en": "firm decision",
+    "vi": "quyết định dứt khoát"
+   },
+   {
+    "en": "firm handshake",
+    "vi": "cái bắt tay chắc chắn"
+   },
+   {
+    "en": "stand firm",
+    "vi": "giữ vững lập trường",
+    "example": "The government stood firm on the new law."
+   }
+  ],
+  "usage_notes": [
+   "“Firm” với nghĩa công ty thường chỉ công ty dịch vụ chuyên nghiệp; “company” là từ chung nhất.",
+   "Tính từ “firm” khi nói người mang nghĩa tích cực (cương quyết), khác với “strict” (nghiêm khắc, đôi khi quá mức)."
+  ],
+  "synonyms": [
+   "company",
+   "business",
+   "solid",
+   "hard",
+   "strict"
+  ],
+  "antonyms": [
+   "soft",
+   "weak"
+  ],
+  "related": [
+   "company",
+   "business",
+   "office",
+   "client"
+  ]
+ },
+ "first-floor": {
+  "ipa": {
+   "uk": "/ˌfɜːst ˈflɔː/",
+   "us": "/ˌfɜːrst ˈflɔːr/"
+  },
+  "syllables": "first floor",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc rõ cụm /st/ của “first” trước khi chuyển sang “floor”.",
+   "“floor” đọc /flɔː/ tròn môi, không đọc “phờ-lo”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tầng một (kiểu Anh: tầng ngay trên tầng trệt)",
+    "definition": "Ở Anh và Việt Nam, đây là tầng phía trên tầng trệt.",
+    "examples": [
+     {
+      "en": "My office is on the first floor.",
+      "vi": "Văn phòng tôi ở tầng một."
+     },
+     {
+      "en": "The kitchen is downstairs and the bedrooms are on the first floor.",
+      "vi": "Bếp ở tầng trệt, phòng ngủ ở tầng một."
+     },
+     {
+      "en": "Take the stairs to the first floor.",
+      "vi": "Đi cầu thang lên tầng một."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tầng trệt (kiểu Mỹ)",
+    "definition": "Ở Mỹ, “first floor” là tầng sát mặt đất.",
+    "examples": [
+     {
+      "en": "In New York, the lobby is on the first floor.",
+      "vi": "Ở New York, sảnh nằm ở tầng trệt (first floor)."
+     },
+     {
+      "en": "The store's first floor sells shoes.",
+      "vi": "Tầng trệt của cửa hàng bán giày."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the first floor",
+    "vi": "ở tầng một"
+   },
+   {
+    "en": "first-floor flat",
+    "vi": "căn hộ tầng một"
+   },
+   {
+    "en": "first-floor window",
+    "vi": "cửa sổ tầng một"
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh: ground floor (tầng trệt) → first floor (tầng một). Anh – Mỹ: first floor là tầng trệt, second floor là tầng trên nó.",
+   "Dùng giới từ “on”: on the first floor (không dùng “in” hay “at”)."
+  ],
+  "confusables": [
+   {
+    "word": "ground floor",
+    "note": "tầng trệt (Anh – Anh)."
+   },
+   {
+    "word": "second floor",
+    "note": "tầng hai; ở Mỹ là tầng ngay trên tầng trệt."
+   }
+  ],
+  "related": [
+   "ground floor",
+   "floor",
+   "stairs",
+   "lift",
+   "basement"
+  ]
+ },
+ "first-half": {
+  "ipa": {
+   "uk": "/ˌfɜːst ˈhɑːf/",
+   "us": "/ˌfɜːrst ˈhæf/"
+  },
+  "syllables": "first half",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“half” có chữ l câm: Anh /hɑːf/, Mỹ /hæf/.",
+   "Đọc rõ /st/ của “first” rồi bật /h/ của “half”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hiệp một",
+    "definition": "Nửa đầu của trận đấu, nhất là bóng đá.",
+    "examples": [
+     {
+      "en": "Vietnam scored two goals in the first half.",
+      "vi": "Việt Nam ghi hai bàn trong hiệp một."
+     },
+     {
+      "en": "The first half ended 0–0.",
+      "vi": "Hiệp một kết thúc với tỉ số 0–0."
+     },
+     {
+      "en": "He was injured in the first half.",
+      "vi": "Anh ấy bị chấn thương trong hiệp một."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nửa đầu (thời gian)",
+    "definition": "Phần đầu của một khoảng thời gian như năm, tháng.",
+    "examples": [
+     {
+      "en": "Sales were strong in the first half of the year.",
+      "vi": "Doanh số tốt trong nửa đầu năm."
+     },
+     {
+      "en": "I'll be busy in the first half of May.",
+      "vi": "Nửa đầu tháng Năm tôi sẽ bận."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the first half",
+    "vi": "trong hiệp một"
+   },
+   {
+    "en": "first half of the year",
+    "vi": "nửa đầu năm"
+   },
+   {
+    "en": "end of the first half",
+    "vi": "cuối hiệp một",
+    "example": "They scored just before the end of the first half."
+   }
+  ],
+  "usage_notes": [
+   "Hiệp hai là “second half”; giờ nghỉ giữa hai hiệp là “half-time”.",
+   "Dùng “in the first half”, không dùng “on”."
+  ],
+  "antonyms": [
+   "second half"
+  ],
+  "related": [
+   "half-time",
+   "second half",
+   "match",
+   "extra time",
+   "goal"
+  ]
+ },
+ "first-love": {
+  "ipa": {
+   "uk": "/ˌfɜːst ˈlʌv/",
+   "us": "/ˌfɜːrst ˈlʌv/"
+  },
+  "syllables": "first love",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“love” đọc /lʌv/ với âm /ʌ/ như “ă”, không đọc “lốp” hay “lâu”.",
+   "Âm /v/ cuối cắn nhẹ môi dưới."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mối tình đầu",
+    "definition": "Lần đầu tiên yêu ai đó, hoặc người mình yêu đầu tiên.",
+    "examples": [
+     {
+      "en": "She was my first love in high school.",
+      "vi": "Cô ấy là mối tình đầu của tôi hồi cấp ba."
+     },
+     {
+      "en": "You never forget your first love.",
+      "vi": "Người ta không bao giờ quên mối tình đầu."
+     },
+     {
+      "en": "The film is about a sweet first love.",
+      "vi": "Bộ phim kể về một mối tình đầu ngọt ngào."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "niềm đam mê đầu tiên",
+    "definition": "Sở thích hay công việc mình yêu thích từ đầu và nhất.",
+    "examples": [
+     {
+      "en": "Music was his first love.",
+      "vi": "Âm nhạc là niềm đam mê đầu tiên của anh ấy."
+     },
+     {
+      "en": "Teaching is still her first love.",
+      "vi": "Dạy học vẫn là đam mê lớn nhất của cô ấy."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "my first love",
+    "vi": "mối tình đầu của tôi"
+   },
+   {
+    "en": "forget your first love",
+    "vi": "quên mối tình đầu"
+   },
+   {
+    "en": "first love story",
+    "vi": "chuyện tình đầu"
+   }
+  ],
+  "usage_notes": [
+   "Có thể chỉ người (She was my first love) hoặc chính trải nghiệm (first love is special).",
+   "“Crush” là cảm nắng, chưa chắc đã là “first love”."
+  ],
+  "related": [
+   "love",
+   "crush",
+   "romance",
+   "ex",
+   "boyfriend"
+  ]
+ },
+ "fish-farm": {
+  "ipa": {
+   "uk": "/ˈfɪʃ fɑːm/",
+   "us": "/ˈfɪʃ fɑːrm/"
+  },
+  "syllables": "fish farm",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Hai từ đều bắt đầu bằng /f/: cắn nhẹ môi dưới; “fish” kết thúc bằng /ʃ/.",
+   "Nhấn vào “fish”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trại nuôi cá",
+    "definition": "Nơi nuôi cá trong ao, lồng hoặc bể để bán.",
+    "examples": [
+     {
+      "en": "My uncle runs a fish farm in An Giang.",
+      "vi": "Chú tôi có trại nuôi cá ở An Giang."
+     },
+     {
+      "en": "This fish farm raises catfish for export.",
+      "vi": "Trại cá này nuôi cá tra xuất khẩu."
+     },
+     {
+      "en": "Waste from fish farms can pollute rivers.",
+      "vi": "Chất thải từ trại cá có thể làm ô nhiễm sông."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fish farms"
+   },
+   {
+    "label": "Danh từ (ngành)",
+    "form": "fish farming"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "run a fish farm",
+    "vi": "quản lý trại nuôi cá"
+   },
+   {
+    "en": "floating fish farm",
+    "vi": "lồng bè nuôi cá",
+    "example": "There are many floating fish farms on the river."
+   },
+   {
+    "en": "fish farm owner",
+    "vi": "chủ trại cá"
+   }
+  ],
+  "usage_notes": [
+   "Ngành nuôi cá gọi là “fish farming” hoặc rộng hơn là “aquaculture” (nuôi trồng thủy sản).",
+   "Lồng bè trên sông thường gọi là “fish cages” hoặc “floating fish farms”."
+  ],
+  "synonyms": [
+   "fishery"
+  ],
+  "related": [
+   "fish farming",
+   "aquaculture",
+   "catfish",
+   "pond",
+   "shrimp farm"
+  ]
+ },
+ "fish-mint": {
+  "ipa": {
+   "uk": "/ˈfɪʃ mɪnt/",
+   "us": "/ˈfɪʃ mɪnt/"
+  },
+  "syllables": "fish mint",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn vào “fish”; “mint” có /ɪ/ ngắn và kết thúc /nt/.",
+   "Đừng đọc “mint” thành “minh”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rau diếp cá",
+    "definition": "Loại rau thơm lá hình tim, mùi tanh nhẹ như cá, hay ăn sống với bánh xèo, bún.",
+    "examples": [
+     {
+      "en": "We eat banh xeo with fish mint and lettuce.",
+      "vi": "Chúng tôi ăn bánh xèo với diếp cá và xà lách."
+     },
+     {
+      "en": "Some foreigners don't like the smell of fish mint.",
+      "vi": "Một số người nước ngoài không thích mùi diếp cá."
+     },
+     {
+      "en": "My grandma grows fish mint in the garden.",
+      "vi": "Bà tôi trồng diếp cá trong vườn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fresh fish mint",
+    "vi": "diếp cá tươi"
+   },
+   {
+    "en": "fish mint juice",
+    "vi": "nước ép diếp cá",
+    "example": "Fish mint juice is popular for clear skin."
+   }
+  ],
+  "usage_notes": [
+   "Tên khoa học là Houttuynia cordata; tiếng Anh còn gọi là “fish herb”, “fish leaf” hay “heartleaf”.",
+   "Đây là tên ít người bản xứ biết, nên khi giới thiệu có thể giải thích thêm: a Vietnamese herb with a fishy taste."
+  ],
+  "synonyms": [
+   "fish herb",
+   "heartleaf"
+  ],
+  "related": [
+   "herb",
+   "mint",
+   "coriander",
+   "Vietnamese balm",
+   "basil"
+  ]
+ },
+ "fishing": {
+  "ipa": {
+   "uk": "/ˈfɪʃɪŋ/",
+   "us": "/ˈfɪʃɪŋ/"
+  },
+  "syllables": "fish·ing",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FI-shing; “sh” là /ʃ/ tròn môi.",
+   "Đuôi /ɪŋ/ đọc nhẹ như “inh”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "câu cá (giải trí)",
+    "definition": "Hoạt động bắt cá bằng cần câu để thư giãn.",
+    "examples": [
+     {
+      "en": "My dad goes fishing every Sunday.",
+      "vi": "Bố tôi đi câu cá mỗi Chủ nhật."
+     },
+     {
+      "en": "Fishing is my favourite hobby.",
+      "vi": "Câu cá là sở thích của tôi."
+     },
+     {
+      "en": "We went fishing at the lake.",
+      "vi": "Chúng tôi đi câu cá ở hồ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nghề đánh cá, đánh bắt thủy sản",
+    "definition": "Công việc bắt cá để bán, nhất là trên biển.",
+    "examples": [
+     {
+      "en": "Fishing is the main job in this village.",
+      "vi": "Đánh cá là nghề chính của làng này."
+     },
+     {
+      "en": "Fishing boats leave the port at night.",
+      "vi": "Thuyền đánh cá rời cảng vào ban đêm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "fish"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "fisherman"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "go fishing",
+    "vi": "đi câu cá"
+   },
+   {
+    "en": "fishing rod",
+    "vi": "cần câu",
+    "example": "He bought a new fishing rod."
+   },
+   {
+    "en": "fishing boat",
+    "vi": "thuyền đánh cá"
+   },
+   {
+    "en": "fishing village",
+    "vi": "làng chài"
+   },
+   {
+    "en": "fishing net",
+    "vi": "lưới đánh cá"
+   }
+  ],
+  "usage_notes": [
+   "Nói “go fishing” (đi câu), không nói “go to fishing” hay “play fishing”.",
+   "“Fishing” còn dùng trong mạng: phishing (lừa đảo lấy thông tin) phát âm giống nhưng viết khác."
+  ],
+  "confusables": [
+   {
+    "word": "phishing",
+    "note": "lừa đảo qua mạng; đọc giống “fishing”."
+   }
+  ],
+  "related": [
+   "fisherman",
+   "fish",
+   "boat",
+   "sea",
+   "net"
+  ]
+ },
+ "fit": {
+  "ipa": {
+   "uk": "/fɪt/",
+   "us": "/fɪt/"
+  },
+  "syllables": "fit",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Âm /ɪ/ ngắn như “i” cụt; không đọc kéo dài thành “feet”.",
+   "Đọc rõ /t/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "vừa (kích cỡ)",
+    "definition": "Có kích cỡ đúng với người hoặc chỗ.",
+    "examples": [
+     {
+      "en": "These shoes don't fit me.",
+      "vi": "Đôi giày này không vừa với tôi."
+     },
+     {
+      "en": "Does the dress fit?",
+      "vi": "Váy có vừa không?"
+     },
+     {
+      "en": "The sofa won't fit through the door.",
+      "vi": "Ghế sofa sẽ không lọt qua cửa."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "khỏe mạnh, cân đối",
+    "definition": "Có sức khỏe tốt nhờ tập thể dục.",
+    "examples": [
+     {
+      "en": "She keeps fit by swimming.",
+      "vi": "Cô ấy giữ dáng khỏe bằng cách bơi."
+     },
+     {
+      "en": "You look really fit!",
+      "vi": "Trông bạn khỏe khoắn quá!"
+     },
+     {
+      "en": "He's not fit enough to play today.",
+      "vi": "Hôm nay anh ấy chưa đủ sức để thi đấu."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "phù hợp, thích hợp",
+    "definition": "Đủ tốt hoặc đúng cho một mục đích.",
+    "examples": [
+     {
+      "en": "This food isn't fit to eat.",
+      "vi": "Đồ ăn này không ăn được nữa."
+     },
+     {
+      "en": "Is he fit for the job?",
+      "vi": "Anh ấy có phù hợp với công việc không?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "lắp đặt",
+    "definition": "Gắn hoặc lắp một thiết bị vào chỗ.",
+    "examples": [
+     {
+      "en": "They fitted a new lock on the door.",
+      "vi": "Họ lắp ổ khóa mới cho cửa."
+     },
+     {
+      "en": "We need to fit an air conditioner.",
+      "vi": "Chúng tôi cần lắp điều hòa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "độ vừa vặn",
+    "definition": "Cách quần áo vừa với người mặc.",
+    "examples": [
+     {
+      "en": "These jeans are a perfect fit.",
+      "vi": "Chiếc quần jean này vừa như in."
+     },
+     {
+      "en": "The shirt is a good fit for you.",
+      "vi": "Áo sơ mi này rất vừa với bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "fitted (Anh) / fit (Mỹ)"
+   },
+   {
+    "label": "V-ing",
+    "form": "fitting"
+   },
+   {
+    "label": "So sánh hơn",
+    "form": "fitter"
+   },
+   {
+    "label": "Danh từ",
+    "form": "fitness"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "keep fit",
+    "vi": "giữ gìn sức khỏe",
+    "example": "I go jogging to keep fit."
+   },
+   {
+    "en": "fit in",
+    "vi": "hòa nhập",
+    "example": "It took me a month to fit in at the new school."
+   },
+   {
+    "en": "perfect fit",
+    "vi": "vừa như in"
+   },
+   {
+    "en": "fit for purpose",
+    "vi": "đáp ứng mục đích sử dụng"
+   },
+   {
+    "en": "try on to check the fit",
+    "vi": "mặc thử xem có vừa không"
+   }
+  ],
+  "usage_notes": [
+   "“Fit” (vừa kích cỡ) khác “suit” (hợp với dáng, màu da): The dress fits you (vừa), The colour suits you (hợp).",
+   "Trong tiếng Anh – Anh, “fit” còn là tiếng lóng nghĩa là “hấp dẫn, đẹp”."
+  ],
+  "confusables": [
+   {
+    "word": "suit",
+    "note": "hợp (về màu sắc, kiểu dáng), không phải kích cỡ."
+   },
+   {
+    "word": "feet",
+    "note": "bàn chân; có /iː/ dài."
+   }
+  ],
+  "synonyms": [
+   "healthy",
+   "suitable",
+   "match"
+  ],
+  "antonyms": [
+   "unfit"
+  ],
+  "related": [
+   "fitness",
+   "size",
+   "suit",
+   "match",
+   "healthy"
+  ]
+ },
+ "fitness": {
+  "ipa": {
+   "uk": "/ˈfɪtnəs/",
+   "us": "/ˈfɪtnəs/"
+  },
+  "syllables": "fit·ness",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FIT-nəs; /t/ trước /n/ thường bị nuốt nhẹ.",
+   "Đuôi “-ness” đọc /nəs/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thể lực, sức khỏe thể chất",
+    "definition": "Tình trạng cơ thể khỏe mạnh, đủ sức hoạt động.",
+    "examples": [
+     {
+      "en": "Swimming improves your fitness.",
+      "vi": "Bơi lội giúp cải thiện thể lực."
+     },
+     {
+      "en": "Soldiers need a high level of fitness.",
+      "vi": "Bộ đội cần thể lực tốt."
+     },
+     {
+      "en": "She joined a fitness class at the gym.",
+      "vi": "Cô ấy tham gia lớp thể dục ở phòng tập."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự phù hợp",
+    "definition": "Mức độ thích hợp cho một vai trò hay mục đích.",
+    "examples": [
+     {
+      "en": "They questioned his fitness for the role.",
+      "vi": "Họ nghi ngờ anh ấy có phù hợp với vị trí này không."
+     },
+     {
+      "en": "We must check the building's fitness for use.",
+      "vi": "Chúng ta phải kiểm tra tòa nhà có đủ điều kiện sử dụng không."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "physical fitness",
+    "vi": "thể lực"
+   },
+   {
+    "en": "fitness centre",
+    "vi": "trung tâm thể dục, phòng gym",
+    "example": "There's a fitness centre in our building."
+   },
+   {
+    "en": "fitness level",
+    "vi": "mức độ thể lực"
+   },
+   {
+    "en": "fitness tracker",
+    "vi": "vòng đeo theo dõi sức khỏe"
+   },
+   {
+    "en": "improve your fitness",
+    "vi": "nâng cao thể lực"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: good fitness, không nói “a fitness”.",
+   "Ở Việt Nam “tập fitness” thường chỉ tập gym; tiếng Anh nói “work out” hoặc “go to the gym”."
+  ],
+  "synonyms": [
+   "health",
+   "strength",
+   "shape"
+  ],
+  "related": [
+   "fit",
+   "gym",
+   "exercise",
+   "workout",
+   "health"
+  ]
+ },
+ "flash-flood": {
+  "ipa": {
+   "uk": "/ˌflæʃ ˈflʌd/",
+   "us": "/ˌflæʃ ˈflʌd/"
+  },
+  "syllables": "flash flood",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“flood” đọc /flʌd/ với âm /ʌ/ như “ă”, không đọc “flút”.",
+   "“flash” có /æ/ mở miệng và /ʃ/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lũ quét",
+    "definition": "Lũ xảy ra rất nhanh và bất ngờ sau mưa lớn, thường ở vùng núi.",
+    "examples": [
+     {
+      "en": "A flash flood hit the village in Lao Cai.",
+      "vi": "Lũ quét tràn vào ngôi làng ở Lào Cai."
+     },
+     {
+      "en": "Heavy rain can cause flash floods in the mountains.",
+      "vi": "Mưa lớn có thể gây lũ quét ở vùng núi."
+     },
+     {
+      "en": "Several houses were swept away by the flash flood.",
+      "vi": "Nhiều ngôi nhà bị lũ quét cuốn trôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "flash floods"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "flash flood warning",
+    "vi": "cảnh báo lũ quét",
+    "example": "The government issued a flash flood warning."
+   },
+   {
+    "en": "hit by a flash flood",
+    "vi": "bị lũ quét"
+   },
+   {
+    "en": "flash floods and landslides",
+    "vi": "lũ quét và sạt lở đất"
+   }
+  ],
+  "usage_notes": [
+   "Thường xuất hiện cùng “landslide” (sạt lở) trong tin thời tiết vùng núi Việt Nam.",
+   "Động từ hay dùng: hit, strike, sweep away."
+  ],
+  "related": [
+   "flood",
+   "landslide",
+   "storm",
+   "heavy rain",
+   "typhoon"
+  ]
+ },
+ "flashback": {
+  "ipa": {
+   "uk": "/ˈflæʃbæk/",
+   "us": "/ˈflæʃbæk/"
+  },
+  "syllables": "flash·back",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FLASH-bak; hai âm /æ/ mở rộng miệng.",
+   "Đọc rõ /k/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cảnh hồi tưởng (trong phim, truyện)",
+    "definition": "Phần câu chuyện quay về sự việc xảy ra trước đó.",
+    "examples": [
+     {
+      "en": "The film tells his childhood in flashbacks.",
+      "vi": "Bộ phim kể tuổi thơ của anh ấy qua các cảnh hồi tưởng."
+     },
+     {
+      "en": "The story begins with a flashback.",
+      "vi": "Câu chuyện mở đầu bằng một cảnh hồi tưởng."
+     },
+     {
+      "en": "I got confused by all the flashbacks.",
+      "vi": "Tôi bị rối vì quá nhiều cảnh hồi tưởng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ký ức ùa về đột ngột",
+    "definition": "Ký ức mạnh, thường đau buồn, bất ngờ quay lại trong đầu.",
+    "examples": [
+     {
+      "en": "He still has flashbacks of the accident.",
+      "vi": "Anh ấy vẫn bị ám ảnh bởi ký ức vụ tai nạn."
+     },
+     {
+      "en": "The smell gave me a flashback to my childhood.",
+      "vi": "Mùi đó khiến tôi nhớ lại tuổi thơ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "flashbacks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in a flashback",
+    "vi": "trong cảnh hồi tưởng"
+   },
+   {
+    "en": "have flashbacks",
+    "vi": "bị ký ức ùa về"
+   },
+   {
+    "en": "flashback scene",
+    "vi": "cảnh hồi tưởng"
+   }
+  ],
+  "usage_notes": [
+   "Trái với “flashback” là “flash-forward” (cảnh tương lai).",
+   "Trên mạng xã hội, “Flashback Friday” là trào lưu đăng ảnh cũ."
+  ],
+  "related": [
+   "memory",
+   "scene",
+   "film",
+   "plot",
+   "story"
+  ]
+ },
+ "flashlight": {
+  "ipa": {
+   "uk": "/ˈflæʃlaɪt/",
+   "us": "/ˈflæʃlaɪt/"
+  },
+  "syllables": "flash·light",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FLASH-lait; “gh” câm.",
+   "Nối /ʃ/ sang /l/ liền mạch."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đèn pin",
+    "definition": "Đèn nhỏ cầm tay chạy bằng pin (cách nói Anh – Mỹ).",
+    "examples": [
+     {
+      "en": "Take a flashlight when you go camping.",
+      "vi": "Mang đèn pin khi đi cắm trại."
+     },
+     {
+      "en": "The power went out, so we used a flashlight.",
+      "vi": "Mất điện nên chúng tôi dùng đèn pin."
+     },
+     {
+      "en": "I use my phone as a flashlight.",
+      "vi": "Tôi dùng điện thoại làm đèn pin."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "flashlights"
+   },
+   {
+    "label": "Cách nói Anh",
+    "form": "torch"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "turn on the flashlight",
+    "vi": "bật đèn pin"
+   },
+   {
+    "en": "shine a flashlight",
+    "vi": "rọi đèn pin",
+    "example": "She shone a flashlight under the bed."
+   },
+   {
+    "en": "phone flashlight",
+    "vi": "đèn pin điện thoại"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh gọi đèn pin là “torch”; người Mỹ gọi là “flashlight”.",
+   "Với điện thoại, người ta hay nói “turn on the torch/flashlight”."
+  ],
+  "synonyms": [
+   "torch"
+  ],
+  "related": [
+   "torch",
+   "battery",
+   "lamp",
+   "light",
+   "candle"
+  ]
+ },
+ "flat-design": {
+  "ipa": {
+   "uk": "/ˌflæt dɪˈzaɪn/",
+   "us": "/ˌflæt dɪˈzaɪn/"
+  },
+  "syllables": "flat de·sign",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“design” nhấn âm hai: di-ZAIN; chữ s đọc /z/, g câm.",
+   "“flat” có /æ/ mở miệng, /t/ cuối nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thiết kế phẳng",
+    "definition": "Phong cách thiết kế đồ họa đơn giản, màu phẳng, không bóng đổ hay hiệu ứng 3D.",
+    "examples": [
+     {
+      "en": "Many apps use flat design today.",
+      "vi": "Nhiều ứng dụng ngày nay dùng thiết kế phẳng."
+     },
+     {
+      "en": "Flat design makes the website look clean.",
+      "vi": "Thiết kế phẳng giúp trang web trông gọn gàng."
+     },
+     {
+      "en": "The new logo follows flat design trends.",
+      "vi": "Logo mới theo xu hướng thiết kế phẳng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "flat design style",
+    "vi": "phong cách thiết kế phẳng"
+   },
+   {
+    "en": "flat design icons",
+    "vi": "biểu tượng thiết kế phẳng"
+   },
+   {
+    "en": "flat design trend",
+    "vi": "xu hướng thiết kế phẳng"
+   }
+  ],
+  "usage_notes": [
+   "Đối lập với “skeuomorphism” (thiết kế mô phỏng vật thật, có bóng đổ, chất liệu).",
+   "Thuật ngữ dùng chủ yếu trong thiết kế đồ họa và giao diện người dùng (UI)."
+  ],
+  "related": [
+   "UI",
+   "graphic design",
+   "icon",
+   "minimalism",
+   "web design"
+  ]
+ },
+ "flat-nose": {
+  "ipa": {
+   "uk": "/ˌflæt ˈnəʊz/",
+   "us": "/ˌflæt ˈnoʊz/"
+  },
+  "syllables": "flat nose",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“nose” đọc /nəʊz/ (Anh) hoặc /noʊz/ (Mỹ), kết thúc bằng /z/.",
+   "Nhấn vào “nose”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mũi tẹt",
+    "definition": "Chiếc mũi thấp, sống mũi không cao.",
+    "examples": [
+     {
+      "en": "The baby has a cute flat nose.",
+      "vi": "Em bé có cái mũi tẹt dễ thương."
+     },
+     {
+      "en": "She has a small, flat nose.",
+      "vi": "Cô ấy có cái mũi nhỏ và tẹt."
+     },
+     {
+      "en": "Pugs are dogs with flat noses.",
+      "vi": "Chó pug là giống chó mũi tẹt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "flat noses"
+   },
+   {
+    "label": "Tính từ",
+    "form": "flat-nosed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a small flat nose",
+    "vi": "mũi nhỏ và tẹt"
+   },
+   {
+    "en": "flat-nosed dog",
+    "vi": "chó mũi tẹt"
+   }
+  ],
+  "usage_notes": [
+   "Khi miêu tả người, nên nói nhẹ nhàng; “flat nose” có thể khiến người nghe không thoải mái nếu dùng để chê.",
+   "Mũi cao, thẳng là “straight nose” hoặc “high-bridged nose”."
+  ],
+  "antonyms": [
+   "high-bridged nose",
+   "pointed nose"
+  ],
+  "related": [
+   "nose",
+   "face",
+   "bridge",
+   "nostril",
+   "appearance"
+  ]
+ },
+ "flexible": {
+  "ipa": {
+   "uk": "/ˈfleksəbl/",
+   "us": "/ˈfleksəbl/"
+  },
+  "syllables": "flex·i·ble",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FLEK-sə-bəl; “x” đọc /ks/.",
+   "Hai âm cuối rất nhẹ, không đọc “phờ-léc-xi-bồ”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "linh hoạt",
+    "definition": "Có thể thay đổi dễ dàng cho phù hợp với hoàn cảnh.",
+    "examples": [
+     {
+      "en": "I have flexible working hours.",
+      "vi": "Tôi có giờ làm việc linh hoạt."
+     },
+     {
+      "en": "Our plans are flexible, so call us anytime.",
+      "vi": "Kế hoạch của chúng tôi linh hoạt, cứ gọi bất cứ lúc nào."
+     },
+     {
+      "en": "Freelancers enjoy a flexible schedule.",
+      "vi": "Người làm tự do có lịch làm việc linh hoạt."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "dẻo, mềm dẻo",
+    "definition": "Có thể uốn cong mà không gãy.",
+    "examples": [
+     {
+      "en": "Yoga makes your body more flexible.",
+      "vi": "Yoga giúp cơ thể dẻo hơn."
+     },
+     {
+      "en": "This plastic is light and flexible.",
+      "vi": "Loại nhựa này nhẹ và dẻo."
+     },
+     {
+      "en": "Bamboo is strong but flexible.",
+      "vi": "Tre cứng nhưng dẻo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "flexibility"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "flexibly"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "flexible hours",
+    "vi": "giờ giấc linh hoạt"
+   },
+   {
+    "en": "flexible working",
+    "vi": "làm việc linh hoạt"
+   },
+   {
+    "en": "flexible approach",
+    "vi": "cách tiếp cận linh hoạt"
+   },
+   {
+    "en": "highly flexible",
+    "vi": "rất linh hoạt"
+   }
+  ],
+  "usage_notes": [
+   "Trong công việc và kế hoạch, nghĩa “linh hoạt” phổ biến hơn nghĩa “dẻo”.",
+   "Trái nghĩa: inflexible (cứng nhắc), rigid (cứng)."
+  ],
+  "synonyms": [
+   "adaptable",
+   "bendy",
+   "elastic"
+  ],
+  "antonyms": [
+   "inflexible",
+   "rigid",
+   "stiff"
+  ],
+  "related": [
+   "flexibility",
+   "yoga",
+   "schedule",
+   "freelance"
+  ]
+ },
+ "floor-lamp": {
+  "ipa": {
+   "uk": "/ˈflɔː læmp/",
+   "us": "/ˈflɔːr læmp/"
+  },
+  "syllables": "floor lamp",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“lamp” có /æ/ và kết thúc bằng /mp/, đọc rõ /p/.",
+   "Nhấn vào “floor”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đèn cây (đèn đứng)",
+    "definition": "Đèn có chân dài, đặt trên sàn nhà.",
+    "examples": [
+     {
+      "en": "We put a floor lamp next to the sofa.",
+      "vi": "Chúng tôi đặt một cây đèn đứng cạnh ghế sofa."
+     },
+     {
+      "en": "The floor lamp gives a warm light.",
+      "vi": "Đèn cây cho ánh sáng ấm áp."
+     },
+     {
+      "en": "I read under the floor lamp every night.",
+      "vi": "Tối nào tôi cũng đọc sách dưới cây đèn đứng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "floor lamps"
+   },
+   {
+    "label": "Cách nói Anh",
+    "form": "standard lamp"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "turn on the floor lamp",
+    "vi": "bật đèn cây"
+   },
+   {
+    "en": "tall floor lamp",
+    "vi": "đèn cây cao"
+   },
+   {
+    "en": "reading floor lamp",
+    "vi": "đèn cây đọc sách"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay gọi là “standard lamp”; “floor lamp” phổ biến ở Mỹ và trên các trang mua sắm.",
+   "Đèn để bàn gọi là “table lamp” hoặc “desk lamp”."
+  ],
+  "synonyms": [
+   "standard lamp"
+  ],
+  "related": [
+   "lamp",
+   "table lamp",
+   "light",
+   "living room",
+   "furniture"
+  ]
+ },
+ "flora": {
+  "ipa": {
+   "uk": "/ˈflɔːrə/",
+   "us": "/ˈflɔːrə/"
+  },
+  "syllables": "flo·ra",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FLAW-rə; âm /ɔː/ tròn môi.",
+   "Cụm /fl/ đọc liền, không chèn âm “ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hệ thực vật",
+    "definition": "Tất cả các loài cây cỏ của một vùng hay một thời kỳ.",
+    "examples": [
+     {
+      "en": "The flora of Phu Quoc is very diverse.",
+      "vi": "Hệ thực vật ở Phú Quốc rất đa dạng."
+     },
+     {
+      "en": "This book describes the local flora.",
+      "vi": "Cuốn sách này mô tả hệ thực vật địa phương."
+     },
+     {
+      "en": "Many tourists come to see the mountain flora.",
+      "vi": "Nhiều du khách đến ngắm hệ thực vật trên núi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hệ vi sinh (trong cơ thể)",
+    "definition": "Vi khuẩn sống tự nhiên trong cơ thể, nhất là ở ruột.",
+    "examples": [
+     {
+      "en": "Yoghurt is good for gut flora.",
+      "vi": "Sữa chua tốt cho hệ vi sinh đường ruột."
+     },
+     {
+      "en": "Antibiotics can harm your gut flora.",
+      "vi": "Kháng sinh có thể làm hại hệ vi sinh đường ruột."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "flora and fauna",
+    "vi": "hệ động thực vật",
+    "example": "The park protects flora and fauna."
+   },
+   {
+    "en": "gut flora",
+    "vi": "hệ vi sinh đường ruột"
+   },
+   {
+    "en": "native flora",
+    "vi": "thực vật bản địa"
+   }
+  ],
+  "usage_notes": [
+   "Hay đi cặp “flora and fauna”.",
+   "Từ trang trọng, văn khoa học; giao tiếp hằng ngày dùng “plants”."
+  ],
+  "synonyms": [
+   "plant life",
+   "vegetation"
+  ],
+  "related": [
+   "fauna",
+   "plant",
+   "botany",
+   "ecosystem",
+   "species"
+  ]
+ },
+ "flounder": {
+  "ipa": {
+   "uk": "/ˈflaʊndə/",
+   "us": "/ˈflaʊndər/"
+  },
+  "syllables": "floun·der",
+  "level": "C2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FLAUN-də; “ou” đọc /aʊ/ như “ao”.",
+   "Giọng Mỹ có /r/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cá bơn",
+    "definition": "Loài cá dẹt sống ở đáy biển, hai mắt nằm cùng một bên.",
+    "examples": [
+     {
+      "en": "We had grilled flounder for dinner.",
+      "vi": "Bữa tối chúng tôi ăn cá bơn nướng."
+     },
+     {
+      "en": "Flounder lie flat on the sea floor.",
+      "vi": "Cá bơn nằm dẹt dưới đáy biển."
+     },
+     {
+      "en": "This restaurant serves steamed flounder.",
+      "vi": "Nhà hàng này có món cá bơn hấp."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "lúng túng, loay hoay",
+    "definition": "Gặp khó khăn, không biết nói gì hay làm gì.",
+    "examples": [
+     {
+      "en": "He floundered when the teacher asked him.",
+      "vi": "Cậu ấy lúng túng khi cô giáo hỏi."
+     },
+     {
+      "en": "The new company is floundering.",
+      "vi": "Công ty mới đang chật vật."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "vùng vẫy, loạng choạng (trong nước, bùn)",
+    "definition": "Di chuyển khó khăn, mất thăng bằng trong nước hay bùn.",
+    "examples": [
+     {
+      "en": "The boy floundered in the deep water.",
+      "vi": "Cậu bé vùng vẫy dưới nước sâu."
+     },
+     {
+      "en": "We floundered through the mud.",
+      "vi": "Chúng tôi lội loạng choạng qua bùn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "flounder / flounders"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "floundered"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "grilled flounder",
+    "vi": "cá bơn nướng"
+   },
+   {
+    "en": "flounder in the water",
+    "vi": "vùng vẫy dưới nước"
+   },
+   {
+    "en": "start to flounder",
+    "vi": "bắt đầu chật vật"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều thường giữ nguyên “flounder” khi nói chung về loài cá.",
+   "Nghĩa “lúng túng” hay dùng trong báo chí về công ty, nền kinh tế, cuộc đàm phán."
+  ],
+  "confusables": [
+   {
+    "word": "founder",
+    "note": "người sáng lập; viết gần giống nhưng nghĩa khác."
+   }
+  ],
+  "synonyms": [
+   "struggle",
+   "stumble"
+  ],
+  "related": [
+   "fish",
+   "sole",
+   "halibut",
+   "seafood"
+  ]
+ },
+ "fob": {
+  "ipa": {
+   "uk": "/ˌef əʊ ˈbiː/",
+   "us": "/ˌef oʊ ˈbiː/"
+  },
+  "syllables": "F·O·B",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái: ef-ou-BEE, nhấn chữ cuối.",
+   "Không đọc thành một từ “phốp”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "FOB, giao hàng lên tàu",
+    "definition": "Viết tắt của Free On Board: người bán chịu chi phí đến khi hàng được xếp lên tàu tại cảng đi.",
+    "pattern": "FOB + tên cảng",
+    "examples": [
+     {
+      "en": "The price is 2,000 dollars FOB Hai Phong.",
+      "vi": "Giá là 2.000 đô la FOB Hải Phòng."
+     },
+     {
+      "en": "We sell rice on FOB terms.",
+      "vi": "Chúng tôi bán gạo theo điều kiện FOB."
+     },
+     {
+      "en": "Under FOB, the buyer pays for sea freight.",
+      "vi": "Theo FOB, người mua trả cước vận tải biển."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "FOB price",
+    "vi": "giá FOB",
+    "example": "What is your FOB price?"
+   },
+   {
+    "en": "FOB terms",
+    "vi": "điều kiện FOB"
+   },
+   {
+    "en": "FOB port",
+    "vi": "cảng giao hàng FOB"
+   }
+  ],
+  "usage_notes": [
+   "FOB là một điều kiện trong Incoterms; thường so sánh với CIF (người bán trả thêm bảo hiểm và cước).",
+   "Luôn viết hoa vì là viết tắt."
+  ],
+  "related": [
+   "CIF",
+   "Incoterms",
+   "freight",
+   "export",
+   "shipping"
+  ]
+ },
+ "folding-chair": {
+  "ipa": {
+   "uk": "/ˌfəʊldɪŋ ˈtʃeə/",
+   "us": "/ˌfoʊldɪŋ ˈtʃer/"
+  },
+  "syllables": "fold·ing chair",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“folding” có /əʊ/ và /ld/: FOUL-ding; đừng bỏ âm /l/.",
+   "“chair” đọc /tʃeə/ như “che-ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ghế gấp",
+    "definition": "Ghế có thể gập lại cho gọn để cất hoặc mang đi.",
+    "examples": [
+     {
+      "en": "Bring some folding chairs for the party.",
+      "vi": "Mang vài cái ghế gấp đến bữa tiệc nhé."
+     },
+     {
+      "en": "We sat on folding chairs at the beach.",
+      "vi": "Chúng tôi ngồi ghế gấp trên bãi biển."
+     },
+     {
+      "en": "The café uses plastic folding chairs.",
+      "vi": "Quán cà phê dùng ghế gấp bằng nhựa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "folding chairs"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "set up folding chairs",
+    "vi": "dựng ghế gấp",
+    "example": "They set up folding chairs in the yard."
+   },
+   {
+    "en": "fold up the chair",
+    "vi": "gấp ghế lại"
+   },
+   {
+    "en": "camping folding chair",
+    "vi": "ghế gấp cắm trại"
+   }
+  ],
+  "usage_notes": [
+   "Ghế nhựa thấp ở quán vỉa hè Việt Nam thường gọi là “plastic stool”, không phải “folding chair”.",
+   "Bàn gấp là “folding table”."
+  ],
+  "related": [
+   "chair",
+   "folding table",
+   "stool",
+   "camping",
+   "furniture"
+  ]
+ },
+ "folk-music": {
+  "ipa": {
+   "uk": "/ˈfəʊk ˌmjuːzɪk/",
+   "us": "/ˈfoʊk ˌmjuːzɪk/"
+  },
+  "syllables": "folk mu·sic",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“folk” có chữ l câm: đọc /fəʊk/ như “phâuk”.",
+   "“music” nhấn âm đầu: MYOO-zik; chữ s đọc /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhạc dân gian",
+    "definition": "Âm nhạc truyền thống của một dân tộc hay vùng miền, truyền từ đời này sang đời khác.",
+    "examples": [
+     {
+      "en": "Quan ho is a type of Vietnamese folk music.",
+      "vi": "Quan họ là một loại nhạc dân gian Việt Nam."
+     },
+     {
+      "en": "My grandfather loves folk music.",
+      "vi": "Ông tôi rất thích nhạc dân gian."
+     },
+     {
+      "en": "They played folk music at the festival.",
+      "vi": "Họ chơi nhạc dân gian tại lễ hội."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "traditional folk music",
+    "vi": "nhạc dân gian truyền thống"
+   },
+   {
+    "en": "folk music festival",
+    "vi": "lễ hội nhạc dân gian"
+   },
+   {
+    "en": "folk song",
+    "vi": "bài dân ca",
+    "example": "She sang a folk song from the south."
+   }
+  ],
+  "usage_notes": [
+   "Bài dân ca là “folk song”; “folk music” là thể loại nói chung (không đếm được).",
+   "Ở phương Tây, “folk” còn chỉ dòng nhạc đàn guitar mộc, ca từ kể chuyện."
+  ],
+  "related": [
+   "folk song",
+   "traditional",
+   "culture",
+   "pop music",
+   "instrument"
+  ]
+ },
+ "font-size": {
+  "ipa": {
+   "uk": "/ˈfɒnt saɪz/",
+   "us": "/ˈfɑːnt saɪz/"
+  },
+  "syllables": "font size",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“font” đọc /fɒnt/ (Anh) hoặc /fɑːnt/ (Mỹ); đọc rõ /nt/.",
+   "“size” kết thúc bằng /z/, không đọc “sai”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cỡ chữ",
+    "definition": "Độ lớn của chữ trên máy tính hoặc tài liệu in, đo bằng điểm (pt).",
+    "examples": [
+     {
+      "en": "Use font size 12 for your essay.",
+      "vi": "Dùng cỡ chữ 12 cho bài luận."
+     },
+     {
+      "en": "Can you make the font size bigger?",
+      "vi": "Bạn tăng cỡ chữ lên được không?"
+     },
+     {
+      "en": "My grandma needs a large font size on her phone.",
+      "vi": "Bà tôi cần cỡ chữ to trên điện thoại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "font sizes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "increase the font size",
+    "vi": "tăng cỡ chữ"
+   },
+   {
+    "en": "reduce the font size",
+    "vi": "giảm cỡ chữ"
+   },
+   {
+    "en": "change the font size",
+    "vi": "đổi cỡ chữ",
+    "example": "Change the font size in the settings."
+   }
+  ],
+  "usage_notes": [
+   "Kiểu chữ (Arial, Times New Roman) là “font”; độ lớn là “font size”.",
+   "Cỡ chữ thường đọc kèm “point”: 12-point font."
+  ],
+  "related": [
+   "font",
+   "text",
+   "bold",
+   "format",
+   "typeface"
+  ]
+ },
+ "food-processor": {
+  "ipa": {
+   "uk": "/ˈfuːd ˌprəʊsesə/",
+   "us": "/ˈfuːd ˌprɑːsesər/"
+  },
+  "syllables": "food pro·ces·sor",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“processor” nhấn âm đầu: PROU-se-sə (Anh) / PRAA-se-sər (Mỹ).",
+   "“food” có /uː/ dài: fuud."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy xay thực phẩm đa năng",
+    "definition": "Máy điện có lưỡi dao để cắt, băm, xay, trộn thực phẩm.",
+    "examples": [
+     {
+      "en": "I chop onions in the food processor.",
+      "vi": "Tôi băm hành bằng máy xay đa năng."
+     },
+     {
+      "en": "A food processor saves a lot of time.",
+      "vi": "Máy xay thực phẩm đa năng giúp tiết kiệm nhiều thời gian."
+     },
+     {
+      "en": "She made spring roll filling with a food processor.",
+      "vi": "Cô ấy làm nhân nem bằng máy xay đa năng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "food processors"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in a food processor",
+    "vi": "bằng máy xay đa năng"
+   },
+   {
+    "en": "blend in a food processor",
+    "vi": "xay trong máy xay đa năng"
+   }
+  ],
+  "usage_notes": [
+   "“Blender” chủ yếu xay sinh tố, chất lỏng; “food processor” dùng cắt, băm, nhào đồ khô hơn.",
+   "Máy xay thịt chuyên dụng gọi là “mincer” (Anh) hoặc “meat grinder” (Mỹ)."
+  ],
+  "confusables": [
+   {
+    "word": "blender",
+    "note": "máy xay sinh tố."
+   }
+  ],
+  "related": [
+   "blender",
+   "mixer",
+   "kitchen",
+   "chop",
+   "appliance"
+  ]
+ },
+ "footer": {
+  "ipa": {
+   "uk": "/ˈfʊtə/",
+   "us": "/ˈfʊtər/"
+  },
+  "syllables": "foot·er",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FU-tə; “oo” đọc /ʊ/ ngắn, không kéo dài.",
+   "Giọng Mỹ: /t/ giữa có thể đọc gần như /d/: FU-dər."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phần chân trang",
+    "definition": "Phần ở cuối mỗi trang tài liệu hoặc trang web, thường có số trang, thông tin liên hệ.",
+    "examples": [
+     {
+      "en": "Add the page number in the footer.",
+      "vi": "Thêm số trang vào phần chân trang."
+     },
+     {
+      "en": "Our address is in the website footer.",
+      "vi": "Địa chỉ của chúng tôi nằm ở chân trang web."
+     },
+     {
+      "en": "The footer shows the company's phone number.",
+      "vi": "Chân trang hiển thị số điện thoại công ty."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trận bóng đá (Anh, thân mật)",
+    "definition": "Cách gọi thân mật của bóng đá ở Anh.",
+    "examples": [
+     {
+      "en": "We play footer every Sunday.",
+      "vi": "Chủ nhật nào chúng tôi cũng đá bóng."
+     },
+     {
+      "en": "Fancy a game of footer?",
+      "vi": "Đá một trận bóng không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "footers"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "header and footer",
+    "vi": "đầu trang và chân trang",
+    "example": "Edit the header and footer in Word."
+   },
+   {
+    "en": "page footer",
+    "vi": "chân trang"
+   },
+   {
+    "en": "website footer",
+    "vi": "chân trang web"
+   }
+  ],
+  "usage_notes": [
+   "Phần đầu trang là “header”.",
+   "Nghĩa “bóng đá” là tiếng lóng Anh, ít gặp; nghĩa chân trang phổ biến hơn nhiều."
+  ],
+  "antonyms": [
+   "header"
+  ],
+  "related": [
+   "header",
+   "page number",
+   "website",
+   "layout",
+   "footnote"
+  ]
+ },
+ "forearm": {
+  "ipa": {
+   "uk": "/ˈfɔːrɑːm/",
+   "us": "/ˈfɔːrɑːrm/"
+  },
+  "syllables": "fore·arm",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FAW-raam; nối /r/ của “fore” sang “arm”.",
+   "“arm” có /ɑː/ dài và /m/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cẳng tay",
+    "definition": "Phần tay từ khuỷu tay đến cổ tay.",
+    "examples": [
+     {
+      "en": "He has a tattoo on his forearm.",
+      "vi": "Anh ấy có hình xăm ở cẳng tay."
+     },
+     {
+      "en": "She broke her forearm playing volleyball.",
+      "vi": "Cô ấy bị gãy cẳng tay khi chơi bóng chuyền."
+     },
+     {
+      "en": "Rest your forearms on the desk when typing.",
+      "vi": "Đặt cẳng tay lên bàn khi gõ phím."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "forearms"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "left/right forearm",
+    "vi": "cẳng tay trái/phải"
+   },
+   {
+    "en": "forearm muscles",
+    "vi": "cơ cẳng tay",
+    "example": "Rock climbing builds forearm muscles."
+   },
+   {
+    "en": "break your forearm",
+    "vi": "gãy cẳng tay"
+   }
+  ],
+  "usage_notes": [
+   "“Arm” chỉ cả cánh tay; muốn nói rõ phần dưới khuỷu thì dùng “forearm”, phần trên là “upper arm”.",
+   "Đừng nhầm với “forehead” (trán)."
+  ],
+  "related": [
+   "arm",
+   "elbow",
+   "wrist",
+   "upper arm",
+   "hand"
+  ]
+ },
+ "form-teacher": {
+  "ipa": {
+   "uk": "/ˈfɔːm ˌtiːtʃə/"
+  },
+  "syllables": "form teach·er",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“form” đọc /fɔːm/ tròn môi, đọc rõ /m/.",
+   "“teacher” nhấn âm đầu: TEE-chə."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giáo viên chủ nhiệm",
+    "definition": "Giáo viên phụ trách một lớp, theo dõi học sinh và liên lạc với phụ huynh.",
+    "examples": [
+     {
+      "en": "Our form teacher teaches maths too.",
+      "vi": "Cô chủ nhiệm lớp mình cũng dạy toán."
+     },
+     {
+      "en": "Ask your form teacher for permission.",
+      "vi": "Hãy xin phép giáo viên chủ nhiệm."
+     },
+     {
+      "en": "The form teacher called my parents.",
+      "vi": "Giáo viên chủ nhiệm đã gọi cho bố mẹ tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "form teachers"
+   },
+   {
+    "label": "Cách nói Mỹ",
+    "form": "homeroom teacher"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "my form teacher",
+    "vi": "giáo viên chủ nhiệm của tôi"
+   },
+   {
+    "en": "meet the form teacher",
+    "vi": "gặp giáo viên chủ nhiệm",
+    "example": "Parents meet the form teacher twice a year."
+   }
+  ],
+  "usage_notes": [
+   "“Form teacher” là cách nói Anh; Mỹ dùng “homeroom teacher”; Anh cũng nói “form tutor” hoặc “class teacher”.",
+   "Trong trường Anh, “form” nghĩa là lớp (year group)."
+  ],
+  "synonyms": [
+   "homeroom teacher",
+   "class teacher",
+   "form tutor"
+  ],
+  "related": [
+   "teacher",
+   "class",
+   "student",
+   "parent-teacher meeting",
+   "principal"
+  ]
+ },
+ "formal": {
+  "ipa": {
+   "uk": "/ˈfɔːml/",
+   "us": "/ˈfɔːrml/"
+  },
+  "syllables": "for·mal",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FAW-məl; âm thứ hai gần như chỉ còn /ml/.",
+   "Giọng Mỹ có /r/: FOR-məl."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "trang trọng",
+    "definition": "Đúng nghi thức, lịch sự, dùng trong dịp quan trọng hay công việc.",
+    "examples": [
+     {
+      "en": "Wear formal clothes to the interview.",
+      "vi": "Mặc quần áo trang trọng khi đi phỏng vấn."
+     },
+     {
+      "en": "Use formal language in emails to your boss.",
+      "vi": "Dùng ngôn ngữ trang trọng khi email cho sếp."
+     },
+     {
+      "en": "It was a formal dinner with the director.",
+      "vi": "Đó là bữa tối trang trọng với giám đốc."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chính thức",
+    "definition": "Được thực hiện theo quy định, có giấy tờ chính thức.",
+    "examples": [
+     {
+      "en": "We made a formal complaint.",
+      "vi": "Chúng tôi đã khiếu nại chính thức."
+     },
+     {
+      "en": "He has no formal training in cooking.",
+      "vi": "Anh ấy không được đào tạo bài bản về nấu ăn."
+     },
+     {
+      "en": "You will receive a formal offer next week.",
+      "vi": "Bạn sẽ nhận thư mời làm việc chính thức tuần tới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "formally"
+   },
+   {
+    "label": "Danh từ",
+    "form": "formality"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "formal dress",
+    "vi": "trang phục trang trọng"
+   },
+   {
+    "en": "formal education",
+    "vi": "giáo dục chính quy"
+   },
+   {
+    "en": "formal letter",
+    "vi": "thư trang trọng",
+    "example": "Write a formal letter to the school."
+   },
+   {
+    "en": "formal complaint",
+    "vi": "khiếu nại chính thức"
+   },
+   {
+    "en": "formal occasion",
+    "vi": "dịp trang trọng"
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa là “informal” hoặc “casual” (thoải mái, thân mật).",
+   "Trong bài thi viết, “formal writing” nghĩa là tránh viết tắt (don't) và từ lóng."
+  ],
+  "confusables": [
+   {
+    "word": "former",
+    "note": "trước đây, cũ; phát âm gần giống."
+   }
+  ],
+  "synonyms": [
+   "official",
+   "proper",
+   "smart"
+  ],
+  "antonyms": [
+   "informal",
+   "casual"
+  ],
+  "related": [
+   "formality",
+   "polite",
+   "official",
+   "suit"
+  ]
+ },
+ "forward": {
+  "ipa": {
+   "uk": "/ˈfɔːwəd/",
+   "us": "/ˈfɔːrwərd/"
+  },
+  "syllables": "for·ward",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FAW-wəd; chữ a đọc /ə/ rất nhẹ.",
+   "Đọc rõ /d/ cuối, không đọc “pho-ọt”."
+  ],
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "về phía trước",
+    "definition": "Hướng về phía trước mặt hoặc tiến lên.",
+    "examples": [
+     {
+      "en": "Please move forward a little.",
+      "vi": "Vui lòng tiến lên một chút."
+     },
+     {
+      "en": "She leaned forward to listen.",
+      "vi": "Cô ấy nghiêng người về phía trước để nghe."
+     },
+     {
+      "en": "We need to move forward with the plan.",
+      "vi": "Chúng ta cần đẩy nhanh kế hoạch."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiền đạo",
+    "definition": "Cầu thủ chơi ở hàng trên, nhiệm vụ chính là ghi bàn.",
+    "examples": [
+     {
+      "en": "He plays as a forward for Hanoi FC.",
+      "vi": "Anh ấy chơi tiền đạo cho Hà Nội FC."
+     },
+     {
+      "en": "The forward scored in the last minute.",
+      "vi": "Tiền đạo ghi bàn ở phút cuối."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chuyển tiếp (thư, tin nhắn)",
+    "definition": "Gửi tiếp email, tin nhắn mình nhận được cho người khác.",
+    "examples": [
+     {
+      "en": "Can you forward me that email?",
+      "vi": "Bạn chuyển tiếp cho mình email đó được không?"
+     },
+     {
+      "en": "I forwarded the message to my team.",
+      "vi": "Tôi đã chuyển tiếp tin nhắn cho nhóm."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "phía trước; hướng tới tương lai",
+    "definition": "Ở phía trước hoặc liên quan đến tương lai.",
+    "examples": [
+     {
+      "en": "Sit in the forward seats of the plane.",
+      "vi": "Ngồi ở các ghế phía trước máy bay."
+     },
+     {
+      "en": "We need forward planning for Tet.",
+      "vi": "Chúng ta cần lên kế hoạch trước cho Tết."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Biến thể (trạng từ)",
+    "form": "forwards"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "forwarded"
+   },
+   {
+    "label": "V-ing",
+    "form": "forwarding"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "look forward to",
+    "vi": "mong đợi",
+    "example": "I look forward to hearing from you."
+   },
+   {
+    "en": "move forward",
+    "vi": "tiến lên, tiếp tục"
+   },
+   {
+    "en": "step forward",
+    "vi": "bước lên"
+   },
+   {
+    "en": "forward an email",
+    "vi": "chuyển tiếp email"
+   },
+   {
+    "en": "fast forward",
+    "vi": "tua nhanh"
+   }
+  ],
+  "usage_notes": [
+   "“Look forward to” đi với danh từ hoặc V-ing: I look forward to seeing you (không nói “to see”).",
+   "Anh – Anh dùng cả “forwards” làm trạng từ; Anh – Mỹ thường chỉ dùng “forward”."
+  ],
+  "confusables": [
+   {
+    "word": "foreword",
+    "note": "lời tựa của cuốn sách; đọc giống “forward”."
+   }
+  ],
+  "synonyms": [
+   "ahead",
+   "onward",
+   "striker"
+  ],
+  "antonyms": [
+   "backward",
+   "back"
+  ],
+  "related": [
+   "ahead",
+   "striker",
+   "front",
+   "progress"
+  ]
+ },
+ "fossil-fuel": {
+  "ipa": {
+   "uk": "/ˌfɒsl ˈfjuːəl/",
+   "us": "/ˌfɑːsl ˈfjuːəl/"
+  },
+  "syllables": "fos·sil fu·el",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“fossil” nhấn âm đầu: FO-səl; “fuel” đọc /ˈfjuːəl/ như “phiu-ơl”.",
+   "Đừng đọc “fuel” thành “phuê”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhiên liệu hóa thạch",
+    "definition": "Than, dầu mỏ, khí đốt được tạo thành từ xác sinh vật cổ, khi đốt thải ra khí CO2.",
+    "examples": [
+     {
+      "en": "Coal is a fossil fuel.",
+      "vi": "Than là một loại nhiên liệu hóa thạch."
+     },
+     {
+      "en": "Vietnam wants to reduce its use of fossil fuels.",
+      "vi": "Việt Nam muốn giảm sử dụng nhiên liệu hóa thạch."
+     },
+     {
+      "en": "Burning fossil fuels causes air pollution.",
+      "vi": "Đốt nhiên liệu hóa thạch gây ô nhiễm không khí."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fossil fuels"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "burn fossil fuels",
+    "vi": "đốt nhiên liệu hóa thạch"
+   },
+   {
+    "en": "rely on fossil fuels",
+    "vi": "phụ thuộc vào nhiên liệu hóa thạch",
+    "example": "Many countries still rely on fossil fuels."
+   },
+   {
+    "en": "reduce fossil fuel use",
+    "vi": "giảm sử dụng nhiên liệu hóa thạch"
+   },
+   {
+    "en": "fossil fuel power plant",
+    "vi": "nhà máy điện dùng nhiên liệu hóa thạch"
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều “fossil fuels” khi nói chung.",
+   "Đối lập với “renewable energy” (năng lượng tái tạo) như điện mặt trời, điện gió."
+  ],
+  "related": [
+   "coal",
+   "oil",
+   "natural gas",
+   "renewable energy",
+   "climate change"
+  ]
+ },
+ "fracture": {
+  "ipa": {
+   "uk": "/ˈfræktʃə/",
+   "us": "/ˈfræktʃər/"
+  },
+  "syllables": "frac·ture",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FRAK-chə; cụm /ktʃ/ đọc liền.",
+   "Âm /æ/ mở rộng miệng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chỗ gãy, vết nứt (xương)",
+    "definition": "Sự gãy hoặc nứt xương; cũng dùng cho vết nứt trong đá, kim loại.",
+    "examples": [
+     {
+      "en": "The X-ray showed a fracture in his leg.",
+      "vi": "Phim X-quang cho thấy chân anh ấy bị gãy."
+     },
+     {
+      "en": "She has a small fracture in her wrist.",
+      "vi": "Cô ấy bị rạn xương cổ tay."
+     },
+     {
+      "en": "A hip fracture is serious for old people.",
+      "vi": "Gãy xương hông rất nguy hiểm với người già."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm gãy, làm rạn (xương)",
+    "definition": "Làm xương hoặc vật cứng bị nứt, gãy.",
+    "examples": [
+     {
+      "en": "He fractured his arm in a motorbike accident.",
+      "vi": "Anh ấy bị gãy tay trong vụ tai nạn xe máy."
+     },
+     {
+      "en": "She fractured a rib when she fell.",
+      "vi": "Cô ấy bị rạn xương sườn khi ngã."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fractures"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "fractured"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "skull fracture",
+    "vi": "vỡ hộp sọ"
+   },
+   {
+    "en": "hip fracture",
+    "vi": "gãy xương hông"
+   },
+   {
+    "en": "stress fracture",
+    "vi": "rạn xương do vận động quá sức"
+   },
+   {
+    "en": "suffer a fracture",
+    "vi": "bị gãy xương",
+    "example": "The player suffered a fracture in his foot."
+   }
+  ],
+  "usage_notes": [
+   "“Fracture” là từ y khoa; giao tiếp hằng ngày hay nói “break”: I broke my arm.",
+   "Động từ dùng với bộ phận cơ thể: fracture your arm/leg/rib."
+  ],
+  "synonyms": [
+   "break",
+   "crack"
+  ],
+  "related": [
+   "bone",
+   "X-ray",
+   "cast",
+   "injury",
+   "break"
+  ]
+ },
+ "frangipani": {
+  "ipa": {
+   "uk": "/ˌfrændʒɪˈpɑːni/",
+   "us": "/ˌfrændʒɪˈpæni/"
+  },
+  "syllables": "fran·gi·pan·i",
+  "level": "C2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ ba: fran-ji-PAA-ni; “gi” đọc /dʒɪ/ như “gi” bật.",
+   "Cụm /fr/ ở đầu đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hoa sứ, hoa đại",
+    "definition": "Cây có hoa năm cánh màu trắng, vàng hoặc hồng, rất thơm, hay trồng ở chùa và công viên.",
+    "examples": [
+     {
+      "en": "Frangipani trees grow in many pagodas in Vietnam.",
+      "vi": "Cây hoa sứ được trồng ở nhiều chùa Việt Nam."
+     },
+     {
+      "en": "The frangipani smells sweet in the evening.",
+      "vi": "Hoa sứ tỏa hương ngọt ngào vào buổi tối."
+     },
+     {
+      "en": "She put a frangipani flower in her hair.",
+      "vi": "Cô ấy cài một bông hoa sứ lên tóc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "frangipanis"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "frangipani tree",
+    "vi": "cây hoa sứ"
+   },
+   {
+    "en": "frangipani flower",
+    "vi": "bông hoa sứ"
+   },
+   {
+    "en": "white frangipani",
+    "vi": "hoa sứ trắng"
+   }
+  ],
+  "usage_notes": [
+   "Tên khoa học là Plumeria; ở Mỹ đôi khi gọi là “plumeria”.",
+   "Hoa đại (miền Bắc) và hoa sứ (miền Nam) là cùng một loài."
+  ],
+  "synonyms": [
+   "plumeria"
+  ],
+  "related": [
+   "flower",
+   "pagoda",
+   "lotus",
+   "jasmine",
+   "tree"
+  ]
+ },
+ "freelance": {
+  "ipa": {
+   "uk": "/ˈfriːlɑːns/",
+   "us": "/ˈfriːlæns/"
+  },
+  "syllables": "free·lance",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FREE-laans (Anh) / FREE-lans (Mỹ).",
+   "Kết thúc bằng /ns/, đọc rõ /s/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tự do (không làm cố định cho công ty nào)",
+    "definition": "Làm việc theo từng dự án cho nhiều khách hàng.",
+    "examples": [
+     {
+      "en": "She is a freelance graphic designer.",
+      "vi": "Cô ấy là nhà thiết kế đồ họa tự do."
+     },
+     {
+      "en": "I do freelance translation in the evenings.",
+      "vi": "Buổi tối tôi dịch thuật tự do."
+     },
+     {
+      "en": "Freelance work gives me more free time.",
+      "vi": "Làm tự do cho tôi nhiều thời gian rảnh hơn."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "làm tự do",
+    "definition": "Làm việc độc lập, nhận việc theo dự án.",
+    "examples": [
+     {
+      "en": "He freelances as a photographer.",
+      "vi": "Anh ấy làm nhiếp ảnh gia tự do."
+     },
+     {
+      "en": "I've been freelancing for two years.",
+      "vi": "Tôi làm tự do được hai năm rồi."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "theo kiểu tự do",
+    "definition": "Làm việc không theo hợp đồng dài hạn.",
+    "examples": [
+     {
+      "en": "She works freelance from home.",
+      "vi": "Cô ấy làm tự do tại nhà."
+     },
+     {
+      "en": "Many writers work freelance.",
+      "vi": "Nhiều người viết làm việc tự do."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ (người)",
+    "form": "freelancer"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "freelanced"
+   },
+   {
+    "label": "V-ing",
+    "form": "freelancing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "freelance work",
+    "vi": "công việc tự do"
+   },
+   {
+    "en": "freelance writer",
+    "vi": "người viết tự do"
+   },
+   {
+    "en": "go freelance",
+    "vi": "chuyển sang làm tự do",
+    "example": "He quit his job to go freelance."
+   },
+   {
+    "en": "freelance project",
+    "vi": "dự án làm tự do"
+   }
+  ],
+  "usage_notes": [
+   "Người làm tự do là “freelancer” (danh từ); “freelance” chủ yếu là tính từ, động từ, trạng từ.",
+   "Không nói “I am freelance” trong văn chuẩn; nói “I work freelance” hoặc “I'm a freelancer”."
+  ],
+  "synonyms": [
+   "self-employed",
+   "independent"
+  ],
+  "antonyms": [
+   "full-time",
+   "employed"
+  ],
+  "related": [
+   "freelancer",
+   "self-employed",
+   "remote work",
+   "client",
+   "contract"
+  ]
+ },
+ "freight": {
+  "ipa": {
+   "uk": "/freɪt/",
+   "us": "/freɪt/"
+  },
+  "syllables": "freight",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc /freɪt/ giống “fright” nhưng nguyên âm là /eɪ/: phrây-t. Chữ “gh” câm.",
+   "Cụm /fr/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hàng hóa vận chuyển",
+    "definition": "Hàng hóa được chở bằng tàu, máy bay, xe tải hoặc tàu hỏa.",
+    "examples": [
+     {
+      "en": "The ship carries freight from Hai Phong to Japan.",
+      "vi": "Con tàu chở hàng từ Hải Phòng sang Nhật."
+     },
+     {
+      "en": "Air freight is fast but expensive.",
+      "vi": "Hàng không vận nhanh nhưng đắt."
+     },
+     {
+      "en": "The freight arrived two days late.",
+      "vi": "Hàng hóa đến trễ hai ngày."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cước vận chuyển",
+    "definition": "Tiền phải trả để vận chuyển hàng hóa.",
+    "examples": [
+     {
+      "en": "Who pays the freight?",
+      "vi": "Ai trả cước vận chuyển?"
+     },
+     {
+      "en": "Freight costs went up this year.",
+      "vi": "Năm nay cước vận chuyển tăng."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "vận chuyển (hàng hóa)",
+    "definition": "Gửi hàng hóa bằng phương tiện vận tải.",
+    "examples": [
+     {
+      "en": "The goods were freighted by sea.",
+      "vi": "Hàng được vận chuyển bằng đường biển."
+     },
+     {
+      "en": "They freight rice to Africa.",
+      "vi": "Họ vận chuyển gạo sang châu Phi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "freighted"
+   },
+   {
+    "label": "Danh từ (tàu chở hàng)",
+    "form": "freighter"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "air freight",
+    "vi": "vận tải hàng không"
+   },
+   {
+    "en": "sea freight",
+    "vi": "vận tải biển"
+   },
+   {
+    "en": "freight train",
+    "vi": "tàu chở hàng",
+    "example": "A freight train passed through the station."
+   },
+   {
+    "en": "freight forwarder",
+    "vi": "công ty giao nhận vận tải"
+   },
+   {
+    "en": "freight charges",
+    "vi": "phí cước vận chuyển"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: a lot of freight (không nói “freights” khi nói hàng hóa).",
+   "“Cargo” thường chỉ hàng trên tàu, máy bay; “freight” dùng rộng hơn cả cho đường bộ, đường sắt."
+  ],
+  "confusables": [
+   {
+    "word": "fright",
+    "note": "sự hoảng sợ; phát âm /fraɪt/."
+   }
+  ],
+  "synonyms": [
+   "cargo",
+   "goods",
+   "shipping"
+  ],
+  "related": [
+   "cargo",
+   "shipping",
+   "logistics",
+   "FOB",
+   "container"
+  ]
+ },
+ "frequency": {
+  "ipa": {
+   "uk": "/ˈfriːkwənsi/",
+   "us": "/ˈfriːkwənsi/"
+  },
+  "syllables": "fre·quen·cy",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FREE-kwən-si; “qu” đọc /kw/.",
+   "Đừng đọc “phờ-re-quên-xi”, cụm /fr/ liền."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tần suất",
+    "definition": "Mức độ thường xuyên của một việc xảy ra.",
+    "examples": [
+     {
+      "en": "The frequency of buses is every ten minutes.",
+      "vi": "Xe buýt chạy với tần suất mười phút một chuyến."
+     },
+     {
+      "en": "Accidents are happening with increasing frequency.",
+      "vi": "Tai nạn xảy ra ngày càng thường xuyên."
+     },
+     {
+      "en": "Write down the frequency of each word.",
+      "vi": "Ghi lại tần suất xuất hiện của mỗi từ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tần số",
+    "definition": "Số dao động mỗi giây của sóng âm thanh hoặc sóng vô tuyến, đo bằng hertz.",
+    "examples": [
+     {
+      "en": "The radio station broadcasts on a different frequency.",
+      "vi": "Đài phát thanh phát trên tần số khác."
+     },
+     {
+      "en": "Dogs can hear high-frequency sounds.",
+      "vi": "Chó nghe được âm thanh tần số cao."
+     },
+     {
+      "en": "Wi-Fi uses a 5 GHz frequency.",
+      "vi": "Wi-Fi dùng tần số 5 GHz."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "frequencies"
+   },
+   {
+    "label": "Tính từ",
+    "form": "frequent"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "frequently"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "high frequency",
+    "vi": "tần số cao, tần suất cao"
+   },
+   {
+    "en": "low frequency",
+    "vi": "tần số thấp"
+   },
+   {
+    "en": "radio frequency",
+    "vi": "tần số vô tuyến"
+   },
+   {
+    "en": "with increasing frequency",
+    "vi": "ngày càng thường xuyên"
+   }
+  ],
+  "usage_notes": [
+   "Trong ngữ pháp, “adverbs of frequency” là trạng từ chỉ tần suất: always, usually, often, never.",
+   "Dịch “tần suất” hay “tần số” tùy ngữ cảnh: đời sống thường là tần suất, vật lý là tần số."
+  ],
+  "related": [
+   "frequent",
+   "often",
+   "wave",
+   "radio",
+   "hertz"
+  ]
+ },
+ "fresher": {
+  "ipa": {
+   "uk": "/ˈfreʃə/",
+   "us": "/ˈfreʃər/"
+  },
+  "syllables": "fresh·er",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FRESH-ə; “sh” là /ʃ/.",
+   "Giọng Mỹ có /r/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người mới ra trường, nhân viên mới (cách dùng ở Việt Nam, Ấn Độ)",
+    "definition": "Người vừa tốt nghiệp, chưa có hoặc rất ít kinh nghiệm làm việc.",
+    "examples": [
+     {
+      "en": "This company hires many freshers every year.",
+      "vi": "Công ty này tuyển nhiều người mới ra trường mỗi năm."
+     },
+     {
+      "en": "Freshers usually start with a training program.",
+      "vi": "Người mới ra trường thường bắt đầu bằng chương trình đào tạo."
+     },
+     {
+      "en": "The job is open to freshers.",
+      "vi": "Công việc này nhận cả người chưa có kinh nghiệm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sinh viên năm nhất (Anh)",
+    "definition": "Sinh viên mới vào năm đầu đại học.",
+    "examples": [
+     {
+      "en": "Freshers' Week is full of parties.",
+      "vi": "Tuần lễ chào tân sinh viên toàn là tiệc tùng."
+     },
+     {
+      "en": "As a fresher, I got lost on campus.",
+      "vi": "Hồi năm nhất, tôi bị lạc trong khuôn viên trường."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "tươi hơn, mát hơn",
+    "definition": "Dạng so sánh hơn của “fresh”.",
+    "examples": [
+     {
+      "en": "The fish at the morning market is fresher.",
+      "vi": "Cá ở chợ sáng tươi hơn."
+     },
+     {
+      "en": "The air is fresher in Da Lat.",
+      "vi": "Không khí ở Đà Lạt trong lành hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "freshers"
+   },
+   {
+    "label": "Từ gốc",
+    "form": "fresh"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Freshers' Week",
+    "vi": "tuần chào tân sinh viên"
+   },
+   {
+    "en": "fresher position",
+    "vi": "vị trí cho người mới ra trường"
+   },
+   {
+    "en": "fresher graduate",
+    "vi": "người mới tốt nghiệp"
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh – Anh, “fresher” chủ yếu là sinh viên năm nhất; người Mỹ nói “freshman”.",
+   "Cách dùng “fresher” cho người mới đi làm phổ biến ở Việt Nam và Ấn Độ; khi viết CV cho công ty nước ngoài có thể dùng “recent graduate” hoặc “entry-level”."
+  ],
+  "synonyms": [
+   "recent graduate",
+   "freshman",
+   "newcomer"
+  ],
+  "related": [
+   "intern",
+   "graduate",
+   "junior",
+   "entry-level",
+   "freshman"
+  ]
+ },
+ "fridge": {
+  "ipa": {
+   "uk": "/frɪdʒ/",
+   "us": "/frɪdʒ/"
+  },
+  "syllables": "fridge",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Đọc /frɪdʒ/: âm /ɪ/ ngắn, kết thúc /dʒ/ như “gi” bật.",
+   "Chữ d câm, không đọc “phờ-rít-giơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tủ lạnh",
+    "definition": "Thiết bị điện giữ lạnh thức ăn và đồ uống.",
+    "examples": [
+     {
+      "en": "Put the milk in the fridge.",
+      "vi": "Cho sữa vào tủ lạnh đi."
+     },
+     {
+      "en": "There's some cold water in the fridge.",
+      "vi": "Trong tủ lạnh có nước lạnh đấy."
+     },
+     {
+      "en": "Our fridge is full of food after Tet.",
+      "vi": "Sau Tết tủ lạnh nhà tôi đầy ắp đồ ăn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fridges"
+   },
+   {
+    "label": "Từ đầy đủ",
+    "form": "refrigerator"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the fridge",
+    "vi": "trong tủ lạnh"
+   },
+   {
+    "en": "fridge magnet",
+    "vi": "nam châm dán tủ lạnh"
+   },
+   {
+    "en": "fridge-freezer",
+    "vi": "tủ lạnh có ngăn đá"
+   },
+   {
+    "en": "keep in the fridge",
+    "vi": "bảo quản trong tủ lạnh",
+    "example": "Keep this cake in the fridge."
+   }
+  ],
+  "usage_notes": [
+   "“Fridge” là cách nói thông dụng của “refrigerator”.",
+   "Ngăn đá là “freezer”."
+  ],
+  "synonyms": [
+   "refrigerator"
+  ],
+  "related": [
+   "freezer",
+   "kitchen",
+   "ice",
+   "cooker",
+   "microwave"
+  ]
+ },
+ "fried-spring-roll": {
+  "ipa": {
+   "uk": "/ˌfraɪd ˌsprɪŋ ˈrəʊl/",
+   "us": "/ˌfraɪd ˌsprɪŋ ˈroʊl/"
+  },
+  "syllables": "fried spring roll",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“spring” có cụm /spr/: đọc liền, không chèn âm “xơ”.",
+   "“roll” đọc /rəʊl/ (Anh) như “râul”, nhấn vào từ này."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chả giò, nem rán",
+    "definition": "Món cuốn bánh tráng với nhân thịt, miến, mộc nhĩ rồi chiên giòn.",
+    "examples": [
+     {
+      "en": "Fried spring rolls are my favourite Vietnamese dish.",
+      "vi": "Nem rán là món Việt tôi thích nhất."
+     },
+     {
+      "en": "Mum makes fried spring rolls for Tet.",
+      "vi": "Mẹ làm chả giò cho Tết."
+     },
+     {
+      "en": "Dip the fried spring roll in fish sauce.",
+      "vi": "Chấm chả giò vào nước mắm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fried spring rolls"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "crispy fried spring rolls",
+    "vi": "chả giò giòn"
+   },
+   {
+    "en": "make fried spring rolls",
+    "vi": "làm nem rán"
+   },
+   {
+    "en": "fried spring rolls with fish sauce",
+    "vi": "nem rán chấm nước mắm"
+   }
+  ],
+  "usage_notes": [
+   "Gỏi cuốn (không chiên) là “fresh spring rolls” hoặc “summer rolls”.",
+   "Trong thực đơn, nhiều nơi giữ tên tiếng Việt: “cha gio” hoặc “nem ran”."
+  ],
+  "confusables": [
+   {
+    "word": "fresh spring rolls",
+    "note": "gỏi cuốn, không chiên."
+   }
+  ],
+  "related": [
+   "spring roll",
+   "rice paper",
+   "fish sauce",
+   "Vietnamese food"
+  ]
+ },
+ "friend-zone": {
+  "ipa": {
+   "uk": "/ˈfrend zəʊn/",
+   "us": "/ˈfrend zoʊn/"
+  },
+  "syllables": "friend zone",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“friend” có chữ i câm: /frend/; nối /d/ sang /z/ của “zone”.",
+   "“zone” đọc /zəʊn/ như “dâun”, chữ z rung."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vùng bạn bè (chỉ được xem là bạn)",
+    "definition": "Tình trạng một người thích ai đó nhưng người kia chỉ coi họ là bạn.",
+    "examples": [
+     {
+      "en": "I think I'm stuck in the friend zone.",
+      "vi": "Mình nghĩ mình bị kẹt trong vùng bạn bè rồi."
+     },
+     {
+      "en": "He's been in the friend zone for two years.",
+      "vi": "Anh ấy chỉ được làm bạn suốt hai năm nay."
+     },
+     {
+      "en": "How do you get out of the friend zone?",
+      "vi": "Làm sao để thoát khỏi vùng bạn bè?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "chỉ coi ai là bạn",
+    "definition": "Từ chối tình cảm và chỉ coi người đó là bạn.",
+    "examples": [
+     {
+      "en": "She friend-zoned me after our first date.",
+      "vi": "Cô ấy chỉ coi tôi là bạn sau buổi hẹn đầu."
+     },
+     {
+      "en": "I got friend-zoned again.",
+      "vi": "Tôi lại bị “friendzone” rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "friend-zoned"
+   },
+   {
+    "label": "Biến thể",
+    "form": "friendzone"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "stuck in the friend zone",
+    "vi": "mắc kẹt trong vùng bạn bè"
+   },
+   {
+    "en": "get friend-zoned",
+    "vi": "bị coi chỉ là bạn"
+   }
+  ],
+  "usage_notes": [
+   "Đây là tiếng lóng, dùng trong giao tiếp thân mật và mạng xã hội.",
+   "Có thể viết “friend zone”, “friend-zone” hoặc “friendzone”."
+  ],
+  "related": [
+   "crush",
+   "first love",
+   "date",
+   "relationship",
+   "friend"
+  ]
+ },
+ "frisbee": {
+  "ipa": {
+   "uk": "/ˈfrɪzbi/",
+   "us": "/ˈfrɪzbi/"
+  },
+  "syllables": "fris·bee",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FRIZ-bi; chữ s đọc /z/.",
+   "Đừng đọc “phờ-rít-bi”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đĩa ném",
+    "definition": "Chiếc đĩa nhựa tròn, ném qua lại để chơi.",
+    "examples": [
+     {
+      "en": "Let's play frisbee in the park.",
+      "vi": "Ra công viên chơi ném đĩa đi."
+     },
+     {
+      "en": "The dog caught the frisbee in its mouth.",
+      "vi": "Con chó đớp được chiếc đĩa bằng miệng."
+     },
+     {
+      "en": "We threw a frisbee on the beach in Vung Tau.",
+      "vi": "Chúng tôi ném đĩa trên bãi biển Vũng Tàu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "frisbees"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play frisbee",
+    "vi": "chơi ném đĩa"
+   },
+   {
+    "en": "throw a frisbee",
+    "vi": "ném đĩa"
+   },
+   {
+    "en": "catch a frisbee",
+    "vi": "bắt đĩa"
+   },
+   {
+    "en": "ultimate frisbee",
+    "vi": "môn ném đĩa đồng đội"
+   }
+  ],
+  "usage_notes": [
+   "Frisbee vốn là tên thương hiệu nên đôi khi viết hoa; tên chung là “flying disc”.",
+   "Môn thể thao đồng đội gọi là “ultimate frisbee” hoặc “ultimate”."
+  ],
+  "synonyms": [
+   "flying disc"
+  ],
+  "related": [
+   "park",
+   "beach",
+   "throw",
+   "catch",
+   "game"
+  ]
+ },
+ "front-desk": {
+  "ipa": {
+   "uk": "/ˌfrʌnt ˈdesk/",
+   "us": "/ˌfrʌnt ˈdesk/"
+  },
+  "syllables": "front desk",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“front” đọc /frʌnt/ với âm /ʌ/ như “ă”, không đọc “phơ-ron”.",
+   "“desk” kết thúc bằng /sk/, đọc rõ cả hai phụ âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quầy lễ tân",
+    "definition": "Quầy ở sảnh khách sạn, văn phòng, nơi khách đến làm thủ tục, hỏi thông tin.",
+    "examples": [
+     {
+      "en": "Please leave your key at the front desk.",
+      "vi": "Vui lòng để lại chìa khóa ở quầy lễ tân."
+     },
+     {
+      "en": "Ask the front desk for a taxi.",
+      "vi": "Nhờ quầy lễ tân gọi taxi."
+     },
+     {
+      "en": "She works at the front desk of a hotel in Nha Trang.",
+      "vi": "Cô ấy làm lễ tân ở một khách sạn tại Nha Trang."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "front desks"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "at the front desk",
+    "vi": "ở quầy lễ tân"
+   },
+   {
+    "en": "front desk staff",
+    "vi": "nhân viên lễ tân"
+   },
+   {
+    "en": "call the front desk",
+    "vi": "gọi xuống lễ tân",
+    "example": "Call the front desk if you need more towels."
+   }
+  ],
+  "usage_notes": [
+   "Anh – Anh hay nói “reception”; Anh – Mỹ hay nói “front desk”.",
+   "Nhân viên lễ tân là “receptionist” hoặc “front desk clerk”."
+  ],
+  "synonyms": [
+   "reception",
+   "reception desk"
+  ],
+  "related": [
+   "receptionist",
+   "hotel",
+   "lobby",
+   "check in",
+   "check out"
+  ]
+ },
+ "front-end": {
+  "ipa": {
+   "uk": "/ˈfrʌnt end/",
+   "us": "/ˈfrʌnt end/"
+  },
+  "syllables": "front end",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nối /t/ của “front” sang “end”: FRUN-tend.",
+   "Âm /ʌ/ trong “front” như “ă”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phần giao diện (front-end)",
+    "definition": "Phần của trang web, ứng dụng mà người dùng nhìn thấy và tương tác.",
+    "examples": [
+     {
+      "en": "She works on the front end of the app.",
+      "vi": "Cô ấy làm phần giao diện của ứng dụng."
+     },
+     {
+      "en": "The front end is built with React.",
+      "vi": "Phần front-end được xây bằng React."
+     },
+     {
+      "en": "The bug is in the front end, not the server.",
+      "vi": "Lỗi nằm ở phía giao diện, không phải máy chủ."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thuộc về giao diện (front-end)",
+    "definition": "Liên quan đến phần người dùng nhìn thấy; thường viết có gạch nối.",
+    "examples": [
+     {
+      "en": "He's a front-end developer.",
+      "vi": "Anh ấy là lập trình viên front-end."
+     },
+     {
+      "en": "We need more front-end testing.",
+      "vi": "Chúng ta cần kiểm thử giao diện nhiều hơn."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "front-end developer",
+    "vi": "lập trình viên front-end",
+    "example": "Front-end developers need HTML, CSS and JavaScript."
+   },
+   {
+    "en": "front-end design",
+    "vi": "thiết kế giao diện"
+   },
+   {
+    "en": "front end and back end",
+    "vi": "giao diện và phần máy chủ"
+   }
+  ],
+  "usage_notes": [
+   "Khi đứng trước danh từ thường viết có gạch nối: front-end developer.",
+   "Phần chạy trên máy chủ, cơ sở dữ liệu gọi là “back end”."
+  ],
+  "antonyms": [
+   "back end"
+  ],
+  "related": [
+   "back end",
+   "website",
+   "UI",
+   "developer",
+   "JavaScript"
+  ]
+ },
+ "front-yard": {
+  "ipa": {
+   "uk": "/ˌfrʌnt ˈjɑːd/",
+   "us": "/ˌfrʌnt ˈjɑːrd/"
+  },
+  "syllables": "front yard",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“yard” bắt đầu bằng /j/ như “d” nhẹ trong “da” miền Nam: /jɑːd/.",
+   "Đọc rõ /d/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sân trước",
+    "definition": "Khoảng sân hoặc vườn nhỏ phía trước ngôi nhà.",
+    "examples": [
+     {
+      "en": "The kids are playing in the front yard.",
+      "vi": "Bọn trẻ đang chơi ở sân trước."
+     },
+     {
+      "en": "We grow flowers in our front yard.",
+      "vi": "Chúng tôi trồng hoa ở sân trước."
+     },
+     {
+      "en": "Park your motorbike in the front yard.",
+      "vi": "Dựng xe máy ở sân trước nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "front yards"
+   },
+   {
+    "label": "Cách nói Anh",
+    "form": "front garden"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "in the front yard",
+    "vi": "ở sân trước"
+   },
+   {
+    "en": "small front yard",
+    "vi": "sân trước nhỏ"
+   },
+   {
+    "en": "front yard garden",
+    "vi": "vườn ở sân trước"
+   }
+  ],
+  "usage_notes": [
+   "“Front yard” là cách nói Mỹ; người Anh hay nói “front garden”.",
+   "Sân sau là “backyard” (Mỹ) hoặc “back garden” (Anh)."
+  ],
+  "synonyms": [
+   "front garden"
+  ],
+  "related": [
+   "backyard",
+   "garden",
+   "house",
+   "fence",
+   "gate"
+  ]
+ },
+ "frosty": {
+  "ipa": {
+   "uk": "/ˈfrɒsti/",
+   "us": "/ˈfrɔːsti/"
+  },
+  "syllables": "frost·y",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FROS-ti; cụm /st/ đọc liền.",
+   "Cụm /fr/ đầu không chèn âm “ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "giá rét, có sương giá",
+    "definition": "Rất lạnh, nhiệt độ dưới 0 độ, mặt đất phủ lớp băng mỏng.",
+    "examples": [
+     {
+      "en": "It was a frosty morning in Sa Pa.",
+      "vi": "Đó là một buổi sáng giá rét ở Sa Pa."
+     },
+     {
+      "en": "The grass is white on frosty days.",
+      "vi": "Vào những ngày có sương giá, cỏ trắng xóa."
+     },
+     {
+      "en": "Wear gloves on frosty mornings.",
+      "vi": "Đeo găng tay vào những sáng giá rét."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "lạnh nhạt, không thân thiện",
+    "definition": "Thái độ lạnh lùng, không vui vẻ.",
+    "examples": [
+     {
+      "en": "She gave me a frosty look.",
+      "vi": "Cô ấy nhìn tôi lạnh lùng."
+     },
+     {
+      "en": "We got a frosty welcome at the meeting.",
+      "vi": "Chúng tôi bị đón tiếp lạnh nhạt trong cuộc họp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "frostier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "frostiest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "frost"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "frosty morning",
+    "vi": "buổi sáng giá rét"
+   },
+   {
+    "en": "frosty night",
+    "vi": "đêm giá buốt"
+   },
+   {
+    "en": "frosty reception",
+    "vi": "sự đón tiếp lạnh nhạt"
+   },
+   {
+    "en": "frosty look",
+    "vi": "ánh nhìn lạnh lùng"
+   }
+  ],
+  "usage_notes": [
+   "Ở Việt Nam, “frosty” hay dùng khi nói về băng giá ở vùng núi phía Bắc như Mẫu Sơn, Sa Pa.",
+   "Nghĩa bóng “lạnh nhạt” thường gặp trong báo chí."
+  ],
+  "synonyms": [
+   "freezing",
+   "icy",
+   "cold",
+   "unfriendly"
+  ],
+  "antonyms": [
+   "warm",
+   "friendly"
+  ],
+  "related": [
+   "frost",
+   "ice",
+   "snow",
+   "winter",
+   "cold"
+  ]
+ },
+ "fruit-juice": {
+  "ipa": {
+   "uk": "/ˈfruːt dʒuːs/",
+   "us": "/ˈfruːt dʒuːs/"
+  },
+  "syllables": "fruit juice",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“fruit” đọc /fruːt/, chữ i câm; “juice” đọc /dʒuːs/, chữ i và e câm.",
+   "Kết thúc “juice” là /s/, không phải /z/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nước ép trái cây",
+    "definition": "Nước uống làm từ nước ép của trái cây.",
+    "examples": [
+     {
+      "en": "I'd like a glass of fruit juice, please.",
+      "vi": "Cho tôi một ly nước ép trái cây."
+     },
+     {
+      "en": "Fresh fruit juice is cheap in Vietnam.",
+      "vi": "Nước ép trái cây tươi ở Việt Nam rẻ."
+     },
+     {
+      "en": "Children love mango and orange fruit juice.",
+      "vi": "Trẻ em thích nước ép xoài và cam."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "fruit juices"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "fresh fruit juice",
+    "vi": "nước ép trái cây tươi"
+   },
+   {
+    "en": "a glass of fruit juice",
+    "vi": "một ly nước ép"
+   },
+   {
+    "en": "fruit juice with no added sugar",
+    "vi": "nước ép không thêm đường"
+   },
+   {
+    "en": "carton of fruit juice",
+    "vi": "hộp nước ép trái cây"
+   }
+  ],
+  "usage_notes": [
+   "Danh từ không đếm được: some fruit juice. Khi gọi đồ uống có thể nói “two fruit juices” (hai ly).",
+   "Sinh tố (có xay cả quả) là “smoothie”, không phải “fruit juice”."
+  ],
+  "confusables": [
+   {
+    "word": "smoothie",
+    "note": "sinh tố, xay cả thịt quả, thường đặc hơn."
+   }
+  ],
+  "related": [
+   "juice",
+   "smoothie",
+   "orange juice",
+   "drink",
+   "fruit"
+  ]
+ },
+ "full-lips": {
+  "ipa": {
+   "uk": "/ˌfʊl ˈlɪps/",
+   "us": "/ˌfʊl ˈlɪps/"
+  },
+  "syllables": "full lips",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“full” có /ʊ/ ngắn và /l/ cuối: phul; đừng đọc “fool” /fuːl/.",
+   "“lips” kết thúc /ps/, đọc rõ /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môi dày, môi đầy đặn",
+    "definition": "Đôi môi dày và căng, thường được coi là đẹp.",
+    "examples": [
+     {
+      "en": "She has full lips and big eyes.",
+      "vi": "Cô ấy có đôi môi dày và đôi mắt to."
+     },
+     {
+      "en": "This lipstick makes your lips look fuller.",
+      "vi": "Son này làm môi trông đầy đặn hơn."
+     },
+     {
+      "en": "Many models are famous for their full lips.",
+      "vi": "Nhiều người mẫu nổi tiếng nhờ đôi môi dày."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have full lips",
+    "vi": "có đôi môi dày",
+    "example": "Her daughter has full lips like her."
+   },
+   {
+    "en": "naturally full lips",
+    "vi": "môi dày tự nhiên"
+   },
+   {
+    "en": "full red lips",
+    "vi": "đôi môi đỏ mọng"
+   }
+  ],
+  "usage_notes": [
+   "“Full lips” mang nghĩa khen; muốn nói môi dày kiểu trung tính có thể nói “thick lips”, nhưng từ này dễ gây phật lòng.",
+   "Trái nghĩa là “thin lips” (môi mỏng)."
+  ],
+  "antonyms": [
+   "thin lips"
+  ],
+  "related": [
+   "lips",
+   "lipstick",
+   "mouth",
+   "face",
+   "appearance"
+  ]
+ },
+ "funnel": {
+  "ipa": {
+   "uk": "/ˈfʌnl/",
+   "us": "/ˈfʌnl/"
+  },
+  "syllables": "fun·nel",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FUN-əl; âm /ʌ/ như “ă”.",
+   "Âm cuối /l/ rất nhẹ, đừng đọc “phăn-nen”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cái phễu",
+    "definition": "Dụng cụ hình nón, miệng to đáy nhỏ, dùng để rót chất lỏng vào chai, lọ.",
+    "examples": [
+     {
+      "en": "Use a funnel to pour the oil into the bottle.",
+      "vi": "Dùng phễu để rót dầu vào chai."
+     },
+     {
+      "en": "My mum fills the fish sauce bottle with a funnel.",
+      "vi": "Mẹ tôi dùng phễu đổ nước mắm vào chai."
+     },
+     {
+      "en": "This plastic funnel is easy to clean.",
+      "vi": "Cái phễu nhựa này dễ rửa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ống khói (tàu thủy)",
+    "definition": "Ống khói lớn trên tàu thủy hoặc đầu máy hơi nước.",
+    "examples": [
+     {
+      "en": "Smoke came out of the ship's funnel.",
+      "vi": "Khói bốc ra từ ống khói con tàu."
+     },
+     {
+      "en": "The Titanic had four funnels.",
+      "vi": "Tàu Titanic có bốn ống khói."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phễu (trong kinh doanh)",
+    "definition": "Mô hình các bước dẫn khách từ biết đến sản phẩm tới khi mua.",
+    "examples": [
+     {
+      "en": "Our sales funnel needs improving.",
+      "vi": "Phễu bán hàng của chúng ta cần cải thiện."
+     },
+     {
+      "en": "Many users leave at the top of the funnel.",
+      "vi": "Nhiều người dùng rời đi ngay ở đầu phễu."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "dồn, đổ (qua một lối hẹp); chuyển (tiền)",
+    "definition": "Đưa người, vật hay tiền qua một kênh hẹp hoặc về một chỗ.",
+    "examples": [
+     {
+      "en": "The crowd was funnelled through one gate.",
+      "vi": "Đám đông bị dồn qua một cổng."
+     },
+     {
+      "en": "Money was funnelled into the project.",
+      "vi": "Tiền được đổ vào dự án."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "funnels"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "funnelled (Anh) / funneled (Mỹ)"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "sales funnel",
+    "vi": "phễu bán hàng"
+   },
+   {
+    "en": "plastic funnel",
+    "vi": "phễu nhựa"
+   },
+   {
+    "en": "pour through a funnel",
+    "vi": "rót qua phễu"
+   },
+   {
+    "en": "marketing funnel",
+    "vi": "phễu marketing"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “phễu bán hàng” rất phổ biến trong marketing ở Việt Nam.",
+   "Động từ có hai cách viết quá khứ: funnelled (Anh) và funneled (Mỹ)."
+  ],
+  "related": [
+   "bottle",
+   "pour",
+   "kitchen",
+   "marketing",
+   "chimney"
+  ]
+ },
+ "futsal": {
+  "ipa": {
+   "uk": "/ˈfʊtsæl/",
+   "us": "/ˈfʊtsɑːl/"
+  },
+  "syllables": "fut·sal",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: FUT-sal; “fut” có /ʊ/ ngắn.",
+   "Đọc rõ /t/ trước /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bóng đá trong nhà (futsal)",
+    "definition": "Môn bóng đá năm người mỗi đội, chơi trên sân cứng trong nhà với quả bóng nhỏ, nảy ít.",
+    "examples": [
+     {
+      "en": "Vietnam played in the Futsal World Cup.",
+      "vi": "Việt Nam đã thi đấu ở World Cup futsal."
+     },
+     {
+      "en": "We play futsal after work on Thursdays.",
+      "vi": "Chúng tôi đá futsal sau giờ làm vào thứ Năm."
+     },
+     {
+      "en": "Futsal helps players improve their ball control.",
+      "vi": "Futsal giúp cầu thủ cải thiện kỹ năng giữ bóng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "play futsal",
+    "vi": "đá futsal"
+   },
+   {
+    "en": "futsal court",
+    "vi": "sân futsal",
+    "example": "There's a futsal court near my office."
+   },
+   {
+    "en": "futsal team",
+    "vi": "đội futsal"
+   },
+   {
+    "en": "Futsal World Cup",
+    "vi": "Giải vô địch futsal thế giới"
+   }
+  ],
+  "usage_notes": [
+   "Futsal khác bóng đá mini sân cỏ nhân tạo (thường gọi “five-a-side football” hoặc “small-sided football”).",
+   "Dùng “play futsal”, không có “the”."
+  ],
+  "related": [
+   "football",
+   "five-a-side",
+   "court",
+   "goalkeeper",
+   "World Cup"
+  ]
  }
 }

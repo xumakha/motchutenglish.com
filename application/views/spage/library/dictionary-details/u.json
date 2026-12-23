@@ -6026,5 +6026,668 @@
    "CPR",
    "coma"
   ]
+ },
+ "u-turn": {
+  "ipa": {
+   "uk": "/ˈjuː tɜːn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quay đầu xe",
+    "examples": [
+     {
+      "en": "He made a U-turn.",
+      "vi": "Anh quay đầu xe."
+     },
+     {
+      "en": "No U-turns here.",
+      "vi": "Cấm quay đầu xe ở đây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "U-turns"
+   }
+  ],
+  "usage_notes": [
+   "Dùng a U-turn vì chữ U mở đầu bằng âm /j/."
+  ],
+  "related": [
+   "road",
+   "traffic"
+  ]
+ },
+ "ufo": {
+  "ipa": {
+   "uk": "/ˌjuː ef ˈəʊ/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "vật thể bay không xác định",
+    "examples": [
+     {
+      "en": "They saw a UFO.",
+      "vi": "Họ thấy một vật thể bay không xác định."
+     },
+     {
+      "en": "She reported a UFO sighting.",
+      "vi": "Cô báo đã nhìn thấy vật thể bay không xác định."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "UFOs"
+   }
+  ],
+  "usage_notes": [
+   "Dùng a UFO vì tên chữ U bắt đầu bằng âm /j/."
+  ],
+  "related": [
+   "space",
+   "astronaut",
+   "NASA",
+   "space probe",
+   "space travel",
+   "spacewalk"
+  ]
+ },
+ "un": {
+  "ipa": {
+   "uk": "/ˌjuː ˈen/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "Liên Hợp Quốc",
+    "examples": [
+     {
+      "en": "He works for the UN.",
+      "vi": "Anh làm việc cho Liên Hợp Quốc."
+     },
+     {
+      "en": "The UN published a report.",
+      "vi": "Liên Hợp Quốc công bố báo cáo."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "organisation",
+   "international"
+  ]
+ },
+ "uncle-ho": {
+  "ipa": {
+   "uk": "/ˌʌŋkl ˈhəʊ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Bác Hồ",
+    "examples": [
+     {
+      "en": "We read about Uncle Ho.",
+      "vi": "Chúng tôi đọc về Bác Hồ."
+     },
+     {
+      "en": "She drew Uncle Ho.",
+      "vi": "Em vẽ Bác Hồ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "Vietnam",
+   "history"
+  ]
+ },
+ "underground": {
+  "ipa": {
+   "uk": "/ˈʌndəɡraʊnd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tàu điện ngầm (Anh)",
+    "examples": [
+     {
+      "en": "Take the London Underground.",
+      "vi": "Đi tàu điện ngầm London đi."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "dưới lòng đất",
+    "examples": [
+     {
+      "en": "We travelled underground.",
+      "vi": "Chúng tôi di chuyển dưới lòng đất."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "transport",
+   "station"
+  ]
+ },
+ "underweight": {
+  "ipa": {
+   "uk": "/ˌʌndəˈweɪt/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thiếu cân",
+    "examples": [
+     {
+      "en": "The puppy is underweight.",
+      "vi": "Chó con bị thiếu cân."
+     },
+     {
+      "en": "He used to be underweight.",
+      "vi": "Anh từng thiếu cân."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "weight",
+   "health"
+  ]
+ },
+ "undress": {
+  "ipa": {
+   "uk": "/ʌnˈdres/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "cởi quần áo",
+    "examples": [
+     {
+      "en": "You can undress here.",
+      "vi": "Bạn có thể cởi quần áo ở đây."
+     },
+     {
+      "en": "The child can undress himself.",
+      "vi": "Bé có thể tự cởi quần áo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "undresses"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "undressed"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "undressed"
+   },
+   {
+    "label": "V-ing",
+    "form": "undressing"
+   }
+  ]
+ },
+ "unemployment": {
+  "ipa": {
+   "uk": "/ˌʌnɪmˈplɔɪmənt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tình trạng thất nghiệp",
+    "examples": [
+     {
+      "en": "Unemployment fell last month.",
+      "vi": "Tỷ lệ thất nghiệp giảm tháng trước."
+     },
+     {
+      "en": "They studied youth unemployment.",
+      "vi": "Họ nghiên cứu tình trạng thất nghiệp ở thanh niên."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "employment",
+   "job",
+   "work",
+   "redundancy"
+  ]
+ },
+ "unhappy": {
+  "ipa": {
+   "uk": "/ʌnˈhæpi/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "không vui",
+    "examples": [
+     {
+      "en": "She looks unhappy.",
+      "vi": "Trông cô không vui."
+     },
+     {
+      "en": "I'm unhappy with the service.",
+      "vi": "Tôi không hài lòng với dịch vụ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Unhappy with th??ng di?n t? s? kh?ng h?i l?ng v?i m?t vi?c ho?c k?t qu? n?o ??."
+  ]
+ },
+ "uniform": {
+  "ipa": {
+   "uk": "/ˈjuːnɪfɔːm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồng phục",
+    "examples": [
+     {
+      "en": "Wear your uniform.",
+      "vi": "Mặc đồng phục vào."
+     },
+     {
+      "en": "Our uniform is blue.",
+      "vi": "Đồng phục của chúng tôi màu xanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "uniforms"
+   }
+  ]
+ },
+ "unit": {
+  "ipa": {
+   "uk": "/ˈjuːnɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đơn vị đo",
+    "examples": [
+     {
+      "en": "Choose a unit of length.",
+      "vi": "Chọn đơn vị đo độ dài."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bài học",
+    "examples": [
+     {
+      "en": "Open unit five.",
+      "vi": "Mở bài năm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "units"
+   }
+  ]
+ },
+ "unrequited-love": {
+  "ipa": {
+   "uk": "/ˌʌnrɪˌkwaɪtɪd ˈlʌv/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tình đơn phương",
+    "examples": [
+     {
+      "en": "It's a song about unrequited love.",
+      "vi": "Đó là bài hát về tình đơn phương."
+     },
+     {
+      "en": "He wrote about unrequited love.",
+      "vi": "Anh viết về tình đơn phương."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "love",
+   "relationship"
+  ]
+ },
+ "untidy": {
+  "ipa": {
+   "uk": "/ʌnˈtaɪdi/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "bừa bộn, lôi thôi",
+    "examples": [
+     {
+      "en": "My desk is untidy.",
+      "vi": "Bàn tôi bừa bộn."
+     },
+     {
+      "en": "He looks untidy.",
+      "vi": "Anh trông lôi thôi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "clean",
+   "tidy"
+  ]
+ },
+ "unusual": {
+  "ipa": {
+   "uk": "/ʌnˈjuːʒuəl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "khác thường",
+    "examples": [
+     {
+      "en": "That's unusual.",
+      "vi": "Điều đó thật khác thường."
+     },
+     {
+      "en": "I heard an unusual sound.",
+      "vi": "Tôi nghe thấy âm thanh lạ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "It is unusual for someone to do something d?ng khi m?t h?nh ??ng kh?c h?n th?i quen c?a ng??i ??."
+  ]
+ },
+ "unwind": {
+  "ipa": {
+   "uk": "/ʌnˈwaɪnd/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thư giãn, xả hơi",
+    "examples": [
+     {
+      "en": "Music helps me unwind.",
+      "vi": "Âm nhạc giúp tôi thư giãn."
+     },
+     {
+      "en": "I unwind after work.",
+      "vi": "Tôi thư giãn sau giờ làm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "unwinds"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "unwound"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "unwound"
+   },
+   {
+    "label": "V-ing",
+    "form": "unwinding"
+   }
+  ],
+  "related": [
+   "rest",
+   "relax"
+  ]
+ },
+ "upbringing": {
+  "ipa": {
+   "uk": "/ˈʌpbrɪŋɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự nuôi dạy, giáo dưỡng",
+    "examples": [
+     {
+      "en": "He had a strict upbringing.",
+      "vi": "Anh được nuôi dạy nghiêm khắc."
+     },
+     {
+      "en": "Her upbringing shaped her values.",
+      "vi": "Cách cô được nuôi dạy đã định hình các giá trị của cô."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "child",
+   "parent"
+  ]
+ },
+ "urdu": {
+  "ipa": {
+   "uk": "/ˈʊəduː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiếng Urdu",
+    "examples": [
+     {
+      "en": "He speaks Urdu.",
+      "vi": "Anh nói tiếng Urdu."
+     },
+     {
+      "en": "I read poetry in Urdu.",
+      "vi": "Tôi đọc thơ bằng tiếng Urdu."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "language",
+   "speak",
+   "Khmer",
+   "Latin",
+   "Malay",
+   "mother tongue"
+  ]
+ },
+ "usa": {
+  "ipa": {
+   "uk": "/ˌjuː es ˈeɪ/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "Hoa Kỳ (viết tắt)",
+    "examples": [
+     {
+      "en": "She lives in the USA.",
+      "vi": "Cô sống ở Hoa Kỳ."
+     },
+     {
+      "en": "We flew to the USA.",
+      "vi": "Chúng tôi bay sang Mỹ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "USA vi?t t?t c?a United States of America. Th??ng d?ng the USA trong c?u."
+  ]
+ },
+ "usd": {
+  "ipa": {
+   "uk": "/ˌjuː es ˈdiː/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "đô la Mỹ",
+    "examples": [
+     {
+      "en": "Prices are in USD.",
+      "vi": "Giá tính bằng đô la Mỹ."
+     },
+     {
+      "en": "It costs 20 USD.",
+      "vi": "Món này giá 20 đô la Mỹ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "USD l? m? ti?n t? c?a ??ng ?? la M?. C? th? ??c 20 USD l? twenty US dollars."
+  ]
+ },
+ "user": {
+  "ipa": {
+   "uk": "/ˈjuːzə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người dùng",
+    "examples": [
+     {
+      "en": "Add a new user.",
+      "vi": "Thêm người dùng mới."
+     },
+     {
+      "en": "Each user has an account.",
+      "vi": "Mỗi người dùng có một tài khoản."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "users"
+   }
+  ],
+  "related": [
+   "account"
+  ]
+ },
+ "usual": {
+  "ipa": {
+   "uk": "/ˈjuːʒuəl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thường lệ, thông thường",
+    "examples": [
+     {
+      "en": "I'll have the usual.",
+      "vi": "Cho tôi món như mọi khi."
+     },
+     {
+      "en": "We met at the usual place.",
+      "vi": "Chúng tôi gặp nhau ở chỗ quen."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "As usual ngh?a l? nh? th??ng l?. The usual c? th? ch? m?n quen khi g?i ?? ?n, th?c u?ng."
+  ]
+ },
+ "usually": {
+  "ipa": {
+   "uk": "/ˈjuːʒuəli/"
+  },
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "thường thường",
+    "examples": [
+     {
+      "en": "I usually walk.",
+      "vi": "Tôi thường đi bộ."
+     },
+     {
+      "en": "What do you usually eat?",
+      "vi": "Bạn thường ăn gì?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "time",
+   "frequency",
+   "often",
+   "once",
+   "three times",
+   "twice"
+  ]
+ },
+ "utensil": {
+  "ipa": {
+   "uk": "/juːˈtensl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dụng cụ nhà bếp",
+    "examples": [
+     {
+      "en": "Choose a kitchen utensil.",
+      "vi": "Chọn một dụng cụ nhà bếp."
+     },
+     {
+      "en": "Wash each utensil.",
+      "vi": "Rửa từng dụng cụ đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "utensils"
+   }
+  ],
+  "related": [
+   "kitchen",
+   "cooking",
+   "metal",
+   "spoon"
+  ]
  }
 }

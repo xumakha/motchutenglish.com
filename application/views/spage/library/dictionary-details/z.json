@@ -952,5 +952,251 @@
    "capital",
    "Balkans"
   ]
+ },
+ "zigzag": {
+  "ipa": {
+   "uk": "/ˈzɪɡzæɡ/",
+   "us": "/ˈzɪɡzæɡ/"
+  },
+  "syllables": "zig·zag",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: ZIG-zag; “z” rung như tiếng ong, không đọc “gi”.",
+   "Âm cuối /ɡ/ phải đọc nhẹ, không nuốt mất."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đường zíc zắc, đường chữ chi",
+    "definition": "Đường gấp khúc gồm những đoạn thẳng nối với nhau theo góc nhọn, đổi hướng liên tục.",
+    "examples": [
+     {
+      "en": "Draw a zigzag across the page.",
+      "vi": "Vẽ một đường zíc zắc ngang trang giấy."
+     },
+     {
+      "en": "The path goes up the hill in a zigzag.",
+      "vi": "Con đường đi lên đồi theo hình chữ chi."
+     },
+     {
+      "en": "Her skirt has a zigzag pattern.",
+      "vi": "Váy của cô ấy có họa tiết zíc zắc."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "đi theo đường chữ chi",
+    "definition": "Di chuyển ngoằn ngoèo, đổi hướng liên tục.",
+    "examples": [
+     {
+      "en": "The motorbike zigzagged through the traffic.",
+      "vi": "Chiếc xe máy lạng lách qua dòng xe cộ."
+     },
+     {
+      "en": "The road zigzags up the mountain.",
+      "vi": "Con đường uốn chữ chi lên núi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zigzags"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "zigzagged"
+   },
+   {
+    "label": "V-ing",
+    "form": "zigzagging"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "zigzag line",
+    "vi": "đường zíc zắc"
+   },
+   {
+    "en": "zigzag pattern",
+    "vi": "họa tiết zíc zắc"
+   },
+   {
+    "en": "zigzag through",
+    "vi": "lạng lách qua"
+   }
+  ],
+  "usage_notes": [
+   "Viết liền một từ: zigzag (không gạch nối).",
+   "Động từ nhân đôi “g”: zigzagged, zigzagging."
+  ],
+  "related": [
+   "wavy",
+   "line",
+   "diagonal",
+   "spiral"
+  ]
+ },
+ "ziplock-bag": {
+  "ipa": {
+   "uk": "/ˈzɪplɒk bæɡ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "túi zip",
+    "examples": [
+     {
+      "en": "Seal the ziplock bag.",
+      "vi": "Đóng kín túi zip."
+     },
+     {
+      "en": "Use a ziplock bag.",
+      "vi": "Dùng túi zip đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ziplock bags"
+   }
+  ],
+  "related": [
+   "bag",
+   "storage"
+  ]
+ },
+ "zipper": {
+  "ipa": {
+   "uk": "/ˈzɪpə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khóa kéo (Mỹ)",
+    "examples": [
+     {
+      "en": "My zipper is stuck.",
+      "vi": "Khóa kéo của tôi bị kẹt."
+     },
+     {
+      "en": "Pull the zipper up.",
+      "vi": "Kéo khóa lên đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zippers"
+   }
+  ],
+  "related": [
+   "sew",
+   "clothes"
+  ]
+ },
+ "zodiac": {
+  "ipa": {
+   "uk": "/ˈzəʊdiæk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hoàng đạo, vòng con giáp",
+    "examples": [
+     {
+      "en": "Name the signs of the zodiac.",
+      "vi": "Kể tên các cung hoàng đạo."
+     },
+     {
+      "en": "She studies the Chinese zodiac.",
+      "vi": "Cô tìm hiểu mười hai con giáp Trung Hoa."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "sky",
+   "star"
+  ]
+ },
+ "zodiac-sign": {
+  "ipa": {
+   "uk": "/ˈzəʊdiæk saɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cung hoàng đạo",
+    "examples": [
+     {
+      "en": "What's your zodiac sign?",
+      "vi": "Cung hoàng đạo của bạn là gì?"
+     },
+     {
+      "en": "My zodiac sign is Leo.",
+      "vi": "Tôi thuộc cung Sư Tử."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "zodiac signs"
+   }
+  ],
+  "related": [
+   "sky",
+   "star"
+  ]
+ },
+ "zoom": {
+  "ipa": {
+   "uk": "/zuːm/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "phóng to (thu nhỏ) hình",
+    "examples": [
+     {
+      "en": "Zoom in on the map.",
+      "vi": "Phóng to bản đồ."
+     },
+     {
+      "en": "Zoom out to see more.",
+      "vi": "Thu nhỏ để xem rộng hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "zooms"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "zoomed"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "zoomed"
+   },
+   {
+    "label": "V-ing",
+    "form": "zooming"
+   }
+  ],
+  "usage_notes": [
+   "Zoom in là phóng to để xem chi tiết. Zoom out là thu nhỏ để thấy phạm vi rộng hơn."
+  ]
  }
 }

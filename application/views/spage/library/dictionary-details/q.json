@@ -2695,5 +2695,184 @@
    "limit",
    "target"
   ]
+ },
+ "q-a": {
+  "ipa": {
+   "uk": "/ˌkjuː ən ˈeɪ/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "hỏi và đáp",
+    "examples": [
+     {
+      "en": "Stay for the Q&A.",
+      "vi": "Ở lại dự phần hỏi đáp nhé."
+     },
+     {
+      "en": "The Q&A starts now.",
+      "vi": "Phần hỏi đáp bắt đầu ngay bây giờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Q&As"
+   }
+  ],
+  "related": [
+   "question",
+   "answer"
+  ]
+ },
+ "quick": {
+  "ipa": {
+   "uk": "/kwɪk/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "nhanh",
+    "examples": [
+     {
+      "en": "Take a quick look.",
+      "vi": "Xem nhanh qua đi."
+     },
+     {
+      "en": "That was quick!",
+      "vi": "Nhanh thật!"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Quick l? t?nh t? trong a quick answer. Khi b? ngh?a cho ??ng t?, th??ng d?ng quickly."
+  ]
+ },
+ "quilt": {
+  "ipa": {
+   "uk": "/kwɪlt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chăn bông",
+    "examples": [
+     {
+      "en": "Mum made a quilt.",
+      "vi": "Mẹ may một chiếc chăn bông."
+     },
+     {
+      "en": "Fold the quilt.",
+      "vi": "Gấp chăn bông lại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "quilts"
+   }
+  ],
+  "related": [
+   "bed",
+   "blanket"
+  ]
+ },
+ "quit": {
+  "ipa": {
+   "uk": "/kwɪt/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "bỏ việc, nghỉ việc",
+    "examples": [
+     {
+      "en": "I quit my job.",
+      "vi": "Tôi đã nghỉ việc."
+     },
+     {
+      "en": "Why did you quit?",
+      "vi": "Sao bạn lại nghỉ việc?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "quits"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "quit"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "quit"
+   },
+   {
+    "label": "V-ing",
+    "form": "quitting"
+   }
+  ],
+  "usage_notes": [
+   "Sau quit có thể dùng động từ thêm -ing, chẳng hạn quit smoking."
+  ],
+  "related": [
+   "smoke",
+   "stop",
+   "quit smoking",
+   "smoking"
+  ]
+ },
+ "quit-smoking": {
+  "ipa": {
+   "uk": "/ˌkwɪt ˈsməʊkɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bỏ thuốc lá",
+    "examples": [
+     {
+      "en": "Dad quit smoking last year.",
+      "vi": "Bố bỏ thuốc lá năm ngoái."
+     },
+     {
+      "en": "I want to quit smoking.",
+      "vi": "Tôi muốn bỏ thuốc lá."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "quits smoking"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "quit smoking"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "quit smoking"
+   },
+   {
+    "label": "V-ing",
+    "form": "quitting smoking"
+   }
+  ],
+  "related": [
+   "smoke",
+   "stop",
+   "quit",
+   "smoking"
+  ]
  }
 }

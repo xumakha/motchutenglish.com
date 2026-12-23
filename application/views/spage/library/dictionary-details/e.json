@@ -17178,5 +17178,6736 @@
    "ward",
    "intensive care unit"
   ]
+ },
+ "edge": {
+  "ipa": {
+   "uk": "/edʒ/",
+   "us": "/edʒ/"
+  },
+  "syllables": "edge",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /edʒ/: “e” ngắn, “dge” là /dʒ/; đừng đọc thành “ét”.",
+   "Chữ “d” trong “dge” không đọc riêng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mép, rìa, bờ",
+    "definition": "Phần ngoài cùng, đường viền của một vật hoặc khu vực.",
+    "examples": [
+     {
+      "en": "Don't stand too close to the edge of the cliff.",
+      "vi": "Đừng đứng quá sát mép vách đá."
+     },
+     {
+      "en": "The cup fell off the edge of the table.",
+      "vi": "Cái cốc rơi khỏi mép bàn."
+     },
+     {
+      "en": "They live on the edge of the city.",
+      "vi": "Họ sống ở ven thành phố."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lưỡi, cạnh sắc",
+    "definition": "Phần sắc dùng để cắt của dao, kéo.",
+    "examples": [
+     {
+      "en": "This knife has a very sharp edge.",
+      "vi": "Con dao này có lưỡi rất sắc."
+     },
+     {
+      "en": "Be careful, the edge of the paper can cut you.",
+      "vi": "Cẩn thận, mép giấy có thể cứa đứt tay."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cạnh (hình học)",
+    "definition": "Đường thẳng nơi hai mặt của một hình khối gặp nhau.",
+    "examples": [
+     {
+      "en": "A cube has twelve edges.",
+      "vi": "Hình lập phương có mười hai cạnh."
+     },
+     {
+      "en": "Count the edges of this shape.",
+      "vi": "Đếm số cạnh của hình này."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "lợi thế",
+    "definition": "Ưu thế nhỏ giúp ai hơn đối thủ.",
+    "pattern": "have/give sb an edge (over sb)",
+    "examples": [
+     {
+      "en": "Good English gives you an edge in job interviews.",
+      "vi": "Tiếng Anh tốt cho bạn lợi thế khi phỏng vấn xin việc."
+     },
+     {
+      "en": "The home team had the edge.",
+      "vi": "Đội chủ nhà nhỉnh hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "edges"
+   },
+   {
+    "label": "Tính từ",
+    "form": "edgy"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "on the edge of",
+    "vi": "ở rìa, bên bờ",
+    "example": "The company is on the edge of collapse."
+   },
+   {
+    "en": "sharp edge",
+    "vi": "cạnh sắc"
+   },
+   {
+    "en": "competitive edge",
+    "vi": "lợi thế cạnh tranh"
+   },
+   {
+    "en": "the water's edge",
+    "vi": "mép nước"
+   }
+  ],
+  "idioms": [
+   {
+    "en": "on edge",
+    "vi": "bồn chồn, căng thẳng",
+    "example": "She was on edge before the exam."
+   }
+  ],
+  "usage_notes": [
+   "Trong hình học: “side” là cạnh của hình phẳng, “edge” là cạnh của hình khối.",
+   "“Be on edge” (không có “the”) = lo lắng, căng thẳng."
+  ],
+  "confusables": [
+   {
+    "word": "side",
+    "note": "cạnh của hình phẳng (tam giác, hình vuông); edge là cạnh của hình khối hoặc mép một vật."
+   }
+  ],
+  "synonyms": [
+   "border",
+   "rim",
+   "advantage"
+  ],
+  "antonyms": [
+   "centre",
+   "middle"
+  ],
+  "related": [
+   "side",
+   "corner",
+   "border",
+   "sharp"
+  ]
+ },
+ "e-g": {
+  "ipa": {
+   "uk": "/ˌiː ˈdʒiː/",
+   "us": "/ˌiː ˈdʒiː/"
+  },
+  "syllables": "e · g",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái: /iː dʒiː/ (i-gi), nhấn chữ sau.",
+   "Khi đọc to, nhiều người nói luôn “for example” thay vì đọc “e.g.”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "ví dụ như (viết tắt)",
+    "definition": "Viết tắt của tiếng Latin exempli gratia, dùng để nêu một vài ví dụ.",
+    "pattern": "..., e.g. A, B",
+    "examples": [
+     {
+      "en": "Bring some fruit, e.g. bananas or mangoes.",
+      "vi": "Mang theo ít trái cây, ví dụ chuối hoặc xoài."
+     },
+     {
+      "en": "Avoid sugary drinks, e.g. soda.",
+      "vi": "Tránh đồ uống nhiều đường, chẳng hạn nước ngọt có ga."
+     },
+     {
+      "en": "Some cities, e.g. Hue, have old citadels.",
+      "vi": "Một số thành phố, như Huế, có thành cổ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "E.g. nêu vài ví dụ (danh sách chưa đủ); i.e. nghĩa là “tức là”, giải thích lại chính xác.",
+   "Chủ yếu dùng trong văn viết; Mỹ hay viết “e.g.,” có dấu phẩy sau.",
+   "Không dùng “etc.” ở cuối danh sách đã mở đầu bằng e.g. vì e.g. đã cho biết còn nữa."
+  ],
+  "confusables": [
+   {
+    "word": "i.e.",
+    "note": "tức là, nghĩa là."
+   },
+   {
+    "word": "etc.",
+    "note": "vân vân."
+   }
+  ],
+  "synonyms": [
+   "for example",
+   "for instance",
+   "such as"
+  ],
+  "related": [
+   "example",
+   "etc"
+  ]
+ },
+ "earbuds": {
+  "ipa": {
+   "uk": "/ˈɪəbʌdz/",
+   "us": "/ˈɪrbʌdz/"
+  },
+  "syllables": "ear·buds",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EAR-buds; “ear” đọc /ɪə/ như “ia”.",
+   "Đuôi /dz/ rung, giống âm cuối của “kids”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tai nghe nhét tai",
+    "definition": "Tai nghe nhỏ đặt vào trong tai, có thể có dây hoặc không dây.",
+    "examples": [
+     {
+      "en": "I lost one of my earbuds on the bus.",
+      "vi": "Tôi làm rơi một bên tai nghe trên xe buýt."
+     },
+     {
+      "en": "She listens to music with wireless earbuds.",
+      "vi": "Cô ấy nghe nhạc bằng tai nghe không dây."
+     },
+     {
+      "en": "Take out your earbuds when someone talks to you.",
+      "vi": "Tháo tai nghe ra khi có người nói chuyện với bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "earbud"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wireless earbuds",
+    "vi": "tai nghe không dây",
+    "example": "Wireless earbuds need charging every day."
+   },
+   {
+    "en": "a pair of earbuds",
+    "vi": "một cặp tai nghe",
+    "example": "I bought a pair of earbuds online."
+   },
+   {
+    "en": "put in your earbuds",
+    "vi": "đeo tai nghe vào",
+    "example": "He put in his earbuds and closed his eyes."
+   },
+   {
+    "en": "noise-cancelling earbuds",
+    "vi": "tai nghe chống ồn",
+    "example": "Noise-cancelling earbuds are great on planes."
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều earbuds; một bên là an earbud.",
+   "Headphones là tai nghe chụp đầu; Anh hay nói earphones cho loại nhét tai."
+  ],
+  "confusables": [
+   {
+    "word": "headphones",
+    "note": "tai nghe chụp tai, to hơn."
+   }
+  ],
+  "synonyms": [
+   "earphones"
+  ],
+  "related": [
+   "headphones",
+   "music",
+   "phone",
+   "bluetooth"
+  ]
+ },
+ "early-check-in": {
+  "ipa": {
+   "uk": "/ˌɜːli ˈtʃek ɪn/",
+   "us": "/ˌɝːli ˈtʃek ɪn/"
+  },
+  "syllables": "ear·ly · check-in",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“early” đọc /ˈɜːli/, không đọc “ia-li”.",
+   "“check-in” nối âm: /tʃe kɪn/, nhấn “check”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhận phòng sớm",
+    "definition": "Việc nhận phòng khách sạn trước giờ quy định (thường trước 14 giờ).",
+    "examples": [
+     {
+      "en": "Can I request an early check-in?",
+      "vi": "Tôi có thể xin nhận phòng sớm không?"
+     },
+     {
+      "en": "Early check-in costs an extra 300,000 dong.",
+      "vi": "Nhận phòng sớm phụ thu 300.000 đồng."
+     },
+     {
+      "en": "Our flight lands at 7 a.m., so we need early check-in.",
+      "vi": "Chuyến bay hạ cánh lúc 7 giờ sáng nên chúng tôi cần nhận phòng sớm."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "request an early check-in",
+    "vi": "yêu cầu nhận phòng sớm",
+    "example": "I emailed the hotel to request an early check-in."
+   },
+   {
+    "en": "early check-in fee",
+    "vi": "phí nhận phòng sớm",
+    "example": "Is there an early check-in fee?"
+   },
+   {
+    "en": "late check-out",
+    "vi": "trả phòng muộn",
+    "example": "We asked for late check-out too."
+   }
+  ],
+  "usage_notes": [
+   "Danh từ check-in viết có gạch nối; động từ là check in (không gạch nối): We checked in early.",
+   "Early check-in thường tùy tình trạng phòng trống (subject to availability)."
+  ],
+  "antonyms": [
+   "late check-out"
+  ],
+  "related": [
+   "check-in",
+   "check-out",
+   "hotel",
+   "reception",
+   "booking"
+  ]
+ },
+ "earmuffs": {
+  "ipa": {
+   "uk": "/ˈɪəmʌfs/",
+   "us": "/ˈɪrmʌfs/"
+  },
+  "syllables": "ear·muffs",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EAR-muffs; “muffs” đọc /mʌfs/ như “măfs”.",
+   "Âm cuối /fs/ phải nghe rõ cả hai phụ âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bịt tai giữ ấm",
+    "definition": "Hai miếng đệm lông nối bằng vòng cung để che tai cho ấm, hoặc để chống ồn.",
+    "examples": [
+     {
+      "en": "I wear earmuffs in Sa Pa in winter.",
+      "vi": "Mùa đông lên Sa Pa tôi đeo bịt tai."
+     },
+     {
+      "en": "Workers wear earmuffs to block the noise.",
+      "vi": "Công nhân đeo chụp tai để chống ồn."
+     },
+     {
+      "en": "These fluffy earmuffs are very cute.",
+      "vi": "Đôi bịt tai lông này rất dễ thương."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a pair of earmuffs",
+    "vi": "một chiếc bịt tai",
+    "example": "She bought a pair of earmuffs for her trip."
+   },
+   {
+    "en": "ear defenders",
+    "vi": "chụp tai chống ồn (Anh)",
+    "example": "Wear ear defenders near the machines."
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng số nhiều earmuffs, đếm bằng “a pair of earmuffs”.",
+   "Thường đi cùng các đồ giữ ấm như scarf, gloves, beanie."
+  ],
+  "related": [
+   "scarf",
+   "gloves",
+   "hat",
+   "winter",
+   "earplugs"
+  ]
+ },
+ "east-asia": {
+  "ipa": {
+   "uk": "/ˌiːst ˈeɪʒə/",
+   "us": "/ˌiːst ˈeɪʒə/"
+  },
+  "syllables": "East · A·sia",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“Asia” đọc /ˈeɪʒə/ (Mỹ) hoặc /ˈeɪʒə/, /ˈeɪʃə/ (Anh), không đọc “a-xi-a”.",
+   "“East” có âm cuối /st/, nối nhẹ sang Asia."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Đông Á",
+    "definition": "Khu vực phía đông châu Á, gồm Trung Quốc, Nhật Bản, Hàn Quốc, Triều Tiên, Mông Cổ và Đài Loan.",
+    "examples": [
+     {
+      "en": "East Asia has a long history of rice farming.",
+      "vi": "Đông Á có lịch sử trồng lúa lâu đời."
+     },
+     {
+      "en": "Japan and Korea are in East Asia.",
+      "vi": "Nhật Bản và Hàn Quốc nằm ở Đông Á."
+     },
+     {
+      "en": "Many tourists from East Asia visit Da Nang.",
+      "vi": "Nhiều du khách Đông Á đến Đà Nẵng."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "East Asian countries",
+    "vi": "các nước Đông Á",
+    "example": "East Asian countries trade a lot with Vietnam."
+   },
+   {
+    "en": "East Asian culture",
+    "vi": "văn hóa Đông Á",
+    "example": "Tea is important in East Asian culture."
+   }
+  ],
+  "usage_notes": [
+   "Việt Nam thường được xếp vào Đông Nam Á (Southeast Asia), không phải Đông Á, dù có nhiều nét văn hóa Đông Á.",
+   "Tính từ là East Asian; luôn viết hoa cả hai chữ."
+  ],
+  "confusables": [
+   {
+    "word": "Southeast Asia",
+    "note": "Đông Nam Á, gồm Việt Nam, Thái Lan, Indonesia..."
+   }
+  ],
+  "related": [
+   "asia",
+   "china",
+   "japan",
+   "korea",
+   "southeast asia"
+  ]
+ },
+ "ecg": {
+  "ipa": {
+   "uk": "/ˌiː siː ˈdʒiː/",
+   "us": "/ˌiː siː ˈdʒiː/"
+  },
+  "syllables": "E · C · G",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái: i-xi-GI, nhấn chữ cuối.",
+   "Chữ G đọc /dʒiː/, không đọc “gờ”."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "điện tâm đồ",
+    "definition": "Viết tắt của electrocardiogram: bản ghi hoạt động điện của tim, hoặc phép đo này.",
+    "examples": [
+     {
+      "en": "The doctor ordered an ECG.",
+      "vi": "Bác sĩ chỉ định đo điện tâm đồ."
+     },
+     {
+      "en": "Her ECG was normal.",
+      "vi": "Điện tâm đồ của cô ấy bình thường."
+     },
+     {
+      "en": "An ECG takes only a few minutes.",
+      "vi": "Đo điện tâm đồ chỉ mất vài phút."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "have an ECG",
+    "vi": "đo điện tâm đồ",
+    "example": "He had an ECG at the hospital."
+   },
+   {
+    "en": "ECG results",
+    "vi": "kết quả điện tâm đồ",
+    "example": "The ECG results came back quickly."
+   },
+   {
+    "en": "abnormal ECG",
+    "vi": "điện tâm đồ bất thường",
+    "example": "An abnormal ECG needs more tests."
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh Mỹ hay dùng EKG (theo tiếng Đức) với cùng nghĩa.",
+   "Dùng mạo từ an vì chữ E bắt đầu bằng nguyên âm: an ECG."
+  ],
+  "synonyms": [
+   "EKG",
+   "electrocardiogram"
+  ],
+  "related": [
+   "heart",
+   "hospital",
+   "doctor",
+   "x-ray"
+  ]
+ },
+ "economist": {
+  "ipa": {
+   "uk": "/ɪˈkɒnəmɪst/",
+   "us": "/ɪˈkɑːnəmɪst/"
+  },
+  "syllables": "e·con·o·mist",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: i-KON-ə-mist; khác “economic” nhấn âm thứ ba.",
+   "Âm đầu là /ɪ/ ngắn, không đọc “i-cô”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà kinh tế học",
+    "definition": "Người nghiên cứu hoặc chuyên về kinh tế học.",
+    "examples": [
+     {
+      "en": "Economists expect Vietnam's economy to grow.",
+      "vi": "Các nhà kinh tế dự báo kinh tế Việt Nam sẽ tăng trưởng."
+     },
+     {
+      "en": "She works as an economist for a bank.",
+      "vi": "Cô ấy làm chuyên gia kinh tế cho một ngân hàng."
+     },
+     {
+      "en": "The economist explained inflation clearly.",
+      "vi": "Nhà kinh tế học giải thích lạm phát rất dễ hiểu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "economists"
+   },
+   {
+    "label": "Danh từ",
+    "form": "economy / economics"
+   },
+   {
+    "label": "Tính từ",
+    "form": "economic / economical"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "leading economist",
+    "vi": "nhà kinh tế hàng đầu",
+    "example": "A leading economist spoke at the conference."
+   },
+   {
+    "en": "chief economist",
+    "vi": "kinh tế trưởng",
+    "example": "She is the bank's chief economist."
+   },
+   {
+    "en": "economists predict",
+    "vi": "các nhà kinh tế dự báo",
+    "example": "Economists predict higher prices next year."
+   }
+  ],
+  "usage_notes": [
+   "Dùng mạo từ an: an economist.",
+   "Phân biệt: economy (nền kinh tế), economics (môn kinh tế học), economist (nhà kinh tế)."
+  ],
+  "confusables": [
+   {
+    "word": "economics",
+    "note": "môn kinh tế học."
+   },
+   {
+    "word": "economical",
+    "note": "tiết kiệm."
+   }
+  ],
+  "related": [
+   "economy",
+   "economics",
+   "finance",
+   "banker",
+   "inflation"
+  ]
+ },
+ "edinburgh": {
+  "ipa": {
+   "uk": "/ˈedɪnbərə/"
+  },
+  "syllables": "Ed·in·burgh",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Người Anh đọc /ˈedɪnbərə/ (E-din-bờ-rờ), đuôi “burgh” không đọc “bơg”.",
+   "Nhấn âm đầu: ED-in-bə-rə."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Edinburgh (thủ phủ Scotland)",
+    "definition": "Thành phố thủ phủ của Scotland, nổi tiếng với lâu đài cổ và lễ hội nghệ thuật.",
+    "examples": [
+     {
+      "en": "Edinburgh is the capital of Scotland.",
+      "vi": "Edinburgh là thủ phủ của Scotland."
+     },
+     {
+      "en": "We visited Edinburgh Castle in August.",
+      "vi": "Chúng tôi tham quan lâu đài Edinburgh vào tháng Tám."
+     },
+     {
+      "en": "My cousin studies at a university in Edinburgh.",
+      "vi": "Anh họ tôi học đại học ở Edinburgh."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Edinburgh Castle",
+    "vi": "lâu đài Edinburgh",
+    "example": "Edinburgh Castle stands on a rock."
+   },
+   {
+    "en": "Edinburgh Festival",
+    "vi": "lễ hội Edinburgh",
+    "example": "The Edinburgh Festival is held every August."
+   }
+  ],
+  "usage_notes": [
+   "Không đọc theo chữ “Ê-đin-bơ-gơ”; đuôi -burgh rất nhẹ, gần như chỉ còn /brə/.",
+   "Là tên riêng nên luôn viết hoa."
+  ],
+  "related": [
+   "scotland",
+   "london",
+   "england",
+   "castle",
+   "uk"
+  ]
+ },
+ "education": {
+  "ipa": {
+   "uk": "/ˌedʒuˈkeɪʃn/",
+   "us": "/ˌedʒəˈkeɪʃn/"
+  },
+  "syllables": "ed·u·ca·tion",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm chính ở âm tiết thứ ba: ed-ju-KAY-shən.",
+   "“du” đọc /dʒu/ như “giu”, không đọc “đu”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giáo dục, sự học hành",
+    "definition": "Quá trình dạy và học, nhất là ở trường lớp.",
+    "examples": [
+     {
+      "en": "Education is very important to Vietnamese families.",
+      "vi": "Giáo dục rất quan trọng với các gia đình Việt Nam."
+     },
+     {
+      "en": "She got a good education in Hanoi.",
+      "vi": "Cô ấy được học hành tử tế ở Hà Nội."
+     },
+     {
+      "en": "Primary education is free in many countries.",
+      "vi": "Giáo dục tiểu học miễn phí ở nhiều nước."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "ngành giáo dục, sư phạm",
+    "definition": "Lĩnh vực đào tạo, giảng dạy; môn học về phương pháp dạy.",
+    "examples": [
+     {
+      "en": "He has a degree in education.",
+      "vi": "Anh ấy có bằng sư phạm."
+     },
+     {
+      "en": "She works in education.",
+      "vi": "Cô ấy làm trong ngành giáo dục."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "educational"
+   },
+   {
+    "label": "Động từ",
+    "form": "educate"
+   },
+   {
+    "label": "Tính từ (có học)",
+    "form": "educated"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "higher education",
+    "vi": "giáo dục đại học",
+    "example": "Higher education costs a lot abroad."
+   },
+   {
+    "en": "primary education",
+    "vi": "giáo dục tiểu học",
+    "example": "Primary education starts at age six."
+   },
+   {
+    "en": "get a good education",
+    "vi": "được học hành tử tế",
+    "example": "My parents worked hard so I could get a good education."
+   },
+   {
+    "en": "Ministry of Education",
+    "vi": "Bộ Giáo dục",
+    "example": "The Ministry of Education announced new rules."
+   },
+   {
+    "en": "physical education",
+    "vi": "môn thể dục (PE)",
+    "example": "We have physical education on Tuesdays."
+   }
+  ],
+  "usage_notes": [
+   "Education thường không đếm được, nhưng nói “a good education” vẫn đúng.",
+   "Educational (mang tính giáo dục) khác educated (có học thức)."
+  ],
+  "confusables": [
+   {
+    "word": "educational",
+    "note": "mang tính giáo dục: an educational game."
+   }
+  ],
+  "related": [
+   "school",
+   "teacher",
+   "student",
+   "university",
+   "learning"
+  ]
+ },
+ "electric": {
+  "ipa": {
+   "uk": "/ɪˈlektrɪk/",
+   "us": "/ɪˈlektrɪk/"
+  },
+  "syllables": "e·lec·tric",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: i-LEC-tric.",
+   "Cụm /ktr/ ở giữa đọc liền, không chèn nguyên âm thành “lếch-tơ-rích”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "(chạy bằng) điện",
+    "definition": "Hoạt động nhờ điện hoặc tạo ra điện.",
+    "pattern": "electric + N (car, guitar, kettle)",
+    "examples": [
+     {
+      "en": "I want to buy an electric car.",
+      "vi": "Tôi muốn mua ô tô điện."
+     },
+     {
+      "en": "This electric kettle boils water fast.",
+      "vi": "Ấm siêu tốc này đun nước rất nhanh."
+     },
+     {
+      "en": "He plays the electric guitar.",
+      "vi": "Anh ấy chơi guitar điện."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "sôi động, đầy hứng khởi",
+    "definition": "Không khí rất phấn khích, căng tràn cảm xúc.",
+    "examples": [
+     {
+      "en": "The atmosphere at the stadium was electric.",
+      "vi": "Không khí ở sân vận động vô cùng sôi động."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "electricity"
+   },
+   {
+    "label": "Tính từ",
+    "form": "electrical"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "electrically"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "electric car",
+    "vi": "ô tô điện",
+    "example": "Electric cars are becoming popular in Vietnam."
+   },
+   {
+    "en": "electric shock",
+    "vi": "điện giật",
+    "example": "Don't touch it, you'll get an electric shock."
+   },
+   {
+    "en": "electric guitar",
+    "vi": "đàn guitar điện",
+    "example": "My son is learning the electric guitar."
+   },
+   {
+    "en": "electric kettle",
+    "vi": "ấm siêu tốc",
+    "example": "Turn off the electric kettle, please."
+   },
+   {
+    "en": "electric current",
+    "vi": "dòng điện",
+    "example": "Electric current flows through the wire."
+   }
+  ],
+  "usage_notes": [
+   "Electric dùng cho vật chạy bằng điện cụ thể (electric car); electrical dùng chung chung về điện (electrical problems, electrical engineer).",
+   "Danh từ “điện” là electricity, không dùng electric."
+  ],
+  "confusables": [
+   {
+    "word": "electrical",
+    "note": "thuộc về điện, nói chung."
+   },
+   {
+    "word": "electronic",
+    "note": "điện tử, dùng vi mạch."
+   }
+  ],
+  "related": [
+   "electricity",
+   "power",
+   "battery",
+   "electrical"
+  ]
+ },
+ "electric-bike": {
+  "ipa": {
+   "uk": "/ɪˌlektrɪk ˈbaɪk/",
+   "us": "/ɪˌlektrɪk ˈbaɪk/"
+  },
+  "syllables": "e·lec·tric · bike",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn vào “bike”: electric BIKE.",
+   "“bike” có âm cuối /k/ bật nhẹ, không đọc “bai”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe đạp điện",
+    "definition": "Xe đạp có động cơ điện và pin hỗ trợ khi đạp hoặc tự chạy.",
+    "examples": [
+     {
+      "en": "Many students ride electric bikes to school.",
+      "vi": "Nhiều học sinh đi xe đạp điện đến trường."
+     },
+     {
+      "en": "I charge my electric bike every night.",
+      "vi": "Tối nào tôi cũng sạc xe đạp điện."
+     },
+     {
+      "en": "An electric bike is cheaper than a motorbike.",
+      "vi": "Xe đạp điện rẻ hơn xe máy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "electric bikes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ride an electric bike",
+    "vi": "đi xe đạp điện",
+    "example": "She rides an electric bike to work."
+   },
+   {
+    "en": "charge an electric bike",
+    "vi": "sạc xe đạp điện",
+    "example": "Where can I charge my electric bike?"
+   },
+   {
+    "en": "e-bike",
+    "vi": "xe đạp điện (cách viết ngắn)",
+    "example": "E-bikes are popular with students."
+   }
+  ],
+  "usage_notes": [
+   "Hay viết tắt là e-bike.",
+   "Xe máy điện thường gọi là electric scooter hoặc electric motorbike, khác với electric bike."
+  ],
+  "confusables": [
+   {
+    "word": "electric scooter",
+    "note": "xe máy điện hoặc xe trượt điện."
+   }
+  ],
+  "synonyms": [
+   "e-bike"
+  ],
+  "related": [
+   "bicycle",
+   "motorbike",
+   "battery",
+   "scooter"
+  ]
+ },
+ "electric-eel": {
+  "ipa": {
+   "uk": "/ɪˌlektrɪk ˈiːl/",
+   "us": "/ɪˌlektrɪk ˈiːl/"
+  },
+  "syllables": "e·lec·tric · eel",
+  "level": "C1",
+  "pronunciation_tips": [
+   "“eel” đọc /iːl/ với âm /iː/ dài và /l/ cuối rõ.",
+   "Nối âm: electric-eel nghe như “i-lec-tri-kiil”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cá chình điện",
+    "definition": "Loài cá dài ở Nam Mỹ, có thể phóng điện mạnh để săn mồi và tự vệ.",
+    "examples": [
+     {
+      "en": "An electric eel can give a strong shock.",
+      "vi": "Cá chình điện có thể phóng điện rất mạnh."
+     },
+     {
+      "en": "Electric eels live in the Amazon River.",
+      "vi": "Cá chình điện sống ở sông Amazon."
+     },
+     {
+      "en": "We saw an electric eel at the aquarium.",
+      "vi": "Chúng tôi thấy cá chình điện ở thủy cung."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "electric eels"
+   }
+  ],
+  "usage_notes": [
+   "Dù tên là eel, về mặt sinh học nó gần với cá dao hơn là cá chình thật.",
+   "Eel đơn thuần là con lươn hoặc cá chình."
+  ],
+  "related": [
+   "eel",
+   "fish",
+   "aquarium",
+   "amazon"
+  ]
+ },
+ "electric-fan": {
+  "ipa": {
+   "uk": "/ɪˌlektrɪk ˈfæn/",
+   "us": "/ɪˌlektrɪk ˈfæn/"
+  },
+  "syllables": "e·lec·tric · fan",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“fan” đọc /fæn/ với /æ/ mở miệng rộng, khác “fun” /fʌn/.",
+   "Nhấn vào “fan”: electric FAN."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quạt điện",
+    "definition": "Thiết bị có cánh quay bằng điện để làm mát.",
+    "examples": [
+     {
+      "en": "Please turn on the electric fan.",
+      "vi": "Bật quạt điện lên giúp mình."
+     },
+     {
+      "en": "We use an electric fan instead of air conditioning.",
+      "vi": "Nhà tôi dùng quạt điện thay cho điều hòa."
+     },
+     {
+      "en": "The electric fan is making a strange noise.",
+      "vi": "Cái quạt điện đang kêu lạ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "electric fans"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "turn on the fan",
+    "vi": "bật quạt",
+    "example": "It's hot, turn on the fan."
+   },
+   {
+    "en": "ceiling fan",
+    "vi": "quạt trần",
+    "example": "The classroom has four ceiling fans."
+   },
+   {
+    "en": "standing fan",
+    "vi": "quạt cây",
+    "example": "We bought a standing fan for the bedroom."
+   },
+   {
+    "en": "desk fan",
+    "vi": "quạt bàn",
+    "example": "I have a small desk fan at work."
+   }
+  ],
+  "usage_notes": [
+   "Trong hội thoại thường nói gọn là “the fan”.",
+   "Fan còn nghĩa là người hâm mộ, cần dựa vào ngữ cảnh."
+  ],
+  "related": [
+   "fan",
+   "air conditioner",
+   "ceiling fan",
+   "electric"
+  ]
+ },
+ "electrical": {
+  "ipa": {
+   "uk": "/ɪˈlektrɪkl/",
+   "us": "/ɪˈlektrɪkl/"
+  },
+  "syllables": "e·lec·tri·cal",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: i-LEC-tri-cəl.",
+   "Đuôi -cal đọc rất nhẹ /kl/, không đọc rõ “can”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thuộc về điện, liên quan đến điện",
+    "definition": "Liên quan đến điện, hệ thống điện hoặc thiết bị dùng điện nói chung.",
+    "examples": [
+     {
+      "en": "The fire was caused by an electrical fault.",
+      "vi": "Vụ cháy do chập điện gây ra."
+     },
+     {
+      "en": "He is an electrical engineer.",
+      "vi": "Anh ấy là kỹ sư điện."
+     },
+     {
+      "en": "This shop sells electrical appliances.",
+      "vi": "Cửa hàng này bán đồ điện gia dụng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "electrically"
+   },
+   {
+    "label": "Danh từ",
+    "form": "electrician"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "electrical appliance",
+    "vi": "đồ điện gia dụng",
+    "example": "Unplug electrical appliances before you travel."
+   },
+   {
+    "en": "electrical fault",
+    "vi": "sự cố điện, chập điện",
+    "example": "An electrical fault stopped the lift."
+   },
+   {
+    "en": "electrical engineering",
+    "vi": "ngành kỹ thuật điện",
+    "example": "She studies electrical engineering."
+   },
+   {
+    "en": "electrical wiring",
+    "vi": "hệ thống dây điện",
+    "example": "The old house needs new electrical wiring."
+   }
+  ],
+  "usage_notes": [
+   "Electrical dùng chung chung cho lĩnh vực, hệ thống điện; electric dùng cho vật chạy bằng điện cụ thể (an electric car).",
+   "Thợ điện là electrician, không phải electrical man."
+  ],
+  "confusables": [
+   {
+    "word": "electric",
+    "note": "chạy bằng điện."
+   },
+   {
+    "word": "electronic",
+    "note": "điện tử."
+   }
+  ],
+  "related": [
+   "electric",
+   "electricity",
+   "electrician",
+   "wire"
+  ]
+ },
+ "electronic": {
+  "ipa": {
+   "uk": "/ɪˌlekˈtrɒnɪk/",
+   "us": "/ɪˌlekˈtrɑːnɪk/"
+  },
+  "syllables": "e·lec·tron·ic",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm chính ở âm tiết thứ ba: i-lec-TRON-ic.",
+   "Anh đọc /ɒ/ như “o” ngắn, Mỹ đọc /ɑː/ như “a”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "điện tử",
+    "definition": "Dùng vi mạch, chip để hoạt động; hoặc được làm, gửi qua máy tính.",
+    "examples": [
+     {
+      "en": "Please switch off all electronic devices.",
+      "vi": "Vui lòng tắt mọi thiết bị điện tử."
+     },
+     {
+      "en": "We now use electronic invoices.",
+      "vi": "Giờ chúng tôi dùng hóa đơn điện tử."
+     },
+     {
+      "en": "She loves electronic music.",
+      "vi": "Cô ấy thích nhạc điện tử."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "electronically"
+   },
+   {
+    "label": "Danh từ",
+    "form": "electronics"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "electronic device",
+    "vi": "thiết bị điện tử",
+    "example": "Electronic devices are not allowed in the exam."
+   },
+   {
+    "en": "electronic payment",
+    "vi": "thanh toán điện tử",
+    "example": "Electronic payment is common in big cities."
+   },
+   {
+    "en": "electronic music",
+    "vi": "nhạc điện tử",
+    "example": "The club plays electronic music."
+   },
+   {
+    "en": "electronic ID card",
+    "vi": "căn cước điện tử",
+    "example": "You can use your electronic ID card at the airport."
+   }
+  ],
+  "usage_notes": [
+   "Electronic (có chip, mạch điện tử) khác electric (chỉ cần điện để chạy).",
+   "Tiền tố e- (e-mail, e-book) chính là viết tắt của electronic."
+  ],
+  "confusables": [
+   {
+    "word": "electric",
+    "note": "chạy bằng điện."
+   },
+   {
+    "word": "electronics",
+    "note": "ngành điện tử; đồ điện tử (danh từ)."
+   }
+  ],
+  "related": [
+   "electronics",
+   "digital",
+   "computer",
+   "device"
+  ]
+ },
+ "electronics": {
+  "ipa": {
+   "uk": "/ɪˌlekˈtrɒnɪks/",
+   "us": "/ɪˌlekˈtrɑːnɪks/"
+  },
+  "syllables": "e·lec·tron·ics",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ ba: i-lec-TRON-ics.",
+   "Âm cuối /ks/ phải đọc rõ, đừng bỏ /s/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồ điện tử",
+    "definition": "Các thiết bị điện tử như điện thoại, máy tính, tivi.",
+    "examples": [
+     {
+      "en": "This mall has a big electronics store.",
+      "vi": "Trung tâm thương mại này có cửa hàng đồ điện tử lớn."
+     },
+     {
+      "en": "Vietnam exports a lot of electronics.",
+      "vi": "Việt Nam xuất khẩu rất nhiều hàng điện tử."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "điện tử học, ngành điện tử",
+    "definition": "Ngành khoa học và kỹ thuật về mạch, linh kiện điện tử.",
+    "examples": [
+     {
+      "en": "He studied electronics in Da Nang.",
+      "vi": "Anh ấy học ngành điện tử ở Đà Nẵng."
+     },
+     {
+      "en": "Electronics is a difficult subject.",
+      "vi": "Điện tử học là môn khó."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "consumer electronics",
+    "vi": "đồ điện tử tiêu dùng",
+    "example": "Samsung makes consumer electronics in Bac Ninh."
+   },
+   {
+    "en": "electronics store",
+    "vi": "cửa hàng điện máy",
+    "example": "I bought my TV at an electronics store."
+   },
+   {
+    "en": "electronics industry",
+    "vi": "ngành công nghiệp điện tử",
+    "example": "The electronics industry employs many workers."
+   }
+  ],
+  "usage_notes": [
+   "Khi là môn học, electronics đi với động từ số ít: Electronics is...",
+   "Electronics là danh từ; tính từ là electronic."
+  ],
+  "confusables": [
+   {
+    "word": "electronic",
+    "note": "tính từ, điện tử."
+   }
+  ],
+  "related": [
+   "electronic",
+   "device",
+   "computer",
+   "engineering"
+  ]
+ },
+ "element": {
+  "ipa": {
+   "uk": "/ˈelɪmənt/",
+   "us": "/ˈelɪmənt/"
+  },
+  "syllables": "el·e·ment",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EL-i-mənt; hai âm sau đọc nhẹ.",
+   "Âm cuối /nt/ đọc gọn, không đọc “men”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "yếu tố, thành phần",
+    "definition": "Một phần quan trọng tạo nên tổng thể.",
+    "pattern": "an element of + N",
+    "examples": [
+     {
+      "en": "Trust is a key element of friendship.",
+      "vi": "Niềm tin là yếu tố then chốt của tình bạn."
+     },
+     {
+      "en": "The film has elements of comedy.",
+      "vi": "Bộ phim có yếu tố hài hước."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nguyên tố (hóa học)",
+    "definition": "Chất cơ bản không thể tách thành chất đơn giản hơn, như sắt, oxy.",
+    "examples": [
+     {
+      "en": "Oxygen is a chemical element.",
+      "vi": "Oxy là một nguyên tố hóa học."
+     },
+     {
+      "en": "There are 118 elements in the periodic table.",
+      "vi": "Bảng tuần hoàn có 118 nguyên tố."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hành (ngũ hành); yếu tố tự nhiên",
+    "definition": "Một trong các yếu tố tự nhiên như nước, lửa, đất; số nhiều the elements chỉ thời tiết xấu.",
+    "examples": [
+     {
+      "en": "In Vietnamese culture there are five elements.",
+      "vi": "Trong văn hóa Việt có năm hành (ngũ hành)."
+     },
+     {
+      "en": "The hikers were exposed to the elements.",
+      "vi": "Những người leo núi phải chịu mưa gió thời tiết."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "một chút, một phần",
+    "definition": "Một lượng nhỏ của cảm xúc hay tính chất nào đó.",
+    "examples": [
+     {
+      "en": "There is an element of truth in what he says.",
+      "vi": "Lời anh ấy nói cũng có phần đúng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "elements"
+   },
+   {
+    "label": "Tính từ",
+    "form": "elemental / elementary"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "key element",
+    "vi": "yếu tố then chốt",
+    "example": "Practice is a key element of learning."
+   },
+   {
+    "en": "chemical element",
+    "vi": "nguyên tố hóa học",
+    "example": "Gold is a chemical element."
+   },
+   {
+    "en": "an element of surprise",
+    "vi": "yếu tố bất ngờ",
+    "example": "The team relied on an element of surprise."
+   },
+   {
+    "en": "the five elements",
+    "vi": "ngũ hành",
+    "example": "Metal, wood, water, fire and earth are the five elements."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "in your element",
+    "vi": "đúng sở trường, như cá gặp nước",
+    "example": "On stage, she's really in her element."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “yếu tố, thành phần” là phổ biến nhất trong giao tiếp; “nguyên tố” dùng trong hóa học.",
+   "“Be in your element” là đang làm việc mình giỏi và thích; “out of your element” là lạc lõng."
+  ],
+  "confusables": [
+   {
+    "word": "elementary",
+    "note": "sơ cấp, cơ bản: elementary school (trường tiểu học, Mỹ)."
+   }
+  ],
+  "synonyms": [
+   "factor",
+   "component",
+   "part"
+  ],
+  "related": [
+   "chemistry",
+   "periodic table",
+   "factor",
+   "component"
+  ]
+ },
+ "elevator": {
+  "ipa": {
+   "uk": "/ˈelɪveɪtə/",
+   "us": "/ˈelɪveɪt̬ɚ/"
+  },
+  "syllables": "el·e·va·tor",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EL-i-vay-tə, không nhấn vào “va”.",
+   "Giọng Mỹ đọc chữ t gần như /d/ nhẹ: “e-lơ-vây-đơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thang máy (Mỹ)",
+    "definition": "Buồng chở người hoặc hàng lên xuống giữa các tầng trong tòa nhà.",
+    "examples": [
+     {
+      "en": "Take the elevator to the tenth floor.",
+      "vi": "Đi thang máy lên tầng mười."
+     },
+     {
+      "en": "The elevator is out of order.",
+      "vi": "Thang máy đang hỏng."
+     },
+     {
+      "en": "We got stuck in the elevator for ten minutes.",
+      "vi": "Chúng tôi bị kẹt trong thang máy mười phút."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "elevators"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take the elevator",
+    "vi": "đi thang máy",
+    "example": "Let's take the elevator, not the stairs."
+   },
+   {
+    "en": "elevator button",
+    "vi": "nút thang máy",
+    "example": "Press the elevator button."
+   },
+   {
+    "en": "get stuck in an elevator",
+    "vi": "bị kẹt thang máy",
+    "example": "I'm afraid of getting stuck in an elevator."
+   },
+   {
+    "en": "elevator pitch",
+    "vi": "bài giới thiệu ngắn gọn (khoảng 30 giây)",
+    "example": "Prepare a short elevator pitch for the interview."
+   }
+  ],
+  "usage_notes": [
+   "Elevator là cách nói Mỹ, tiếng Anh Anh dùng lift; cả hai đều được hiểu ở khách sạn Việt Nam.",
+   "Thang cuốn ở trung tâm thương mại là escalator, không phải elevator."
+  ],
+  "confusables": [
+   {
+    "word": "escalator",
+    "note": "thang cuốn."
+   },
+   {
+    "word": "lift",
+    "note": "thang máy (Anh)."
+   }
+  ],
+  "synonyms": [
+   "lift"
+  ],
+  "related": [
+   "escalator",
+   "stairs",
+   "floor",
+   "building"
+  ]
+ },
+ "eleventh": {
+  "ipa": {
+   "uk": "/ɪˈlevnθ/",
+   "us": "/ɪˈlevnθ/"
+  },
+  "syllables": "e·lev·enth",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: i-LEV-ənth.",
+   "Âm cuối /θ/ đặt đầu lưỡi giữa hai răng, không đọc thành /t/ hay /s/."
+  ],
+  "senses": [
+   {
+    "pos": "number",
+    "vi": "thứ mười một",
+    "definition": "Đứng ở vị trí số 11 trong một dãy.",
+    "examples": [
+     {
+      "en": "My office is on the eleventh floor.",
+      "vi": "Văn phòng của tôi ở tầng mười một."
+     },
+     {
+      "en": "Today is the eleventh of May.",
+      "vi": "Hôm nay là ngày mười một tháng Năm."
+     },
+     {
+      "en": "He finished eleventh in the race.",
+      "vi": "Anh ấy về thứ mười một trong cuộc đua."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "một phần mười một",
+    "definition": "Một trong mười một phần bằng nhau.",
+    "examples": [
+     {
+      "en": "One eleventh of the class was absent.",
+      "vi": "Một phần mười một số học sinh trong lớp vắng mặt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Viết tắt",
+    "form": "11th"
+   },
+   {
+    "label": "Số đếm",
+    "form": "eleven"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the eleventh floor",
+    "vi": "tầng mười một",
+    "example": "The restaurant is on the eleventh floor."
+   },
+   {
+    "en": "eleventh grade",
+    "vi": "lớp 11",
+    "example": "My sister is in eleventh grade."
+   },
+   {
+    "en": "at the eleventh hour",
+    "vi": "vào phút chót",
+    "example": "He changed his plans at the eleventh hour."
+   }
+  ],
+  "idioms": [
+   {
+    "en": "at the eleventh hour",
+    "vi": "vào phút chót, sát giờ",
+    "example": "The deal was signed at the eleventh hour."
+   }
+  ],
+  "usage_notes": [
+   "Viết tắt là 11th; ngày tháng: the eleventh of June hoặc June 11th.",
+   "Tầng mười một ở Anh có thể tương ứng tầng 12 ở Việt Nam vì Anh tính tầng trệt là ground floor."
+  ],
+  "related": [
+   "eleven",
+   "tenth",
+   "twelfth",
+   "first"
+  ]
+ },
+ "ellipse": {
+  "ipa": {
+   "uk": "/ɪˈlɪps/",
+   "us": "/ɪˈlɪps/"
+  },
+  "syllables": "el·lipse",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: i-LIPS.",
+   "Chữ e cuối câm; âm cuối là /ps/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình elip, hình bầu dục",
+    "definition": "Hình cong khép kín giống hình tròn bị kéo dài, như quả trứng dẹt.",
+    "examples": [
+     {
+      "en": "Draw an ellipse on the board.",
+      "vi": "Vẽ một hình elip lên bảng."
+     },
+     {
+      "en": "The Earth moves around the Sun in an ellipse.",
+      "vi": "Trái Đất chuyển động quanh Mặt Trời theo đường elip."
+     },
+     {
+      "en": "The table is shaped like an ellipse.",
+      "vi": "Cái bàn có hình bầu dục."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ellipses"
+   },
+   {
+    "label": "Tính từ",
+    "form": "elliptical"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "draw an ellipse",
+    "vi": "vẽ hình elip",
+    "example": "Students learned to draw an ellipse."
+   }
+  ],
+  "usage_notes": [
+   "Trong toán học dùng ellipse; đời thường hay nói oval (hình bầu dục).",
+   "Dễ nhầm với ellipsis (dấu ba chấm) trong ngữ pháp."
+  ],
+  "confusables": [
+   {
+    "word": "ellipsis",
+    "note": "dấu ba chấm; hiện tượng tỉnh lược."
+   },
+   {
+    "word": "eclipse",
+    "note": "nhật thực, nguyệt thực."
+   }
+  ],
+  "synonyms": [
+   "oval"
+  ],
+  "related": [
+   "circle",
+   "oval",
+   "shape",
+   "orbit"
+  ]
+ },
+ "embassy": {
+  "ipa": {
+   "uk": "/ˈembəsi/",
+   "us": "/ˈembəsi/"
+  },
+  "syllables": "em·bas·sy",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EM-bə-si; âm giữa rất nhẹ.",
+   "Đừng nhấn vào “ba” như tiếng Việt “em-ba-xi”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đại sứ quán",
+    "definition": "Cơ quan đại diện chính thức của một nước tại thủ đô nước khác, do đại sứ đứng đầu.",
+    "examples": [
+     {
+      "en": "I applied for a visa at the US Embassy.",
+      "vi": "Tôi xin visa ở Đại sứ quán Mỹ."
+     },
+     {
+      "en": "The Japanese Embassy is in Ba Dinh.",
+      "vi": "Đại sứ quán Nhật Bản ở quận Ba Đình."
+     },
+     {
+      "en": "Contact your embassy if you lose your passport.",
+      "vi": "Hãy liên hệ đại sứ quán nếu bạn mất hộ chiếu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "embassies"
+   },
+   {
+    "label": "Danh từ",
+    "form": "ambassador"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "British Embassy",
+    "vi": "Đại sứ quán Anh",
+    "example": "The British Embassy is in Hanoi."
+   },
+   {
+    "en": "embassy staff",
+    "vi": "nhân viên đại sứ quán",
+    "example": "Embassy staff helped the tourists."
+   },
+   {
+    "en": "visa at the embassy",
+    "vi": "visa tại đại sứ quán",
+    "example": "You need an interview at the embassy."
+   }
+  ],
+  "usage_notes": [
+   "Embassy đặt ở thủ đô (Hà Nội); ở thành phố khác như TP.HCM là consulate (lãnh sự quán).",
+   "Người đứng đầu đại sứ quán là ambassador."
+  ],
+  "confusables": [
+   {
+    "word": "consulate",
+    "note": "lãnh sự quán."
+   }
+  ],
+  "related": [
+   "ambassador",
+   "consulate",
+   "visa",
+   "passport",
+   "diplomat"
+  ]
+ },
+ "emerald": {
+  "ipa": {
+   "uk": "/ˈemərəld/",
+   "us": "/ˈemərəld/"
+  },
+  "syllables": "em·er·ald",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EM-ər-əld; hai âm sau đọc lướt.",
+   "Âm cuối /ld/ cần đọc đủ, không bỏ /d/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngọc lục bảo",
+    "definition": "Loại đá quý màu xanh lá đậm, trong suốt.",
+    "examples": [
+     {
+      "en": "She wore an emerald ring.",
+      "vi": "Cô ấy đeo chiếc nhẫn ngọc lục bảo."
+     },
+     {
+      "en": "Emeralds are very expensive.",
+      "vi": "Ngọc lục bảo rất đắt."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "màu xanh ngọc lục bảo",
+    "definition": "Có màu xanh lá đậm, sáng như ngọc lục bảo.",
+    "examples": [
+     {
+      "en": "The water in Ha Long Bay looked emerald.",
+      "vi": "Nước vịnh Hạ Long trông xanh màu ngọc bích."
+     },
+     {
+      "en": "She bought an emerald dress.",
+      "vi": "Cô ấy mua một chiếc váy màu xanh ngọc lục bảo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "emeralds"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "emerald green",
+    "vi": "xanh ngọc lục bảo",
+    "example": "The lake is emerald green."
+   },
+   {
+    "en": "emerald ring",
+    "vi": "nhẫn ngọc lục bảo",
+    "example": "He gave her an emerald ring."
+   },
+   {
+    "en": "emerald necklace",
+    "vi": "dây chuyền ngọc lục bảo",
+    "example": "The queen wore an emerald necklace."
+   }
+  ],
+  "usage_notes": [
+   "Khi chỉ màu, thường nói “emerald green”.",
+   "Các đá quý khác: ruby (hồng ngọc), sapphire (ngọc bích xanh lam), diamond (kim cương)."
+  ],
+  "related": [
+   "ruby",
+   "sapphire",
+   "diamond",
+   "jewel",
+   "green"
+  ]
+ },
+ "emergency-exit": {
+  "ipa": {
+   "uk": "/ɪˌmɜːdʒənsi ˈeksɪt/",
+   "us": "/ɪˌmɝːdʒənsi ˈeɡzɪt/"
+  },
+  "syllables": "e·mer·gen·cy · ex·it",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“emergency” nhấn âm thứ hai: i-MER-jən-si.",
+   "“exit” đọc /ˈeksɪt/ hoặc /ˈeɡzɪt/; cả hai đều đúng."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lối thoát hiểm",
+    "definition": "Cửa hoặc lối đi dùng để thoát ra nhanh khi có hỏa hoạn hay sự cố.",
+    "examples": [
+     {
+      "en": "The emergency exit is at the back of the plane.",
+      "vi": "Lối thoát hiểm ở phía sau máy bay."
+     },
+     {
+      "en": "Do not block the emergency exit.",
+      "vi": "Không được chặn lối thoát hiểm."
+     },
+     {
+      "en": "Find the nearest emergency exit when you check in.",
+      "vi": "Khi nhận phòng hãy tìm lối thoát hiểm gần nhất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "emergency exits"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "nearest emergency exit",
+    "vi": "lối thoát hiểm gần nhất",
+    "example": "Please locate the nearest emergency exit."
+   },
+   {
+    "en": "emergency exit row",
+    "vi": "hàng ghế cạnh cửa thoát hiểm",
+    "example": "I asked for a seat in the emergency exit row."
+   },
+   {
+    "en": "fire exit",
+    "vi": "lối thoát khi cháy",
+    "example": "The fire exit leads to the street."
+   }
+  ],
+  "usage_notes": [
+   "Ở Anh hay thấy biển “Fire Exit”; trên máy bay dùng “Emergency Exit”.",
+   "Ngồi hàng ghế cạnh cửa thoát hiểm trên máy bay phải đủ 15 tuổi và sẵn sàng hỗ trợ."
+  ],
+  "synonyms": [
+   "fire exit"
+  ],
+  "related": [
+   "exit",
+   "emergency",
+   "fire alarm",
+   "stairs"
+  ]
+ },
+ "emissions": {
+  "ipa": {
+   "uk": "/ɪˈmɪʃnz/",
+   "us": "/ɪˈmɪʃnz/"
+  },
+  "syllables": "e·mis·sions",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: i-MISH-ənz.",
+   "“-ssion” đọc /ʃn/ như “shần” rất nhẹ, đuôi /z/ rung."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khí thải, lượng phát thải",
+    "definition": "Khí, chất hoặc bức xạ thải ra môi trường, nhất là từ xe cộ và nhà máy.",
+    "examples": [
+     {
+      "en": "Cars are a major source of emissions in Hanoi.",
+      "vi": "Xe cộ là nguồn khí thải lớn ở Hà Nội."
+     },
+     {
+      "en": "Vietnam aims to cut carbon emissions.",
+      "vi": "Việt Nam đặt mục tiêu giảm phát thải carbon."
+     },
+     {
+      "en": "Electric buses produce no emissions.",
+      "vi": "Xe buýt điện không thải khí."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "emission"
+   },
+   {
+    "label": "Động từ",
+    "form": "emit"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "carbon emissions",
+    "vi": "khí thải carbon",
+    "example": "Carbon emissions keep rising."
+   },
+   {
+    "en": "reduce emissions",
+    "vi": "giảm phát thải",
+    "example": "We must reduce emissions from factories."
+   },
+   {
+    "en": "greenhouse gas emissions",
+    "vi": "phát thải khí nhà kính",
+    "example": "Greenhouse gas emissions cause global warming."
+   },
+   {
+    "en": "net zero emissions",
+    "vi": "phát thải ròng bằng 0",
+    "example": "Vietnam has a net zero emissions target for 2050."
+   },
+   {
+    "en": "vehicle emissions",
+    "vi": "khí thải xe cộ",
+    "example": "Vehicle emissions make the air dirty."
+   }
+  ],
+  "usage_notes": [
+   "Thường dùng số nhiều emissions khi nói về khí thải.",
+   "Động từ tương ứng là emit (thải ra): Cars emit carbon dioxide."
+  ],
+  "confusables": [
+   {
+    "word": "mission",
+    "note": "nhiệm vụ, sứ mệnh."
+   }
+  ],
+  "related": [
+   "pollution",
+   "carbon",
+   "climate change",
+   "exhaust",
+   "environment"
+  ]
+ },
+ "emotion": {
+  "ipa": {
+   "uk": "/ɪˈməʊʃn/",
+   "us": "/ɪˈmoʊʃn/"
+  },
+  "syllables": "e·mo·tion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: i-MOH-shən.",
+   "Âm /əʊ/ là nguyên âm đôi, đuôi -tion đọc /ʃn/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cảm xúc",
+    "definition": "Trạng thái tình cảm như vui, buồn, giận, sợ.",
+    "examples": [
+     {
+      "en": "Anger is a normal emotion.",
+      "vi": "Tức giận là một cảm xúc bình thường."
+     },
+     {
+      "en": "Children often can't control their emotions.",
+      "vi": "Trẻ con thường khó kiểm soát cảm xúc."
+     },
+     {
+      "en": "He rarely shows his emotions.",
+      "vi": "Anh ấy hiếm khi bộc lộ cảm xúc."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự xúc động",
+    "definition": "Cảm xúc mạnh mẽ, sâu sắc.",
+    "examples": [
+     {
+      "en": "Her voice was full of emotion.",
+      "vi": "Giọng cô ấy đầy xúc động."
+     },
+     {
+      "en": "He cried with emotion at the wedding.",
+      "vi": "Anh ấy khóc vì xúc động trong đám cưới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "emotions"
+   },
+   {
+    "label": "Tính từ",
+    "form": "emotional"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "emotionally"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "show emotion",
+    "vi": "bộc lộ cảm xúc",
+    "example": "Men in my family rarely show emotion."
+   },
+   {
+    "en": "control your emotions",
+    "vi": "kiểm soát cảm xúc",
+    "example": "Try to control your emotions."
+   },
+   {
+    "en": "mixed emotions",
+    "vi": "cảm xúc lẫn lộn",
+    "example": "I left home with mixed emotions."
+   },
+   {
+    "en": "strong emotions",
+    "vi": "cảm xúc mạnh",
+    "example": "Music can bring out strong emotions."
+   }
+  ],
+  "usage_notes": [
+   "Emotion trang trọng hơn feeling; feelings dùng nhiều trong hội thoại: You hurt my feelings.",
+   "Tính từ emotional nghĩa là dễ xúc động hoặc liên quan đến cảm xúc."
+  ],
+  "synonyms": [
+   "feeling",
+   "sentiment"
+  ],
+  "related": [
+   "feeling",
+   "mood",
+   "happy",
+   "sad",
+   "emotional"
+  ]
+ },
+ "empire": {
+  "ipa": {
+   "uk": "/ˈempaɪə/",
+   "us": "/ˈempaɪɚ/"
+  },
+  "syllables": "em·pire",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EM-pai-ə; “pire” đọc /paɪə/ như “pai-ơ”.",
+   "Không đọc “em-pia” hay “em-pi-re”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đế chế, đế quốc",
+    "definition": "Nhóm nhiều nước hoặc vùng đất do một hoàng đế hay một nước cai trị.",
+    "examples": [
+     {
+      "en": "The Roman Empire lasted for centuries.",
+      "vi": "Đế chế La Mã tồn tại hàng thế kỷ."
+     },
+     {
+      "en": "The British Empire once ruled India.",
+      "vi": "Đế quốc Anh từng cai trị Ấn Độ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tập đoàn lớn, đế chế kinh doanh",
+    "definition": "Nhóm công ty lớn do một người hoặc gia đình kiểm soát.",
+    "examples": [
+     {
+      "en": "He built a hotel empire.",
+      "vi": "Ông ấy xây dựng một đế chế khách sạn."
+     },
+     {
+      "en": "Her business empire started with one small shop.",
+      "vi": "Đế chế kinh doanh của bà bắt đầu từ một cửa hàng nhỏ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "empires"
+   },
+   {
+    "label": "Danh từ (hoàng đế)",
+    "form": "emperor"
+   },
+   {
+    "label": "Danh từ (nữ hoàng)",
+    "form": "empress"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the Roman Empire",
+    "vi": "Đế chế La Mã",
+    "example": "We learned about the Roman Empire at school."
+   },
+   {
+    "en": "build an empire",
+    "vi": "xây dựng đế chế",
+    "example": "She built a fashion empire."
+   },
+   {
+    "en": "business empire",
+    "vi": "đế chế kinh doanh",
+    "example": "His business empire includes banks and hotels."
+   },
+   {
+    "en": "fall of an empire",
+    "vi": "sự sụp đổ của một đế chế",
+    "example": "The fall of the empire took decades."
+   }
+  ],
+  "usage_notes": [
+   "Người đứng đầu đế chế là emperor (nam) hoặc empress (nữ).",
+   "Empire khác kingdom (vương quốc) do vua cai trị."
+  ],
+  "confusables": [
+   {
+    "word": "emperor",
+    "note": "hoàng đế."
+   },
+   {
+    "word": "kingdom",
+    "note": "vương quốc."
+   }
+  ],
+  "related": [
+   "emperor",
+   "empress",
+   "kingdom",
+   "dynasty",
+   "king"
+  ]
+ },
+ "employ": {
+  "ipa": {
+   "uk": "/ɪmˈplɔɪ/",
+   "us": "/ɪmˈplɔɪ/"
+  },
+  "syllables": "em·ploy",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: im-PLOY.",
+   "“ploy” đọc /plɔɪ/ như “ploi”, cụm /pl/ đọc liền."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thuê, tuyển dụng",
+    "definition": "Trả lương cho ai để họ làm việc cho mình.",
+    "pattern": "employ somebody (as + nghề) · be employed by/in",
+    "examples": [
+     {
+      "en": "The factory employs 2,000 workers.",
+      "vi": "Nhà máy tuyển dụng 2.000 công nhân."
+     },
+     {
+      "en": "She is employed by a Japanese company.",
+      "vi": "Cô ấy làm việc cho một công ty Nhật."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "sử dụng (phương pháp, kỹ năng)",
+    "definition": "Dùng một cách thức, công cụ nào đó (trang trọng).",
+    "examples": [
+     {
+      "en": "The teacher employs games in her lessons.",
+      "vi": "Cô giáo sử dụng trò chơi trong bài giảng."
+     },
+     {
+      "en": "They employed a new method.",
+      "vi": "Họ áp dụng một phương pháp mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Quá khứ",
+    "form": "employed"
+   },
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "employs"
+   },
+   {
+    "label": "Danh từ (việc làm)",
+    "form": "employment"
+   },
+   {
+    "label": "Danh từ (nhân viên)",
+    "form": "employee"
+   },
+   {
+    "label": "Danh từ (chủ)",
+    "form": "employer"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "be employed as",
+    "vi": "được thuê làm",
+    "example": "He is employed as a driver."
+   },
+   {
+    "en": "employ staff",
+    "vi": "tuyển nhân viên",
+    "example": "The hotel employs local staff."
+   },
+   {
+    "en": "self-employed",
+    "vi": "tự kinh doanh, làm tự do",
+    "example": "My mother is self-employed."
+   },
+   {
+    "en": "employ a method",
+    "vi": "áp dụng phương pháp",
+    "example": "We employ a simple method."
+   }
+  ],
+  "usage_notes": [
+   "Employ trang trọng hơn hire; trong hội thoại người ta hay nói hire hoặc “work for”.",
+   "Employer là chủ thuê, employee là nhân viên: chú ý đuôi -er và -ee."
+  ],
+  "synonyms": [
+   "hire",
+   "recruit",
+   "use"
+  ],
+  "antonyms": [
+   "dismiss",
+   "fire"
+  ],
+  "related": [
+   "job",
+   "employee",
+   "employer",
+   "employment",
+   "unemployed"
+  ]
+ },
+ "empress": {
+  "ipa": {
+   "uk": "/ˈemprəs/",
+   "us": "/ˈemprəs/"
+  },
+  "syllables": "em·press",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EM-prəs; âm sau đọc nhẹ.",
+   "Cụm /pr/ đọc liền, không chèn nguyên âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nữ hoàng (cai trị đế chế)",
+    "definition": "Người phụ nữ đứng đầu một đế chế.",
+    "examples": [
+     {
+      "en": "Empress Wu ruled China.",
+      "vi": "Võ Tắc Thiên từng cai trị Trung Quốc."
+     },
+     {
+      "en": "The empress made many changes to the country.",
+      "vi": "Nữ hoàng đã thay đổi đất nước rất nhiều."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "hoàng hậu (vợ hoàng đế)",
+    "definition": "Vợ của hoàng đế.",
+    "examples": [
+     {
+      "en": "Empress Nam Phuong was the wife of Emperor Bao Dai.",
+      "vi": "Nam Phương Hoàng hậu là vợ vua Bảo Đại."
+     },
+     {
+      "en": "The empress lived in the palace in Hue.",
+      "vi": "Hoàng hậu sống trong cung điện ở Huế."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "empresses"
+   },
+   {
+    "label": "Giống đực",
+    "form": "emperor"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Empress Dowager",
+    "vi": "Hoàng thái hậu",
+    "example": "The Empress Dowager held real power."
+   }
+  ],
+  "usage_notes": [
+   "Empress là giống cái của emperor (hoàng đế); queen là giống cái của king.",
+   "Dùng làm danh xưng thì viết hoa: Empress Nam Phuong."
+  ],
+  "confusables": [
+   {
+    "word": "queen",
+    "note": "nữ hoàng hoặc hoàng hậu của một vương quốc."
+   },
+   {
+    "word": "princess",
+    "note": "công chúa."
+   }
+  ],
+  "related": [
+   "emperor",
+   "empire",
+   "queen",
+   "palace",
+   "princess"
+  ]
+ },
+ "empty-the-bin": {
+  "ipa": {
+   "uk": "/ˌempti ðə ˈbɪn/",
+   "us": "/ˌempti ðə ˈbɪn/"
+  },
+  "syllables": "emp·ty · the · bin",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“empty” đọc /ˈempti/; /p/ rất nhẹ, nghe như “em-ti”.",
+   "“bin” có /ɪ/ ngắn, khác “bean” /biːn/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đổ thùng rác",
+    "definition": "Mang rác trong thùng ra ngoài vứt để thùng sạch trống.",
+    "examples": [
+     {
+      "en": "Can you empty the bin before you go out?",
+      "vi": "Con đổ thùng rác trước khi ra ngoài nhé?"
+     },
+     {
+      "en": "It's your turn to empty the bin.",
+      "vi": "Đến lượt bạn đổ thùng rác."
+     },
+     {
+      "en": "I empty the bin every evening.",
+      "vi": "Tối nào tôi cũng đổ thùng rác."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "take out the rubbish",
+    "vi": "mang rác ra ngoài",
+    "example": "Please take out the rubbish tonight."
+   },
+   {
+    "en": "rubbish bin",
+    "vi": "thùng rác (Anh)",
+    "example": "The rubbish bin is full again."
+   },
+   {
+    "en": "recycling bin",
+    "vi": "thùng rác tái chế",
+    "example": "Put the bottles in the recycling bin."
+   }
+  ],
+  "usage_notes": [
+   "Bin là cách nói Anh; người Mỹ thường nói “take out the trash” hoặc “empty the trash can”.",
+   "Empty ở đây là động từ (làm trống), không phải tính từ (trống rỗng)."
+  ],
+  "synonyms": [
+   "take out the rubbish",
+   "take out the trash"
+  ],
+  "related": [
+   "bin",
+   "rubbish",
+   "trash",
+   "do-the-chores"
+  ]
+ },
+ "enchanted": {
+  "ipa": {
+   "uk": "/ɪnˈtʃɑːntɪd/",
+   "us": "/ɪnˈtʃæntɪd/"
+  },
+  "syllables": "en·chant·ed",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: in-CHAN-tid.",
+   "Anh đọc /ɑː/ dài (in-CHAAN-tid), Mỹ đọc /æ/; đuôi -ed đọc /ɪd/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "bị phù phép, có phép thuật",
+    "definition": "Bị bỏ bùa, yểm phép thuật như trong truyện cổ tích.",
+    "examples": [
+     {
+      "en": "The prince lived in an enchanted castle.",
+      "vi": "Hoàng tử sống trong một lâu đài bị phù phép."
+     },
+     {
+      "en": "They walked into an enchanted forest.",
+      "vi": "Họ bước vào một khu rừng có phép thuật."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "say mê, thích thú",
+    "definition": "Rất vui thích, bị cuốn hút bởi điều gì đẹp đẽ.",
+    "pattern": "be enchanted by/with",
+    "examples": [
+     {
+      "en": "We were enchanted by the old town of Hoi An.",
+      "vi": "Chúng tôi say mê phố cổ Hội An."
+     },
+     {
+      "en": "The children were enchanted with the puppet show.",
+      "vi": "Bọn trẻ mê mẩn buổi múa rối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "enchant"
+   },
+   {
+    "label": "Tính từ",
+    "form": "enchanting"
+   },
+   {
+    "label": "Danh từ",
+    "form": "enchantment"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "enchanted forest",
+    "vi": "khu rừng phép thuật",
+    "example": "The story is set in an enchanted forest."
+   },
+   {
+    "en": "enchanted castle",
+    "vi": "lâu đài bị phù phép",
+    "example": "A dragon guarded the enchanted castle."
+   },
+   {
+    "en": "be enchanted by",
+    "vi": "bị cuốn hút bởi",
+    "example": "Tourists are enchanted by Ha Long Bay."
+   }
+  ],
+  "usage_notes": [
+   "Enchanted (bị cuốn hút) chỉ cảm xúc của người; enchanting (quyến rũ) mô tả cái gây ra cảm xúc.",
+   "Hay gặp trong truyện cổ tích, phim hoạt hình."
+  ],
+  "synonyms": [
+   "magic",
+   "charmed",
+   "delighted"
+  ],
+  "related": [
+   "magic",
+   "fairy tale",
+   "spell",
+   "witch"
+  ]
+ },
+ "encryption": {
+  "ipa": {
+   "uk": "/ɪnˈkrɪpʃn/",
+   "us": "/ɪnˈkrɪpʃn/"
+  },
+  "syllables": "en·cryp·tion",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: in-CRIP-shən.",
+   "Cụm /kr/ đọc liền, /pʃ/ nối gọn."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mã hóa (dữ liệu)",
+    "definition": "Việc chuyển thông tin thành mã để người không có khóa không đọc được.",
+    "examples": [
+     {
+      "en": "The app uses end-to-end encryption.",
+      "vi": "Ứng dụng dùng mã hóa đầu cuối."
+     },
+     {
+      "en": "Encryption protects your bank details.",
+      "vi": "Mã hóa bảo vệ thông tin ngân hàng của bạn."
+     },
+     {
+      "en": "Strong encryption makes hacking harder.",
+      "vi": "Mã hóa mạnh khiến việc tấn công khó hơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "encrypt"
+   },
+   {
+    "label": "Tính từ",
+    "form": "encrypted"
+   },
+   {
+    "label": "Trái nghĩa",
+    "form": "decryption"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "end-to-end encryption",
+    "vi": "mã hóa đầu cuối",
+    "example": "WhatsApp uses end-to-end encryption."
+   },
+   {
+    "en": "data encryption",
+    "vi": "mã hóa dữ liệu",
+    "example": "Banks rely on data encryption."
+   },
+   {
+    "en": "encryption key",
+    "vi": "khóa mã hóa",
+    "example": "Keep the encryption key safe."
+   }
+  ],
+  "usage_notes": [
+   "Encryption là danh từ không đếm được; động từ là encrypt.",
+   "Ngược lại với encryption là decryption (giải mã)."
+  ],
+  "antonyms": [
+   "decryption"
+  ],
+  "related": [
+   "password",
+   "security",
+   "data",
+   "hacker",
+   "code"
+  ]
+ },
+ "endangered": {
+  "ipa": {
+   "uk": "/ɪnˈdeɪndʒəd/",
+   "us": "/ɪnˈdeɪndʒɚd/"
+  },
+  "syllables": "en·dan·gered",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: in-DAYN-jəd.",
+   "“dan” đọc /deɪn/ như “đây-n”, không đọc “đan”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "có nguy cơ tuyệt chủng",
+    "definition": "Loài động, thực vật đang bị đe dọa và có thể biến mất hoàn toàn.",
+    "examples": [
+     {
+      "en": "The saola is an endangered animal in Vietnam.",
+      "vi": "Sao la là loài động vật có nguy cơ tuyệt chủng ở Việt Nam."
+     },
+     {
+      "en": "Many endangered species live in Cuc Phuong.",
+      "vi": "Nhiều loài nguy cấp sống ở Cúc Phương."
+     },
+     {
+      "en": "Tigers are endangered because of hunting.",
+      "vi": "Hổ bị đe dọa tuyệt chủng vì nạn săn bắt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "endanger"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "endangered species",
+    "vi": "loài có nguy cơ tuyệt chủng",
+    "example": "Pangolins are an endangered species."
+   },
+   {
+    "en": "critically endangered",
+    "vi": "cực kỳ nguy cấp",
+    "example": "The saola is critically endangered."
+   },
+   {
+    "en": "protect endangered animals",
+    "vi": "bảo vệ động vật nguy cấp",
+    "example": "We must protect endangered animals."
+   }
+  ],
+  "usage_notes": [
+   "Endangered là tính từ; động từ endanger nghĩa là gây nguy hiểm: endanger lives.",
+   "Khác extinct (đã tuyệt chủng hoàn toàn)."
+  ],
+  "confusables": [
+   {
+    "word": "extinct",
+    "note": "đã tuyệt chủng."
+   },
+   {
+    "word": "dangerous",
+    "note": "nguy hiểm."
+   }
+  ],
+  "synonyms": [
+   "threatened",
+   "at risk"
+  ],
+  "related": [
+   "extinct",
+   "species",
+   "wildlife",
+   "conservation",
+   "dugong"
+  ]
+ },
+ "ending": {
+  "ipa": {
+   "uk": "/ˈendɪŋ/",
+   "us": "/ˈendɪŋ/"
+  },
+  "syllables": "end·ing",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EN-ding; âm /d/ nối sang -ing.",
+   "Âm cuối /ŋ/ không đọc thành “in”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đoạn kết, kết thúc",
+    "definition": "Phần cuối của một câu chuyện, bộ phim hay sự việc.",
+    "examples": [
+     {
+      "en": "I didn't like the ending of the film.",
+      "vi": "Tôi không thích đoạn kết của bộ phim."
+     },
+     {
+      "en": "The story has a happy ending.",
+      "vi": "Câu chuyện có kết thúc có hậu."
+     },
+     {
+      "en": "Don't tell me the ending!",
+      "vi": "Đừng kể cho tôi đoạn kết!"
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đuôi từ, hậu tố",
+    "definition": "Phần thêm vào cuối từ, như -ed, -ing, -s.",
+    "examples": [
+     {
+      "en": "Regular verbs take the -ed ending in the past.",
+      "vi": "Động từ có quy tắc thêm đuôi -ed ở thì quá khứ."
+     },
+     {
+      "en": "Many learners forget the -s ending.",
+      "vi": "Nhiều người học quên đuôi -s."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "endings"
+   },
+   {
+    "label": "Động từ",
+    "form": "end"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "happy ending",
+    "vi": "kết thúc có hậu",
+    "example": "Children love stories with a happy ending."
+   },
+   {
+    "en": "sad ending",
+    "vi": "kết thúc buồn",
+    "example": "The book has a sad ending."
+   },
+   {
+    "en": "surprise ending",
+    "vi": "kết thúc bất ngờ",
+    "example": "The movie has a surprise ending."
+   },
+   {
+    "en": "open ending",
+    "vi": "kết thúc mở",
+    "example": "The drama has an open ending."
+   }
+  ],
+  "usage_notes": [
+   "Ending là phần kết của câu chuyện; end là điểm cuối nói chung: at the end of the month.",
+   "Không nói “at the ending of the year”, phải là “at the end of the year”."
+  ],
+  "confusables": [
+   {
+    "word": "end",
+    "note": "điểm cuối, sự kết thúc nói chung."
+   }
+  ],
+  "synonyms": [
+   "conclusion",
+   "finale"
+  ],
+  "antonyms": [
+   "beginning",
+   "opening"
+  ],
+  "related": [
+   "end",
+   "story",
+   "plot",
+   "suffix"
+  ]
+ },
+ "engaged": {
+  "ipa": {
+   "uk": "/ɪnˈɡeɪdʒd/",
+   "us": "/ɪnˈɡeɪdʒd/"
+  },
+  "syllables": "en·gaged",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: in-GAYJD.",
+   "Đuôi -ed đọc /d/, ghép thành /dʒd/; không đọc thêm âm “ít”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đã đính hôn",
+    "definition": "Đã hứa hôn chính thức với ai.",
+    "pattern": "be/get engaged (to somebody)",
+    "examples": [
+     {
+      "en": "My sister got engaged last month.",
+      "vi": "Chị tôi đã đính hôn tháng trước."
+     },
+     {
+      "en": "They are engaged and will marry at Tet.",
+      "vi": "Họ đã đính hôn và sẽ cưới vào dịp Tết."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "(điện thoại, nhà vệ sinh) đang bận",
+    "definition": "Đang có người dùng (cách nói Anh).",
+    "examples": [
+     {
+      "en": "I called, but the line was engaged.",
+      "vi": "Tôi gọi nhưng máy bận."
+     },
+     {
+      "en": "The toilet is engaged.",
+      "vi": "Nhà vệ sinh đang có người."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "bận rộn, tham gia vào",
+    "definition": "Đang tham gia hoặc mải mê làm việc gì (trang trọng).",
+    "pattern": "be engaged in + N/V-ing",
+    "examples": [
+     {
+      "en": "The students were fully engaged in the lesson.",
+      "vi": "Học sinh hoàn toàn tập trung vào bài học."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "engage"
+   },
+   {
+    "label": "Danh từ",
+    "form": "engagement"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "get engaged",
+    "vi": "đính hôn",
+    "example": "They got engaged in Da Lat."
+   },
+   {
+    "en": "engaged to",
+    "vi": "đính hôn với",
+    "example": "She is engaged to a doctor."
+   },
+   {
+    "en": "engaged couple",
+    "vi": "cặp đôi đã đính hôn",
+    "example": "The engaged couple visited both families."
+   },
+   {
+    "en": "engagement ring",
+    "vi": "nhẫn đính hôn",
+    "example": "He showed us her engagement ring."
+   }
+  ],
+  "usage_notes": [
+   "Dùng giới từ to: “engaged to him”, không nói “engaged with him”.",
+   "Nghĩa “máy bận” phổ biến ở Anh; Mỹ nói “the line is busy”."
+  ],
+  "synonyms": [
+   "betrothed",
+   "busy",
+   "occupied"
+  ],
+  "antonyms": [
+   "free",
+   "single"
+  ],
+  "related": [
+   "engagement",
+   "wedding",
+   "fiancé",
+   "fiancée",
+   "marry"
+  ]
+ },
+ "england": {
+  "ipa": {
+   "uk": "/ˈɪŋɡlənd/",
+   "us": "/ˈɪŋɡlənd/"
+  },
+  "syllables": "Eng·land",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Chữ E đầu đọc /ɪ/ như “i”: ING-glənd, không đọc “en-lần”.",
+   "Có âm /ŋɡ/ ở giữa, giống “English” /ˈɪŋɡlɪʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nước Anh",
+    "definition": "Một trong bốn xứ của Vương quốc Anh, thủ đô là London.",
+    "examples": [
+     {
+      "en": "London is the capital of England.",
+      "vi": "London là thủ đô của nước Anh."
+     },
+     {
+      "en": "My cousin is studying in England.",
+      "vi": "Em họ tôi đang du học ở Anh."
+     },
+     {
+      "en": "England won the football match.",
+      "vi": "Đội tuyển Anh thắng trận bóng đá."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "the north of England",
+    "vi": "miền bắc nước Anh",
+    "example": "Manchester is in the north of England."
+   },
+   {
+    "en": "travel to England",
+    "vi": "đi du lịch Anh",
+    "example": "We plan to travel to England next summer."
+   }
+  ],
+  "usage_notes": [
+   "England chỉ là một phần của United Kingdom (UK), cùng Scotland, Wales và Northern Ireland; người Việt hay gọi chung là “nước Anh”.",
+   "Tính từ và ngôn ngữ là English; người Anh là English people (không nói “Englands”)."
+  ],
+  "confusables": [
+   {
+    "word": "Britain",
+    "note": "đảo Anh gồm England, Scotland, Wales."
+   },
+   {
+    "word": "UK",
+    "note": "Vương quốc Anh, gồm cả Bắc Ireland."
+   }
+  ],
+  "related": [
+   "english",
+   "london",
+   "britain",
+   "uk",
+   "scotland",
+   "edinburgh"
+  ]
+ },
+ "enoki": {
+  "ipa": {
+   "uk": "/ɪˈnəʊki/",
+   "us": "/ɪˈnoʊki/"
+  },
+  "syllables": "e·no·ki",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: i-NOH-ki.",
+   "Người bản xứ có thể đọc /eˈnoʊki/ gần với tiếng Nhật; cả hai đều được hiểu."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nấm kim châm",
+    "definition": "Loại nấm trắng thân dài mảnh, mọc thành chùm, hay ăn với lẩu.",
+    "examples": [
+     {
+      "en": "We always add enoki to our hotpot.",
+      "vi": "Nhà tôi luôn cho nấm kim châm vào nồi lẩu."
+     },
+     {
+      "en": "Enoki mushrooms wrapped in beef are delicious.",
+      "vi": "Nấm kim châm cuộn thịt bò rất ngon."
+     },
+     {
+      "en": "Cut off the roots before cooking enoki.",
+      "vi": "Cắt bỏ gốc trước khi nấu nấm kim châm."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "enoki mushrooms",
+    "vi": "nấm kim châm",
+    "example": "A pack of enoki mushrooms costs 15,000 dong."
+   },
+   {
+    "en": "beef-wrapped enoki",
+    "vi": "nấm kim châm cuộn bò",
+    "example": "Beef-wrapped enoki is a popular BBQ dish."
+   }
+  ],
+  "usage_notes": [
+   "Hay nói “enoki mushrooms”; từ gốc tiếng Nhật.",
+   "Thường dùng như danh từ không đếm được khi nói về món ăn."
+  ],
+  "related": [
+   "mushroom",
+   "hotpot",
+   "shiitake",
+   "beef"
+  ]
+ },
+ "enormous": {
+  "ipa": {
+   "uk": "/ɪˈnɔːməs/",
+   "us": "/ɪˈnɔːrməs/"
+  },
+  "syllables": "e·nor·mous",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm ở âm tiết thứ hai: i-NOR-məs.",
+   "Đuôi -ous đọc /əs/ nhẹ, không đọc “ớt” hay “âu”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "khổng lồ, to lớn",
+    "definition": "Rất lớn về kích thước, số lượng hay mức độ.",
+    "examples": [
+     {
+      "en": "An enormous tree stood in the village.",
+      "vi": "Một cây cổ thụ khổng lồ đứng giữa làng."
+     },
+     {
+      "en": "The project cost an enormous amount of money.",
+      "vi": "Dự án tốn một khoản tiền khổng lồ."
+     },
+     {
+      "en": "Thank you, it's an enormous help.",
+      "vi": "Cảm ơn bạn, đó là sự giúp đỡ rất lớn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "enormously"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "enormous amount",
+    "vi": "lượng khổng lồ",
+    "example": "She spends an enormous amount of time online."
+   },
+   {
+    "en": "enormous success",
+    "vi": "thành công vang dội",
+    "example": "The film was an enormous success."
+   },
+   {
+    "en": "enormous pressure",
+    "vi": "áp lực rất lớn",
+    "example": "Students face enormous pressure before exams."
+   }
+  ],
+  "usage_notes": [
+   "Enormous đã mang nghĩa “rất lớn” nên không dùng với very; nói “absolutely enormous” hoặc “really enormous”.",
+   "Không có dạng so sánh hơn more enormous trong văn phong tự nhiên."
+  ],
+  "synonyms": [
+   "huge",
+   "giant",
+   "massive",
+   "vast"
+  ],
+  "antonyms": [
+   "tiny",
+   "small"
+  ],
+  "related": [
+   "big",
+   "large",
+   "huge"
+  ]
+ },
+ "enterprise": {
+  "ipa": {
+   "uk": "/ˈentəpraɪz/",
+   "us": "/ˈent̬ɚpraɪz/"
+  },
+  "syllables": "en·ter·prise",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EN-tə-praiz.",
+   "Đuôi -prise đọc /praɪz/ với /z/ rung, không đọc “prít”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "doanh nghiệp, công ty",
+    "definition": "Một tổ chức kinh doanh.",
+    "examples": [
+     {
+      "en": "Small and medium enterprises create many jobs.",
+      "vi": "Các doanh nghiệp vừa và nhỏ tạo ra nhiều việc làm."
+     },
+     {
+      "en": "He works for a state-owned enterprise.",
+      "vi": "Anh ấy làm việc cho một doanh nghiệp nhà nước."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "dự án, công việc mạo hiểm",
+    "definition": "Một kế hoạch lớn, mới, thường có rủi ro.",
+    "examples": [
+     {
+      "en": "Opening a café was a risky enterprise.",
+      "vi": "Mở quán cà phê là một việc làm mạo hiểm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "óc kinh doanh, tính dám nghĩ dám làm",
+    "definition": "Khả năng nghĩ ra và thực hiện ý tưởng mới, táo bạo.",
+    "examples": [
+     {
+      "en": "She showed great enterprise in starting her business.",
+      "vi": "Cô ấy thể hiện óc kinh doanh khi khởi nghiệp."
+     },
+     {
+      "en": "The government encourages private enterprise.",
+      "vi": "Chính phủ khuyến khích kinh doanh tư nhân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "enterprises"
+   },
+   {
+    "label": "Tính từ",
+    "form": "enterprising"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "small and medium enterprises",
+    "vi": "doanh nghiệp vừa và nhỏ (SMEs)",
+    "example": "Banks offer loans to small and medium enterprises."
+   },
+   {
+    "en": "state-owned enterprise",
+    "vi": "doanh nghiệp nhà nước",
+    "example": "Vietnam has many state-owned enterprises."
+   },
+   {
+    "en": "private enterprise",
+    "vi": "doanh nghiệp tư nhân",
+    "example": "Private enterprise drives growth."
+   },
+   {
+    "en": "free enterprise",
+    "vi": "kinh doanh tự do",
+    "example": "They believe in free enterprise."
+   }
+  ],
+  "usage_notes": [
+   "Enterprise trang trọng hơn company/business; thường gặp trong văn bản kinh tế, pháp luật.",
+   "Enterprising là tính từ: dám nghĩ dám làm."
+  ],
+  "synonyms": [
+   "company",
+   "business",
+   "firm",
+   "venture"
+  ],
+  "related": [
+   "business",
+   "company",
+   "entrepreneur",
+   "startup"
+  ]
+ },
+ "entry-level": {
+  "ipa": {
+   "uk": "/ˈentri ˌlevl/",
+   "us": "/ˈentri ˌlevl/"
+  },
+  "syllables": "en·try-lev·el",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn mạnh vào “entry”: EN-try level.",
+   "“level” có /e/ ngắn và âm cuối /l/ nhẹ: LEV-əl."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "mới vào nghề, cấp đầu vào; cơ bản",
+    "definition": "Dành cho người mới bắt đầu, chưa có kinh nghiệm; hoặc sản phẩm thuộc dòng rẻ, cơ bản nhất.",
+    "pattern": "entry-level + N (job, position, salary)",
+    "examples": [
+     {
+      "en": "She got an entry-level job at a bank.",
+      "vi": "Cô ấy có công việc vị trí mới vào nghề ở ngân hàng."
+     },
+     {
+      "en": "Entry-level salaries are low in this field.",
+      "vi": "Lương khởi điểm trong ngành này thấp."
+     },
+     {
+      "en": "This is an entry-level phone for students.",
+      "vi": "Đây là mẫu điện thoại cơ bản cho học sinh."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "entry-level job",
+    "vi": "việc làm cho người mới",
+    "example": "Entry-level jobs often need no experience."
+   },
+   {
+    "en": "entry-level position",
+    "vi": "vị trí mới vào nghề",
+    "example": "We have three entry-level positions open."
+   },
+   {
+    "en": "entry-level salary",
+    "vi": "lương khởi điểm",
+    "example": "The entry-level salary is 8 million dong."
+   }
+  ],
+  "usage_notes": [
+   "Luôn đứng trước danh từ và viết có gạch nối: an entry-level job.",
+   "Vị trí cao hơn thường gọi là mid-level, senior."
+  ],
+  "synonyms": [
+   "junior",
+   "basic",
+   "beginner"
+  ],
+  "antonyms": [
+   "senior"
+  ],
+  "related": [
+   "job",
+   "graduate",
+   "intern",
+   "career"
+  ]
+ },
+ "environmental": {
+  "ipa": {
+   "uk": "/ɪnˌvaɪrənˈmentl/",
+   "us": "/ɪnˌvaɪrənˈment̬l/"
+  },
+  "syllables": "en·vi·ron·men·tal",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Trọng âm chính ở âm tiết thứ tư: in-vai-rən-MEN-təl.",
+   "“viron” đọc /vaɪrən/ như “vai-rần”, không đọc “vi-rôn”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thuộc về môi trường",
+    "definition": "Liên quan đến môi trường tự nhiên và việc bảo vệ nó.",
+    "examples": [
+     {
+      "en": "Plastic waste is a big environmental problem.",
+      "vi": "Rác thải nhựa là vấn đề môi trường lớn."
+     },
+     {
+      "en": "She joined an environmental group at university.",
+      "vi": "Cô ấy tham gia một nhóm bảo vệ môi trường ở đại học."
+     },
+     {
+      "en": "The new road caused environmental damage.",
+      "vi": "Con đường mới đã gây tổn hại môi trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Danh từ",
+    "form": "environment"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "environmentally"
+   },
+   {
+    "label": "Danh từ (nhà môi trường)",
+    "form": "environmentalist"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "environmental protection",
+    "vi": "bảo vệ môi trường",
+    "example": "Environmental protection is everyone's job."
+   },
+   {
+    "en": "environmental pollution",
+    "vi": "ô nhiễm môi trường",
+    "example": "Environmental pollution harms our health."
+   },
+   {
+    "en": "environmental issues",
+    "vi": "các vấn đề môi trường",
+    "example": "We discussed environmental issues in class."
+   },
+   {
+    "en": "environmentally friendly",
+    "vi": "thân thiện với môi trường",
+    "example": "Bamboo straws are environmentally friendly."
+   }
+  ],
+  "usage_notes": [
+   "Hay viết sai chính tả thành “enviromental”: nhớ có chữ n trước m (environ-ment).",
+   "“Thân thiện với môi trường” là environmentally friendly hoặc eco-friendly."
+  ],
+  "related": [
+   "environment",
+   "pollution",
+   "climate change",
+   "emissions",
+   "recycling"
+  ]
+ },
+ "equal": {
+  "ipa": {
+   "uk": "/ˈiːkwəl/",
+   "us": "/ˈiːkwəl/"
+  },
+  "syllables": "e·qual",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EE-kwəl; âm /iː/ kéo dài, không đọc thành “e-qual” ngắn.",
+   "“qu” đọc /kw/: tròn môi sau /k/; âm cuối /əl/ nhẹ, gần như “kwồl”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "bằng nhau, ngang nhau",
+    "definition": "Có cùng số lượng, kích thước hoặc giá trị.",
+    "pattern": "equal in + N · equal to + N",
+    "examples": [
+     {
+      "en": "Cut the cake into eight equal pieces.",
+      "vi": "Cắt bánh thành tám miếng bằng nhau."
+     },
+     {
+      "en": "The two rooms are equal in size.",
+      "vi": "Hai phòng có diện tích bằng nhau."
+     },
+     {
+      "en": "Mix equal amounts of sugar and lime juice.",
+      "vi": "Trộn đường và nước cốt chanh với lượng bằng nhau."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "bình đẳng",
+    "definition": "Có cùng quyền lợi và cơ hội như người khác.",
+    "examples": [
+     {
+      "en": "All citizens are equal before the law.",
+      "vi": "Mọi công dân đều bình đẳng trước pháp luật."
+     },
+     {
+      "en": "Boys and girls should have equal chances at school.",
+      "vi": "Con trai và con gái nên có cơ hội học tập như nhau."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "bằng (trong phép tính)",
+    "definition": "Có giá trị bằng một con số hay kết quả nào đó.",
+    "examples": [
+     {
+      "en": "Two plus three equals five.",
+      "vi": "Hai cộng ba bằng năm."
+     },
+     {
+      "en": "Ten times five equals fifty.",
+      "vi": "Mười nhân năm bằng năm mươi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người ngang hàng",
+    "definition": "Người có cùng địa vị, khả năng với mình.",
+    "examples": [
+     {
+      "en": "My boss treats us as equals.",
+      "vi": "Sếp tôi đối xử với chúng tôi như người ngang hàng."
+     },
+     {
+      "en": "She has no equal in the chess club.",
+      "vi": "Trong câu lạc bộ cờ vua không ai bằng cô ấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "equals"
+   },
+   {
+    "label": "Quá khứ (Anh)",
+    "form": "equalled"
+   },
+   {
+    "label": "Quá khứ (Mỹ)",
+    "form": "equaled"
+   },
+   {
+    "label": "Trạng từ",
+    "form": "equally"
+   },
+   {
+    "label": "Danh từ",
+    "form": "equality",
+    "ipa": "/iˈkwɒləti/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "equal rights",
+    "vi": "quyền bình đẳng",
+    "example": "Women fought for equal rights."
+   },
+   {
+    "en": "equal pay",
+    "vi": "trả lương ngang nhau",
+    "example": "Men and women deserve equal pay."
+   },
+   {
+    "en": "equal opportunities",
+    "vi": "cơ hội ngang nhau"
+   },
+   {
+    "en": "on equal terms",
+    "vi": "trên cơ sở bình đẳng",
+    "example": "The two teams met on equal terms."
+   }
+  ],
+  "usage_notes": [
+   "Khi là động từ, “equal” không đi với “to”: Two plus two equals four (không nói “equals to four”).",
+   "Tính từ đi với “to”: X is equal to Y = X bằng Y."
+  ],
+  "synonyms": [
+   "same",
+   "identical",
+   "equivalent"
+  ],
+  "antonyms": [
+   "unequal",
+   "different"
+  ],
+  "related": [
+   "equality",
+   "equally",
+   "equation",
+   "equals sign"
+  ]
+ },
+ "equal-to": {
+  "ipa": {
+   "uk": "/ˈiːkwəl tə/",
+   "us": "/ˈiːkwəl tə/"
+  },
+  "syllables": "e·qual to",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“to” đọc nhẹ /tə/ khi đứng giữa câu, nối liền: EE-kwəl-tə.",
+   "Nhấn vào “equal”, không nhấn “to”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bằng (với)",
+    "definition": "Có cùng giá trị, số lượng hoặc kích thước với cái khác.",
+    "pattern": "be equal to + N",
+    "examples": [
+     {
+      "en": "One kilometre is equal to 1,000 metres.",
+      "vi": "Một ki-lô-mét bằng 1.000 mét."
+     },
+     {
+      "en": "X is equal to three in this equation.",
+      "vi": "Trong phương trình này x bằng ba."
+     },
+     {
+      "en": "Her salary is now equal to mine.",
+      "vi": "Lương của cô ấy giờ bằng lương tôi."
+     }
+    ]
+   },
+   {
+    "pos": "phrase",
+    "vi": "đủ sức, đủ khả năng (làm gì)",
+    "definition": "Có đủ năng lực để xử lý một việc hay tình huống.",
+    "pattern": "be equal to the task/challenge",
+    "examples": [
+     {
+      "en": "Are you equal to this difficult task?",
+      "vi": "Bạn có đủ sức làm việc khó này không?"
+     },
+     {
+      "en": "The new manager proved equal to the challenge.",
+      "vi": "Quản lý mới đã chứng tỏ đủ sức đương đầu thử thách."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "greater than or equal to",
+    "vi": "lớn hơn hoặc bằng",
+    "example": "X is greater than or equal to five."
+   },
+   {
+    "en": "less than or equal to",
+    "vi": "nhỏ hơn hoặc bằng"
+   },
+   {
+    "en": "roughly equal to",
+    "vi": "xấp xỉ bằng",
+    "example": "The cost is roughly equal to one month's rent."
+   },
+   {
+    "en": "equal to the task",
+    "vi": "đủ sức làm việc đó"
+   }
+  ],
+  "usage_notes": [
+   "Trong toán, “is equal to” trang trọng hơn “equals”: 2 + 2 is equal to 4 = 2 + 2 equals 4.",
+   "Nghĩa “đủ sức” mang sắc thái trang trọng, hay gặp trong văn viết."
+  ],
+  "synonyms": [
+   "equals",
+   "the same as"
+  ],
+  "related": [
+   "equal",
+   "equals sign",
+   "greater than",
+   "less than"
+  ]
+ },
+ "equally-likely": {
+  "ipa": {
+   "uk": "/ˈiːkwəli ˈlaɪkli/",
+   "us": "/ˈiːkwəli ˈlaɪkli/"
+  },
+  "syllables": "e·qual·ly like·ly",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Hai từ đều nhấn âm đầu: EE-kwə-li LAIK-li.",
+   "Âm /l/ trong “likely” xuất hiện hai lần, đọc rõ, không nuốt âm cuối /li/."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "khả năng như nhau, đồng khả năng",
+    "definition": "Có cùng xác suất xảy ra; thuật ngữ hay dùng trong môn xác suất.",
+    "pattern": "be equally likely to + V · equally likely outcomes",
+    "examples": [
+     {
+      "en": "Each side of a fair coin is equally likely.",
+      "vi": "Hai mặt của đồng xu cân đối có khả năng như nhau."
+     },
+     {
+      "en": "All six numbers on a dice are equally likely.",
+      "vi": "Sáu mặt của con xúc xắc có khả năng xuất hiện như nhau."
+     },
+     {
+      "en": "Rain and sunshine are equally likely tomorrow.",
+      "vi": "Ngày mai mưa hay nắng đều có khả năng như nhau."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "equally likely outcomes",
+    "vi": "các kết quả đồng khả năng",
+    "example": "A dice has six equally likely outcomes."
+   },
+   {
+    "en": "equally likely to happen",
+    "vi": "có khả năng xảy ra như nhau"
+   },
+   {
+    "en": "equally likely events",
+    "vi": "các biến cố đồng khả năng"
+   }
+  ],
+  "usage_notes": [
+   "Trong bài toán xác suất ở trường, cụm này cho biết mỗi kết quả có xác suất bằng nhau, ví dụ 1/6 với xúc xắc.",
+   "Dùng trạng từ “equally” trước tính từ “likely”, không viết “equal likely”."
+  ],
+  "related": [
+   "probability",
+   "chance",
+   "outcome",
+   "random",
+   "likely"
+  ]
+ },
+ "equals-sign": {
+  "ipa": {
+   "uk": "/ˈiːkwəlz saɪn/",
+   "us": "/ˈiːkwəlz saɪn/"
+  },
+  "syllables": "e·quals sign",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc rõ âm /z/ cuối “equals” rồi nối sang /s/ của “sign”: EE-kwəlz-sain.",
+   "“sign” có chữ g câm, đọc /saɪn/ như “sai-n”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dấu bằng (=)",
+    "definition": "Ký hiệu toán học cho biết hai vế có giá trị bằng nhau.",
+    "examples": [
+     {
+      "en": "Write the answer after the equals sign.",
+      "vi": "Viết đáp án sau dấu bằng."
+     },
+     {
+      "en": "You forgot the equals sign in this line.",
+      "vi": "Em quên dấu bằng ở dòng này."
+     },
+     {
+      "en": "Press the equals sign to see the result.",
+      "vi": "Bấm phím dấu bằng để xem kết quả."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "equals signs"
+   },
+   {
+    "label": "Cách gọi khác (Mỹ)",
+    "form": "equal sign"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "put an equals sign",
+    "vi": "đặt dấu bằng"
+   },
+   {
+    "en": "on both sides of the equals sign",
+    "vi": "ở hai vế của dấu bằng",
+    "example": "Do the same on both sides of the equals sign."
+   },
+   {
+    "en": "press the equals sign",
+    "vi": "bấm phím bằng"
+   }
+  ],
+  "usage_notes": [
+   "Người Anh hay nói “equals sign”, người Mỹ hay nói “equal sign”; cả hai đều đúng.",
+   "Khi đọc phép tính thành lời, dùng “equals” hoặc “is”: 3 + 4 = 7 đọc là three plus four equals seven."
+  ],
+  "related": [
+   "plus sign",
+   "minus sign",
+   "equation",
+   "equal"
+  ]
+ },
+ "equator": {
+  "ipa": {
+   "uk": "/ɪˈkweɪtə/",
+   "us": "/ɪˈkweɪtər/"
+  },
+  "syllables": "e·qua·tor",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: i-KWEI-tə; “qua” đọc /kweɪ/ như “quây”, không đọc “qua”.",
+   "Giọng Mỹ có /r/ cuối; giọng Anh kết thúc bằng /ə/ nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đường xích đạo",
+    "definition": "Đường tưởng tượng chạy vòng quanh giữa Trái Đất, chia thành bán cầu Bắc và Nam.",
+    "pattern": "the equator · near/at/on the equator",
+    "examples": [
+     {
+      "en": "Singapore is very close to the equator.",
+      "vi": "Singapore nằm rất gần đường xích đạo."
+     },
+     {
+      "en": "Countries near the equator are hot all year.",
+      "vi": "Các nước gần xích đạo nóng quanh năm."
+     },
+     {
+      "en": "Vietnam lies north of the equator.",
+      "vi": "Việt Nam nằm ở phía bắc đường xích đạo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "equatorial",
+    "ipa": "/ˌekwəˈtɔːriəl/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "near the equator",
+    "vi": "gần xích đạo"
+   },
+   {
+    "en": "cross the equator",
+    "vi": "vượt qua xích đạo",
+    "example": "The ship crossed the equator at night."
+   },
+   {
+    "en": "north of the equator",
+    "vi": "phía bắc xích đạo"
+   },
+   {
+    "en": "south of the equator",
+    "vi": "phía nam xích đạo"
+   }
+  ],
+  "usage_notes": [
+   "Luôn dùng với “the”: the equator. Một số sách viết hoa: the Equator.",
+   "Đừng nhầm với “equation” (phương trình), hai từ cùng gốc nhưng nghĩa khác."
+  ],
+  "confusables": [
+   {
+    "word": "equation",
+    "note": "phương trình trong toán học."
+   }
+  ],
+  "related": [
+   "hemisphere",
+   "tropics",
+   "latitude",
+   "pole",
+   "globe"
+  ]
+ },
+ "eruption": {
+  "ipa": {
+   "uk": "/ɪˈrʌpʃn/",
+   "us": "/ɪˈrʌpʃn/"
+  },
+  "syllables": "e·rup·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: i-RUP-shən; âm /ʌ/ ngắn như “ă”.",
+   "Đuôi “-tion” đọc /ʃn/, gần như “shần” rất nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự phun trào (núi lửa)",
+    "definition": "Lúc núi lửa phun ra dung nham, tro và khói.",
+    "pattern": "a volcanic eruption · the eruption of + núi lửa",
+    "examples": [
+     {
+      "en": "The eruption covered the town in ash.",
+      "vi": "Đợt phun trào phủ tro khắp thị trấn."
+     },
+     {
+      "en": "Scientists warned of a possible eruption.",
+      "vi": "Các nhà khoa học cảnh báo có thể có phun trào."
+     },
+     {
+      "en": "Many people left their homes before the eruption.",
+      "vi": "Nhiều người đã rời nhà trước khi núi lửa phun."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự bùng nổ, bộc phát",
+    "definition": "Sự xuất hiện đột ngột của cảm xúc, bạo lực hoặc tiếng ồn.",
+    "examples": [
+     {
+      "en": "There was an eruption of laughter in the class.",
+      "vi": "Cả lớp bỗng bật cười rần rần."
+     },
+     {
+      "en": "The news caused an eruption of anger online.",
+      "vi": "Tin tức gây ra một làn sóng phẫn nộ trên mạng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự nổi (mẩn, ban trên da)",
+    "definition": "Sự xuất hiện của mụn, mẩn đỏ trên da; dùng trong y học.",
+    "examples": [
+     {
+      "en": "The medicine caused a skin eruption.",
+      "vi": "Thuốc làm nổi mẩn trên da."
+     },
+     {
+      "en": "A skin eruption can be a sign of allergy.",
+      "vi": "Nổi mẩn da có thể là dấu hiệu dị ứng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "eruptions"
+   },
+   {
+    "label": "Động từ",
+    "form": "erupt",
+    "ipa": "/ɪˈrʌpt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "volcanic eruption",
+    "vi": "núi lửa phun trào",
+    "example": "The volcanic eruption lasted three days."
+   },
+   {
+    "en": "major eruption",
+    "vi": "đợt phun trào lớn"
+   },
+   {
+    "en": "eruption of violence",
+    "vi": "bạo lực bùng phát"
+   },
+   {
+    "en": "skin eruption",
+    "vi": "nổi mẩn da"
+   }
+  ],
+  "usage_notes": [
+   "Động từ “erupt” dùng nội động: The volcano erupted (không nói “erupted lava out” trong văn thường).",
+   "Đừng nhầm với “interruption” (sự gián đoạn) hay “corruption” (tham nhũng)."
+  ],
+  "confusables": [
+   {
+    "word": "interruption",
+    "note": "sự ngắt lời, gián đoạn; phát âm gần giống."
+   }
+  ],
+  "related": [
+   "volcano",
+   "lava",
+   "ash",
+   "earthquake",
+   "erupt"
+  ]
+ },
+ "estate-agent": {
+  "ipa": {
+   "uk": "/ɪˈsteɪt eɪdʒənt/"
+  },
+  "syllables": "es·tate a·gent",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“estate” nhấn âm hai: i-STEIT; “agent” nhấn âm đầu: EI-dʒənt.",
+   "Âm /dʒ/ trong “agent” đọc như “gi” bật mạnh, không đọc “a-gien”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người/công ty môi giới nhà đất",
+    "definition": "Người hoặc văn phòng chuyên giúp mua, bán, cho thuê nhà và đất.",
+    "examples": [
+     {
+      "en": "We found this flat through an estate agent.",
+      "vi": "Chúng tôi tìm được căn hộ này qua môi giới nhà đất."
+     },
+     {
+      "en": "The estate agent showed us three houses today.",
+      "vi": "Hôm nay người môi giới dẫn chúng tôi xem ba căn nhà."
+     },
+     {
+      "en": "Estate agents usually charge a fee for each sale.",
+      "vi": "Môi giới nhà đất thường thu phí cho mỗi giao dịch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "estate agents"
+   },
+   {
+    "label": "Cách gọi Mỹ",
+    "form": "real estate agent / realtor"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "local estate agent",
+    "vi": "môi giới ở địa phương"
+   },
+   {
+    "en": "estate agent's fee",
+    "vi": "phí môi giới",
+    "example": "The estate agent's fee was two percent."
+   },
+   {
+    "en": "go through an estate agent",
+    "vi": "thông qua môi giới",
+    "example": "It's easier to go through an estate agent."
+   },
+   {
+    "en": "estate agent's office",
+    "vi": "văn phòng môi giới nhà đất"
+   }
+  ],
+  "usage_notes": [
+   "“Estate agent” là cách nói Anh – Anh; người Mỹ nói “real estate agent” hoặc “realtor”.",
+   "Có thể chỉ cả văn phòng: I went to the estate agent's (tức văn phòng môi giới)."
+  ],
+  "synonyms": [
+   "realtor",
+   "real estate agent",
+   "property agent"
+  ],
+  "related": [
+   "property",
+   "landlord",
+   "rent",
+   "flat",
+   "house"
+  ]
+ },
+ "etc": {
+  "ipa": {
+   "uk": "/ɪtˈsetərə/",
+   "us": "/ˌetˈsetərə/"
+  },
+  "syllables": "et·cet·e·ra",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Viết “etc.” nhưng đọc đầy đủ là “et cetera”: it-SE-tə-rə, nhấn âm tiết thứ hai.",
+   "Đừng đọc “ét-xê-tê-ra” theo kiểu Việt; chữ c đọc /s/."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "vân vân",
+    "definition": "Viết tắt của tiếng Latinh “et cetera”, dùng ở cuối danh sách để chỉ còn những thứ tương tự.",
+    "examples": [
+     {
+      "en": "Bring pens, paper, rulers, etc.",
+      "vi": "Mang theo bút, giấy, thước, vân vân."
+     },
+     {
+      "en": "We sell rice, noodles, fish sauce, etc.",
+      "vi": "Chúng tôi bán gạo, mì, nước mắm, vân vân."
+     },
+     {
+      "en": "She likes sports: swimming, tennis, badminton, etc.",
+      "vi": "Cô ấy thích thể thao: bơi, quần vợt, cầu lông, v.v."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "and so on",
+    "vi": "và vân vân (cách nói khác)",
+    "example": "We talked about school, work, and so on."
+   },
+   {
+    "en": "etc., etc.",
+    "vi": "vân vân và vân vân (ý chán, dài dòng)"
+   }
+  ],
+  "usage_notes": [
+   "Không viết “and etc.” vì “etc.” đã có nghĩa là “và những thứ khác”.",
+   "Luôn có dấu chấm sau “etc” (kiểu Anh có thể bỏ); nếu đứng cuối câu thì chỉ cần một dấu chấm.",
+   "Trong văn viết trang trọng nên hạn chế; văn nói hay dùng “and so on” hơn."
+  ],
+  "synonyms": [
+   "and so on",
+   "and so forth"
+  ],
+  "related": [
+   "e.g.",
+   "i.e.",
+   "abbreviation"
+  ]
+ },
+ "ethernet": {
+  "ipa": {
+   "uk": "/ˈiːθənet/",
+   "us": "/ˈiːθərnet/"
+  },
+  "syllables": "E·ther·net",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EE-thə-net; “th” là /θ/, đặt đầu lưỡi giữa hai răng rồi thổi hơi, không đọc “t” hay “ph”.",
+   "Chữ e đầu đọc /iː/ dài, không phải “ê”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuẩn mạng có dây Ethernet",
+    "definition": "Công nghệ kết nối máy tính với mạng bằng dây cáp, thường dùng trong nhà và văn phòng.",
+    "examples": [
+     {
+      "en": "Plug the Ethernet cable into your laptop.",
+      "vi": "Cắm dây mạng Ethernet vào máy tính xách tay."
+     },
+     {
+      "en": "Ethernet is faster and more stable than Wi-Fi.",
+      "vi": "Mạng dây Ethernet nhanh và ổn định hơn Wi-Fi."
+     },
+     {
+      "en": "This router has four Ethernet ports.",
+      "vi": "Bộ định tuyến này có bốn cổng Ethernet."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Ethernet cable",
+    "vi": "dây cáp mạng",
+    "example": "I need a longer Ethernet cable."
+   },
+   {
+    "en": "Ethernet port",
+    "vi": "cổng mạng LAN"
+   },
+   {
+    "en": "Ethernet connection",
+    "vi": "kết nối mạng có dây",
+    "example": "Gamers often prefer an Ethernet connection."
+   }
+  ],
+  "usage_notes": [
+   "Thường viết hoa chữ E vì là tên một chuẩn kỹ thuật.",
+   "Người Việt hay gọi là “dây mạng” hoặc “dây LAN”; tiếng Anh nói “Ethernet cable” hoặc “network cable”."
+  ],
+  "related": [
+   "Wi-Fi",
+   "router",
+   "network",
+   "cable",
+   "internet"
+  ]
+ },
+ "ethics": {
+  "ipa": {
+   "uk": "/ˈeθɪks/",
+   "us": "/ˈeθɪks/"
+  },
+  "syllables": "eth·ics",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: E-thiks; “th” là /θ/, lưỡi đặt giữa hai răng.",
+   "Kết thúc bằng /ks/, đọc rõ cả hai phụ âm."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đạo đức học",
+    "definition": "Môn học nghiên cứu điều gì là đúng, sai trong hành vi con người.",
+    "examples": [
+     {
+      "en": "She studies ethics at university.",
+      "vi": "Cô ấy học môn đạo đức học ở đại học."
+     },
+     {
+      "en": "Ethics is a branch of philosophy.",
+      "vi": "Đạo đức học là một nhánh của triết học."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đạo đức, quy tắc đạo đức (nghề nghiệp)",
+    "definition": "Những nguyên tắc về đúng sai mà một người hay một ngành nghề phải theo.",
+    "examples": [
+     {
+      "en": "Doctors must follow medical ethics.",
+      "vi": "Bác sĩ phải tuân theo y đức."
+     },
+     {
+      "en": "The journalist broke the code of ethics.",
+      "vi": "Nhà báo đó đã vi phạm quy tắc đạo đức nghề nghiệp."
+     },
+     {
+      "en": "His business ethics are very strict.",
+      "vi": "Đạo đức kinh doanh của anh ấy rất nghiêm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "ethical",
+    "ipa": "/ˈeθɪkl/"
+   },
+   {
+    "label": "Số ít (một nguyên tắc)",
+    "form": "ethic"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "code of ethics",
+    "vi": "bộ quy tắc đạo đức",
+    "example": "Every lawyer must follow the code of ethics."
+   },
+   {
+    "en": "medical ethics",
+    "vi": "y đức"
+   },
+   {
+    "en": "business ethics",
+    "vi": "đạo đức kinh doanh"
+   },
+   {
+    "en": "professional ethics",
+    "vi": "đạo đức nghề nghiệp"
+   }
+  ],
+  "usage_notes": [
+   "Khi là môn học, “ethics” đi với động từ số ít: Ethics is…; khi là các nguyên tắc của ai, dùng số nhiều: His ethics are…",
+   "“Work ethic” (tinh thần làm việc) dùng dạng số ít “ethic”."
+  ],
+  "synonyms": [
+   "morals",
+   "morality",
+   "principles"
+  ],
+  "related": [
+   "moral",
+   "philosophy",
+   "value",
+   "ethical"
+  ]
+ },
+ "ethiopian": {
+  "ipa": {
+   "uk": "/ˌiːθiˈəʊpiən/",
+   "us": "/ˌiːθiˈoʊpiən/"
+  },
+  "syllables": "E·thi·o·pi·an",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm thứ ba: ee-thee-OU-pi-ən.",
+   "“th” là /θ/; chữ E đầu đọc /iː/ dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người Ethiopia",
+    "definition": "Người đến từ hoặc mang quốc tịch Ethiopia, một nước ở Đông Phi.",
+    "examples": [
+     {
+      "en": "My classmate is an Ethiopian.",
+      "vi": "Bạn cùng lớp của tôi là người Ethiopia."
+     },
+     {
+      "en": "Many Ethiopians are great long-distance runners.",
+      "vi": "Nhiều người Ethiopia là vận động viên chạy đường dài giỏi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thuộc Ethiopia",
+    "definition": "Liên quan đến đất nước, con người hoặc văn hóa Ethiopia.",
+    "examples": [
+     {
+      "en": "Ethiopian coffee is famous around the world.",
+      "vi": "Cà phê Ethiopia nổi tiếng khắp thế giới."
+     },
+     {
+      "en": "We tried Ethiopian food in Ho Chi Minh City.",
+      "vi": "Chúng tôi đã ăn thử món Ethiopia ở TP.HCM."
+     },
+     {
+      "en": "The Ethiopian runner won the gold medal.",
+      "vi": "Vận động viên Ethiopia giành huy chương vàng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Ethiopians"
+   },
+   {
+    "label": "Tên nước",
+    "form": "Ethiopia",
+    "ipa": "/ˌiːθiˈəʊpiə/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "Ethiopian coffee",
+    "vi": "cà phê Ethiopia"
+   },
+   {
+    "en": "Ethiopian food",
+    "vi": "món ăn Ethiopia"
+   },
+   {
+    "en": "Ethiopian runner",
+    "vi": "vận động viên chạy người Ethiopia"
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết hoa chữ E vì là tên quốc tịch.",
+   "Tên nước là “Ethiopia”, người và tính từ là “Ethiopian”."
+  ],
+  "related": [
+   "Ethiopia",
+   "Africa",
+   "African",
+   "Kenyan"
+  ]
+ },
+ "eu": {
+  "ipa": {
+   "uk": "/ˌiː ˈjuː/",
+   "us": "/ˌiː ˈjuː/"
+  },
+  "syllables": "E·U",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc từng chữ cái: “i” /iː/ và “u” /juː/ như “diu”; nhấn vào chữ U.",
+   "Không đọc “ê-u” theo kiểu Việt."
+  ],
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "Liên minh châu Âu (EU)",
+    "definition": "Viết tắt của European Union, khối liên kết chính trị và kinh tế của nhiều nước châu Âu.",
+    "pattern": "the EU · EU + N (EU law, EU countries)",
+    "examples": [
+     {
+      "en": "Vietnam signed a trade deal with the EU.",
+      "vi": "Việt Nam đã ký hiệp định thương mại với EU."
+     },
+     {
+      "en": "France is a member of the EU.",
+      "vi": "Pháp là thành viên của EU."
+     },
+     {
+      "en": "EU citizens can work in other member states.",
+      "vi": "Công dân EU có thể làm việc ở các nước thành viên khác."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "EU member states",
+    "vi": "các nước thành viên EU",
+    "example": "There are many EU member states."
+   },
+   {
+    "en": "EU citizens",
+    "vi": "công dân EU"
+   },
+   {
+    "en": "leave the EU",
+    "vi": "rời khỏi EU",
+    "example": "The UK left the EU in 2020."
+   },
+   {
+    "en": "EU market",
+    "vi": "thị trường EU"
+   }
+  ],
+  "usage_notes": [
+   "Dùng “the” trước EU: in the EU, join the EU. Khi đứng trước danh từ khác thì bỏ “the”: EU law, EU countries.",
+   "Đọc là “an EU country” hay “a EU country”? Đúng là “an EU country” vì chữ E đọc bằng nguyên âm."
+  ],
+  "synonyms": [
+   "European Union"
+  ],
+  "related": [
+   "Europe",
+   "European",
+   "euro",
+   "member state"
+  ]
+ },
+ "europe": {
+  "ipa": {
+   "uk": "/ˈjʊərəp/",
+   "us": "/ˈjʊrəp/"
+  },
+  "syllables": "Eu·rope",
+  "level": "A1",
+  "pronunciation_tips": [
+   "“Eu” đọc /jʊə/ như “diu-ơ”, không đọc “ơ-rốp” hay “âu-rốp”.",
+   "Nhấn âm đầu: YOO-rəp; âm cuối /p/ bật môi nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "châu Âu",
+    "definition": "Lục địa phía tây của khối Á-Âu, gồm các nước như Pháp, Đức, Ý.",
+    "pattern": "in/to Europe",
+    "examples": [
+     {
+      "en": "I want to travel around Europe one day.",
+      "vi": "Một ngày nào đó tôi muốn du lịch vòng quanh châu Âu."
+     },
+     {
+      "en": "Many Vietnamese students study in Europe.",
+      "vi": "Nhiều sinh viên Việt Nam du học ở châu Âu."
+     },
+     {
+      "en": "Winter in Europe can be very cold.",
+      "vi": "Mùa đông ở châu Âu có thể rất lạnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ / người",
+    "form": "European"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "travel around Europe",
+    "vi": "du lịch khắp châu Âu"
+   },
+   {
+    "en": "Western Europe",
+    "vi": "Tây Âu"
+   },
+   {
+    "en": "Eastern Europe",
+    "vi": "Đông Âu",
+    "example": "My uncle worked in Eastern Europe in the 1980s."
+   },
+   {
+    "en": "across Europe",
+    "vi": "khắp châu Âu"
+   }
+  ],
+  "usage_notes": [
+   "Tên lục địa không dùng “the”: in Europe (không nói “in the Europe”).",
+   "Người Anh đôi khi dùng “Europe” để chỉ phần lục địa, không gồm nước Anh: go to Europe for a holiday."
+  ],
+  "related": [
+   "European",
+   "Asia",
+   "Africa",
+   "continent",
+   "EU"
+  ]
+ },
+ "european": {
+  "ipa": {
+   "uk": "/ˌjʊərəˈpiːən/",
+   "us": "/ˌjʊrəˈpiːən/"
+  },
+  "syllables": "Eu·ro·pe·an",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm thứ ba: yoo-rə-PEE-ən; khác với “Europe” nhấn âm đầu.",
+   "Âm đầu /j/ như “diu”, vì vậy nói “a European”, không nói “an European”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thuộc châu Âu",
+    "definition": "Liên quan đến châu Âu hoặc người, văn hóa châu Âu.",
+    "examples": [
+     {
+      "en": "Hoi An has some old European-style houses.",
+      "vi": "Hội An có một số ngôi nhà kiểu châu Âu cổ."
+     },
+     {
+      "en": "She loves European films.",
+      "vi": "Cô ấy thích phim châu Âu."
+     },
+     {
+      "en": "European football is popular in Vietnam.",
+      "vi": "Bóng đá châu Âu rất được ưa chuộng ở Việt Nam."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người châu Âu",
+    "definition": "Người đến từ một nước ở châu Âu.",
+    "examples": [
+     {
+      "en": "Many Europeans visit Da Nang every year.",
+      "vi": "Nhiều người châu Âu đến Đà Nẵng mỗi năm."
+     },
+     {
+      "en": "He met a European on the train to Sa Pa.",
+      "vi": "Anh ấy gặp một người châu Âu trên tàu đi Sa Pa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Europeans"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "European countries",
+    "vi": "các nước châu Âu"
+   },
+   {
+    "en": "European Union",
+    "vi": "Liên minh châu Âu"
+   },
+   {
+    "en": "European culture",
+    "vi": "văn hóa châu Âu"
+   },
+   {
+    "en": "European-style",
+    "vi": "kiểu châu Âu",
+    "example": "They built a European-style villa."
+   }
+  ],
+  "usage_notes": [
+   "Luôn viết hoa chữ E.",
+   "Dùng “a European” vì âm đầu là phụ âm /j/."
+  ],
+  "related": [
+   "Europe",
+   "EU",
+   "Asian",
+   "Western"
+  ]
+ },
+ "european-union": {
+  "ipa": {
+   "uk": "/ˌjʊərəˌpiːən ˈjuːniən/",
+   "us": "/ˌjʊrəˌpiːən ˈjuːniən/"
+  },
+  "syllables": "Eu·ro·pe·an U·ni·on",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn chính vào “Union”: YOO-ni-ən; “European” nhấn phụ ở âm PEE.",
+   "Cả hai từ đều bắt đầu bằng âm /j/ như “diu”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Liên minh châu Âu",
+    "definition": "Khối liên kết chính trị và kinh tế của nhiều nước châu Âu, viết tắt là EU.",
+    "pattern": "the European Union",
+    "examples": [
+     {
+      "en": "Germany is a founding member of the European Union.",
+      "vi": "Đức là thành viên sáng lập của Liên minh châu Âu."
+     },
+     {
+      "en": "The European Union buys a lot of Vietnamese coffee.",
+      "vi": "Liên minh châu Âu mua rất nhiều cà phê Việt Nam."
+     },
+     {
+      "en": "Many countries want to join the European Union.",
+      "vi": "Nhiều nước muốn gia nhập Liên minh châu Âu."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "join the European Union",
+    "vi": "gia nhập Liên minh châu Âu"
+   },
+   {
+    "en": "member of the European Union",
+    "vi": "thành viên Liên minh châu Âu"
+   },
+   {
+    "en": "European Union law",
+    "vi": "luật của Liên minh châu Âu"
+   }
+  ],
+  "usage_notes": [
+   "Luôn có “the”: the European Union. Văn nói thường dùng viết tắt “the EU”.",
+   "Viết hoa cả hai từ vì là tên riêng của một tổ chức."
+  ],
+  "synonyms": [
+   "EU"
+  ],
+  "related": [
+   "Europe",
+   "European",
+   "euro",
+   "ASEAN"
+  ]
+ },
+ "evaluation": {
+  "ipa": {
+   "uk": "/ɪˌvæljuˈeɪʃn/",
+   "us": "/ɪˌvæljuˈeɪʃn/"
+  },
+  "syllables": "e·val·u·a·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn chính âm thứ tư: i-val-yu-EI-shən.",
+   "“val” đọc /væl/ với âm /æ/ mở rộng miệng, giữa “a” và “e”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự đánh giá",
+    "definition": "Việc xem xét kỹ để quyết định một thứ tốt, có giá trị hoặc hiệu quả đến mức nào.",
+    "pattern": "an evaluation of + N · carry out an evaluation",
+    "examples": [
+     {
+      "en": "Teachers write an evaluation for each student.",
+      "vi": "Giáo viên viết bản đánh giá cho từng học sinh."
+     },
+     {
+      "en": "The project needs a careful evaluation.",
+      "vi": "Dự án này cần được đánh giá kỹ lưỡng."
+     },
+     {
+      "en": "My yearly evaluation at work is next week.",
+      "vi": "Tuần sau là đợt đánh giá cuối năm ở công ty tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "evaluations"
+   },
+   {
+    "label": "Động từ",
+    "form": "evaluate",
+    "ipa": "/ɪˈvæljueɪt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "performance evaluation",
+    "vi": "đánh giá hiệu quả công việc",
+    "example": "Our performance evaluation is in December."
+   },
+   {
+    "en": "carry out an evaluation",
+    "vi": "tiến hành đánh giá"
+   },
+   {
+    "en": "self-evaluation",
+    "vi": "tự đánh giá"
+   },
+   {
+    "en": "course evaluation",
+    "vi": "đánh giá khóa học",
+    "example": "Please fill in the course evaluation form."
+   }
+  ],
+  "usage_notes": [
+   "“Evaluation” trang trọng hơn “assessment” một chút, hay dùng trong công việc, giáo dục, nghiên cứu.",
+   "Động từ “evaluate” đi trực tiếp với tân ngữ: evaluate the results (không có “about”)."
+  ],
+  "synonyms": [
+   "assessment",
+   "appraisal",
+   "review"
+  ],
+  "related": [
+   "evaluate",
+   "feedback",
+   "test",
+   "result",
+   "value"
+  ]
+ },
+ "evening-dress": {
+  "ipa": {
+   "uk": "/ˈiːvnɪŋ dres/",
+   "us": "/ˈiːvnɪŋ dres/"
+  },
+  "syllables": "eve·ning dress",
+  "level": "B1",
+  "pronunciation_tips": [
+   "“evening” chỉ có hai âm tiết: EEV-ning, không đọc “i-vơ-ning”.",
+   "“dress” có cụm /dr/: đọc liền, không chèn âm “ơ” giữa d và r."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "váy dạ hội",
+    "definition": "Chiếc váy dài, sang trọng phụ nữ mặc đi tiệc tối hoặc sự kiện trang trọng.",
+    "examples": [
+     {
+      "en": "She wore a red evening dress to the party.",
+      "vi": "Cô ấy mặc váy dạ hội đỏ đến bữa tiệc."
+     },
+     {
+      "en": "The singer changed into a long evening dress.",
+      "vi": "Nữ ca sĩ thay một chiếc váy dạ hội dài."
+     },
+     {
+      "en": "I rented an evening dress for the wedding.",
+      "vi": "Tôi thuê một chiếc váy dạ hội để đi đám cưới."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trang phục dạ tiệc (nói chung)",
+    "definition": "Quần áo trang trọng cho cả nam và nữ khi dự sự kiện buổi tối.",
+    "examples": [
+     {
+      "en": "Guests must wear evening dress.",
+      "vi": "Khách mời phải mặc trang phục dạ tiệc."
+     },
+     {
+      "en": "The invitation says evening dress only.",
+      "vi": "Thiệp mời ghi chỉ mặc trang phục dạ tiệc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "evening dresses"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "long evening dress",
+    "vi": "váy dạ hội dài"
+   },
+   {
+    "en": "wear an evening dress",
+    "vi": "mặc váy dạ hội"
+   },
+   {
+    "en": "black evening dress",
+    "vi": "váy dạ hội màu đen"
+   },
+   {
+    "en": "in evening dress",
+    "vi": "trong trang phục dạ tiệc",
+    "example": "Everyone arrived in evening dress."
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “trang phục dạ tiệc” là danh từ không đếm được, không có “a”: wear evening dress.",
+   "Váy dạ hội rất sang có thể gọi là “gown” hoặc “evening gown”."
+  ],
+  "synonyms": [
+   "evening gown",
+   "ball gown",
+   "gown"
+  ],
+  "related": [
+   "dress",
+   "suit",
+   "tuxedo",
+   "party",
+   "formal"
+  ]
+ },
+ "event": {
+  "ipa": {
+   "uk": "/ɪˈvent/",
+   "us": "/ɪˈvent/"
+  },
+  "syllables": "e·vent",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: i-VENT; âm đầu là /ɪ/ nhẹ, không đọc “ê-ven”.",
+   "Đọc rõ cụm /nt/ ở cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự kiện",
+    "definition": "Điều xảy ra, nhất là điều quan trọng hoặc đặc biệt.",
+    "examples": [
+     {
+      "en": "Tet is the biggest event of the year.",
+      "vi": "Tết là sự kiện lớn nhất trong năm."
+     },
+     {
+      "en": "The wedding was a happy event for the family.",
+      "vi": "Đám cưới là sự kiện vui của cả gia đình."
+     },
+     {
+      "en": "Our company organises events for clients.",
+      "vi": "Công ty chúng tôi tổ chức sự kiện cho khách hàng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "môn thi, nội dung thi đấu",
+    "definition": "Một phần thi riêng trong một cuộc thi thể thao.",
+    "examples": [
+     {
+      "en": "She won the 100-metre event.",
+      "vi": "Cô ấy thắng nội dung chạy 100 mét."
+     },
+     {
+      "en": "Swimming has many events at the SEA Games.",
+      "vi": "Bơi lội có nhiều nội dung thi ở SEA Games."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "events"
+   },
+   {
+    "label": "Tính từ",
+    "form": "eventful"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "organise an event",
+    "vi": "tổ chức sự kiện",
+    "example": "We organised an event for 200 people."
+   },
+   {
+    "en": "sporting event",
+    "vi": "sự kiện thể thao"
+   },
+   {
+    "en": "special event",
+    "vi": "sự kiện đặc biệt"
+   },
+   {
+    "en": "major event",
+    "vi": "sự kiện lớn"
+   },
+   {
+    "en": "in the event of",
+    "vi": "trong trường hợp",
+    "example": "In the event of fire, use the stairs."
+   }
+  ],
+  "usage_notes": [
+   "“In the event of + N” là cách nói trang trọng của “if there is”: in the event of rain.",
+   "“Event” chỉ sự kiện có tổ chức hoặc quan trọng; chuyện nhỏ hằng ngày dùng “thing” hay “what happened”."
+  ],
+  "synonyms": [
+   "occasion",
+   "happening",
+   "incident"
+  ],
+  "related": [
+   "festival",
+   "party",
+   "ceremony",
+   "competition"
+  ]
+ },
+ "evergreen": {
+  "ipa": {
+   "uk": "/ˈevəɡriːn/",
+   "us": "/ˈevərɡriːn/"
+  },
+  "syllables": "ev·er·green",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: E-və-green; “green” có /iː/ dài.",
+   "Cụm /ɡr/ đọc liền, không chèn âm “ơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây thường xanh",
+    "definition": "Cây có lá xanh quanh năm, không rụng lá theo mùa.",
+    "examples": [
+     {
+      "en": "Pine trees are evergreens.",
+      "vi": "Cây thông là cây thường xanh."
+     },
+     {
+      "en": "They planted evergreens along the fence.",
+      "vi": "Họ trồng cây thường xanh dọc hàng rào."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thường xanh; luôn được ưa chuộng",
+    "definition": "Có lá xanh quanh năm; nghĩa bóng: không bao giờ lỗi thời.",
+    "examples": [
+     {
+      "en": "Most trees in Vietnam are evergreen.",
+      "vi": "Phần lớn cây ở Việt Nam là cây thường xanh."
+     },
+     {
+      "en": "This song is an evergreen hit.",
+      "vi": "Bài hát này là bản hit không bao giờ cũ."
+     },
+     {
+      "en": "Write evergreen content that stays useful.",
+      "vi": "Hãy viết nội dung không lỗi thời, luôn hữu ích."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "evergreens"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "evergreen tree",
+    "vi": "cây thường xanh"
+   },
+   {
+    "en": "evergreen forest",
+    "vi": "rừng thường xanh",
+    "example": "Cuc Phuong has a large evergreen forest."
+   },
+   {
+    "en": "evergreen content",
+    "vi": "nội dung không lỗi thời"
+   },
+   {
+    "en": "evergreen shrub",
+    "vi": "cây bụi thường xanh"
+   }
+  ],
+  "usage_notes": [
+   "Trái nghĩa với “deciduous” (rụng lá theo mùa).",
+   "Trong marketing, “evergreen” chỉ nội dung hay sản phẩm luôn có giá trị theo thời gian."
+  ],
+  "antonyms": [
+   "deciduous"
+  ],
+  "related": [
+   "pine",
+   "tree",
+   "forest",
+   "leaf"
+  ]
+ },
+ "ewe": {
+  "ipa": {
+   "uk": "/juː/",
+   "us": "/juː/"
+  },
+  "syllables": "ewe",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Đọc giống hệt “you” /juː/, không đọc “ê-uê”.",
+   "Từ đồng âm với “you” và “yew” (cây thủy tùng)."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cừu cái",
+    "definition": "Con cừu giống cái, nhất là cừu đã trưởng thành.",
+    "examples": [
+     {
+      "en": "The ewe had two lambs this spring.",
+      "vi": "Con cừu cái đẻ hai cừu con mùa xuân này."
+     },
+     {
+      "en": "The farmer keeps fifty ewes.",
+      "vi": "Người nông dân nuôi năm mươi con cừu cái."
+     },
+     {
+      "en": "A ewe gives milk to her lamb.",
+      "vi": "Cừu mẹ cho cừu con bú."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ewes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ewe and lamb",
+    "vi": "cừu mẹ và cừu con"
+   },
+   {
+    "en": "ewe's milk",
+    "vi": "sữa cừu",
+    "example": "This cheese is made from ewe's milk."
+   }
+  ],
+  "usage_notes": [
+   "Cừu đực là “ram”, cừu con là “lamb”, nói chung là “sheep”.",
+   "Từ này ít gặp trong giao tiếp, chủ yếu dùng ở nông trại hoặc sách vở."
+  ],
+  "confusables": [
+   {
+    "word": "you",
+    "note": "bạn; đọc giống hệt “ewe”."
+   },
+   {
+    "word": "yew",
+    "note": "cây thủy tùng; cũng đọc /juː/."
+   }
+  ],
+  "related": [
+   "sheep",
+   "ram",
+   "lamb",
+   "wool",
+   "farm"
+  ]
+ },
+ "ex": {
+  "ipa": {
+   "uk": "/eks/",
+   "us": "/eks/"
+  },
+  "syllables": "ex",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /eks/ như tên chữ X trong tiếng Anh.",
+   "Đọc rõ âm cuối /ks/, không đọc thành “ét”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người yêu cũ; vợ/chồng cũ",
+    "definition": "Cách nói thân mật chỉ người từng yêu hoặc từng kết hôn với mình.",
+    "pattern": "my/your/his/her ex",
+    "examples": [
+     {
+      "en": "I saw my ex at the coffee shop.",
+      "vi": "Tôi gặp người yêu cũ ở quán cà phê."
+     },
+     {
+      "en": "She's still friends with her ex.",
+      "vi": "Cô ấy vẫn làm bạn với người yêu cũ."
+     },
+     {
+      "en": "Don't text your ex late at night.",
+      "vi": "Đừng nhắn tin cho người yêu cũ lúc đêm khuya."
+     }
+    ]
+   },
+   {
+    "pos": "prefix",
+    "vi": "cũ, trước đây (ex-)",
+    "definition": "Đứng trước danh từ để chỉ ai đó từng giữ vai trò đó.",
+    "examples": [
+     {
+      "en": "He is an ex-student of this school.",
+      "vi": "Anh ấy là cựu học sinh trường này."
+     },
+     {
+      "en": "My ex-boss now runs a café.",
+      "vi": "Sếp cũ của tôi giờ mở quán cà phê."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "exes",
+    "ipa": "/ˈeksɪz/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "my ex",
+    "vi": "người yêu cũ của tôi"
+   },
+   {
+    "en": "ex-boyfriend",
+    "vi": "bạn trai cũ"
+   },
+   {
+    "en": "ex-girlfriend",
+    "vi": "bạn gái cũ"
+   },
+   {
+    "en": "get back with your ex",
+    "vi": "quay lại với người yêu cũ",
+    "example": "She got back with her ex last month."
+   }
+  ],
+  "usage_notes": [
+   "“Ex” là từ thân mật, dùng khi nói chuyện; văn trang trọng dùng “former partner” hoặc “former husband/wife”.",
+   "Tiền tố “ex-” thường có gạch nối: ex-wife, ex-president."
+  ],
+  "synonyms": [
+   "former partner"
+  ],
+  "related": [
+   "ex-husband",
+   "ex-wife",
+   "boyfriend",
+   "girlfriend",
+   "break up"
+  ]
+ },
+ "ex-husband": {
+  "ipa": {
+   "uk": "/ˌeks ˈhʌzbənd/",
+   "us": "/ˌeks ˈhʌzbənd/"
+  },
+  "syllables": "ex-hus·band",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn vào “HUS”: eks-HUZ-bənd; chữ s trong “husband” đọc /z/.",
+   "Âm /ʌ/ ngắn như “ă”, không đọc “hớt-ben”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chồng cũ",
+    "definition": "Người đàn ông trước đây là chồng của một người, nay đã ly hôn.",
+    "examples": [
+     {
+      "en": "Her ex-husband lives in Hai Phong.",
+      "vi": "Chồng cũ của cô ấy sống ở Hải Phòng."
+     },
+     {
+      "en": "She still talks to her ex-husband about the kids.",
+      "vi": "Cô ấy vẫn nói chuyện với chồng cũ về con cái."
+     },
+     {
+      "en": "My aunt's ex-husband remarried last year.",
+      "vi": "Chồng cũ của dì tôi đã tái hôn năm ngoái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ex-husbands"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "her ex-husband",
+    "vi": "chồng cũ của cô ấy"
+   },
+   {
+    "en": "divorce from her ex-husband",
+    "vi": "ly hôn với chồng cũ"
+   }
+  ],
+  "usage_notes": [
+   "Văn trang trọng có thể dùng “former husband”.",
+   "Nếu chồng đã mất thì không dùng “ex-husband” mà là “late husband”."
+  ],
+  "confusables": [
+   {
+    "word": "late husband",
+    "note": "người chồng đã qua đời, không phải chồng cũ."
+   }
+  ],
+  "synonyms": [
+   "former husband",
+   "ex"
+  ],
+  "related": [
+   "ex-wife",
+   "divorce",
+   "husband",
+   "marriage"
+  ]
+ },
+ "ex-wife": {
+  "ipa": {
+   "uk": "/ˌeks ˈwaɪf/",
+   "us": "/ˌeks ˈwaɪf/"
+  },
+  "syllables": "ex-wife",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn vào “wife”: eks-WAIF; âm /w/ tròn môi.",
+   "Âm cuối /f/ đọc rõ, không bỏ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vợ cũ",
+    "definition": "Người phụ nữ trước đây là vợ của một người, nay đã ly hôn.",
+    "examples": [
+     {
+      "en": "He pays money to his ex-wife every month.",
+      "vi": "Anh ấy trả tiền cho vợ cũ hằng tháng."
+     },
+     {
+      "en": "His ex-wife moved to Australia.",
+      "vi": "Vợ cũ của anh ấy đã chuyển sang Úc."
+     },
+     {
+      "en": "He gets along well with his ex-wife.",
+      "vi": "Anh ấy vẫn hòa thuận với vợ cũ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ex-wives"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "his ex-wife",
+    "vi": "vợ cũ của anh ấy"
+   },
+   {
+    "en": "divorce from his ex-wife",
+    "vi": "ly hôn với vợ cũ"
+   }
+  ],
+  "usage_notes": [
+   "Số nhiều là “ex-wives” (f đổi thành v).",
+   "Nếu vợ đã mất thì nói “late wife”, không nói “ex-wife”."
+  ],
+  "synonyms": [
+   "former wife",
+   "ex"
+  ],
+  "related": [
+   "ex-husband",
+   "divorce",
+   "wife",
+   "marriage"
+  ]
+ },
+ "examination": {
+  "ipa": {
+   "uk": "/ɪɡˌzæmɪˈneɪʃn/",
+   "us": "/ɪɡˌzæmɪˈneɪʃn/"
+  },
+  "syllables": "ex·am·i·na·tion",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn chính âm thứ tư: ig-za-mi-NEI-shən.",
+   "“ex” ở đây đọc /ɪɡz/ chứ không phải /eks/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kỳ thi, bài thi",
+    "definition": "Bài kiểm tra chính thức để đánh giá kiến thức hay kỹ năng; dạng trang trọng của “exam”.",
+    "examples": [
+     {
+      "en": "The university entrance examination is in June.",
+      "vi": "Kỳ thi tuyển sinh đại học diễn ra vào tháng Sáu."
+     },
+     {
+      "en": "He passed the examination with high marks.",
+      "vi": "Anh ấy đã đỗ kỳ thi với điểm cao."
+     },
+     {
+      "en": "Mobile phones are not allowed in the examination room.",
+      "vi": "Không được mang điện thoại vào phòng thi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự kiểm tra, khám (sức khỏe)",
+    "definition": "Việc xem xét kỹ một thứ hay khám cơ thể người bệnh.",
+    "examples": [
+     {
+      "en": "The doctor gave her a full examination.",
+      "vi": "Bác sĩ khám tổng quát cho cô ấy."
+     },
+     {
+      "en": "After careful examination, they found the problem.",
+      "vi": "Sau khi kiểm tra kỹ, họ đã tìm ra vấn đề."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "examinations"
+   },
+   {
+    "label": "Dạng ngắn",
+    "form": "exam"
+   },
+   {
+    "label": "Động từ",
+    "form": "examine"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "pass an examination",
+    "vi": "đỗ kỳ thi"
+   },
+   {
+    "en": "fail an examination",
+    "vi": "trượt kỳ thi"
+   },
+   {
+    "en": "entrance examination",
+    "vi": "kỳ thi tuyển sinh"
+   },
+   {
+    "en": "medical examination",
+    "vi": "khám sức khỏe",
+    "example": "All new staff need a medical examination."
+   },
+   {
+    "en": "on closer examination",
+    "vi": "khi xem xét kỹ hơn"
+   }
+  ],
+  "usage_notes": [
+   "Trong giao tiếp, người bản xứ hay dùng “exam”; “examination” trang trọng hơn.",
+   "Nói “take/sit an exam” (dự thi), không nói “join an exam”."
+  ],
+  "synonyms": [
+   "exam",
+   "test",
+   "check-up",
+   "inspection"
+  ],
+  "related": [
+   "exam",
+   "examine",
+   "test",
+   "result",
+   "candidate"
+  ]
+ },
+ "excellent": {
+  "ipa": {
+   "uk": "/ˈeksələnt/",
+   "us": "/ˈeksələnt/"
+  },
+  "syllables": "ex·cel·lent",
+  "level": "A1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EK-sə-lənt; hai âm sau đọc rất nhẹ.",
+   "“xc” đọc /ks/; đừng đọc “ếch-xê-len”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "xuất sắc, rất tốt",
+    "definition": "Rất tốt, ở mức cao nhất về chất lượng.",
+    "pattern": "excellent at + N/V-ing · in excellent condition",
+    "examples": [
+     {
+      "en": "Your English is excellent!",
+      "vi": "Tiếng Anh của bạn xuất sắc thật!"
+     },
+     {
+      "en": "This pho shop has excellent food.",
+      "vi": "Quán phở này có món ăn rất ngon."
+     },
+     {
+      "en": "She got excellent results in her exams.",
+      "vi": "Cô ấy đạt kết quả xuất sắc trong các kỳ thi."
+     }
+    ]
+   },
+   {
+    "pos": "exclamation",
+    "vi": "tuyệt!, hay quá!",
+    "definition": "Dùng để thể hiện sự hài lòng hoặc đồng ý.",
+    "examples": [
+     {
+      "en": "We can leave at six. – Excellent!",
+      "vi": "Mình đi lúc sáu giờ nhé. – Tuyệt!"
+     },
+     {
+      "en": "Excellent! You finished early.",
+      "vi": "Hay quá! Bạn xong sớm rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Trạng từ",
+    "form": "excellently"
+   },
+   {
+    "label": "Danh từ",
+    "form": "excellence"
+   },
+   {
+    "label": "Động từ",
+    "form": "excel"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "excellent condition",
+    "vi": "tình trạng rất tốt",
+    "example": "The car is in excellent condition."
+   },
+   {
+    "en": "excellent student",
+    "vi": "học sinh xuất sắc"
+   },
+   {
+    "en": "excellent service",
+    "vi": "dịch vụ tuyệt vời"
+   },
+   {
+    "en": "excellent value",
+    "vi": "đáng đồng tiền",
+    "example": "This hotel is excellent value."
+   }
+  ],
+  "usage_notes": [
+   "“Excellent” đã mang nghĩa rất cao, không nói “very excellent”; có thể nói “really excellent” hoặc “absolutely excellent”.",
+   "Trong học bạ Việt Nam, xếp loại “xuất sắc” thường dịch là “excellent”."
+  ],
+  "synonyms": [
+   "outstanding",
+   "great",
+   "superb",
+   "brilliant"
+  ],
+  "antonyms": [
+   "poor",
+   "terrible"
+  ],
+  "related": [
+   "excellence",
+   "excel",
+   "good",
+   "perfect"
+  ]
+ },
+ "exchange-money": {
+  "ipa": {
+   "uk": "/ɪksˈtʃeɪndʒ ˈmʌni/",
+   "us": "/ɪksˈtʃeɪndʒ ˈmʌni/"
+  },
+  "syllables": "ex·change mo·ney",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“exchange” nhấn âm hai: iks-CHEINJ; kết thúc bằng /ndʒ/.",
+   "“money” đọc /ˈmʌni/ với âm /ʌ/ như “ă”, không đọc “mô-ni”."
+  ],
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đổi tiền",
+    "definition": "Đổi tiền của nước này sang tiền của nước khác, ở ngân hàng hoặc quầy đổi ngoại tệ.",
+    "pattern": "exchange money (for + loại tiền) · exchange dollars into dong",
+    "examples": [
+     {
+      "en": "Where can I exchange money near here?",
+      "vi": "Gần đây chỗ nào đổi tiền được ạ?"
+     },
+     {
+      "en": "We exchanged money at the airport.",
+      "vi": "Chúng tôi đổi tiền ở sân bay."
+     },
+     {
+      "en": "Tourists often exchange money at gold shops in Hanoi.",
+      "vi": "Du khách thường đổi tiền ở các tiệm vàng tại Hà Nội."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "exchange rate",
+    "vi": "tỷ giá hối đoái",
+    "example": "What's the exchange rate today?"
+   },
+   {
+    "en": "currency exchange",
+    "vi": "quầy/dịch vụ đổi ngoại tệ"
+   },
+   {
+    "en": "exchange dollars for dong",
+    "vi": "đổi đô la sang tiền đồng",
+    "example": "I exchanged 100 dollars for dong."
+   },
+   {
+    "en": "change money",
+    "vi": "đổi tiền (cách nói thân mật)"
+   }
+  ],
+  "usage_notes": [
+   "Văn nói hay dùng “change money”; “exchange money” nghe trang trọng hơn một chút.",
+   "“Đổi tiền lẻ” (từ tờ lớn sang tờ nhỏ) thường nói “get change” hoặc “break a note”, không dùng “exchange money”."
+  ],
+  "synonyms": [
+   "change money"
+  ],
+  "related": [
+   "exchange rate",
+   "currency",
+   "bank",
+   "cash",
+   "money"
+  ]
+ },
+ "execute": {
+  "ipa": {
+   "uk": "/ˈeksɪkjuːt/",
+   "us": "/ˈeksɪkjuːt/"
+  },
+  "syllables": "ex·e·cute",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EK-si-kyoot; âm cuối /kjuːt/ như “kiut”.",
+   "Đừng nhấn âm giữa thành “ex-E-cute”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thực hiện, tiến hành (kế hoạch)",
+    "definition": "Làm một việc đã được lên kế hoạch hoặc yêu cầu.",
+    "examples": [
+     {
+      "en": "The team executed the plan perfectly.",
+      "vi": "Cả đội đã thực hiện kế hoạch hoàn hảo."
+     },
+     {
+      "en": "We need people who can execute ideas quickly.",
+      "vi": "Chúng tôi cần người biết hiện thực hóa ý tưởng nhanh."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "thực thi, chạy (lệnh, chương trình máy tính)",
+    "definition": "Cho máy tính chạy một lệnh hay chương trình.",
+    "examples": [
+     {
+      "en": "The computer executes the code line by line.",
+      "vi": "Máy tính thực thi mã từng dòng một."
+     },
+     {
+      "en": "Click here to execute the program.",
+      "vi": "Bấm vào đây để chạy chương trình."
+     },
+     {
+      "en": "This command will execute every night.",
+      "vi": "Lệnh này sẽ chạy mỗi đêm."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "xử tử",
+    "definition": "Giết một người như một hình phạt theo pháp luật.",
+    "examples": [
+     {
+      "en": "The king was executed in 1793.",
+      "vi": "Nhà vua bị xử tử năm 1793."
+     },
+     {
+      "en": "Some countries still execute criminals.",
+      "vi": "Một số nước vẫn xử tử tội phạm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "executes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "executed"
+   },
+   {
+    "label": "V-ing",
+    "form": "executing"
+   },
+   {
+    "label": "Danh từ",
+    "form": "execution",
+    "ipa": "/ˌeksɪˈkjuːʃn/"
+   },
+   {
+    "label": "Danh từ (người)",
+    "form": "executive"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "execute a plan",
+    "vi": "thực hiện kế hoạch"
+   },
+   {
+    "en": "execute a command",
+    "vi": "thực thi lệnh",
+    "example": "The script executes a command every hour."
+   },
+   {
+    "en": "execute a program",
+    "vi": "chạy chương trình"
+   },
+   {
+    "en": "well executed",
+    "vi": "được thực hiện tốt",
+    "example": "It was a well executed campaign."
+   }
+  ],
+  "usage_notes": [
+   "Trong lập trình, “execute” và “run” gần như cùng nghĩa; “run” phổ biến hơn trong văn nói.",
+   "Nghĩa “thực hiện” khá trang trọng; giao tiếp hằng ngày thường dùng “carry out” hoặc “do”."
+  ],
+  "synonyms": [
+   "carry out",
+   "perform",
+   "run",
+   "implement"
+  ],
+  "related": [
+   "execution",
+   "executive",
+   "command",
+   "program",
+   "plan"
+  ]
+ },
+ "exfoliate": {
+  "ipa": {
+   "uk": "/eksˈfəʊlieɪt/",
+   "us": "/eksˈfoʊlieɪt/"
+  },
+  "syllables": "ex·fo·li·ate",
+  "level": "C1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: eks-FOU-li-eit.",
+   "Đuôi “-ate” đọc /eɪt/ như “ây-t”, không đọc “át”."
+  ],
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "tẩy tế bào chết",
+    "definition": "Chà nhẹ lên da để loại bỏ lớp da chết bên ngoài.",
+    "pattern": "exfoliate + da/mặt/môi",
+    "examples": [
+     {
+      "en": "I exfoliate my face twice a week.",
+      "vi": "Tôi tẩy tế bào chết cho mặt hai lần một tuần."
+     },
+     {
+      "en": "Don't exfoliate if your skin is sunburned.",
+      "vi": "Đừng tẩy tế bào chết khi da đang cháy nắng."
+     },
+     {
+      "en": "This scrub gently exfoliates dry skin.",
+      "vi": "Loại tẩy da này nhẹ nhàng loại bỏ da khô."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "exfoliates"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "exfoliated"
+   },
+   {
+    "label": "V-ing",
+    "form": "exfoliating"
+   },
+   {
+    "label": "Danh từ",
+    "form": "exfoliation"
+   },
+   {
+    "label": "Danh từ (sản phẩm)",
+    "form": "exfoliator"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "exfoliate your skin",
+    "vi": "tẩy tế bào chết cho da"
+   },
+   {
+    "en": "gently exfoliate",
+    "vi": "tẩy da chết nhẹ nhàng"
+   },
+   {
+    "en": "exfoliating scrub",
+    "vi": "kem tẩy tế bào chết dạng hạt",
+    "example": "She bought a coffee exfoliating scrub."
+   },
+   {
+    "en": "exfoliate your lips",
+    "vi": "tẩy da chết môi"
+   }
+  ],
+  "usage_notes": [
+   "Sản phẩm tẩy da chết gọi là “scrub” hoặc “exfoliator”.",
+   "Từ này chủ yếu dùng trong lĩnh vực làm đẹp, chăm sóc da."
+  ],
+  "synonyms": [
+   "scrub"
+  ],
+  "related": [
+   "scrub",
+   "skincare",
+   "facial",
+   "moisturise",
+   "dead skin"
+  ]
+ },
+ "exhausted": {
+  "ipa": {
+   "uk": "/ɪɡˈzɔːstɪd/",
+   "us": "/ɪɡˈzɑːstɪd/"
+  },
+  "syllables": "ex·haust·ed",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Chữ h câm: đọc ig-ZOS-tid, không đọc “ếch-hốt”.",
+   "Nhấn âm hai; “ex” đọc /ɪɡz/."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "kiệt sức, mệt lả",
+    "definition": "Rất mệt, không còn chút sức lực nào.",
+    "examples": [
+     {
+      "en": "I was exhausted after the long bus trip.",
+      "vi": "Tôi kiệt sức sau chuyến xe buýt dài."
+     },
+     {
+      "en": "The nurses are exhausted after the night shift.",
+      "vi": "Các y tá mệt lả sau ca đêm."
+     },
+     {
+      "en": "She felt exhausted but happy after the marathon.",
+      "vi": "Cô ấy kiệt sức nhưng vui sau cuộc chạy marathon."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "đã cạn kiệt, dùng hết",
+    "definition": "Đã được dùng hết, không còn lại gì.",
+    "examples": [
+     {
+      "en": "Our money was exhausted by the end of the trip.",
+      "vi": "Cuối chuyến đi chúng tôi hết sạch tiền."
+     },
+     {
+      "en": "The old mine is now exhausted.",
+      "vi": "Mỏ cũ giờ đã cạn kiệt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Động từ",
+    "form": "exhaust"
+   },
+   {
+    "label": "Danh từ",
+    "form": "exhaustion"
+   },
+   {
+    "label": "Tính từ",
+    "form": "exhausting"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "completely exhausted",
+    "vi": "hoàn toàn kiệt sức"
+   },
+   {
+    "en": "feel exhausted",
+    "vi": "cảm thấy kiệt sức"
+   },
+   {
+    "en": "physically exhausted",
+    "vi": "kiệt sức về thể chất"
+   },
+   {
+    "en": "mentally exhausted",
+    "vi": "mệt mỏi về tinh thần",
+    "example": "Exam week left me mentally exhausted."
+   }
+  ],
+  "usage_notes": [
+   "“Exhausted” đã có nghĩa là “rất mệt”, không nói “very exhausted”; dùng “completely/totally exhausted”.",
+   "Phân biệt: exhausted (người cảm thấy kiệt sức) và exhausting (việc làm ta kiệt sức)."
+  ],
+  "confusables": [
+   {
+    "word": "exhausting",
+    "note": "gây kiệt sức: an exhausting day."
+   }
+  ],
+  "synonyms": [
+   "worn out",
+   "tired out",
+   "drained"
+  ],
+  "antonyms": [
+   "energetic",
+   "refreshed"
+  ],
+  "related": [
+   "tired",
+   "exhaustion",
+   "fatigue",
+   "sleepy"
+  ]
+ },
+ "expense": {
+  "ipa": {
+   "uk": "/ɪkˈspens/",
+   "us": "/ɪkˈspens/"
+  },
+  "syllables": "ex·pense",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm hai: ik-SPENS; kết thúc bằng /ns/ như “pen-s”.",
+   "Không đọc thành “ex-pen-xơ”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chi phí, khoản chi",
+    "definition": "Số tiền phải trả cho một việc gì đó.",
+    "examples": [
+     {
+      "en": "Rent is our biggest expense.",
+      "vi": "Tiền thuê nhà là khoản chi lớn nhất của chúng tôi."
+     },
+     {
+      "en": "We need to cut our expenses this month.",
+      "vi": "Tháng này chúng ta cần cắt giảm chi tiêu."
+     },
+     {
+      "en": "Keep a list of your daily expenses.",
+      "vi": "Hãy ghi lại các khoản chi tiêu hằng ngày."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "công tác phí, chi phí được hoàn lại",
+    "definition": "Tiền mình tiêu cho công việc và được công ty trả lại (thường dùng số nhiều).",
+    "examples": [
+     {
+      "en": "The company pays my travel expenses.",
+      "vi": "Công ty thanh toán chi phí đi lại cho tôi."
+     },
+     {
+      "en": "Send your expenses to the finance department.",
+      "vi": "Gửi các khoản công tác phí cho phòng tài chính."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "cái giá phải trả",
+    "definition": "Sự thiệt hại về mặt khác để đạt được điều gì.",
+    "pattern": "at the expense of + N",
+    "examples": [
+     {
+      "en": "He worked hard at the expense of his health.",
+      "vi": "Anh ấy làm việc vất vả, đánh đổi bằng sức khỏe."
+     },
+     {
+      "en": "They laughed at my expense.",
+      "vi": "Họ cười cợt trêu tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "expenses"
+   },
+   {
+    "label": "Tính từ",
+    "form": "expensive"
+   },
+   {
+    "label": "Động từ",
+    "form": "spend"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "living expenses",
+    "vi": "chi phí sinh hoạt",
+    "example": "Living expenses in Hanoi are rising."
+   },
+   {
+    "en": "travel expenses",
+    "vi": "chi phí đi lại"
+   },
+   {
+    "en": "at the expense of",
+    "vi": "đánh đổi bằng, gây thiệt cho"
+   },
+   {
+    "en": "cover the expenses",
+    "vi": "trang trải chi phí"
+   },
+   {
+    "en": "spare no expense",
+    "vi": "không tiếc tiền",
+    "example": "They spared no expense on the wedding."
+   }
+  ],
+  "usage_notes": [
+   "“Expense” là danh từ, “expensive” là tính từ (đắt): The trip was an expense / The trip was expensive.",
+   "“At my expense” còn có nghĩa “lấy tôi ra làm trò cười”."
+  ],
+  "confusables": [
+   {
+    "word": "expensive",
+    "note": "đắt (tính từ), không phải danh từ."
+   }
+  ],
+  "synonyms": [
+   "cost",
+   "spending",
+   "expenditure"
+  ],
+  "antonyms": [
+   "income"
+  ],
+  "related": [
+   "cost",
+   "budget",
+   "expensive",
+   "spend",
+   "bill"
+  ]
+ },
+ "experience": {
+  "ipa": {
+   "uk": "/ɪkˈspɪəriəns/",
+   "us": "/ɪkˈspɪriəns/"
+  },
+  "syllables": "ex·pe·ri·ence",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: ik-SPIA-ri-əns; âm /ɪə/ như “ia”.",
+   "Kết thúc bằng /əns/, đọc nhẹ, nhớ âm /s/ cuối."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kinh nghiệm",
+    "definition": "Kiến thức và kỹ năng có được nhờ làm một việc trong thời gian dài (không đếm được).",
+    "pattern": "experience in/of + N · experience (in) + V-ing",
+    "examples": [
+     {
+      "en": "Do you have any experience in sales?",
+      "vi": "Bạn có kinh nghiệm bán hàng không?"
+     },
+     {
+      "en": "She has five years' experience as a teacher.",
+      "vi": "Cô ấy có năm năm kinh nghiệm dạy học."
+     },
+     {
+      "en": "We learn from experience.",
+      "vi": "Chúng ta học hỏi từ kinh nghiệm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "trải nghiệm",
+    "definition": "Một sự việc đã xảy ra với mình và để lại ấn tượng (đếm được).",
+    "examples": [
+     {
+      "en": "Visiting Ha Long Bay was a great experience.",
+      "vi": "Đi thăm vịnh Hạ Long là một trải nghiệm tuyệt vời."
+     },
+     {
+      "en": "He told us about his experiences in Japan.",
+      "vi": "Anh ấy kể cho chúng tôi nghe những trải nghiệm ở Nhật."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "trải qua, cảm nhận",
+    "definition": "Gặp phải hoặc cảm thấy điều gì đó.",
+    "examples": [
+     {
+      "en": "Many students experience stress before exams.",
+      "vi": "Nhiều học sinh bị căng thẳng trước kỳ thi."
+     },
+     {
+      "en": "The city experienced heavy rain last week.",
+      "vi": "Thành phố đã trải qua những trận mưa lớn tuần trước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "experiences"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "experienced"
+   },
+   {
+    "label": "V-ing",
+    "form": "experiencing"
+   },
+   {
+    "label": "Tính từ",
+    "form": "experienced"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "work experience",
+    "vi": "kinh nghiệm làm việc",
+    "example": "Work experience is important for graduates."
+   },
+   {
+    "en": "gain experience",
+    "vi": "tích lũy kinh nghiệm"
+   },
+   {
+    "en": "a great experience",
+    "vi": "một trải nghiệm tuyệt vời"
+   },
+   {
+    "en": "learn from experience",
+    "vi": "rút kinh nghiệm"
+   },
+   {
+    "en": "first-hand experience",
+    "vi": "trải nghiệm trực tiếp"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa “kinh nghiệm” không đếm được: much experience, không nói “many experiences” với nghĩa này.",
+   "Nghĩa “trải nghiệm” đếm được: an experience, two experiences.",
+   "“Có kinh nghiệm” dùng tính từ “experienced”: an experienced driver."
+  ],
+  "synonyms": [
+   "knowledge",
+   "skill",
+   "event",
+   "go through"
+  ],
+  "related": [
+   "experienced",
+   "skill",
+   "practice",
+   "career"
+  ]
+ },
+ "extension": {
+  "ipa": {
+   "uk": "/ɪkˈstenʃn/",
+   "us": "/ɪkˈstenʃn/"
+  },
+  "syllables": "ex·ten·sion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: ik-STEN-shən.",
+   "Đuôi “-sion” ở đây đọc /ʃn/ như “shần”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự gia hạn",
+    "definition": "Việc kéo dài thêm thời hạn của một việc.",
+    "examples": [
+     {
+      "en": "I asked my teacher for an extension.",
+      "vi": "Em xin thầy gia hạn thời gian nộp bài."
+     },
+     {
+      "en": "She got a visa extension for three months.",
+      "vi": "Cô ấy được gia hạn thị thực thêm ba tháng."
+     },
+     {
+      "en": "The library gave me a one-week extension.",
+      "vi": "Thư viện cho tôi gia hạn mượn sách thêm một tuần."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phần mở rộng, phần cơi nới",
+    "definition": "Phần xây thêm vào một tòa nhà hoặc phần nối dài thêm.",
+    "examples": [
+     {
+      "en": "They built an extension at the back of the house.",
+      "vi": "Họ xây thêm một phần phía sau nhà."
+     },
+     {
+      "en": "The new metro extension opens next year.",
+      "vi": "Đoạn metro nối dài sẽ khai trương năm sau."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "số máy lẻ; tiện ích mở rộng",
+    "definition": "Số điện thoại nội bộ trong công ty; hoặc phần mềm cài thêm cho trình duyệt.",
+    "examples": [
+     {
+      "en": "Call me on extension 205.",
+      "vi": "Gọi tôi theo số máy lẻ 205 nhé."
+     },
+     {
+      "en": "Install this browser extension to block ads.",
+      "vi": "Cài tiện ích trình duyệt này để chặn quảng cáo."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "extensions"
+   },
+   {
+    "label": "Động từ",
+    "form": "extend"
+   },
+   {
+    "label": "Tính từ",
+    "form": "extensive"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "ask for an extension",
+    "vi": "xin gia hạn"
+   },
+   {
+    "en": "visa extension",
+    "vi": "gia hạn thị thực"
+   },
+   {
+    "en": "extension cord",
+    "vi": "dây điện nối dài",
+    "example": "We need an extension cord for the fan."
+   },
+   {
+    "en": "browser extension",
+    "vi": "tiện ích trình duyệt"
+   },
+   {
+    "en": "hair extensions",
+    "vi": "tóc nối"
+   }
+  ],
+  "usage_notes": [
+   "Dây nối dài: Anh – Anh hay nói “extension lead”, Anh – Mỹ nói “extension cord”.",
+   "Đuôi file như .jpg, .pdf gọi là “file extension”."
+  ],
+  "synonyms": [
+   "extra time",
+   "addition",
+   "annex"
+  ],
+  "related": [
+   "extend",
+   "deadline",
+   "visa",
+   "renovation"
+  ]
+ },
+ "extinction": {
+  "ipa": {
+   "uk": "/ɪkˈstɪŋkʃn/",
+   "us": "/ɪkˈstɪŋkʃn/"
+  },
+  "syllables": "ex·tinc·tion",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm hai: ik-STINK-shən; cụm /ŋkʃ/ đọc liền.",
+   "Đừng bỏ âm /k/ giữa: “stink” rồi mới đến “shən”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sự tuyệt chủng",
+    "definition": "Tình trạng một loài động vật hay thực vật không còn tồn tại.",
+    "pattern": "the extinction of + loài · face extinction",
+    "examples": [
+     {
+      "en": "Tigers are in danger of extinction.",
+      "vi": "Hổ đang có nguy cơ tuyệt chủng."
+     },
+     {
+      "en": "The extinction of dinosaurs happened long ago.",
+      "vi": "Khủng long tuyệt chủng từ rất lâu rồi."
+     },
+     {
+      "en": "We must save the saola from extinction.",
+      "vi": "Chúng ta phải cứu sao la khỏi nguy cơ tuyệt chủng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Tính từ",
+    "form": "extinct",
+    "ipa": "/ɪkˈstɪŋkt/"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "face extinction",
+    "vi": "đối mặt nguy cơ tuyệt chủng"
+   },
+   {
+    "en": "on the brink of extinction",
+    "vi": "bên bờ tuyệt chủng",
+    "example": "The Javan rhino is on the brink of extinction."
+   },
+   {
+    "en": "save from extinction",
+    "vi": "cứu khỏi tuyệt chủng"
+   },
+   {
+    "en": "mass extinction",
+    "vi": "sự tuyệt chủng hàng loạt"
+   },
+   {
+    "en": "in danger of extinction",
+    "vi": "có nguy cơ tuyệt chủng"
+   }
+  ],
+  "usage_notes": [
+   "Tính từ “extinct” = đã tuyệt chủng; “endangered” = đang có nguy cơ tuyệt chủng.",
+   "Từ này cũng dùng cho ngôn ngữ, phong tục đã mất: the extinction of a language."
+  ],
+  "confusables": [
+   {
+    "word": "endangered",
+    "note": "đang bị đe dọa tuyệt chủng, chưa tuyệt chủng."
+   }
+  ],
+  "synonyms": [
+   "dying out"
+  ],
+  "related": [
+   "extinct",
+   "endangered",
+   "species",
+   "wildlife",
+   "dinosaur"
+  ]
+ },
+ "extra": {
+  "ipa": {
+   "uk": "/ˈekstrə/",
+   "us": "/ˈekstrə/"
+  },
+  "syllables": "ex·tra",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EKS-trə; cụm /kstr/ đọc liền, không chèn “ơ”.",
+   "Âm cuối /ə/ nhẹ, không đọc “ếch-xờ-tra”."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thêm, phụ",
+    "definition": "Nhiều hơn mức thông thường hoặc cần thiết.",
+    "examples": [
+     {
+      "en": "Can I have an extra egg in my noodles?",
+      "vi": "Cho tôi thêm một quả trứng vào mì nhé?"
+     },
+     {
+      "en": "Bring an extra shirt in case it rains.",
+      "vi": "Mang thêm áo phòng khi trời mưa."
+     },
+     {
+      "en": "Breakfast costs extra at this hotel.",
+      "vi": "Ở khách sạn này ăn sáng phải trả thêm tiền."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "thêm; đặc biệt, hơn bình thường",
+    "definition": "Thêm vào giá; hoặc ở mức cao hơn thường lệ.",
+    "examples": [
+     {
+      "en": "You have to pay extra for a sea view.",
+      "vi": "Muốn phòng nhìn ra biển thì phải trả thêm."
+     },
+     {
+      "en": "Be extra careful on wet roads.",
+      "vi": "Hãy đặc biệt cẩn thận trên đường trơn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "diễn viên quần chúng",
+    "definition": "Người đóng vai phụ không lời trong đám đông ở phim.",
+    "examples": [
+     {
+      "en": "He worked as an extra in a Korean film.",
+      "vi": "Anh ấy từng làm diễn viên quần chúng trong một phim Hàn."
+     },
+     {
+      "en": "They need fifty extras for the market scene.",
+      "vi": "Họ cần năm mươi diễn viên quần chúng cho cảnh chợ."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "khoản thêm, thứ phụ thêm",
+    "definition": "Thứ thêm vào mà thường phải trả thêm tiền.",
+    "examples": [
+     {
+      "en": "Air conditioning is an extra in this room.",
+      "vi": "Điều hòa ở phòng này tính phí riêng."
+     },
+     {
+      "en": "The price includes no extras.",
+      "vi": "Giá này không bao gồm dịch vụ phụ thêm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "extras"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "extra time",
+    "vi": "thời gian bù giờ, thêm giờ",
+    "example": "The match went to extra time."
+   },
+   {
+    "en": "extra charge",
+    "vi": "phụ phí"
+   },
+   {
+    "en": "extra money",
+    "vi": "tiền thêm, thu nhập thêm"
+   },
+   {
+    "en": "extra class",
+    "vi": "lớp học thêm",
+    "example": "Many students go to extra classes after school."
+   },
+   {
+    "en": "pay extra",
+    "vi": "trả thêm"
+   }
+  ],
+  "usage_notes": [
+   "“Học thêm” kiểu Việt Nam thường nói “extra classes” hoặc “private tutoring”.",
+   "“Extra” đứng trước danh từ (an extra bed) hoặc sau động từ “pay/cost” như trạng từ (cost extra)."
+  ],
+  "synonyms": [
+   "additional",
+   "more",
+   "spare"
+  ],
+  "related": [
+   "bonus",
+   "additional",
+   "spare",
+   "overtime"
+  ]
+ },
+ "extrovert": {
+  "ipa": {
+   "uk": "/ˈekstrəvɜːt/",
+   "us": "/ˈekstrəvɜːrt/"
+  },
+  "syllables": "ex·tro·vert",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: EKS-trə-vơt; âm cuối /vɜːt/ kéo dài như “vơ-t”.",
+   "Giọng Mỹ có /r/ trước /t/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người hướng ngoại",
+    "definition": "Người thích giao tiếp, sôi nổi và thấy vui khi ở cạnh nhiều người.",
+    "examples": [
+     {
+      "en": "My sister is a real extrovert.",
+      "vi": "Chị tôi là người rất hướng ngoại."
+     },
+     {
+      "en": "Extroverts often enjoy working in teams.",
+      "vi": "Người hướng ngoại thường thích làm việc nhóm."
+     },
+     {
+      "en": "He's an extrovert who loves parties.",
+      "vi": "Anh ấy là người hướng ngoại, rất thích tiệc tùng."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "hướng ngoại",
+    "definition": "Có tính cách cởi mở, thích giao tiếp.",
+    "examples": [
+     {
+      "en": "She has an extrovert personality.",
+      "vi": "Cô ấy có tính cách hướng ngoại."
+     },
+     {
+      "en": "Sales jobs suit extrovert people.",
+      "vi": "Công việc bán hàng hợp với người hướng ngoại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "extroverts"
+   },
+   {
+    "label": "Tính từ",
+    "form": "extroverted"
+   },
+   {
+    "label": "Biến thể chính tả",
+    "form": "extravert"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "a real extrovert",
+    "vi": "người cực kỳ hướng ngoại"
+   },
+   {
+    "en": "extrovert personality",
+    "vi": "tính cách hướng ngoại"
+   },
+   {
+    "en": "introvert or extrovert",
+    "vi": "hướng nội hay hướng ngoại",
+    "example": "Are you an introvert or an extrovert?"
+   }
+  ],
+  "usage_notes": [
+   "Tính từ hay dùng hơn là “extroverted”: She is very extroverted.",
+   "Cách viết “extravert” ít gặp, chủ yếu trong tâm lý học."
+  ],
+  "antonyms": [
+   "introvert"
+  ],
+  "related": [
+   "introvert",
+   "outgoing",
+   "sociable",
+   "personality",
+   "shy"
+  ]
+ },
+ "eye-cream": {
+  "ipa": {
+   "uk": "/ˈaɪ kriːm/",
+   "us": "/ˈaɪ kriːm/"
+  },
+  "syllables": "eye cream",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn vào “eye”: AI kreem; “eye” đọc /aɪ/ như “ai”.",
+   "Cụm /kr/ trong “cream” đọc liền, /iː/ kéo dài."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kem dưỡng mắt",
+    "definition": "Loại kem bôi quanh mắt để dưỡng ẩm, giảm quầng thâm hoặc nếp nhăn.",
+    "examples": [
+     {
+      "en": "She puts on eye cream every night.",
+      "vi": "Tối nào cô ấy cũng thoa kem dưỡng mắt."
+     },
+     {
+      "en": "This eye cream helps reduce dark circles.",
+      "vi": "Kem dưỡng mắt này giúp giảm quầng thâm."
+     },
+     {
+      "en": "Apply eye cream gently with your ring finger.",
+      "vi": "Thoa kem dưỡng mắt nhẹ nhàng bằng ngón áp út."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "eye creams"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "apply eye cream",
+    "vi": "thoa kem dưỡng mắt"
+   },
+   {
+    "en": "anti-ageing eye cream",
+    "vi": "kem mắt chống lão hóa"
+   },
+   {
+    "en": "eye cream for dark circles",
+    "vi": "kem mắt trị quầng thâm"
+   }
+  ],
+  "usage_notes": [
+   "Động từ hay dùng là “apply” hoặc “put on”: apply eye cream.",
+   "Ngoài “eye cream” còn có “eye serum” (tinh chất mắt) và “eye gel”."
+  ],
+  "related": [
+   "moisturiser",
+   "skincare",
+   "dark circles",
+   "wrinkle",
+   "serum"
+  ]
+ },
+ "eyeball": {
+  "ipa": {
+   "uk": "/ˈaɪbɔːl/",
+   "us": "/ˈaɪbɔːl/"
+  },
+  "syllables": "eye·ball",
+  "level": "B2",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: AI-bawl; âm /ɔː/ tròn môi, kéo dài.",
+   "Âm /l/ cuối là “l tối”, lưỡi cong lên, gần giống “bôl”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhãn cầu",
+    "definition": "Phần hình cầu của con mắt, nằm trong hốc mắt.",
+    "examples": [
+     {
+      "en": "The doctor checked my eyeball with a small light.",
+      "vi": "Bác sĩ soi nhãn cầu tôi bằng đèn nhỏ."
+     },
+     {
+      "en": "The human eyeball is about 24 millimetres wide.",
+      "vi": "Nhãn cầu người rộng khoảng 24 mi-li-mét."
+     },
+     {
+      "en": "A tiny dust hit my eyeball.",
+      "vi": "Một hạt bụi nhỏ bay vào nhãn cầu tôi."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "nhìn chằm chằm; ước lượng bằng mắt",
+    "definition": "Nhìn ai rất lâu, hoặc đo ước chừng chỉ bằng mắt (thân mật).",
+    "examples": [
+     {
+      "en": "The two players eyeballed each other.",
+      "vi": "Hai cầu thủ nhìn chằm chằm vào nhau."
+     },
+     {
+      "en": "Just eyeball the amount of salt.",
+      "vi": "Cứ ước lượng lượng muối bằng mắt thôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "eyeballs"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "eyeballed"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "up to your eyeballs in",
+    "vi": "ngập đầu trong (việc, nợ)",
+    "example": "I'm up to my eyeballs in work."
+   },
+   {
+    "en": "eyeball to eyeball",
+    "vi": "mặt đối mặt (căng thẳng)"
+   }
+  ],
+  "usage_notes": [
+   "Nghĩa động từ là cách nói thân mật.",
+   "“Up to my eyeballs in…” là cách nói phổ biến để than bận hoặc nợ nhiều."
+  ],
+  "related": [
+   "eye",
+   "pupil",
+   "eyelid",
+   "eyelashes",
+   "vision"
+  ]
+ },
+ "eyelashes": {
+  "ipa": {
+   "uk": "/ˈaɪlæʃɪz/",
+   "us": "/ˈaɪlæʃɪz/"
+  },
+  "syllables": "eye·lash·es",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Nhấn âm đầu: AI-la-shiz; đuôi “-es” đọc /ɪz/ thành một âm tiết riêng.",
+   "“lash” có âm /æ/ mở miệng rộng và kết thúc bằng /ʃ/."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lông mi",
+    "definition": "Những sợi lông nhỏ mọc ở mép mí mắt.",
+    "examples": [
+     {
+      "en": "The baby has long eyelashes.",
+      "vi": "Em bé có hàng lông mi dài."
+     },
+     {
+      "en": "She curls her eyelashes before going out.",
+      "vi": "Cô ấy uốn mi trước khi ra ngoài."
+     },
+     {
+      "en": "An eyelash fell into my eye.",
+      "vi": "Một sợi lông mi rơi vào mắt tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "eyelash"
+   },
+   {
+    "label": "Dạng ngắn",
+    "form": "lashes"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "long eyelashes",
+    "vi": "lông mi dài"
+   },
+   {
+    "en": "false eyelashes",
+    "vi": "mi giả"
+   },
+   {
+    "en": "curl your eyelashes",
+    "vi": "uốn mi",
+    "example": "She uses a tool to curl her eyelashes."
+   },
+   {
+    "en": "eyelash extensions",
+    "vi": "nối mi"
+   }
+  ],
+  "usage_notes": [
+   "Số ít là “eyelash”; khi nói cả hàng mi dùng số nhiều “eyelashes”.",
+   "Trong làm đẹp, người ta hay nói ngắn là “lashes”: lash extensions."
+  ],
+  "confusables": [
+   {
+    "word": "eyebrows",
+    "note": "lông mày, không phải lông mi."
+   }
+  ],
+  "related": [
+   "eyebrow",
+   "eyelid",
+   "mascara",
+   "false eyelashes",
+   "eye"
+  ]
+ },
+ "evaluate": {
+  "ipa": {
+   "uk": "/ɪˈvæljueɪt/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "đánh giá",
+    "examples": [
+     {
+      "en": "We evaluate each design.",
+      "vi": "Chúng tôi đánh giá từng mẫu."
+     },
+     {
+      "en": "How do you evaluate progress?",
+      "vi": "Bạn đánh giá tiến độ thế nào?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "evaluates"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "evaluated"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "evaluated"
+   },
+   {
+    "label": "V-ing",
+    "form": "evaluating"
+   }
+  ],
+  "related": [
+   "assess",
+   "measure"
+  ]
  }
 }

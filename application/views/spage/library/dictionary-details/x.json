@@ -167,5 +167,32 @@
    "hospital",
    "radiology"
   ]
+ },
+ "x-axis": {
+  "ipa": {
+   "uk": "/ˈeks ˌæksɪs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trục hoành (trục x)",
+    "examples": [
+     {
+      "en": "Label the x-axis.",
+      "vi": "Ghi tên trục hoành."
+     },
+     {
+      "en": "Time is on the x-axis.",
+      "vi": "Thời gian được biểu diễn trên trục hoành."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "diagram",
+   "graph",
+   "Venn diagram",
+   "y-axis"
+  ]
  }
 }

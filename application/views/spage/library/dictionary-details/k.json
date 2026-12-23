@@ -6288,5 +6288,783 @@
    "cage",
    "pet"
   ]
+ },
+ "katuk": {
+  "ipa": {
+   "uk": "/ˈkætʊk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rau ngót",
+    "examples": [
+     {
+      "en": "Mum grows katuk.",
+      "vi": "Mẹ trồng rau ngót."
+     },
+     {
+      "en": "Add katuk to the soup.",
+      "vi": "Cho rau ngót vào canh."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "vegetable",
+   "leaf"
+  ]
+ },
+ "kayak": {
+  "ipa": {
+   "uk": "/ˈkaɪæk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thuyền kayak",
+    "examples": [
+     {
+      "en": "We shared a kayak.",
+      "vi": "Chúng tôi đi chung một chiếc thuyền kayak."
+     },
+     {
+      "en": "The kayak tipped over.",
+      "vi": "Chiếc thuyền kayak bị lật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kayaks"
+   }
+  ],
+  "related": [
+   "river",
+   "paddle"
+  ]
+ },
+ "keep": {
+  "ipa": {
+   "uk": "/kiːp/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "giữ",
+    "examples": [
+     {
+      "en": "Keep the receipt.",
+      "vi": "Hãy giữ hóa đơn."
+     },
+     {
+      "en": "Can you keep a secret?",
+      "vi": "Bạn có thể giữ bí mật không?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tiếp tục làm gì",
+    "pattern": "keep + V-ing",
+    "examples": [
+     {
+      "en": "Keep trying!",
+      "vi": "Cứ tiếp tục cố gắng nhé!"
+     },
+     {
+      "en": "Why do you keep laughing?",
+      "vi": "Sao bạn cứ cười mãi thế?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "keeps"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "kept"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "kept"
+   },
+   {
+    "label": "V-ing",
+    "form": "keeping"
+   }
+  ],
+  "usage_notes": [
+   "Keep doing something diễn tả việc tiếp tục làm gì. Keep something safe là giữ một thứ được an toàn."
+  ],
+  "related": [
+   "have"
+  ]
+ },
+ "keep-a-diary": {
+  "ipa": {
+   "uk": "/ˌkiːp ə ˈdaɪəri/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "viết nhật ký",
+    "examples": [
+     {
+      "en": "I keep a diary in English.",
+      "vi": "Tôi viết nhật ký bằng tiếng Anh."
+     },
+     {
+      "en": "Why do you keep a diary?",
+      "vi": "Sao bạn lại viết nhật ký?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "keeps a diary"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "kept a diary"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "kept a diary"
+   },
+   {
+    "label": "V-ing",
+    "form": "keeping a diary"
+   }
+  ],
+  "related": [
+   "have",
+   "keep"
+  ]
+ },
+ "keep-a-pet": {
+  "ipa": {
+   "uk": "/ˌkiːp ə ˈpet/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nuôi thú cưng",
+    "examples": [
+     {
+      "en": "Can we keep a pet here?",
+      "vi": "Ở đây được nuôi thú cưng không?"
+     },
+     {
+      "en": "I'd love to keep a pet.",
+      "vi": "Tôi rất muốn nuôi thú cưng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "keeps a pet"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "kept a pet"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "kept a pet"
+   },
+   {
+    "label": "V-ing",
+    "form": "keeping a pet"
+   }
+  ],
+  "related": [
+   "have",
+   "keep"
+  ]
+ },
+ "keep-fit": {
+  "ipa": {
+   "uk": "/ˌkiːp ˈfɪt/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "giữ dáng, giữ sức khỏe",
+    "examples": [
+     {
+      "en": "I swim to keep fit.",
+      "vi": "Tôi bơi để giữ dáng."
+     },
+     {
+      "en": "How do you keep fit?",
+      "vi": "Bạn làm gì để giữ sức khỏe?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "keeps fit"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "kept fit"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "kept fit"
+   },
+   {
+    "label": "V-ing",
+    "form": "keeping fit"
+   }
+  ],
+  "related": [
+   "exercise",
+   "fitness",
+   "jogging",
+   "running",
+   "sport"
+  ]
+ },
+ "keep-off-the-grass": {
+  "ipa": {
+   "uk": "/ˌkiːp ɒf ðə ˈɡrɑːs/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "không giẫm lên cỏ",
+    "examples": [
+     {
+      "en": "Please keep off the grass.",
+      "vi": "Xin đừng giẫm lên cỏ."
+     },
+     {
+      "en": "The sign says “Keep off the grass”",
+      "vi": "Biển ghi “Không giẫm lên cỏ”"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "keeps off the grass"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "kept off the grass"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "kept off the grass"
+   },
+   {
+    "label": "V-ing",
+    "form": "keeping off the grass"
+   }
+  ],
+  "usage_notes": [
+   "Lời nhắc thường thấy trên biển ở công viên, yêu cầu người đi đường tránh bước lên cỏ."
+  ]
+ },
+ "kenyan": {
+  "ipa": {
+   "uk": "/ˈkenjən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người Kenya",
+    "examples": [
+     {
+      "en": "The winner is a Kenyan.",
+      "vi": "Người thắng cuộc là người Kenya."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thuộc Kenya",
+    "examples": [
+     {
+      "en": "She's a Kenyan runner.",
+      "vi": "Cô ấy là vận động viên chạy người Kenya."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Kenyans"
+   }
+  ],
+  "related": [
+   "nationality",
+   "country"
+  ]
+ },
+ "kerning": {
+  "ipa": {
+   "uk": "/ˈkɜːnɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khoảng cách giữa các ký tự",
+    "examples": [
+     {
+      "en": "Adjust the kerning between A and V.",
+      "vi": "Chỉnh khoảng cách giữa chữ A và V."
+     },
+     {
+      "en": "Poor kerning makes titles hard to read.",
+      "vi": "Khoảng cách chữ không đều khiến tiêu đề khó đọc."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Kerning điều chỉnh khoảng cách của một cặp ký tự cụ thể. Tracking áp dụng cho cả một dãy chữ."
+  ],
+  "related": [
+   "font",
+   "typography",
+   "line height",
+   "sans serif",
+   "serif"
+  ]
+ },
+ "khaki": {
+  "ipa": {
+   "uk": "/ˈkɑːki/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu kaki",
+    "examples": [
+     {
+      "en": "I chose khaki trousers.",
+      "vi": "Tôi chọn quần màu kaki."
+     },
+     {
+      "en": "His uniform is khaki.",
+      "vi": "Đồng phục của anh ấy có màu kaki."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "shade",
+   "ivory",
+   "light pink",
+   "lime green",
+   "magenta"
+  ]
+ },
+ "khmer": {
+  "ipa": {
+   "uk": "/kmeə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiếng Khmer",
+    "examples": [
+     {
+      "en": "Grandma speaks Khmer.",
+      "vi": "Bà nói tiếng Khmer."
+     },
+     {
+      "en": "I'm learning Khmer.",
+      "vi": "Tôi đang học tiếng Khmer."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "language",
+   "speak",
+   "Latin",
+   "Malay",
+   "mother tongue",
+   "Persian"
+  ]
+ },
+ "kidnapping": {
+  "ipa": {
+   "uk": "/ˈkɪdnæpɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vụ bắt cóc",
+    "examples": [
+     {
+      "en": "Police are investigating a kidnapping.",
+      "vi": "Cảnh sát đang điều tra một vụ bắt cóc."
+     },
+     {
+      "en": "He witnessed the kidnapping.",
+      "vi": "Anh ấy chứng kiến vụ bắt cóc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kidnappings"
+   }
+  ],
+  "related": [
+   "crime",
+   "police",
+   "murder",
+   "murderer",
+   "robber",
+   "robbery"
+  ]
+ },
+ "kidney-bean": {
+  "ipa": {
+   "uk": "/ˈkɪdni biːn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đậu tây",
+    "examples": [
+     {
+      "en": "A kidney bean looks like a kidney.",
+      "vi": "Hạt đậu tây trông giống quả thận."
+     },
+     {
+      "en": "Try this kidney bean salad.",
+      "vi": "Ăn thử món salad đậu tây này đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kidney beans"
+   }
+  ],
+  "related": [
+   "bean",
+   "vegetable"
+  ]
+ },
+ "kilo": {
+  "ipa": {
+   "uk": "/ˈkiːləʊ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ký, ki-lô",
+    "examples": [
+     {
+      "en": "A kilo of rice, please.",
+      "vi": "Cho tôi một ký gạo."
+     },
+     {
+      "en": "It weighs half a kilo.",
+      "vi": "Nó nặng nửa ký."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kilos"
+   }
+  ],
+  "related": [
+   "weight",
+   "gram"
+  ]
+ },
+ "kindergarten-teacher": {
+  "ipa": {
+   "uk": "/ˈkɪndəɡɑːtn ˌtiːtʃə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giáo viên mầm non",
+    "examples": [
+     {
+      "en": "My aunt is a kindergarten teacher.",
+      "vi": "Dì tôi là giáo viên mầm non."
+     },
+     {
+      "en": "Our kindergarten teacher sang to us.",
+      "vi": "Cô giáo mầm non hát cho chúng tôi nghe."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kindergarten teachers"
+   }
+  ],
+  "related": [
+   "teacher",
+   "school"
+  ]
+ },
+ "king-cobra": {
+  "ipa": {
+   "uk": "/ˌkɪŋ ˈkəʊbrə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rắn hổ mang chúa",
+    "examples": [
+     {
+      "en": "We spotted a king cobra.",
+      "vi": "Chúng tôi thấy một con rắn hổ mang chúa."
+     },
+     {
+      "en": "The king cobra raised its head.",
+      "vi": "Con rắn hổ mang chúa ngóc đầu lên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "king cobras"
+   }
+  ],
+  "related": [
+   "reptile",
+   "animal"
+  ]
+ },
+ "kit": {
+  "ipa": {
+   "uk": "/kɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bộ đồ nghề",
+    "examples": [
+     {
+      "en": "Bring your tool kit.",
+      "vi": "Mang theo bộ đồ nghề nhé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "bộ quần áo thi đấu",
+    "examples": [
+     {
+      "en": "Our team has a new kit.",
+      "vi": "Đội tôi có bộ quần áo thi đấu mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "kits"
+   }
+  ]
+ },
+ "kitchen-scissors": {
+  "ipa": {
+   "uk": "/ˌkɪtʃɪn ˈsɪzəz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kéo làm bếp",
+    "examples": [
+     {
+      "en": "Use kitchen scissors to cut herbs.",
+      "vi": "Dùng kéo làm bếp để cắt rau thơm."
+     },
+     {
+      "en": "Where are the kitchen scissors?",
+      "vi": "Kéo làm bếp đâu rồi?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Dùng a pair of kitchen scissors để nói về một chiếc kéo."
+  ],
+  "related": [
+   "kitchen",
+   "cooking"
+  ]
+ },
+ "knead": {
+  "ipa": {
+   "uk": "/niːd/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nhào (bột)",
+    "examples": [
+     {
+      "en": "Knead the dough gently.",
+      "vi": "Nhào bột nhẹ tay."
+     },
+     {
+      "en": "How long should I knead it?",
+      "vi": "Tôi nên nhào trong bao lâu?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "kneads"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "kneaded"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "kneaded"
+   },
+   {
+    "label": "V-ing",
+    "form": "kneading"
+   }
+  ],
+  "related": [
+   "cook",
+   "recipe"
+  ],
+  "pronunciation_tips": [
+   "Chữ k đứng đầu không phát âm. Knead và need có cùng cách đọc."
+  ]
+ },
+ "knuckle": {
+  "ipa": {
+   "uk": "/ˈnʌkl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khớp ngón tay",
+    "examples": [
+     {
+      "en": "I scraped my knuckle.",
+      "vi": "Tôi bị trầy khớp ngón tay."
+     },
+     {
+      "en": "His knuckle is swollen.",
+      "vi": "Khớp ngón tay anh ấy bị sưng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "knuckles"
+   }
+  ],
+  "related": [
+   "bone",
+   "muscle"
+  ],
+  "pronunciation_tips": [
+   "Chữ k đầu từ không phát âm."
+  ]
+ },
+ "kol": {
+  "ipa": {
+   "uk": "/ˌkeɪ əʊ ˈel/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "người có sức ảnh hưởng (KOL)",
+    "examples": [
+     {
+      "en": "The brand hired a KOL.",
+      "vi": "Nhãn hàng thuê một người có sức ảnh hưởng."
+     },
+     {
+      "en": "She's a beauty KOL.",
+      "vi": "Cô ấy là KOL trong lĩnh vực làm đẹp."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "KOLs"
+   }
+  ],
+  "related": [
+   "video",
+   "channel"
+  ]
+ },
+ "komodo-dragon": {
+  "ipa": {
+   "uk": "/kəˌməʊdəʊ ˈdræɡən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rồng Komodo",
+    "examples": [
+     {
+      "en": "We filmed a Komodo dragon.",
+      "vi": "Chúng tôi quay phim một con rồng Komodo."
+     },
+     {
+      "en": "The Komodo dragon flicked its tongue.",
+      "vi": "Con rồng Komodo thè lưỡi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Komodo dragons"
+   }
+  ],
+  "related": [
+   "reptile",
+   "animal"
+  ]
  }
 }

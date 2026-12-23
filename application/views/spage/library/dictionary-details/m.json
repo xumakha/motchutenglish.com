@@ -30174,20 +30174,17 @@
   "collocations": [
    {
     "en": "a pair of medical gloves",
-    "vi": "một đôi găng tay y tế"
+    "vi": "một đôi găng tay y tế",
+    "example": "She took a pair of medical gloves from the box."
    },
    {
-    "en": "put on gloves",
-    "vi": "đeo găng tay",
-    "example": "Put on gloves before you touch the wound."
+    "en": "put on medical gloves",
+    "vi": "đeo găng tay y tế",
+    "example": "Put on medical gloves before you touch the wound."
    },
    {
-    "en": "disposable gloves",
-    "vi": "găng tay dùng một lần"
-   },
-   {
-    "en": "latex gloves",
-    "vi": "găng tay cao su latex"
+    "en": "a box of medical gloves",
+    "vi": "một hộp găng tay y tế"
    }
   ],
   "usage_notes": [
@@ -30195,10 +30192,11 @@
    "Trong bệnh viện người ta hay nói ngắn là “gloves” hoặc “disposable gloves”."
   ],
   "related": [
+   "gloves",
+   "disposable gloves",
    "face mask",
    "hand sanitiser",
-   "scrubs",
-   "nurse"
+   "scrubs"
   ]
  },
  "medical-history": {
@@ -30384,6 +30382,3266 @@
    "x-ray",
    "test results",
    "diagnosis"
+  ]
+ },
+ "macau": {
+  "ipa": {
+   "uk": "/məˈkaʊ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Ma Cao",
+    "examples": [
+     {
+      "en": "We visited Macau.",
+      "vi": "Chúng tôi đến thăm Ma Cao."
+     },
+     {
+      "en": "The ferry leaves for Macau.",
+      "vi": "Phà khởi hành đi Ma Cao."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Macao l? m?t c?ch vi?t kh?c c?a ??a danh n?y."
+  ]
+ },
+ "macaw": {
+  "ipa": {
+   "uk": "/məˈkɔː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vẹt đuôi dài (macaw)",
+    "examples": [
+     {
+      "en": "The macaw cracked a nut.",
+      "vi": "Con vẹt đuôi dài cắn vỡ hạt."
+     },
+     {
+      "en": "I drew a blue macaw.",
+      "vi": "Tôi vẽ một con vẹt đuôi dài màu xanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "macaws"
+   }
+  ],
+  "related": [
+   "bird",
+   "wing",
+   "lovebird",
+   "myna",
+   "starling"
+  ]
+ },
+ "magenta": {
+  "ipa": {
+   "uk": "/məˈdʒentə/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu đỏ tía, hồng sẫm",
+    "examples": [
+     {
+      "en": "The printer needs magenta ink.",
+      "vi": "Máy in cần mực đỏ tía."
+     },
+     {
+      "en": "Her nails are magenta.",
+      "vi": "Móng tay cô ấy màu hồng sẫm."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "shade",
+   "ivory",
+   "khaki",
+   "light pink",
+   "lime green"
+  ]
+ },
+ "magical": {
+  "ipa": {
+   "uk": "/ˈmædʒɪkl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "kỳ diệu, có phép thuật",
+    "examples": [
+     {
+      "en": "The night felt magical.",
+      "vi": "Đêm ấy thật kỳ diệu."
+     },
+     {
+      "en": "He found a magical ring.",
+      "vi": "Cậu tìm thấy chiếc nhẫn có phép thuật."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "A magical evening th??ng ch? m?t bu?i t?i tuy?t ??p, c?n magical powers ch? ph?p thu?t."
+  ]
+ },
+ "magnetic": {
+  "ipa": {
+   "uk": "/mæɡˈnetɪk/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "có từ tính",
+    "examples": [
+     {
+      "en": "Is this metal magnetic?",
+      "vi": "Kim loại này có từ tính không?"
+     },
+     {
+      "en": "We measured the magnetic field.",
+      "vi": "Chúng tôi đo từ trường."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trong magnetic field, t?nh t? n?y c? ngh?a l? thu?c v? t? tr??ng."
+  ]
+ },
+ "maid": {
+  "ipa": {
+   "uk": "/meɪd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhân viên dọn phòng",
+    "examples": [
+     {
+      "en": "The maid changed the sheets.",
+      "vi": "Nhân viên dọn phòng thay ga giường."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người giúp việc",
+    "examples": [
+     {
+      "en": "They hired a maid.",
+      "vi": "Họ thuê người giúp việc."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "maids"
+   }
+  ],
+  "related": [
+   "work",
+   "staff"
+  ]
+ },
+ "mail": {
+  "ipa": {
+   "uk": "/meɪl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thư từ",
+    "examples": [
+     {
+      "en": "Has the mail arrived?",
+      "vi": "Thư đến chưa?"
+     },
+     {
+      "en": "I'll check the mail.",
+      "vi": "Tôi sẽ kiểm tra thư."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "letter",
+   "post",
+   "mailbox",
+   "mailman"
+  ]
+ },
+ "mailbox": {
+  "ipa": {
+   "uk": "/ˈmeɪlbɒks/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hộp thư (Mỹ)",
+    "examples": [
+     {
+      "en": "Check your mailbox.",
+      "vi": "Kiểm tra hộp thư đi."
+     },
+     {
+      "en": "The mailbox is empty.",
+      "vi": "Hộp thư trống không."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mailboxes"
+   }
+  ],
+  "related": [
+   "letter",
+   "post",
+   "mail",
+   "mailman"
+  ]
+ },
+ "mailman": {
+  "ipa": {
+   "uk": "/ˈmeɪlmæn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người đưa thư (Mỹ)",
+    "examples": [
+     {
+      "en": "The mailman rang twice.",
+      "vi": "Người đưa thư bấm chuông hai lần."
+     },
+     {
+      "en": "I waved to the mailman.",
+      "vi": "Tôi vẫy tay chào người đưa thư."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mailmen"
+   }
+  ],
+  "related": [
+   "letter",
+   "post",
+   "mail",
+   "mailbox"
+  ]
+ },
+ "make": {
+  "ipa": {
+   "uk": "/meɪk/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "làm, tạo ra",
+    "examples": [
+     {
+      "en": "Let's make soup.",
+      "vi": "Mình nấu súp nhé."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "khiến ai làm gì",
+    "examples": [
+     {
+      "en": "You make me laugh.",
+      "vi": "Bạn làm tôi cười."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "makes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "made"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "made"
+   },
+   {
+    "label": "V-ing",
+    "form": "making"
+   }
+  ],
+  "usage_notes": [
+   "Khi make mang nghĩa khiến ai làm gì, dùng make + người + động từ nguyên mẫu không có to."
+  ]
+ },
+ "make-up": {
+  "ipa": {
+   "uk": "/ˈmeɪk ʌp/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồ trang điểm",
+    "examples": [
+     {
+      "en": "She rarely wears make-up.",
+      "vi": "Cô ít trang điểm."
+     },
+     {
+      "en": "I packed my make-up.",
+      "vi": "Tôi đã xếp đồ trang điểm vào túi."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Make-up là danh từ. Cụm động từ make up được viết rời."
+  ],
+  "related": [
+   "cosmetics",
+   "beauty",
+   "make-up artist",
+   "micellar water",
+   "primer"
+  ]
+ },
+ "make-up-artist": {
+  "ipa": {
+   "uk": "/ˈmeɪk ʌp ˌɑːtɪst/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chuyên viên trang điểm",
+    "examples": [
+     {
+      "en": "We hired a make-up artist.",
+      "vi": "Chúng tôi thuê một chuyên viên trang điểm."
+     },
+     {
+      "en": "The make-up artist arrived early.",
+      "vi": "Chuyên viên trang điểm đến sớm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "make-up artists"
+   }
+  ],
+  "related": [
+   "cosmetics",
+   "beauty",
+   "make-up",
+   "micellar water",
+   "primer"
+  ]
+ },
+ "malabar-spinach": {
+  "ipa": {
+   "uk": "/ˌmæləbɑː ˈspɪnɪtʃ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "rau mồng tơi",
+    "examples": [
+     {
+      "en": "Dad grows malabar spinach.",
+      "vi": "Bố trồng rau mồng tơi."
+     },
+     {
+      "en": "I like malabar spinach soup.",
+      "vi": "Tôi thích canh rau mồng tơi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "vegetable",
+   "leaf"
+  ]
+ },
+ "malaria": {
+  "ipa": {
+   "uk": "/məˈleəriə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bệnh sốt rét",
+    "examples": [
+     {
+      "en": "She recovered from malaria.",
+      "vi": "Cô đã khỏi bệnh sốt rét."
+     },
+     {
+      "en": "They study malaria.",
+      "vi": "Họ nghiên cứu bệnh sốt rét."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "T?n b?nh n?y th??ng d?ng kh?ng c? m?o t?, nh? have malaria ho?c recover from malaria."
+  ]
+ },
+ "malay": {
+  "ipa": {
+   "uk": "/məˈleɪ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiếng Mã Lai",
+    "examples": [
+     {
+      "en": "I speak some Malay.",
+      "vi": "Tôi nói được chút tiếng Mã Lai."
+     },
+     {
+      "en": "The menu is in Malay.",
+      "vi": "Thực đơn viết bằng tiếng Mã Lai."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "language",
+   "speak",
+   "Khmer",
+   "Latin",
+   "mother tongue",
+   "Persian"
+  ]
+ },
+ "mandarin": {
+  "ipa": {
+   "uk": "/ˈmændərɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quả quýt",
+    "examples": [
+     {
+      "en": "I peeled a mandarin.",
+      "vi": "Tôi bóc một quả quýt."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tiếng Quan Thoại",
+    "examples": [
+     {
+      "en": "He speaks Mandarin.",
+      "vi": "Anh nói tiếng Quan Thoại."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Viết hoa Mandarin khi nói đến ngôn ngữ. Tên loại quả thường viết thường là mandarin."
+  ]
+ },
+ "mango-tree": {
+  "ipa": {
+   "uk": "/ˈmæŋɡəʊ triː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây xoài",
+    "examples": [
+     {
+      "en": "We planted a mango tree.",
+      "vi": "Chúng tôi trồng một cây xoài."
+     },
+     {
+      "en": "Sit under the mango tree.",
+      "vi": "Ngồi dưới cây xoài đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mango trees"
+   }
+  ],
+  "related": [
+   "fruit",
+   "ripe"
+  ]
+ },
+ "mangrove": {
+  "ipa": {
+   "uk": "/ˈmæŋɡrəʊv/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "c?y ng?p m?n, r?ng ng?p m?n (mangrove forest)",
+    "examples": [
+     {
+      "en": "We explored a mangrove forest.",
+      "vi": "Chúng tôi khám phá rừng ngập mặn."
+     },
+     {
+      "en": "A crab hid among the mangrove roots.",
+      "vi": "M?t con cua n?p gi?a r? c?y ng?p m?n."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mangroves"
+   }
+  ],
+  "usage_notes": [
+   "Mangrove là cây sống ở vùng nước lợ ven biển. Mangrove forest là rừng ngập mặn."
+  ],
+  "related": [
+   "forest",
+   "water"
+  ]
+ },
+ "manufacturer": {
+  "ipa": {
+   "uk": "/ˌmænjuˈfæktʃərə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà sản xuất",
+    "examples": [
+     {
+      "en": "Contact the manufacturer.",
+      "vi": "Liên hệ với nhà sản xuất."
+     },
+     {
+      "en": "Who's the manufacturer?",
+      "vi": "Ai là nhà sản xuất?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "manufacturers"
+   }
+  ],
+  "related": [
+   "supplier",
+   "product"
+  ]
+ },
+ "manure": {
+  "ipa": {
+   "uk": "/məˈnjʊə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phân chuồng",
+    "examples": [
+     {
+      "en": "They spread manure on the field.",
+      "vi": "Họ rải phân chuồng trên ruộng."
+     },
+     {
+      "en": "We use cow manure.",
+      "vi": "Chúng tôi dùng phân bò."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "garden",
+   "plant"
+  ]
+ },
+ "marketing-manager": {
+  "ipa": {
+   "uk": "/ˈmɑːkɪtɪŋ ˌmænɪdʒə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trưởng phòng marketing",
+    "examples": [
+     {
+      "en": "Meet our marketing manager.",
+      "vi": "Xin giới thiệu trưởng phòng marketing của chúng tôi."
+     },
+     {
+      "en": "The marketing manager approved it.",
+      "vi": "Trưởng phòng marketing đã duyệt."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "marketing managers"
+   }
+  ],
+  "related": [
+   "marketing",
+   "customer",
+   "marketing plan",
+   "persona",
+   "sales promotion",
+   "target audience"
+  ]
+ },
+ "marketing-plan": {
+  "ipa": {
+   "uk": "/ˈmɑːkɪtɪŋ plæn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kế hoạch marketing",
+    "examples": [
+     {
+      "en": "We need a marketing plan.",
+      "vi": "Chúng ta cần một kế hoạch marketing."
+     },
+     {
+      "en": "Revise your marketing plan.",
+      "vi": "Hãy sửa lại kế hoạch marketing của bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "marketing plans"
+   }
+  ],
+  "related": [
+   "marketing",
+   "customer",
+   "marketing manager",
+   "persona",
+   "sales promotion",
+   "target audience"
+  ]
+ },
+ "maroon": {
+  "ipa": {
+   "uk": "/məˈruːn/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu nâu đỏ",
+    "examples": [
+     {
+      "en": "The sofa is maroon.",
+      "vi": "Ghế sofa có màu nâu đỏ."
+     },
+     {
+      "en": "He wore a maroon tie.",
+      "vi": "Anh đeo cà vạt màu nâu đỏ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "shade",
+   "ivory",
+   "khaki",
+   "light pink",
+   "lime green"
+  ]
+ },
+ "marsh": {
+  "ipa": {
+   "uk": "/mɑːʃ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đầm lầy",
+    "examples": [
+     {
+      "en": "Frogs live in the marsh.",
+      "vi": "Ếch sống trong đầm lầy."
+     },
+     {
+      "en": "We crossed a marsh.",
+      "vi": "Chúng tôi băng qua một đầm lầy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "marshes"
+   }
+  ],
+  "related": [
+   "land",
+   "water",
+   "forest"
+  ]
+ },
+ "mash": {
+  "ipa": {
+   "uk": "/mæʃ/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "nghiền",
+    "examples": [
+     {
+      "en": "Mash the potatoes.",
+      "vi": "Nghiền khoai tây đi."
+     },
+     {
+      "en": "Use a fork to mash it.",
+      "vi": "Dùng nĩa để nghiền nó."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "mashes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "mashed"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "mashed"
+   },
+   {
+    "label": "V-ing",
+    "form": "mashing"
+   }
+  ],
+  "related": [
+   "cook",
+   "recipe"
+  ]
+ },
+ "mason": {
+  "ipa": {
+   "uk": "/ˈmeɪsn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thợ nề",
+    "examples": [
+     {
+      "en": "The mason laid bricks.",
+      "vi": "Bác thợ nề xây gạch."
+     },
+     {
+      "en": "We hired a mason.",
+      "vi": "Chúng tôi thuê một thợ nề."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "masons"
+   }
+  ],
+  "related": [
+   "building",
+   "construction"
+  ]
+ },
+ "mass": {
+  "ipa": {
+   "uk": "/mæs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khối lượng",
+    "examples": [
+     {
+      "en": "Measure its mass.",
+      "vi": "Hãy đo khối lượng của nó."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đám đông, số lượng lớn",
+    "examples": [
+     {
+      "en": "A mass of people gathered.",
+      "vi": "Một đám đông tụ tập."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "masses"
+   }
+  ],
+  "related": [
+   "weight",
+   "gram"
+  ]
+ },
+ "master": {
+  "ipa": {
+   "uk": "/ˈmɑːstə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bậc thầy",
+    "examples": [
+     {
+      "en": "She's a master of chess.",
+      "vi": "Cô là bậc thầy cờ vua."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "thạc sĩ",
+    "examples": [
+     {
+      "en": "He holds a master's degree.",
+      "vi": "Anh có bằng thạc sĩ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "masters"
+   }
+  ],
+  "usage_notes": [
+   "Bằng thạc sĩ là a master’s degree. Chú ý dấu nháy trước s."
+  ],
+  "related": [
+   "degree",
+   "graduate"
+  ]
+ },
+ "masterpiece": {
+  "ipa": {
+   "uk": "/ˈmɑːstəpiːs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kiệt tác",
+    "examples": [
+     {
+      "en": "This novel is a masterpiece.",
+      "vi": "Tiểu thuyết này là một kiệt tác."
+     },
+     {
+      "en": "It's her latest masterpiece.",
+      "vi": "Đây là kiệt tác mới nhất của bà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "masterpieces"
+   }
+  ],
+  "related": [
+   "art",
+   "artist",
+   "lacquer painting",
+   "oil painting"
+  ]
+ },
+ "mat": {
+  "ipa": {
+   "uk": "/mæt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tấm thảm nhỏ, tấm lót",
+    "examples": [
+     {
+      "en": "Wipe your feet on the mat.",
+      "vi": "Chùi chân lên thảm đi."
+     },
+     {
+      "en": "Roll up the yoga mat.",
+      "vi": "Cuộn thảm tập yoga lại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mats"
+   }
+  ]
+ },
+ "matcha": {
+  "ipa": {
+   "uk": "/ˈmætʃə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trà xanh matcha",
+    "examples": [
+     {
+      "en": "Whisk the matcha.",
+      "vi": "Đánh đều bột matcha."
+     },
+     {
+      "en": "I ordered a matcha latte.",
+      "vi": "Tôi gọi một ly latte matcha."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "drink",
+   "cup"
+  ]
+ },
+ "math": {
+  "ipa": {
+   "uk": "/mæθ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "môn toán (cách gọi Anh-Mỹ)",
+    "examples": [
+     {
+      "en": "I'm good at math.",
+      "vi": "Tôi giỏi toán."
+     },
+     {
+      "en": "We have math today.",
+      "vi": "Hôm nay chúng tôi có tiết toán."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Math là cách gọi ngắn thường dùng ở Mỹ. Ở Anh thường dùng maths."
+  ],
+  "related": [
+   "number",
+   "maths",
+   "mathematics",
+   "mental maths",
+   "minus sign",
+   "plus sign"
+  ]
+ },
+ "mathematics": {
+  "ipa": {
+   "uk": "/ˌmæθəˈmætɪks/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "toán học",
+    "examples": [
+     {
+      "en": "He studies mathematics.",
+      "vi": "Anh học toán học."
+     },
+     {
+      "en": "Mathematics is fun.",
+      "vi": "Học toán rất vui."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Mathematics có đuôi s nhưng dùng động từ số ít khi chỉ môn học."
+  ],
+  "related": [
+   "number",
+   "maths",
+   "math",
+   "mental maths",
+   "minus sign",
+   "plus sign"
+  ]
+ },
+ "matter": {
+  "ipa": {
+   "uk": "/ˈmætə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vật chất",
+    "examples": [
+     {
+      "en": "Air is matter.",
+      "vi": "Không khí là vật chất."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "quan trọng, có ý nghĩa",
+    "examples": [
+     {
+      "en": "It doesn't matter.",
+      "vi": "Không sao đâu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "matters"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "mattered"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "mattered"
+   },
+   {
+    "label": "V-ing",
+    "form": "mattering"
+   }
+  ],
+  "related": [
+   "atom",
+   "science"
+  ]
+ },
+ "mature": {
+  "ipa": {
+   "uk": "/məˈtʃʊə/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "chín chắn, trưởng thành",
+    "examples": [
+     {
+      "en": "She's very mature for her age.",
+      "vi": "Cô ấy rất chín chắn so với tuổi."
+     },
+     {
+      "en": "Trees take years to mature.",
+      "vi": "Cây cần nhiều năm để trưởng thành."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Mature ?i v?i for one?s age khi n?i ai ?? ch?n ch?n h?n so v?i tu?i."
+  ]
+ },
+ "maximum": {
+  "ipa": {
+   "uk": "/ˈmæksɪməm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giá trị lớn nhất",
+    "examples": [
+     {
+      "en": "Find the maximum.",
+      "vi": "Tìm giá trị lớn nhất."
+     },
+     {
+      "en": "The maximum is ten.",
+      "vi": "Giá trị lớn nhất là mười."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "maxima"
+   }
+  ],
+  "related": [
+   "value",
+   "statistics",
+   "minimum",
+   "mode",
+   "range"
+  ]
+ },
+ "measurement": {
+  "ipa": {
+   "uk": "/ˈmeʒəmənt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phép đo, số đo",
+    "examples": [
+     {
+      "en": "Take another measurement.",
+      "vi": "Đo lại một lần nữa."
+     },
+     {
+      "en": "Check this measurement.",
+      "vi": "Kiểm tra số đo này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "measurements"
+   }
+  ],
+  "related": [
+   "weight",
+   "gram",
+   "experiment",
+   "science",
+   "measure"
+  ]
+ },
+ "mechanical-engineering": {
+  "ipa": {
+   "uk": "/mɪˌkænɪkl ˌendʒɪˈnɪərɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngành kỹ thuật cơ khí",
+    "examples": [
+     {
+      "en": "I study mechanical engineering.",
+      "vi": "Tôi học ngành kỹ thuật cơ khí."
+     },
+     {
+      "en": "She teaches mechanical engineering.",
+      "vi": "Cô dạy kỹ thuật cơ khí."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "machine",
+   "engineering"
+  ]
+ },
+ "mechanics": {
+  "ipa": {
+   "uk": "/mɪˈkænɪks/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cơ học",
+    "examples": [
+     {
+      "en": "We study mechanics.",
+      "vi": "Chúng tôi học cơ học."
+     },
+     {
+      "en": "Mechanics explains motion.",
+      "vi": "Cơ học giải thích chuyển động."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Khi chỉ ngành cơ học, mechanics đi với động từ số ít."
+  ],
+  "related": [
+   "machine",
+   "engineering"
+  ]
+ },
+ "medical": {
+  "ipa": {
+   "uk": "/ˈmedɪkl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "thuộc về y tế",
+    "examples": [
+     {
+      "en": "She needs medical care.",
+      "vi": "Cô cần được chăm sóc y tế."
+     },
+     {
+      "en": "Bring your medical records.",
+      "vi": "Mang theo hồ sơ bệnh án."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "hospital",
+   "patient"
+  ]
+ },
+ "meditation": {
+  "ipa": {
+   "uk": "/ˌmedɪˈteɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thiền, sự thiền định",
+    "examples": [
+     {
+      "en": "I practise meditation daily.",
+      "vi": "Tôi tập thiền hằng ngày."
+     },
+     {
+      "en": "Meditation helps me relax.",
+      "vi": "Thiền giúp tôi thư giãn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "rest",
+   "relax"
+  ]
+ },
+ "medium": {
+  "ipa": {
+   "uk": "/ˈmiːdiəm/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "cỡ vừa",
+    "examples": [
+     {
+      "en": "Do you have a medium size?",
+      "vi": "Có cỡ vừa không?"
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "chín vừa",
+    "examples": [
+     {
+      "en": "I'd like my steak medium.",
+      "vi": "Cho tôi bít tết chín vừa."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "V?i c? qu?n ?o, c? th? n?i a size medium ho?c a medium. Khi g?i b?t t?t, medium ch? ?? ch?n v?a."
+  ]
+ },
+ "medium-build": {
+  "ipa": {
+   "uk": "/ˌmiːdiəm ˈbɪld/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "dáng người trung bình",
+    "examples": [
+     {
+      "en": "He's of medium build.",
+      "vi": "Anh ấy có dáng người trung bình."
+     },
+     {
+      "en": "The witness described a woman of medium build.",
+      "vi": "Nhân chứng mô tả một phụ nữ có dáng người trung bình."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "body",
+   "height"
+  ]
+ },
+ "membership": {
+  "ipa": {
+   "uk": "/ˈmembəʃɪp/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tư cách hội viên, thẻ thành viên",
+    "examples": [
+     {
+      "en": "My membership expires soon.",
+      "vi": "Thẻ thành viên của tôi sắp hết hạn."
+     },
+     {
+      "en": "How much is membership?",
+      "vi": "Phí hội viên là bao nhiêu?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "member",
+   "club"
+  ]
+ },
+ "meme": {
+  "ipa": {
+   "uk": "/miːm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "meme, ảnh chế",
+    "examples": [
+     {
+      "en": "She shared a funny meme.",
+      "vi": "Cô chia sẻ một ảnh chế hài hước."
+     },
+     {
+      "en": "This meme went viral.",
+      "vi": "Ảnh chế này lan truyền rất nhanh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "memes"
+   }
+  ],
+  "related": [
+   "message",
+   "chat"
+  ]
+ },
+ "memo": {
+  "ipa": {
+   "uk": "/ˈmeməʊ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thông báo nội bộ, bản ghi nhớ",
+    "examples": [
+     {
+      "en": "Read the memo.",
+      "vi": "Đọc thông báo nội bộ đi."
+     },
+     {
+      "en": "I sent a memo to staff.",
+      "vi": "Tôi gửi thông báo nội bộ cho nhân viên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "memos"
+   }
+  ],
+  "related": [
+   "meeting",
+   "report"
+  ]
+ },
+ "memorise": {
+  "ipa": {
+   "uk": "/ˈmeməraɪz/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "học thuộc",
+    "examples": [
+     {
+      "en": "Memorise these lines.",
+      "vi": "Học thuộc mấy dòng này nhé."
+     },
+     {
+      "en": "I can't memorise every date.",
+      "vi": "Tôi không thể học thuộc mọi ngày tháng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "memorises"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "memorised"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "memorised"
+   },
+   {
+    "label": "V-ing",
+    "form": "memorising"
+   }
+  ],
+  "usage_notes": [
+   "Cách viết phổ biến ở Mỹ là memorize."
+  ],
+  "related": [
+   "learn",
+   "study"
+  ]
+ },
+ "mental-maths": {
+  "ipa": {
+   "uk": "/ˌmentl ˈmæθs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tính nhẩm",
+    "examples": [
+     {
+      "en": "Try some mental maths.",
+      "vi": "Thử tính nhẩm xem."
+     },
+     {
+      "en": "She's good at mental maths.",
+      "vi": "Cô ấy giỏi tính nhẩm."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "number",
+   "maths",
+   "math",
+   "mathematics",
+   "minus sign",
+   "plus sign"
+  ]
+ },
+ "meow": {
+  "ipa": {
+   "uk": "/miˈaʊ/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "kêu meo meo",
+    "examples": [
+     {
+      "en": "Cats meow for attention.",
+      "vi": "Mèo kêu meo meo để gây chú ý."
+     },
+     {
+      "en": "Did you hear it meow?",
+      "vi": "Bạn nghe nó kêu meo meo không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "meows"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "meowed"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "meowed"
+   },
+   {
+    "label": "V-ing",
+    "form": "meowing"
+   }
+  ],
+  "related": [
+   "animal",
+   "sound"
+  ]
+ },
+ "merchant": {
+  "ipa": {
+   "uk": "/ˈmɜːtʃənt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thương nhân",
+    "examples": [
+     {
+      "en": "A merchant sold us silk.",
+      "vi": "Một thương nhân bán lụa cho chúng tôi."
+     },
+     {
+      "en": "He was a tea merchant.",
+      "vi": "Ông buôn trà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "merchants"
+   }
+  ],
+  "related": [
+   "trade",
+   "work"
+  ]
+ },
+ "meteorite": {
+  "ipa": {
+   "uk": "/ˈmiːtiəraɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thiên thạch",
+    "examples": [
+     {
+      "en": "A meteorite fell here.",
+      "vi": "Một thiên thạch rơi ở đây."
+     },
+     {
+      "en": "We saw a meteorite fragment.",
+      "vi": "Chúng tôi thấy một mảnh thiên thạch."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "meteorites"
+   }
+  ],
+  "related": [
+   "star",
+   "space",
+   "light year",
+   "nebula",
+   "outer space",
+   "Pluto"
+  ]
+ },
+ "method": {
+  "ipa": {
+   "uk": "/ˈmeθəd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phương pháp",
+    "examples": [
+     {
+      "en": "Try another method.",
+      "vi": "Thử phương pháp khác đi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "phương thức trong lập trình",
+    "examples": [
+     {
+      "en": "Call this method twice.",
+      "vi": "Gọi phương thức này hai lần."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "methods"
+   }
+  ],
+  "related": [
+   "code",
+   "programmer",
+   "JavaScript",
+   "null",
+   "object",
+   "operator"
+  ]
+ },
+ "micellar-water": {
+  "ipa": {
+   "uk": "/maɪˈselə ˌwɔːtə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "n??c t?y trang micellar",
+    "examples": [
+     {
+      "en": "I use micellar water.",
+      "vi": "Tôi dùng nước tẩy trang."
+     },
+     {
+      "en": "Soak a pad in micellar water.",
+      "vi": "Thấm nước tẩy trang vào bông."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "cosmetics",
+   "beauty",
+   "make-up",
+   "make-up artist",
+   "primer",
+   "skin"
+  ]
+ },
+ "midday": {
+  "ipa": {
+   "uk": "/ˌmɪdˈdeɪ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giữa trưa",
+    "examples": [
+     {
+      "en": "We met at midday.",
+      "vi": "Chúng tôi gặp nhau lúc giữa trưa."
+     },
+     {
+      "en": "Finish by midday.",
+      "vi": "Hãy làm xong trước buổi trưa."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "time",
+   "today"
+  ]
+ },
+ "middle-east": {
+  "ipa": {
+   "uk": "/ˌmɪdl ˈiːst/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Trung Đông",
+    "examples": [
+     {
+      "en": "He works in the Middle East.",
+      "vi": "Anh làm việc ở Trung Đông."
+     },
+     {
+      "en": "We travelled across the Middle East.",
+      "vi": "Chúng tôi đi khắp Trung Đông."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "T?n khu v?c n?y ?i v?i the, ch?ng h?n in the Middle East."
+  ]
+ },
+ "middle-school": {
+  "ipa": {
+   "uk": "/ˈmɪdl skuːl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trường trung học cơ sở",
+    "examples": [
+     {
+      "en": "I start middle school tomorrow.",
+      "vi": "Mai tôi bắt đầu học cấp hai."
+     },
+     {
+      "en": "We met in middle school.",
+      "vi": "Chúng tôi quen nhau hồi cấp hai."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "middle schools"
+   }
+  ],
+  "related": [
+   "teacher",
+   "school",
+   "friend"
+  ]
+ },
+ "midterm": {
+  "ipa": {
+   "uk": "/ˌmɪdˈtɜːm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kỳ thi giữa kỳ",
+    "examples": [
+     {
+      "en": "I passed my midterm.",
+      "vi": "Tôi đã qua kỳ thi giữa kỳ."
+     },
+     {
+      "en": "Our midterm is on Friday.",
+      "vi": "Kỳ thi giữa kỳ của chúng tôi vào thứ Sáu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "midterms"
+   }
+  ],
+  "related": [
+   "exam",
+   "student",
+   "SAT",
+   "semester",
+   "take an exam",
+   "TOEFL"
+  ]
+ },
+ "mile": {
+  "ipa": {
+   "uk": "/maɪl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dặm (≈ 1,6 km)",
+    "examples": [
+     {
+      "en": "Walk another mile.",
+      "vi": "Đi thêm một dặm nữa."
+     },
+     {
+      "en": "It's half a mile away.",
+      "vi": "Nơi đó cách đây nửa dặm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "miles"
+   }
+  ],
+  "usage_notes": [
+   "Một dặm đường bộ tương đương khoảng 1,609 km."
+  ],
+  "related": [
+   "distance"
+  ]
+ },
+ "milk-tea": {
+  "ipa": {
+   "uk": "/ˈmɪlk tiː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trà sữa",
+    "examples": [
+     {
+      "en": "I ordered milk tea.",
+      "vi": "Tôi gọi trà sữa."
+     },
+     {
+      "en": "This milk tea is sweet.",
+      "vi": "Ly trà sữa này ngọt."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "drink",
+   "cup"
+  ]
+ },
+ "millennium": {
+  "ipa": {
+   "uk": "/mɪˈleniəm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thiên niên kỷ",
+    "examples": [
+     {
+      "en": "A millennium lasts a thousand years.",
+      "vi": "Một thiên niên kỷ kéo dài một nghìn năm."
+     },
+     {
+      "en": "We welcomed the new millennium.",
+      "vi": "Chúng tôi chào đón thiên niên kỷ mới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "millennia"
+   }
+  ],
+  "usage_notes": [
+   "Một thiên niên kỷ gồm 1.000 năm."
+  ],
+  "related": [
+   "century",
+   "year"
+  ]
+ },
+ "milling-machine": {
+  "ipa": {
+   "uk": "/ˈmɪlɪŋ məˌʃiːn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy phay",
+    "examples": [
+     {
+      "en": "The milling machine stopped.",
+      "vi": "Máy phay dừng lại."
+     },
+     {
+      "en": "He operates a milling machine.",
+      "vi": "Anh vận hành máy phay."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "milling machines"
+   }
+  ],
+  "related": [
+   "machine",
+   "engineering"
+  ]
+ },
+ "minibus": {
+  "ipa": {
+   "uk": "/ˈmɪnibʌs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe buýt nhỏ",
+    "examples": [
+     {
+      "en": "We hired a minibus.",
+      "vi": "Chúng tôi thuê xe khách nhỏ."
+     },
+     {
+      "en": "The minibus seats twelve.",
+      "vi": "Chiếc xe buýt nhỏ có mười hai chỗ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "minibuses"
+   }
+  ],
+  "related": [
+   "transport",
+   "station"
+  ]
+ },
+ "minimum": {
+  "ipa": {
+   "uk": "/ˈmɪnɪməm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giá trị nhỏ nhất",
+    "examples": [
+     {
+      "en": "What's the minimum?",
+      "vi": "Giá trị nhỏ nhất là bao nhiêu?"
+     },
+     {
+      "en": "Find the minimum.",
+      "vi": "Tìm giá trị nhỏ nhất."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "minima"
+   }
+  ],
+  "related": [
+   "value",
+   "statistics",
+   "maximum",
+   "mode",
+   "range"
+  ]
+ },
+ "miniskirt": {
+  "ipa": {
+   "uk": "/ˈmɪniskɜːt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "váy ngắn",
+    "examples": [
+     {
+      "en": "She wore a denim miniskirt.",
+      "vi": "Cô mặc chân váy bò ngắn."
+     },
+     {
+      "en": "This miniskirt has pockets.",
+      "vi": "Chiếc váy ngắn này có túi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "miniskirts"
+   }
+  ],
+  "related": [
+   "fashion",
+   "clothes",
+   "outfit",
+   "patterned",
+   "short-sleeved",
+   "sleeveless"
+  ]
+ },
+ "mint-green": {
+  "ipa": {
+   "uk": "/ˌmɪnt ˈɡriːn/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu xanh bạc hà",
+    "examples": [
+     {
+      "en": "We chose mint green tiles.",
+      "vi": "Chúng tôi chọn gạch màu xanh bạc hà."
+     },
+     {
+      "en": "The room is mint green.",
+      "vi": "Căn phòng có màu xanh bạc hà."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "shade",
+   "ivory",
+   "khaki",
+   "light pink",
+   "lime green"
+  ]
+ },
+ "minus-sign": {
+  "ipa": {
+   "uk": "/ˈmaɪnəs saɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dấu trừ",
+    "examples": [
+     {
+      "en": "Add a minus sign.",
+      "vi": "Thêm một dấu trừ."
+     },
+     {
+      "en": "You missed the minus sign.",
+      "vi": "Bạn bỏ sót dấu trừ rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "minus signs"
+   }
+  ],
+  "related": [
+   "number",
+   "maths",
+   "math",
+   "mathematics",
+   "mental maths",
+   "plus sign"
+  ]
+ },
+ "minutes": {
+  "ipa": {
+   "uk": "/ˈmɪnɪts/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "biên bản cuộc họp",
+    "examples": [
+     {
+      "en": "Who took the minutes?",
+      "vi": "Ai ghi biên bản cuộc họp vậy?"
+     },
+     {
+      "en": "Please send the minutes.",
+      "vi": "Vui lòng gửi biên bản cuộc họp."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Take the minutes là ghi biên bản. Minutes trong ngữ cảnh này dùng ở dạng số nhiều."
+  ],
+  "related": [
+   "meeting",
+   "report"
+  ]
+ },
+ "mistletoe": {
+  "ipa": {
+   "uk": "/ˈmɪsltəʊ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây tầm gửi",
+    "examples": [
+     {
+      "en": "They hung mistletoe.",
+      "vi": "Họ treo cành tầm gửi."
+     },
+     {
+      "en": "We kissed under the mistletoe.",
+      "vi": "Chúng tôi hôn nhau dưới cành tầm gửi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "plant",
+   "flower"
+  ]
+ },
+ "misty": {
+  "ipa": {
+   "uk": "/ˈmɪsti/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "có sương mù",
+    "examples": [
+     {
+      "en": "It's misty outside.",
+      "vi": "Ngoài trời có sương mù."
+     },
+     {
+      "en": "We woke to a misty morning.",
+      "vi": "Chúng tôi thức dậy trong một sáng mờ sương."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "rain",
+   "weather",
+   "light rain",
+   "overcast",
+   "rainfall",
+   "rainstorm"
+  ]
+ },
+ "mittens": {
+  "ipa": {
+   "uk": "/ˈmɪtnz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bao tay",
+    "examples": [
+     {
+      "en": "Wear your mittens.",
+      "vi": "Đeo bao tay vào đi."
+     },
+     {
+      "en": "She knitted wool mittens.",
+      "vi": "Bà đan bao tay len."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số ít",
+    "form": "mitten"
+   }
+  ],
+  "related": [
+   "warm",
+   "clothing"
+  ]
+ },
+ "mixed-nuts": {
+  "ipa": {
+   "uk": "/ˌmɪkst ˈnʌts/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hỗn hợp các loại hạt; nhân thập cẩm",
+    "examples": [
+     {
+      "en": "I bought some mixed nuts.",
+      "vi": "Tôi mua một ít hạt hỗn hợp."
+     },
+     {
+      "en": "This mooncake contains mixed nuts.",
+      "vi": "Bánh trung thu này có nhân thập cẩm."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trên nhãn đồ ăn, mixed nuts thường chỉ nhiều loại hạt trộn chung. Với bánh Trung thu, có thể dùng mixed nuts mooncake."
+  ],
+  "related": [
+   "nut",
+   "seed"
+  ]
+ },
+ "mobile-phone": {
+  "ipa": {
+   "uk": "/ˌməʊbaɪl ˈfəʊn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "điện thoại di động",
+    "examples": [
+     {
+      "en": "Turn off your mobile phone.",
+      "vi": "Tắt điện thoại di động đi."
+     },
+     {
+      "en": "I lost my mobile phone.",
+      "vi": "Tôi làm mất điện thoại di động."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mobile phones"
+   }
+  ],
+  "related": [
+   "phone",
+   "device",
+   "smartphone",
+   "voice assistant",
+   "wifi",
+   "screen"
+  ]
+ },
+ "mocha": {
+  "ipa": {
+   "uk": "/ˈmɒkə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cà phê mocha",
+    "examples": [
+     {
+      "en": "One iced mocha, please.",
+      "vi": "Cho tôi một ly mocha đá."
+     },
+     {
+      "en": "This mocha needs more chocolate.",
+      "vi": "Ly mocha này cần thêm sô cô la."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mochas"
+   }
+  ],
+  "related": [
+   "drink",
+   "cup"
+  ]
+ },
+ "modal": {
+  "ipa": {
+   "uk": "/ˈməʊdl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "h?p tho?i b?t bu?c t??ng t?c",
+    "examples": [
+     {
+      "en": "Open the modal.",
+      "vi": "Mở hộp thoại modal."
+     },
+     {
+      "en": "Click here to close the modal.",
+      "vi": "Bấm vào đây để đóng hộp thoại modal."
+     }
+    ],
+    "definition": "H?p tho?i ch?n thao t?c v?i ph?n c?n l?i c?a giao di?n cho ??n khi ng??i d?ng x? l? ho?c ??ng n?."
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "modals"
+   }
+  ],
+  "usage_notes": [
+   "Trong giao diện, modal thường yêu cầu người dùng đóng hoặc xử lý hộp thoại trước khi tiếp tục."
+  ]
+ },
+ "mode": {
+  "ipa": {
+   "uk": "/məʊd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chế độ",
+    "examples": [
+     {
+      "en": "Switch to dark mode.",
+      "vi": "Chuyển sang chế độ tối."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mốt, giá trị xuất hiện nhiều nhất trong thống kê",
+    "examples": [
+     {
+      "en": "The mode is three.",
+      "vi": "Giá trị xuất hiện nhiều nhất là ba."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "modes"
+   }
+  ],
+  "usage_notes": [
+   "Trong thống kê, mode là giá trị xuất hiện nhiều nhất. Mean là số trung bình và median là trung vị."
+  ],
+  "related": [
+   "value",
+   "statistics",
+   "maximum",
+   "minimum",
+   "range"
+  ]
+ },
+ "modern": {
+  "ipa": {
+   "uk": "/ˈmɒdn/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "hiện đại",
+    "examples": [
+     {
+      "en": "I love modern art.",
+      "vi": "Tôi thích nghệ thuật hiện đại."
+     },
+     {
+      "en": "The kitchen looks modern.",
+      "vi": "Bếp trông hiện đại."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "style",
+   "design"
+  ]
+ },
+ "modest": {
+  "ipa": {
+   "uk": "/ˈmɒdɪst/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "khiêm tốn",
+    "examples": [
+     {
+      "en": "She remained modest.",
+      "vi": "Cô vẫn khiêm tốn."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "không lớn, có hạn",
+    "examples": [
+     {
+      "en": "We have a modest budget.",
+      "vi": "Chúng tôi có ngân sách khiêm tốn."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Modest c? th? mi?u t? ng??i ?t khoe khoang ho?c m?t kho?n ti?n c? quy m? nh?."
+  ]
+ },
+ "molecule": {
+  "ipa": {
+   "uk": "/ˈmɒlɪkjuːl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phân tử",
+    "examples": [
+     {
+      "en": "Draw a water molecule.",
+      "vi": "Vẽ một phân tử nước."
+     },
+     {
+      "en": "Each molecule contains two atoms.",
+      "vi": "Mỗi phân tử chứa hai nguyên tử."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "molecules"
+   }
+  ],
+  "related": [
+   "atom",
+   "science"
+  ]
+ },
+ "moo": {
+  "ipa": {
+   "uk": "/muː/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "kêu ò ò (tiếng bò)",
+    "examples": [
+     {
+      "en": "Cows moo.",
+      "vi": "Bò kêu ò ò."
+     },
+     {
+      "en": "We heard a calf moo.",
+      "vi": "Chúng tôi nghe một con bê kêu ò ò."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "moos"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "mooed"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "mooed"
+   },
+   {
+    "label": "V-ing",
+    "form": "mooing"
+   }
+  ],
+  "related": [
+   "animal",
+   "sound"
+  ]
+ },
+ "moody": {
+  "ipa": {
+   "uk": "/ˈmuːdi/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "hay thay đổi tâm trạng",
+    "examples": [
+     {
+      "en": "He's been moody lately.",
+      "vi": "Dạo này tính anh ấy thất thường."
+     },
+     {
+      "en": "I get moody when tired.",
+      "vi": "Khi mệt tôi hay cáu gắt."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "personality",
+   "mood",
+   "optimistic",
+   "pessimistic"
+  ]
+ },
+ "moped": {
+  "ipa": {
+   "uk": "/ˈməʊped/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe gắn máy",
+    "examples": [
+     {
+      "en": "I ride a moped.",
+      "vi": "Tôi đi xe gắn máy."
+     },
+     {
+      "en": "His moped broke down.",
+      "vi": "Xe máy của anh bị hỏng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mopeds"
+   }
+  ]
+ },
+ "more-than": {
+  "ipa": {
+   "uk": "/ˈmɔː ðən/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nhiều hơn",
+    "examples": [
+     {
+      "en": "We need more than two.",
+      "vi": "Chúng ta cần hơn hai cái."
+     },
+     {
+      "en": "It costs more than expected.",
+      "vi": "Giá cao hơn dự kiến."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "number",
+   "compare"
+  ]
+ },
+ "moroccan": {
+  "ipa": {
+   "uk": "/məˈrɒkən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người Ma-rốc",
+    "examples": [
+     {
+      "en": "He's a Moroccan.",
+      "vi": "Anh là người Ma-rốc."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thuộc Ma-rốc",
+    "examples": [
+     {
+      "en": "Try Moroccan tea.",
+      "vi": "Thử trà Ma-rốc đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Moroccans"
+   }
+  ],
+  "related": [
+   "nationality",
+   "country"
+  ]
+ },
+ "motel": {
+  "ipa": {
+   "uk": "/məʊˈtel/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà nghỉ ven đường",
+    "examples": [
+     {
+      "en": "We found a motel.",
+      "vi": "Chúng tôi tìm thấy một nhà nghỉ ven đường."
+     },
+     {
+      "en": "The motel was full.",
+      "vi": "Nhà nghỉ ven đường đã kín phòng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "motels"
+   }
+  ],
+  "related": [
+   "travel",
+   "booking"
+  ]
+ },
+ "mother-tongue": {
+  "ipa": {
+   "uk": "/ˌmʌðə ˈtʌŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiếng mẹ đẻ",
+    "examples": [
+     {
+      "en": "What's your mother tongue?",
+      "vi": "Tiếng mẹ đẻ của bạn là gì?"
+     },
+     {
+      "en": "Vietnamese is my mother tongue.",
+      "vi": "Tiếng Việt là tiếng mẹ đẻ của tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mother tongues"
+   }
+  ],
+  "usage_notes": [
+   "Mother tongue là ngôn ngữ đầu tiên một người học từ nhỏ."
+  ],
+  "related": [
+   "language",
+   "speak",
+   "Khmer",
+   "Latin",
+   "Malay",
+   "Persian"
+  ]
+ },
+ "motor-racing": {
+  "ipa": {
+   "uk": "/ˈməʊtə ˌreɪsɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đua xe",
+    "examples": [
+     {
+      "en": "He loves motor racing.",
+      "vi": "Anh thích đua xe."
+     },
+     {
+      "en": "Motor racing is expensive.",
+      "vi": "Môn đua xe rất tốn kém."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Motor racing th??ng d?ng cho m?n ?ua ? t?. ?ua xe m?y l? motorcycle racing."
+  ]
+ },
+ "motorbike-taxi": {
+  "ipa": {
+   "uk": "/ˈməʊtəbaɪk ˌtæksi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe ôm",
+    "examples": [
+     {
+      "en": "I took a motorbike taxi.",
+      "vi": "Tôi đi xe ôm."
+     },
+     {
+      "en": "Book a motorbike taxi.",
+      "vi": "Đặt một chuyến xe ôm đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "motorbike taxis"
+   }
+  ],
+  "related": [
+   "vehicle",
+   "driver"
+  ]
+ },
+ "motorcycle": {
+  "ipa": {
+   "uk": "/ˈməʊtəsaɪkl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xe mô tô",
+    "examples": [
+     {
+      "en": "She rides a motorcycle.",
+      "vi": "Cô lái xe mô tô."
+     },
+     {
+      "en": "I sold my motorcycle.",
+      "vi": "Tôi bán chiếc xe mô tô của mình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "motorcycles"
+   }
+  ],
+  "related": [
+   "vehicle",
+   "driver"
+  ]
+ },
+ "mousse": {
+  "ipa": {
+   "uk": "/muːs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bánh mousse",
+    "examples": [
+     {
+      "en": "Try the chocolate mousse.",
+      "vi": "Thử bánh mousse sô cô la đi."
+     },
+     {
+      "en": "Chill the mousse.",
+      "vi": "Ướp lạnh bánh mousse."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Mousse v? moose ??u ??c /mu?s/. Mousse l? m?n c? k?t c?u nh?, x?p, c?n moose l? nai s?ng t?m."
+  ]
+ },
+ "move-in-together": {
+  "ipa": {
+   "uk": "/ˌmuːv ɪn təˈɡeðə/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "dọn về sống chung",
+    "examples": [
+     {
+      "en": "Let's move in together.",
+      "vi": "Mình dọn về sống chung nhé."
+     },
+     {
+      "en": "They plan to move in together.",
+      "vi": "Họ định dọn về sống chung."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "C?m n?y nh?n m?nh vi?c hai ng??i b?t ??u s?ng c?ng m?t nh?."
+  ]
+ },
+ "movie": {
+  "ipa": {
+   "uk": "/ˈmuːvi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bộ phim (Mỹ)",
+    "examples": [
+     {
+      "en": "We watched a movie.",
+      "vi": "Chúng tôi xem phim."
+     },
+     {
+      "en": "The movie starts soon.",
+      "vi": "Phim sắp chiếu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "movies"
+   }
+  ],
+  "related": [
+   "film",
+   "cinema",
+   "premiere",
+   "prequel",
+   "remake",
+   "screenwriter"
+  ]
+ },
+ "mow-the-lawn": {
+  "ipa": {
+   "uk": "/ˌməʊ ðə ˈlɔːn/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "cắt cỏ",
+    "examples": [
+     {
+      "en": "I'll mow the lawn.",
+      "vi": "Tôi sẽ cắt cỏ."
+     },
+     {
+      "en": "Who will mow the lawn?",
+      "vi": "Ai sẽ cắt cỏ?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "mows the lawn"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "mowed the lawn"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "mown the lawn / mowed the lawn"
+   },
+   {
+    "label": "V-ing",
+    "form": "mowing the lawn"
+   }
+  ],
+  "related": [
+   "lawn",
+   "garden"
+  ]
+ },
+ "mp3": {
+  "ipa": {
+   "uk": "/ˌem piː ˈθriː/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "định dạng tệp âm thanh",
+    "examples": [
+     {
+      "en": "Play this MP3.",
+      "vi": "Phát tệp MP3 này đi."
+     },
+     {
+      "en": "Export it as an MP3.",
+      "vi": "Xuất thành tệp MP3 nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "MP3s"
+   }
+  ],
+  "related": [
+   "audio",
+   "music"
+  ]
+ },
+ "msg": {
+  "ipa": {
+   "uk": "/ˌem es ˈdʒiː/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "bột ngọt, mì chính",
+    "examples": [
+     {
+      "en": "Does this contain MSG?",
+      "vi": "Món này có bột ngọt không?"
+     },
+     {
+      "en": "Dad adds a little MSG.",
+      "vi": "Bố cho chút bột ngọt."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "flavour",
+   "seasoning"
+  ]
+ },
+ "muggy": {
+  "ipa": {
+   "uk": "/ˈmʌɡi/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "oi bức",
+    "examples": [
+     {
+      "en": "It's hot and muggy.",
+      "vi": "Trời nóng oi bức."
+     },
+     {
+      "en": "July feels muggy.",
+      "vi": "Tháng Bảy trời oi bức."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "weather",
+   "heat"
+  ]
+ },
+ "multilingual": {
+  "ipa": {
+   "uk": "/ˌmʌltiˈlɪŋɡwəl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đa ngôn ngữ",
+    "examples": [
+     {
+      "en": "Our staff are multilingual.",
+      "vi": "Nhân viên chúng tôi biết nhiều thứ tiếng."
+     },
+     {
+      "en": "We need a multilingual guide.",
+      "vi": "Chúng tôi cần hướng dẫn viên biết nhiều thứ tiếng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "language",
+   "translation"
+  ]
+ },
+ "mummy": {
+  "ipa": {
+   "uk": "/ˈmʌmi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xác ướp",
+    "examples": [
+     {
+      "en": "We saw an Egyptian mummy.",
+      "vi": "Chúng tôi thấy một xác ướp Ai Cập."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "mẹ (cách trẻ nhỏ gọi)",
+    "examples": [
+     {
+      "en": "Where's my mummy?",
+      "vi": "Mẹ con đâu rồi?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mummies"
+   }
+  ],
+  "usage_notes": [
+   "Ở Mỹ, trẻ nhỏ thường gọi mẹ là mommy."
+  ]
+ },
+ "murder": {
+  "ipa": {
+   "uk": "/ˈmɜːdə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tội giết người",
+    "examples": [
+     {
+      "en": "Police suspect murder.",
+      "vi": "Cảnh sát nghi đây là án mạng."
+     },
+     {
+      "en": "He was charged with murder.",
+      "vi": "Anh ta bị buộc tội giết người."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "murders"
+   }
+  ],
+  "related": [
+   "crime",
+   "police",
+   "kidnapping",
+   "murderer",
+   "robber",
+   "robbery"
+  ]
+ },
+ "murderer": {
+  "ipa": {
+   "uk": "/ˈmɜːdərə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kẻ giết người",
+    "examples": [
+     {
+      "en": "The murderer escaped.",
+      "vi": "Kẻ giết người trốn thoát."
+     },
+     {
+      "en": "They caught the murderer.",
+      "vi": "Họ bắt được kẻ giết người."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "murderers"
+   }
+  ],
+  "related": [
+   "crime",
+   "police",
+   "kidnapping",
+   "murder",
+   "robber",
+   "robbery"
+  ]
+ },
+ "music-room": {
+  "ipa": {
+   "uk": "/ˈmjuːzɪk ruːm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng âm nhạc",
+    "examples": [
+     {
+      "en": "Let's meet in the music room.",
+      "vi": "Gặp nhau ở phòng âm nhạc nhé."
+     },
+     {
+      "en": "The music room is locked.",
+      "vi": "Phòng âm nhạc bị khóa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "music rooms"
+   }
+  ],
+  "related": [
+   "instrument",
+   "music"
+  ]
+ },
+ "my-pleasure": {
+  "ipa": {
+   "uk": "/ˌmaɪ ˈpleʒə/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "rất hân hạnh, không có gì",
+    "examples": [
+     {
+      "en": "It was my pleasure.",
+      "vi": "Tôi rất vui được giúp."
+     },
+     {
+      "en": "“Thank you!” “My pleasure!”",
+      "vi": "“Cảm ơn nhé!” “Không có gì!”"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "thanks",
+   "greeting"
+  ]
+ },
+ "myna": {
+  "ipa": {
+   "uk": "/ˈmaɪnə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chim sáo, chim yểng",
+    "examples": [
+     {
+      "en": "A myna called.",
+      "vi": "Một con chim sáo cất tiếng kêu."
+     },
+     {
+      "en": "Our myna can talk.",
+      "vi": "Con sáo nhà tôi biết nói."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mynas"
+   }
+  ],
+  "related": [
+   "bird",
+   "wing",
+   "lovebird",
+   "macaw",
+   "starling"
+  ]
+ },
+ "mystery": {
+  "ipa": {
+   "uk": "/ˈmɪstri/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phim hoặc truyện bí ẩn",
+    "examples": [
+     {
+      "en": "We watched a mystery.",
+      "vi": "Chúng tôi xem phim bí ẩn."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "điều bí ẩn",
+    "examples": [
+     {
+      "en": "His past remains a mystery.",
+      "vi": "Quá khứ của anh vẫn là bí ẩn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "mysteries"
+   }
+  ],
+  "related": [
+   "drama",
+   "television"
+  ]
+ },
+ "myth": {
+  "ipa": {
+   "uk": "/mɪθ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "truyện thần thoại",
+    "examples": [
+     {
+      "en": "Tell me a Greek myth.",
+      "vi": "Kể tôi nghe một truyện thần thoại Hy Lạp đi."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "quan niệm sai lầm",
+    "examples": [
+     {
+      "en": "That's a common myth.",
+      "vi": "Đó là một quan niệm sai phổ biến."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "myths"
+   }
   ]
  }
 }

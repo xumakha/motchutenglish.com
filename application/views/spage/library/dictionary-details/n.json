@@ -12511,5 +12511,1067 @@
    "head nurse",
    "on duty"
   ]
+ },
+ "nail-salon": {
+  "ipa": {
+   "uk": "/ˈneɪl ˌsælɒn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiệm làm móng",
+    "examples": [
+     {
+      "en": "She runs a nail salon.",
+      "vi": "Cô mở tiệm làm móng."
+     },
+     {
+      "en": "The nail salon is nearby.",
+      "vi": "Tiệm làm móng ở gần đây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nail salons"
+   }
+  ],
+  "related": [
+   "beauty",
+   "salon"
+  ]
+ },
+ "nanny": {
+  "ipa": {
+   "uk": "/ˈnæni/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vú em, bảo mẫu",
+    "examples": [
+     {
+      "en": "We need a nanny.",
+      "vi": "Chúng tôi cần bảo mẫu."
+     },
+     {
+      "en": "The nanny fed the baby.",
+      "vi": "Bảo mẫu cho bé ăn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nannies"
+   }
+  ],
+  "related": [
+   "work",
+   "staff"
+  ]
+ },
+ "nappy-rash": {
+  "ipa": {
+   "uk": "/ˈnæpi ræʃ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hăm tã",
+    "examples": [
+     {
+      "en": "The baby has nappy rash.",
+      "vi": "Bé bị hăm tã."
+     },
+     {
+      "en": "The nappy rash cleared up.",
+      "vi": "Bé đã hết hăm tã."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "baby",
+   "care"
+  ]
+ },
+ "nasa": {
+  "ipa": {
+   "uk": "/ˈnæsə/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "NASA (Cơ quan Hàng không và Vũ trụ Mỹ)",
+    "examples": [
+     {
+      "en": "She works for NASA.",
+      "vi": "Cô làm việc cho NASA."
+     },
+     {
+      "en": "NASA released new images.",
+      "vi": "NASA công bố ảnh mới."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "space",
+   "astronaut",
+   "space probe",
+   "space travel",
+   "spacewalk",
+   "UFO"
+  ]
+ },
+ "national-flag": {
+  "ipa": {
+   "uk": "/ˌnæʃnəl ˈflæɡ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quốc kỳ",
+    "examples": [
+     {
+      "en": "Raise the national flag.",
+      "vi": "Kéo quốc kỳ lên."
+     },
+     {
+      "en": "We drew our national flag.",
+      "vi": "Chúng tôi vẽ quốc kỳ nước mình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "national flags"
+   }
+  ],
+  "related": [
+   "Vietnam",
+   "history"
+  ]
+ },
+ "natural": {
+  "ipa": {
+   "uk": "/ˈnætʃrəl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tự nhiên",
+    "examples": [
+     {
+      "en": "It looks natural.",
+      "vi": "Trông rất tự nhiên."
+     },
+     {
+      "en": "Use natural light.",
+      "vi": "Hãy dùng ánh sáng tự nhiên."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Natural th??ng ??ng tr??c t?n ch?t li?u, ngu?n s?ng ho?c t?i nguy?n c? s?n trong t? nhi?n."
+  ]
+ },
+ "natural-disaster": {
+  "ipa": {
+   "uk": "/ˌnætʃrəl dɪˈzɑːstə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thiên tai",
+    "examples": [
+     {
+      "en": "The flood was a natural disaster.",
+      "vi": "Trận lũ là một thiên tai."
+     },
+     {
+      "en": "They rebuilt after the natural disaster.",
+      "vi": "Họ xây dựng lại sau thiên tai."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "natural disasters"
+   }
+  ]
+ },
+ "natural-resources": {
+  "ipa": {
+   "uk": "/ˌnætʃrəl rɪˈzɔːsɪz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tài nguyên thiên nhiên",
+    "examples": [
+     {
+      "en": "Protect our natural resources.",
+      "vi": "Hãy bảo vệ tài nguyên thiên nhiên."
+     },
+     {
+      "en": "This region has few natural resources.",
+      "vi": "Vùng này ít tài nguyên thiên nhiên."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "environment",
+   "energy"
+  ]
+ },
+ "nausea": {
+  "ipa": {
+   "uk": "/ˈnɔːziə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cảm giác buồn nôn",
+    "examples": [
+     {
+      "en": "I felt a wave of nausea.",
+      "vi": "Tôi bỗng thấy buồn nôn."
+     },
+     {
+      "en": "The nausea passed.",
+      "vi": "Cảm giác buồn nôn đã qua."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "hospital",
+   "patient"
+  ]
+ },
+ "nebula": {
+  "ipa": {
+   "uk": "/ˈnebjələ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tinh vân",
+    "examples": [
+     {
+      "en": "Stars formed in the nebula.",
+      "vi": "Các ngôi sao hình thành trong tinh vân."
+     },
+     {
+      "en": "We photographed a nebula.",
+      "vi": "Chúng tôi chụp một tinh vân."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nebulae"
+   }
+  ],
+  "related": [
+   "star",
+   "space",
+   "light year",
+   "meteorite",
+   "outer space",
+   "Pluto"
+  ]
+ },
+ "negative": {
+  "ipa": {
+   "uk": "/ˈneɡətɪv/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "tiêu cực",
+    "examples": [
+     {
+      "en": "Avoid negative comments.",
+      "vi": "Tránh bình luận tiêu cực."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "âm tính",
+    "examples": [
+     {
+      "en": "The result was negative.",
+      "vi": "Kết quả âm tính."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "result",
+   "test"
+  ]
+ },
+ "neon": {
+  "ipa": {
+   "uk": "/ˈniːɒn/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "màu neon (sáng chói)",
+    "examples": [
+     {
+      "en": "She wore neon green.",
+      "vi": "Cô mặc đồ xanh neon."
+     },
+     {
+      "en": "I like neon colours.",
+      "vi": "Tôi thích màu neon."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "shade",
+   "ivory",
+   "khaki",
+   "light pink",
+   "lime green"
+  ]
+ },
+ "nerve": {
+  "ipa": {
+   "uk": "/nɜːv/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dây thần kinh",
+    "examples": [
+     {
+      "en": "The injury damaged a nerve.",
+      "vi": "Chấn thương làm tổn thương một dây thần kinh."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự can đảm",
+    "examples": [
+     {
+      "en": "It took nerve to speak up.",
+      "vi": "Phải can đảm lắm mới dám lên tiếng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nerves"
+   }
+  ]
+ },
+ "net-loss": {
+  "ipa": {
+   "uk": "/ˌnet ˈlɒs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lỗ ròng",
+    "examples": [
+     {
+      "en": "We reported a net loss.",
+      "vi": "Chúng tôi báo lỗ ròng."
+     },
+     {
+      "en": "The net loss doubled.",
+      "vi": "Khoản lỗ ròng tăng gấp đôi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "money",
+   "accounting"
+  ]
+ },
+ "never-mind": {
+  "ipa": {
+   "uk": "/ˌnevə ˈmaɪnd/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "không sao đâu, đừng bận tâm",
+    "examples": [
+     {
+      "en": "Never mind, I'll do it.",
+      "vi": "Thôi, để tôi làm."
+     },
+     {
+      "en": "Never mind the mess.",
+      "vi": "Đừng bận tâm đến đống bừa bộn."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Dùng khi muốn bảo người khác đừng lo hoặc khi không cần họ làm việc vừa nhờ nữa."
+  ],
+  "related": [
+   "thanks",
+   "greeting"
+  ]
+ },
+ "new-moon": {
+  "ipa": {
+   "uk": "/ˌnjuː ˈmuːn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trăng non",
+    "examples": [
+     {
+      "en": "When is the new moon?",
+      "vi": "Khi nào đến kỳ trăng non?"
+     },
+     {
+      "en": "The cycle begins with a new moon.",
+      "vi": "Chu kỳ bắt đầu từ kỳ trăng non."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "moon",
+   "sun",
+   "lunar",
+   "solar"
+  ]
+ },
+ "newsreader": {
+  "ipa": {
+   "uk": "/ˈnjuːzriːdə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phát thanh viên, người đọc tin",
+    "examples": [
+     {
+      "en": "The newsreader paused.",
+      "vi": "Người đọc tin ngừng một lát."
+     },
+     {
+      "en": "She's a TV newsreader.",
+      "vi": "Cô là phát thanh viên truyền hình."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "newsreaders"
+   }
+  ],
+  "related": [
+   "news",
+   "television"
+  ]
+ },
+ "ngo": {
+  "ipa": {
+   "uk": "/ˌen dʒiː ˈəʊ/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "t? ch?c phi ch?nh ph? (non-governmental organisation)",
+    "examples": [
+     {
+      "en": "He joined an NGO.",
+      "vi": "Anh tham gia một tổ chức phi chính phủ."
+     },
+     {
+      "en": "The NGO funds schools.",
+      "vi": "Tổ chức phi chính phủ này tài trợ cho các trường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "NGOs"
+   }
+  ],
+  "related": [
+   "organisation",
+   "international"
+  ]
+ },
+ "nice-to-see-you": {
+  "ipa": {
+   "uk": "/ˌnaɪs tə ˈsiː juː/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "rất vui được gặp lại bạn",
+    "examples": [
+     {
+      "en": "Nice to see you, Mai!",
+      "vi": "Rất vui được gặp Mai!"
+     },
+     {
+      "en": "It's nice to see you again.",
+      "vi": "Rất vui được gặp lại bạn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "thanks",
+   "greeting"
+  ]
+ },
+ "nitrogen": {
+  "ipa": {
+   "uk": "/ˈnaɪtrədʒən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "khí nitơ",
+    "examples": [
+     {
+      "en": "Air contains nitrogen.",
+      "vi": "Không khí chứa khí nitơ."
+     },
+     {
+      "en": "Plants need nitrogen.",
+      "vi": "Cây cần nitơ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "atom",
+   "science"
+  ]
+ },
+ "no-vacancies": {
+  "ipa": {
+   "uk": "/ˌnəʊ ˈveɪkənsiz/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "hết phòng",
+    "examples": [
+     {
+      "en": "Sorry, we have no vacancies.",
+      "vi": "Xin lỗi, chúng tôi hết phòng rồi."
+     },
+     {
+      "en": "The sign reads “No vacancies”",
+      "vi": "Biển ghi “Hết phòng”"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trên biển khách sạn, cụm này báo đã kín phòng. Trong tuyển dụng, nó có nghĩa là không còn vị trí trống."
+  ]
+ },
+ "no-worries": {
+  "ipa": {
+   "uk": "/ˌnəʊ ˈwʌriz/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "không sao đâu",
+    "examples": [
+     {
+      "en": "No worries, I can wait.",
+      "vi": "Không sao, tôi đợi được."
+     },
+     {
+      "en": "“Sorry!” “No worries!”",
+      "vi": "“Xin lỗi!” “Không sao đâu!”"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Lời đáp thân mật khi ai đó xin lỗi hoặc cảm ơn."
+  ],
+  "related": [
+   "thanks",
+   "greeting"
+  ]
+ },
+ "nocturnal": {
+  "ipa": {
+   "uk": "/nɒkˈtɜːnl/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "hoạt động về đêm",
+    "examples": [
+     {
+      "en": "Owls are mostly nocturnal.",
+      "vi": "Đa số cú hoạt động về đêm."
+     },
+     {
+      "en": "We filmed nocturnal animals.",
+      "vi": "Chúng tôi quay các loài vật hoạt động về đêm."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "reptile",
+   "animal"
+  ]
+ },
+ "nod-your-head": {
+  "ipa": {
+   "uk": "/ˌnɒd jə ˈhed/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "gật đầu",
+    "examples": [
+     {
+      "en": "Nod your head if you agree.",
+      "vi": "Hãy gật đầu nếu bạn đồng ý."
+     },
+     {
+      "en": "Just nod your head.",
+      "vi": "Chỉ cần gật đầu thôi."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Khi ??i ch? ng?, ??i c? t? s? h?u, ch?ng h?n I nod my head v? she nods her head."
+  ]
+ },
+ "node": {
+  "ipa": {
+   "uk": "/nəʊd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nút mạng",
+    "examples": [
+     {
+      "en": "Each node sends data.",
+      "vi": "Mỗi nút mạng gửi dữ liệu."
+     },
+     {
+      "en": "Add a node.",
+      "vi": "Thêm một nút mạng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nodes"
+   }
+  ],
+  "related": [
+   "network",
+   "connection",
+   "topology",
+   "WAN"
+  ]
+ },
+ "noodle-soup": {
+  "ipa": {
+   "uk": "/ˈnuːdl suːp/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "món mì nước, bún hoặc phở",
+    "examples": [
+     {
+      "en": "Try our beef noodle soup.",
+      "vi": "Thử phở bò của quán nhé."
+     },
+     {
+      "en": "I ordered chicken noodle soup.",
+      "vi": "Tôi gọi phở gà."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "noodles",
+   "food"
+  ]
+ },
+ "normal": {
+  "ipa": {
+   "uk": "/ˈnɔːml/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "bình thường",
+    "examples": [
+     {
+      "en": "Is this normal?",
+      "vi": "Thế này có bình thường không?"
+     },
+     {
+      "en": "Life returned to normal.",
+      "vi": "Cuộc sống trở lại bình thường."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Back to normal di?n t? vi?c tr? l?i tr?ng th?i b?nh th??ng."
+  ]
+ },
+ "north-america": {
+  "ipa": {
+   "uk": "/ˌnɔːθ əˈmerɪkə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Bắc Mỹ",
+    "examples": [
+     {
+      "en": "They toured North America.",
+      "vi": "Họ đi khắp Bắc Mỹ."
+     },
+     {
+      "en": "She lives in North America.",
+      "vi": "Cô sống ở Bắc Mỹ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "America",
+   "region"
+  ]
+ },
+ "northern-ireland": {
+  "ipa": {
+   "uk": "/ˌnɔːðən ˈaɪələnd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Bắc Ireland",
+    "examples": [
+     {
+      "en": "We visited Northern Ireland.",
+      "vi": "Chúng tôi thăm Bắc Ireland."
+     },
+     {
+      "en": "Belfast is in Northern Ireland.",
+      "vi": "Belfast nằm ở Bắc Ireland."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "UK",
+   "country",
+   "Scotland",
+   "Wales"
+  ]
+ },
+ "nostril": {
+  "ipa": {
+   "uk": "/ˈnɒstrəl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lỗ mũi",
+    "examples": [
+     {
+      "en": "Close one nostril.",
+      "vi": "Bịt một bên mũi lại."
+     },
+     {
+      "en": "My left nostril is blocked.",
+      "vi": "Tôi bị nghẹt mũi bên trái."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nostrils"
+   }
+  ],
+  "related": [
+   "face",
+   "nose"
+  ]
+ },
+ "notice-board": {
+  "ipa": {
+   "uk": "/ˈnəʊtɪs bɔːd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bảng thông báo",
+    "examples": [
+     {
+      "en": "Check the notice board.",
+      "vi": "Xem bảng thông báo nhé."
+     },
+     {
+      "en": "Pin it to the notice board.",
+      "vi": "Ghim nó lên bảng thông báo đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "notice boards"
+   }
+  ],
+  "related": [
+   "school",
+   "classroom"
+  ]
+ },
+ "novice": {
+  "ipa": {
+   "uk": "/ˈnɒvɪs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chú tiểu, người mới tu",
+    "examples": [
+     {
+      "en": "The novice swept the temple.",
+      "vi": "Chú tiểu quét chùa."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "người mới tập, chưa có kinh nghiệm",
+    "examples": [
+     {
+      "en": "I'm a novice at chess.",
+      "vi": "Tôi mới tập chơi cờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "novices"
+   }
+  ]
+ },
+ "null": {
+  "ipa": {
+   "uk": "/nʌl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giá trị biểu thị không có dữ liệu",
+    "examples": [
+     {
+      "en": "The function returns null.",
+      "vi": "Hàm trả về null."
+     },
+     {
+      "en": "Check for null.",
+      "vi": "Hãy kiểm tra giá trị null."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Trong lập trình, null thường biểu thị sự vắng mặt của giá trị. Cần phân biệt với số 0 và chuỗi rỗng."
+  ],
+  "related": [
+   "code",
+   "programmer",
+   "JavaScript",
+   "method",
+   "object",
+   "operator"
+  ]
+ },
+ "nursery": {
+  "ipa": {
+   "uk": "/ˈnɜːsəri/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phòng em bé",
+    "examples": [
+     {
+      "en": "We painted the nursery.",
+      "vi": "Chúng tôi sơn phòng em bé."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vườn ươm",
+    "examples": [
+     {
+      "en": "I bought roses at a nursery.",
+      "vi": "Tôi mua hoa hồng ở vườn ươm."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "nhà trẻ",
+    "examples": [
+     {
+      "en": "I pick her up from nursery at four.",
+      "vi": "Tôi đón bé ở nhà trẻ lúc bốn giờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nurseries"
+   }
+  ],
+  "related": [
+   "child",
+   "toy",
+   "mother",
+   "baby"
+  ]
+ },
+ "nursery-school": {
+  "ipa": {
+   "uk": "/ˈnɜːsəri skuːl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trường mầm non",
+    "examples": [
+     {
+      "en": "She starts nursery school today.",
+      "vi": "Hôm nay bé bắt đầu đi học mầm non."
+     },
+     {
+      "en": "The nursery school has a garden.",
+      "vi": "Trường mầm non có một khu vườn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "nursery schools"
+   }
+  ],
+  "related": [
+   "teacher",
+   "school"
+  ]
+ },
+ "nursing": {
+  "ipa": {
+   "uk": "/ˈnɜːsɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngành điều dưỡng",
+    "examples": [
+     {
+      "en": "I study nursing.",
+      "vi": "Tôi học ngành điều dưỡng."
+     },
+     {
+      "en": "She chose a career in nursing.",
+      "vi": "Cô chọn nghề điều dưỡng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "care",
+   "hospital",
+   "mother",
+   "baby"
+  ]
+ },
+ "nutmeg": {
+  "ipa": {
+   "uk": "/ˈnʌtmeɡ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hạt nhục đậu khấu",
+    "examples": [
+     {
+      "en": "Grate some nutmeg.",
+      "vi": "Bào chút hạt nhục đậu khấu."
+     },
+     {
+      "en": "Add a pinch of nutmeg.",
+      "vi": "Thêm một nhúm bột nhục đậu khấu."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "spice",
+   "cooking"
+  ]
  }
 }

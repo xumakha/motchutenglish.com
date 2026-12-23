@@ -1,0 +1,228 @@
+{
+ "24-hour-clock": {
+  "ipa": {
+   "uk": "/ˌtwenti fɔːr aʊə ˈklɒk/",
+   "us": "/ˌtwenti fɔːr aʊər ˈklɑːk/"
+  },
+  "syllables": "24-hour clock",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“hour” chữ h câm: /aʊə/, đọc như “our”.",
+   "Đọc “twenty-four hour clock”, nhấn vào “clock”."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cách tính giờ 24 tiếng",
+    "definition": "Hệ thống tính giờ từ 00:00 đến 23:59, không dùng a.m. và p.m.",
+    "examples": [
+     {
+      "en": "Train times use the 24-hour clock.",
+      "vi": "Giờ tàu được ghi theo cách tính 24 tiếng."
+     },
+     {
+      "en": "In the 24-hour clock, 3 p.m. is 15:00.",
+      "vi": "Theo cách tính 24 giờ, 3 giờ chiều là 15:00."
+     },
+     {
+      "en": "Set your phone to the 24-hour clock.",
+      "vi": "Cài điện thoại sang chế độ 24 giờ."
+     }
+    ]
+   }
+  ],
+  "collocations": [
+   {
+    "en": "12-hour clock",
+    "vi": "cách tính giờ 12 tiếng (có a.m./p.m.)"
+   },
+   {
+    "en": "in 24-hour format",
+    "vi": "theo định dạng 24 giờ"
+   }
+  ],
+  "usage_notes": [
+   "Khi đọc giờ 24 tiếng, người Anh thường nói “fifteen hundred” cho 15:00 trong ngữ cảnh chính thức; giao tiếp thường ngày vẫn hay nói “three p.m.”.",
+   "Người Mỹ gọi là “military time”."
+  ],
+  "synonyms": [
+   "military time"
+  ],
+  "related": [
+   "a.m.",
+   "p.m.",
+   "analogue clock",
+   "o'clock"
+  ]
+ },
+ "2d-shape": {
+  "ipa": {
+   "uk": "/ˌtuː ˈdiː ʃeɪp/",
+   "us": "/ˌtuː ˈdiː ʃeɪp/"
+  },
+  "syllables": "2D shape",
+  "level": "A2",
+  "pronunciation_tips": [
+   "Đọc “two-D shape”; nhấn vào “D”.",
+   "“shape” kết thúc /p/: bật môi nhẹ."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình phẳng (hai chiều)",
+    "definition": "Hình chỉ có chiều dài và chiều rộng, như hình tròn, tam giác, hình vuông.",
+    "examples": [
+     {
+      "en": "A circle is a 2D shape.",
+      "vi": "Hình tròn là một hình phẳng."
+     },
+     {
+      "en": "Children learn 2D shapes in grade one.",
+      "vi": "Học sinh học các hình phẳng ở lớp một."
+     },
+     {
+      "en": "Name three 2D shapes you can see.",
+      "vi": "Hãy kể tên ba hình phẳng bạn nhìn thấy."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "2D shapes"
+   }
+  ],
+  "usage_notes": [
+   "2D là viết tắt của “two-dimensional” (hai chiều).",
+   "Đối lập với “3D shape” (hình khối)."
+  ],
+  "synonyms": [
+   "flat shape"
+  ],
+  "related": [
+   "3D shape",
+   "circle",
+   "square",
+   "triangle",
+   "side"
+  ]
+ },
+ "3d-printer": {
+  "ipa": {
+   "uk": "/ˌθriː ˈdiː ˈprɪntə/",
+   "us": "/ˌθriː ˈdiː ˈprɪntər/"
+  },
+  "syllables": "3D print·er",
+  "level": "B2",
+  "pronunciation_tips": [
+   "“three” bắt đầu bằng /θ/: lưỡi giữa hai răng, không đọc “tri”.",
+   "“printer” nhấn âm đầu: PRIN-tə."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy in 3D",
+    "definition": "Máy tạo ra vật thể ba chiều bằng cách đắp từng lớp vật liệu theo bản thiết kế trên máy tính.",
+    "examples": [
+     {
+      "en": "Our school bought a 3D printer for the science club.",
+      "vi": "Trường mình mua một máy in 3D cho câu lạc bộ khoa học."
+     },
+     {
+      "en": "He made a phone case with a 3D printer.",
+      "vi": "Anh ấy làm ốp điện thoại bằng máy in 3D."
+     },
+     {
+      "en": "3D printers can even print houses.",
+      "vi": "Máy in 3D thậm chí in được cả nhà."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "3D printers"
+   },
+   {
+    "label": "Danh từ",
+    "form": "3D printing"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "3D printing",
+    "vi": "công nghệ in 3D"
+   },
+   {
+    "en": "3D-printed",
+    "vi": "được in 3D",
+    "example": "This toy is 3D-printed."
+   }
+  ],
+  "usage_notes": [
+   "“3D-printed” dùng như tính từ: a 3D-printed model.",
+   "Dùng mạo từ “a”: a 3D printer, vì “three” bắt đầu bằng phụ âm."
+  ],
+  "related": [
+   "printer",
+   "3D shape",
+   "technology",
+   "model"
+  ]
+ },
+ "3d-shape": {
+  "ipa": {
+   "uk": "/ˌθriː ˈdiː ʃeɪp/",
+   "us": "/ˌθriː ˈdiː ʃeɪp/"
+  },
+  "syllables": "3D shape",
+  "level": "A2",
+  "pronunciation_tips": [
+   "“three” /θriː/: đặt lưỡi giữa răng, không đọc “tri”.",
+   "Nhấn vào “D”: three-DEE shape."
+  ],
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hình khối (ba chiều)",
+    "definition": "Hình có chiều dài, rộng và cao, như hình lập phương, hình cầu, hình trụ.",
+    "examples": [
+     {
+      "en": "A cube is a 3D shape.",
+      "vi": "Hình lập phương là một hình khối."
+     },
+     {
+      "en": "A football is a 3D shape called a sphere.",
+      "vi": "Quả bóng đá là hình khối gọi là hình cầu."
+     },
+     {
+      "en": "Count the faces of each 3D shape.",
+      "vi": "Đếm số mặt của mỗi hình khối."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "3D shapes"
+   }
+  ],
+  "usage_notes": [
+   "3D là viết tắt của “three-dimensional” (ba chiều).",
+   "Các bộ phận của hình khối: face (mặt), edge (cạnh), vertex (đỉnh)."
+  ],
+  "synonyms": [
+   "solid shape"
+  ],
+  "related": [
+   "2D shape",
+   "cube",
+   "sphere",
+   "edge",
+   "cylinder"
+  ]
+ }
+}

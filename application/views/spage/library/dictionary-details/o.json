@@ -11226,12 +11226,13 @@
     "vi": "bác sĩ trực"
    },
    {
-    "en": "night duty",
-    "vi": "trực đêm"
-   },
-   {
     "en": "on duty all night",
     "vi": "trực suốt đêm"
+   },
+   {
+    "en": "come off duty",
+    "vi": "hết ca trực",
+    "example": "He comes off duty at six."
    }
   ],
   "usage_notes": [
@@ -11245,7 +11246,8 @@
    "shift",
    "night shift",
    "nurse",
-   "duty"
+   "duty",
+   "off duty"
   ]
  },
  "outpatient": {
@@ -11462,6 +11464,1404 @@
    "ventilator",
    "mask",
    "critical condition"
+  ]
+ },
+ "oatmeal": {
+  "ipa": {
+   "uk": "/ˈəʊtmiːl/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cháo yến mạch",
+    "examples": [
+     {
+      "en": "I eat oatmeal for breakfast.",
+      "vi": "Tôi ăn cháo yến mạch vào bữa sáng."
+     },
+     {
+      "en": "Stir the oatmeal.",
+      "vi": "Khuấy cháo yến mạch đi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "breakfast",
+   "porridge"
+  ]
+ },
+ "obesity": {
+  "ipa": {
+   "uk": "/əʊˈbiːsəti/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bệnh béo phì",
+    "examples": [
+     {
+      "en": "They study childhood obesity.",
+      "vi": "Họ nghiên cứu bệnh béo phì ở trẻ em."
+     },
+     {
+      "en": "The report covers obesity.",
+      "vi": "Báo cáo đề cập đến bệnh béo phì."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "weight",
+   "health"
+  ]
+ },
+ "object": {
+  "ipa": {
+   "uk": "/ˈɒbdʒɪkt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đối tượng trong lập trình",
+    "examples": [
+     {
+      "en": "Create an object.",
+      "vi": "Tạo một đối tượng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "vật, đồ vật",
+    "examples": [
+     {
+      "en": "A shiny object caught my eye.",
+      "vi": "Một vật sáng bóng thu hút ánh nhìn của tôi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "objects"
+   }
+  ],
+  "usage_notes": [
+   "Khi là động từ với nghĩa phản đối, object đọc /əbˈdʒekt/ và thường đi với to."
+  ],
+  "related": [
+   "code",
+   "programmer",
+   "JavaScript",
+   "method",
+   "null",
+   "operator"
+  ]
+ },
+ "occupation": {
+  "ipa": {
+   "uk": "/ˌɒkjuˈpeɪʃn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nghề nghiệp",
+    "examples": [
+     {
+      "en": "What's your occupation?",
+      "vi": "Nghề nghiệp của bạn là gì?"
+     },
+     {
+      "en": "List your current occupation.",
+      "vi": "Ghi nghề nghiệp hiện tại của bạn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "occupations"
+   }
+  ],
+  "related": [
+   "employment",
+   "job"
+  ]
+ },
+ "oceania": {
+  "ipa": {
+   "uk": "/???si???ni?/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "châu Đại Dương",
+    "examples": [
+     {
+      "en": "Find Oceania on the map.",
+      "vi": "Tìm châu Đại Dương trên bản đồ."
+     },
+     {
+      "en": "We travelled around Oceania.",
+      "vi": "Chúng tôi đi khắp châu Đại Dương."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "geography",
+   "map"
+  ]
+ },
+ "of-course": {
+  "ipa": {
+   "uk": "/əv ˈkɔːs/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "tất nhiên rồi",
+    "examples": [
+     {
+      "en": "Of course, come in.",
+      "vi": "Tất nhiên rồi, vào đi."
+     },
+     {
+      "en": "“May I?” “Of course!”",
+      "vi": "“Tôi làm được không?” “Tất nhiên rồi!”"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "thanks",
+   "greeting"
+  ]
+ },
+ "offence": {
+  "ipa": {
+   "uk": "/əˈfens/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hành vi phạm tội",
+    "examples": [
+     {
+      "en": "He admitted the offence.",
+      "vi": "Anh ta thừa nhận hành vi phạm tội."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "sự xúc phạm",
+    "examples": [
+     {
+      "en": "No offence intended.",
+      "vi": "Tôi không có ý xúc phạm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "offences"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh-Mỹ viết offense."
+  ],
+  "related": [
+   "law",
+   "court"
+  ]
+ },
+ "offer-letter": {
+  "ipa": {
+   "uk": "/ˈɒfə ˌletə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thư mời nhận việc",
+    "examples": [
+     {
+      "en": "I received an offer letter.",
+      "vi": "Tôi nhận được thư mời nhận việc."
+     },
+     {
+      "en": "Read the offer letter carefully.",
+      "vi": "Đọc kỹ thư mời nhận việc nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "offer letters"
+   }
+  ],
+  "related": [
+   "job",
+   "interview",
+   "job board",
+   "job hunting",
+   "position",
+   "recruit"
+  ]
+ },
+ "offering": {
+  "ipa": {
+   "uk": "/ˈɒfərɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lễ vật, đồ cúng",
+    "examples": [
+     {
+      "en": "She brought an offering.",
+      "vi": "Cô mang theo lễ vật."
+     },
+     {
+      "en": "They left an offering of fruit.",
+      "vi": "Họ dâng hoa quả làm lễ vật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "offerings"
+   }
+  ],
+  "related": [
+   "religion",
+   "belief"
+  ]
+ },
+ "official-language": {
+  "ipa": {
+   "uk": "/əˌfɪʃl ˈlæŋɡwɪdʒ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngôn ngữ chính thức",
+    "examples": [
+     {
+      "en": "What's the official language?",
+      "vi": "Ngôn ngữ chính thức là gì?"
+     },
+     {
+      "en": "English is an official language here.",
+      "vi": "Tiếng Anh là một ngôn ngữ chính thức ở đây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "official languages"
+   }
+  ],
+  "related": [
+   "language",
+   "translation"
+  ]
+ },
+ "offline": {
+  "ipa": {
+   "uk": "/ˌɒfˈlaɪn/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "không kết nối mạng",
+    "examples": [
+     {
+      "en": "The printer is offline.",
+      "vi": "Máy in đang mất kết nối."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "khi không có mạng",
+    "examples": [
+     {
+      "en": "This app works offline.",
+      "vi": "Ứng dụng này dùng được khi ngoại tuyến."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "internet",
+   "connection"
+  ]
+ },
+ "often": {
+  "ipa": {
+   "uk": "/ˈɒfn/"
+  },
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "thường xuyên",
+    "examples": [
+     {
+      "en": "We often walk.",
+      "vi": "Chúng tôi thường đi bộ."
+     },
+     {
+      "en": "How often do you swim?",
+      "vi": "Bạn bao lâu đi bơi một lần?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "time",
+   "frequency",
+   "once",
+   "three times",
+   "twice",
+   "usually"
+  ]
+ },
+ "ohm": {
+  "ipa": {
+   "uk": "/əʊm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ôm (đơn vị điện trở)",
+    "examples": [
+     {
+      "en": "The resistance is one ohm.",
+      "vi": "Điện trở là một ôm."
+     },
+     {
+      "en": "Use a ten-ohm resistor.",
+      "vi": "Dùng điện trở mười ôm."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ohms"
+   }
+  ],
+  "related": [
+   "electricity",
+   "voltage",
+   "resistance",
+   "volt"
+  ]
+ },
+ "oil-painting": {
+  "ipa": {
+   "uk": "/ˌɔɪl ˈpeɪntɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tranh sơn dầu",
+    "examples": [
+     {
+      "en": "She bought an oil painting.",
+      "vi": "Cô mua một bức tranh sơn dầu."
+     },
+     {
+      "en": "I teach oil painting.",
+      "vi": "Tôi dạy vẽ tranh sơn dầu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oil paintings"
+   }
+  ],
+  "related": [
+   "art",
+   "artist",
+   "lacquer painting",
+   "masterpiece"
+  ]
+ },
+ "okay": {
+  "ipa": {
+   "uk": "/əʊˈkeɪ/"
+  },
+  "senses": [
+   {
+    "pos": "exclamation",
+    "vi": "được, đồng ý",
+    "examples": [
+     {
+      "en": "Okay, let's go.",
+      "vi": "Được, đi thôi."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "ổn",
+    "examples": [
+     {
+      "en": "Are you okay?",
+      "vi": "Bạn ổn không?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "thanks",
+   "greeting"
+  ]
+ },
+ "old-fashioned": {
+  "ipa": {
+   "uk": "/ˌəʊld ˈfæʃnd/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "lỗi thời",
+    "examples": [
+     {
+      "en": "That's an old-fashioned idea.",
+      "vi": "Đó là quan niệm lỗi thời."
+     },
+     {
+      "en": "The furniture looks old-fashioned.",
+      "vi": "Đồ đạc trông cổ lỗ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "style",
+   "design"
+  ]
+ },
+ "omg": {
+  "ipa": {
+   "uk": "/ˌəʊ em ˈdʒiː/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "trời ơi (oh my God)",
+    "examples": [
+     {
+      "en": "OMG, we won!",
+      "vi": "Trời ơi, mình thắng rồi!"
+     },
+     {
+      "en": "She texted “OMG”",
+      "vi": "Cô nhắn “Trời ơi”"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "message",
+   "chat"
+  ]
+ },
+ "omnivore": {
+  "ipa": {
+   "uk": "/ˈɒmnɪvɔː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "động vật ăn tạp",
+    "examples": [
+     {
+      "en": "A pig is an omnivore.",
+      "vi": "Lợn là động vật ăn tạp."
+     },
+     {
+      "en": "An omnivore eats both plants and animals.",
+      "vi": "Động vật ăn tạp ăn cả thực vật lẫn động vật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "omnivores"
+   }
+  ],
+  "related": [
+   "animal",
+   "food"
+  ]
+ },
+ "on-foot": {
+  "ipa": {
+   "uk": "/ɒn ˈfʊt/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi bộ",
+    "examples": [
+     {
+      "en": "We went on foot.",
+      "vi": "Chúng tôi đi bộ."
+     },
+     {
+      "en": "Explore Hue on foot.",
+      "vi": "Hãy đi bộ khám phá Huế."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Cụm cố định on foot dùng foot ở số ít."
+  ],
+  "related": [
+   "walk",
+   "travel"
+  ]
+ },
+ "on-schedule": {
+  "ipa": {
+   "uk": "/ɒn ˈʃedjuːl/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đúng tiến độ",
+    "examples": [
+     {
+      "en": "We're on schedule.",
+      "vi": "Chúng ta đang đúng tiến độ."
+     },
+     {
+      "en": "The train arrived on schedule.",
+      "vi": "Tàu đến đúng giờ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "D?ng on schedule khi c?ng vi?c b?m s?t k? ho?ch ho?c ph??ng ti?n ??n ??ng gi?."
+  ]
+ },
+ "once": {
+  "ipa": {
+   "uk": "/wʌns/"
+  },
+  "senses": [
+   {
+    "pos": "adverb",
+    "vi": "một lần",
+    "examples": [
+     {
+      "en": "Try once more.",
+      "vi": "Thử thêm một lần nữa."
+     },
+     {
+      "en": "I called once.",
+      "vi": "Tôi gọi một lần."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Once còn có nghĩa là đã từng hoặc một khi."
+  ],
+  "related": [
+   "time",
+   "frequency",
+   "often",
+   "three times",
+   "twice",
+   "usually"
+  ]
+ },
+ "online-banking": {
+  "ipa": {
+   "uk": "/ˌɒnlaɪn ˈbæŋkɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngân hàng trực tuyến",
+    "examples": [
+     {
+      "en": "I use online banking.",
+      "vi": "Tôi dùng dịch vụ ngân hàng trực tuyến."
+     },
+     {
+      "en": "Set up online banking.",
+      "vi": "Thiết lập dịch vụ ngân hàng trực tuyến."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "bank",
+   "money"
+  ]
+ },
+ "online-scam": {
+  "ipa": {
+   "uk": "/ˌɒnlaɪn ˈskæm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lừa đảo trực tuyến",
+    "examples": [
+     {
+      "en": "It was an online scam.",
+      "vi": "Đó là một vụ lừa đảo trực tuyến."
+     },
+     {
+      "en": "She reported an online scam.",
+      "vi": "Cô trình báo một vụ lừa đảo trực tuyến."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "online scams"
+   }
+  ],
+  "related": [
+   "security",
+   "fraud"
+  ]
+ },
+ "oolong-tea": {
+  "ipa": {
+   "uk": "/ˈuːlɒŋ tiː/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trà ô long",
+    "examples": [
+     {
+      "en": "We serve oolong tea.",
+      "vi": "Quán có trà ô long."
+     },
+     {
+      "en": "I brewed oolong tea.",
+      "vi": "Tôi pha trà ô long."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "drink",
+   "cup"
+  ]
+ },
+ "opacity": {
+  "ipa": {
+   "uk": "/əʊˈpæsəti/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "độ mờ đục",
+    "examples": [
+     {
+      "en": "Lower the opacity.",
+      "vi": "Giảm độ mờ đục."
+     },
+     {
+      "en": "Set the opacity to 50%.",
+      "vi": "Đặt độ mờ đục ở mức 50%."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "design"
+  ]
+ },
+ "operator": {
+  "ipa": {
+   "uk": "/ˈɒpəreɪtə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "toán tử",
+    "examples": [
+     {
+      "en": "Use the plus operator.",
+      "vi": "Dùng toán tử cộng."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "tổng đài viên",
+    "examples": [
+     {
+      "en": "Ask the operator.",
+      "vi": "Hỏi tổng đài viên đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "operators"
+   }
+  ],
+  "related": [
+   "code",
+   "programmer",
+   "JavaScript",
+   "method",
+   "null",
+   "object"
+  ]
+ },
+ "optimistic": {
+  "ipa": {
+   "uk": "/ˌɒptɪˈmɪstɪk/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "lạc quan",
+    "examples": [
+     {
+      "en": "Stay optimistic.",
+      "vi": "Hãy giữ tinh thần lạc quan."
+     },
+     {
+      "en": "I'm optimistic about our chances.",
+      "vi": "Tôi lạc quan về cơ hội của chúng ta."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "personality",
+   "mood",
+   "moody",
+   "pessimistic"
+  ]
+ },
+ "organ": {
+  "ipa": {
+   "uk": "/ˈɔːɡən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cơ quan trong cơ thể",
+    "examples": [
+     {
+      "en": "The heart is an organ.",
+      "vi": "Tim là một cơ quan."
+     }
+    ]
+   },
+   {
+    "pos": "noun",
+    "vi": "đàn organ",
+    "examples": [
+     {
+      "en": "He plays the organ.",
+      "vi": "Anh chơi đàn organ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "organs"
+   }
+  ],
+  "related": [
+   "body",
+   "blood"
+  ]
+ },
+ "organise": {
+  "ipa": {
+   "uk": "/ˈɔːɡənaɪz/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "sắp xếp",
+    "examples": [
+     {
+      "en": "Organise your files.",
+      "vi": "Sắp xếp các tệp của bạn."
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "tổ chức",
+    "examples": [
+     {
+      "en": "We'll organise a picnic.",
+      "vi": "Chúng tôi sẽ tổ chức một buổi dã ngoại."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "organises"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "organised"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "organised"
+   },
+   {
+    "label": "V-ing",
+    "form": "organising"
+   }
+  ],
+  "usage_notes": [
+   "Tiếng Anh-Mỹ thường viết organize."
+  ]
+ },
+ "origin": {
+  "ipa": {
+   "uk": "/ˈɒrɪdʒɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xuất xứ",
+    "examples": [
+     {
+      "en": "Check the country of origin.",
+      "vi": "Kiểm tra nước xuất xứ."
+     },
+     {
+      "en": "Its origin remains unknown.",
+      "vi": "Nguồn gốc của nó vẫn chưa rõ."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Country of origin l? n??c xu?t x?, th??ng g?p tr?n nh?n h?ng h?a."
+  ]
+ },
+ "ornamental-plant": {
+  "ipa": {
+   "uk": "/ˌɔːnəmentl ˈplɑːnt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây cảnh",
+    "examples": [
+     {
+      "en": "Bamboo makes a good ornamental plant.",
+      "vi": "Tre rất hợp làm cây cảnh."
+     },
+     {
+      "en": "She bought an ornamental plant.",
+      "vi": "Cô mua một chậu cây cảnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "ornamental plants"
+   }
+  ],
+  "related": [
+   "garden",
+   "plant"
+  ]
+ },
+ "orphan": {
+  "ipa": {
+   "uk": "/ˈɔːfn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "trẻ mồ côi",
+    "examples": [
+     {
+      "en": "He became an orphan at six.",
+      "vi": "Cậu bé mồ côi năm sáu tuổi."
+     },
+     {
+      "en": "They adopted an orphan.",
+      "vi": "Họ nhận nuôi một trẻ mồ côi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "orphans"
+   }
+  ]
+ },
+ "os": {
+  "ipa": {
+   "uk": "/ˌəʊ ˈes/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "hệ điều hành",
+    "examples": [
+     {
+      "en": "Update your OS.",
+      "vi": "Cập nhật hệ điều hành đi."
+     },
+     {
+      "en": "Which OS do you use?",
+      "vi": "Bạn dùng hệ điều hành nào?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "computer",
+   "software"
+  ]
+ },
+ "oscar": {
+  "ipa": {
+   "uk": "/ˈɒskə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "giải Oscar",
+    "examples": [
+     {
+      "en": "She won an Oscar.",
+      "vi": "Cô đoạt giải Oscar."
+     },
+     {
+      "en": "The film earned an Oscar nomination.",
+      "vi": "Phim được đề cử giải Oscar."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Oscars"
+   }
+  ]
+ },
+ "outer-space": {
+  "ipa": {
+   "uk": "/ˌaʊtə ˈspeɪs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "không gian vũ trụ",
+    "examples": [
+     {
+      "en": "He dreams of exploring outer space.",
+      "vi": "Anh mơ khám phá vũ trụ."
+     },
+     {
+      "en": "The story takes place in outer space.",
+      "vi": "Câu chuyện diễn ra ngoài vũ trụ."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "star",
+   "space",
+   "light year",
+   "meteorite",
+   "nebula",
+   "Pluto"
+  ]
+ },
+ "outfit": {
+  "ipa": {
+   "uk": "/ˈaʊtfɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bộ trang phục",
+    "examples": [
+     {
+      "en": "I love your outfit.",
+      "vi": "Tôi thích bộ trang phục của bạn."
+     },
+     {
+      "en": "Choose an outfit.",
+      "vi": "Chọn một bộ trang phục đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "outfits"
+   }
+  ],
+  "related": [
+   "fashion",
+   "clothes",
+   "miniskirt",
+   "patterned",
+   "short-sleeved",
+   "sleeveless"
+  ]
+ },
+ "outgoing": {
+  "ipa": {
+   "uk": "/ˌaʊtˈɡəʊɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "hướng ngoại, cởi mở",
+    "examples": [
+     {
+      "en": "She's friendly and outgoing.",
+      "vi": "Cô thân thiện và cởi mở."
+     },
+     {
+      "en": "He's quite outgoing.",
+      "vi": "Anh khá hướng ngoại."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "personality",
+   "friend"
+  ]
+ },
+ "overalls": {
+  "ipa": {
+   "uk": "/ˈəʊvərɔːlz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quần yếm, đồ bảo hộ",
+    "examples": [
+     {
+      "en": "Wear protective overalls.",
+      "vi": "Mặc đồ bảo hộ vào."
+     },
+     {
+      "en": "I bought denim overalls.",
+      "vi": "Tôi mua quần yếm bò."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "protection",
+   "safety"
+  ]
+ },
+ "overcast": {
+  "ipa": {
+   "uk": "/ˌəʊvəˈkɑːst/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "u ám, nhiều mây",
+    "examples": [
+     {
+      "en": "The sky looks overcast.",
+      "vi": "Bầu trời trông u ám."
+     },
+     {
+      "en": "It stayed overcast all day.",
+      "vi": "Trời nhiều mây cả ngày."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "rain",
+   "weather",
+   "light rain",
+   "misty",
+   "rainfall",
+   "rainstorm"
+  ]
+ },
+ "overcoat": {
+  "ipa": {
+   "uk": "/ˈəʊvəkəʊt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áo khoác dài",
+    "examples": [
+     {
+      "en": "He buttoned his overcoat.",
+      "vi": "Anh cài cúc áo khoác dài."
+     },
+     {
+      "en": "Hang up your overcoat.",
+      "vi": "Treo áo khoác dài lên đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "overcoats"
+   }
+  ],
+  "related": [
+   "warm",
+   "clothing"
+  ]
+ },
+ "overpriced": {
+  "ipa": {
+   "uk": "/ˌəʊvəˈpraɪst/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đắt quá mức, bị hét giá",
+    "examples": [
+     {
+      "en": "The food is overpriced.",
+      "vi": "Đồ ăn đắt quá mức."
+     },
+     {
+      "en": "That hotel seems overpriced.",
+      "vi": "Khách sạn đó có vẻ quá đắt."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Overpriced th? hi?n nh?n x?t r?ng gi? cao h?n gi? tr? th?c c?a m?n h?ng."
+  ]
+ },
+ "overseas": {
+  "ipa": {
+   "uk": "/ˌəʊvəˈsiːz/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "ở nước ngoài",
+    "examples": [
+     {
+      "en": "They have overseas clients.",
+      "vi": "Họ có khách hàng ở nước ngoài."
+     }
+    ]
+   },
+   {
+    "pos": "adverb",
+    "vi": "ở nước ngoài",
+    "examples": [
+     {
+      "en": "She works overseas.",
+      "vi": "Cô làm việc ở nước ngoài."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Overseas c? th? ??ng tr??c danh t? ho?c sau ??ng t?, ch?ng h?n overseas students v? study overseas."
+  ]
+ },
+ "overtime": {
+  "ipa": {
+   "uk": "/ˈəʊvətaɪm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "làm thêm giờ",
+    "examples": [
+     {
+      "en": "I worked overtime yesterday.",
+      "vi": "Hôm qua tôi làm thêm giờ."
+     },
+     {
+      "en": "Do you get paid for overtime?",
+      "vi": "Bạn có được trả tiền làm thêm giờ không?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Work overtime là làm việc ngoài giờ. Overtime pay là tiền làm thêm giờ."
+  ],
+  "related": [
+   "work",
+   "hours"
+  ]
+ },
+ "owner": {
+  "ipa": {
+   "uk": "/ˈəʊnə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "chủ sở hữu",
+    "examples": [
+     {
+      "en": "Who's the owner?",
+      "vi": "Ai là chủ sở hữu?"
+     },
+     {
+      "en": "Ask the owner.",
+      "vi": "Hỏi chủ đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "owners"
+   }
+  ],
+  "related": [
+   "tenant",
+   "rent"
+  ]
+ },
+ "ownership": {
+  "ipa": {
+   "uk": "/ˈəʊnəʃɪp/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "quyền sở hữu",
+    "examples": [
+     {
+      "en": "They share ownership.",
+      "vi": "Họ cùng sở hữu."
+     },
+     {
+      "en": "Show proof of ownership.",
+      "vi": "Xuất trình bằng chứng về quyền sở hữu."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "land",
+   "property"
+  ]
+ },
+ "oyster-mushroom": {
+  "ipa": {
+   "uk": "/ˌɔɪstə ˈmʌʃrʊm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nấm sò",
+    "examples": [
+     {
+      "en": "Slice the oyster mushroom.",
+      "vi": "Thái cây nấm sò."
+     },
+     {
+      "en": "Try this oyster mushroom soup.",
+      "vi": "Thử món súp nấm sò này nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "oyster mushrooms"
+   }
+  ],
+  "related": [
+   "mushroom",
+   "soup",
+   "shiitake",
+   "straw mushroom",
+   "wood ear mushroom"
+  ]
+ },
+ "ozone-layer": {
+  "ipa": {
+   "uk": "/ˈəʊzəʊn ˌleɪə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tầng ô-dôn",
+    "examples": [
+     {
+      "en": "We studied the ozone layer.",
+      "vi": "Chúng tôi học về tầng ô-dôn."
+     },
+     {
+      "en": "Protect the ozone layer.",
+      "vi": "Hãy bảo vệ tầng ô-dôn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "environment",
+   "energy"
   ]
  }
 }

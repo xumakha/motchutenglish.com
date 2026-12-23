@@ -24092,5 +24092,1847 @@
    "hospital bed",
    "nurse"
   ]
+ },
+ "wavy": {
+  "ipa": {
+   "uk": "/ˈweɪvi/",
+   "us": "/ˈweɪvi/"
+  },
+  "syllables": "wav·y",
+  "level": "B1",
+  "pronunciation_tips": [
+   "Đọc /ˈweɪvi/: WAY-vi; âm /w/ tròn môi, /v/ cắn môi dưới.",
+   "Hai âm tiết, nhấn âm đầu."
+  ],
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "lượn sóng, gợn sóng",
+    "definition": "Có những đường cong lên xuống đều nhau như sóng.",
+    "examples": [
+     {
+      "en": "Draw a wavy line under the word.",
+      "vi": "Gạch một đường lượn sóng dưới từ đó."
+     },
+     {
+      "en": "She has long wavy hair.",
+      "vi": "Cô ấy có mái tóc dài gợn sóng."
+     },
+     {
+      "en": "The river looks wavy in the wind.",
+      "vi": "Mặt sông gợn sóng trong gió."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "So sánh hơn",
+    "form": "wavier"
+   },
+   {
+    "label": "So sánh nhất",
+    "form": "waviest"
+   },
+   {
+    "label": "Danh từ",
+    "form": "wave"
+   }
+  ],
+  "collocations": [
+   {
+    "en": "wavy hair",
+    "vi": "tóc gợn sóng, tóc xoăn nhẹ"
+   },
+   {
+    "en": "wavy line",
+    "vi": "đường lượn sóng"
+   }
+  ],
+  "usage_notes": [
+   "Tả tóc: straight (thẳng), wavy (gợn sóng), curly (xoăn).",
+   "Tạo từ danh từ “wave” (sóng) + -y, bỏ “e”."
+  ],
+  "confusables": [
+   {
+    "word": "curly",
+    "note": "xoăn tít; wavy chỉ gợn sóng nhẹ."
+   }
+  ],
+  "antonyms": [
+   "straight"
+  ],
+  "related": [
+   "wave",
+   "curly",
+   "zigzag",
+   "curve"
+  ]
+ },
+ "waiting-list": {
+  "ipa": {
+   "uk": "/ˈweɪtɪŋ lɪst/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "danh sách chờ",
+    "examples": [
+     {
+      "en": "Join the waiting list.",
+      "vi": "Ghi tên vào danh sách chờ đi."
+     },
+     {
+      "en": "I'm on the waiting list.",
+      "vi": "Tôi có tên trong danh sách chờ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "waiting lists"
+   }
+  ]
+ },
+ "wales": {
+  "ipa": {
+   "uk": "/weɪlz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "xứ Wales",
+    "examples": [
+     {
+      "en": "She grew up in Wales.",
+      "vi": "Cô lớn lên ở xứ Wales."
+     },
+     {
+      "en": "We visited Wales.",
+      "vi": "Chúng tôi đến thăm xứ Wales."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "UK",
+   "country",
+   "Northern Ireland",
+   "Scotland"
+  ]
+ },
+ "walk-to-school": {
+  "ipa": {
+   "uk": "/ˌwɔːk tə ˈskuːl/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "đi bộ đến trường",
+    "examples": [
+     {
+      "en": "We walk to school together.",
+      "vi": "Chúng tôi cùng đi bộ đến trường."
+     },
+     {
+      "en": "Do you walk to school?",
+      "vi": "Bạn có đi bộ đến trường không?"
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "walks to school"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "walked to school"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "walked to school"
+   },
+   {
+    "label": "V-ing",
+    "form": "walking to school"
+   }
+  ],
+  "related": [
+   "walk",
+   "travel"
+  ]
+ },
+ "wall-clock": {
+  "ipa": {
+   "uk": "/ˈwɔːl klɒk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "đồng hồ treo tường",
+    "examples": [
+     {
+      "en": "The wall clock stopped.",
+      "vi": "Đồng hồ treo tường ngừng chạy."
+     },
+     {
+      "en": "We bought a wall clock.",
+      "vi": "Chúng tôi mua một chiếc đồng hồ treo tường."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "wall clocks"
+   }
+  ],
+  "related": [
+   "clock",
+   "time"
+  ]
+ },
+ "wan": {
+  "ipa": {
+   "uk": "/wæn/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "mạng diện rộng (WAN)",
+    "examples": [
+     {
+      "en": "The WAN connects our offices.",
+      "vi": "Mạng diện rộng kết nối các văn phòng của chúng tôi."
+     },
+     {
+      "en": "Check the WAN connection.",
+      "vi": "Kiểm tra kết nối mạng diện rộng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "WANs"
+   }
+  ],
+  "related": [
+   "network",
+   "connection",
+   "node",
+   "topology"
+  ]
+ },
+ "war-film": {
+  "ipa": {
+   "uk": "/ˈwɔː fɪlm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phim chiến tranh",
+    "examples": [
+     {
+      "en": "We watched a war film.",
+      "vi": "Chúng tôi xem phim chiến tranh."
+     },
+     {
+      "en": "He directed a war film.",
+      "vi": "Ông đạo diễn một bộ phim chiến tranh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "war films"
+   }
+  ],
+  "related": [
+   "film",
+   "cinema",
+   "movie",
+   "premiere",
+   "prequel",
+   "remake"
+  ]
+ },
+ "warm-wishes": {
+  "ipa": {
+   "uk": "/ˌwɔːm ˈwɪʃɪz/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lời chúc nồng ấm",
+    "examples": [
+     {
+      "en": "Sending you warm wishes.",
+      "vi": "Gửi bạn những lời chúc nồng ấm."
+     },
+     {
+      "en": "Thanks for your warm wishes.",
+      "vi": "Cảm ơn những lời chúc nồng ấm của bạn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "celebration",
+   "card"
+  ]
+ },
+ "warrant": {
+  "ipa": {
+   "uk": "/ˈwɒrənt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lệnh (bắt, khám xét)",
+    "examples": [
+     {
+      "en": "They had a search warrant.",
+      "vi": "Họ có lệnh khám xét."
+     },
+     {
+      "en": "The judge issued a warrant.",
+      "vi": "Thẩm phán ban hành lệnh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "warrants"
+   }
+  ],
+  "related": [
+   "law",
+   "court"
+  ]
+ },
+ "wasabi": {
+  "ipa": {
+   "uk": "/wəˈsɑːbi/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mù tạt xanh",
+    "examples": [
+     {
+      "en": "Try a little wasabi.",
+      "vi": "Thử chút mù tạt xanh đi."
+     },
+     {
+      "en": "The wasabi is strong.",
+      "vi": "Mù tạt xanh rất nồng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "flavour",
+   "seasoning"
+  ]
+ },
+ "wash-the-dishes": {
+  "ipa": {
+   "uk": "/ˌwɒʃ ðə ˈdɪʃɪz/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "rửa bát",
+    "examples": [
+     {
+      "en": "I'll wash the dishes.",
+      "vi": "Tôi sẽ rửa bát."
+     },
+     {
+      "en": "Help me wash the dishes.",
+      "vi": "Giúp tôi rửa bát nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "washes the dishes"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "washed the dishes"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "washed the dishes"
+   },
+   {
+    "label": "V-ing",
+    "form": "washing the dishes"
+   }
+  ],
+  "related": [
+   "wash",
+   "clean"
+  ]
+ },
+ "wash-up": {
+  "ipa": {
+   "uk": "/ˌwɒʃ ˈʌp/"
+  },
+  "senses": [
+   {
+    "pos": "phrasal verb",
+    "vi": "rửa bát",
+    "examples": [
+     {
+      "en": "Let's wash up after dinner.",
+      "vi": "Ăn tối xong mình rửa bát nhé."
+     },
+     {
+      "en": "You cook, I'll wash up.",
+      "vi": "Bạn nấu, tôi rửa bát."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "washes up"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "washed up"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "washed up"
+   },
+   {
+    "label": "V-ing",
+    "form": "washing up"
+   }
+  ],
+  "usage_notes": [
+   "Trong tiếng Anh-Anh, wash up thường là rửa bát. Ở Mỹ, cụm này còn dùng khi nói rửa tay, rửa mặt."
+  ],
+  "related": [
+   "wash",
+   "clean"
+  ]
+ },
+ "washing-up-liquid": {
+  "ipa": {
+   "uk": "/ˌwɒʃɪŋ ˈʌp ˌlɪkwɪd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nước rửa bát",
+    "examples": [
+     {
+      "en": "We need washing-up liquid.",
+      "vi": "Chúng ta cần nước rửa bát."
+     },
+     {
+      "en": "Add a drop of washing-up liquid.",
+      "vi": "Thêm một giọt nước rửa bát."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "wash",
+   "clean"
+  ]
+ },
+ "watch-movies": {
+  "ipa": {
+   "uk": "/ˌwɒtʃ ˈmuːviz/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "xem phim",
+    "examples": [
+     {
+      "en": "We watch movies together.",
+      "vi": "Chúng tôi cùng xem phim."
+     },
+     {
+      "en": "I watch movies in English.",
+      "vi": "Tôi xem phim bằng tiếng Anh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "watches movies"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "watched movies"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "watched movies"
+   },
+   {
+    "label": "V-ing",
+    "form": "watching movies"
+   }
+  ]
+ },
+ "water-buffalo": {
+  "ipa": {
+   "uk": "/ˌwɔːtə ˈbʌfələʊ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "con trâu",
+    "examples": [
+     {
+      "en": "A water buffalo crossed the road.",
+      "vi": "Một con trâu băng qua đường."
+     },
+     {
+      "en": "He rode a water buffalo.",
+      "vi": "Cậu cưỡi trâu."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "water buffaloes"
+   }
+  ],
+  "related": [
+   "farm",
+   "cattle"
+  ]
+ },
+ "water-dispenser": {
+  "ipa": {
+   "uk": "/ˈwɔːtə dɪˌspensə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "cây nước nóng lạnh",
+    "examples": [
+     {
+      "en": "Use the water dispenser.",
+      "vi": "Dùng cây nước nóng lạnh đi."
+     },
+     {
+      "en": "The water dispenser is empty.",
+      "vi": "Cây nước hết nước rồi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "water dispensers"
+   }
+  ]
+ },
+ "water-filter": {
+  "ipa": {
+   "uk": "/ˈwɔːtə ˌfɪltə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy lọc nước",
+    "examples": [
+     {
+      "en": "Replace the water filter.",
+      "vi": "Thay bộ lọc nước đi."
+     },
+     {
+      "en": "Check the water filter.",
+      "vi": "Kiểm tra bộ lọc nước nhé."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "water filters"
+   }
+  ]
+ },
+ "water-purifier": {
+  "ipa": {
+   "uk": "/ˈwɔːtə ˌpjʊərɪfaɪə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "máy lọc nước",
+    "examples": [
+     {
+      "en": "We installed a water purifier.",
+      "vi": "Chúng tôi lắp máy lọc nước."
+     },
+     {
+      "en": "The water purifier needs cleaning.",
+      "vi": "Máy lọc nước cần được vệ sinh."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "water purifiers"
+   }
+  ]
+ },
+ "watermelon-juice": {
+  "ipa": {
+   "uk": "/ˈwɔːtəmelən dʒuːs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nước ép dưa hấu",
+    "examples": [
+     {
+      "en": "I made watermelon juice.",
+      "vi": "Tôi làm nước ép dưa hấu."
+     },
+     {
+      "en": "Would you like some watermelon juice?",
+      "vi": "Bạn muốn uống nước ép dưa hấu không?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "drink",
+   "cup"
+  ]
+ },
+ "waterproof": {
+  "ipa": {
+   "uk": "/ˈwɔːtəpruːf/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "chống thấm nước",
+    "examples": [
+     {
+      "en": "Is this jacket waterproof?",
+      "vi": "Áo khoác này có chống thấm nước không?"
+     },
+     {
+      "en": "Buy a waterproof bag.",
+      "vi": "Mua túi chống thấm nước đi."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "water"
+  ]
+ },
+ "waxing": {
+  "ipa": {
+   "uk": "/ˈwæksɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tẩy lông bằng sáp",
+    "examples": [
+     {
+      "en": "The salon offers waxing.",
+      "vi": "Tiệm có dịch vụ tẩy lông bằng sáp."
+     },
+     {
+      "en": "She booked a waxing appointment.",
+      "vi": "Cô đặt lịch tẩy lông bằng sáp."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "beauty",
+   "salon"
+  ]
+ },
+ "weather-forecast": {
+  "ipa": {
+   "uk": "/ˈweðə ˌfɔːkɑːst/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "dự báo thời tiết",
+    "examples": [
+     {
+      "en": "Check the weather forecast.",
+      "vi": "Xem dự báo thời tiết đi."
+     },
+     {
+      "en": "The weather forecast says rain.",
+      "vi": "Dự báo thời tiết nói trời sẽ mưa."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "weather forecasts"
+   }
+  ],
+  "related": [
+   "rain",
+   "weather",
+   "light rain",
+   "misty",
+   "overcast",
+   "rainfall"
+  ]
+ },
+ "web-design": {
+  "ipa": {
+   "uk": "/ˈweb dɪˌzaɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "thiết kế web",
+    "examples": [
+     {
+      "en": "I study web design.",
+      "vi": "Tôi học thiết kế web."
+     },
+     {
+      "en": "She teaches web design.",
+      "vi": "Cô dạy thiết kế web."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "colour",
+   "design",
+   "software",
+   "web",
+   "SaaS",
+   "software engineer"
+  ]
+ },
+ "web-designer": {
+  "ipa": {
+   "uk": "/ˈweb dɪˌzaɪnə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà thiết kế web",
+    "examples": [
+     {
+      "en": "We hired a web designer.",
+      "vi": "Chúng tôi thuê một nhà thiết kế web."
+     },
+     {
+      "en": "Our web designer chose this font.",
+      "vi": "Nhà thiết kế web của chúng tôi chọn phông này."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "web designers"
+   }
+  ],
+  "related": [
+   "design",
+   "brand"
+  ]
+ },
+ "web-developer": {
+  "ipa": {
+   "uk": "/ˈweb dɪˌveləpə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lập trình viên web",
+    "examples": [
+     {
+      "en": "He's a web developer.",
+      "vi": "Anh là lập trình viên web."
+     },
+     {
+      "en": "Ask the web developer.",
+      "vi": "Hỏi lập trình viên web đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "web developers"
+   }
+  ],
+  "related": [
+   "software",
+   "web",
+   "SaaS",
+   "software engineer",
+   "web design"
+  ]
+ },
+ "weed-the-garden": {
+  "ipa": {
+   "uk": "/ˌwiːd ðə ˈɡɑːdn/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "nhổ cỏ vườn",
+    "examples": [
+     {
+      "en": "Help me weed the garden.",
+      "vi": "Giúp tôi nhổ cỏ trong vườn nhé."
+     },
+     {
+      "en": "We weed the garden on Sundays.",
+      "vi": "Chúng tôi nhổ cỏ vườn vào Chủ nhật."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "weeds the garden"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "weeded the garden"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "weeded the garden"
+   },
+   {
+    "label": "V-ing",
+    "form": "weeding the garden"
+   }
+  ],
+  "related": [
+   "garden",
+   "plant",
+   "lawn"
+  ]
+ },
+ "welding": {
+  "ipa": {
+   "uk": "/ˈweldɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "hàn, nghề hàn",
+    "examples": [
+     {
+      "en": "He teaches welding.",
+      "vi": "Anh dạy nghề hàn."
+     },
+     {
+      "en": "I'm learning welding.",
+      "vi": "Tôi đang học hàn."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "machine",
+   "engineering"
+  ]
+ },
+ "well-groomed": {
+  "ipa": {
+   "uk": "/ˌwel ˈɡruːmd/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "chỉn chu, gọn gàng",
+    "examples": [
+     {
+      "en": "He always looks well-groomed.",
+      "vi": "Anh luôn trông chỉn chu."
+     },
+     {
+      "en": "The dog is well-groomed.",
+      "vi": "Con chó được chải chuốt gọn gàng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "hair",
+   "beard"
+  ]
+ },
+ "welsh": {
+  "ipa": {
+   "uk": "/welʃ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "tiếng Wales",
+    "examples": [
+     {
+      "en": "She speaks Welsh.",
+      "vi": "Cô nói tiếng Wales."
+     }
+    ]
+   },
+   {
+    "pos": "adjective",
+    "vi": "thuộc xứ Wales, là người Wales",
+    "examples": [
+     {
+      "en": "He's Welsh.",
+      "vi": "Anh là người xứ Wales."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "language",
+   "speak",
+   "Khmer",
+   "Latin",
+   "Malay",
+   "mother tongue"
+  ]
+ },
+ "werewolf": {
+  "ipa": {
+   "uk": "/ˈweəwʊlf/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người sói",
+    "examples": [
+     {
+      "en": "He became a werewolf.",
+      "vi": "Anh biến thành người sói."
+     },
+     {
+      "en": "The werewolf howled.",
+      "vi": "Người sói hú lên."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "werewolves"
+   }
+  ]
+ },
+ "western": {
+  "ipa": {
+   "uk": "/ˈwestən/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "phim cao bồi miền Tây",
+    "examples": [
+     {
+      "en": "We watched a western.",
+      "vi": "Chúng tôi xem phim cao bồi miền Tây."
+     },
+     {
+      "en": "She starred in a western.",
+      "vi": "Cô đóng chính trong một bộ phim cao bồi miền Tây."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "westerns"
+   }
+  ],
+  "related": [
+   "film",
+   "cinema",
+   "movie",
+   "premiere",
+   "prequel",
+   "remake"
+  ]
+ },
+ "wetland": {
+  "ipa": {
+   "uk": "/ˈwetlənd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "vùng đất ngập nước",
+    "examples": [
+     {
+      "en": "Birds nest in this wetland.",
+      "vi": "Chim làm tổ ở vùng đất ngập nước này."
+     },
+     {
+      "en": "We explored a wetland.",
+      "vi": "Chúng tôi khám phá một vùng đất ngập nước."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "wetlands"
+   }
+  ],
+  "related": [
+   "land",
+   "water",
+   "forest",
+   "tree",
+   "nature",
+   "pollution"
+  ]
+ },
+ "what-day-is-it-today": {
+  "ipa": {
+   "uk": "/ˌwɒt ˈdeɪ ɪz ɪt təˈdeɪ/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "hôm nay là thứ mấy?",
+    "examples": [
+     {
+      "en": "What day is it today?",
+      "vi": "Hôm nay là thứ mấy?"
+     },
+     {
+      "en": "Dad, what day is it today?",
+      "vi": "Bố ơi, hôm nay thứ mấy?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Hỏi thứ trong tuần, chẳng hạn Monday hoặc Tuesday."
+  ],
+  "related": [
+   "calendar",
+   "date",
+   "what's the date today"
+  ]
+ },
+ "what-s-the-date-today": {
+  "ipa": {
+   "uk": "/ˌwɒts ðə ˈdeɪt təˈdeɪ/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "hôm nay là ngày mấy?",
+    "examples": [
+     {
+      "en": "What's the date today?",
+      "vi": "Hôm nay là ngày mấy?"
+     },
+     {
+      "en": "Sorry, what's the date today?",
+      "vi": "Xin lỗi, hôm nay ngày bao nhiêu?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Hỏi ngày tháng trên lịch, chẳng hạn 15 June."
+  ],
+  "related": [
+   "calendar",
+   "date",
+   "what day is it today"
+  ]
+ },
+ "what-time-is-it": {
+  "ipa": {
+   "uk": "/ˌwɒt ˈtaɪm ɪz ɪt/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "mấy giờ rồi?",
+    "examples": [
+     {
+      "en": "What time is it?",
+      "vi": "Mấy giờ rồi?"
+     },
+     {
+      "en": "What time is it in Hanoi?",
+      "vi": "Ở Hà Nội đang là mấy giờ?"
+     }
+    ]
+   }
+  ],
+  "related": [
+   "clock",
+   "time"
+  ]
+ },
+ "whiteboard-marker": {
+  "ipa": {
+   "uk": "/ˌwaɪtbɔːd ˈmɑːkə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "bút lông viết bảng",
+    "examples": [
+     {
+      "en": "Use a whiteboard marker.",
+      "vi": "Dùng bút lông viết bảng đi."
+     },
+     {
+      "en": "My whiteboard marker ran dry.",
+      "vi": "Bút lông viết bảng của tôi hết mực."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "whiteboard markers"
+   }
+  ],
+  "related": [
+   "office",
+   "paper",
+   "laminator",
+   "photocopy",
+   "scan",
+   "school"
+  ]
+ },
+ "wholesaler": {
+  "ipa": {
+   "uk": "/ˈhəʊlseɪlə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "nhà bán buôn",
+    "examples": [
+     {
+      "en": "We buy from a wholesaler.",
+      "vi": "Chúng tôi mua từ một nhà bán buôn."
+     },
+     {
+      "en": "The wholesaler supplies local shops.",
+      "vi": "Nhà bán buôn cung cấp hàng cho các cửa hàng địa phương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "wholesalers"
+   }
+  ],
+  "related": [
+   "supplier",
+   "product",
+   "delivery",
+   "order"
+  ]
+ },
+ "wi-fi-password": {
+  "ipa": {
+   "uk": "/ˈwaɪ faɪ ˌpɑːswɜːd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mật khẩu Wi-Fi",
+    "examples": [
+     {
+      "en": "What's the Wi-Fi password?",
+      "vi": "Mật khẩu Wi-Fi là gì?"
+     },
+     {
+      "en": "We changed our Wi-Fi password.",
+      "vi": "Chúng tôi đã đổi mật khẩu Wi-Fi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "Wi-Fi passwords"
+   }
+  ],
+  "related": [
+   "internet",
+   "connection"
+  ]
+ },
+ "widower": {
+  "ipa": {
+   "uk": "/ˈwɪdəʊə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "người goá vợ",
+    "examples": [
+     {
+      "en": "He's a widower.",
+      "vi": "Ông là người góa vợ."
+     },
+     {
+      "en": "He became a widower at fifty.",
+      "vi": "Ông góa vợ năm năm mươi tuổi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "widowers"
+   }
+  ],
+  "usage_notes": [
+   "Widower là đàn ông có vợ đã mất. Phụ nữ có chồng đã mất là widow."
+  ]
+ },
+ "wifi": {
+  "ipa": {
+   "uk": "/?wa? fa?/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Wi-Fi, mạng không dây",
+    "examples": [
+     {
+      "en": "Is there free Wi-Fi?",
+      "vi": "Ở đây có Wi-Fi miễn phí không?"
+     },
+     {
+      "en": "The Wi-Fi is slow.",
+      "vi": "Mạng Wi-Fi chậm."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "phone",
+   "device",
+   "mobile phone",
+   "smartphone",
+   "voice assistant",
+   "internet"
+  ]
+ },
+ "wild-animal": {
+  "ipa": {
+   "uk": "/ˌwaɪld ˈænɪml/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "động vật hoang dã",
+    "examples": [
+     {
+      "en": "We spotted a wild animal.",
+      "vi": "Chúng tôi thấy một con thú hoang."
+     },
+     {
+      "en": "Don't feed a wild animal.",
+      "vi": "Đừng cho động vật hoang dã ăn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "wild animals"
+   }
+  ],
+  "related": [
+   "animal",
+   "pet"
+  ]
+ },
+ "windbreaker": {
+  "ipa": {
+   "uk": "/ˈwɪndbreɪkə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "áo gió",
+    "examples": [
+     {
+      "en": "Wear a windbreaker.",
+      "vi": "Mặc áo gió vào."
+     },
+     {
+      "en": "I packed my windbreaker.",
+      "vi": "Tôi đã mang theo áo gió."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "windbreakers"
+   }
+  ],
+  "related": [
+   "warm",
+   "clothing"
+  ]
+ },
+ "window-pane": {
+  "ipa": {
+   "uk": "/ˈwɪndəʊ peɪn/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ô kính cửa sổ",
+    "examples": [
+     {
+      "en": "The window pane cracked.",
+      "vi": "Ô kính cửa sổ bị nứt."
+     },
+     {
+      "en": "Replace the window pane.",
+      "vi": "Thay ô kính cửa sổ đi."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "window panes"
+   }
+  ],
+  "related": [
+   "house",
+   "window"
+  ]
+ },
+ "wine-list": {
+  "ipa": {
+   "uk": "/ˈwaɪn lɪst/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "danh sách rượu vang",
+    "examples": [
+     {
+      "en": "May I see the wine list?",
+      "vi": "Cho tôi xem danh mục rượu vang được không?"
+     },
+     {
+      "en": "The waiter brought the wine list.",
+      "vi": "Người phục vụ mang danh mục rượu vang ra."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "wine lists"
+   }
+  ],
+  "related": [
+   "menu",
+   "restaurant"
+  ]
+ },
+ "withdraw": {
+  "ipa": {
+   "uk": "/wɪðˈdrɔː/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "rút tiền",
+    "examples": [
+     {
+      "en": "Can I withdraw cash here?",
+      "vi": "Tôi rút tiền mặt ở đây được không?"
+     }
+    ]
+   },
+   {
+    "pos": "verb",
+    "vi": "rút lại",
+    "examples": [
+     {
+      "en": "I want to withdraw my application.",
+      "vi": "Tôi muốn rút đơn."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "withdraws"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "withdrew"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "withdrawn"
+   },
+   {
+    "label": "V-ing",
+    "form": "withdrawing"
+   }
+  ],
+  "related": [
+   "bank",
+   "money"
+  ]
+ },
+ "wood-ear-mushroom": {
+  "ipa": {
+   "uk": "/ˈwʊd ɪə ˌmʌʃrʊm/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "mộc nhĩ",
+    "examples": [
+     {
+      "en": "Soak the dried wood ear mushroom.",
+      "vi": "Ngâm mộc nhĩ khô."
+     },
+     {
+      "en": "Slice the wood ear mushroom thinly.",
+      "vi": "Thái mộc nhĩ thành sợi mỏng."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "wood ear mushrooms"
+   }
+  ],
+  "related": [
+   "mushroom",
+   "soup",
+   "oyster mushroom",
+   "shiitake",
+   "straw mushroom"
+  ]
+ },
+ "workbook": {
+  "ipa": {
+   "uk": "/ˈwɜːkbʊk/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "sách bài tập",
+    "examples": [
+     {
+      "en": "Open your workbook.",
+      "vi": "Mở sách bài tập ra."
+     },
+     {
+      "en": "I finished the workbook.",
+      "vi": "Tôi đã làm xong cuốn sách bài tập."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "workbooks"
+   }
+  ],
+  "related": [
+   "learn",
+   "study"
+  ]
+ },
+ "worker": {
+  "ipa": {
+   "uk": "/ˈwɜːkə/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "công nhân, người lao động",
+    "examples": [
+     {
+      "en": "He's a factory worker.",
+      "vi": "Anh là công nhân nhà máy."
+     },
+     {
+      "en": "Each worker gets a uniform.",
+      "vi": "Mỗi công nhân được phát đồng phục."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "workers"
+   }
+  ],
+  "related": [
+   "job",
+   "work"
+  ]
+ },
+ "workforce": {
+  "ipa": {
+   "uk": "/ˈwɜːkfɔːs/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "lực lượng lao động",
+    "examples": [
+     {
+      "en": "Our workforce has grown.",
+      "vi": "Lực lượng lao động của chúng tôi đã tăng."
+     },
+     {
+      "en": "They train the local workforce.",
+      "vi": "Họ đào tạo lực lượng lao động địa phương."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "workforces"
+   }
+  ],
+  "related": [
+   "job",
+   "work"
+  ]
+ },
+ "world-book-day": {
+  "ipa": {
+   "uk": "/ˌwɜːld ˈbʊk deɪ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngày Sách Thế giới",
+    "examples": [
+     {
+      "en": "We celebrate World Book Day at school.",
+      "vi": "Chúng tôi kỷ niệm Ngày Sách Thế giới ở trường."
+     },
+     {
+      "en": "We exchanged books on World Book Day.",
+      "vi": "Chúng tôi trao đổi sách nhân Ngày Sách Thế giới."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Vi?t hoa c?c t? ch?nh trong t?n ng?y h?i. D?ng on tr??c World Book Day khi n?i vi?c x?y ra v?o ng?y n?y."
+  ]
+ },
+ "world-heritage-site": {
+  "ipa": {
+   "uk": "/ˌwɜːld ˈherɪtɪdʒ saɪt/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "Di sản Thế giới",
+    "examples": [
+     {
+      "en": "Hoi An is a World Heritage Site.",
+      "vi": "Hội An là Di sản Thế giới."
+     },
+     {
+      "en": "We visited a World Heritage Site.",
+      "vi": "Chúng tôi đến thăm một di sản thế giới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "World Heritage Sites"
+   }
+  ],
+  "related": [
+   "history",
+   "heritage"
+  ]
+ },
+ "world-record": {
+  "ipa": {
+   "uk": "/ˌwɜːld ˈrekɔːd/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "kỷ lục thế giới",
+    "examples": [
+     {
+      "en": "She broke the world record.",
+      "vi": "Cô phá kỷ lục thế giới."
+     },
+     {
+      "en": "He set a world record.",
+      "vi": "Anh lập kỷ lục thế giới."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Số nhiều",
+    "form": "world records"
+   }
+  ],
+  "related": [
+   "athletics",
+   "competition"
+  ]
+ },
+ "world-water-day": {
+  "ipa": {
+   "uk": "/ˌwɜːld ˈwɔːtə deɪ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "ngày Nước Thế giới (22/3)",
+    "examples": [
+     {
+      "en": "We marked World Water Day.",
+      "vi": "Chúng tôi kỷ niệm Ngày Nước Thế giới."
+     },
+     {
+      "en": "Our class made posters for World Water Day.",
+      "vi": "Lớp tôi làm áp phích cho Ngày Nước Thế giới."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "D?ng on World Water Day khi n?i v? m?t ho?t ??ng di?n ra v?o Ng?y N??c Th? gi?i."
+  ]
+ },
+ "worship": {
+  "ipa": {
+   "uk": "/ˈwɜːʃɪp/"
+  },
+  "senses": [
+   {
+    "pos": "verb",
+    "vi": "thờ cúng, thờ phụng",
+    "examples": [
+     {
+      "en": "They worship their ancestors.",
+      "vi": "Họ thờ cúng tổ tiên."
+     },
+     {
+      "en": "People gather here to worship.",
+      "vi": "Mọi người tụ họp ở đây để hành lễ."
+     }
+    ]
+   }
+  ],
+  "forms": [
+   {
+    "label": "Ngôi 3 số ít",
+    "form": "worships"
+   },
+   {
+    "label": "Quá khứ",
+    "form": "worshipped"
+   },
+   {
+    "label": "Quá khứ phân từ",
+    "form": "worshipped"
+   },
+   {
+    "label": "V-ing",
+    "form": "worshipping"
+   }
+  ],
+  "related": [
+   "religion",
+   "belief"
+  ]
+ },
+ "worth": {
+  "ipa": {
+   "uk": "/wɜːθ/"
+  },
+  "senses": [
+   {
+    "pos": "adjective",
+    "vi": "đáng giá",
+    "examples": [
+     {
+      "en": "It's worth the wait.",
+      "vi": "Rất đáng để chờ."
+     },
+     {
+      "en": "This book is worth reading.",
+      "vi": "Cuốn sách này đáng đọc."
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Sau worth có thể dùng danh từ hoặc động từ thêm -ing."
+  ]
+ },
+ "would-you-like": {
+  "ipa": {
+   "uk": "/ˌwʊd juː ˈlaɪk/"
+  },
+  "senses": [
+   {
+    "pos": "phrase",
+    "vi": "bạn có muốn…?",
+    "examples": [
+     {
+      "en": "Would you like some tea?",
+      "vi": "Bạn dùng trà nhé?"
+     },
+     {
+      "en": "Would you like to join us?",
+      "vi": "Bạn có muốn tham gia cùng chúng tôi không?"
+     }
+    ]
+   }
+  ],
+  "usage_notes": [
+   "Dùng would you like + danh từ để mời ai dùng gì. Dùng would you like to + động từ để mời ai làm gì."
+  ]
+ },
+ "writing": {
+  "ipa": {
+   "uk": "/ˈraɪtɪŋ/"
+  },
+  "senses": [
+   {
+    "pos": "noun",
+    "vi": "viết lách",
+    "examples": [
+     {
+      "en": "I enjoy writing.",
+      "vi": "Tôi thích viết lách."
+     },
+     {
+      "en": "Her writing is clear.",
+      "vi": "Văn phong của cô rõ ràng."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "poem",
+   "literature",
+   "poet",
+   "poetry",
+   "Tale of Kieu"
+  ]
+ },
+ "wto": {
+  "ipa": {
+   "uk": "/ˌdʌbljuː tiː ˈəʊ/"
+  },
+  "senses": [
+   {
+    "pos": "abbreviation",
+    "vi": "Tổ chức Thương mại Thế giới",
+    "examples": [
+     {
+      "en": "Vietnam joined the WTO.",
+      "vi": "Việt Nam gia nhập WTO."
+     },
+     {
+      "en": "We studied the WTO.",
+      "vi": "Chúng tôi tìm hiểu về Tổ chức Thương mại Thế giới."
+     }
+    ]
+   }
+  ],
+  "related": [
+   "organisation",
+   "international"
+  ]
  }
 }
