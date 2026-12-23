@@ -299,10 +299,10 @@ trial=next(l for l in catalog['lessons'] if json.loads(l['document']).get('previ
 campaign.api('attempts/start',dict(lessonId=trial['id'],requestKey=secrets.token_hex(16)))
 _,html,_=campaign.req('/register');csrf=re.search(r'name="csrf" value="([a-f0-9]+)"',html)[1]
 email='campaign-'+secrets.token_hex(6)+'@example.com'
-code,html,url=campaign.req('/register',dict(csrf=csrf,name='Campaign learner',email=email,password='Product-test-123!',password_confirm='Product-test-123!'))
-assert code==200 and url.endswith('/account')
+code,html,url=campaign.req('/register',dict(csrf=csrf,name='Campaign learner',email=email,password='Product-test-123!',password_confirm='Product-test-123!',level='B1'))
+assert code==200 and 'home-level-badge">B1<' in html
 journey=json.loads(fixture('marketing-state',email));assert len(journey)==1 and journey[0]['guest_trial_at'] and journey[0]['signup_at'] and journey[0]['source']=='newsletter'
-campaign.csrf=re.search(r'name="csrf" value="([a-f0-9]+)"',html)[1]
+campaign.csrf=re.search(r'name="csrf-token" content="([a-f0-9]+)"',html)[1]
 campaign.api('consent',dict(analytics=False));assert json.loads(fixture('marketing-state',email))==[]
 assert 'Hành trình chiến dịch' in admin.req('/admin/operations')[1]
 assert editor.req('/admin/operations')[0]==403
@@ -372,8 +372,8 @@ guest=Client();_,html,_=guest.req('/login');guest.csrf=re.search(r'name="csrf" v
 guest_id=secrets.token_hex(16);guest.api('attempts/start',dict(lessonId=lesson['id'],requestKey=guest_id))
 assert not finish_skipped(guest,guest_id)['canSaveConcepts']
 _,html,_=guest.req('/register');csrf=re.search(r'name="csrf" value="([a-f0-9]+)"',html)[1]
-code,html,_=guest.req('/register',dict(csrf=csrf,name='Unclaimed trial',email='claim-'+secrets.token_hex(6)+'@example.com',password='Product-test-123!',password_confirm='Product-test-123!'))
-assert code==200;guest.csrf=re.search(r'name="csrf" value="([a-f0-9]+)"',html)[1]
+code,html,_=guest.req('/register',dict(csrf=csrf,name='Unclaimed trial',email='claim-'+secrets.token_hex(6)+'@example.com',password='Product-test-123!',password_confirm='Product-test-123!',level='B1'))
+assert code==200;guest.csrf=re.search(r'name="csrf-token" content="([a-f0-9]+)"',html)[1]
 assert not guest.api('attempts/'+guest_id)['canSaveConcepts']
 guest.api('review/concept',dict(attemptId=guest_id,exerciseId='hello'),422)
 assert guest.api('review/queue')==[]

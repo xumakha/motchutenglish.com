@@ -429,7 +429,9 @@
         try {
             const r = await fetch('/api/v1/profile/level', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-Token': csrf }, body: JSON.stringify({ level }) });
             if (!r.ok) throw new Error(String(r.status));
-            note.textContent = '✔ Đã lưu cấp độ vào hồ sơ. Trang chủ sẽ hiện cấp độ mới.';
+            note.replaceChildren('✔ Đã lưu cấp độ vào hồ sơ. ', el('a', {
+                href: '/tai-khoan/hoc-tu-moi', className: 'bold', textContent: 'Học từ mới theo chủ đề ' + level,
+            }));
         } catch {
             note.textContent = 'Chưa lưu được vào hồ sơ, kết quả vẫn lưu trên trình duyệt này.';
         }

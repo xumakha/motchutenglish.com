@@ -16,6 +16,17 @@ if ($page === 'account' && current_user()): $user = current_user();
         <div class="auth-label-row"><label for="password">Mật khẩu</label><?php if (!$register): ?><a class="auth-forgot" href="/quen-mat-khau">Quên mật khẩu?</a><?php endif ?></div><input id="password" name="password" type="password" autocomplete="<?=$register?'new-password':'current-password'?>" <?=$register?'minlength="8"':''?> required aria-describedby="password-hint">
         <span id="password-hint" class="muted small"><?=$register?'Ít nhất 8 ký tự, tối đa 72 byte (khoảng 72 ký tự tiếng Anh).':'Nhập mật khẩu tài khoản của bạn.'?></span>
         <?php if ($register): ?><label for="password_confirm">Nhập lại mật khẩu</label><input id="password_confirm" name="password_confirm" type="password" autocomplete="new-password" minlength="8" required><?php endif ?>
+        <?php if ($register): ?>
+        <label for="level">Trình độ tiếng Anh hiện tại</label>
+        <select id="level" name="level" required aria-describedby="level-hint">
+            <option value="">Chọn trình độ của bạn</option>
+            <option value="test" <?=post_value('level') === 'test' ? 'selected' : ''?>>Chưa rõ – Làm bài kiểm tra đầu vào</option>
+            <?php foreach (Home::LEVELS as $code => $label): ?>
+            <option value="<?=h($code)?>" <?=post_value('level') === $code ? 'selected' : ''?>><?=h($code.' – '.$label)?></option>
+            <?php endforeach ?>
+        </select>
+        <span id="level-hint" class="muted small">Nếu chọn “Chưa rõ”, bạn sẽ làm bài kiểm tra 5–12 phút sau khi tạo tài khoản. Kết quả được lưu vào hồ sơ.</span>
+        <?php endif ?>
         <button class="button auth-submit" type="submit"><?=$register?'Tạo tài khoản':'Đăng nhập'?></button>
     </form>
     <div class="auth-divider" aria-hidden="true"><span>hoặc</span></div>

@@ -24,6 +24,7 @@ return [
     '#^(luyen-noi-tieng-anh|luyen-cong-thuc|tin-tuc(?:/[a-z0-9-]+)?)$#' => [Home::class, 'library'],
     $libraryPattern => [Home::class, 'library'],
     // Khu vực tài khoản: mọi trang cá nhân nằm dưới /tai-khoan. URL cũ chuyển hướng 301.
+    '#^tai-khoan/hoc-tu-moi$#' => [Home::class, 'randomTopic'],
     '#^tai-khoan(?:/(hom-nay|on-tap|so-tu-vung|tien-do|goc-trang-tri|muc-tieu|cai-dat|bao-mat|bai-hoc))?$#' => [Product::class, 'account'],
     '#^(hoc|bat-dau|on-tap|so-tu-vung|tien-do|reward-shop|account)$#' => [Product::class, 'legacyAccount'],
     '#^(hoc/luot/[a-f0-9]{32}|bai-hoc/[a-z0-9-]+|chien-dich/[a-z0-9-]+|tim-kiem|quen-mat-khau|dat-lai-mat-khau|xac-minh-email|huy-nhac-hoc|dieu-khoan|bao-mat)$#' => [Product::class, 'page'],

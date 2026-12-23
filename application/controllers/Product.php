@@ -53,14 +53,14 @@ final class Product {
         if($route==='guest/claim') { Study::claimGuest(mce_uid(),mce_key($d['attemptId']??''));return ['redirect'=>'/hoc/luot/'.$d['attemptId']]; }
         if($route==='profile/level') {
             // Lưu cấp độ từ bài kiểm tra trình độ (diagnostic test) vào hồ sơ.
-            $uid=mce_uid();mce_limit('level-test',30);$map=['Pre-A1'=>'beginner','A1'=>'A1','A2'=>'A2','B1'=>'B1','B2'=>'B2','C1'=>'C1'];$level=(string)($d['level']??'');
-            if(!isset($map[$level]))throw new ProductError(422,'Cấp độ không hợp lệ.');
-            mce_profile($uid);mce_query('UPDATE mce_profiles SET self_level=? WHERE user_id=?',[$map[$level],$uid]);mce_event('level-test:'.$uid.':'.time(),'placement_completed',$level,$uid);
+            $uid=mce_uid();mce_limit('level-test',30);$level=(string)($d['level']??'');
+            if(!isset(Home::LEVELS[$level]))throw new ProductError(422,'Cấp độ không hợp lệ.');
+            mce_profile($uid);mce_query('UPDATE mce_profiles SET self_level=? WHERE user_id=?',[$level,$uid]);mce_event('level-test:'.$uid.':'.time(),'placement_completed',$level,$uid);
             return ['saved'=>true,'level'=>$level];
         }
         if($route==='profile') {
             $uid=mce_uid();$p=mce_profile($uid);$goal=$d['goal']??'foundation';$level=$d['selfLevel']??'beginner';$minutes=(int)($d['minutes']??10);$tz=(string)($d['timezone']??'Asia/Ho_Chi_Minh');$limit=(int)($d['reviewLimit']??20);
-            $fields=[];foreach(['goal'=>in_array($goal,['foundation','communication','work','toeic'],true),'selfLevel'=>in_array($level,['beginner','A1','A2','B1','B2','C1'],true),'minutes'=>in_array($minutes,[5,10,15,20],true),'timezone'=>in_array($tz,DateTimeZone::listIdentifiers(),true),'reviewLimit'=>$limit>=1&&$limit<=100] as $name=>$valid)if(!$valid)$fields[$name]='Chọn giá trị hợp lệ cho mục này.';
+            $fields=[];foreach(['goal'=>in_array($goal,['foundation','communication','work','toeic'],true),'selfLevel'=>($level==='beginner'||isset(Home::LEVELS[$level])),'minutes'=>in_array($minutes,[5,10,15,20],true),'timezone'=>in_array($tz,DateTimeZone::listIdentifiers(),true),'reviewLimit'=>$limit>=1&&$limit<=100] as $name=>$valid)if(!$valid)$fields[$name]='Chọn giá trị hợp lệ cho mục này.';
             if($fields)throw new ProductError(422,'Mục tiêu, thời gian hoặc múi giờ không hợp lệ.',$fields);
             mce_transaction(function()use($uid,$p,$goal,$level,$minutes,$tz,$limit,$d){
                 $p=Motivation::lock($uid);

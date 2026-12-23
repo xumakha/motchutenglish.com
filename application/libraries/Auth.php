@@ -96,6 +96,10 @@ function handle_auth(string $page): array
     if (strlen($email)>254 || !filter_var($email, FILTER_VALIDATE_EMAIL)) $invalid('email','Vui lòng nhập email hợp lệ.');
     if ($password === '' || strlen($password)>72) $invalid('password','Mật khẩu phải có từ 1 đến 72 byte.');
     if ($page === 'register') {
+        $level = post_value('level');
+        if ($level !== 'test' && !isset(Home::LEVELS[$level])) {
+            $invalid('level', 'Hãy chọn trình độ hoặc chọn “Chưa rõ” để làm bài kiểm tra đầu vào.');
+        }
         if ($name === '' || mb_strlen($name, 'UTF-8')>100) $invalid('name','Tên phải có từ 1 đến 100 ký tự.');
         if (mb_strlen($password, 'UTF-8')<8) $invalid('password','Mật khẩu cần ít nhất 8 ký tự.');
         if ($password !== post_value('password_confirm')) $invalid('password_confirm','Mật khẩu nhập lại chưa khớp.');
@@ -106,14 +110,25 @@ function handle_auth(string $page): array
         $key = auth_limit_key();
         if (!record_auth_attempt($pdo, $key)) { http_response_code(429); header('Retry-After: 900'); return ['Bạn đã thử quá nhiều lần. Vui lòng thử lại sau 15 phút.']; }
         if ($page === 'register') {
-            try { $userId = User_model::create($name, $email, password_hash($password, PASSWORD_DEFAULT)); }
-            catch (PDOException $e) {
-                if ((int)($e->errorInfo[1]??0) === 1062) { $GLOBALS['auth_field_errors']['email']='Email này đã được đăng ký.';http_response_code(422); return ['Email này đã được đăng ký. Vui lòng đăng nhập.']; }
+            try {
+                $hash = password_hash($password, PASSWORD_DEFAULT);
+                $userId = mce_transaction(static function () use ($name, $email, $hash, $level) {
+                    $id = User_model::create($name, $email, $hash);
+                    mce_profile($id);
+                    if ($level !== 'test') {
+                        mce_query('UPDATE mce_profiles SET self_level=? WHERE user_id=?', [$level, $id]);
+                    }
+                    return $id;
+                });
+            } catch (ProductError $e) {
+                if ($e->status === 409 && User_model::findByEmail($email)) { $GLOBALS['auth_field_errors']['email']='Email này đã được đăng ký.';http_response_code(422); return ['Email này đã được đăng ký. Vui lòng đăng nhập.']; }
                 throw $e;
             }
             sign_in(['id'=>$userId, 'name'=>$name, 'email'=>$email]);
             if(class_exists('MarketingAnalytics'))MarketingAnalytics::claimGuest($userId);
             if(function_exists('mce_event')) mce_event('signup:'.$userId,'signup_completed','account',$userId);
+            if ($level === 'test') auth_redirect('/kiem-tra-trinh-do-tieng-anh');
+            if (post_value('next') === '') auth_redirect('/');
         } else {
             $user = User_model::findByEmail($email);
             // Run a password verification even when the email does not exist.

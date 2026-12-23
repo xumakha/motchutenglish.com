@@ -145,6 +145,47 @@
 .library-content table { border-collapse: collapse; width: 100%; background: white; }
 .library-content th, .library-content td { padding: 8px 10px; border: 1px solid var(--line); text-align: start; overflow-wrap: normal; }
 .library-content th { background: var(--soft-blue); }
+@media screen {
+    /* Put the frame on the scroll container when one is present. */
+    .library-content :is(.table-scroll, .overflow):has(> table:not(.print-verbs)),
+    .library-content table:not(.print-verbs, .table-scroll > table, .overflow > table) {
+        max-width: 100%;
+        overflow-x: auto;
+        border: 2px solid var(--ink);
+        border-radius: 16px;
+        background: white;
+        box-shadow: 3px 4px 0 var(--ink);
+    }
+    .library-content table:not(.print-verbs) {
+        border-collapse: separate;
+        border-spacing: 0;
+        line-height: 1.5;
+    }
+    .library-content table:not(.print-verbs) :is(th, td) {
+        border: 0;
+        padding: 12px 16px;
+        overflow-wrap: anywhere;
+    }
+    .library-content table:not(.print-verbs) thead th {
+        background: var(--sun, #ffd43b);
+        border-bottom: 2px solid var(--ink);
+        color: var(--ink);
+        font: 800 1.08rem/1.25 "Baloo 2", system-ui, sans-serif;
+    }
+    .library-content table:not(.print-verbs, .table-scroll > table, .overflow > table) thead th:first-child { border-top-left-radius: 14px; }
+    .library-content table:not(.print-verbs, .table-scroll > table, .overflow > table) thead th:last-child { border-top-right-radius: 14px; }
+    .library-content table:not(.print-verbs) + :is(h2, h3, h4, p, ul, ol) { margin-top: var(--space-lg); }
+    .library-content table:not(.print-verbs) tbody tr + tr > * { border-top: 1px solid #dbe3f0; }
+    .library-content table:not(.print-verbs) tbody tr:nth-child(even) { background: #f4f8ff; }
+    .library-content table:not(.print-verbs) tbody th { color: var(--deep-blue); background: transparent; }
+    .library-content .table-scroll strong { color: var(--deep-blue); }
+    .library-content .word-forms td:last-child,
+    .library-content .vi-en-block td[lang] { color: var(--muted); }
+    .library-content .word-forms:not(:has(td:last-child:not(:empty))) tr > :last-child { display: none; }
+    @media (hover: hover) {
+        .library-content table:not(.print-verbs) tbody tr:hover { background: var(--sun-soft, #fff4d9); }
+    }
+}
 .library-content .overflow, .library-content pre { max-width: 100%; overflow-x: auto; }
 .library-content .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .library-interaction { margin-bottom: var(--space-xl); }
@@ -211,7 +252,28 @@
 .library-content :is(.cards, .dictionary-entries) > li + li { margin-top: 0; }
 
 @media (max-width: 639px) {
-    .library-content table { display: block; max-width: 100%; overflow-x: auto; }
+    .library-content table:has(th:nth-child(4)) { display: block; max-width: 100%; overflow-x: auto; }
+    .library-content table:not(.print-verbs) :is(th, td) { padding: 9px 8px; font-size: .9rem; }
+    .library-content table:not(.print-verbs) thead th { font-size: .96rem; }
+    /* Keep the English word and IPA together, with the explanation below. */
+    .library-content .vi-en-block .table-scroll :is(table, tbody) { display: block; }
+    .library-content .vi-en-block .table-scroll thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+    .library-content .vi-en-block .table-scroll tbody tr {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 12px;
+        padding: 12px;
+    }
+    .library-content .vi-en-block .table-scroll tbody tr + tr { border-top: 1px solid #dbe3f0; }
+    .library-content .vi-en-block .table-scroll tbody tr > td { padding: 0; border: 0; min-width: 0; }
+    .library-content .vi-en-block .table-scroll td:last-child { flex-basis: 100%; }
     .library-content :is(th, td) { min-width: 5ch; padding: 6px 8px; }
     .library-interaction input { width: 100%; }
 }

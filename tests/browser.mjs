@@ -96,8 +96,8 @@ try {
   assert(await evaluate('!document.querySelector("#form-error-state").textContent.includes("short")'),'Password leaked into validation state');
   await navigate('/register');
 
-  await evaluate(`(()=>{document.querySelector('#name').value='Browser learner';document.querySelector('#email').value=${JSON.stringify(reviewEmail)};document.querySelector('#password').value='Browser-test-123!';document.querySelector('#password_confirm').value='Browser-test-123!';document.querySelector('.auth-form').requestSubmit();})()`);
-  await waitFor('location.pathname === "/account" && document.readyState === "complete"');
+  await evaluate(`(()=>{document.querySelector('#name').value='Browser learner';document.querySelector('#email').value=${JSON.stringify(reviewEmail)};document.querySelector('#password').value='Browser-test-123!';document.querySelector('#password_confirm').value='Browser-test-123!';document.querySelector('#level').value='A2';document.querySelector('.auth-form').requestSubmit();})()`);
+  await waitFor('location.pathname === "/" && document.querySelector(".home-level-badge")?.textContent === "A2"');
   await navigate('/hoc');
   await evaluate('document.querySelector(".menu").click()');
   assert(await evaluate('document.querySelector("#navigation .mobile-auth button[type=submit]")?.getBoundingClientRect().height>=44'),'Mobile logout must remain accessible');

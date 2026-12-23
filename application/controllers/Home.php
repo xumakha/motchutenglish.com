@@ -38,6 +38,38 @@ final class Home
         return array_map(static fn(int $key): array => $words[$key], (array) array_rand($words, min($count, count($words))));
     }
 
+    public const LEVELS = ['Pre-A1'=>'Mới bắt đầu', 'A1'=>'Sơ cấp', 'A2'=>'Sơ trung cấp', 'B1'=>'Trung cấp', 'B2'=>'Trung cao cấp', 'C1'=>'Cao cấp'];
+
+    // Nhóm theo độ khó phổ biến của từ trong chủ đề. Pre-A1 ưu tiên các khái niệm cụ thể, quen thuộc.
+    private const TOPICS = [
+        'Pre-A1' => ['mau-sac-hinh-dang', 'so-dem-thoi-gian', 'gia-dinh-con-nguoi', 'loi-noi-lich-su'],
+        'A1' => ['dong-tu-hang-ngay', 'truong-hoc', 'ngay-tuan-thang-mua', 'tinh-tu-mieu-ta', 'gia-dinh-con-nguoi', 'loi-noi-lich-su'],
+        'A2' => ['sinh-hoat-hang-ngay', 'con-vat', 'do-an', 'du-lich', 'quan-ao-phu-kien', 'dia-diem-trong-thanh-pho', 'mua-sam-tien-bac', 'so-thich-thoi-gian-ranh', 'co-the', 'tiec-sinh-nhat'],
+        'B1' => ['cam-xuc-tinh-cach', 'nghe-nghiep', 'nha-hang-khach-san', 'van-phong-cong-so', 'the-thao', 'moi-truong', 'cong-nghe', 'am-nhac-nghe-thuat', 'suc-khoe-y-te', 'ngan-hang'],
+        'B2' => ['phap-luat', 'ky-thuat-co-khi', 'quan-ly-du-an', 'bat-dong-san', 'nhan-su-tuyen-dung', 'marketing-so', 'van-hoa-viet-nam', 'vu-tru-khoa-hoc', 'y-khoa-dieu-duong'],
+        'C1' => ['an-ninh-mang', 'cong-nghe-thong-tin', 'lap-trinh-phat-trien-phan-mem', 'dien-dien-tu', 'thiet-ke-do-hoa-ui-ux', 'thue-bao-cao-tai-chinh', 'sinh-vat-bien'],
+    ];
+
+    public static function learnerLevel(int $uid): array
+    {
+        $profile = mce_one('SELECT p.self_level, pa.title AS path_title, pa.level AS path_level FROM mce_profiles p LEFT JOIN mce_paths pa ON pa.id = p.path_id WHERE p.user_id = ?', [$uid]);
+        $level = $profile['self_level'] ?? '';
+        if (!isset(self::LEVELS[$level])) $level = $profile['path_level'] ?? '';
+        return [isset(self::LEVELS[$level]) ? $level : 'Pre-A1', $profile['path_title'] ?? ''];
+    }
+
+    public function randomTopic(): never
+    {
+        header('Cache-Control: private, no-store');
+        $user = current_user();
+        if (!$user) auth_redirect('/login?next=/tai-khoan/hoc-tu-moi');
+        [$level] = self::learnerLevel((int) $user['id']);
+        $topics = array_diff(self::TOPICS[$level], [$_SESSION['last_topic'] ?? '']);
+        $slug = $topics[array_rand($topics)];
+        $_SESSION['last_topic'] = $slug;
+        auth_redirect('/tu-vung/'.$slug);
+    }
+
     public function index(): array
     {
         return [

@@ -1260,8 +1260,8 @@ p {
 .auth-nav .text-link { font-size:12px; }
 .auth-form { display:grid; gap:12px; }
 .auth-form label { font-size:13px; font-weight:600; margin-top:10px; }
-.auth-form input:not([type=hidden]) { width:100%; border:1px solid var(--line); border-radius:8px; padding:13px; font:inherit; background:white; color:var(--ink); }
-.auth-form input:focus { outline:2px solid var(--primary); outline-offset:2px; }
+.auth-form :is(input:not([type=hidden]),select) { width:100%; min-width:0; border:1px solid var(--line); border-radius:8px; padding:13px; font:inherit; background:white; color:var(--ink); }
+.auth-form :is(input,select):focus { outline:2px solid var(--primary); outline-offset:2px; }
 .auth-form .button { margin-top:14px; justify-content:center; }
 .auth-switch { margin-top:25px; font-size:13px; }
 .auth-panel .feedback { margin:0 0 20px; }

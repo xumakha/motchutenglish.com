@@ -15,7 +15,7 @@ def request(path, fields=None):
     return response.code, response.read().decode(), response.geturl(), response.headers
 
 def token(body):
-    match=re.search(r'name="csrf" value="([a-f0-9]+)"',body)
+    match=re.search(r'name="(?:csrf" value|csrf-token" content)="([a-f0-9]+)"',body)
     assert match, 'Missing CSRF token'
     return match[1]
 
@@ -25,28 +25,35 @@ def sid():
 email='test-'+secrets.token_hex(6)+'@example.com'
 password='Test-password-123!'
 status,body,location,_=request('/account')
-assert status==200 and location.endswith('/login')
+assert status==200 and urllib.parse.urlsplit(location).path=='/login'
 csrf=token(body)
-status,_,_,_=request('/register',{'name':'Test','email':email,'password':password,'password_confirm':password})
+status,_,_,_=request('/register',{'name':'Test','email':email,'password':password,'password_confirm':password,'level':'A1'})
 assert status==403, 'CSRF protection'
 status,_,_,_=request('/register',{'csrf':csrf,'name':'Test','email':'invalid','password':'short','password_confirm':'other'})
 assert status==422, 'Registration validation'
+for bad_level in ('', 'C3'):
+    status,_,_,_=request('/register',dict(csrf=csrf,name='Test',email=email,password=password,password_confirm=password,level=bad_level))
+    assert status==422, 'Reject missing or unknown level'
 old_sid=sid()
-status,body,location,_=request('/register',{'csrf':csrf,'name':'<script>alert(1)</script>','email':email,'password':password,'password_confirm':password})
-assert status==200 and location.endswith('/account') and email in body
+status,body,location,_=request('/register',{'csrf':csrf,'name':'<script>alert(1)</script>','email':email,'password':password,'password_confirm':password,'level':'A1'})
+assert status==200 and location==BASE+'/' and 'home-level-badge">A1<' in body
 assert '<script>alert(1)</script>' not in body and '&lt;script&gt;' in body
 assert sid()!=old_sid, 'Session fixation protection'
+assert 'href="/tai-khoan/hoc-tu-moi"' in body
+first,second=[request('/tai-khoan/hoc-tu-moi') for _ in range(2)]
+assert first[2]!=second[2], 'Avoid repeating the last topic'
+assert all(r[0]==200 and r[2].startswith(BASE+'/tu-vung/') for r in (first,second))
 csrf=token(body)
 status,_,_,_=request('/logout')
 assert status==405, 'Logout must require POST'
 status,_,_,_=request('/logout',{'csrf':'wrong'})
 assert status==403
 status,body,location,_=request('/logout',{'csrf':csrf})
-assert status==200 and location.endswith('/login')
+assert status==200 and urllib.parse.urlsplit(location).path=='/login'
 status,_,location,_=request('/account')
-assert location.endswith('/login'), 'Session cleared'
+assert urllib.parse.urlsplit(location).path=='/login', 'Session cleared'
 csrf=token(body)
-status,_,_,_=request('/register',{'csrf':csrf,'name':'Duplicate','email':email.upper(),'password':password,'password_confirm':password})
+status,_,_,_=request('/register',{'csrf':csrf,'name':'Duplicate','email':email.upper(),'password':password,'password_confirm':password,'level':'A1'})
 assert status==422, 'Unique normalized email'
 status,_,_,_=request('/login',{'csrf':csrf,'email':email,'password':'wrong-password'})
 assert status==422

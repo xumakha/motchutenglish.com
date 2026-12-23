@@ -242,12 +242,15 @@ footer { border-top: 2px solid var(--line); padding-block: 24px 82px; color: var
     display: grid; justify-items: center; gap: 2px; padding: 8px 4px; border-radius: 14px; background: #f3f6fc;
     color: var(--ink, #142957); font-size: 13px; font-weight: 850; text-decoration: none; transition: background .12s, transform .12s;
 }
-.home-quick a span { font-size: 20px; line-height: 1.2; }
-.home-quick a:hover { background: #fff4c2; transform: translateY(-1px); }
+.home-quick a:is(:hover, :focus-visible) { background: #fff4c2; transform: translateY(-1px); }
 @media (max-width: 560px) {
     .home-dash { width: 100%; max-width: none; padding: 12px; box-sizing: border-box; }
     .home-level-check { padding: 6px 10px; font-size: 12px; }
     .home-quick a { font-size: 12px; }
+}
+@media (max-width: 410px) {
+    .home-quick { grid-template-columns: repeat(2, 1fr); }
+    .home-quick a { display: flex; align-items: center; gap: 8px; padding: 10px; }
 }
 
 /* Phân trang dùng chung: số trang và ‹ › hình tròn, Đầu/Cuối hình bầu dục */
@@ -286,9 +289,12 @@ h1 mark { position: relative; z-index: -1; }
 
 /* Logged-in hero: buttons and level card share one width */
 .home-user { display: grid; gap: 14px; width: min(100%, 520px); }
-.catalog-shell .home-user .hero-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; }
-.catalog-shell .home-user .hero-actions .button { width: 100%; min-width: 0; justify-content: center; padding-inline: 10px; box-sizing: border-box; }
+.catalog-shell .home-user .hero-actions { display: grid; grid-template-columns: 2fr 3fr; align-items: stretch; gap: 12px; width: 100%; }
+.catalog-shell .home-user .hero-actions .button { width: 100%; min-width: 0; justify-content: center; padding-inline: 10px; box-sizing: border-box; white-space: normal; text-wrap: balance; line-height: 1.2; }
 .home-user .home-dash { width: 100%; max-width: none; margin: 0; box-sizing: border-box; }
+@media (max-width: 520px) {
+    .catalog-shell .home-user .hero-actions { grid-template-columns: 1fr; }
+}
 
 /* Thanh cuộn theo theme (Chrome/Edge/Safari dùng ::-webkit-scrollbar; Firefox dùng scrollbar-color) */
 ::-webkit-scrollbar { width: 12px; height: 12px; }

@@ -16,21 +16,14 @@ $jsonLd = $faqCards ? [[
 $homeUser = current_user();
 $homeName = $homeUser ? trim((string) $homeUser['name']) : '';
 $homeFirst = $homeName !== '' ? (string) preg_replace('~^.*\s~u', '', $homeName) : '';
-// Trình độ hiện tại: cấp của lộ trình đang học, nếu chưa chọn lộ trình thì lấy mức tự đánh giá trong hồ sơ.
-$homeLevel = null;
-if ($homeUser && function_exists('mce_one')) {
+$homeLevelCode = 'Pre-A1';
+$homePathTitle = '';
+if ($homeUser) {
     try {
-        $homeLevel = mce_one('SELECT p.self_level, pa.title AS path_title, pa.level AS path_level FROM mce_profiles p LEFT JOIN mce_paths pa ON pa.id = p.path_id WHERE p.user_id = ?', [(int) $homeUser['id']]);
+        [$homeLevelCode, $homePathTitle] = Home::learnerLevel((int) $homeUser['id']);
     } catch (Throwable) {
-        $homeLevel = null;
+        // Trang chủ vẫn dùng được khi chưa tải được hồ sơ.
     }
-}
-$homeLevelNames = ['Pre-A1' => 'Mới bắt đầu', 'A1' => 'Sơ cấp', 'A2' => 'Sơ trung cấp', 'B1' => 'Trung cấp', 'B2' => 'Trung cao cấp', 'C1' => 'Cao cấp'];
-// Ưu tiên cấp độ từ bài kiểm tra trình độ (self_level A1–C1), sau đó cấp của lộ trình đang học.
-$homeSelf = (string) ($homeLevel['self_level'] ?? 'beginner');
-$homeLevelCode = isset($homeLevelNames[$homeSelf]) ? $homeSelf : ($homeLevel['path_level'] ?? null);
-if (!$homeLevelCode || !isset($homeLevelNames[$homeLevelCode])) {
-    $homeLevelCode = 'Pre-A1';
 }
 require __DIR__.'/header.php';
 ?>
@@ -41,27 +34,27 @@ require __DIR__.'/header.php';
                     <p class="pill hero-tag"><?= $homeUser ? '👋 Chào '.h($homeFirst !== '' ? $homeFirst : 'bạn').', học tiếp nhé!' : '✨ '.h($data['heroIntro']) ?></p>
                     <h1>Học tiếng Anh <mark>một chút</mark> mỗi ngày</h1>
                     <?php if ($homeUser): ?>
-                    <p class="hero-description">Bài hôm nay đã sẵn sàng. Học vài phút, ôn lại những từ sắp quên, tiến độ được lưu tự động vào tài khoản của bạn.</p>
+                    <p class="hero-description">Học tiếp bài hôm nay hoặc khám phá một chủ đề từ vựng ngẫu nhiên phù hợp với trình độ của bạn.</p>
                     <div class="home-user">
                     <div class="hero-actions">
                         <a class="button" href="/tai-khoan/hom-nay">☀️ Học hôm nay</a>
-                        <a class="button secondary" href="/tai-khoan/on-tap">🔁 Ôn tập từ đã học</a>
+                        <a class="button secondary" href="/tai-khoan/hoc-tu-moi">📚 Học từ mới theo chủ đề</a>
                     </div>
                     <div class="home-dash">
                         <div class="home-level">
                             <span class="home-level-badge"><?= h($homeLevelCode) ?></span>
                             <p class="home-level-text">
                                 <small>Trình độ hiện tại</small>
-                                <strong><?= h($homeLevelNames[$homeLevelCode] ?? $homeLevelCode) ?></strong>
-                                <span><?= !empty($homeLevel['path_title']) ? 'Lộ trình: '.h($homeLevel['path_title']) : 'Chưa chọn lộ trình' ?></span>
+                                <strong><?= h(Home::LEVELS[$homeLevelCode]) ?></strong>
+                                <span><?= !empty($homePathTitle) ? 'Lộ trình: '.h($homePathTitle) : 'Chưa chọn lộ trình' ?></span>
                             </p>
                             <a class="home-level-check" href="/kiem-tra-trinh-do-tieng-anh">Kiểm tra lại</a>
                         </div>
-                        <nav class="home-quick" aria-label="Lối tắt tài khoản">
-                            <a href="/tai-khoan/bai-hoc"><span aria-hidden="true">📝</span>Bài học</a>
-                            <a href="/tai-khoan/tien-do"><span aria-hidden="true">📈</span>Tiến độ</a>
-                            <a href="/tai-khoan/so-tu-vung"><span aria-hidden="true">📒</span>Sổ từ vựng</a>
-                            <a href="/tai-khoan/muc-tieu"><span aria-hidden="true">🎯</span>Mục tiêu</a>
+                        <nav class="home-quick" aria-label="Chức năng học tập">
+                            <a href="/tro-choi-hoc-tieng-anh"><img src="/assets/spage/1f3ae.svg" width="28" height="28" alt="">Chơi game</a>
+                            <a href="/tu-vung"><img src="/assets/spage/1f524.svg" width="28" height="28" alt="">Từ vựng</a>
+                            <a href="/tu-dien"><img src="/assets/spage/library/1f4d6.svg" width="28" height="28" alt="">Từ điển</a>
+                            <a href="/lo-trinh-hoc-tieng-anh-tu-con-so-0"><img src="/assets/spage/library/1f5fa.svg" width="28" height="28" alt="">Lộ trình</a>
                         </nav>
                     </div>
                     </div>
@@ -73,13 +66,10 @@ require __DIR__.'/header.php';
                         <a class="button secondary" href="/login">Đăng nhập</a>
                     </div>
                     <p class="action-note">Đăng nhập để tiếp tục học và lưu tiến độ.</p>
-                    <?php endif; ?>
                     <?php
                     // Featured shortcuts in the hero: each one opens a learning page directly.
                     $heroFeatures = [
-                        $homeUser
-                            ? ['library/1f4dd', 'Bài học của tôi', 'Bài có chấm điểm, học tiếp', '/tai-khoan/bai-hoc']
-                            : ['270d', $data['highlights'][0] ?? 'Luyện dịch câu mẫu', 'Dịch thử ngay, có chấm điểm', $result['trialUrl']],
+                        ['270d', $data['highlights'][0] ?? 'Luyện dịch câu mẫu', 'Dịch thử ngay, có chấm điểm', $result['trialUrl']],
                         ['1f3a7', $data['highlights'][1] ?? 'Từ điển Anh–Việt', 'Tra nghĩa, nghe phát âm', '/tu-dien'],
                         ['1f524', $data['highlights'][2] ?? 'Từ vựng theo chủ đề', 'Học theo hình và ví dụ', '/tu-vung'],
                         ['1f3c5', $data['highlights'][4] ?? 'Ngữ pháp A1–C1', 'Giải thích dễ hiểu', '/ngu-phap-tieng-anh'],
@@ -87,7 +77,6 @@ require __DIR__.'/header.php';
                         ['1f3ae', 'Ôn tập vui', 'Xếp chữ, đoán từ, cứu vẹt…', '/tro-choi-hoc-tieng-anh'],
                     ];
                     ?>
-                    <?php if (!$homeUser): ?>
                     <ul class="hero-features" aria-label="Học ngay">
                         <?php foreach ($heroFeatures as [$icon, $label, $sub, $href]): ?>
                             <li><a href="<?= h($href) ?>"><img src="/assets/spage/<?= h($icon) ?>.svg" width="28" height="28" alt=""><span><strong><?= h($label) ?></strong><small><?= h($sub) ?></small></span></a></li>
