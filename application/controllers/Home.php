@@ -232,13 +232,6 @@ final class Home
     public const NOINDEX_PAGES = ['/cach-kiem-xu'];
 
     /**
-     * Trang từ /tu-dien/<từ> mặc định noindex (nội dung mỏng). Thêm slug vào đây khi trang từ đó
-     * đã được làm giàu nội dung (hoặc có nhiều lượt hiển thị trên Search Console) để cho index lại;
-     * trang trong danh sách này cũng tự vào sitemap-tu-vung.xml.
-     */
-    public const DICTIONARY_INDEXABLE = [];
-
-    /**
      * Sitemap con => các đoạn đầu của URL thuộc về nó (khớp đoạn đầu tiên của đường dẫn).
      * Trang không khớp nhóm nào rơi vào 'pages'.
      */
@@ -280,8 +273,8 @@ final class Home
         }
         foreach ($posts ?? [] as $path => $lastmod) $add($path, $lastmod ?: null);
         foreach (range('a', 'z') as $letter) $add('/tu-dien/chu-'.$letter, null);
-        // Nội dung Việt→Anh nằm trong trang /tu-dien/<từ> (noindex trừ DICTIONARY_INDEXABLE).
-        foreach (self::DICTIONARY_INDEXABLE as $slug) {
+        // Chỉ đưa các trang từ thông dụng được phép lập chỉ mục vào sitemap.
+        foreach (self::commonWordSlugs() as $slug) {
             if (isset(self::dictionaryWords()[$slug])) $add('/tu-dien/'.$slug, null);
         }
         $groups['pages'] += ['/tu-dien' => null];

@@ -292,6 +292,16 @@
 .library-content .speak-word:hover { background: var(--soft-blue); transform: scale(1.06); }
 .library-content .speak-word:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
 .library-content .speak-word.is-speaking { background: var(--deep-blue); color: white; }
+#tat-ca-tu ol > li { position: relative; }
+#tat-ca-tu ol > li > a:has(+ .speak-word) { padding-inline-end: 62px; }
+#tat-ca-tu ol > li > .speak-word {
+    position: absolute;
+    inset-inline-end: 10px;
+    top: 50%;
+    margin-top: -21px;
+    width: 42px;
+    height: 42px;
+}
 .library-content h3.wrap:has(> .speak-word) { align-items: center; }
 @media (prefers-reduced-motion: reduce) { .library-content .speak-word { transition: none; } .library-content .speak-word:hover { transform: none; } }
 

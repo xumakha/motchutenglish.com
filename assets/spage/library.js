@@ -146,15 +146,27 @@ if (window.mceSpeech?.supported) {
         }
         return svg;
     };
-    document.querySelectorAll('.library-content h3 > a[lang="en"], .library-content h3 > span[lang="en"], .library-content .dictionary-entries > li > a[lang="en"]').forEach((link) => {
-        const word = link.textContent.trim();
-        if (!word) return;
+    const speakerButton = (word) => {
         const button = document.createElement('button');
         button.type = 'button';
         button.className = 'speak-word';
         button.setAttribute('aria-label', `Nghe phát âm ${word}`);
         button.title = 'Nghe phát âm';
         button.append(speakerIcon());
+        return button;
+    };
+    // Dùng trình xử lý data-say chung cho 1.000 nút, đặt loa bên ngoài liên kết tra từ.
+    document.querySelectorAll('#tat-ca-tu ol > li > a[href^="/tu-dien/"]').forEach((link) => {
+        const word = link.querySelector('[lang="en"]')?.textContent.trim();
+        if (!word) return;
+        const button = speakerButton(word);
+        button.dataset.say = word;
+        link.after(button);
+    });
+    document.querySelectorAll('.library-content h3 > a[lang="en"], .library-content h3 > span[lang="en"], .library-content .dictionary-entries > li > a[lang="en"]').forEach((link) => {
+        const word = link.textContent.trim();
+        if (!word) return;
+        const button = speakerButton(word);
         button.addEventListener('pointerdown', () => window.mceSpeech.prepare?.(word), { passive: true });
         button.addEventListener('click', () => {
             window.mceSpeech.speak(word, {

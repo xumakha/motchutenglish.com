@@ -11,7 +11,7 @@ if ($word) {
     $meaning = mb_strlen($word[1]) > 90 ? rtrim(mb_substr($word[1], 0, 89)).'…' : $word[1];
     $description = $word[0].' là gì? '.$word[0].' nghĩa tiếng Việt là "'.$meaning.'". Xem nghĩa, nghe phát âm và tra thêm từ liên quan trong Từ điển Anh - Việt.';
     $breadcrumbs[] = [$word[0], $currentPath];
-    if (!in_array(substr($currentPath, strlen('/tu-dien/')), Home::DICTIONARY_INDEXABLE, true)) {
+    if (!in_array(substr($currentPath, strlen('/tu-dien/')), Home::commonWordSlugs(), true)) {
         $noindex = 'noindex,follow';
     }
     $jsonLd = [[
